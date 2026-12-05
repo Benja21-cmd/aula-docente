@@ -82,13 +82,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "RutaDocente — Entrenamiento para la Prueba de Conocimientos Docentes" },
+      { title: "KRENTIA — Entrenamiento para la Prueba de Conocimientos Docentes" },
       {
         name: "description",
         content:
           "Plataforma didáctica y ágil para estudiar temarios 2018–2024 y practicar ejercicios de la evaluación docente. Piloto Liceo TP Mención Logística.",
       },
-      { property: "og:title", content: "RutaDocente — Piloto Logística TP" },
+      { property: "og:title", content: "KRENTIA — Piloto Logística TP" },
       {
         property: "og:description",
         content: "Estudia por temario, practica con retroalimentación inmediata y rinde ensayos cronometrados.",

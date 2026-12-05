@@ -6,12 +6,12 @@ import { SAMPLE_QUESTIONS, SYLLABUS_AREAS } from "@/data/logistics-pilot";
 export const Route = createFileRoute("/practicar")({
   head: () => ({
     meta: [
-      { title: "Práctica Ágil — RutaDocente · Logística TP" },
+      { title: "Práctica Ágil — KRENTIA · Logística TP" },
       {
         name: "description",
         content: "Entrena con preguntas de pruebas docentes 2018–2024 y retroalimentación inmediata.",
       },
-      { property: "og:title", content: "Práctica Ágil — RutaDocente" },
+      { property: "og:title", content: "Práctica Ágil — KRENTIA" },
       {
         property: "og:description",
         content: "Responde ejercicios con alternativas y revisa la explicación al instante.",

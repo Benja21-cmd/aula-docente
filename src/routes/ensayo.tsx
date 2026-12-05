@@ -6,12 +6,12 @@ import { SAMPLE_QUESTIONS, SYLLABUS_AREAS } from "@/data/logistics-pilot";
 export const Route = createFileRoute("/ensayo")({
   head: () => ({
     meta: [
-      { title: "Ensayo Cronometrado — RutaDocente · Logística TP" },
+      { title: "Ensayo Cronometrado — KRENTIA · Logística TP" },
       {
         name: "description",
         content: "Simulación cronometrada de la prueba de conocimientos docentes en Logística TP.",
       },
-      { property: "og:title", content: "Ensayo Cronometrado — RutaDocente" },
+      { property: "og:title", content: "Ensayo Cronometrado — KRENTIA" },
       {
         property: "og:description",
         content: "Rinde un ensayo con reloj, mapa de preguntas y diagnóstico por área.",

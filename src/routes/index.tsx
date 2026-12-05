@@ -6,12 +6,12 @@ import { SPECIALTIES, SYLLABUS_AREAS } from "@/data/logistics-pilot";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Inicio — RutaDocente · Piloto Logística TP" },
+      { title: "Inicio — KRENTIA · Piloto Logística TP" },
       {
         name: "description",
         content: "Panel de entrenamiento docente para Liceo Técnico Profesional Mención Logística.",
       },
-      { property: "og:title", content: "RutaDocente · Piloto Logística TP" },
+      { property: "og:title", content: "KRENTIA · Piloto Logística TP" },
       {
         property: "og:description",
         content: "Estudia temarios 2018–2024, practica preguntas y realiza ensayos cronometrados.",

@@ -6,12 +6,12 @@ import { SYLLABUS_AREAS } from "@/data/logistics-pilot";
 export const Route = createFileRoute("/temario")({
   head: () => ({
     meta: [
-      { title: "Temario 2018–2024 — RutaDocente · Logística TP" },
+      { title: "Temario 2018–2024 — KRENTIA · Logística TP" },
       {
         name: "description",
         content: "Ejes temáticos y fichas de estudio rápido para la evaluación docente en Logística TP.",
       },
-      { property: "og:title", content: "Temario 2018–2024 — RutaDocente" },
+      { property: "og:title", content: "Temario 2018–2024 — KRENTIA" },
       {
         property: "og:description",
         content: "Repasa los ejes clave de Logística TP antes de practicar.",

@@ -21,7 +21,7 @@ export function AppShell({ children }: { children: ReactNode }) {
               <Compass className="h-5 w-5" />
             </span>
             <div className="leading-tight">
-              <span className="block font-display text-base font-bold tracking-tight">RutaDocente</span>
+              <span className="block font-display text-base font-bold tracking-tight">KRENTIA</span>
               <span className="block text-[11px] font-medium text-muted-foreground">
                 Piloto · Logística TP
               </span>
