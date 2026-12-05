@@ -1,0 +1,16 @@
+import { useEffect } from "react";
+import type { Pregunta } from "@/data/bank";
+
+/** Descarga por adelantado las imágenes de las próximas preguntas para que no haya espera al avanzar. */
+export function usePrecargarImagenes(preguntas: Pregunta[], actual: number, cuantas = 3) {
+  useEffect(() => {
+    for (const q of preguntas.slice(actual + 1, actual + 1 + cuantas)) {
+      if (q.m !== "i") continue;
+      for (const src of q.img) {
+        const im = new Image();
+        im.decoding = "async";
+        im.src = src;
+      }
+    }
+  }, [preguntas, actual, cuantas]);
+}

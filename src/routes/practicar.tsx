@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { z } from "zod";
 import { ContentEmpty } from "@/components/ContentEmpty";
 import { ChipEje, PreguntaCard } from "@/components/ecep/PreguntaCard";
+import { usePrecargarImagenes } from "@/components/ecep/usePrecarga";
 import { Button } from "@/components/ui/button";
 import { especialidadValida, getStudyContent, specialtySearch } from "@/data/catalog";
 import { AREAS, areaAccent, areaSoft, type AreaId } from "@/data/ecep/areas";
@@ -320,6 +321,7 @@ function Ronda({
 }) {
   const progreso = useProgreso();
   const [i, setI] = useState(0);
+  usePrecargarImagenes(preguntas, i);
   const [elegida, setElegida] = useState<number | null>(null);
   const [xp, setXp] = useState<number | null>(null);
   const [resultados, setResultados] = useState<{ q: Pregunta; ok: boolean; xp: number }[]>([]);

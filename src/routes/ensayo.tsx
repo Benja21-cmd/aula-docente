@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { z } from "zod";
 import { ContentEmpty } from "@/components/ContentEmpty";
 import { ChipEje, PreguntaCard } from "@/components/ecep/PreguntaCard";
+import { usePrecargarImagenes } from "@/components/ecep/usePrecarga";
 import { Button } from "@/components/ui/button";
 import { especialidadValida, getStudyContent, specialtySearch } from "@/data/catalog";
 import { AREAS, areaAccent, type AreaId } from "@/data/ecep/areas";
@@ -228,6 +229,7 @@ function Rindiendo({
   const fin = useRef(Date.now() + total * 1000);
   const [restante, setRestante] = useState(total);
   const [i, setI] = useState(0);
+  usePrecargarImagenes(preguntas, i);
   const [resp, setResp] = useState<Record<string, number>>({});
   const [marcas, setMarcas] = useState<Set<string>>(new Set());
   const [mapa, setMapa] = useState(false);

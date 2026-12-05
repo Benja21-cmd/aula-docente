@@ -34,7 +34,18 @@ export default defineConfig(({ command, mode }) => {
         },
       }),
       // Nitro solo empaqueta el servidor al compilar; en desarrollo no hace falta.
-      ...(command === "build" ? [nitro({ preset: DEPLOY_PRESET })] : []),
+      ...(command === "build"
+        ? [
+            nitro({
+              preset: DEPLOY_PRESET,
+              // Las imágenes de preguntas casi no cambian: que el navegador las guarde una semana.
+              routeRules: {
+                "/ecep/**": { headers: { "cache-control": "public, max-age=604800" } },
+                "/favicon.png": { headers: { "cache-control": "public, max-age=604800" } },
+              },
+            }),
+          ]
+        : []),
       viteReact(),
     ],
     resolve: {
