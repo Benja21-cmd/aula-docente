@@ -1,9 +1,8 @@
 import { Link, useRouterState } from "@tanstack/react-router";
-import { Menu, X, ArrowRight } from "lucide-react";
+import { ArrowRight, Menu, X } from "lucide-react";
 import { useState, type ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 import brandIcon from "@/assets/krentia-icon.png.asset.json";
-import brandLogo from "@/assets/krentia-logo.png.asset.json";
 
 const NAV_ITEMS = [
   { to: "/" as const, label: "Inicio" },
@@ -14,6 +13,12 @@ const NAV_ITEMS = [
   { to: "/ensayo" as const, label: "Ensayo" },
 ];
 
+const BRAND_FEATURES = [
+  "Estudio por especialidad",
+  "Retroalimentación inmediata",
+  "Ensayos cronometrados",
+];
+
 export function AppShell({ children }: { children: ReactNode }) {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const [menuOpen, setMenuOpen] = useState(false);
@@ -21,10 +26,10 @@ export function AppShell({ children }: { children: ReactNode }) {
   return (
     <div className="flex min-h-screen flex-col bg-background text-foreground">
       <header className="sticky top-0 z-30 border-b border-border bg-background">
-        <div className="mx-auto grid h-20 max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 xl:flex xl:justify-between px-4 sm:px-6">
+        <div className="mx-auto grid h-20 max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-4 sm:px-6 xl:flex xl:justify-between">
           <Link
             to="/"
-            className="flex min-w-0 items-center gap-2.5"
+            className="flex min-w-0 items-center gap-3"
             onClick={() => setMenuOpen(false)}
           >
             <img
@@ -32,13 +37,13 @@ export function AppShell({ children }: { children: ReactNode }) {
               alt=""
               width={40}
               height={40}
-              className="h-10 w-10 shrink-0 rounded-md ring-1 ring-border"
+              className="h-10 w-10 shrink-0 rounded-lg"
             />
             <div className="min-w-0 leading-tight">
-              <span className="block font-display text-xl font-semibold text-primary">
+              <span className="block font-display text-xl font-bold tracking-[0.12em] text-foreground">
                 KRENTIA
               </span>
-              <span className="block text-[11px] font-medium text-muted-foreground">
+              <span className="mt-1 block text-[9px] font-semibold uppercase tracking-[0.13em] text-muted-foreground">
                 Práctica y aprendizaje ágil
               </span>
             </div>
@@ -117,42 +122,98 @@ export function AppShell({ children }: { children: ReactNode }) {
         )}
       </header>
 
-      <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:px-6 md:py-12">{children}</main>
+      <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:px-6 md:py-10">
+        {children}
+      </main>
 
-      <footer className="border-t-2 border-primary/25 bg-surface">
-        <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-10 sm:px-6 xl:flex-row xl:items-start xl:justify-between">
-          <div className="space-y-3">
-            <img
-              src={brandLogo.url}
-              alt="KRENTIA — Práctica y aprendizaje ágil"
-              width={748}
-              height={333}
-              className="h-16 w-auto"
-            />
-            <p className="max-w-md text-xs leading-relaxed text-muted-foreground">
-              Preparación para la evaluación de conocimientos docentes. Plataforma independiente del
-              Ministerio de Educación.
-            </p>
+      <footer className="border-t-4 border-foreground bg-background">
+        <div className="mx-auto max-w-6xl px-4 pb-7 pt-12 sm:px-6 sm:pt-14">
+          <div className="grid gap-12 md:grid-cols-2 md:gap-x-12 lg:grid-cols-[1.1fr_0.85fr_1fr] lg:gap-16">
+            <div>
+              <Link to="/" className="inline-flex items-center gap-3" aria-label="KRENTIA, inicio">
+                <img
+                  src={brandIcon.url}
+                  alt=""
+                  width={48}
+                  height={48}
+                  className="h-12 w-12 rounded-lg"
+                />
+                <span>
+                  <span className="block font-display text-xl font-bold tracking-[0.16em] text-foreground">
+                    KRENTIA
+                  </span>
+                  <span className="mt-1 block text-[9px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+                    Práctica y aprendizaje ágil
+                  </span>
+                </span>
+              </Link>
+              <p className="mt-6 max-w-sm text-sm leading-7 text-muted-foreground">
+                Material de estudio, ejercicios y ensayos para preparar la Evaluación de
+                Conocimientos Específicos y Pedagógicos.
+              </p>
+              <ul className="mt-6 space-y-3">
+                {BRAND_FEATURES.map((feature) => (
+                  <li
+                    key={feature}
+                    className="flex items-center gap-3 text-[11px] font-medium uppercase tracking-[0.13em] text-muted-foreground"
+                  >
+                    <span aria-hidden="true" className="h-px w-4 shrink-0 bg-primary" />
+                    {feature}
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <nav aria-label="Navegación del pie de página">
+              <h2 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-foreground">
+                Navegación
+              </h2>
+              <div className="mt-4 border-t border-border">
+                {NAV_ITEMS.map(({ to, label }) => (
+                  <Link
+                    key={to}
+                    to={to}
+                    className="block border-b border-border py-3 text-sm text-muted-foreground transition-colors hover:text-primary"
+                  >
+                    {label}
+                  </Link>
+                ))}
+              </div>
+            </nav>
+
+            <div>
+              <h2 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-foreground">
+                Material de estudio
+              </h2>
+              <div className="mt-4 border-t border-border pt-5">
+                <p className="text-sm leading-7 text-muted-foreground">
+                  Revisa las fichas por eje temático y consulta los temarios y pruebas ECEP de
+                  2018 a 2024.
+                </p>
+                <Button asChild variant="outline" className="mt-5 h-11 px-5">
+                  <Link to="/biblioteca">
+                    Abrir biblioteca <ArrowRight />
+                  </Link>
+                </Button>
+              </div>
+              <div className="mt-8 border-t border-border pt-5">
+                <h3 className="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+                  Especialidad disponible
+                </h3>
+                <Link
+                  to="/especialidades/$especialidad"
+                  params={{ especialidad: "logistica-tp" }}
+                  className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-foreground hover:text-primary"
+                >
+                  Logística · Educación Media TP <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            </div>
           </div>
-          <div className="flex flex-wrap gap-x-6 gap-y-3 text-xs font-semibold text-muted-foreground">
-            <Link to="/" className="hover:text-primary">
-              Inicio
-            </Link>
-            <Link to="/especialidades" className="hover:text-primary">
-              Especialidades
-            </Link>
-            <Link to="/biblioteca" className="hover:text-primary">
-              Biblioteca
-            </Link>
-            <Link to="/temario" className="hover:text-primary">
-              Temario
-            </Link>
-            <Link to="/practicar" className="hover:text-primary">
-              Ejercicios
-            </Link>
-            <Link to="/ensayo" className="hover:text-primary">
-              Ensayo
-            </Link>
+
+          <div className="mt-12 border-t border-border pt-6 text-center text-xs leading-6 text-muted-foreground">
+            <p>© {new Date().getFullYear()} KRENTIA · Todos los derechos reservados.</p>
+            <p>Plataforma independiente del Ministerio de Educación.</p>
           </div>
         </div>
       </footer>
