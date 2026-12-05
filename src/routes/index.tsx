@@ -1,6 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, BookOpen, CheckCircle2, Lock, Timer, Zap } from "lucide-react";
-import { useState } from "react";
+import { ArrowRight, BookOpen, CheckCircle2, Lock, Sparkles, Timer, Zap } from "lucide-react";
 import { SPECIALTIES, SYLLABUS_AREAS } from "@/data/logistics-pilot";
 
 export const Route = createFileRoute("/")({
@@ -24,154 +23,148 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
-  const [showSpecialties, setShowSpecialties] = useState(false);
-  const overallProgress = Math.round(
-    SYLLABUS_AREAS.reduce((acc, area) => acc + area.progress, 0) / SYLLABUS_AREAS.length,
-  );
-
   return (
-    <div className="space-y-8">
-      <section className="rounded-3xl border border-border bg-card p-6 shadow-sm md:p-8">
-        <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-          <div className="max-w-xl space-y-3">
-            <button
-              type="button"
-              onClick={() => setShowSpecialties((prev) => !prev)}
-              className="inline-flex items-center gap-2 rounded-full bg-secondary px-3.5 py-1.5 text-xs font-bold text-secondary-foreground transition-colors hover:bg-secondary/80"
+    <div className="space-y-16">
+      <section className="grid items-center gap-10 lg:grid-cols-12">
+        <div className="space-y-6 lg:col-span-7">
+          <p className="inline-flex items-center gap-2 rounded-full bg-secondary px-4 py-1.5 text-xs font-bold text-secondary-foreground">
+            <Sparkles className="h-3.5 w-3.5 text-primary" />
+            Piloto activo · Liceo Técnico Profesional · Mención Logística
+          </p>
+
+          <h1 className="text-4xl font-extrabold leading-[1.08] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
+            Prepara tu prueba docente con práctica ágil y didáctica
+          </h1>
+
+          <p className="max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+            KRENTIA transforma los temarios y pruebas ministeriales 2018–2024 en un entrenamiento
+            claro y lúdico, con la misma lógica rápida que las plataformas para sacar licencia de
+            conducir.
+          </p>
+
+          <div className="flex flex-wrap gap-3 pt-1">
+            <Link
+              to="/practicar"
+              className="btn-tactile inline-flex items-center gap-2 rounded-2xl bg-primary px-6 py-3.5 text-sm font-bold text-primary-foreground"
             >
-              <span className="h-2 w-2 rounded-full bg-success" />
-              Piloto activo: Liceo TP · Logística
-              <span className="text-muted-foreground">({showSpecialties ? "ocultar" : "ver otras"})</span>
-            </button>
-
-            <h1 className="text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl">
-              Entrena tu prueba docente como si sacaras licencia
-            </h1>
-            <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Repasa los temarios ministeriales 2018–2024, practica con ejercicios ágiles y mide tu
-              avance real antes de la evaluación.
-            </p>
-
-            <div className="flex flex-wrap gap-3 pt-2">
-              <Link
-                to="/practicar"
-                className="btn-tactile inline-flex items-center gap-2 rounded-2xl bg-primary px-5 py-3 text-sm font-bold text-primary-foreground"
-              >
-                <Zap className="h-4 w-4" />
-                Iniciar práctica rápida
-              </Link>
-              <Link
-                to="/ensayo"
-                className="inline-flex items-center gap-2 rounded-2xl border border-border bg-background px-5 py-3 text-sm font-bold text-foreground transition-colors hover:bg-muted"
-              >
-                <Timer className="h-4 w-4 text-primary" />
-                Simular ensayo
-              </Link>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-4 rounded-2xl bg-muted/60 p-4 md:flex-col md:items-center md:px-6 md:py-5 md:text-center">
-            <div className="relative flex h-20 w-20 shrink-0 items-center justify-center rounded-full border-4 border-primary/20 bg-card">
-              <span className="font-display text-2xl font-extrabold text-primary">{overallProgress}%</span>
-            </div>
-            <div>
-              <p className="text-sm font-bold text-foreground">Preparación global</p>
-              <p className="text-xs text-muted-foreground">140 preguntas · 2018–2024</p>
-            </div>
+              <Zap className="h-4 w-4" />
+              Probar práctica ágil
+            </Link>
+            <Link
+              to="/temario"
+              className="inline-flex items-center gap-2 rounded-2xl border border-border bg-card px-6 py-3.5 text-sm font-bold text-foreground transition-colors hover:bg-muted"
+            >
+              <BookOpen className="h-4 w-4 text-primary" />
+              Ver temario 2018–2024
+            </Link>
           </div>
         </div>
 
-        {showSpecialties && (
-          <div className="mt-6 grid gap-2.5 border-t border-border pt-5 sm:grid-cols-2 lg:grid-cols-4">
-            {SPECIALTIES.map((spec) => (
-              <div
-                key={spec.id}
-                className={`flex items-center justify-between rounded-xl border p-3 text-left ${
-                  spec.active
-                    ? "border-primary bg-secondary/60"
-                    : "border-border bg-muted/40 opacity-75"
-                }`}
-              >
-                <div>
-                  <p className="text-sm font-bold text-foreground">{spec.name}</p>
-                  <p className="text-xs text-muted-foreground">{spec.level}</p>
-                </div>
-                {spec.active ? (
-                  <CheckCircle2 className="h-4 w-4 shrink-0 text-success" />
-                ) : (
-                  <Lock className="h-4 w-4 shrink-0 text-muted-foreground" />
-                )}
+        <div className="rounded-3xl border border-border bg-card p-6 shadow-sm sm:p-7 lg:col-span-5">
+          <p className="text-xs font-bold uppercase tracking-wide text-primary">
+            Así funciona el entrenamiento
+          </p>
+          <ol className="mt-4 space-y-4">
+            <li className="flex gap-3.5">
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-secondary text-xs font-extrabold text-primary">
+                1
+              </span>
+              <div>
+                <p className="text-sm font-bold text-foreground">Repasa por eje del temario</p>
+                <p className="text-xs leading-relaxed text-muted-foreground">
+                  Fichas breves con lo más preguntado entre 2018 y 2024.
+                </p>
               </div>
-            ))}
-          </div>
-        )}
+            </li>
+            <li className="flex gap-3.5">
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-accent text-xs font-extrabold text-accent-foreground">
+                2
+              </span>
+              <div>
+                <p className="text-sm font-bold text-foreground">Practica con feedback inmediato</p>
+                <p className="text-xs leading-relaxed text-muted-foreground">
+                  Responde alternativas y revisa la explicación pedagógica al instante.
+                </p>
+              </div>
+            </li>
+            <li className="flex gap-3.5">
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-success/15 text-xs font-extrabold text-success">
+                3
+              </span>
+              <div>
+                <p className="text-sm font-bold text-foreground">Rinde ensayos cronometrados</p>
+                <p className="text-xs leading-relaxed text-muted-foreground">
+                  Mide tu nivel real por área antes del día de la evaluación.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
       </section>
 
-      <section className="grid gap-4 sm:grid-cols-3">
-        <Link to="/practicar" className="card-interactive flex flex-col justify-between p-5">
-          <div className="space-y-2">
-            <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-secondary text-primary">
+      <section className="grid gap-5 md:grid-cols-3">
+        <Link to="/practicar" className="card-interactive flex flex-col justify-between p-6">
+          <div className="space-y-2.5">
+            <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-secondary text-primary">
               <Zap className="h-5 w-5" />
             </span>
-            <h2 className="text-lg font-bold">Práctica ágil</h2>
-            <p className="text-sm text-muted-foreground">
-              Preguntas breves con corrección al instante y espacio para explicación pedagógica.
+            <h2 className="text-xl font-bold">Práctica ágil</h2>
+            <p className="text-sm leading-relaxed text-muted-foreground">
+              Ejercicios rápidos por eje con racha, corrección al instante y bloque de explicación.
             </p>
           </div>
-          <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-primary">
-            Practicar ahora <ArrowRight className="h-4 w-4" />
+          <span className="mt-5 inline-flex items-center gap-1 text-sm font-bold text-primary">
+            Ir a practicar <ArrowRight className="h-4 w-4" />
           </span>
         </Link>
 
-        <Link to="/temario" className="card-interactive flex flex-col justify-between p-5">
-          <div className="space-y-2">
-            <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-accent text-accent-foreground">
+        <Link to="/temario" className="card-interactive flex flex-col justify-between p-6">
+          <div className="space-y-2.5">
+            <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-accent text-accent-foreground">
               <BookOpen className="h-5 w-5" />
             </span>
-            <h2 className="text-lg font-bold">Temario 2018–2024</h2>
-            <p className="text-sm text-muted-foreground">
-              Estudia los 4 ejes de Logística TP con fichas clave ordenadas por frecuencia.
+            <h2 className="text-xl font-bold">Temario 2018–2024</h2>
+            <p className="text-sm leading-relaxed text-muted-foreground">
+              Estudia los 4 ejes de Logística TP con fichas clave ordenadas por años evaluados.
             </p>
           </div>
-          <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-primary">
+          <span className="mt-5 inline-flex items-center gap-1 text-sm font-bold text-primary">
             Explorar temario <ArrowRight className="h-4 w-4" />
           </span>
         </Link>
 
-        <Link to="/ensayo" className="card-interactive flex flex-col justify-between p-5">
-          <div className="space-y-2">
-            <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-success/15 text-success">
+        <Link to="/ensayo" className="card-interactive flex flex-col justify-between p-6">
+          <div className="space-y-2.5">
+            <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-success/15 text-success">
               <Timer className="h-5 w-5" />
             </span>
-            <h2 className="text-lg font-bold">Ensayo cronometrado</h2>
-            <p className="text-sm text-muted-foreground">
-              Simula la prueba real con reloj, navegación por pregunta y diagnóstico final.
+            <h2 className="text-xl font-bold">Ensayo cronometrado</h2>
+            <p className="text-sm leading-relaxed text-muted-foreground">
+              Simula la prueba real con reloj, mapa de preguntas y diagnóstico final por área.
             </p>
           </div>
-          <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-primary">
+          <span className="mt-5 inline-flex items-center gap-1 text-sm font-bold text-primary">
             Comenzar ensayo <ArrowRight className="h-4 w-4" />
           </span>
         </Link>
       </section>
 
-      <section className="space-y-4">
-        <div className="flex items-end justify-between">
+      <section className="space-y-5">
+        <div className="flex flex-wrap items-end justify-between gap-2">
           <div>
-            <h2 className="text-xl font-bold tracking-tight">Tu avance por eje temático</h2>
-            <p className="text-sm text-muted-foreground">Basado en los temarios oficiales de Logística TP</p>
+            <h2 className="text-2xl font-extrabold tracking-tight">Ejes del piloto Logística TP</h2>
+            <p className="text-sm text-muted-foreground">
+              Estructura basada en los temarios oficiales 2018–2024
+            </p>
           </div>
           <Link to="/temario" className="text-sm font-bold text-primary hover:underline">
-            Ver todo
+            Ver temario completo
           </Link>
         </div>
 
-        <div className="grid gap-3 sm:grid-cols-2">
+        <div className="grid gap-4 sm:grid-cols-2">
           {SYLLABUS_AREAS.map((area) => (
-            <Link
-              key={area.id}
-              to="/temario"
-              className="card-interactive flex flex-col gap-3 p-5"
-            >
+            <Link key={area.id} to="/temario" className="card-interactive flex flex-col gap-3 p-5">
               <div className="flex items-start justify-between gap-3">
                 <div>
                   <span className="text-xs font-bold uppercase tracking-wide text-primary">
@@ -180,19 +173,41 @@ function Index() {
                   <h3 className="mt-0.5 text-base font-bold text-foreground">{area.title}</h3>
                 </div>
                 <span className="rounded-lg bg-muted px-2.5 py-1 text-xs font-bold text-foreground">
-                  {area.progress}%
+                  {area.questionCount} preg.
                 </span>
               </div>
-              <div className="h-2.5 w-full overflow-hidden rounded-full bg-muted">
-                <div
-                  className="h-full rounded-full bg-primary transition-all"
-                  style={{ width: `${area.progress}%` }}
-                />
-              </div>
-              <p className="text-xs text-muted-foreground">
-                {area.questionCount} preguntas registradas ({area.yearsCovered})
-              </p>
+              <p className="text-sm text-muted-foreground">{area.description}</p>
             </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="space-y-4 rounded-3xl border border-border bg-card p-6 sm:p-8">
+        <div className="space-y-1">
+          <h2 className="text-xl font-extrabold tracking-tight">Pensada para todas las asignaturas</h2>
+          <p className="text-sm text-muted-foreground">
+            Partimos con Logística TP como piloto y la arquitectura queda lista para sumar el resto
+            de menciones y niveles.
+          </p>
+        </div>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {SPECIALTIES.map((spec) => (
+            <div
+              key={spec.id}
+              className={`flex items-center justify-between rounded-2xl border p-4 ${
+                spec.active ? "border-primary bg-secondary/60" : "border-border bg-muted/40 opacity-80"
+              }`}
+            >
+              <div>
+                <p className="text-sm font-bold text-foreground">{spec.name}</p>
+                <p className="text-xs text-muted-foreground">{spec.level}</p>
+              </div>
+              {spec.active ? (
+                <CheckCircle2 className="h-4 w-4 shrink-0 text-success" />
+              ) : (
+                <Lock className="h-4 w-4 shrink-0 text-muted-foreground" />
+              )}
+            </div>
           ))}
         </div>
       </section>
