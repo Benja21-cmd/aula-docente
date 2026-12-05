@@ -1,24 +1,47 @@
-# Aula Docente
+# Aula Docente (KRENTIA)
 
-te dare el contexto para que me ayudes a crear una web visual, pensando que debe ser para movil igual, asi que en lo responsive debe quedar super bien, la creatividad queda en tus manos; todos los años se les debe hacer una prueba de conocimiento a los docentes en general, liceos normales, liceos tp, escuelas y etc, el ministerio les entrega los temarios y pruebas pero de los años anteriores a cuando se realiza la evaluacion, ejemplo de esto es que en estos momentos esta publicado el 2024, nosotros junto a mi equipo tenemos los temarios de 2018 al 2024, las pruebas y las hojas de respuestas, lo que no tenemos son las explicaciones de lo que pueden ser las distintas areas, lo que debemos hacer es una plataforma web, pensada como ya dije para moviles igual bajo la misma logica que siguen las plataformas de las licencias de conducir o para sacar tu licencia, debemos crearla para todas las asignaturas pero partiendo con un piloto para un profesor de un liceo tecnico profesional mencion logistica, la pltaforma debe ser didactica y ludica ademas de lo mas intuitiva posible, y pensanda para un aprendizaje agil y rapido, y no solo en el aprendizaje si no que en el estudio y en los ejercicios; lo que quiero de ti lovable es que hagas la plataforma como tal completa, y la logica de las preguntas y etc lo hare yo, pero necesito la base visual porfavor, te espero
+Plataforma web, pensada también para móvil, para preparar la evaluación de conocimientos que el Ministerio aplica cada año a los docentes (liceos científico-humanistas, liceos técnico-profesionales, escuelas, etc.).
 
-This project was built with [Lovable](https://lovable.dev).
+Funciona con una lógica similar a las plataformas para sacar la licencia de conducir: estudio por áreas, biblioteca de recursos, práctica por preguntas y ensayos, de forma didáctica, lúdica e intuitiva. Se parte con un piloto para docentes de liceo técnico-profesional, mención Logística, y la idea es extenderlo a todas las asignaturas.
 
-## Build with Lovable
+## Tecnología
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/2eeac4e6-4f3c-4d7a-82e0-d882bc8095fa).
+- [TanStack Start](https://tanstack.com/start) + TanStack Router y Query
+- React 19, TypeScript, Vite
+- Tailwind CSS 4 y componentes Radix UI
+- Nitro para empaquetar el servidor
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## Desarrollo
 
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Requiere Node.js 22 o superior y [Bun](https://bun.sh) (o npm).
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+bun install
+bun run dev      # servidor local en http://localhost:8080
 ```
+
+## Scripts
+
+| Comando             | Qué hace                           |
+| ------------------- | ---------------------------------- |
+| `bun run dev`       | Servidor de desarrollo             |
+| `bun run build`     | Compilación de producción          |
+| `bun run preview`   | Previsualiza la compilación        |
+| `bun run test`      | Pruebas con Vitest                 |
+| `bun run lint`      | Revisión con ESLint                |
+| `bun run format`    | Formatea con Prettier              |
+
+## Publicación
+
+Por defecto se compila para Netlify. Para otro destino, define `NITRO_PRESET` al compilar:
+
+```sh
+NITRO_PRESET=vercel bun run build
+NITRO_PRESET=node-server bun run build
+```
+
+Las variables que empiezan con `VITE_` se leen desde `.env` (ver `.gitignore`: los archivos `*.local` no se suben).
+
+## Contenido
+
+El catálogo de áreas y preguntas está en `src/data/catalog.ts`, organizado por especialidad.
