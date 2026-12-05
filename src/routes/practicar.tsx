@@ -68,6 +68,7 @@ function Session({
 
   const current = questions[index];
   const total = questions.length;
+  const pct = total > 0 ? Math.round((correctCount / total) * 100) : 0;
 
   const resetSession = (nextFilter = areaFilter) => {
     setAreaFilter(nextFilter);
@@ -108,8 +109,10 @@ function Session({
           <h1 className="text-2xl font-semibold tracking-normal">Ejercicios</h1>
           <p className="text-sm text-muted-foreground">{specialty?.name} · Material de práctica</p>
         </div>
-        <div className="shrink-0 text-xs font-medium text-muted-foreground">
-          Aciertos consecutivos: {streak}
+        <div className="shrink-0">
+          <span className="inline-flex items-center gap-1.5 rounded-md bg-highlight-soft px-3 py-1.5 text-xs font-semibold text-highlight-foreground">
+            Aciertos consecutivos: {streak}
+          </span>
         </div>
       </div>
 
@@ -150,9 +153,16 @@ function Session({
             {correctCount} de {total} correctas
           </h2>
           <p className="mt-2 text-sm text-muted-foreground">
-            Rendimiento del {total > 0 ? Math.round((correctCount / total) * 100) : 0}% en esta
-            ronda de práctica.
+            Rendimiento del {pct}% en esta ronda de práctica.
           </p>
+          <div className="mx-auto mt-5 h-2 w-full max-w-sm overflow-hidden rounded-full bg-muted">
+            <div
+              className={`h-full rounded-full transition-all ${
+                pct >= 70 ? "bg-success" : pct >= 40 ? "bg-warning" : "bg-destructive"
+              }`}
+              style={{ width: `${pct}%` }}
+            />
+          </div>
           <Button
             variant="default"
             type="button"
@@ -205,9 +215,9 @@ function Session({
                   type="button"
                   disabled={isAnswered}
                   onClick={() => handleSelect(optIdx)}
-                  className={`flex h-auto w-full items-center justify-start gap-3.5 whitespace-normal rounded-lg border-2 p-4 text-left text-sm font-medium transition-all ${stateClasses}`}
+                  className={`flex h-auto w-full items-center justify-start gap-3.5 whitespace-normal rounded-lg border-2 p-4 text-left text-sm font-medium text-foreground transition-all ${stateClasses}`}
                 >
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-muted text-xs font-semibold text-foreground">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-primary-soft text-xs font-semibold text-foreground">
                     {LETTERS[optIdx]}
                   </span>
                   <span className="flex-1">{option}</span>
@@ -224,7 +234,7 @@ function Session({
 
           {selected !== null && (
             <div className="space-y-4 border-t border-border pt-5">
-              <div className="flex items-start gap-3">
+              <div className="rounded-md border-l-2 border-primary bg-surface px-4 py-3">
                 <div className="space-y-1">
                   <p className="text-xs font-semibold tracking-normal text-foreground">
                     Explicación de la respuesta

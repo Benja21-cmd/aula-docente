@@ -86,7 +86,7 @@ function Session({ specialtyId }: { specialtyId: string }) {
   if (phase === "intro") {
     return (
       <div className="mx-auto max-w-2xl py-4 sm:py-8">
-        <span className="inline-flex text-muted-foreground">
+        <span className="inline-flex h-11 w-11 items-center justify-center rounded-md bg-primary-soft text-primary">
           <Timer className="h-6 w-6" />
         </span>
         <h1 className="mt-4 text-2xl font-semibold sm:text-3xl">
@@ -99,15 +99,15 @@ function Session({ specialtyId }: { specialtyId: string }) {
 
         <div className="mt-6 grid grid-cols-3 gap-3 border-y border-border py-5">
           <div>
-            <p className="font-display text-xl font-semibold">{total}</p>
+            <p className="font-display text-xl font-semibold text-primary">{total}</p>
             <p className="text-xs text-muted-foreground">Preguntas</p>
           </div>
           <div>
-            <p className="font-display text-xl font-semibold">15 min</p>
+            <p className="font-display text-xl font-semibold text-primary">15 min</p>
             <p className="text-xs text-muted-foreground">Duración</p>
           </div>
           <div>
-            <p className="font-display text-xl font-semibold">70%</p>
+            <p className="font-display text-xl font-semibold text-highlight">70%</p>
             <p className="text-xs text-muted-foreground">Meta sugerida</p>
           </div>
         </div>
@@ -133,7 +133,13 @@ function Session({ specialtyId }: { specialtyId: string }) {
       <div className="mx-auto max-w-2xl space-y-6">
         <section className="border-b border-border pb-8">
           <p className="text-sm text-muted-foreground">Resultado del ensayo</p>
-          <h1 className="mt-3 text-3xl font-semibold">{scorePct}% de logro</h1>
+          <h1
+            className={`mt-3 text-3xl font-semibold ${
+              scorePct >= 70 ? "text-success" : scorePct >= 40 ? "text-warning" : "text-destructive"
+            }`}
+          >
+            {scorePct}% de logro
+          </h1>
           <p className="mt-1 text-sm text-muted-foreground">
             Respondiste correctamente {correctTotal} de {total} preguntas.
           </p>
@@ -164,7 +170,12 @@ function Session({ specialtyId }: { specialtyId: string }) {
                     </span>
                   </div>
                   <div className="h-2 w-full overflow-hidden rounded-full bg-muted">
-                    <div className="h-full rounded-full bg-primary" style={{ width: `${pct}%` }} />
+                    <div
+                      className={`h-full rounded-full ${
+                        pct >= 70 ? "bg-success" : pct >= 40 ? "bg-warning" : "bg-destructive"
+                      }`}
+                      style={{ width: `${pct}%` }}
+                    />
                   </div>
                 </div>
               );
@@ -212,13 +223,13 @@ function Session({ specialtyId }: { specialtyId: string }) {
                 isCurrent
                   ? "bg-primary text-primary-foreground"
                   : isAnswered
-                    ? "bg-secondary text-secondary-foreground"
+                    ? "bg-primary-soft text-primary"
                     : "bg-card text-muted-foreground ring-1 ring-border"
               }`}
             >
               {idx + 1}
               {isFlagged && (
-                <span className="absolute -right-1 -top-1 h-2.5 w-2.5 rounded-full bg-warning" />
+                <span className="absolute right-0.5 top-0.5 h-2 w-2 rounded-full bg-highlight ring-2 ring-card" />
               )}
             </Button>
           );
@@ -236,7 +247,7 @@ function Session({ specialtyId }: { specialtyId: string }) {
             onClick={() => setFlagged((prev) => ({ ...prev, [current.id]: !prev[current.id] }))}
             className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-xs font-semibold ${
               flagged[current.id]
-                ? "bg-accent text-accent-foreground"
+                ? "bg-highlight-soft text-highlight-foreground"
                 : "bg-muted text-muted-foreground hover:text-foreground"
             }`}
           >
@@ -256,13 +267,13 @@ function Session({ specialtyId }: { specialtyId: string }) {
                 key={option}
                 type="button"
                 onClick={() => setAnswers((prev) => ({ ...prev, [current.id]: optIdx }))}
-                className={`flex h-auto w-full items-center justify-start gap-3.5 whitespace-normal rounded-lg border-2 p-4 text-left text-sm font-medium transition-all ${
+                className={`flex h-auto w-full items-center justify-start gap-3.5 whitespace-normal rounded-lg border-2 p-4 text-left text-sm font-medium text-foreground transition-all ${
                   isPicked
                     ? "border-primary bg-secondary/60 text-foreground"
                     : "border-border bg-background hover:border-primary/40"
                 }`}
               >
-                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-muted text-xs font-semibold">
+                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-primary-soft text-xs font-semibold text-foreground">
                   {LETTERS[optIdx]}
                 </span>
                 <span>{option}</span>

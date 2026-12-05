@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 
 export function ContentEmpty({ name }: { name: string }) {
   return (
-    <section className="py-12 text-center space-y-4">
+    <section className="space-y-4 rounded-lg border border-border bg-surface px-5 py-12 text-center">
       <h2 className="text-xl font-semibold">Contenido pendiente de publicación</h2>
       <p className="mx-auto max-w-md text-sm text-muted-foreground">
         Todavía no hay temarios ni preguntas publicados para {name}.

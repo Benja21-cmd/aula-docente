@@ -59,7 +59,9 @@ function SpecialtyPage() {
         ).map(({ to, title, icon: Icon }) => (
           <Button asChild key={to} variant="outline" className="h-12 justify-start">
             <Link to={to} search={{ especialidad: specialty.id }}>
-              <Icon />
+              <span className="flex h-7 w-7 items-center justify-center rounded-md bg-primary-soft text-primary">
+                <Icon />
+              </span>
               {title}
             </Link>
           </Button>
@@ -72,7 +74,10 @@ function SpecialtyPage() {
           <h2 className="text-xl font-semibold">Ejes de estudio</h2>
           {areas.map((area) => (
             <div key={area.id} className="border-b border-border py-4">
-              <h3 className="font-semibold">{area.title}</h3>
+              <span className="inline-block rounded bg-primary-soft px-2 py-0.5 text-xs font-semibold text-primary">
+                {area.code}
+              </span>
+              <h3 className="mt-2 font-semibold">{area.title}</h3>
               <p className="text-sm text-muted-foreground">{area.description}</p>
             </div>
           ))}

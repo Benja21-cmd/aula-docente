@@ -44,13 +44,13 @@ function SpecialtiesPage() {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Buscar especialidad"
-          className="min-w-0 rounded-lg border border-input bg-card px-4 py-3"
+          className="min-w-0 rounded-lg border border-input bg-card px-4 py-3 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/25"
         />
         <select
           aria-label="Nivel educativo"
           value={level}
           onChange={(e) => setLevel(e.target.value)}
-          className="min-w-0 rounded-lg border border-input bg-card px-4 py-3"
+          className="min-w-0 rounded-lg border border-input bg-card px-4 py-3 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/25"
         >
           <option value="all">Todos los niveles</option>
           {[...new Set(SPECIALTIES.map((s) => s.level))].map((l) => (
@@ -60,12 +60,19 @@ function SpecialtiesPage() {
       </div>
       <div className="grid gap-5 sm:grid-cols-2">
         {specialties.map((s) => (
-          <article key={s.id} className="rounded-lg border border-border bg-card p-6 space-y-4">
+          <article
+            key={s.id}
+            className="space-y-4 rounded-lg border border-border border-t-2 border-t-primary/45 bg-card p-6"
+          >
             <div>
               <h2 className="text-xl font-semibold">{s.name}</h2>
               <p className="text-sm text-muted-foreground">{s.level}</p>
             </div>
-            <p className="text-xs font-semibold text-muted-foreground">
+            <p
+              className={`text-xs font-semibold ${
+                s.active ? "text-success" : "text-muted-foreground"
+              }`}
+            >
               {s.active ? "Material de práctica disponible" : "Contenido pendiente de publicación"}
             </p>
             <Button asChild variant="outline">

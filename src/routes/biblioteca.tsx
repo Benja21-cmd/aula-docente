@@ -56,13 +56,13 @@ function LibraryPage() {
               placeholder="Buscar material de estudio"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              className="min-w-0 rounded-lg border border-input bg-card px-4 py-3"
+              className="min-w-0 rounded-lg border border-input bg-card px-4 py-3 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/25"
             />
             <select
               aria-label="Filtrar por eje"
               value={axis}
               onChange={(e) => setAxis(e.target.value)}
-              className="min-w-0 max-w-full rounded-lg border border-input bg-card px-4 py-3 sm:max-w-72"
+              className="min-w-0 max-w-full rounded-lg border border-input bg-card px-4 py-3 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/25 sm:max-w-72"
             >
               <option value="all">Todos los ejes</option>
               {areas.map((a) => (
@@ -81,7 +81,7 @@ function LibraryPage() {
                 key={card.id}
                 className="rounded-lg border border-border bg-card p-5 space-y-3"
               >
-                <p className="text-xs text-muted-foreground">{card.area.title}</p>
+                <p className="text-xs font-semibold text-primary">{card.area.title}</p>
                 <h2 className="text-lg font-semibold">{card.title}</h2>
                 <p className="text-sm text-muted-foreground">{card.summary}</p>
                 <Button asChild variant="outline">
@@ -102,7 +102,7 @@ function LibraryPage() {
           )}
         </>
       )}
-      <section className="border-t border-border pt-6 space-y-2">
+      <section className="space-y-2 rounded-lg border border-border bg-surface p-5">
         <h2 className="text-xl font-semibold">Temarios y pruebas ECEP · 2018–2024</h2>
         <p className="text-sm text-muted-foreground">
           Aún no hay documentos oficiales publicados para esta especialidad.
