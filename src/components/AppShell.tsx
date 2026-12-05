@@ -1,5 +1,5 @@
 import { Link, useRouterState } from "@tanstack/react-router";
-import { Compass, Menu, X, Zap } from "lucide-react";
+import { Menu, X, ArrowRight } from "lucide-react";
 import { useState, type ReactNode } from "react";
 import { Button } from "@/components/ui/button";
 
@@ -8,7 +8,7 @@ const NAV_ITEMS = [
   { to: "/especialidades" as const, label: "Especialidades" },
   { to: "/biblioteca" as const, label: "Biblioteca" },
   { to: "/temario" as const, label: "Temario" },
-  { to: "/practicar" as const, label: "Práctica ágil" },
+  { to: "/practicar" as const, label: "Ejercicios" },
   { to: "/ensayo" as const, label: "Ensayo" },
 ];
 
@@ -18,20 +18,15 @@ export function AppShell({ children }: { children: ReactNode }) {
 
   return (
     <div className="flex min-h-screen flex-col bg-background text-foreground">
-      <header className="sticky top-0 z-30 border-b border-border bg-card/90 backdrop-blur-md">
+      <header className="sticky top-0 z-30 border-b border-border bg-background">
         <div className="mx-auto grid h-20 max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 xl:flex xl:justify-between px-4 sm:px-6">
           <Link
             to="/"
             className="flex min-w-0 items-center gap-2.5"
             onClick={() => setMenuOpen(false)}
           >
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-sm">
-              <Compass className="h-5 w-5" />
-            </span>
             <div className="min-w-0 leading-tight">
-              <span className="block font-display text-lg font-extrabold tracking-tight">
-                KRENTIA
-              </span>
+              <span className="block font-display text-xl font-semibold">KRENTIA</span>
               <span className="block text-[11px] font-medium text-muted-foreground">
                 Preparación docente
               </span>
@@ -40,15 +35,15 @@ export function AppShell({ children }: { children: ReactNode }) {
 
           <nav className="hidden items-center gap-1 xl:flex" aria-label="Navegación principal">
             {NAV_ITEMS.map(({ to, label }) => {
-              const active = pathname === to;
+              const active = to === "/" ? pathname === to : pathname.startsWith(to);
               return (
                 <Link
                   key={to}
                   to={to}
-                  className={`whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-semibold transition-colors ${
+                  className={`whitespace-nowrap border-b-2 px-2.5 py-2 text-sm font-medium transition-colors ${
                     active
-                      ? "bg-secondary text-primary"
-                      : "text-muted-foreground hover:bg-muted hover:text-foreground"
+                      ? "border-primary text-primary"
+                      : "border-transparent text-muted-foreground hover:text-foreground"
                   }`}
                 >
                   {label}
@@ -58,20 +53,22 @@ export function AppShell({ children }: { children: ReactNode }) {
           </nav>
 
           <div className="hidden shrink-0 xl:block">
-            <Button asChild className="btn-tactile h-10 shrink-0">
+            <Button asChild className="h-10 shrink-0">
               <Link to="/practicar">
-                <Zap className="h-4 w-4" />
+                <ArrowRight className="h-4 w-4" />
                 Empezar a practicar
               </Link>
             </Button>
           </div>
 
           <Button
+            variant="outline"
+            size="icon"
             type="button"
             aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}
             aria-expanded={menuOpen}
             onClick={() => setMenuOpen((prev) => !prev)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-border bg-background text-foreground xl:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-border bg-background text-foreground xl:hidden"
           >
             {menuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </Button>
@@ -84,13 +81,13 @@ export function AppShell({ children }: { children: ReactNode }) {
           >
             <div className="flex flex-col gap-1.5">
               {NAV_ITEMS.map(({ to, label }) => {
-                const active = pathname === to;
+                const active = to === "/" ? pathname === to : pathname.startsWith(to);
                 return (
                   <Link
                     key={to}
                     to={to}
                     onClick={() => setMenuOpen(false)}
-                    className={`rounded-xl px-4 py-2.5 text-sm font-semibold ${
+                    className={`rounded-md px-4 py-2.5 text-sm font-medium ${
                       active ? "bg-secondary text-primary" : "text-foreground hover:bg-muted"
                     }`}
                   >
@@ -98,14 +95,12 @@ export function AppShell({ children }: { children: ReactNode }) {
                   </Link>
                 );
               })}
-              <Link
-                to="/practicar"
-                onClick={() => setMenuOpen(false)}
-                className="btn-tactile mt-2 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-3 text-sm font-bold text-primary-foreground"
-              >
-                <Zap className="h-4 w-4" />
-                Empezar a practicar
-              </Link>
+              <Button asChild className="mt-2 h-11">
+                <Link to="/practicar" onClick={() => setMenuOpen(false)}>
+                  <ArrowRight className="h-4 w-4" />
+                  Empezar a practicar
+                </Link>
+              </Button>
             </div>
           </nav>
         )}
@@ -114,15 +109,12 @@ export function AppShell({ children }: { children: ReactNode }) {
       <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:px-6 md:py-12">{children}</main>
 
       <footer className="border-t border-border bg-card">
-        <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-10 sm:px-6 xl:flex-row md:items-center md:justify-between">
+        <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-10 sm:px-6 xl:flex-row xl:items-start xl:justify-between">
           <div className="space-y-1">
-            <p className="font-display text-base font-extrabold tracking-tight text-foreground">
-              KRENTIA
-            </p>
+            <p className="font-display text-base font-semibold text-foreground">KRENTIA</p>
             <p className="max-w-md text-xs leading-relaxed text-muted-foreground">
-              Plataforma web de estudio y entrenamiento para la prueba de conocimientos docentes.
-              Estudia por especialidad, practica y prepárate a tu ritmo. KRENTIA es una plataforma
-              independiente del Ministerio de Educación.
+              Preparación para la evaluación de conocimientos docentes. Plataforma independiente del
+              Ministerio de Educación.
             </p>
           </div>
           <div className="flex flex-wrap gap-4 text-xs font-semibold text-muted-foreground">
@@ -139,7 +131,7 @@ export function AppShell({ children }: { children: ReactNode }) {
               Temario
             </Link>
             <Link to="/practicar" className="hover:text-foreground">
-              Práctica ágil
+              Ejercicios
             </Link>
             <Link to="/ensayo" className="hover:text-foreground">
               Ensayo

@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { BookOpen, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useState } from "react";
 import { getStudyContent, specialtySearch } from "@/data/catalog";
 import { Button } from "@/components/ui/button";
@@ -40,7 +40,7 @@ function LibraryPage() {
   return (
     <div className="space-y-8">
       <header className="space-y-2">
-        <h1 className="text-3xl font-extrabold">Biblioteca de estudio</h1>
+        <h1 className="text-3xl font-semibold">Biblioteca de estudio</h1>
         <p className="text-muted-foreground">
           {specialty?.name ?? "Especialidad no encontrada"} · Fichas de repaso
         </p>
@@ -81,9 +81,8 @@ function LibraryPage() {
                 key={card.id}
                 className="rounded-lg border border-border bg-card p-5 space-y-3"
               >
-                <BookOpen className="h-6 w-6 text-primary" />
                 <p className="text-xs text-muted-foreground">{card.area.title}</p>
-                <h2 className="text-lg font-bold">{card.title}</h2>
+                <h2 className="text-lg font-semibold">{card.title}</h2>
                 <p className="text-sm text-muted-foreground">{card.summary}</p>
                 <Button asChild variant="outline">
                   <Link
@@ -104,7 +103,7 @@ function LibraryPage() {
         </>
       )}
       <section className="border-t border-border pt-6 space-y-2">
-        <h2 className="text-xl font-bold">Temarios y pruebas ECEP · 2018–2024</h2>
+        <h2 className="text-xl font-semibold">Temarios y pruebas ECEP · 2018–2024</h2>
         <p className="text-sm text-muted-foreground">
           Aún no hay documentos oficiales publicados para esta especialidad.
         </p>

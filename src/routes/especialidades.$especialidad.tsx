@@ -1,5 +1,5 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { BookOpen, Library, Timer, Zap, ArrowLeft } from "lucide-react";
+import { BookOpen, Library, Timer, ListChecks, ArrowLeft } from "lucide-react";
 import { getSpecialty, getStudyContent } from "@/data/catalog";
 import { Button } from "@/components/ui/button";
 import { ContentEmpty } from "@/components/ContentEmpty";
@@ -42,8 +42,8 @@ function SpecialtyPage() {
         </Link>
       </Button>
       <header className="space-y-2">
-        <p className="text-sm text-primary font-bold">{specialty.level}</p>
-        <h1 className="text-3xl font-extrabold">{specialty.name}</h1>
+        <p className="text-sm text-primary font-semibold">{specialty.level}</p>
+        <h1 className="text-3xl font-semibold">{specialty.name}</h1>
         <p className="text-muted-foreground">
           {areas.length} ejes de estudio · {questions.length} preguntas disponibles
         </p>
@@ -53,11 +53,11 @@ function SpecialtyPage() {
           [
             { to: "/temario", title: "Temario", icon: BookOpen },
             { to: "/biblioteca", title: "Biblioteca", icon: Library },
-            { to: "/practicar", title: "Practicar", icon: Zap },
+            { to: "/practicar", title: "Practicar", icon: ListChecks },
             { to: "/ensayo", title: "Ensayo", icon: Timer },
           ] as const
         ).map(({ to, title, icon: Icon }) => (
-          <Button asChild key={to} variant="outline" className="h-20 justify-start">
+          <Button asChild key={to} variant="outline" className="h-12 justify-start">
             <Link to={to} search={{ especialidad: specialty.id }}>
               <Icon />
               {title}
@@ -69,10 +69,10 @@ function SpecialtyPage() {
         <ContentEmpty name={specialty.name} />
       ) : (
         <section className="space-y-4">
-          <h2 className="text-xl font-bold">Ejes de estudio</h2>
+          <h2 className="text-xl font-semibold">Ejes de estudio</h2>
           {areas.map((area) => (
             <div key={area.id} className="border-b border-border py-4">
-              <h3 className="font-bold">{area.title}</h3>
+              <h3 className="font-semibold">{area.title}</h3>
               <p className="text-sm text-muted-foreground">{area.description}</p>
             </div>
           ))}

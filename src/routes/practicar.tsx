@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowRight, CheckCircle2, Flame, Lightbulb, RotateCcw, XCircle } from "lucide-react";
+import { ArrowRight, CheckCircle2, RotateCcw, XCircle } from "lucide-react";
 import { useState } from "react";
 import { getStudyContent, specialtySearch } from "@/data/catalog";
 import { ContentEmpty } from "@/components/ContentEmpty";
@@ -10,12 +10,12 @@ export const Route = createFileRoute("/practicar")({
   validateSearch: specialtySearch.extend({ eje: z.string().optional() }),
   head: () => ({
     meta: [
-      { title: "Práctica Ágil — KRENTIA · Logística TP" },
+      { title: "Ejercicios — KRENTIA · Logística TP" },
       {
         name: "description",
         content: "Entrena con ejercicios por especialidad y retroalimentación inmediata.",
       },
-      { property: "og:title", content: "Práctica Ágil — KRENTIA" },
+      { property: "og:title", content: "Ejercicios — KRENTIA" },
       {
         property: "og:description",
         content: "Responde ejercicios con alternativas y revisa la explicación al instante.",
@@ -103,16 +103,13 @@ function Session({
 
   return (
     <div className="mx-auto max-w-2xl space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3">
         <div>
-          <h1 className="text-2xl font-extrabold tracking-tight">Práctica ágil</h1>
-          <p className="text-sm text-muted-foreground">
-            Corrección inmediata · {specialty?.name} · Ejercicios de práctica
-          </p>
+          <h1 className="text-2xl font-semibold tracking-normal">Ejercicios</h1>
+          <p className="text-sm text-muted-foreground">{specialty?.name} · Material de práctica</p>
         </div>
-        <div className="flex items-center gap-1.5 rounded-full bg-accent px-3 py-1.5 text-xs font-bold text-accent-foreground">
-          <Flame className="h-4 w-4 text-warning" />
-          Racha: {streak}
+        <div className="shrink-0 text-xs font-medium text-muted-foreground">
+          Aciertos consecutivos: {streak}
         </div>
       </div>
 
@@ -121,7 +118,7 @@ function Session({
           variant="ghost"
           type="button"
           onClick={() => resetSession("all")}
-          className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors ${
+          className={`shrink-0 rounded-md px-3.5 py-1.5 text-xs font-semibold transition-colors ${
             areaFilter === "all"
               ? "bg-primary text-primary-foreground"
               : "bg-card text-muted-foreground ring-1 ring-border hover:text-foreground"
@@ -135,7 +132,7 @@ function Session({
             key={area.id}
             type="button"
             onClick={() => resetSession(area.id)}
-            className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors ${
+            className={`shrink-0 rounded-md px-3.5 py-1.5 text-xs font-semibold transition-colors ${
               areaFilter === area.id
                 ? "bg-primary text-primary-foreground"
                 : "bg-card text-muted-foreground ring-1 ring-border hover:text-foreground"
@@ -147,11 +144,9 @@ function Session({
       </div>
 
       {finished ? (
-        <section className="rounded-3xl border border-border bg-card p-6 text-center sm:p-8">
-          <p className="text-xs font-bold uppercase tracking-wide text-primary">
-            Sesión completada
-          </p>
-          <h2 className="mt-2 text-3xl font-extrabold">
+        <section className="border-y border-border py-8 text-center">
+          <p className="text-xs font-semibold tracking-normal text-primary">Sesión completada</p>
+          <h2 className="mt-2 text-3xl font-semibold">
             {correctCount} de {total} correctas
           </h2>
           <p className="mt-2 text-sm text-muted-foreground">
@@ -159,25 +154,23 @@ function Session({
             ronda de práctica.
           </p>
           <Button
-            variant="ghost"
+            variant="default"
             type="button"
             onClick={() => resetSession(areaFilter)}
-            className="btn-tactile mt-6 inline-flex items-center gap-2 rounded-2xl bg-primary px-6 py-3 text-sm font-bold text-primary-foreground"
+            className="mt-6 inline-flex items-center gap-2 rounded-lg bg-primary h-11 px-6 text-sm font-semibold text-primary-foreground"
           >
             <RotateCcw className="h-4 w-4" />
             Volver a practicar
           </Button>
         </section>
       ) : current ? (
-        <section className="space-y-5 rounded-3xl border border-border bg-card p-5 sm:p-7">
+        <section className="space-y-5 rounded-lg border border-border bg-card p-5 sm:p-7">
           <div className="space-y-2">
-            <div className="flex items-center justify-between text-xs font-bold text-muted-foreground">
+            <div className="flex items-center justify-between text-xs font-semibold text-muted-foreground">
               <span>
                 Pregunta {index + 1} de {total}
               </span>
-              <span className="rounded-lg bg-secondary px-2.5 py-1 text-secondary-foreground">
-                Ejercicio de práctica
-              </span>
+              <span className="text-muted-foreground">Ejercicio de práctica</span>
             </div>
             <div className="h-2.5 w-full overflow-hidden rounded-full bg-muted">
               <div
@@ -187,7 +180,7 @@ function Session({
             </div>
           </div>
 
-          <h2 className="text-lg font-bold leading-snug text-foreground sm:text-xl">
+          <h2 className="text-lg font-semibold leading-snug text-foreground sm:text-xl">
             {current.prompt}
           </h2>
 
@@ -212,9 +205,9 @@ function Session({
                   type="button"
                   disabled={isAnswered}
                   onClick={() => handleSelect(optIdx)}
-                  className={`flex h-auto w-full items-center justify-start gap-3.5 whitespace-normal rounded-2xl border-2 p-4 text-left text-sm font-medium transition-all ${stateClasses}`}
+                  className={`flex h-auto w-full items-center justify-start gap-3.5 whitespace-normal rounded-lg border-2 p-4 text-left text-sm font-medium transition-all ${stateClasses}`}
                 >
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-muted text-xs font-extrabold text-foreground">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-muted text-xs font-semibold text-foreground">
                     {LETTERS[optIdx]}
                   </span>
                   <span className="flex-1">{option}</span>
@@ -230,12 +223,11 @@ function Session({
           </div>
 
           {selected !== null && (
-            <div className="space-y-4 rounded-2xl border border-border bg-muted/50 p-4">
+            <div className="space-y-4 border-t border-border pt-5">
               <div className="flex items-start gap-3">
-                <Lightbulb className="mt-0.5 h-5 w-5 shrink-0 text-warning" />
                 <div className="space-y-1">
-                  <p className="text-xs font-bold uppercase tracking-wide text-foreground">
-                    Explicación pedagógica
+                  <p className="text-xs font-semibold tracking-normal text-foreground">
+                    Explicación de la respuesta
                   </p>
                   <p className="text-sm leading-relaxed text-muted-foreground">
                     {current.explanation}
@@ -243,10 +235,10 @@ function Session({
                 </div>
               </div>
               <Button
-                variant="ghost"
+                variant="default"
                 type="button"
                 onClick={handleNext}
-                className="btn-tactile flex w-full items-center justify-center gap-2 rounded-2xl bg-primary px-5 py-3 text-sm font-bold text-primary-foreground"
+                className="flex w-full items-center justify-center gap-2 rounded-lg bg-primary h-11 px-5 text-sm font-semibold text-primary-foreground"
               >
                 {index + 1 >= total ? "Ver resultado final" : "Siguiente pregunta"}
                 <ArrowRight className="h-4 w-4" />

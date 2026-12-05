@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { BookOpen, CheckCircle2, ChevronDown, Zap } from "lucide-react";
+import { ChevronDown, ArrowRight } from "lucide-react";
 import { useState } from "react";
 import { getStudyContent, specialtySearch } from "@/data/catalog";
 import { ContentEmpty } from "@/components/ContentEmpty";
@@ -16,8 +16,7 @@ export const Route = createFileRoute("/temario")({
       { title: "Temario de estudio — KRENTIA · Logística TP" },
       {
         name: "description",
-        content:
-          "Ejes temáticos y fichas de estudio rápido para la evaluación docente en Logística TP.",
+        content: "Ejes temáticos y fichas de estudio para la evaluación docente en Logística TP.",
       },
       { property: "og:title", content: "Temario de estudio — KRENTIA" },
       {
@@ -67,12 +66,10 @@ function TemarioContent({
   return (
     <div className="space-y-6">
       <header className="space-y-2">
-        <h1 className="text-2xl font-extrabold tracking-tight sm:text-3xl">
+        <h1 className="text-2xl font-semibold tracking-normal sm:text-3xl">
           Temario de {specialty?.name}
         </h1>
-        <p className="text-sm text-muted-foreground">
-          Fichas breves de repaso · Material de práctica de KRENTIA.
-        </p>
+        <p className="text-sm text-muted-foreground">Material de estudio · {specialty?.level}</p>
       </header>
 
       <div className="flex gap-2 overflow-x-auto pb-1">
@@ -87,7 +84,7 @@ function TemarioContent({
                 setSelectedAreaId(area.id);
                 setOpenCardId(area.cards[0]?.id ?? null);
               }}
-              className={`shrink-0 h-auto rounded-2xl border px-4 py-2.5 text-left text-sm font-bold transition-colors ${
+              className={`shrink-0 h-auto rounded-lg border px-4 py-2.5 text-left text-sm font-semibold transition-colors ${
                 active
                   ? "border-primary bg-primary text-primary-foreground"
                   : "border-border bg-card text-foreground hover:bg-muted"
@@ -101,30 +98,27 @@ function TemarioContent({
 
       {currentArea && (
         <section className="space-y-5">
-          <div className="rounded-3xl border border-border bg-card p-5 sm:p-6">
-            <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div className="border-y border-border py-6">
+            <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center">
               <div className="space-y-1">
-                <span className="text-xs font-bold uppercase tracking-wide text-primary">
+                <span className="text-xs font-semibold tracking-normal text-primary">
                   {currentArea.code}
                 </span>
-                <h2 className="text-xl font-bold text-foreground">{currentArea.title}</h2>
+                <h2 className="text-xl font-semibold text-foreground">{currentArea.title}</h2>
                 <p className="text-sm text-muted-foreground">{currentArea.description}</p>
               </div>
-              <Link
-                to="/practicar"
-                search={{ especialidad: specialtyId, eje: currentArea.id }}
-                className="btn-tactile inline-flex shrink-0 items-center justify-center gap-2 rounded-2xl bg-primary px-4 py-2.5 text-sm font-bold text-primary-foreground"
-              >
-                <Zap className="h-4 w-4" />
-                Practicar eje
-              </Link>
+              <Button asChild className="h-10 justify-self-start">
+                <Link to="/practicar" search={{ especialidad: specialtyId, eje: currentArea.id }}>
+                  <ArrowRight className="h-4 w-4" />
+                  Practicar eje
+                </Link>
+              </Button>
             </div>
           </div>
 
           <div className="space-y-3">
-            <h3 className="flex items-center gap-2 text-sm font-bold uppercase tracking-wide text-muted-foreground">
-              <BookOpen className="h-4 w-4 text-primary" />
-              Fichas de estudio rápido
+            <h3 className="flex items-center gap-2 text-sm font-semibold tracking-normal text-muted-foreground">
+              Fichas de estudio
             </h3>
 
             {currentArea.cards.map((card) => {
@@ -132,7 +126,7 @@ function TemarioContent({
               return (
                 <div
                   key={card.id}
-                  className="overflow-hidden rounded-2xl border border-border bg-card"
+                  className="overflow-hidden rounded-lg border border-border bg-card"
                 >
                   <Button
                     variant="ghost"
@@ -141,7 +135,7 @@ function TemarioContent({
                     className="flex h-auto w-full items-center justify-between gap-4 whitespace-normal p-5 text-left"
                   >
                     <div className="space-y-1">
-                      <p className="font-display text-base font-bold text-foreground">
+                      <p className="font-display text-base font-semibold text-foreground">
                         {card.title}
                       </p>
                       <p className="text-sm text-muted-foreground">{card.summary}</p>
@@ -154,14 +148,17 @@ function TemarioContent({
                   </Button>
 
                   {isOpen && (
-                    <div className="space-y-4 border-t border-border bg-muted/35 p-5">
+                    <div className="space-y-4 border-t border-border bg-background p-5">
                       <ul className="space-y-2">
                         {card.keyPoints.map((point) => (
                           <li
                             key={point}
                             className="flex items-start gap-2.5 text-sm text-foreground"
                           >
-                            <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-success" />
+                            <span
+                              aria-hidden="true"
+                              className="mt-2 h-1 w-1 shrink-0 rounded-full bg-muted-foreground"
+                            />
                             <span>{point}</span>
                           </li>
                         ))}
