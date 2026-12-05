@@ -1,0 +1,8 @@
+# Despliegue en Netlify. El build usa el preset "netlify" de Nitro (ver vite.config.ts):
+# deja los archivos estáticos en dist/ y el servidor en .netlify/functions-internal.
+[build]
+  command = "bun run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
