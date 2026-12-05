@@ -10,18 +10,32 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as BibliotecaRouteImport } from './routes/biblioteca'
 import { Route as EnsayoRouteImport } from './routes/ensayo'
+import { Route as EspecialidadesRouteImport } from './routes/especialidades'
 import { Route as PracticarRouteImport } from './routes/practicar'
 import { Route as TemarioRouteImport } from './routes/temario'
+import { Route as EspecialidadesIndexRouteImport } from './routes/especialidades.index'
+import { Route as EspecialidadesEspecialidadRouteImport } from './routes/especialidades.$especialidad'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BibliotecaRoute = BibliotecaRouteImport.update({
+  id: '/biblioteca',
+  path: '/biblioteca',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const EnsayoRoute = EnsayoRouteImport.update({
   id: '/ensayo',
   path: '/ensayo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EspecialidadesRoute = EspecialidadesRouteImport.update({
+  id: '/especialidades',
+  path: '/especialidades',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PracticarRoute = PracticarRouteImport.update({
@@ -34,37 +48,85 @@ const TemarioRoute = TemarioRouteImport.update({
   path: '/temario',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EspecialidadesIndexRoute = EspecialidadesIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => EspecialidadesRoute,
+} as any)
+const EspecialidadesEspecialidadRoute =
+  EspecialidadesEspecialidadRouteImport.update({
+    id: '/$especialidad',
+    path: '/$especialidad',
+    getParentRoute: () => EspecialidadesRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/biblioteca': typeof BibliotecaRoute
   '/ensayo': typeof EnsayoRoute
+  '/especialidades': typeof EspecialidadesRouteWithChildren
   '/practicar': typeof PracticarRoute
   '/temario': typeof TemarioRoute
+  '/especialidades/$especialidad': typeof EspecialidadesEspecialidadRoute
+  '/especialidades/': typeof EspecialidadesIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/biblioteca': typeof BibliotecaRoute
   '/ensayo': typeof EnsayoRoute
   '/practicar': typeof PracticarRoute
   '/temario': typeof TemarioRoute
+  '/especialidades/$especialidad': typeof EspecialidadesEspecialidadRoute
+  '/especialidades': typeof EspecialidadesIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/biblioteca': typeof BibliotecaRoute
   '/ensayo': typeof EnsayoRoute
+  '/especialidades': typeof EspecialidadesRouteWithChildren
   '/practicar': typeof PracticarRoute
   '/temario': typeof TemarioRoute
+  '/especialidades/$especialidad': typeof EspecialidadesEspecialidadRoute
+  '/especialidades/': typeof EspecialidadesIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/ensayo' | '/practicar' | '/temario'
+  fullPaths:
+    | '/'
+    | '/biblioteca'
+    | '/ensayo'
+    | '/especialidades'
+    | '/practicar'
+    | '/temario'
+    | '/especialidades/$especialidad'
+    | '/especialidades/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/ensayo' | '/practicar' | '/temario'
-  id: '__root__' | '/' | '/ensayo' | '/practicar' | '/temario'
+  to:
+    | '/'
+    | '/biblioteca'
+    | '/ensayo'
+    | '/practicar'
+    | '/temario'
+    | '/especialidades/$especialidad'
+    | '/especialidades'
+  id:
+    | '__root__'
+    | '/'
+    | '/biblioteca'
+    | '/ensayo'
+    | '/especialidades'
+    | '/practicar'
+    | '/temario'
+    | '/especialidades/$especialidad'
+    | '/especialidades/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  BibliotecaRoute: typeof BibliotecaRoute
   EnsayoRoute: typeof EnsayoRoute
+  EspecialidadesRoute: typeof EspecialidadesRouteWithChildren
   PracticarRoute: typeof PracticarRoute
   TemarioRoute: typeof TemarioRoute
 }
@@ -78,11 +140,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/biblioteca': {
+      id: '/biblioteca'
+      path: '/biblioteca'
+      fullPath: '/biblioteca'
+      preLoaderRoute: typeof BibliotecaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/ensayo': {
       id: '/ensayo'
       path: '/ensayo'
       fullPath: '/ensayo'
       preLoaderRoute: typeof EnsayoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/especialidades': {
+      id: '/especialidades'
+      path: '/especialidades'
+      fullPath: '/especialidades'
+      preLoaderRoute: typeof EspecialidadesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/practicar': {
@@ -99,12 +175,42 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TemarioRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/especialidades/': {
+      id: '/especialidades/'
+      path: '/'
+      fullPath: '/especialidades/'
+      preLoaderRoute: typeof EspecialidadesIndexRouteImport
+      parentRoute: typeof EspecialidadesRoute
+    }
+    '/especialidades/$especialidad': {
+      id: '/especialidades/$especialidad'
+      path: '/$especialidad'
+      fullPath: '/especialidades/$especialidad'
+      preLoaderRoute: typeof EspecialidadesEspecialidadRouteImport
+      parentRoute: typeof EspecialidadesRoute
+    }
   }
 }
 
+interface EspecialidadesRouteChildren {
+  EspecialidadesEspecialidadRoute: typeof EspecialidadesEspecialidadRoute
+  EspecialidadesIndexRoute: typeof EspecialidadesIndexRoute
+}
+
+const EspecialidadesRouteChildren: EspecialidadesRouteChildren = {
+  EspecialidadesEspecialidadRoute: EspecialidadesEspecialidadRoute,
+  EspecialidadesIndexRoute: EspecialidadesIndexRoute,
+}
+
+const EspecialidadesRouteWithChildren = EspecialidadesRoute._addFileChildren(
+  EspecialidadesRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  BibliotecaRoute: BibliotecaRoute,
   EnsayoRoute: EnsayoRoute,
+  EspecialidadesRoute: EspecialidadesRouteWithChildren,
   PracticarRoute: PracticarRoute,
   TemarioRoute: TemarioRoute,
 }

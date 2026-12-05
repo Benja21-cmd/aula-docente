@@ -86,12 +86,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Plataforma didáctica y ágil para estudiar temarios 2018–2024 y practicar ejercicios de la evaluación docente. Piloto Liceo TP Mención Logística.",
+          "KRENTIA: estudio por especialidad, ejercicios y ensayos para preparar la evaluación de conocimientos docentes.",
       },
-      { property: "og:title", content: "KRENTIA — Piloto Logística TP" },
+      { property: "og:title", content: "KRENTIA — Preparación docente" },
       {
         property: "og:description",
-        content: "Estudia por temario, practica con retroalimentación inmediata y rinde ensayos cronometrados.",
+        content:
+          "Estudia por temario, practica con retroalimentación inmediata y rinde ensayos cronometrados.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

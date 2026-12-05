@@ -1,9 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { CheckCircle2, Flag, Play, RotateCcw, Timer } from "lucide-react";
 import { useEffect, useState } from "react";
-import { SAMPLE_QUESTIONS, SYLLABUS_AREAS } from "@/data/logistics-pilot";
+import { getStudyContent, specialtySearch } from "@/data/catalog";
+import { ContentEmpty } from "@/components/ContentEmpty";
+import { Button } from "@/components/ui/button";
 
 export const Route = createFileRoute("/ensayo")({
+  validateSearch: specialtySearch,
   head: () => ({
     meta: [
       { title: "Ensayo Cronometrado — KRENTIA · Logística TP" },
@@ -33,6 +36,18 @@ function formatTime(totalSeconds: number) {
 }
 
 function EnsayoPage() {
+  const { especialidad } = Route.useSearch();
+  return (
+    <Session key={especialidad ?? "logistica-tp"} specialtyId={especialidad ?? "logistica-tp"} />
+  );
+}
+
+function Session({ specialtyId }: { specialtyId: string }) {
+  const {
+    specialty,
+    questions: SAMPLE_QUESTIONS,
+    areas: SYLLABUS_AREAS,
+  } = getStudyContent(specialtyId);
   const [phase, setPhase] = useState<"intro" | "running" | "results">("intro");
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
@@ -65,16 +80,21 @@ function EnsayoPage() {
   const total = SAMPLE_QUESTIONS.length;
   const answeredCount = Object.keys(answers).length;
 
+  if (!SAMPLE_QUESTIONS.length)
+    return <ContentEmpty name={specialty?.name ?? "esta especialidad"} />;
+
   if (phase === "intro") {
     return (
       <div className="mx-auto max-w-xl rounded-3xl border border-border bg-card p-6 text-center sm:p-8">
         <span className="mx-auto inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-secondary text-primary">
           <Timer className="h-6 w-6" />
         </span>
-        <h1 className="mt-4 text-2xl font-extrabold sm:text-3xl">Ensayo tipo prueba ministerial</h1>
+        <h1 className="mt-4 text-2xl font-extrabold sm:text-3xl">
+          Ensayo de conocimientos docentes
+        </h1>
         <p className="mt-2 text-sm text-muted-foreground">
-          Simulación cronometrada con preguntas de muestra del piloto Logística TP (2018–2024). Al
-          finalizar verás tu rendimiento desglosado por eje.
+          Simulación cronometrada con ejercicios de práctica de {specialty?.name}. Al finalizar
+          verás tu rendimiento desglosado por eje.
         </p>
 
         <div className="mt-6 grid grid-cols-3 gap-3 rounded-2xl bg-muted/50 p-4 text-center">
@@ -92,14 +112,15 @@ function EnsayoPage() {
           </div>
         </div>
 
-        <button
+        <Button
+          variant="ghost"
           type="button"
           onClick={startExam}
           className="btn-tactile mt-6 inline-flex items-center gap-2 rounded-2xl bg-primary px-6 py-3.5 text-sm font-bold text-primary-foreground"
         >
           <Play className="h-4 w-4" />
           Comenzar ensayo ahora
-        </button>
+        </Button>
       </div>
     );
   }
@@ -116,14 +137,15 @@ function EnsayoPage() {
           <p className="mt-1 text-sm text-muted-foreground">
             Respondiste correctamente {correctTotal} de {total} preguntas.
           </p>
-          <button
+          <Button
+            variant="ghost"
             type="button"
             onClick={startExam}
             className="btn-tactile mt-5 inline-flex items-center gap-2 rounded-2xl bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground"
           >
             <RotateCcw className="h-4 w-4" />
             Rendir nuevo ensayo
-          </button>
+          </Button>
         </section>
 
         <section className="space-y-3 rounded-3xl border border-border bg-card p-5 sm:p-6">
@@ -165,13 +187,14 @@ function EnsayoPage() {
         <span className="text-xs font-semibold text-muted-foreground">
           {answeredCount} de {total} respondidas
         </span>
-        <button
+        <Button
+          variant="ghost"
           type="button"
           onClick={() => setPhase("results")}
           className="rounded-xl bg-secondary px-3.5 py-1.5 text-xs font-bold text-secondary-foreground hover:bg-secondary/80"
         >
           Finalizar ensayo
-        </button>
+        </Button>
       </div>
 
       <div className="flex flex-wrap gap-2">
@@ -180,7 +203,8 @@ function EnsayoPage() {
           const isAnswered = answers[q.id] !== undefined;
           const isFlagged = flagged[q.id];
           return (
-            <button
+            <Button
+              variant="ghost"
               key={q.id}
               type="button"
               onClick={() => setIndex(idx)}
@@ -196,7 +220,7 @@ function EnsayoPage() {
               {isFlagged && (
                 <span className="absolute -right-1 -top-1 h-2.5 w-2.5 rounded-full bg-warning" />
               )}
-            </button>
+            </Button>
           );
         })}
       </div>
@@ -204,9 +228,10 @@ function EnsayoPage() {
       <section className="space-y-5 rounded-3xl border border-border bg-card p-5 sm:p-7">
         <div className="flex items-center justify-between">
           <span className="text-xs font-bold uppercase tracking-wide text-primary">
-            Pregunta {index + 1} · Prueba {current.year}
+            Pregunta {index + 1} · Ejercicio de práctica
           </span>
-          <button
+          <Button
+            variant="ghost"
             type="button"
             onClick={() => setFlagged((prev) => ({ ...prev, [current.id]: !prev[current.id] }))}
             className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-bold ${
@@ -217,7 +242,7 @@ function EnsayoPage() {
           >
             <Flag className="h-3.5 w-3.5" />
             {flagged[current.id] ? "Marcada" : "Revisar luego"}
-          </button>
+          </Button>
         </div>
 
         <h2 className="text-lg font-bold leading-snug text-foreground">{current.prompt}</h2>
@@ -226,11 +251,12 @@ function EnsayoPage() {
           {current.options.map((option, optIdx) => {
             const isPicked = answers[current.id] === optIdx;
             return (
-              <button
+              <Button
+                variant="ghost"
                 key={option}
                 type="button"
                 onClick={() => setAnswers((prev) => ({ ...prev, [current.id]: optIdx }))}
-                className={`flex w-full items-center gap-3.5 rounded-2xl border-2 p-4 text-left text-sm font-medium transition-all ${
+                className={`flex h-auto w-full items-center justify-start gap-3.5 whitespace-normal rounded-2xl border-2 p-4 text-left text-sm font-medium transition-all ${
                   isPicked
                     ? "border-primary bg-secondary/60 text-foreground"
                     : "border-border bg-background hover:border-primary/40"
@@ -240,27 +266,29 @@ function EnsayoPage() {
                   {LETTERS[optIdx]}
                 </span>
                 <span>{option}</span>
-              </button>
+              </Button>
             );
           })}
         </div>
 
         <div className="flex items-center justify-between pt-2">
-          <button
+          <Button
+            variant="ghost"
             type="button"
             disabled={index === 0}
             onClick={() => setIndex((i) => Math.max(0, i - 1))}
             className="rounded-xl border border-border px-4 py-2 text-sm font-bold text-foreground disabled:opacity-40"
           >
             Anterior
-          </button>
-          <button
+          </Button>
+          <Button
+            variant="ghost"
             type="button"
             onClick={() => (index + 1 >= total ? setPhase("results") : setIndex((i) => i + 1))}
             className="btn-tactile rounded-xl bg-primary px-5 py-2 text-sm font-bold text-primary-foreground"
           >
             {index + 1 >= total ? "Entregar ensayo" : "Siguiente"}
-          </button>
+          </Button>
         </div>
       </section>
     </div>

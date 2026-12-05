@@ -1,15 +1,19 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, CheckCircle2, Flame, Lightbulb, RotateCcw, XCircle } from "lucide-react";
 import { useState } from "react";
-import { SAMPLE_QUESTIONS, SYLLABUS_AREAS } from "@/data/logistics-pilot";
+import { getStudyContent, specialtySearch } from "@/data/catalog";
+import { ContentEmpty } from "@/components/ContentEmpty";
+import { Button } from "@/components/ui/button";
+import { z } from "zod";
 
 export const Route = createFileRoute("/practicar")({
+  validateSearch: specialtySearch.extend({ eje: z.string().optional() }),
   head: () => ({
     meta: [
       { title: "Práctica Ágil — KRENTIA · Logística TP" },
       {
         name: "description",
-        content: "Entrena con preguntas de pruebas docentes 2018–2024 y retroalimentación inmediata.",
+        content: "Entrena con ejercicios por especialidad y retroalimentación inmediata.",
       },
       { property: "og:title", content: "Práctica Ágil — KRENTIA" },
       {
@@ -26,7 +30,31 @@ export const Route = createFileRoute("/practicar")({
 const LETTERS = ["A", "B", "C", "D"] as const;
 
 function PracticarPage() {
-  const [areaFilter, setAreaFilter] = useState<string>("all");
+  const { especialidad, eje } = Route.useSearch();
+  return (
+    <Session
+      key={`${especialidad ?? "logistica-tp"}:${eje ?? "all"}`}
+      specialtyId={especialidad ?? "logistica-tp"}
+      initialAxis={eje}
+    />
+  );
+}
+
+function Session({
+  specialtyId,
+  initialAxis,
+}: {
+  specialtyId: string;
+  initialAxis: string | undefined;
+}) {
+  const {
+    specialty,
+    questions: SAMPLE_QUESTIONS,
+    areas: SYLLABUS_AREAS,
+  } = getStudyContent(specialtyId);
+  const [areaFilter, setAreaFilter] = useState<string>(
+    SYLLABUS_AREAS.some((a) => a.id === initialAxis) ? (initialAxis ?? "all") : "all",
+  );
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
   const [correctCount, setCorrectCount] = useState(0);
@@ -70,12 +98,17 @@ function PracticarPage() {
     }
   };
 
+  if (!SAMPLE_QUESTIONS.length)
+    return <ContentEmpty name={specialty?.name ?? "esta especialidad"} />;
+
   return (
     <div className="mx-auto max-w-2xl space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="text-2xl font-extrabold tracking-tight">Práctica ágil</h1>
-          <p className="text-sm text-muted-foreground">Corrección inmediata · Piloto Logística TP</p>
+          <p className="text-sm text-muted-foreground">
+            Corrección inmediata · {specialty?.name} · Ejercicios de práctica
+          </p>
         </div>
         <div className="flex items-center gap-1.5 rounded-full bg-accent px-3 py-1.5 text-xs font-bold text-accent-foreground">
           <Flame className="h-4 w-4 text-warning" />
@@ -84,7 +117,8 @@ function PracticarPage() {
       </div>
 
       <div className="flex gap-2 overflow-x-auto pb-1">
-        <button
+        <Button
+          variant="ghost"
           type="button"
           onClick={() => resetSession("all")}
           className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-bold transition-colors ${
@@ -94,9 +128,10 @@ function PracticarPage() {
           }`}
         >
           Todos los ejes
-        </button>
+        </Button>
         {SYLLABUS_AREAS.map((area) => (
-          <button
+          <Button
+            variant="ghost"
             key={area.id}
             type="button"
             onClick={() => resetSession(area.id)}
@@ -107,28 +142,31 @@ function PracticarPage() {
             }`}
           >
             {area.code}
-          </button>
+          </Button>
         ))}
       </div>
 
       {finished ? (
         <section className="rounded-3xl border border-border bg-card p-6 text-center sm:p-8">
-          <p className="text-xs font-bold uppercase tracking-wide text-primary">Sesión completada</p>
+          <p className="text-xs font-bold uppercase tracking-wide text-primary">
+            Sesión completada
+          </p>
           <h2 className="mt-2 text-3xl font-extrabold">
             {correctCount} de {total} correctas
           </h2>
           <p className="mt-2 text-sm text-muted-foreground">
-            Rendimiento del {total > 0 ? Math.round((correctCount / total) * 100) : 0}% en esta ronda de
-            práctica.
+            Rendimiento del {total > 0 ? Math.round((correctCount / total) * 100) : 0}% en esta
+            ronda de práctica.
           </p>
-          <button
+          <Button
+            variant="ghost"
             type="button"
             onClick={() => resetSession(areaFilter)}
             className="btn-tactile mt-6 inline-flex items-center gap-2 rounded-2xl bg-primary px-6 py-3 text-sm font-bold text-primary-foreground"
           >
             <RotateCcw className="h-4 w-4" />
             Volver a practicar
-          </button>
+          </Button>
         </section>
       ) : current ? (
         <section className="space-y-5 rounded-3xl border border-border bg-card p-5 sm:p-7">
@@ -138,7 +176,7 @@ function PracticarPage() {
                 Pregunta {index + 1} de {total}
               </span>
               <span className="rounded-lg bg-secondary px-2.5 py-1 text-secondary-foreground">
-                Prueba {current.year}
+                Ejercicio de práctica
               </span>
             </div>
             <div className="h-2.5 w-full overflow-hidden rounded-full bg-muted">
@@ -149,7 +187,9 @@ function PracticarPage() {
             </div>
           </div>
 
-          <h2 className="text-lg font-bold leading-snug text-foreground sm:text-xl">{current.prompt}</h2>
+          <h2 className="text-lg font-bold leading-snug text-foreground sm:text-xl">
+            {current.prompt}
+          </h2>
 
           <div className="space-y-2.5">
             {current.options.map((option, optIdx) => {
@@ -157,7 +197,8 @@ function PracticarPage() {
               const isCorrect = optIdx === current.correctIndex;
               const isPicked = optIdx === selected;
 
-              let stateClasses = "border-border bg-background hover:border-primary/50 hover:bg-muted/40";
+              let stateClasses =
+                "border-border bg-background hover:border-primary/50 hover:bg-muted/40";
               if (isAnswered && isCorrect) {
                 stateClasses = "border-success bg-success/10 text-foreground";
               } else if (isAnswered && isPicked && !isCorrect) {
@@ -165,22 +206,25 @@ function PracticarPage() {
               }
 
               return (
-                <button
+                <Button
+                  variant="ghost"
                   key={option}
                   type="button"
                   disabled={isAnswered}
                   onClick={() => handleSelect(optIdx)}
-                  className={`flex w-full items-center gap-3.5 rounded-2xl border-2 p-4 text-left text-sm font-medium transition-all ${stateClasses}`}
+                  className={`flex h-auto w-full items-center justify-start gap-3.5 whitespace-normal rounded-2xl border-2 p-4 text-left text-sm font-medium transition-all ${stateClasses}`}
                 >
                   <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-muted text-xs font-extrabold text-foreground">
                     {LETTERS[optIdx]}
                   </span>
                   <span className="flex-1">{option}</span>
-                  {isAnswered && isCorrect && <CheckCircle2 className="h-5 w-5 shrink-0 text-success" />}
+                  {isAnswered && isCorrect && (
+                    <CheckCircle2 className="h-5 w-5 shrink-0 text-success" />
+                  )}
                   {isAnswered && isPicked && !isCorrect && (
                     <XCircle className="h-5 w-5 shrink-0 text-destructive" />
                   )}
-                </button>
+                </Button>
               );
             })}
           </div>
@@ -193,17 +237,20 @@ function PracticarPage() {
                   <p className="text-xs font-bold uppercase tracking-wide text-foreground">
                     Explicación pedagógica
                   </p>
-                  <p className="text-sm leading-relaxed text-muted-foreground">{current.explanation}</p>
+                  <p className="text-sm leading-relaxed text-muted-foreground">
+                    {current.explanation}
+                  </p>
                 </div>
               </div>
-              <button
+              <Button
+                variant="ghost"
                 type="button"
                 onClick={handleNext}
                 className="btn-tactile flex w-full items-center justify-center gap-2 rounded-2xl bg-primary px-5 py-3 text-sm font-bold text-primary-foreground"
               >
                 {index + 1 >= total ? "Ver resultado final" : "Siguiente pregunta"}
                 <ArrowRight className="h-4 w-4" />
-              </button>
+              </Button>
             </div>
           )}
         </section>

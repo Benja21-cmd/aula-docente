@@ -5,15 +5,15 @@ import { SPECIALTIES, SYLLABUS_AREAS } from "@/data/logistics-pilot";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Inicio — KRENTIA · Piloto Logística TP" },
+      { title: "Inicio — KRENTIA · Preparación docente" },
       {
         name: "description",
         content: "Panel de entrenamiento docente para Liceo Técnico Profesional Mención Logística.",
       },
-      { property: "og:title", content: "KRENTIA · Piloto Logística TP" },
+      { property: "og:title", content: "KRENTIA · Preparación docente" },
       {
         property: "og:description",
-        content: "Estudia temarios 2018–2024, practica preguntas y realiza ensayos cronometrados.",
+        content: "Estudia por especialidad, practica preguntas y realiza ensayos cronometrados.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -29,17 +29,18 @@ function Index() {
         <div className="space-y-6 lg:col-span-7">
           <p className="inline-flex items-center gap-2 rounded-full bg-secondary px-4 py-1.5 text-xs font-bold text-secondary-foreground">
             <Sparkles className="h-3.5 w-3.5 text-primary" />
-            Piloto activo · Liceo Técnico Profesional · Mención Logística
+            Preparación docente · Estudia a tu ritmo
           </p>
 
           <h1 className="text-4xl font-extrabold leading-[1.08] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
-            Prepara tu prueba docente con práctica ágil y didáctica
+            KRENTIA: preparación para tu prueba docente
           </h1>
 
           <p className="max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-            KRENTIA transforma los temarios y pruebas ministeriales 2018–2024 en un entrenamiento
-            claro y lúdico, con la misma lógica rápida que las plataformas para sacar licencia de
-            conducir.
+            KRENTIA te ayuda a prepararte para la evaluación de conocimientos docentes con estudio
+            por especialidad, ejercicios y ensayos. Un espacio para reunir temarios y pruebas de la
+            Evaluación de Conocimientos Específicos y Pedagógicos (ECEP) de 2018 a 2024 y avanzar a
+            tu ritmo.
           </p>
 
           <div className="flex flex-wrap gap-3 pt-1">
@@ -48,14 +49,14 @@ function Index() {
               className="btn-tactile inline-flex items-center gap-2 rounded-2xl bg-primary px-6 py-3.5 text-sm font-bold text-primary-foreground"
             >
               <Zap className="h-4 w-4" />
-              Probar práctica ágil
+              Empezar a practicar
             </Link>
             <Link
               to="/temario"
               className="inline-flex items-center gap-2 rounded-2xl border border-border bg-card px-6 py-3.5 text-sm font-bold text-foreground transition-colors hover:bg-muted"
             >
               <BookOpen className="h-4 w-4 text-primary" />
-              Ver temario 2018–2024
+              Ver temario
             </Link>
           </div>
         </div>
@@ -72,7 +73,7 @@ function Index() {
               <div>
                 <p className="text-sm font-bold text-foreground">Repasa por eje del temario</p>
                 <p className="text-xs leading-relaxed text-muted-foreground">
-                  Fichas breves con lo más preguntado entre 2018 y 2024.
+                  Fichas breves para repasar los conceptos de tu especialidad.
                 </p>
               </div>
             </li>
@@ -123,9 +124,9 @@ function Index() {
             <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-accent text-accent-foreground">
               <BookOpen className="h-5 w-5" />
             </span>
-            <h2 className="text-xl font-bold">Temario 2018–2024</h2>
+            <h2 className="text-xl font-bold">Temario por especialidad</h2>
             <p className="text-sm leading-relaxed text-muted-foreground">
-              Estudia los 4 ejes de Logística TP con fichas clave ordenadas por años evaluados.
+              Estudia los ejes de Logística con fichas de repaso organizadas por tema.
             </p>
           </div>
           <span className="mt-5 inline-flex items-center gap-1 text-sm font-bold text-primary">
@@ -152,9 +153,9 @@ function Index() {
       <section className="space-y-5">
         <div className="flex flex-wrap items-end justify-between gap-2">
           <div>
-            <h2 className="text-2xl font-extrabold tracking-tight">Ejes del piloto Logística TP</h2>
+            <h2 className="text-2xl font-extrabold tracking-tight">Ejes de estudio de Logística</h2>
             <p className="text-sm text-muted-foreground">
-              Estructura basada en los temarios oficiales 2018–2024
+              Material de práctica · Logística Técnico Profesional
             </p>
           </div>
           <Link to="/temario" className="text-sm font-bold text-primary hover:underline">
@@ -168,12 +169,12 @@ function Index() {
               <div className="flex items-start justify-between gap-3">
                 <div>
                   <span className="text-xs font-bold uppercase tracking-wide text-primary">
-                    {area.code} · {area.weight}
+                    {area.code}
                   </span>
                   <h3 className="mt-0.5 text-base font-bold text-foreground">{area.title}</h3>
                 </div>
                 <span className="rounded-lg bg-muted px-2.5 py-1 text-xs font-bold text-foreground">
-                  {area.questionCount} preg.
+                  {area.cards.length} fichas
                 </span>
               </div>
               <p className="text-sm text-muted-foreground">{area.description}</p>
@@ -182,32 +183,41 @@ function Index() {
         </div>
       </section>
 
-      <section className="space-y-4 rounded-3xl border border-border bg-card p-6 sm:p-8">
+      <section className="space-y-4 border-t border-border pt-8">
         <div className="space-y-1">
-          <h2 className="text-xl font-extrabold tracking-tight">Pensada para todas las asignaturas</h2>
+          <h2 className="text-xl font-extrabold tracking-tight">
+            Pensada para todas las asignaturas
+          </h2>
           <p className="text-sm text-muted-foreground">
-            Partimos con Logística TP como piloto y la arquitectura queda lista para sumar el resto
-            de menciones y niveles.
+            Encuentra tu especialidad y consulta su material disponible. Los nuevos temarios se
+            publicarán en la biblioteca de cada asignatura.
           </p>
         </div>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {SPECIALTIES.map((spec) => (
-            <div
+            <Link
+              to="/especialidades/$especialidad"
+              params={{ especialidad: spec.id }}
               key={spec.id}
               className={`flex items-center justify-between rounded-2xl border p-4 ${
-                spec.active ? "border-primary bg-secondary/60" : "border-border bg-muted/40 opacity-80"
+                spec.active
+                  ? "border-primary bg-secondary/60"
+                  : "border-border bg-muted/40 opacity-80"
               }`}
             >
               <div>
                 <p className="text-sm font-bold text-foreground">{spec.name}</p>
                 <p className="text-xs text-muted-foreground">{spec.level}</p>
+                <p className="mt-1 text-xs text-muted-foreground">
+                  {spec.active ? "Material de práctica" : "Pendiente de publicación"}
+                </p>
               </div>
               {spec.active ? (
                 <CheckCircle2 className="h-4 w-4 shrink-0 text-success" />
               ) : (
                 <Lock className="h-4 w-4 shrink-0 text-muted-foreground" />
               )}
-            </div>
+            </Link>
           ))}
         </div>
       </section>

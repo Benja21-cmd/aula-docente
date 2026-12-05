@@ -1,0 +1,87 @@
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { BookOpen, Library, Timer, Zap, ArrowLeft } from "lucide-react";
+import { getSpecialty, getStudyContent } from "@/data/catalog";
+import { Button } from "@/components/ui/button";
+import { ContentEmpty } from "@/components/ContentEmpty";
+
+export const Route = createFileRoute("/especialidades/$especialidad")({
+  loader: ({ params }) => {
+    const specialty = getSpecialty(params.especialidad);
+    if (!specialty) throw notFound();
+    return specialty;
+  },
+  head: ({ loaderData }) => ({
+    meta: [
+      { title: `${loaderData?.name ?? "Especialidad no encontrada"} — KRENTIA` },
+      {
+        name: "description",
+        content: `Temarios y preparación docente de ${loaderData?.name ?? "especialidades"} en KRENTIA.`,
+      },
+      {
+        property: "og:title",
+        content: `${loaderData?.name ?? "Especialidad no encontrada"} — KRENTIA`,
+      },
+      {
+        property: "og:description",
+        content: "Material de estudio, práctica y ensayos por especialidad docente.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
+  component: SpecialtyPage,
+});
+function SpecialtyPage() {
+  const specialty = Route.useLoaderData();
+  const { areas, questions } = getStudyContent(specialty.id);
+  return (
+    <div className="space-y-8">
+      <Button asChild variant="ghost">
+        <Link to="/especialidades">
+          <ArrowLeft /> Especialidades
+        </Link>
+      </Button>
+      <header className="space-y-2">
+        <p className="text-sm text-primary font-bold">{specialty.level}</p>
+        <h1 className="text-3xl font-extrabold">{specialty.name}</h1>
+        <p className="text-muted-foreground">
+          {areas.length} ejes de estudio · {questions.length} preguntas disponibles
+        </p>
+      </header>
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {(
+          [
+            { to: "/temario", title: "Temario", icon: BookOpen },
+            { to: "/biblioteca", title: "Biblioteca", icon: Library },
+            { to: "/practicar", title: "Practicar", icon: Zap },
+            { to: "/ensayo", title: "Ensayo", icon: Timer },
+          ] as const
+        ).map(({ to, title, icon: Icon }) => (
+          <Button asChild key={to} variant="outline" className="h-20 justify-start">
+            <Link to={to} search={{ especialidad: specialty.id }}>
+              <Icon />
+              {title}
+            </Link>
+          </Button>
+        ))}
+      </div>
+      {areas.length === 0 ? (
+        <ContentEmpty name={specialty.name} />
+      ) : (
+        <section className="space-y-4">
+          <h2 className="text-xl font-bold">Ejes de estudio</h2>
+          {areas.map((area) => (
+            <div key={area.id} className="border-b border-border py-4">
+              <h3 className="font-bold">{area.title}</h3>
+              <p className="text-sm text-muted-foreground">{area.description}</p>
+            </div>
+          ))}
+          <p className="text-sm text-muted-foreground">
+            Material de práctica de KRENTIA. Los documentos oficiales se incorporarán cuando estén
+            disponibles.
+          </p>
+        </section>
+      )}
+    </div>
+  );
+}
