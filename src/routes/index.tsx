@@ -1,29 +1,27 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  ArrowRight,
-  ArrowUpRight,
-  BookOpen,
-  Check,
-  ClipboardCheck,
-  Timer,
-} from "lucide-react";
-import { SAMPLE_QUESTIONS, SPECIALTIES, SYLLABUS_AREAS } from "@/data/logistics-pilot";
+import { ArrowRight, BookOpen, ClipboardCheck, Flame, Timer, Zap } from "lucide-react";
+import { useEffect, useMemo, useState } from "react";
+import { PreguntaCard } from "@/components/ecep/PreguntaCard";
 import { Button } from "@/components/ui/button";
+import { ANIOS, BANCO, PUNTUABLES } from "@/data/bank";
+import { AREAS, areaAccent, areaSoft } from "@/data/ecep/areas";
+import { SPECIALTIES } from "@/data/specialties";
+import { dominio, nivelDe, rachaDias, useProgreso } from "@/lib/progress";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "KRENTIA — Preparación para la evaluación docente" },
+      { title: "KRENTIA — Prepara la ECEP practicando con preguntas reales" },
       {
         name: "description",
         content:
-          "Material de estudio, ejercicios y ensayos por especialidad para preparar la evaluación de conocimientos docentes en KRENTIA.",
+          "Estudia por eje, practica con preguntas reales de la ECEP y rinde ensayos cronometrados con explicación paso a paso.",
       },
-      { property: "og:title", content: "KRENTIA — Preparación para la evaluación docente" },
+      { property: "og:title", content: "KRENTIA — Prepara la ECEP practicando" },
       {
         property: "og:description",
         content:
-          "Temarios, ejercicios y ensayos de conocimientos específicos y pedagógicos organizados por especialidad.",
+          "Preguntas reales de la Evaluación de Conocimientos Específicos y Pedagógicos, con corrección inmediata.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -32,260 +30,237 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const STUDY_STEPS = [
+const PASOS = [
   {
-    number: "01",
-    title: "Comprende",
-    description: "Estudia fichas breves con los conceptos clave de cada eje temático.",
-    action: "Revisar el temario",
-    to: "/temario",
-    icon: BookOpen,
-    rule: "border-primary",
-    accent: "bg-primary-soft text-primary",
+    n: "01",
+    titulo: "Comprende",
+    texto: "Fichas cortas con lo esencial de cada eje: reglas, fórmulas y errores típicos.",
+    accion: "Ir a estudiar",
+    to: "/biblioteca",
+    icono: BookOpen,
+    clase: "bg-primary-soft text-primary",
   },
   {
-    number: "02",
-    title: "Practica",
-    description: "Responde ejercicios y entiende cada alternativa con una explicación inmediata.",
-    action: "Resolver ejercicios",
+    n: "02",
+    titulo: "Practica",
+    texto: "Rondas rápidas de a una pregunta, con corrección y explicación en el acto.",
+    accion: "Empezar una ronda",
     to: "/practicar",
-    icon: ClipboardCheck,
-    rule: "border-highlight",
-    accent: "bg-highlight-soft text-highlight-foreground",
+    icono: ClipboardCheck,
+    clase: "bg-highlight-soft text-highlight-foreground",
   },
   {
-    number: "03",
-    title: "Comprueba",
-    description: "Rinde un ensayo con tiempo y revisa tus resultados para decidir qué reforzar.",
-    action: "Rendir un ensayo",
+    n: "03",
+    titulo: "Comprueba",
+    texto: "Rinde una prueba real con reloj y descubre en qué eje tienes que reforzar.",
+    accion: "Rendir un ensayo",
     to: "/ensayo",
-    icon: Timer,
-    rule: "border-success",
-    accent: "bg-primary-soft text-success",
+    icono: Timer,
+    clase: "bg-success/10 text-success",
   },
 ] as const;
 
-const OPTION_LETTERS = ["A", "B", "C", "D"] as const;
-const PRACTICE_PREVIEW = SAMPLE_QUESTIONS.find((question) => question.id === "q-2024-01");
-
 function Index() {
+  const progreso = useProgreso();
+  const [listo, setListo] = useState(false);
+  useEffect(() => setListo(true), []);
+
+  // Una pregunta de ejemplo, fija para que el servidor y el cliente coincidan.
+  const ejemplo = useMemo(
+    () =>
+      PUNTUABLES.filter((q) => q.y === 2024 && q.m === "t" && !q.obs).sort((a, b) => a.n - b.n)[0],
+    [],
+  );
+  const [elegida, setElegida] = useState<number | null>(null);
+
+  const dom = dominio(
+    progreso,
+    PUNTUABLES.map((q) => q.id),
+  );
+  const racha = rachaDias(progreso.dias);
+  const nivel = nivelDe(progreso.xp);
+  const conProgreso = listo && (dom.respondidas > 0 || progreso.ensayos.length > 0);
+
   return (
-    <div className="space-y-16 sm:space-y-20">
-      <section className="overflow-hidden rounded-lg bg-foreground text-background">
-        <div className="grid lg:grid-cols-[minmax(0,1.05fr)_minmax(360px,0.95fr)]">
-          <div className="flex flex-col justify-center px-6 py-10 sm:px-10 sm:py-14 lg:py-16">
-            <div className="flex items-center gap-3">
-              <span aria-hidden="true" className="h-0.5 w-10 bg-highlight" />
-              <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-background/70">
-                Evaluación ECEP
-              </p>
-            </div>
-            <h1 className="mt-6 max-w-xl text-4xl font-semibold leading-[1.08] sm:text-5xl lg:text-[3.35rem]">
-              Una forma más clara de preparar la evaluación docente
-            </h1>
-            <p className="mt-6 max-w-xl text-base leading-7 text-background/75">
-              Estudia por especialidad, practica con retroalimentación y mide tu preparación con
-              ensayos cronometrados.
+    <div className="space-y-14 sm:space-y-20">
+      <section className="overflow-hidden rounded-3xl bg-foreground text-background">
+        <div className="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+          <div className="flex flex-col justify-center px-5 py-9 sm:px-10 sm:py-14">
+            <p className="inline-flex w-fit items-center gap-2 rounded-full bg-background/10 px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-background/80">
+              <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-highlight" />
+              ECEP · Logística TP
             </p>
-            <div className="mt-8 grid gap-3 min-[420px]:grid-cols-2 sm:flex">
-              <Button asChild variant="highlight" className="h-12 px-6">
+            <h1 className="mt-5 max-w-xl text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl">
+              Aprueba la ECEP practicando con preguntas reales
+            </h1>
+            <p className="mt-5 max-w-lg text-base leading-7 text-background/75">
+              Una pregunta a la vez, con corrección inmediata y explicación paso a paso. Pensado
+              para estudiar desde el celular, en pocos minutos al día.
+            </p>
+            <div className="mt-7 grid gap-3 min-[420px]:grid-cols-2 sm:flex">
+              <Button asChild variant="highlight" className="h-13 px-6 text-base font-bold">
                 <Link to="/practicar">
-                  Practicar ahora <ArrowRight />
+                  Ronda rápida <ArrowRight />
                 </Link>
               </Button>
               <Button
                 asChild
                 variant="ghost"
-                className="h-12 border border-background/30 px-6 text-background hover:bg-background/10 hover:text-background"
+                className="h-13 border border-background/30 px-6 text-base text-background hover:bg-background/10 hover:text-background"
               >
-                <Link to="/especialidades">Explorar especialidades</Link>
+                <Link to="/ensayo">Rendir un ensayo</Link>
               </Button>
             </div>
-            <div className="mt-10 border-t border-background/15 pt-5 text-sm text-background/70">
-              <span className="font-semibold text-background">Disponible ahora:</span> Logística ·
-              Educación Media Técnico Profesional
-            </div>
+            <dl className="mt-9 grid grid-cols-3 gap-4 border-t border-background/15 pt-6">
+              <div>
+                <dd className="text-2xl font-bold tabular-nums sm:text-3xl">{PUNTUABLES.length}</dd>
+                <dt className="text-xs text-background/65">preguntas reales</dt>
+              </div>
+              <div>
+                <dd className="text-2xl font-bold tabular-nums sm:text-3xl">{ANIOS.length}</dd>
+                <dt className="text-xs text-background/65">
+                  pruebas ({ANIOS[0]}–{ANIOS[ANIOS.length - 1]})
+                </dt>
+              </div>
+              <div>
+                <dd className="text-2xl font-bold tabular-nums sm:text-3xl">{AREAS.length}</dd>
+                <dt className="text-xs text-background/65">ejes de estudio</dt>
+              </div>
+            </dl>
           </div>
 
-          {PRACTICE_PREVIEW && (
-            <div className="flex items-center border-t border-background/15 px-5 py-8 sm:px-10 lg:border-l lg:border-t-0 lg:py-12">
-              <div className="w-full rounded-lg border border-background/10 bg-background p-5 text-foreground sm:p-7">
-                <div className="grid grid-cols-[minmax(0,1fr)_auto] items-start gap-4">
-                  <div className="min-w-0">
-                    <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-primary">
-                      Así se practica
-                    </p>
-                    <h2 className="mt-2 text-xl font-semibold">Ejemplo de ejercicio</h2>
-                  </div>
-                  <span className="shrink-0 rounded bg-primary-soft px-2.5 py-1 text-xs font-semibold text-primary">
-                    {PRACTICE_PREVIEW.year}
-                  </span>
-                </div>
-
-                <div className="mt-6 border-t border-border pt-5">
-                  <p className="text-xs font-medium text-muted-foreground">
-                    Gestión de Bodegas e Inventarios
-                  </p>
-                  <p className="mt-3 text-sm font-medium leading-6 sm:text-base sm:leading-7">
-                    {PRACTICE_PREVIEW.prompt}
-                  </p>
-                  <div className="mt-5 grid gap-2">
-                    {PRACTICE_PREVIEW.options.map((option, index) => {
-                      const correct = index === PRACTICE_PREVIEW.correctIndex;
-                      return (
-                        <div
-                          key={option}
-                          className={`flex items-center gap-3 rounded-md border px-3 py-2.5 text-sm ${
-                            correct ? "border-success bg-surface" : "border-border"
-                          }`}
-                        >
-                          <span
-                            className={`flex h-7 w-7 shrink-0 items-center justify-center rounded text-xs font-semibold ${
-                              correct
-                                ? "bg-success text-success-foreground"
-                                : "bg-primary-soft text-foreground"
-                            }`}
-                          >
-                            {correct ? <Check className="h-4 w-4" /> : OPTION_LETTERS[index]}
-                          </span>
-                          <span className="min-w-0">{option}</span>
-                        </div>
-                      );
-                    })}
-                  </div>
-                  <div className="mt-5 border-l-2 border-success bg-surface px-4 py-3">
-                    <p className="text-xs font-semibold text-success">Respuesta correcta</p>
-                    <p className="mt-1 text-xs leading-5 text-muted-foreground">
-                      {PRACTICE_PREVIEW.explanation}
-                    </p>
-                  </div>
-                  <Button asChild variant="link" className="mt-4 h-auto px-0">
-                    <Link
-                      to="/practicar"
-                      search={{ especialidad: "logistica-tp", eje: PRACTICE_PREVIEW.areaId }}
-                    >
-                      Resolver más ejercicios <ArrowRight />
-                    </Link>
-                  </Button>
-                </div>
-              </div>
+          {ejemplo && (
+            <div className="border-t border-background/15 bg-surface p-4 text-foreground sm:p-8 lg:border-l lg:border-t-0">
+              <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.16em] text-primary">
+                Pruébalo: así se practica
+              </p>
+              <PreguntaCard q={ejemplo} elegida={elegida} onElegir={setElegida} revelar />
+              {elegida !== null && (
+                <Button asChild variant="highlight" className="mt-4 h-12 w-full font-bold">
+                  <Link to="/practicar">
+                    Seguir practicando <ArrowRight />
+                  </Link>
+                </Button>
+              )}
             </div>
           )}
         </div>
       </section>
 
-      <section className="border-y border-border py-10 sm:py-12">
-        <div className="grid gap-10 lg:grid-cols-[0.75fr_1.75fr] lg:gap-14">
-          <div>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-primary">
-              Tu ruta de estudio
-            </p>
-            <h2 className="mt-3 text-3xl font-semibold leading-tight">
-              Del temario al ensayo, sin saltar pasos.
-            </h2>
-            <p className="mt-4 text-sm leading-7 text-muted-foreground">
-              Cada actividad tiene un propósito: entender, aplicar y reconocer qué necesitas
-              reforzar.
-            </p>
+      {conProgreso && (
+        <section
+          aria-label="Tu avance"
+          className="grid gap-3 rounded-2xl border border-border bg-card p-4 sm:grid-cols-[1fr_auto] sm:items-center sm:p-5"
+        >
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-semibold">
+            <span className="flex items-center gap-1.5 text-highlight-foreground">
+              <Flame className="h-5 w-5 text-highlight" aria-hidden="true" /> {racha}{" "}
+              {racha === 1 ? "día" : "días"} de racha
+            </span>
+            <span className="flex items-center gap-1.5 text-primary">
+              <Zap className="h-5 w-5" aria-hidden="true" /> Nivel {nivel.nivel}: {nivel.nombre}
+            </span>
+            <span className="text-muted-foreground">
+              {dom.dominadas} de {dom.total} dominadas
+            </span>
           </div>
-          <div className="grid gap-8 sm:grid-cols-3 sm:gap-6">
-            {STUDY_STEPS.map(({ number, title, description, action, to, icon: Icon, rule, accent }) => (
-              <article key={to} className={`flex min-w-0 flex-col border-t-2 pt-5 ${rule}`}>
-                <div className="flex items-center justify-between gap-3">
-                  <span className={`grid h-10 w-10 place-items-center rounded-md ${accent}`}>
-                    <Icon className="h-5 w-5" />
-                  </span>
-                  <span className="text-sm font-semibold text-muted-foreground">{number}</span>
-                </div>
-                <h3 className="mt-5 text-xl font-semibold">{title}</h3>
-                <p className="mt-3 flex-1 text-sm leading-6 text-muted-foreground">{description}</p>
-                <Button asChild variant="link" className="mt-5 h-auto justify-start px-0">
-                  <Link to={to}>
-                    {action} <ArrowRight />
-                  </Link>
-                </Button>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section aria-labelledby="logistica-title">
-        <div className="grid grid-cols-[minmax(0,1fr)_auto] items-end gap-4">
-          <div className="min-w-0">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-primary">
-              Especialidad disponible
-            </p>
-            <h2 id="logistica-title" className="mt-3 text-3xl font-semibold">
-              Logística
-            </h2>
-          </div>
-          <Button asChild variant="link" className="px-0">
-            <Link to="/especialidades/$especialidad" params={{ especialidad: "logistica-tp" }}>
-              Ver especialidad <ArrowUpRight />
+          <Button asChild variant="highlight" className="h-11">
+            <Link to="/practicar">
+              Seguir donde quedé <ArrowRight />
             </Link>
           </Button>
+        </section>
+      )}
+
+      <section className="space-y-5">
+        <div className="space-y-1">
+          <h2 className="text-2xl font-bold tracking-tight">Elige un eje y practica</h2>
+          <p className="text-muted-foreground">Las preguntas de la ECEP agrupadas por contenido.</p>
         </div>
-
-        <div className="mt-7 overflow-hidden rounded-lg border border-border">
-          <div className="grid lg:grid-cols-[0.78fr_1.22fr]">
-            <div className="flex flex-col bg-primary-soft p-6 sm:p-8">
-              <span className="w-fit rounded bg-background px-2.5 py-1 text-xs font-semibold text-primary">
-                Educación Media TP
-              </span>
-              <h3 className="mt-6 text-2xl font-semibold">Cuatro ejes, una sola ruta.</h3>
-              <p className="mt-3 text-sm leading-7 text-muted-foreground">
-                Revisa cada contenido, practica por eje y utiliza el ensayo para consolidar lo
-                aprendido.
-              </p>
-              <dl className="mt-7 grid grid-cols-2 gap-x-4 gap-y-5 border-t border-primary/15 pt-6">
-                <div>
-                  <dt className="text-xs text-muted-foreground">Ejes de estudio</dt>
-                  <dd className="mt-1 text-2xl font-semibold text-primary">04</dd>
-                </div>
-                <div>
-                  <dt className="text-xs text-muted-foreground">Material ECEP</dt>
-                  <dd className="mt-1 text-lg font-semibold text-primary">2018—2024</dd>
-                </div>
-              </dl>
-              <Button asChild className="mt-8 h-11 w-fit px-5">
-                <Link to="/temario" search={{ especialidad: "logistica-tp" }}>
-                  Comenzar por el temario <ArrowRight />
-                </Link>
-              </Button>
-            </div>
-
-            <div className="divide-y divide-border bg-background">
-              {SYLLABUS_AREAS.map((area) => (
-                <Link
-                  key={area.id}
-                  to="/temario"
-                  search={{ especialidad: "logistica-tp", eje: area.id }}
-                  className="grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-4 px-5 py-5 transition-colors hover:bg-primary-soft/60 sm:px-7"
+        <ul className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+          {AREAS.map((a) => (
+            <li key={a.id}>
+              <Link
+                to="/practicar"
+                search={{ eje: a.id }}
+                className="flex h-full flex-col gap-3 rounded-2xl border-2 p-4 transition-transform hover:-translate-y-0.5"
+                style={{ background: areaSoft(a.hue), borderColor: "transparent" }}
+              >
+                <span
+                  className="flex h-9 w-9 items-center justify-center rounded-lg text-sm font-bold text-white"
+                  style={{ background: areaAccent(a.hue) }}
+                  aria-hidden="true"
                 >
-                  <span className="rounded bg-primary-soft px-2.5 py-1 text-xs font-semibold text-primary">
-                    {area.code}
-                  </span>
-                  <div className="min-w-0">
-                    <h3 className="text-sm font-semibold sm:text-base">{area.title}</h3>
-                    <p className="mt-1 line-clamp-2 text-xs leading-5 text-muted-foreground sm:text-sm">
-                      {area.description}
-                    </p>
-                  </div>
-                  <ArrowRight className="h-4 w-4 shrink-0 text-primary" />
-                </Link>
-              ))}
-            </div>
-          </div>
+                  {PUNTUABLES.filter((q) => q.a === a.id).length}
+                </span>
+                <span
+                  className="text-sm font-bold leading-snug"
+                  style={{ color: areaAccent(a.hue) }}
+                >
+                  {a.nombre}
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="space-y-5">
+        <h2 className="text-2xl font-bold tracking-tight">Así se aprende aquí</h2>
+        <ol className="grid gap-4 md:grid-cols-3">
+          {PASOS.map(({ n, titulo, texto, accion, to, icono: Icono, clase }) => (
+            <li
+              key={n}
+              className="flex flex-col gap-4 rounded-2xl border border-border bg-card p-5"
+            >
+              <div className="flex items-center justify-between">
+                <span className={`flex h-11 w-11 items-center justify-center rounded-xl ${clase}`}>
+                  <Icono className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <span className="text-sm font-bold text-muted-foreground">{n}</span>
+              </div>
+              <div className="flex-1 space-y-1">
+                <h3 className="text-lg font-bold">{titulo}</h3>
+                <p className="text-sm leading-6 text-muted-foreground">{texto}</p>
+              </div>
+              <Link
+                to={to}
+                className="inline-flex items-center gap-1.5 text-sm font-bold text-primary"
+              >
+                {accion} <ArrowRight className="h-4 w-4" />
+              </Link>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl font-bold tracking-tight">Rinde una prueba completa</h2>
+        <div className="-mx-4 flex gap-3 overflow-x-auto px-4 pb-2 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0">
+          {ANIOS.slice()
+            .reverse()
+            .map((y) => (
+              <Link
+                key={y}
+                to="/ensayo"
+                search={{ anio: y }}
+                className="flex min-w-28 shrink-0 flex-col items-center gap-1 rounded-2xl border-2 border-border bg-card px-5 py-4 transition-colors hover:border-primary"
+              >
+                <span className="text-2xl font-bold tabular-nums">{y}</span>
+                <span className="text-xs text-muted-foreground">
+                  {BANCO.filter((q) => q.y === y && !q.x).length} preguntas
+                </span>
+              </Link>
+            ))}
         </div>
       </section>
 
-      <section className="grid gap-8 border-t border-border pt-10 lg:grid-cols-[0.75fr_1.75fr] lg:gap-14">
+      <section className="grid gap-6 border-t border-border pt-10 lg:grid-cols-[0.75fr_1.75fr] lg:gap-14">
         <div>
-          <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-primary">
+          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-primary">
             Otras especialidades
           </p>
-          <h2 className="mt-3 text-2xl font-semibold">La preparación sigue creciendo.</h2>
+          <h2 className="mt-3 text-2xl font-bold">La preparación sigue creciendo.</h2>
           <Button asChild variant="outline" className="mt-5 h-10">
             <Link to="/especialidades">
               Ver directorio <ArrowRight />
@@ -293,10 +268,10 @@ function Index() {
           </Button>
         </div>
         <div className="grid gap-x-8 sm:grid-cols-3">
-          {SPECIALTIES.filter((specialty) => !specialty.active).map((specialty) => (
-            <div key={specialty.id} className="border-t border-border py-5">
-              <h3 className="font-semibold">{specialty.name}</h3>
-              <p className="mt-2 text-xs leading-5 text-muted-foreground">{specialty.level}</p>
+          {SPECIALTIES.filter((s) => !s.active).map((s) => (
+            <div key={s.id} className="border-t border-border py-5">
+              <h3 className="font-semibold">{s.name}</h3>
+              <p className="mt-2 text-xs leading-5 text-muted-foreground">{s.level}</p>
               <p className="mt-4 text-xs font-medium text-muted-foreground">
                 Contenido en preparación
               </p>

@@ -44,4 +44,23 @@ Las variables que empiezan con `VITE_` se leen desde `.env` (ver `.gitignore`: l
 
 ## Contenido
 
-El catálogo de áreas y preguntas está en `src/data/catalog.ts`, organizado por especialidad.
+El contenido se consulta siempre a través de `src/data/catalog.ts`, por especialidad. Hoy solo **Logística (Liceo TP)** tiene material; las demás devuelven colecciones vacías.
+
+| Qué | Dónde |
+| --- | --- |
+| Banco de preguntas (402, años 2017 a 2024, sin 2022) | `src/data/ecep/banco.json`, tipado en `src/data/bank.ts` |
+| Explicaciones paso a paso (HTML, un archivo por año, carga diferida) | `src/data/ecep/explicaciones/{año}.json` |
+| Imágenes de enunciados y explicaciones | `public/ecep/q/` y `public/ecep/e/` |
+| Ejes temáticos | `src/data/ecep/areas.ts` |
+| Fichas de estudio por eje | `src/data/ecep/study.ts` |
+| Progreso, XP, racha (en el dispositivo, `localStorage`) | `src/lib/progress.ts` |
+| Armado de rondas de práctica | `src/lib/seleccion.ts` |
+
+### Cosas que conviene saber
+
+- **Los ejes son de KRENTIA**, no oficiales: los archivos del Ministerio no traen un temario por eje, así que las preguntas se agruparon por contenido.
+- Cada pregunta trae `v` (verificación contra la planilla oficial de respuestas), `x` (excluida del puntaje) y `obs` (observación para el estudiante). Las preguntas idénticas entre años comparten un grupo `g`.
+- Las preguntas con figuras, tablas o símbolos se muestran como imagen (`m: "i"`); el resto, como texto con opción de ver la imagen original.
+- El progreso no usa cuentas: vive en el navegador de cada persona.
+
+Para cambiar el catálogo: edita `banco.json` o las fichas y corre `bun run test`, que valida claves, ejes y consistencia del banco.

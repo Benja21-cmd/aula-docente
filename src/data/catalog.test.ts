@@ -1,11 +1,15 @@
 import { describe, expect, it } from "vitest";
-import { getStudyContent } from "./catalog";
+import { getStudyContent, especialidadValida } from "./catalog";
+import { ANIOS, BANCO, PUNTUABLES, ensayoMixto, sinRepetidas } from "./bank";
+import { AREAS } from "./ecep/areas";
+import { FICHAS } from "./ecep/study";
 
 describe("Specialty content", () => {
-  it("keeps logistics practice available", () => {
+  it("serves the real ECEP bank for logistics", () => {
     const content = getStudyContent("logistica-tp");
-    expect(content.areas).toHaveLength(4);
-    expect(content.questions).toHaveLength(6);
+    expect(content.areas).toHaveLength(AREAS.length);
+    expect(content.questions).toHaveLength(BANCO.length);
+    expect(content.areas.every((a) => a.fichas.length >= 4)).toBe(true);
   });
   it.each(["administracion-tp", "matematica-media", "lenguaje-basica"])(
     "does not present logistics content as %s",
@@ -19,5 +23,44 @@ describe("Specialty content", () => {
   it("does not fall back to logistics for an unknown specialty", () => {
     expect(getStudyContent("desconocida").specialty).toBeUndefined();
     expect(getStudyContent("desconocida").questions).toEqual([]);
+    expect(especialidadValida("desconocida")).toBe("logistica-tp");
+  });
+});
+
+describe("ECEP bank integrity", () => {
+  it("covers 2017 to 2024 without 2022", () => {
+    expect(ANIOS).toContain(2018);
+    expect(ANIOS).toContain(2024);
+    expect(ANIOS).not.toContain(2022);
+  });
+  it("has unique ids and a valid key and area for every question", () => {
+    const ids = new Set(BANCO.map((q) => q.id));
+    expect(ids.size).toBe(BANCO.length);
+    const areaIds = new Set(AREAS.map((a) => a.id as string));
+    for (const q of BANCO) {
+      expect(areaIds.has(q.a)).toBe(true);
+      expect(q.c).toBeGreaterThanOrEqual(0);
+      expect(q.c).toBeLessThanOrEqual(3);
+      expect(q.img.length).toBeGreaterThan(0);
+      if (q.m === "t") expect(q.o).toHaveLength(4);
+    }
+  });
+  it("excludes flagged questions from scoring", () => {
+    expect(BANCO.length - PUNTUABLES.length).toBeGreaterThanOrEqual(1);
+    expect(PUNTUABLES.every((q) => !q.x)).toBe(true);
+  });
+  it("keeps one question per repeated group", () => {
+    const unicas = sinRepetidas(PUNTUABLES);
+    const grupos = unicas.filter((q) => q.g).map((q) => q.g);
+    expect(new Set(grupos).size).toBe(grupos.length);
+  });
+  it("builds a mixed exam without repeats and with every area represented", () => {
+    const ensayo = ensayoMixto(60);
+    expect(ensayo.length).toBeGreaterThan(40);
+    expect(new Set(ensayo.map((q) => q.id)).size).toBe(ensayo.length);
+    expect(new Set(ensayo.map((q) => q.a)).size).toBe(AREAS.length);
+  });
+  it("has study cards for every area", () => {
+    for (const a of AREAS) expect(FICHAS[a.id].length).toBeGreaterThan(0);
   });
 });

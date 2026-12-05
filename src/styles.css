@@ -216,3 +216,55 @@
     animation-duration: 0.01ms !important;
   }
 }
+
+/* Explicaciones de las preguntas ECEP (HTML generado desde los libros solucionados). */
+.prose-ecep {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.prose-ecep > * + * {
+  margin-top: 0.75rem;
+}
+.prose-ecep ul,
+.prose-ecep ol {
+  padding-left: 1.25rem;
+}
+.prose-ecep ul {
+  list-style: disc;
+}
+.prose-ecep ol {
+  list-style: decimal;
+}
+.prose-ecep li + li {
+  margin-top: 0.25rem;
+}
+.prose-ecep img {
+  cursor: zoom-in;
+  display: block;
+  height: auto;
+  max-width: 100%;
+  margin-inline: auto;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border);
+  background: white;
+}
+.prose-ecep table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+.prose-ecep th,
+.prose-ecep td {
+  border: 1px solid var(--border);
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+}
+.prose-ecep th {
+  background: var(--muted);
+}
+.prose-ecep math {
+  font-size: 1.05em;
+}

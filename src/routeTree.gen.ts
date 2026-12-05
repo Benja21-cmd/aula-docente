@@ -14,6 +14,7 @@ import { Route as BibliotecaRouteImport } from './routes/biblioteca'
 import { Route as EnsayoRouteImport } from './routes/ensayo'
 import { Route as EspecialidadesRouteImport } from './routes/especialidades'
 import { Route as PracticarRouteImport } from './routes/practicar'
+import { Route as ProgresoRouteImport } from './routes/progreso'
 import { Route as TemarioRouteImport } from './routes/temario'
 import { Route as EspecialidadesIndexRouteImport } from './routes/especialidades.index'
 import { Route as EspecialidadesEspecialidadRouteImport } from './routes/especialidades.$especialidad'
@@ -43,6 +44,11 @@ const PracticarRoute = PracticarRouteImport.update({
   path: '/practicar',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProgresoRoute = ProgresoRouteImport.update({
+  id: '/progreso',
+  path: '/progreso',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TemarioRoute = TemarioRouteImport.update({
   id: '/temario',
   path: '/temario',
@@ -66,6 +72,7 @@ export interface FileRoutesByFullPath {
   '/ensayo': typeof EnsayoRoute
   '/especialidades': typeof EspecialidadesRouteWithChildren
   '/practicar': typeof PracticarRoute
+  '/progreso': typeof ProgresoRoute
   '/temario': typeof TemarioRoute
   '/especialidades/$especialidad': typeof EspecialidadesEspecialidadRoute
   '/especialidades/': typeof EspecialidadesIndexRoute
@@ -75,6 +82,7 @@ export interface FileRoutesByTo {
   '/biblioteca': typeof BibliotecaRoute
   '/ensayo': typeof EnsayoRoute
   '/practicar': typeof PracticarRoute
+  '/progreso': typeof ProgresoRoute
   '/temario': typeof TemarioRoute
   '/especialidades/$especialidad': typeof EspecialidadesEspecialidadRoute
   '/especialidades': typeof EspecialidadesIndexRoute
@@ -86,6 +94,7 @@ export interface FileRoutesById {
   '/ensayo': typeof EnsayoRoute
   '/especialidades': typeof EspecialidadesRouteWithChildren
   '/practicar': typeof PracticarRoute
+  '/progreso': typeof ProgresoRoute
   '/temario': typeof TemarioRoute
   '/especialidades/$especialidad': typeof EspecialidadesEspecialidadRoute
   '/especialidades/': typeof EspecialidadesIndexRoute
@@ -98,6 +107,7 @@ export interface FileRouteTypes {
     | '/ensayo'
     | '/especialidades'
     | '/practicar'
+    | '/progreso'
     | '/temario'
     | '/especialidades/$especialidad'
     | '/especialidades/'
@@ -107,6 +117,7 @@ export interface FileRouteTypes {
     | '/biblioteca'
     | '/ensayo'
     | '/practicar'
+    | '/progreso'
     | '/temario'
     | '/especialidades/$especialidad'
     | '/especialidades'
@@ -117,6 +128,7 @@ export interface FileRouteTypes {
     | '/ensayo'
     | '/especialidades'
     | '/practicar'
+    | '/progreso'
     | '/temario'
     | '/especialidades/$especialidad'
     | '/especialidades/'
@@ -128,6 +140,7 @@ export interface RootRouteChildren {
   EnsayoRoute: typeof EnsayoRoute
   EspecialidadesRoute: typeof EspecialidadesRouteWithChildren
   PracticarRoute: typeof PracticarRoute
+  ProgresoRoute: typeof ProgresoRoute
   TemarioRoute: typeof TemarioRoute
 }
 
@@ -166,6 +179,13 @@ declare module '@tanstack/react-router' {
       path: '/practicar'
       fullPath: '/practicar'
       preLoaderRoute: typeof PracticarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/progreso': {
+      id: '/progreso'
+      path: '/progreso'
+      fullPath: '/progreso'
+      preLoaderRoute: typeof ProgresoRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/temario': {
@@ -212,6 +232,7 @@ const rootRouteChildren: RootRouteChildren = {
   EnsayoRoute: EnsayoRoute,
   EspecialidadesRoute: EspecialidadesRouteWithChildren,
   PracticarRoute: PracticarRoute,
+  ProgresoRoute: ProgresoRoute,
   TemarioRoute: TemarioRoute,
 }
 export const routeTree = rootRouteImport

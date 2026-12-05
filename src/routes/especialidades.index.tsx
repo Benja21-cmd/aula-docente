@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { useState } from "react";
-import { SPECIALTIES } from "@/data/logistics-pilot";
+import { SPECIALTIES } from "@/data/specialties";
 import { Button } from "@/components/ui/button";
 
 export const Route = createFileRoute("/especialidades/")({
