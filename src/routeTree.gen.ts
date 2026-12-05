@@ -10,33 +10,63 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as EnsayoRouteImport } from './routes/ensayo'
+import { Route as PracticarRouteImport } from './routes/practicar'
+import { Route as TemarioRouteImport } from './routes/temario'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EnsayoRoute = EnsayoRouteImport.update({
+  id: '/ensayo',
+  path: '/ensayo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PracticarRoute = PracticarRouteImport.update({
+  id: '/practicar',
+  path: '/practicar',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TemarioRoute = TemarioRouteImport.update({
+  id: '/temario',
+  path: '/temario',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/ensayo': typeof EnsayoRoute
+  '/practicar': typeof PracticarRoute
+  '/temario': typeof TemarioRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/ensayo': typeof EnsayoRoute
+  '/practicar': typeof PracticarRoute
+  '/temario': typeof TemarioRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/ensayo': typeof EnsayoRoute
+  '/practicar': typeof PracticarRoute
+  '/temario': typeof TemarioRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/ensayo' | '/practicar' | '/temario'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/ensayo' | '/practicar' | '/temario'
+  id: '__root__' | '/' | '/ensayo' | '/practicar' | '/temario'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  EnsayoRoute: typeof EnsayoRoute
+  PracticarRoute: typeof PracticarRoute
+  TemarioRoute: typeof TemarioRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +78,35 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ensayo': {
+      id: '/ensayo'
+      path: '/ensayo'
+      fullPath: '/ensayo'
+      preLoaderRoute: typeof EnsayoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/practicar': {
+      id: '/practicar'
+      path: '/practicar'
+      fullPath: '/practicar'
+      preLoaderRoute: typeof PracticarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/temario': {
+      id: '/temario'
+      path: '/temario'
+      fullPath: '/temario'
+      preLoaderRoute: typeof TemarioRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  EnsayoRoute: EnsayoRoute,
+  PracticarRoute: PracticarRoute,
+  TemarioRoute: TemarioRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
