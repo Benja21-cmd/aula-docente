@@ -1,0 +1,25 @@
+import { useEffect, useState } from "react";
+import { cargarExplicaciones, type Pregunta } from "@/data/bank";
+
+export function useExplicacion(q: Pregunta | undefined, activo: boolean) {
+  const [html, setHtml] = useState<string | null>(null);
+  const [cargando, setCargando] = useState(false);
+  const anio = q?.y;
+  const id = q?.id;
+  useEffect(() => {
+    if (!activo || anio === undefined || !id) {
+      setHtml(null);
+      return;
+    }
+    let vivo = true;
+    setCargando(true);
+    cargarExplicaciones(anio)
+      .then((m) => vivo && setHtml(m[id] ?? null))
+      .catch(() => vivo && setHtml(null))
+      .finally(() => vivo && setCargando(false));
+    return () => {
+      vivo = false;
+    };
+  }, [activo, anio, id]);
+  return { html, cargando };
+}

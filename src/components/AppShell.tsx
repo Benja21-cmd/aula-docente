@@ -1,143 +1,165 @@
 import { Link, useRouterState } from "@tanstack/react-router";
-import { ArrowRight, Menu, X } from "lucide-react";
-import { useState, type ReactNode } from "react";
+import {
+  ArrowRight,
+  BookOpen,
+  Flame,
+  Home,
+  ListChecks,
+  Menu,
+  Target,
+  Timer,
+  TrendingUp,
+  X,
+  Zap,
+} from "lucide-react";
+import { useEffect, useState, type ReactNode } from "react";
 import { Button } from "@/components/ui/button";
-import brandIcon from "@/assets/krentia-icon.png.asset.json";
+import { Logo } from "@/components/Logo";
+import { nivelDe, rachaDias, useProgreso } from "@/lib/progress";
 
-const NAV_ITEMS = [
-  { to: "/" as const, label: "Inicio" },
-  { to: "/especialidades" as const, label: "Especialidades" },
-  { to: "/biblioteca" as const, label: "Biblioteca" },
-  { to: "/temario" as const, label: "Temario" },
-  { to: "/practicar" as const, label: "Ejercicios" },
-  { to: "/ensayo" as const, label: "Ensayo" },
+const PRINCIPALES = [
+  { to: "/" as const, label: "Inicio", icon: Home },
+  { to: "/biblioteca" as const, label: "Estudiar", icon: BookOpen },
+  { to: "/practicar" as const, label: "Practicar", icon: Target },
+  { to: "/ensayo" as const, label: "Ensayo", icon: Timer },
+  { to: "/progreso" as const, label: "Progreso", icon: TrendingUp },
 ];
 
+const SECUNDARIAS = [
+  { to: "/temario" as const, label: "Temario", icon: ListChecks },
+  { to: "/especialidades" as const, label: "Especialidades", icon: Home },
+];
+
+const NAV_ITEMS = [...PRINCIPALES, ...SECUNDARIAS];
+
 const BRAND_FEATURES = [
-  "Estudio por especialidad",
+  "Estudio por eje temático",
   "Retroalimentación inmediata",
   "Ensayos cronometrados",
 ];
 
+function activa(pathname: string, to: string) {
+  return to === "/" ? pathname === "/" : pathname.startsWith(to);
+}
+
+function Insignias() {
+  const p = useProgreso();
+  // El progreso vive en el dispositivo: se muestra tras hidratar para no desfasar el HTML.
+  const [listo, setListo] = useState(false);
+  useEffect(() => setListo(true), []);
+  if (!listo) return <div className="h-9 w-16" aria-hidden="true" />;
+  const racha = rachaDias(p.dias);
+  const nivel = nivelDe(p.xp);
+  return (
+    <Link
+      to="/progreso"
+      className="flex items-center gap-3 text-sm font-bold tabular-nums"
+      aria-label={`Racha de ${racha} días, ${p.xp} puntos, nivel ${nivel.nivel}`}
+    >
+      <span
+        className={`flex items-center gap-1 ${racha > 0 ? "text-highlight" : "text-muted-foreground"}`}
+      >
+        <Flame className="h-4 w-4" aria-hidden="true" />
+        {racha}
+      </span>
+      <span className="flex items-center gap-1 text-foreground">
+        <Zap className="h-4 w-4" aria-hidden="true" />
+        {p.xp}
+      </span>
+    </Link>
+  );
+}
+
 export function AppShell({ children }: { children: ReactNode }) {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const [menuOpen, setMenuOpen] = useState(false);
+  // En pruebas y ensayos en curso la barra inferior estorba: la ruta de ensayo la oculta.
+  const enEnsayo = pathname.startsWith("/ensayo");
 
   return (
     <div className="flex min-h-screen flex-col bg-background text-foreground">
       <header className="sticky top-0 z-30 border-b border-border bg-background">
-        <div className="mx-auto grid h-20 max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-4 sm:px-6 xl:flex xl:justify-between">
+        <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6 xl:h-16">
           <Link
             to="/"
             className="flex min-w-0 items-center gap-3"
             onClick={() => setMenuOpen(false)}
           >
-            <img
-              src={brandIcon.url}
-              alt=""
-              width={40}
-              height={40}
-              className="h-10 w-10 shrink-0 rounded-lg"
-            />
-            <div className="min-w-0 leading-tight">
-              <span className="block font-display text-xl font-bold tracking-[0.12em] text-foreground">
-                KRENTIA
-              </span>
-              <span className="mt-1 block text-[9px] font-semibold uppercase tracking-[0.13em] text-muted-foreground">
-                Práctica y aprendizaje ágil
-              </span>
-            </div>
+            <Logo size={34} className="shrink-0" />
+            <span className="font-display text-lg font-extrabold tracking-[0.08em] text-foreground">
+              KRENTIA
+            </span>
           </Link>
 
           <nav className="hidden items-center gap-1 xl:flex" aria-label="Navegación principal">
-            {NAV_ITEMS.map(({ to, label }) => {
-              const active = to === "/" ? pathname === to : pathname.startsWith(to);
-              return (
-                <Link
-                  key={to}
-                  to={to}
-                  className={`whitespace-nowrap border-b-2 px-2.5 py-2 text-sm font-medium transition-colors ${
-                    active
-                      ? "border-primary text-primary"
-                      : "border-transparent text-muted-foreground hover:text-foreground"
-                  }`}
-                >
-                  {label}
-                </Link>
-              );
-            })}
+            {NAV_ITEMS.map(({ to, label }) => (
+              <Link
+                key={to}
+                to={to}
+                className={`whitespace-nowrap border-b-2 px-2.5 py-2 text-sm font-semibold transition-colors ${
+                  activa(pathname, to)
+                    ? "border-highlight text-foreground"
+                    : "border-transparent text-muted-foreground hover:text-foreground"
+                }`}
+              >
+                {label}
+              </Link>
+            ))}
           </nav>
 
-          <div className="hidden shrink-0 xl:block">
-            <Button asChild variant="highlight" className="h-10 shrink-0 px-5">
-              <Link to="/practicar">
-                <ArrowRight className="h-4 w-4" />
-                Empezar a practicar
-              </Link>
+          <div className="flex items-center gap-2">
+            <Insignias />
+            <Button
+              variant="ghost"
+              size="icon"
+              type="button"
+              aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}
+              aria-expanded={menuOpen}
+              onClick={() => setMenuOpen((prev) => !prev)}
+              className="h-10 w-10 xl:hidden"
+            >
+              {menuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </Button>
           </div>
-
-          <Button
-            variant="outline"
-            size="icon"
-            type="button"
-            aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}
-            aria-expanded={menuOpen}
-            onClick={() => setMenuOpen((prev) => !prev)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-border bg-background text-foreground xl:hidden"
-          >
-            {menuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-          </Button>
         </div>
 
         {menuOpen && (
           <nav
             aria-label="Menú móvil"
-            className="border-t border-border bg-surface px-4 py-4 xl:hidden"
+            className="border-t border-border bg-background px-4 py-3 xl:hidden"
           >
-            <div className="flex flex-col gap-1.5">
-              {NAV_ITEMS.map(({ to, label }) => {
-                const active = to === "/" ? pathname === to : pathname.startsWith(to);
-                return (
-                  <Link
-                    key={to}
-                    to={to}
-                    onClick={() => setMenuOpen(false)}
-                    className={`rounded-md px-4 py-2.5 text-sm font-medium ${
-                      active ? "bg-primary-soft text-primary" : "text-foreground hover:bg-muted"
-                    }`}
-                  >
-                    {label}
-                  </Link>
-                );
-              })}
-              <Button asChild variant="highlight" className="mt-2 h-11">
-                <Link to="/practicar" onClick={() => setMenuOpen(false)}>
-                  <ArrowRight className="h-4 w-4" />
-                  Empezar a practicar
+            <div className="mx-auto flex max-w-6xl flex-col gap-1.5">
+              {NAV_ITEMS.map(({ to, label }) => (
+                <Link
+                  key={to}
+                  to={to}
+                  onClick={() => setMenuOpen(false)}
+                  className={`border-b border-border px-1 py-3.5 text-base font-semibold ${
+                    activa(pathname, to) ? "text-foreground" : "text-muted-foreground"
+                  }`}
+                >
+                  {label}
                 </Link>
-              </Button>
+              ))}
             </div>
           </nav>
         )}
       </header>
 
-      <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:px-6 md:py-10">
+      <main
+        className={`mx-auto w-full max-w-6xl flex-1 px-4 py-5 sm:px-6 md:py-10 ${
+          enEnsayo ? "" : "pb-28 xl:pb-10"
+        }`}
+      >
         {children}
       </main>
 
       <footer className="border-t-4 border-foreground bg-background">
-        <div className="mx-auto max-w-6xl px-4 pb-7 pt-12 sm:px-6 sm:pt-14">
+        <div className="mx-auto max-w-6xl px-4 pb-24 pt-12 sm:px-6 sm:pt-14 xl:pb-7">
           <div className="grid gap-12 md:grid-cols-2 md:gap-x-12 lg:grid-cols-[1.1fr_0.85fr_1fr] lg:gap-16">
             <div>
               <Link to="/" className="inline-flex items-center gap-3" aria-label="KRENTIA, inicio">
-                <img
-                  src={brandIcon.url}
-                  alt=""
-                  width={48}
-                  height={48}
-                  className="h-12 w-12 rounded-lg"
-                />
+                <Logo size={48} />
                 <span>
                   <span className="block font-display text-xl font-bold tracking-[0.16em] text-foreground">
                     KRENTIA
@@ -187,8 +209,8 @@ export function AppShell({ children }: { children: ReactNode }) {
               </h2>
               <div className="mt-4 border-t border-border pt-5">
                 <p className="text-sm leading-7 text-muted-foreground">
-                  Revisa las fichas por eje temático y consulta los temarios y pruebas ECEP de
-                  2018 a 2024.
+                  Fichas por eje temático y pruebas ECEP de 2017 a 2024 con su explicación paso a
+                  paso.
                 </p>
                 <Button asChild variant="outline" className="mt-5 h-11 px-5">
                   <Link to="/biblioteca">
@@ -217,6 +239,39 @@ export function AppShell({ children }: { children: ReactNode }) {
           </div>
         </div>
       </footer>
+
+      {!enEnsayo && (
+        <nav
+          aria-label="Navegación inferior"
+          className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-background pb-[env(safe-area-inset-bottom)] xl:hidden"
+        >
+          <ul className="mx-auto grid max-w-lg grid-cols-5">
+            {PRINCIPALES.map(({ to, label, icon: Icon }) => {
+              const on = activa(pathname, to);
+              return (
+                <li key={to}>
+                  <Link
+                    to={to}
+                    className={`relative flex flex-col items-center gap-0.5 px-1 pb-2 pt-3 text-[11px] font-semibold transition-colors ${
+                      on ? "text-foreground" : "text-muted-foreground"
+                    }`}
+                    aria-current={on ? "page" : undefined}
+                  >
+                    <span
+                      aria-hidden="true"
+                      className={`absolute inset-x-5 top-0 h-[3px] origin-center rounded-b bg-highlight transition-transform duration-200 ${
+                        on ? "scale-x-100" : "scale-x-0"
+                      }`}
+                    />
+                    <Icon className="h-5 w-5" aria-hidden="true" />
+                    {label}
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </nav>
+      )}
     </div>
   );
 }

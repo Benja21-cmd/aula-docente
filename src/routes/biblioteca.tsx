@@ -1,124 +1,304 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight } from "lucide-react";
-import { useState } from "react";
-import { getStudyContent, specialtySearch } from "@/data/catalog";
-import { Button } from "@/components/ui/button";
+import { useHidratado } from "@/hooks/use-hidratado";
+import {
+  ArrowRight,
+  Boxes,
+  Briefcase,
+  Check,
+  ChevronDown,
+  ClipboardList,
+  GraduationCap,
+  Lightbulb,
+  QrCode,
+  ShieldAlert,
+  Truck,
+  Warehouse,
+} from "lucide-react";
+import { useEffect, useRef, useState, type ComponentType } from "react";
+import { enumerado, texto } from "@/lib/busqueda";
 import { ContentEmpty } from "@/components/ContentEmpty";
+import { Button } from "@/components/ui/button";
+import { especialidadValida, getStudyContent, specialtySearch } from "@/data/catalog";
+import { AREAS, areaAccent, areaSoft, type Area, type AreaId } from "@/data/ecep/areas";
+import { conteoPorArea } from "@/data/bank";
+import { marcarFicha, useProgreso } from "@/lib/progress";
+
+const ejeIds = AREAS.map((a) => a.id) as [AreaId, ...AreaId[]];
 
 export const Route = createFileRoute("/biblioteca")({
-  validateSearch: specialtySearch,
+  validateSearch: (search: {
+    especialidad?: string | undefined;
+    eje?: AreaId | undefined;
+    ficha?: string | undefined;
+  }): {
+    especialidad?: string | undefined;
+    eje?: AreaId | undefined;
+    ficha?: string | undefined;
+  } => ({
+    ...specialtySearch(search),
+    eje: enumerado(search.eje, ejeIds),
+    ficha: texto(search.ficha),
+  }),
   head: () => ({
     meta: [
-      { title: "Biblioteca de estudio — KRENTIA" },
+      { title: "Estudiar — KRENTIA · Logística TP" },
       {
         name: "description",
         content:
-          "Consulta las fichas de estudio y el material disponible por especialidad en KRENTIA.",
+          "Fichas de estudio por eje temático con lo esencial de cada contenido que evalúa la ECEP.",
       },
-      { property: "og:title", content: "Biblioteca de estudio — KRENTIA" },
+      { property: "og:title", content: "Estudiar — KRENTIA" },
       {
         property: "og:description",
-        content: "Material organizado por especialidad y eje temático.",
+        content: "Resúmenes claros por eje, con las reglas y fórmulas que más se preguntan.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
-  component: LibraryPage,
+  component: BibliotecaPage,
 });
-function LibraryPage() {
-  const { especialidad } = Route.useSearch();
-  const { specialty, areas } = getStudyContent(especialidad);
-  const [query, setQuery] = useState("");
-  const [axis, setAxis] = useState("all");
-  const cards = areas.flatMap((area) => area.cards.map((card) => ({ ...card, area })));
-  const filtered = cards.filter(
-    (c) =>
-      (axis === "all" || c.area.id === axis) &&
-      `${c.title} ${c.summary}`.toLocaleLowerCase("es").includes(query.toLocaleLowerCase("es")),
+
+const ICONOS: Record<Area["icono"], ComponentType<{ className?: string }>> = {
+  warehouse: Warehouse,
+  boxes: Boxes,
+  clipboard: ClipboardList,
+  truck: Truck,
+  barcode: QrCode,
+  shield: ShieldAlert,
+  briefcase: Briefcase,
+  graduation: GraduationCap,
+};
+
+function BibliotecaPage() {
+  const buscado = Route.useSearch();
+  const { especialidad, eje, ficha } = useHidratado() ? buscado : ({} as typeof buscado);
+  const id = especialidadValida(especialidad);
+  const { specialty, areas } = getStudyContent(id);
+  if (!areas.length) return <ContentEmpty name={specialty?.name ?? "esta especialidad"} />;
+  const actual = areas.find((a) => a.id === eje);
+  return actual ? <Eje area={actual} fichaAbierta={ficha} /> : <Indice />;
+}
+
+function Indice() {
+  const { areas } = getStudyContent(especialidadValida(Route.useSearch().especialidad));
+  const progreso = useProgreso();
+  const preguntas = conteoPorArea();
+  const total = areas.reduce((s, a) => s + a.fichas.length, 0);
+  const vistas = areas.reduce(
+    (s, a) => s + a.fichas.filter((f) => progreso.fichasVistas.includes(`${a.id}/${f.id}`)).length,
+    0,
   );
+
   return (
     <div className="space-y-8">
       <header className="space-y-2">
-        <h1 className="text-3xl font-semibold">Biblioteca de estudio</h1>
+        <h1 className="text-4xl sm:text-5xl">Estudiar</h1>
         <p className="text-muted-foreground">
-          {specialty?.name ?? "Especialidad no encontrada"} · Fichas de repaso
+          Ocho ejes, con lo esencial de cada uno. Lee una ficha, y después compruébalo practicando
+          con preguntas reales.
+        </p>
+        <p className="text-sm font-semibold">
+          {vistas} de {total} fichas leídas
         </p>
       </header>
-      {areas.length === 0 ? (
-        <ContentEmpty name={specialty?.name ?? "esta especialidad"} />
-      ) : (
-        <>
-          <div className="grid gap-3 sm:grid-cols-[minmax(0,1fr)_auto]">
-            <input
-              type="search"
-              aria-label="Buscar material"
-              placeholder="Buscar material de estudio"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              className="min-w-0 rounded-lg border border-input bg-card px-4 py-3 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/25"
-            />
-            <select
-              aria-label="Filtrar por eje"
-              value={axis}
-              onChange={(e) => setAxis(e.target.value)}
-              className="min-w-0 max-w-full rounded-lg border border-input bg-card px-4 py-3 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/25 sm:max-w-72"
-            >
-              <option value="all">Todos los ejes</option>
-              {areas.map((a) => (
-                <option key={a.id} value={a.id}>
-                  {a.title}
-                </option>
-              ))}
-            </select>
-          </div>
-          <p className="text-sm text-muted-foreground">
-            {filtered.length} fichas disponibles · Material de práctica de KRENTIA
-          </p>
-          <div className="grid gap-4 sm:grid-cols-2">
-            {filtered.map((card) => (
-              <article
-                key={card.id}
-                className="rounded-lg border border-border bg-card p-5 space-y-3"
+
+      <ul className="grid gap-x-12 sm:grid-cols-2">
+        {areas.map((a) => {
+          const leidas = a.fichas.filter((f) =>
+            progreso.fichasVistas.includes(`${a.id}/${f.id}`),
+          ).length;
+          return (
+            <li key={a.id} className="border-b border-border">
+              <Link
+                to="/biblioteca"
+                search={(prev) => ({ ...prev, eje: a.id, ficha: undefined })}
+                className="group flex h-full flex-col gap-3 py-5"
               >
-                <p className="text-xs font-semibold text-primary">{card.area.title}</p>
-                <h2 className="text-lg font-semibold">{card.title}</h2>
-                <p className="text-sm text-muted-foreground">{card.summary}</p>
-                <Button asChild variant="outline">
-                  <Link
-                    to="/temario"
-                    search={{ especialidad: specialty?.id, eje: card.area.id, ficha: card.id }}
+                <span className="space-y-1">
+                  <span className="block text-lg font-bold leading-snug group-hover:underline group-hover:underline-offset-4">
+                    {a.nombre}
+                  </span>
+                  <span className="block text-sm leading-6 text-muted-foreground">
+                    {a.descripcion}
+                  </span>
+                </span>
+                <span className="mt-auto space-y-2">
+                  <span className="flex items-center justify-between text-xs text-muted-foreground">
+                    <span>
+                      {leidas} de {a.fichas.length} fichas
+                    </span>
+                    <span>{preguntas[a.id]} preguntas</span>
+                  </span>
+                  <span className="block h-[3px] overflow-hidden rounded-full bg-border">
+                    <span
+                      className="block h-full rounded-full transition-[width] duration-700"
+                      style={{
+                        width: `${(leidas / a.fichas.length) * 100}%`,
+                        background: areaAccent(a.hue),
+                      }}
+                    />
+                  </span>
+                </span>
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
+
+function Eje({
+  area,
+  fichaAbierta,
+}: {
+  area: ReturnType<typeof getStudyContent>["areas"][number];
+  fichaAbierta: string | undefined;
+}) {
+  const progreso = useProgreso();
+  const navigate = Route.useNavigate();
+  const [abierta, setAbierta] = useState<string | null>(fichaAbierta ?? area.fichas[0]?.id ?? null);
+  const refs = useRef<Record<string, HTMLElement | null>>({});
+  const Icono = ICONOS[area.icono];
+
+  useEffect(() => {
+    setAbierta(fichaAbierta ?? area.fichas[0]?.id ?? null);
+  }, [area.id, fichaAbierta, area.fichas]);
+
+  useEffect(() => {
+    if (fichaAbierta)
+      refs.current[fichaAbierta]?.scrollIntoView({ block: "start", behavior: "smooth" });
+  }, [fichaAbierta]);
+
+  const alternar = (id: string) => {
+    const nueva = abierta === id ? null : id;
+    setAbierta(nueva);
+    navigate({ search: (prev) => ({ ...prev, ficha: nueva ?? undefined }), replace: true });
+  };
+
+  const leidas = area.fichas.filter((f) =>
+    progreso.fichasVistas.includes(`${area.id}/${f.id}`),
+  ).length;
+
+  return (
+    <div className="space-y-6">
+      <Link
+        to="/biblioteca"
+        search={(prev) => ({ ...prev, eje: undefined, ficha: undefined })}
+        className="text-sm font-semibold text-muted-foreground hover:text-foreground"
+      >
+        ← Todos los ejes
+      </Link>
+
+      <header className="space-y-2">
+        <h1 className="text-3xl leading-tight sm:text-4xl">{area.nombre}</h1>
+        <p className="max-w-[56ch] text-muted-foreground">{area.descripcion}</p>
+        <p className="flex items-center gap-2 text-sm font-semibold">
+          <span
+            aria-hidden="true"
+            className="h-2 w-2 rounded-full"
+            style={{ background: areaAccent(area.hue) }}
+          />
+          {leidas} de {area.fichas.length} fichas leídas
+        </p>
+      </header>
+
+      <ul className="divide-y divide-border border-y border-border">
+        {area.fichas.map((f, idx) => {
+          const clave = `${area.id}/${f.id}`;
+          const leida = progreso.fichasVistas.includes(clave);
+          const on = abierta === f.id;
+          return (
+            <li
+              key={f.id}
+              ref={(el) => {
+                refs.current[f.id] = el;
+              }}
+              className="scroll-mt-24"
+            >
+              <button
+                type="button"
+                aria-expanded={on}
+                onClick={() => alternar(f.id)}
+                className="flex w-full items-center gap-3 py-4 text-left"
+              >
+                <span
+                  className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-[1.5px] text-sm font-bold ${
+                    leida
+                      ? "border-success bg-success text-success-foreground"
+                      : "border-foreground/40"
+                  }`}
+                >
+                  {leida ? <Check className="h-4 w-4" aria-label="Leída" /> : idx + 1}
+                </span>
+                <span className="min-w-0 flex-1 font-bold leading-snug">{f.titulo}</span>
+                <ChevronDown
+                  className={`h-5 w-5 shrink-0 transition-transform ${on ? "rotate-180" : ""}`}
+                />
+              </button>
+              {on && (
+                <div className="space-y-4 pb-6 pl-11">
+                  <p className="max-w-[60ch] leading-7">{f.resumen}</p>
+                  <ul className="space-y-2.5">
+                    {f.puntos.map((p) => (
+                      <li key={p} className="flex gap-3 leading-7">
+                        <span
+                          aria-hidden="true"
+                          className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full"
+                          style={{ background: areaAccent(area.hue) }}
+                        />
+                        <span>{p}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  {f.recuerda && (
+                    <p
+                      className="max-w-[60ch] border-l-[3px] pl-4 text-sm font-semibold leading-6"
+                      style={{ borderColor: areaAccent(area.hue) }}
+                    >
+                      <span className="block text-xs font-bold text-muted-foreground">
+                        Para recordar
+                      </span>
+                      {f.recuerda}
+                    </p>
+                  )}
+                  <Button
+                    variant={leida ? "outline" : "default"}
+                    className="h-11"
+                    disabled={leida}
+                    onClick={() => marcarFicha(clave)}
                   >
-                    Leer ficha <ArrowRight />
-                  </Link>
-                </Button>
-              </article>
-            ))}
-          </div>
-          {filtered.length === 0 && (
-            <p className="py-8 text-center text-muted-foreground">
-              No hay material que coincida con tu búsqueda.
-            </p>
-          )}
-        </>
-      )}
-      <section className="space-y-2 rounded-lg border border-border bg-surface p-5">
-        <h2 className="text-xl font-semibold">Temarios y pruebas ECEP · 2018–2024</h2>
-        <p className="text-sm text-muted-foreground">
-          Aún no hay documentos oficiales publicados para esta especialidad.
-        </p>
-        <p className="text-sm text-muted-foreground">
-          El CPEIP del Ministerio de Educación publica material de preparación; la Agencia de
-          Calidad de la Educación aplica la ECEP.
-        </p>
-        <a
-          href="https://www.cpeip.cl/faqs/los-as-docentes-tienen-acceso-a-material-para-preparar-esta-evaluacion/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex text-sm font-semibold text-primary underline"
-        >
-          Consultar la fuente oficial
-        </a>
+                    {leida ? (
+                      <>
+                        <Check /> Ficha leída
+                      </>
+                    ) : (
+                      "Entendido (+5 XP)"
+                    )}
+                  </Button>
+                </div>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+
+      <section className="flex flex-col items-start justify-between gap-4 rounded-lg bg-surface p-5 sm:flex-row sm:items-center">
+        <div>
+          <p className="font-bold">¿Listo para comprobarlo?</p>
+          <p className="text-sm text-muted-foreground">
+            Practica este eje con preguntas reales de la ECEP.
+          </p>
+        </div>
+        <Button asChild variant="highlight" className="h-12 w-full sm:w-auto">
+          <Link
+            to="/practicar"
+            search={(prev) => ({ especialidad: prev.especialidad, eje: area.id })}
+          >
+            Practicar este eje
+          </Link>
+        </Button>
       </section>
     </div>
   );

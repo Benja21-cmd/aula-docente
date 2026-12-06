@@ -52,7 +52,7 @@ function SpecialtyPage() {
         {(
           [
             { to: "/temario", title: "Temario", icon: BookOpen },
-            { to: "/biblioteca", title: "Biblioteca", icon: Library },
+            { to: "/biblioteca", title: "Estudiar", icon: Library },
             { to: "/practicar", title: "Practicar", icon: ListChecks },
             { to: "/ensayo", title: "Ensayo", icon: Timer },
           ] as const
@@ -75,15 +75,15 @@ function SpecialtyPage() {
           {areas.map((area) => (
             <div key={area.id} className="border-b border-border py-4">
               <span className="inline-block rounded bg-primary-soft px-2 py-0.5 text-xs font-semibold text-primary">
-                {area.code}
+                {area.corto}
               </span>
-              <h3 className="mt-2 font-semibold">{area.title}</h3>
-              <p className="text-sm text-muted-foreground">{area.description}</p>
+              <h3 className="mt-2 font-semibold">{area.nombre}</h3>
+              <p className="text-sm text-muted-foreground">{area.descripcion}</p>
             </div>
           ))}
           <p className="text-sm text-muted-foreground">
-            Material de práctica de KRENTIA. Los documentos oficiales se incorporarán cuando estén
-            disponibles.
+            Preguntas oficiales de la ECEP (2017 a 2024); fichas de estudio y explicaciones de
+            KRENTIA.
           </p>
         </section>
       )}

@@ -44,6 +44,23 @@ function isH3SwallowedErrorBody(body: string): boolean {
   }
 }
 
+// El HTML de las páginas es igual para todas las personas (el avance vive en el navegador), así
+// que la CDN de Netlify puede guardarlo y responder sin despertar el servidor. Cada nueva
+// publicación vacía esa caché sola; el navegador siempre revalida.
+function cacheDePagina(request: Request, response: Response): Response {
+  const esHtml = (response.headers.get("content-type") ?? "").includes("text/html");
+  if (request.method !== "GET" || response.status !== 200 || !esHtml) return response;
+  const url = new URL(request.url);
+  if (url.search) return response;
+  const copia = new Response(response.body, response);
+  copia.headers.set("cache-control", "public, max-age=0, must-revalidate");
+  copia.headers.set(
+    "netlify-cdn-cache-control",
+    "public, s-maxage=3600, stale-while-revalidate=86400, durable",
+  );
+  return copia;
+}
+
 // Hosting compresses every response at the edge. Never compress a body (gzip, brotli,
 // CompressionStream) or set content-encoding here or in a server route: the body gets encoded
 // twice and renders garbled.
@@ -51,8 +68,10 @@ export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
       const handler = await getServerEntry();
-      const response = await handler.fetch(request, env, ctx);
-      return await normalizeCatastrophicSsrResponse(response);
+      const response = await normalizeCatastrophicSsrResponse(
+        await handler.fetch(request, env, ctx),
+      );
+      return cacheDePagina(request, response);
     } catch (error) {
       console.error(error);
       return new Response(renderErrorPage(), {
