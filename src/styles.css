@@ -301,6 +301,12 @@
 .prose-ecep math {
   font-size: 1.05em;
 }
+/* Las fórmulas largas se desplazan dentro de su línea en vez de ensanchar toda la página. */
+.prose-ecep p:has(> math[display="block"]) {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
 
 /* Hoja de respuestas: las burbujas aparecen una vez, fila por fila. */
 @keyframes burbuja-entra {

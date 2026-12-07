@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useHidratado } from "@/hooks/use-hidratado";
-import { RotateCcw } from "lucide-react";
+import { ArrowRight, RotateCcw } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { entero, enumerado } from "@/lib/busqueda";
 import { ContentEmpty } from "@/components/ContentEmpty";
@@ -70,6 +70,14 @@ function PracticarPage() {
 
 const TAMANOS = [5, 10, 20] as const;
 
+type Sesion = { modo: Modo; eje?: AreaId | undefined; anio?: number | undefined };
+
+const DESCRIPCION: Record<Modo, string> = {
+  rapida: "Mezcla preguntas que aún no ves con las que fallaste.",
+  errores: "Las que fallaste, con las alternativas en otro orden.",
+  marcadas: "Las que guardaste con el marcador.",
+};
+
 function Practica({
   eje,
   modo,
@@ -84,9 +92,11 @@ function Practica({
   const [ronda, setRonda] = useState<{
     preguntas: Pregunta[];
     ordenes: Record<string, number[]>;
+    sesion: Sesion;
   } | null>(null);
   const [tam, setTam] = useState<(typeof TAMANOS)[number]>(10);
   const modoActual: Modo = modo ?? "rapida";
+  const actual: Sesion = { modo: modoActual, eje, anio };
 
   const disponibles = useMemo(
     () => candidatas({ modo: modoActual, eje, anio }, progreso).length,
@@ -94,11 +104,12 @@ function Practica({
   );
 
   /** En «Mis errores» las preguntas vuelven con las alternativas en otro orden. */
-  const nuevaRonda = () => {
-    const preguntas = armarSesion({ modo: modoActual, eje, anio }, progreso, tam);
+  const iniciar = (sesion: Sesion) => {
+    const preguntas = armarSesion(sesion, progreso, tam);
     setRonda({
       preguntas,
-      ordenes: modoActual === "errores" ? ordenesPara(preguntas) : {},
+      ordenes: sesion.modo === "errores" ? ordenesPara(preguntas) : {},
+      sesion,
     });
   };
 
@@ -119,193 +130,173 @@ function Practica({
         preguntas={ronda.preguntas}
         ordenes={ronda.ordenes}
         alSalir={() => setRonda(null)}
-        alRepetir={nuevaRonda}
+        alRepetir={() => iniciar(ronda.sesion)}
       />
     );
   }
 
   const porArea = conteoPorArea();
   const errores = PUNTUABLES.filter((q) => progreso.respuestas[q.id]?.ok === false).length;
-  const total = dominio(
-    progreso,
-    PUNTUABLES.map((q) => q.id),
-  );
+  const marcadas = progreso.marcadas.length;
+  const cuantas = Math.min(tam, disponibles);
+  const filtros = [
+    eje ? AREAS.find((a) => a.id === eje)?.nombre : null,
+    anio ? `Prueba ${anio}` : null,
+  ]
+    .filter(Boolean)
+    .join(", ");
+
+  const textoBoton =
+    modoActual === "errores"
+      ? `Repasar mis errores (${cuantas})`
+      : modoActual === "marcadas"
+        ? `Practicar mis marcadas (${cuantas})`
+        : `Empezar ronda de ${cuantas || tam} preguntas`;
+
+  // Otras formas de practicar: solo se ofrecen las que tienen algo que mostrar.
+  const otras: { modo: Modo; texto: string; cantidad: number | null }[] = [
+    ...(modoActual !== "rapida"
+      ? [{ modo: "rapida" as const, texto: "Ronda mixta", cantidad: null }]
+      : []),
+    ...(modoActual !== "errores" && errores > 0
+      ? [{ modo: "errores" as const, texto: "Repasar mis errores", cantidad: errores }]
+      : []),
+    ...(modoActual !== "marcadas" && marcadas > 0
+      ? [{ modo: "marcadas" as const, texto: "Practicar mis marcadas", cantidad: marcadas }]
+      : []),
+  ];
 
   return (
-    <div className="space-y-8">
+    <div className="mx-auto max-w-2xl space-y-8">
       <header className="space-y-2">
         <h1 className="text-4xl sm:text-5xl">Practicar</h1>
         <p className="text-muted-foreground">
-          Preguntas reales de la ECEP, de a una. Respondes, ves si acertaste y entiendes el porqué
-          al instante.
+          Responde una pregunta a la vez. Al instante ves si acertaste y por qué.
         </p>
       </header>
 
-      <section aria-labelledby="que-practicar" className="space-y-1">
-        <h2 id="que-practicar" className="text-lg font-extrabold">
-          Qué practicar
-        </h2>
-        <div
-          role="radiogroup"
-          aria-label="Qué practicar"
-          className="grid divide-y divide-border border-y border-border sm:grid-cols-3 sm:divide-x sm:divide-y-0"
+      <section className="space-y-3">
+        <Button
+          variant="highlight"
+          className="h-14 w-full text-base font-bold sm:w-auto sm:px-10"
+          disabled={disponibles === 0}
+          onClick={() => iniciar(actual)}
         >
-          <OpcionModo
-            activo={modoActual === "rapida"}
-            onClick={() => ir({ modo: undefined })}
-            titulo="Ronda mixta"
-            detalle="Prioriza lo que aún no ves o fallaste"
-          />
-          <OpcionModo
-            activo={modoActual === "errores"}
-            onClick={() => ir({ modo: "errores" })}
-            titulo="Mis errores"
-            detalle={
-              errores > 0
-                ? `${errores} por repasar`
-                : "Aquí aparecen las que falles, para repasarlas"
-            }
-            deshabilitado={errores === 0}
-          />
-          <OpcionModo
-            activo={modoActual === "marcadas"}
-            onClick={() => ir({ modo: "marcadas" })}
-            titulo="Marcadas"
-            detalle={
-              progreso.marcadas.length > 0
-                ? `${progreso.marcadas.length} guardadas`
-                : "Guarda preguntas con el marcador mientras practicas"
-            }
-            deshabilitado={progreso.marcadas.length === 0}
-          />
-        </div>
+          {textoBoton}
+        </Button>
+        <p className="text-sm text-muted-foreground">{DESCRIPCION[modoActual]}</p>
+        {filtros && (
+          <p className="text-sm">
+            <span className="font-semibold">Solo: {filtros}.</span>{" "}
+            <button
+              type="button"
+              onClick={() => ir({ eje: undefined, anio: undefined })}
+              className="font-semibold underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+            >
+              Quitar
+            </button>
+          </p>
+        )}
+        {disponibles === 0 && (
+          <p className="text-sm font-semibold">
+            No hay preguntas con esta selección. Cambia el eje o el año.
+          </p>
+        )}
       </section>
 
-      <section aria-labelledby="eje" className="space-y-3">
-        <h2 id="eje" className="text-lg font-extrabold">
-          Eje temático
-        </h2>
-        <div className="flex flex-wrap gap-2">
-          <Filtro activo={!eje} onClick={() => ir({ eje: undefined })}>
-            Todos
-          </Filtro>
-          {AREAS.map((a) => {
-            const d = dominio(
-              progreso,
-              PUNTUABLES.filter((q) => q.a === a.id).map((q) => q.id),
-            );
-            return (
-              <Filtro
-                key={a.id}
-                activo={eje === a.id}
-                onClick={() => ir({ eje: a.id })}
-                color={a.hue}
-              >
-                {a.corto}
-                <span className="ml-1.5 text-[11px] opacity-70">
-                  {d.dominadas}/{porArea[a.id]}
-                </span>
-              </Filtro>
-            );
-          })}
-        </div>
-      </section>
-
-      <section aria-labelledby="anio" className="space-y-3">
-        <h2 id="anio" className="text-lg font-extrabold">
-          Prueba de un año
-        </h2>
-        <div className="flex flex-wrap gap-2">
-          <Filtro activo={!anio} onClick={() => ir({ anio: undefined })}>
-            Todos los años
-          </Filtro>
-          {ANIOS.map((y) => (
-            <Filtro key={y} activo={anio === y} onClick={() => ir({ anio: y })}>
-              {y}
-            </Filtro>
-          ))}
-        </div>
-      </section>
-
-      <p className="text-center text-sm text-muted-foreground">
-        {disponibles} preguntas disponibles con estos filtros
-        {disponibles === 0 && ". Cambia el eje o el año."}
-      </p>
-      <p className="text-center text-xs text-muted-foreground">
-        Llevas {total.dominadas} de {total.total} dominadas. Una pregunta se domina al acertarla dos
-        veces seguidas.
-      </p>
-
-      <div className="sticky bottom-[4.75rem] z-20 -mx-4 border-t border-border bg-background p-3 sm:mx-0 sm:rounded-lg sm:border xl:bottom-4">
-        <div className="mx-auto flex max-w-2xl items-center gap-2">
-          <div role="radiogroup" aria-label="Tamaño de la ronda" className="flex gap-1.5">
-            {TAMANOS.map((t) => (
+      {otras.length > 0 && (
+        <ul className="divide-y divide-border border-y border-border">
+          {otras.map((o) => (
+            <li key={o.modo}>
               <button
-                key={t}
                 type="button"
-                role="radio"
-                aria-checked={tam === t}
-                aria-label={`${t} preguntas`}
-                onClick={() => setTam(t)}
-                className={`h-12 w-11 rounded-md border text-sm font-bold transition-colors ${
-                  tam === t
-                    ? "border-foreground bg-foreground text-background"
-                    : "border-border bg-background hover:border-foreground/60"
-                }`}
+                onClick={() => iniciar(o.modo === modoActual ? actual : { modo: o.modo })}
+                className="flex w-full items-center justify-between gap-4 py-4 text-left font-semibold"
               >
-                {t}
+                <span>{o.texto}</span>
+                <span className="flex items-center gap-2 text-sm text-muted-foreground">
+                  {o.cantidad !== null && <span className="tabular-nums">{o.cantidad}</span>}
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </span>
               </button>
-            ))}
-          </div>
-          <Button
-            variant="highlight"
-            className="h-12 flex-1 text-base font-bold"
-            disabled={disponibles === 0}
-            onClick={nuevaRonda}
-          >
-            Empezar ronda de {tam}
-          </Button>
-        </div>
-      </div>
-    </div>
-  );
-}
+            </li>
+          ))}
+        </ul>
+      )}
 
-function OpcionModo({
-  activo,
-  onClick,
-  titulo,
-  detalle,
-  deshabilitado,
-}: {
-  activo: boolean;
-  onClick: () => void;
-  titulo: string;
-  detalle: string;
-  deshabilitado?: boolean;
-}) {
-  return (
-    <button
-      type="button"
-      role="radio"
-      aria-checked={activo}
-      disabled={deshabilitado}
-      onClick={onClick}
-      className="flex items-center gap-3.5 px-1 py-4 text-left transition-opacity disabled:cursor-default disabled:opacity-60 sm:px-4"
-    >
-      <span
-        aria-hidden="true"
-        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-[1.5px] transition-colors ${
-          activo ? "border-foreground bg-foreground" : "border-foreground/40"
-        }`}
-      >
-        {activo && <span className="anim-llenar h-2 w-2 rounded-full bg-background" />}
-      </span>
-      <span>
-        <span className="block font-bold">{titulo}</span>
-        <span className="block text-xs text-muted-foreground">{detalle}</span>
-      </span>
-    </button>
+      <details className="group" open={Boolean(filtros)}>
+        <summary className="flex cursor-pointer list-none items-center justify-between py-1 font-semibold">
+          Elegir eje, año o cantidad
+          <span
+            aria-hidden="true"
+            className="text-xl leading-none text-muted-foreground transition-transform group-open:rotate-45"
+          >
+            +
+          </span>
+        </summary>
+
+        <div className="mt-5 space-y-6">
+          <section aria-labelledby="eje" className="space-y-3">
+            <h2 id="eje" className="text-base font-extrabold">
+              Eje temático
+            </h2>
+            <div className="flex flex-wrap gap-2">
+              <Filtro activo={!eje} onClick={() => ir({ eje: undefined })}>
+                Todos
+              </Filtro>
+              {AREAS.map((a) => {
+                const d = dominio(
+                  progreso,
+                  PUNTUABLES.filter((q) => q.a === a.id).map((q) => q.id),
+                );
+                return (
+                  <Filtro
+                    key={a.id}
+                    activo={eje === a.id}
+                    onClick={() => ir({ eje: a.id })}
+                    color={a.hue}
+                  >
+                    {a.corto}
+                    <span className="ml-1.5 text-[11px] opacity-70">
+                      {d.dominadas}/{porArea[a.id]}
+                    </span>
+                  </Filtro>
+                );
+              })}
+            </div>
+          </section>
+
+          <section aria-labelledby="anio" className="space-y-3">
+            <h2 id="anio" className="text-base font-extrabold">
+              Prueba de un año
+            </h2>
+            <div className="flex flex-wrap gap-2">
+              <Filtro activo={!anio} onClick={() => ir({ anio: undefined })}>
+                Todos los años
+              </Filtro>
+              {ANIOS.map((y) => (
+                <Filtro key={y} activo={anio === y} onClick={() => ir({ anio: y })}>
+                  {y}
+                </Filtro>
+              ))}
+            </div>
+          </section>
+
+          <section aria-labelledby="cantidad" className="space-y-3">
+            <h2 id="cantidad" className="text-base font-extrabold">
+              Preguntas por ronda
+            </h2>
+            <div className="flex flex-wrap gap-2">
+              {TAMANOS.map((t) => (
+                <Filtro key={t} activo={tam === t} onClick={() => setTam(t)}>
+                  {t}
+                </Filtro>
+              ))}
+            </div>
+          </section>
+        </div>
+      </details>
+    </div>
   );
 }
 
