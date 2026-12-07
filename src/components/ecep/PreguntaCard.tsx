@@ -114,8 +114,8 @@ export function PreguntaCard({
 
   return (
     <article className="bg-background sm:overflow-hidden sm:rounded-lg sm:border sm:border-border sm:bg-card">
-      <header className="flex items-start gap-2 pb-1 sm:px-6 sm:pt-5">
-        <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-4 gap-y-1 pt-2">
+      <header className="flex items-start gap-2 pb-1 sm:px-5 sm:pt-3">
+        <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-4 gap-y-1 pt-1.5">
           {numero !== undefined && total !== undefined && (
             <span className="text-sm font-extrabold tabular-nums">
               {numero} <span className="font-medium text-muted-foreground">de {total}</span>
@@ -149,9 +149,9 @@ export function PreguntaCard({
         )}
       </header>
 
-      <div className="space-y-6 pt-3 sm:p-6 sm:pt-3">
+      <div className="grid gap-y-4 pt-2 sm:p-5 sm:pt-2 lg:grid-cols-[minmax(0,5fr)_minmax(0,4fr)] lg:grid-rows-[auto_1fr] lg:items-start lg:gap-x-8">
         {esImagen || verOriginal || esHibrido ? (
-          <div className="space-y-3">
+          <div className="space-y-3 lg:col-start-1 lg:row-start-1">
             {(esHibrido && !verOriginal && q.ie ? q.ie : q.img).map((src) => {
               const alt = `Enunciado de la pregunta ${q.n} de la prueba ${q.y}`;
               return (
@@ -165,7 +165,7 @@ export function PreguntaCard({
                   <img
                     src={src}
                     alt={alt}
-                    className="mx-auto h-auto max-h-[70vh] w-full rounded border border-border bg-white object-contain"
+                    className="mx-auto h-auto max-h-[70vh] w-full rounded border border-border bg-white object-contain lg:max-h-[58vh]"
                   />
                   <span className="absolute bottom-2 right-2 flex items-center gap-1.5 rounded bg-foreground/85 px-2.5 py-1.5 text-xs font-semibold text-background">
                     <Search className="h-3.5 w-3.5" aria-hidden="true" /> Toca para ampliar
@@ -175,7 +175,7 @@ export function PreguntaCard({
             })}
           </div>
         ) : (
-          <p className="max-w-[62ch] whitespace-pre-line font-serif text-[1.0625rem] leading-[1.65] sm:text-[1.1875rem]">
+          <p className="max-w-[62ch] whitespace-pre-line font-serif text-[0.9375rem] leading-[1.6] lg:col-start-1 lg:row-start-1 lg:text-base">
             {q.s}
           </p>
         )}
@@ -184,7 +184,7 @@ export function PreguntaCard({
           <button
             type="button"
             onClick={() => setVerOriginal((v) => !v)}
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+            className="inline-flex items-center gap-1.5 justify-self-start self-start text-xs font-semibold text-muted-foreground underline-offset-4 hover:text-foreground hover:underline lg:col-start-1 lg:row-start-2"
           >
             <ImageIcon className="h-3.5 w-3.5" aria-hidden="true" />
             {verOriginal
@@ -198,7 +198,9 @@ export function PreguntaCard({
         <div
           role="radiogroup"
           aria-label="Alternativas"
-          className={esImagen ? "grid grid-cols-2 gap-3 sm:grid-cols-4" : "grid gap-3"}
+          className={`lg:col-start-2 lg:row-span-2 lg:row-start-1 ${
+            esImagen ? "grid grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-2" : "grid gap-2"
+          }`}
         >
           {LETRAS.map((letra, k) => {
             const i = lugar(k);
@@ -233,12 +235,12 @@ export function PreguntaCard({
                 aria-checked={esElegida}
                 disabled={corregida}
                 onClick={() => onElegir(i)}
-                className={`flex min-h-14 items-center gap-3.5 rounded-md border px-3 py-2.5 text-left text-[15px] leading-6 transition-colors active:scale-[0.99] disabled:cursor-default ${clases} ${
+                className={`flex min-h-11 items-center gap-3 rounded-md border px-3 py-2 text-left text-sm leading-5 transition-colors active:scale-[0.99] disabled:cursor-default ${clases} ${
                   esImagen ? "justify-center" : ""
                 }`}
               >
                 <span
-                  className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-[1.5px] text-sm font-bold transition-colors ${burbuja}`}
+                  className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border-[1.5px] text-xs font-bold transition-colors ${burbuja}`}
                 >
                   {corregida && esCorrecta ? (
                     <Check className="h-4 w-4" strokeWidth={3} aria-label="Correcta" />
@@ -262,9 +264,9 @@ export function PreguntaCard({
         {corregida && (
           <section
             aria-live="polite"
-            className={`border-l-[3px] pl-4 ${acerto ? "border-success" : "border-destructive"}`}
+            className={`border-l-[3px] pl-4 lg:col-span-2 ${acerto ? "border-success" : "border-destructive"}`}
           >
-            <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-base font-bold">
+            <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.9375rem] font-bold">
               {acerto
                 ? "¡Correcto!"
                 : elegida === -1

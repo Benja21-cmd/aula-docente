@@ -147,9 +147,9 @@ export function AppShell({ children }: { children: ReactNode }) {
       </header>
 
       <main
-        className={`mx-auto w-full max-w-6xl flex-1 px-4 py-5 sm:px-6 md:py-10 ${
-          enEnsayo ? "" : "pb-28 xl:pb-10"
-        }`}
+        className={`mx-auto w-full max-w-6xl flex-1 px-4 py-5 sm:px-6 ${
+          enEnsayo || pathname.startsWith("/practicar") ? "md:py-5" : "md:py-10"
+        } ${enEnsayo ? "" : "pb-28 xl:pb-10"}`}
       >
         {children}
       </main>

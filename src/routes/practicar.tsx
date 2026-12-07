@@ -381,7 +381,7 @@ function Ronda({
   const aciertos = resultados.filter((r) => r.ok).length;
 
   return (
-    <div className="mx-auto max-w-2xl space-y-4">
+    <div className="mx-auto max-w-2xl space-y-3 lg:max-w-5xl">
       <div className="flex items-center gap-3">
         <button
           type="button"
@@ -436,7 +436,7 @@ function Ronda({
         <div className="sticky bottom-24 z-10 xl:bottom-4">
           <Button
             variant="highlight"
-            className="h-14 w-full text-base font-bold"
+            className="h-12 w-full text-base font-bold"
             onClick={avanzar}
             autoFocus
           >

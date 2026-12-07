@@ -347,8 +347,8 @@ function Rindiendo({
   const poco = restante <= 300;
 
   return (
-    <div className="mx-auto max-w-2xl space-y-4">
-      <div className="sticky top-14 z-20 -mx-4 flex items-center gap-4 border-b border-border bg-background px-4 py-3 sm:mx-0 xl:top-16">
+    <div className="mx-auto max-w-2xl space-y-3 lg:max-w-5xl">
+      <div className="sticky top-14 z-20 -mx-4 flex items-center gap-4 border-b border-border bg-background px-4 py-2 sm:mx-0 xl:top-16">
         <span
           className={`flex items-center gap-1.5 text-xl font-extrabold tabular-nums ${
             poco ? "text-destructive" : "text-foreground"
@@ -365,7 +365,7 @@ function Rindiendo({
         <Button
           variant="outline"
           size="sm"
-          className="ml-auto h-10 rounded-md"
+          className="ml-auto h-9 rounded-md"
           onClick={() => setMapa(true)}
         >
           <Grid3x3 /> Mapa
@@ -394,15 +394,15 @@ function Rindiendo({
       />
 
       <div className="grid grid-cols-2 gap-3">
-        <Button variant="outline" className="h-12" disabled={i === 0} onClick={() => setI(i - 1)}>
+        <Button variant="outline" className="h-11" disabled={i === 0} onClick={() => setI(i - 1)}>
           <ArrowLeft /> Anterior
         </Button>
         {i < preguntas.length - 1 ? (
-          <Button className="h-12" onClick={() => setI(i + 1)}>
+          <Button className="h-11" onClick={() => setI(i + 1)}>
             Siguiente <ArrowRight />
           </Button>
         ) : (
-          <Button variant="highlight" className="h-12" onClick={() => setConfirmar(true)}>
+          <Button variant="highlight" className="h-11" onClick={() => setConfirmar(true)}>
             <Flag /> Terminar
           </Button>
         )}
@@ -625,7 +625,7 @@ function Resultados({
     const q = preguntas[revisando]!;
     const r = respuestas[q.id];
     return (
-      <div className="mx-auto max-w-2xl space-y-4">
+      <div className="mx-auto max-w-2xl space-y-3 lg:max-w-5xl">
         <div className="flex items-center justify-between gap-3">
           <button
             type="button"
