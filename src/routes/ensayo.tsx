@@ -675,18 +675,20 @@ function Resultados({
   );
 
   return (
-    <div className="mx-auto space-y-8 lg:space-y-10">
-      <section className="grid gap-x-14 gap-y-6 lg:grid-cols-[minmax(0,6fr)_minmax(0,7fr)] lg:items-start">
-        <div className="space-y-4 lg:col-start-1 lg:row-start-1">
+    <div className="mx-auto space-y-5 lg:space-y-6">
+      <section className="grid gap-x-12 gap-y-4 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:items-start">
+        <div className="space-y-3 lg:col-start-1 lg:row-start-1">
           <p className="text-sm font-semibold text-muted-foreground">{nombreOrigen(origen)}</p>
           <p
             className="flex items-baseline gap-2 leading-none"
             aria-label={`${correctas} de ${preguntas.length} correctas`}
           >
-            <span className="text-8xl font-extrabold tabular-nums tracking-tighter">{cuenta}</span>
-            <span className="text-2xl font-bold text-muted-foreground">de {preguntas.length}</span>
+            <span className="text-6xl font-extrabold tabular-nums tracking-tighter sm:text-7xl">
+              {cuenta}
+            </span>
+            <span className="text-lg font-bold text-muted-foreground">de {preguntas.length}</span>
           </p>
-          <h1 className="text-2xl sm:text-3xl">
+          <h1 className="text-xl sm:text-2xl">
             {pct} %. {veredicto}
           </h1>
 
@@ -707,7 +709,7 @@ function Resultados({
             </p>
           )}
 
-          <dl className="grid grid-cols-3 gap-4 border-y border-border py-3 text-sm">
+          <dl className="grid grid-cols-3 gap-4 border-y border-border py-2.5 text-sm">
             {[
               { t: "Incorrectas", v: incorrectas },
               { t: "En blanco", v: enBlanco },
@@ -715,7 +717,7 @@ function Resultados({
             ].map((k) => (
               <div key={k.t}>
                 <dt className="text-muted-foreground">{k.t}</dt>
-                <dd className="text-xl font-extrabold tabular-nums">{k.v}</dd>
+                <dd className="text-lg font-extrabold tabular-nums">{k.v}</dd>
               </div>
             ))}
           </dl>
@@ -734,7 +736,7 @@ function Resultados({
           </p>
         </div>
 
-        <div className="space-y-4 lg:col-start-2 lg:row-span-2 lg:row-start-1">
+        <div className="space-y-3 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:max-w-[33rem]">
           <HojaRespuestas
             marcas={marcasHoja}
             animar
@@ -742,22 +744,23 @@ function Resultados({
             columnasMovil={8}
             etiqueta="Tu hoja de respuestas. Toca una burbuja para revisar esa pregunta."
             alElegir={(i) => abrirRevision(i, false)}
-            className="gap-1.5 sm:gap-2.5"
+            className="gap-1.5 sm:gap-2"
           />
-          <p className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground sm:text-base">
+          <p className="flex flex-wrap gap-x-5 gap-y-1.5 text-xs text-muted-foreground sm:text-sm">
             <span className="flex items-center gap-2">
-              <span className="h-4 w-4 rounded-full bg-foreground" aria-hidden="true" /> Correcta
+              <span className="h-3.5 w-3.5 rounded-full bg-foreground" aria-hidden="true" />{" "}
+              Correcta
             </span>
             <span className="flex items-center gap-2">
               <span
-                className="h-4 w-4 rounded-full border-2 border-highlight bg-highlight-soft"
+                className="h-3.5 w-3.5 rounded-full border-2 border-highlight bg-highlight-soft"
                 aria-hidden="true"
               />{" "}
               Incorrecta
             </span>
             <span className="flex items-center gap-2">
               <span
-                className="h-4 w-4 rounded-full border-2 border-dashed border-input"
+                className="h-3.5 w-3.5 rounded-full border-2 border-dashed border-input"
                 aria-hidden="true"
               />{" "}
               En blanco
@@ -765,14 +768,14 @@ function Resultados({
           </p>
         </div>
 
-        <div className="space-y-3 lg:col-start-1 lg:row-start-2">
-          <div className="grid gap-3 sm:grid-cols-2">
-            <Button variant="highlight" className="h-12 text-base font-bold" onClick={alSiguiente}>
+        <div className="space-y-2.5 lg:col-start-1 lg:row-start-2">
+          <div className="grid gap-2.5 sm:grid-cols-2">
+            <Button variant="highlight" className="h-11 text-sm font-bold" onClick={alSiguiente}>
               <RotateCcw /> Rendir otro ensayo de 60
             </Button>
             <Button
               variant="outline"
-              className="h-12 text-base"
+              className="h-11 text-sm"
               disabled={errores.length === 0}
               onClick={() => abrirRevision(errores[0]!.i, true)}
             >
@@ -810,13 +813,13 @@ function Resultados({
         </div>
       </section>
 
-      <section className="space-y-2 border-t border-border pt-6">
-        <h2 className="text-2xl font-extrabold">Resultado por eje</h2>
+      <section className="space-y-1 border-t border-border pt-4">
+        <h2 className="text-xl font-extrabold">Resultado por eje</h2>
         <ul className="grid gap-x-12 sm:grid-cols-2 lg:grid-cols-3">
           {ordenadas.map((a) => {
             const [ok, n] = porArea[a.id]!;
             return (
-              <li key={a.id} className="space-y-2 border-b border-border py-3">
+              <li key={a.id} className="space-y-1.5 border-b border-border py-2.5">
                 <div className="flex items-baseline justify-between gap-3 text-sm">
                   <span className="font-bold leading-snug">{a.nombre}</span>
                   <span className="shrink-0 tabular-nums text-muted-foreground">

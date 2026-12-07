@@ -62,7 +62,7 @@ export function HojaRespuestas({
       }
     >
       {marcas.map((marca, i) => {
-        const tamano = grande ? "text-xs sm:text-sm lg:text-base" : "text-[11px]";
+        const tamano = grande ? "text-xs sm:text-[13px]" : "text-[11px]";
         const base = `relative flex aspect-square w-full items-center justify-center rounded-full ${tamano} font-bold tabular-nums leading-none transition-transform`;
         const forma =
           marca === "ok"
