@@ -347,7 +347,7 @@ function Rindiendo({
   const poco = restante <= 300;
 
   return (
-    <div className="mx-auto max-w-2xl space-y-3 lg:max-w-5xl">
+    <div className="mx-auto space-y-3">
       <div className="sticky top-14 z-20 -mx-4 flex items-center gap-4 border-b border-border bg-background px-4 py-2 sm:mx-0 xl:top-16">
         <span
           className={`flex items-center gap-1.5 text-xl font-extrabold tabular-nums ${
@@ -625,7 +625,7 @@ function Resultados({
     const q = preguntas[revisando]!;
     const r = respuestas[q.id];
     return (
-      <div className="mx-auto max-w-2xl space-y-3 lg:max-w-5xl">
+      <div className="mx-auto space-y-3">
         <div className="flex items-center justify-between gap-3">
           <button
             type="button"

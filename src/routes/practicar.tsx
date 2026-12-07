@@ -381,7 +381,7 @@ function Ronda({
   const aciertos = resultados.filter((r) => r.ok).length;
 
   return (
-    <div className="mx-auto max-w-2xl space-y-3 lg:max-w-5xl">
+    <div className="mx-auto space-y-3">
       <div className="flex items-center gap-3">
         <button
           type="button"

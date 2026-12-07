@@ -149,9 +149,9 @@ export function PreguntaCard({
         )}
       </header>
 
-      <div className="grid gap-y-4 pt-2 sm:p-5 sm:pt-2 lg:grid-cols-[minmax(0,5fr)_minmax(0,4fr)] lg:grid-rows-[auto_1fr] lg:items-start lg:gap-x-8">
+      <div className="space-y-4 pt-2 sm:p-5 sm:pt-2">
         {esImagen || verOriginal || esHibrido ? (
-          <div className="space-y-3 lg:col-start-1 lg:row-start-1">
+          <div className="space-y-3">
             {(esHibrido && !verOriginal && q.ie ? q.ie : q.img).map((src) => {
               const alt = `Enunciado de la pregunta ${q.n} de la prueba ${q.y}`;
               return (
@@ -160,12 +160,12 @@ export function PreguntaCard({
                   type="button"
                   onClick={() => setAmpliada({ src, alt })}
                   aria-label="Ampliar imagen de la pregunta"
-                  className="group relative block w-full cursor-zoom-in"
+                  className="group relative block w-full cursor-zoom-in lg:mx-auto lg:w-fit lg:max-w-full"
                 >
                   <img
                     src={src}
                     alt={alt}
-                    className="mx-auto h-auto max-h-[70vh] w-full rounded border border-border bg-white object-contain lg:max-h-[58vh]"
+                    className="mx-auto h-auto max-h-[70vh] w-full rounded border border-border bg-white object-contain lg:max-h-[60vh] lg:w-auto lg:max-w-full"
                   />
                   <span className="absolute bottom-2 right-2 flex items-center gap-1.5 rounded bg-foreground/85 px-2.5 py-1.5 text-xs font-semibold text-background">
                     <Search className="h-3.5 w-3.5" aria-hidden="true" /> Toca para ampliar
@@ -175,7 +175,7 @@ export function PreguntaCard({
             })}
           </div>
         ) : (
-          <p className="max-w-[62ch] whitespace-pre-line font-serif text-[0.9375rem] leading-[1.6] lg:col-start-1 lg:row-start-1 lg:text-base">
+          <p className="whitespace-pre-line font-serif text-[0.9375rem] leading-[1.6] sm:text-base">
             {q.s}
           </p>
         )}
@@ -184,7 +184,7 @@ export function PreguntaCard({
           <button
             type="button"
             onClick={() => setVerOriginal((v) => !v)}
-            className="inline-flex items-center gap-1.5 justify-self-start self-start text-xs font-semibold text-muted-foreground underline-offset-4 hover:text-foreground hover:underline lg:col-start-1 lg:row-start-2"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
           >
             <ImageIcon className="h-3.5 w-3.5" aria-hidden="true" />
             {verOriginal
@@ -198,9 +198,7 @@ export function PreguntaCard({
         <div
           role="radiogroup"
           aria-label="Alternativas"
-          className={`lg:col-start-2 lg:row-span-2 lg:row-start-1 ${
-            esImagen ? "grid grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-2" : "grid gap-2"
-          }`}
+          className={esImagen ? "grid grid-cols-2 gap-2 sm:grid-cols-4" : "grid gap-2"}
         >
           {LETRAS.map((letra, k) => {
             const i = lugar(k);
@@ -264,7 +262,7 @@ export function PreguntaCard({
         {corregida && (
           <section
             aria-live="polite"
-            className={`border-l-[3px] pl-4 lg:col-span-2 ${acerto ? "border-success" : "border-destructive"}`}
+            className={`border-l-[3px] pl-4 ${acerto ? "border-success" : "border-destructive"}`}
           >
             <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.9375rem] font-bold">
               {acerto
