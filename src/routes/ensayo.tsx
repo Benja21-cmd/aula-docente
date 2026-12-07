@@ -675,9 +675,9 @@ function Resultados({
   );
 
   return (
-    <div className="mx-auto max-w-3xl space-y-12">
-      <section className="grid gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] md:items-start md:gap-12">
-        <div className="space-y-4">
+    <div className="mx-auto space-y-8 lg:space-y-10">
+      <section className="grid gap-x-14 gap-y-6 lg:grid-cols-[minmax(0,6fr)_minmax(0,7fr)] lg:items-start">
+        <div className="space-y-4 lg:col-start-1 lg:row-start-1">
           <p className="text-sm font-semibold text-muted-foreground">{nombreOrigen(origen)}</p>
           <p
             className="flex items-baseline gap-2 leading-none"
@@ -707,7 +707,7 @@ function Resultados({
             </p>
           )}
 
-          <dl className="grid grid-cols-3 gap-4 border-y border-border py-4 text-sm">
+          <dl className="grid grid-cols-3 gap-4 border-y border-border py-3 text-sm">
             {[
               { t: "Incorrectas", v: incorrectas },
               { t: "En blanco", v: enBlanco },
@@ -734,87 +734,89 @@ function Resultados({
           </p>
         </div>
 
-        <div className="space-y-3">
+        <div className="space-y-4 lg:col-start-2 lg:row-span-2 lg:row-start-1">
           <HojaRespuestas
             marcas={marcasHoja}
             animar
+            grande
+            columnasMovil={8}
             etiqueta="Tu hoja de respuestas. Toca una burbuja para revisar esa pregunta."
             alElegir={(i) => abrirRevision(i, false)}
-            className="gap-1.5 sm:gap-2"
+            className="gap-1.5 sm:gap-2.5"
           />
-          <p className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted-foreground">
-            <span className="flex items-center gap-1.5">
-              <span className="h-3 w-3 rounded-full bg-foreground" aria-hidden="true" /> Correcta
+          <p className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground sm:text-base">
+            <span className="flex items-center gap-2">
+              <span className="h-4 w-4 rounded-full bg-foreground" aria-hidden="true" /> Correcta
             </span>
-            <span className="flex items-center gap-1.5">
+            <span className="flex items-center gap-2">
               <span
-                className="h-3 w-3 rounded-full border-2 border-highlight bg-highlight-soft"
+                className="h-4 w-4 rounded-full border-2 border-highlight bg-highlight-soft"
                 aria-hidden="true"
               />{" "}
               Incorrecta
             </span>
-            <span className="flex items-center gap-1.5">
+            <span className="flex items-center gap-2">
               <span
-                className="h-3 w-3 rounded-full border-2 border-dashed border-input"
+                className="h-4 w-4 rounded-full border-2 border-dashed border-input"
                 aria-hidden="true"
               />{" "}
               En blanco
             </span>
           </p>
         </div>
+
+        <div className="space-y-3 lg:col-start-1 lg:row-start-2">
+          <div className="grid gap-3 sm:grid-cols-2">
+            <Button variant="highlight" className="h-12 text-base font-bold" onClick={alSiguiente}>
+              <RotateCcw /> Rendir otro ensayo de 60
+            </Button>
+            <Button
+              variant="outline"
+              className="h-12 text-base"
+              disabled={errores.length === 0}
+              onClick={() => abrirRevision(errores[0]!.i, true)}
+            >
+              Revisar mis errores ({errores.length})
+            </Button>
+          </div>
+          {previa && (
+            <p className="text-sm leading-6 text-muted-foreground">
+              El próximo ensayo trae preguntas distintas: {previa.falladas} que fallaste (con las
+              alternativas en otro orden) y {previa.nuevas} nuevas
+              {previa.repaso ? `, más ${previa.repaso} de repaso` : ""}.
+            </p>
+          )}
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-semibold">
+            <button
+              type="button"
+              onClick={alCompartir}
+              className="inline-flex items-center gap-1.5 underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+            >
+              <Share2 className="h-4 w-4" aria-hidden="true" /> Compartir mi resultado
+            </button>
+            <button
+              type="button"
+              onClick={alReiniciar}
+              className="text-muted-foreground hover:text-foreground"
+            >
+              Volver al inicio
+            </button>
+          </div>
+          {aviso && (
+            <p role="status" className="text-xs text-muted-foreground">
+              {aviso}
+            </p>
+          )}
+        </div>
       </section>
 
-      <section className="space-y-4 border-t border-border pt-8">
-        <div className="grid gap-3 sm:grid-cols-2">
-          <Button variant="highlight" className="h-14 text-base font-bold" onClick={alSiguiente}>
-            <RotateCcw /> Rendir otro ensayo de 60
-          </Button>
-          <Button
-            variant="outline"
-            className="h-14 text-base"
-            disabled={errores.length === 0}
-            onClick={() => abrirRevision(errores[0]!.i, true)}
-          >
-            Revisar mis errores ({errores.length})
-          </Button>
-        </div>
-        {previa && (
-          <p className="max-w-[60ch] text-sm leading-6 text-muted-foreground">
-            El próximo ensayo trae preguntas distintas: {previa.falladas} que fallaste (con las
-            alternativas en otro orden) y {previa.nuevas} nuevas
-            {previa.repaso ? `, más ${previa.repaso} de repaso` : ""}.
-          </p>
-        )}
-        <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-semibold">
-          <button
-            type="button"
-            onClick={alCompartir}
-            className="inline-flex items-center gap-1.5 underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
-          >
-            <Share2 className="h-4 w-4" aria-hidden="true" /> Compartir mi resultado
-          </button>
-          <button
-            type="button"
-            onClick={alReiniciar}
-            className="text-muted-foreground hover:text-foreground"
-          >
-            Volver al inicio
-          </button>
-        </div>
-        {aviso && (
-          <p role="status" className="text-xs text-muted-foreground">
-            {aviso}
-          </p>
-        )}
-      </section>
-
-      <section className="space-y-4">
+      <section className="space-y-2 border-t border-border pt-6">
         <h2 className="text-2xl font-extrabold">Resultado por eje</h2>
-        <ul className="grid gap-x-12 sm:grid-cols-2">
+        <ul className="grid gap-x-12 sm:grid-cols-2 lg:grid-cols-3">
           {ordenadas.map((a) => {
             const [ok, n] = porArea[a.id]!;
             return (
-              <li key={a.id} className="space-y-2.5 border-b border-border py-4">
+              <li key={a.id} className="space-y-2 border-b border-border py-3">
                 <div className="flex items-baseline justify-between gap-3 text-sm">
                   <span className="font-bold leading-snug">{a.nombre}</span>
                   <span className="shrink-0 tabular-nums text-muted-foreground">

@@ -5,6 +5,8 @@ interface Props {
   marcas: readonly MarcaHoja[];
   /** Cuántas burbujas por fila. */
   columnas?: number;
+  /** Columnas en pantallas angostas, si conviene menos que en el resto (burbujas más grandes). */
+  columnasMovil?: number;
   /** Con esto cada burbuja es un botón (por ejemplo, para abrir la revisión). */
   alElegir?: (indice: number) => void;
   /** La burbuja destacada (la pregunta en curso). */
@@ -15,6 +17,8 @@ interface Props {
   /** Cómo se lee cada marca para lectores de pantalla, si no es una corrección. */
   textos?: Partial<Record<MarcaHoja, string>>;
   etiqueta: string;
+  /** Burbujas con número más grande, para cuando la hoja es la pieza principal de la pantalla. */
+  grande?: boolean;
   className?: string;
 }
 
@@ -32,24 +36,34 @@ const TEXTO_BASE: Record<MarcaHoja, string> = {
 export function HojaRespuestas({
   marcas,
   columnas = 10,
+  columnasMovil,
   alElegir,
   actual,
   animar = false,
   destacadas,
   textos,
   etiqueta,
+  grande = false,
   className = "",
 }: Props) {
   const TEXTO = { ...TEXTO_BASE, ...textos };
   return (
     <ol
       aria-label={etiqueta}
-      className={`grid gap-1.5 ${className}`}
-      style={{ gridTemplateColumns: `repeat(${columnas}, minmax(0, 1fr))` }}
+      className={`grid gap-1.5 ${
+        columnasMovil
+          ? "grid-cols-[repeat(var(--cm),minmax(0,1fr))] sm:grid-cols-[repeat(var(--cd),minmax(0,1fr))]"
+          : ""
+      } ${className}`}
+      style={
+        columnasMovil
+          ? ({ "--cm": columnasMovil, "--cd": columnas } as React.CSSProperties)
+          : { gridTemplateColumns: `repeat(${columnas}, minmax(0, 1fr))` }
+      }
     >
       {marcas.map((marca, i) => {
-        const base =
-          "relative flex aspect-square w-full items-center justify-center rounded-full text-[11px] font-bold tabular-nums leading-none transition-transform";
+        const tamano = grande ? "text-xs sm:text-sm lg:text-base" : "text-[11px]";
+        const base = `relative flex aspect-square w-full items-center justify-center rounded-full ${tamano} font-bold tabular-nums leading-none transition-transform`;
         const forma =
           marca === "ok"
             ? "bg-foreground text-background"
