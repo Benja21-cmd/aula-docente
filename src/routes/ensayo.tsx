@@ -46,7 +46,7 @@ export const Route = createFileRoute("/ensayo")({
       {
         name: "description",
         content:
-          "Rinde una prueba ECEP real o un ensayo mixto con reloj, mapa de preguntas y diagnóstico por eje.",
+          "Rinde una prueba ECEP real o un ensayo mixto con reloj, mapa de preguntas y resultado por eje.",
       },
       { property: "og:title", content: "Ensayo cronometrado — KRENTIA" },
       {
@@ -169,7 +169,7 @@ function Ensayo({ anioInicial }: { anioInicial: number | undefined }) {
 
 function nombreOrigen(o: Origen) {
   if (o.tipo === "anio") return `Prueba ECEP ${o.anio}`;
-  return o.plan.etapa === "diagnostico" ? "Diagnóstico de 60" : "Ensayo guiado de 60";
+  return o.plan.etapa === "diagnostico" ? "Primer ensayo de 60" : "Ensayo guiado de 60";
 }
 
 function Portada({
@@ -232,7 +232,7 @@ function Portada({
   };
 
   const nombreSel =
-    sel === "guiado" ? (diagnostico ? "Diagnóstico" : "Ensayo guiado") : `Prueba ${sel}`;
+    sel === "guiado" ? (diagnostico ? "Primer ensayo" : "Ensayo guiado") : `Prueba ${sel}`;
 
   return (
     <div className="mx-auto max-w-2xl space-y-8">
@@ -251,7 +251,7 @@ function Portada({
       >
         {opcion(
           "guiado",
-          diagnostico ? "Diagnóstico de 60" : "Tu próximo ensayo de 60",
+          diagnostico ? "Tu primer ensayo de 60" : "Tu próximo ensayo de 60",
           diagnostico
             ? "Preguntas de todos los años, repartidas por eje como en la prueba"
             : `${previa.falladas} falladas con otro orden, ${previa.nuevas} nuevas${

@@ -22,7 +22,7 @@ export interface Ruta {
 }
 
 /**
- * La ruta es un ciclo: diagnóstico, estudiar el eje más débil, repasar lo fallado y rendir un
+ * La ruta es un ciclo: primer ensayo, estudiar el eje más débil, repasar lo fallado y rendir un
  * ensayo nuevo. Cada ensayo reinicia el ciclo con el eje que ahora esté más bajo.
  */
 export function calcularRuta(e: Estado): Ruta {
@@ -38,16 +38,16 @@ export function calcularRuta(e: Estado): Ruta {
   const base: Omit<PasoRuta, "estado">[] = [
     {
       id: "diagnostico",
-      titulo: "Diagnóstico de 60 preguntas",
+      titulo: "Primer ensayo de 60 preguntas",
       detalle: "Mide dónde estás hoy. Es un ensayo con reloj, sin ayudas.",
-      accion: "Rendir el diagnóstico",
+      accion: "Rendir mi primer ensayo",
     },
     {
       id: "estudiar",
       titulo: eje ? `Estudia ${eje.corto}` : "Estudia tu eje más débil",
       detalle: eje
         ? `Es tu eje más bajo. Lee sus fichas antes de seguir.`
-        : "Después del diagnóstico sabremos cuál reforzar primero.",
+        : "Después del primer ensayo sabremos cuál reforzar primero.",
       accion: eje ? `Estudiar ${eje.corto}` : "Estudiar fichas",
     },
     {

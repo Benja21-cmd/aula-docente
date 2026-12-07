@@ -192,7 +192,7 @@ function ProgresoPage() {
                   <span className="min-w-0 flex-1">
                     <span className="block font-semibold">
                       {e.tipo === "diagnostico"
-                        ? "Diagnóstico de 60"
+                        ? "Primer ensayo de 60"
                         : e.anio === "mixto"
                           ? "Ensayo de 60"
                           : `Prueba ${e.anio}`}

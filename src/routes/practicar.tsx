@@ -160,14 +160,22 @@ function Practica({
             activo={modoActual === "errores"}
             onClick={() => ir({ modo: "errores" })}
             titulo="Mis errores"
-            detalle={`${errores} por repasar`}
+            detalle={
+              errores > 0
+                ? `${errores} por repasar`
+                : "Aquí aparecen las que falles, para repasarlas"
+            }
             deshabilitado={errores === 0}
           />
           <OpcionModo
             activo={modoActual === "marcadas"}
             onClick={() => ir({ modo: "marcadas" })}
             titulo="Marcadas"
-            detalle={`${progreso.marcadas.length} guardadas`}
+            detalle={
+              progreso.marcadas.length > 0
+                ? `${progreso.marcadas.length} guardadas`
+                : "Guarda preguntas con el marcador mientras practicas"
+            }
             deshabilitado={progreso.marcadas.length === 0}
           />
         </div>
@@ -177,7 +185,7 @@ function Practica({
         <h2 id="eje" className="text-lg font-extrabold">
           Eje temático
         </h2>
-        <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0">
+        <div className="flex flex-wrap gap-2">
           <Filtro activo={!eje} onClick={() => ir({ eje: undefined })}>
             Todos
           </Filtro>
@@ -207,7 +215,7 @@ function Practica({
         <h2 id="anio" className="text-lg font-extrabold">
           Prueba de un año
         </h2>
-        <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0">
+        <div className="flex flex-wrap gap-2">
           <Filtro activo={!anio} onClick={() => ir({ anio: undefined })}>
             Todos los años
           </Filtro>
@@ -255,7 +263,7 @@ function Practica({
             disabled={disponibles === 0}
             onClick={nuevaRonda}
           >
-            Empezar ronda
+            Empezar ronda de {tam}
           </Button>
         </div>
       </div>
@@ -283,7 +291,7 @@ function OpcionModo({
       aria-checked={activo}
       disabled={deshabilitado}
       onClick={onClick}
-      className="flex items-center gap-3.5 px-1 py-4 text-left transition-opacity disabled:opacity-40 sm:px-4"
+      className="flex items-center gap-3.5 px-1 py-4 text-left transition-opacity disabled:cursor-default disabled:opacity-60 sm:px-4"
     >
       <span
         aria-hidden="true"
@@ -433,7 +441,7 @@ function Ronda({
       />
 
       {elegida !== null && (
-        <div className="sticky bottom-24 z-10 xl:bottom-4">
+        <div className="sticky bottom-[4.75rem] z-20 -mx-4 border-t border-border bg-background p-3 sm:mx-0 sm:rounded-lg sm:border xl:bottom-4">
           <Button
             variant="highlight"
             className="h-12 w-full text-base font-bold"

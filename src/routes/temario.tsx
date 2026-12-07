@@ -9,13 +9,13 @@ export const Route = createFileRoute("/temario")({
   validateSearch: specialtySearch,
   head: () => ({
     meta: [
-      { title: "Temario — KRENTIA · Logística TP" },
+      { title: "Mapa de la prueba — KRENTIA · Logística TP" },
       {
         name: "description",
         content:
           "Qué evalúa la ECEP y cuánto pesa cada eje temático, año por año, con acceso a su estudio y práctica.",
       },
-      { property: "og:title", content: "Temario — KRENTIA" },
+      { property: "og:title", content: "Mapa de la prueba — KRENTIA" },
       {
         property: "og:description",
         content: "El mapa de la prueba: ejes, peso por año y atajos para estudiar.",
@@ -38,11 +38,18 @@ function TemarioPage() {
 
   return (
     <div className="space-y-8">
+      <Link
+        to="/biblioteca"
+        className="text-sm font-semibold text-muted-foreground hover:text-foreground"
+      >
+        ← Estudiar
+      </Link>
+
       <header className="space-y-2">
-        <h1 className="text-4xl sm:text-5xl">Temario de {specialty?.name}</h1>
+        <h1 className="text-4xl sm:text-5xl">Mapa de la prueba de {specialty?.name}</h1>
         <p className="text-muted-foreground">
-          El mapa de la prueba. Cada barra muestra cuántas preguntas de ese eje salieron en cada
-          año, para que sepas dónde conviene invertir más tiempo.
+          Cada barra muestra cuántas preguntas de ese eje salieron en cada año, para que sepas dónde
+          conviene invertir más tiempo.
         </p>
         <p className="max-w-[60ch] border-l-[3px] border-highlight pl-4 text-sm leading-6">
           Los ejes los armó KRENTIA agrupando las preguntas por contenido: no son una clasificación

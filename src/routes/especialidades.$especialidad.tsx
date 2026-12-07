@@ -51,7 +51,7 @@ function SpecialtyPage() {
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {(
           [
-            { to: "/temario", title: "Temario", icon: BookOpen },
+            { to: "/temario", title: "Mapa de la prueba", icon: BookOpen },
             { to: "/biblioteca", title: "Estudiar", icon: Library },
             { to: "/practicar", title: "Practicar", icon: ListChecks },
             { to: "/ensayo", title: "Ensayo", icon: Timer },

@@ -1,20 +1,8 @@
 import { Link, useRouterState } from "@tanstack/react-router";
-import {
-  ArrowRight,
-  BookOpen,
-  Flame,
-  Home,
-  ListChecks,
-  Menu,
-  Target,
-  Timer,
-  TrendingUp,
-  X,
-  Zap,
-} from "lucide-react";
+import { BookOpen, ChevronDown, Flame, Home, Target, Timer, TrendingUp, Zap } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
-import { Button } from "@/components/ui/button";
 import { Logo } from "@/components/Logo";
+import { PILOT_ID, SPECIALTIES } from "@/data/specialties";
 import { nivelDe, rachaDias, useProgreso } from "@/lib/progress";
 
 const PRINCIPALES = [
@@ -25,30 +13,24 @@ const PRINCIPALES = [
   { to: "/progreso" as const, label: "Progreso", icon: TrendingUp },
 ];
 
-const SECUNDARIAS = [
-  { to: "/temario" as const, label: "Temario", icon: ListChecks },
-  { to: "/especialidades" as const, label: "Especialidades", icon: Home },
-];
-
-const NAV_ITEMS = [...PRINCIPALES, ...SECUNDARIAS];
-
-const BRAND_FEATURES = [
-  "Estudio por eje temático",
-  "Retroalimentación inmediata",
-  "Ensayos cronometrados",
-];
+/** El mapa de la prueba (Temario) vive dentro de Estudiar, por eso también la deja activa. */
+const RUTAS_DE: Record<string, string[]> = {
+  "/biblioteca": ["/biblioteca", "/temario"],
+};
 
 function activa(pathname: string, to: string) {
-  return to === "/" ? pathname === "/" : pathname.startsWith(to);
+  if (to === "/") return pathname === "/";
+  return (RUTAS_DE[to] ?? [to]).some((r) => pathname.startsWith(r));
 }
 
+/** Llama y puntos: solo aparecen cuando ya hay algo que mostrar, para no mostrar ceros sin sentido. */
 function Insignias() {
   const p = useProgreso();
   // El progreso vive en el dispositivo: se muestra tras hidratar para no desfasar el HTML.
   const [listo, setListo] = useState(false);
   useEffect(() => setListo(true), []);
-  if (!listo) return <div className="h-9 w-16" aria-hidden="true" />;
   const racha = rachaDias(p.dias);
+  if (!listo || (racha === 0 && p.xp === 0)) return null;
   const nivel = nivelDe(p.xp);
   return (
     <Link
@@ -70,33 +52,50 @@ function Insignias() {
   );
 }
 
+/** Especialidad que se está estudiando; al tocarla se llega a la lista para cambiarla. */
+function SelectorEspecialidad() {
+  const buscada = useRouterState({
+    select: (s) => (s.location.search as { especialidad?: string }).especialidad,
+  });
+  const actual =
+    SPECIALTIES.find((e) => e.id === buscada) ?? SPECIALTIES.find((e) => e.id === PILOT_ID);
+  if (!actual) return null;
+  return (
+    <Link
+      to="/especialidades"
+      aria-label={`Especialidad: ${actual.name}. Cambiar`}
+      className="flex h-9 items-center gap-1 rounded-md border border-border px-2.5 text-sm font-semibold text-foreground transition-colors hover:border-foreground/60"
+    >
+      <span className="max-w-[7.5rem] truncate">{actual.name}</span>
+      <ChevronDown className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+    </Link>
+  );
+}
+
 export function AppShell({ children }: { children: ReactNode }) {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
-  const [menuOpen, setMenuOpen] = useState(false);
-  // En pruebas y ensayos en curso la barra inferior estorba: la ruta de ensayo la oculta.
+  // En ensayos y rondas de práctica solo queda la pregunta: sin barra inferior ni pie de página.
   const enEnsayo = pathname.startsWith("/ensayo");
+  const enPractica = pathname.startsWith("/practicar");
 
   return (
     <div className="flex min-h-screen flex-col bg-background text-foreground">
       <header className="sticky top-0 z-30 border-b border-border bg-background">
         <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6 xl:h-16">
-          <Link
-            to="/"
-            className="flex min-w-0 items-center gap-3"
-            onClick={() => setMenuOpen(false)}
-          >
+          <Link to="/" className="flex min-w-0 items-center gap-3" aria-label="KRENTIA, inicio">
             <Logo size={34} className="shrink-0" />
-            <span className="font-display text-lg font-extrabold tracking-[0.08em] text-foreground">
+            <span className="font-display text-lg font-extrabold tracking-[0.08em] text-foreground max-[359px]:hidden">
               KRENTIA
             </span>
           </Link>
 
           <nav className="hidden items-center gap-1 xl:flex" aria-label="Navegación principal">
-            {NAV_ITEMS.map(({ to, label }) => (
+            {PRINCIPALES.map(({ to, label }) => (
               <Link
                 key={to}
                 to={to}
-                className={`whitespace-nowrap border-b-2 px-2.5 py-2 text-sm font-semibold transition-colors ${
+                aria-current={activa(pathname, to) ? "page" : undefined}
+                className={`whitespace-nowrap border-b-2 px-3 py-2 text-sm font-semibold transition-colors ${
                   activa(pathname, to)
                     ? "border-highlight text-foreground"
                     : "border-transparent text-muted-foreground hover:text-foreground"
@@ -107,138 +106,32 @@ export function AppShell({ children }: { children: ReactNode }) {
             ))}
           </nav>
 
-          <div className="flex items-center gap-2">
+          <div className="flex min-w-0 items-center gap-3">
             <Insignias />
-            <Button
-              variant="ghost"
-              size="icon"
-              type="button"
-              aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}
-              aria-expanded={menuOpen}
-              onClick={() => setMenuOpen((prev) => !prev)}
-              className="h-10 w-10 xl:hidden"
-            >
-              {menuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-            </Button>
+            <SelectorEspecialidad />
           </div>
         </div>
-
-        {menuOpen && (
-          <nav
-            aria-label="Menú móvil"
-            className="border-t border-border bg-background px-4 py-3 xl:hidden"
-          >
-            <div className="mx-auto flex max-w-6xl flex-col gap-1.5">
-              {NAV_ITEMS.map(({ to, label }) => (
-                <Link
-                  key={to}
-                  to={to}
-                  onClick={() => setMenuOpen(false)}
-                  className={`border-b border-border px-1 py-3.5 text-base font-semibold ${
-                    activa(pathname, to) ? "text-foreground" : "text-muted-foreground"
-                  }`}
-                >
-                  {label}
-                </Link>
-              ))}
-            </div>
-          </nav>
-        )}
       </header>
 
       <main
         className={`mx-auto w-full max-w-6xl flex-1 px-4 py-5 sm:px-6 ${
-          enEnsayo || pathname.startsWith("/practicar") ? "md:py-5" : "md:py-10"
+          enEnsayo || enPractica ? "md:py-5" : "md:py-10"
         } ${enEnsayo ? "" : "pb-28 xl:pb-10"}`}
       >
         {children}
       </main>
 
-      <footer className="border-t-4 border-foreground bg-background">
-        <div className="mx-auto max-w-6xl px-4 pb-24 pt-12 sm:px-6 sm:pt-14 xl:pb-7">
-          <div className="grid gap-12 md:grid-cols-2 md:gap-x-12 lg:grid-cols-[1.1fr_0.85fr_1fr] lg:gap-16">
-            <div>
-              <Link to="/" className="inline-flex items-center gap-3" aria-label="KRENTIA, inicio">
-                <Logo size={48} />
-                <span>
-                  <span className="block font-display text-xl font-bold tracking-[0.16em] text-foreground">
-                    KRENTIA
-                  </span>
-                  <span className="mt-1 block text-[9px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">
-                    Práctica y aprendizaje ágil
-                  </span>
-                </span>
-              </Link>
-              <p className="mt-6 max-w-sm text-sm leading-7 text-muted-foreground">
-                Material de estudio, ejercicios y ensayos para preparar la Evaluación de
-                Conocimientos Específicos y Pedagógicos.
-              </p>
-              <ul className="mt-6 space-y-3">
-                {BRAND_FEATURES.map((feature) => (
-                  <li
-                    key={feature}
-                    className="flex items-center gap-3 text-[11px] font-medium uppercase tracking-[0.13em] text-muted-foreground"
-                  >
-                    <span aria-hidden="true" className="h-px w-4 shrink-0 bg-primary" />
-                    {feature}
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <nav aria-label="Navegación del pie de página">
-              <h2 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-foreground">
-                Navegación
-              </h2>
-              <div className="mt-4 border-t border-border">
-                {NAV_ITEMS.map(({ to, label }) => (
-                  <Link
-                    key={to}
-                    to={to}
-                    className="block border-b border-border py-3 text-sm text-muted-foreground transition-colors hover:text-primary"
-                  >
-                    {label}
-                  </Link>
-                ))}
-              </div>
-            </nav>
-
-            <div>
-              <h2 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-foreground">
-                Material de estudio
-              </h2>
-              <div className="mt-4 border-t border-border pt-5">
-                <p className="text-sm leading-7 text-muted-foreground">
-                  Fichas por eje temático y pruebas ECEP de 2017 a 2024 con su explicación paso a
-                  paso.
-                </p>
-                <Button asChild variant="outline" className="mt-5 h-11 px-5">
-                  <Link to="/biblioteca">
-                    Abrir biblioteca <ArrowRight />
-                  </Link>
-                </Button>
-              </div>
-              <div className="mt-8 border-t border-border pt-5">
-                <h3 className="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">
-                  Especialidad disponible
-                </h3>
-                <Link
-                  to="/especialidades/$especialidad"
-                  params={{ especialidad: "logistica-tp" }}
-                  className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-foreground hover:text-primary"
-                >
-                  Logística · Educación Media TP <ArrowRight className="h-4 w-4" />
-                </Link>
-              </div>
-            </div>
+      {!enEnsayo && !enPractica && (
+        <footer className="border-t border-border bg-background">
+          <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 pb-28 pt-8 text-sm text-muted-foreground sm:px-6 xl:flex-row xl:items-center xl:justify-between xl:pb-8">
+            <p className="max-w-[60ch] leading-6">
+              Material de estudio, ejercicios y ensayos para preparar la Evaluación de Conocimientos
+              Específicos y Pedagógicos. Plataforma independiente del Ministerio de Educación.
+            </p>
+            <p className="text-xs">© {new Date().getFullYear()} KRENTIA</p>
           </div>
-
-          <div className="mt-12 border-t border-border pt-6 text-center text-xs leading-6 text-muted-foreground">
-            <p>© {new Date().getFullYear()} KRENTIA · Todos los derechos reservados.</p>
-            <p>Plataforma independiente del Ministerio de Educación.</p>
-          </div>
-        </div>
-      </footer>
+        </footer>
+      )}
 
       {!enEnsayo && (
         <nav

@@ -198,7 +198,7 @@ function Index() {
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
             <Button asChild variant="highlight" className="h-13 px-7 text-base">
               <Link to="/ensayo">
-                {ultimo ? "Rendir mi próximo ensayo" : "Hacer mi diagnóstico"}
+                {ultimo ? "Rendir mi próximo ensayo" : "Rendir mi primer ensayo"}
               </Link>
             </Button>
             <Link

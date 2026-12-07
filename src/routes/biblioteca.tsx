@@ -101,6 +101,15 @@ function Indice() {
         <p className="text-sm font-semibold">
           {vistas} de {total} fichas leídas
         </p>
+        <p className="text-sm">
+          <Link
+            to="/temario"
+            className="font-semibold underline decoration-2 underline-offset-4 hover:decoration-highlight"
+          >
+            Ver el mapa de la prueba
+          </Link>
+          <span className="text-muted-foreground"> para saber qué eje pesa más.</span>
+        </p>
       </header>
 
       <ul className="grid gap-x-12 sm:grid-cols-2">
