@@ -3,8 +3,11 @@ import { useHidratado } from "@/hooks/use-hidratado";
 import {
   ArrowLeft,
   ArrowRight,
+  Check,
+  ChevronDown,
   Flag,
   Grid3x3,
+  Minus,
   Play,
   RotateCcw,
   Share2,
@@ -21,11 +24,12 @@ import { PreguntaCard } from "@/components/ecep/PreguntaCard";
 import { usePrecargarImagenes } from "@/components/ecep/usePrecarga";
 import { Button } from "@/components/ui/button";
 import { especialidadValida, getStudyContent, specialtySearch } from "@/data/catalog";
-import { AREAS, areaAccent, type AreaId } from "@/data/ecep/areas";
-import { ANIOS, PUNTUABLES, type Pregunta } from "@/data/bank";
+import { AREA_POR_ID, AREAS, areaAccent, type AreaId } from "@/data/ecep/areas";
+import { ANIOS, LETRAS, PUNTUABLES, type Pregunta } from "@/data/bank";
 import { compartir } from "@/lib/compartir";
 import { armarEnsayoGuiado, vistaPrevia, type PlanEnsayo } from "@/lib/ensayoGuiado";
 import { calcularPreparacion } from "@/lib/preparacion";
+import { estimarPuntaje, INTERPRETACION, TRAMOS } from "@/lib/puntaje";
 import { guardarEnsayo, registrarRespuesta, useProgreso } from "@/lib/progress";
 
 export const Route = createFileRoute("/ensayo")({
@@ -77,6 +81,13 @@ function duracionLarga(seg: number) {
   return m > 0 ? `${h} h ${m} min` : `${h} h`;
 }
 
+/** «45 s» o «2 min 05 s». */
+function tiempoCorto(seg: number) {
+  const s = Math.max(0, Math.round(seg));
+  if (s < 60) return `${s} s`;
+  return `${Math.floor(s / 60)} min ${String(s % 60).padStart(2, "0")} s`;
+}
+
 type Origen = { tipo: "anio"; anio: number } | { tipo: "guiado"; plan: PlanEnsayo };
 
 interface Sesion {
@@ -99,7 +110,12 @@ function EnsayoPage() {
 function Ensayo({ anioInicial }: { anioInicial: number | undefined }) {
   const progreso = useProgreso();
   const [rendido, setRendido] = useState<
-    (Sesion & { respuestas: Record<string, number>; segundos: number }) | null
+    | (Sesion & {
+        respuestas: Record<string, number>;
+        segundos: number;
+        tiempos: Record<string, number>;
+      })
+    | null
   >(null);
   const [activo, setActivo] = useState<Sesion | null>(null);
 
@@ -129,7 +145,9 @@ function Ensayo({ anioInicial }: { anioInicial: number | undefined }) {
     return (
       <Rindiendo
         {...activo}
-        alTerminar={(respuestas, segundos) => setRendido({ ...activo, respuestas, segundos })}
+        alTerminar={(respuestas, segundos, tiempos) =>
+          setRendido({ ...activo, respuestas, segundos, tiempos })
+        }
         alCancelar={() => setActivo(null)}
       />
     );
@@ -299,7 +317,11 @@ function Rindiendo({
   alTerminar,
   alCancelar,
 }: Sesion & {
-  alTerminar: (r: Record<string, number>, segundos: number) => void;
+  alTerminar: (
+    r: Record<string, number>,
+    segundos: number,
+    tiempos: Record<string, number>,
+  ) => void;
   alCancelar: () => void;
 }) {
   const total = preguntas.length * SEGUNDOS_POR_PREGUNTA;
@@ -312,9 +334,25 @@ function Rindiendo({
   const [mapa, setMapa] = useState(false);
   const [confirmar, setConfirmar] = useState(false);
 
+  // Segundos en cada pregunta: el tiempo corrido se le suma a la que estaba abierta.
+  const tiempos = useRef<Record<string, number>>({});
+  const abierta = useRef(preguntas[0]!.id);
+  const desde = useRef(Date.now());
+  const acumular = () => {
+    const ahora = Date.now();
+    tiempos.current[abierta.current] =
+      (tiempos.current[abierta.current] ?? 0) + (ahora - desde.current) / 1000;
+    desde.current = ahora;
+  };
+
   const terminar = (agotado = false) => {
+    acumular();
     const usados = Math.min(total, Math.round(total - (fin.current - Date.now()) / 1000));
-    alTerminar(resp, agotado ? total : usados);
+    const redondeados: Record<string, number> = {};
+    for (const [id, s] of Object.entries(tiempos.current)) {
+      if (s >= 1) redondeados[id] = Math.round(s);
+    }
+    alTerminar(resp, agotado ? total : usados, redondeados);
   };
   const terminarRef = useRef(terminar);
   terminarRef.current = terminar;
@@ -338,7 +376,10 @@ function Rindiendo({
   }, []);
 
   useEffect(() => {
+    acumular(); // el tiempo hasta ahora es de la pregunta anterior
+    abierta.current = preguntas[i]!.id;
     window.scrollTo({ top: 0 });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [i]);
 
   const q = preguntas[i]!;
@@ -510,11 +551,13 @@ function Resultados({
   ordenes,
   respuestas,
   segundos,
+  tiempos,
   alSiguiente,
   alReiniciar,
 }: Sesion & {
   respuestas: Record<string, number>;
   segundos: number;
+  tiempos: Record<string, number>;
   alSiguiente: () => void;
   alReiniciar: () => void;
 }) {
@@ -579,11 +622,12 @@ function Resultados({
         total: preguntas.length,
         correctas,
         segundos,
+        tiempos,
         porArea,
       }),
     );
     setListo(true);
-  }, [preguntas, respuestas, origen, correctas, segundos, porArea]);
+  }, [preguntas, respuestas, origen, correctas, segundos, tiempos, porArea]);
 
   useEffect(() => {
     window.scrollTo({ top: 0 });
@@ -607,6 +651,36 @@ function Resultados({
     : null;
 
   const lista = soloErrores ? errores.map((e) => e.i) : preguntas.map((_, i) => i);
+
+  const estimado = estimarPuntaje(correctas, preguntas.length);
+  const disponible = preguntas.length * SEGUNDOS_POR_PREGUNTA;
+  const ritmo = Math.round(segundos / preguntas.length);
+  // Las que más tiempo se llevaron: si fueron correctas, igual dicen dónde se duda.
+  const lentas = useMemo(
+    () =>
+      preguntas
+        .map((q, i) => ({ q, i, t: tiempos[q.id] ?? 0 }))
+        .filter((x) => x.t > 0)
+        .sort((a, b) => b.t - a.t)
+        .slice(0, 5),
+    [preguntas, tiempos],
+  );
+  const idsLentas = new Set(lentas.slice(0, 3).map((x) => x.q.id));
+  const porReforzar = ordenadas
+    .filter((a) => porArea[a.id]![0] / porArea[a.id]![1] < 0.6)
+    .slice(0, 4);
+  const [filaAbierta, setFilaAbierta] = useState<string | null>(null);
+  const [intento] = useState(() => progreso.ensayos.length + 1);
+  const [fechaTexto] = useState(() =>
+    new Date().toLocaleString("es-CL", {
+      day: "2-digit",
+      month: "2-digit",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+    }),
+  );
+  const riesgo = ordenadas.filter((a) => porArea[a.id]![0] < porArea[a.id]![1]).slice(0, 2);
 
   const abrirRevision = (desde: number, filtrar: boolean) => {
     setSoloErrores(filtrar);
@@ -678,7 +752,9 @@ function Resultados({
     <div className="mx-auto space-y-5 lg:space-y-6">
       <section className="grid gap-x-12 gap-y-4 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:items-start">
         <div className="space-y-3 lg:col-start-1 lg:row-start-1">
-          <p className="text-sm font-semibold text-muted-foreground">{nombreOrigen(origen)}</p>
+          <p className="text-sm font-semibold text-muted-foreground">
+            {nombreOrigen(origen)} · intento n.º {intento} · {fechaTexto}
+          </p>
           <p
             className="flex items-baseline gap-2 leading-none"
             aria-label={`${correctas} de ${preguntas.length} correctas`}
@@ -709,28 +785,50 @@ function Resultados({
             </p>
           )}
 
-          <dl className="grid grid-cols-3 gap-4 border-y border-border py-2.5 text-sm">
+          <dl className="grid grid-cols-3 gap-x-4 gap-y-3 border-y border-border py-2.5 text-sm">
             {[
-              { t: "Incorrectas", v: incorrectas },
-              { t: "En blanco", v: enBlanco },
-              { t: "Tiempo", v: duracionLarga(segundos) },
+              { t: "Incorrectas", v: String(incorrectas) },
+              { t: "En blanco", v: String(enBlanco) },
+              {
+                t: "Tiempo usado",
+                v: `${duracionLarga(segundos)} de ${duracionLarga(disponible)}`,
+              },
+              { t: "Puntaje estimado", v: estimado.puntaje.toFixed(2).replace(".", ",") },
+              { t: "Categoría", v: estimado.categoria },
+              { t: "Ritmo por pregunta", v: tiempoCorto(ritmo) },
             ].map((k) => (
               <div key={k.t}>
                 <dt className="text-muted-foreground">{k.t}</dt>
-                <dd className="text-lg font-extrabold tabular-nums">{k.v}</dd>
+                <dd className="text-base font-extrabold tabular-nums leading-tight">{k.v}</dd>
               </div>
             ))}
           </dl>
 
+          <p className="text-sm leading-6">
+            <strong>{INTERPRETACION[estimado.categoria].split(".")[0]}.</strong>{" "}
+            <span className="text-muted-foreground">
+              {INTERPRETACION[estimado.categoria].split(". ").slice(1).join(". ")}
+            </span>
+          </p>
           <p className="text-sm leading-6 text-muted-foreground">
+            {riesgo.length > 0 ? (
+              <>
+                Tu principal riesgo está en{" "}
+                <strong className="text-foreground">{riesgo[0]!.nombre}</strong>
+                {riesgo[1] && (
+                  <>
+                    {" "}
+                    y en <strong className="text-foreground">{riesgo[1].nombre}</strong>
+                  </>
+                )}
+                .{" "}
+              </>
+            ) : (
+              <>Respondiste bien todos los ejes de este ensayo. </>
+            )}
             {prep && prep.pct !== null && (
               <>
-                Preparación: <strong className="text-foreground">{prep.etiqueta}</strong>.{" "}
-              </>
-            )}
-            {peor && (
-              <>
-                Tu eje más débil es <strong className="text-foreground">{peor.corto}</strong>.
+                Preparación: <strong className="text-foreground">{prep.etiqueta}</strong>.
               </>
             )}
           </p>
@@ -813,6 +911,90 @@ function Resultados({
         </div>
       </section>
 
+      <section className="grid gap-x-12 gap-y-6 border-t border-border pt-4 md:grid-cols-2">
+        <div className="space-y-1">
+          <h2 className="text-xl font-extrabold">Dónde te demoraste más</h2>
+          {lentas.length === 0 ? (
+            <p className="py-2 text-sm text-muted-foreground">No hay tiempos registrados.</p>
+          ) : (
+            <ol>
+              {lentas.map((x) => {
+                const ok = respuestas[x.q.id] === x.q.c;
+                return (
+                  <li key={x.q.id} className="border-b border-border">
+                    <button
+                      type="button"
+                      onClick={() => abrirRevision(x.i, false)}
+                      className="flex w-full items-center gap-3 py-2.5 text-left text-sm hover:bg-surface"
+                    >
+                      <span className="w-12 shrink-0 font-extrabold tabular-nums">
+                        {tiempoCorto(x.t)}
+                      </span>
+                      <span className="min-w-0 flex-1 leading-snug">
+                        <strong>Pregunta {x.i + 1}</strong>
+                        <span className="text-muted-foreground"> · {AREA_POR_ID[x.q.a].corto}</span>
+                      </span>
+                      <span
+                        className={`shrink-0 text-xs font-bold ${ok ? "text-success" : "text-destructive"}`}
+                      >
+                        {respuestas[x.q.id] === undefined
+                          ? "En blanco"
+                          : ok
+                            ? "Correcta"
+                            : "Incorrecta"}
+                      </span>
+                    </button>
+                  </li>
+                );
+              })}
+            </ol>
+          )}
+        </div>
+        <div className="space-y-1">
+          <h2 className="text-xl font-extrabold">Conceptos por reforzar</h2>
+          {porReforzar.length === 0 ? (
+            <p className="py-2 text-sm text-muted-foreground">
+              Ningún eje quedó bajo el 60 %. Sigue practicando para mantenerlo.
+            </p>
+          ) : (
+            <ul>
+              {porReforzar.map((a) => {
+                const [ok, n] = porArea[a.id]!;
+                return (
+                  <li
+                    key={a.id}
+                    className="flex flex-wrap items-center gap-x-4 gap-y-1 border-b border-border py-2.5 text-sm"
+                  >
+                    <span className="min-w-0 flex-1 font-bold leading-snug">
+                      {a.nombre}{" "}
+                      <span className="font-normal tabular-nums text-muted-foreground">
+                        {ok} de {n}
+                      </span>
+                    </span>
+                    <span className="flex gap-4 font-semibold">
+                      <Link
+                        to="/biblioteca"
+                        search={{ eje: a.id }}
+                        className="underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+                      >
+                        Estudiar
+                      </Link>
+                      <Link
+                        to="/practicar"
+                        search={{ eje: a.id }}
+                        className="underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+                      >
+                        Practicar
+                      </Link>
+                    </span>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </div>
+      </section>
+
       <section className="space-y-1 border-t border-border pt-4">
         <h2 className="text-xl font-extrabold">Resultado por eje</h2>
         <ul className="grid gap-x-12 sm:grid-cols-2 lg:grid-cols-3">
@@ -837,6 +1019,142 @@ function Resultados({
           })}
         </ul>
       </section>
+
+      <details className="group border-t border-border pt-4">
+        <summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-xl font-extrabold">
+          Cómo se calcula el puntaje estimado
+          <ChevronDown
+            className="h-5 w-5 transition-transform group-open:rotate-180"
+            aria-hidden="true"
+          />
+        </summary>
+        <div className="mt-3 space-y-3 text-sm">
+          <ul className="grid gap-x-8 sm:grid-cols-2">
+            {TRAMOS.map((t) => (
+              <li
+                key={t.categoria}
+                className={`flex items-baseline justify-between gap-3 border-b border-border py-2 ${
+                  t.categoria === estimado.categoria ? "font-extrabold" : ""
+                }`}
+              >
+                <span>
+                  Categoría {t.categoria}
+                  {t.categoria === estimado.categoria && " (la tuya)"}
+                </span>
+                <span className="tabular-nums text-muted-foreground">
+                  {t.desde === 0
+                    ? `menos de ${t.hasta + 1} %`
+                    : t.hasta === 100
+                      ? `${t.desde} % o más`
+                      : `${t.desde} a ${t.hasta} %`}
+                  {" · "}
+                  {t.nota[0].toFixed(2).replace(".", ",")} a{" "}
+                  {t.nota[1].toFixed(2).replace(".", ",")}
+                </span>
+              </li>
+            ))}
+          </ul>
+          <p className="leading-6 text-muted-foreground">
+            Con {pct} % de logro, tu puntaje estimado es{" "}
+            <strong className="text-foreground">
+              {estimado.puntaje.toFixed(2).replace(".", ",")}
+            </strong>
+            : se ubica entre el piso y el techo de la categoría {estimado.categoria}, según qué tan
+            arriba quedaste dentro de su tramo. Es un resultado referencial de entrenamiento: la
+            evaluación ECEP oficial usa sus propios procedimientos y puntos de corte.
+          </p>
+        </div>
+      </details>
+
+      <details className="group border-t border-border pt-4">
+        <summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-xl font-extrabold">
+          Revisión de preguntas ({preguntas.length})
+          <ChevronDown
+            className="h-5 w-5 transition-transform group-open:rotate-180"
+            aria-hidden="true"
+          />
+        </summary>
+        <ul className="mt-2">
+          {preguntas.map((q, i) => {
+            const r = respuestas[q.id];
+            const estado = r === undefined ? "blanco" : r === q.c ? "ok" : "mal";
+            const abierta = filaAbierta === q.id;
+            const texto = (k: number | undefined) =>
+              k === undefined
+                ? "Sin responder"
+                : q.m === "i"
+                  ? `Alternativa ${LETRAS[k]}`
+                  : (q.o?.[k] ?? "");
+            return (
+              <li key={q.id} className="border-b border-border">
+                <button
+                  type="button"
+                  onClick={() => setFilaAbierta(abierta ? null : q.id)}
+                  aria-expanded={abierta}
+                  className="flex w-full items-start gap-3 py-2.5 text-left hover:bg-surface"
+                >
+                  <span
+                    className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full ${
+                      estado === "ok"
+                        ? "bg-success text-success-foreground"
+                        : estado === "mal"
+                          ? "bg-destructive text-destructive-foreground"
+                          : "border border-dashed border-input text-muted-foreground"
+                    }`}
+                  >
+                    {estado === "ok" ? (
+                      <Check className="h-3.5 w-3.5" strokeWidth={3} aria-label="Correcta" />
+                    ) : estado === "mal" ? (
+                      <X className="h-3.5 w-3.5" strokeWidth={3} aria-label="Incorrecta" />
+                    ) : (
+                      <Minus className="h-3.5 w-3.5" aria-label="En blanco" />
+                    )}
+                  </span>
+                  <span className="min-w-0 flex-1 text-sm leading-snug">
+                    <span className="flex flex-wrap items-center gap-x-3 text-xs text-muted-foreground">
+                      <strong className="text-foreground">Pregunta {i + 1}</strong>
+                      <span>{AREA_POR_ID[q.a].corto}</span>
+                      {tiempos[q.id] !== undefined && (
+                        <span className={idsLentas.has(q.id) ? "font-bold text-foreground" : ""}>
+                          {tiempoCorto(tiempos[q.id]!)}
+                        </span>
+                      )}
+                    </span>
+                    <span className="mt-0.5 line-clamp-2 block">
+                      {q.s ?? "Pregunta con imagen: ábrela para verla completa."}
+                    </span>
+                  </span>
+                  <ChevronDown
+                    className={`mt-1 h-4 w-4 shrink-0 transition-transform ${abierta ? "rotate-180" : ""}`}
+                    aria-hidden="true"
+                  />
+                </button>
+                {abierta && (
+                  <div className="space-y-1.5 pb-3 pl-9 text-sm">
+                    <p>
+                      <span className="text-muted-foreground">Tu respuesta: </span>
+                      <strong>{texto(r)}</strong>
+                    </p>
+                    {estado !== "ok" && (
+                      <p>
+                        <span className="text-muted-foreground">Respuesta correcta: </span>
+                        <strong>{texto(q.c)}</strong>
+                      </p>
+                    )}
+                    <button
+                      type="button"
+                      onClick={() => abrirRevision(i, false)}
+                      className="font-semibold underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+                    >
+                      Ver con la explicación
+                    </button>
+                  </div>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      </details>
     </div>
   );
 }

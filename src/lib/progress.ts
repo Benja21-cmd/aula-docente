@@ -27,6 +27,8 @@ export interface EnsayoGuardado {
   total: number;
   correctas: number;
   segundos: number;
+  /** Segundos que se pasó en cada pregunta (id de la pregunta), si se midieron. */
+  tiempos?: Record<string, number>;
   porArea: Partial<Record<AreaId, [number, number]>>;
 }
 
