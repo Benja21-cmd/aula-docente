@@ -1,5 +1,5 @@
 # Trae el directorio oficial de establecimientos del Mineduc (el entorno de desarrollo no llega a esa web)
-# y lo deja como artefacto "establecimientos" para guardarlo en public/data/.
+# y lo guarda en public/data/establecimientos.json.
 name: Directorio de RBD
 
 on:
@@ -10,7 +10,7 @@ on:
         default: "https://datosabiertos.mineduc.cl/wp-content/uploads/2026/12/Directorio-EE-oficial-2026.rar"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   rbd:
@@ -29,9 +29,13 @@ jobs:
           ls -la
       - name: Construir el JSON
         run: |
-          mkdir -p salida
-          node scripts/rbd/construir.mjs "$(ls /tmp/rbd/*Directorio*.csv | head -1)" salida/establecimientos.json
-      - uses: actions/upload-artifact@v4
-        with:
-          name: establecimientos
-          path: salida/establecimientos.json
+          mkdir -p public/data
+          node scripts/rbd/construir.mjs "$(ls /tmp/rbd/*Directorio*.csv | head -1)" public/data/establecimientos.json
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "Benjamin Jara"
+          git config user.email "204055683+Benja21-cmd@users.noreply.github.com"
+          git add public/data/establecimientos.json
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Directorio oficial de establecimientos (Mineduc)"
+          git push origin HEAD:main
