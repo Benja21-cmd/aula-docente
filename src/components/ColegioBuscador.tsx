@@ -9,8 +9,6 @@ import {
   type Establecimiento,
 } from "@/lib/establecimientos";
 
-const EJEMPLOS = ["1-9", "liceo penco"];
-
 /**
  * Elegir un colegio del Directorio Oficial del Mineduc por RBD (con o sin dígito verificador) o por
  * nombre y comuna. Confirma al instante qué colegio es y avisa si el RBD no existe o está mal escrito.
@@ -143,17 +141,6 @@ export function ColegioBuscador({
           <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted-foreground">
             <Check className="h-4 w-4 text-success" aria-hidden="true" />
             Listado oficial {dir.agno} cargado: {dir.total.toLocaleString("es-CL")} colegios.
-            <span>Prueba con</span>
-            {EJEMPLOS.map((e) => (
-              <button
-                key={e}
-                type="button"
-                onClick={() => setQ(e)}
-                className="rounded-full border border-border bg-card px-2.5 py-0.5 text-xs font-semibold text-foreground hover:border-foreground/40"
-              >
-                {e}
-              </button>
-            ))}
           </p>
         )}
         {hallado?.dvIncorrecto && (
