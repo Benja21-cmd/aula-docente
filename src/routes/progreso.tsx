@@ -72,7 +72,7 @@ function ProgresoPage() {
     .sort((x, y) => x.avance - y.avance || x.vistas - y.vistas);
 
   return (
-    <div className="mx-auto max-w-2xl space-y-10">
+    <div className="max-w-3xl space-y-10">
       <header className="space-y-2">
         <h1 className="text-4xl sm:text-5xl">Mi progreso</h1>
         <p className="text-muted-foreground">

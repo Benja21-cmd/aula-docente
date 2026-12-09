@@ -221,15 +221,15 @@ export function PreguntaCard({
                 ? "sel"
                 : "neutro";
             const clases = {
-              ok: "border-success bg-success/[0.07]",
-              mal: "border-destructive/60 bg-destructive/[0.06] anim-sacudir",
-              sel: "border-foreground bg-surface",
-              neutro: "border-border bg-background hover:border-foreground/50",
+              ok: "border-success bg-mint",
+              mal: "border-destructive/50 bg-rose anim-sacudir",
+              sel: "border-highlight bg-highlight-soft",
+              neutro: "border-border bg-card hover:border-highlight/60",
             }[estado];
             const burbuja = {
               ok: "border-success bg-success text-success-foreground anim-llenar",
               mal: "border-destructive bg-destructive text-destructive-foreground",
-              sel: "border-foreground bg-foreground text-background",
+              sel: "border-highlight bg-highlight text-highlight-foreground",
               neutro: "border-foreground/40 text-foreground",
             }[estado];
             return (
@@ -240,7 +240,7 @@ export function PreguntaCard({
                 aria-checked={esElegida}
                 disabled={corregida}
                 onClick={() => onElegir(i)}
-                className={`flex min-h-11 items-center gap-3 rounded-md border px-3 py-2 text-left text-sm leading-5 transition-colors active:scale-[0.99] disabled:cursor-default ${clases} ${
+                className={`flex min-h-12 items-center gap-3 rounded-xl border px-3.5 py-2.5 text-left text-sm leading-5 transition-colors active:scale-[0.99] disabled:cursor-default ${clases} ${
                   esImagen ? "justify-center" : ""
                 }`}
               >

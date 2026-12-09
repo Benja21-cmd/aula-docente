@@ -1,5 +1,15 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Check } from "lucide-react";
+import {
+  ArrowRight,
+  Check,
+  Flame,
+  ListChecks,
+  RotateCcw,
+  Target,
+  Timer,
+  TrendingUp,
+} from "lucide-react";
+import type { ReactNode } from "react";
 import { useEffect, useState } from "react";
 import { HojaRespuestas, type MarcaHoja } from "@/components/ecep/HojaRespuestas";
 import { Cargando } from "@/components/ContentEmpty";
@@ -81,111 +91,121 @@ function destinoPaso(paso: PasoRuta, ejeId: string | undefined, hayFichas: boole
   }
 }
 
-/** Ruta de estudio: cuatro pasos que se repiten, con el nivel de preparación al lado. */
-function RutaEstudio({ c }: { c: Contenido }) {
-  const progreso = delEspecialidad(useProgreso(), c.specialty?.id ?? "");
-  const [listo, setListo] = useState(false);
-  useEffect(() => setListo(true), []);
-  // En el servidor y en la primera pintura se muestra el estado inicial, igual que sin historial.
-  const e = listo ? progreso : { ...progreso, ensayos: [], respuestas: {}, fichasVistas: [] };
-  const ruta = calcularRuta(e, c);
-  const prep = calcularPreparacion(e, c);
-  const posNivel = NIVELES.indexOf(prep.nivel);
-
+/** Los cuatro pasos de la ruta en una fila: hecho, el actual y los que vienen. */
+function Pasos({ pasos }: { pasos: PasoRuta[] }) {
   return (
-    <section aria-labelledby="ruta-titulo" className="space-y-6">
-      <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
-        <div className="space-y-1">
-          <h2 id="ruta-titulo" className="text-2xl font-extrabold sm:text-3xl">
-            Tu ruta de estudio
-          </h2>
-          <p className="max-w-[46ch] text-sm leading-6 text-muted-foreground">
-            Cada ensayo te dice qué reforzar. Sigue los pasos y vuelve a empezar.
-          </p>
-        </div>
-        <div className="space-y-2">
-          <div className="flex w-44 gap-1" role="img" aria-label={`Preparación: ${prep.etiqueta}`}>
-            {NIVELES.map((n, i) => (
-              <span
-                key={n}
-                className={`h-1.5 flex-1 rounded-full transition-colors duration-500 ${
-                  i <= posNivel ? "bg-highlight" : "bg-border"
-                }`}
-              />
-            ))}
-          </div>
-          <p className="text-sm font-semibold">
-            Preparación: {ETIQUETAS[prep.nivel]}
-            {prep.pct !== null ? ` (${prep.pct} %)` : ""}
-          </p>
-        </div>
-      </div>
-
-      <ol className="grid gap-3 md:grid-cols-4">
-        {ruta.pasos.map((paso, i) => {
-          const actual = paso.estado === "actual";
-          const hecho = paso.estado === "hecho";
-          return (
-            <li
-              key={paso.id}
-              aria-current={actual ? "step" : undefined}
-              className={`flex flex-col gap-3 rounded-lg border p-4 transition-colors ${
-                actual
-                  ? "border-highlight bg-highlight-soft"
-                  : hecho
-                    ? "border-border bg-background"
-                    : "border-border bg-background"
+    <ol className="grid grid-cols-2 gap-x-4 gap-y-3 sm:grid-cols-4">
+      {pasos.map((paso, i) => {
+        const actual = paso.estado === "actual";
+        const hecho = paso.estado === "hecho";
+        return (
+          <li
+            key={paso.id}
+            aria-current={actual ? "step" : undefined}
+            className="flex items-center gap-2.5 text-sm"
+          >
+            <span
+              className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
+                hecho
+                  ? "bg-foreground text-background"
+                  : actual
+                    ? "bg-highlight text-highlight-foreground"
+                    : "border border-input bg-card text-muted-foreground"
               }`}
             >
-              <span className="flex items-center gap-2.5 text-sm font-semibold">
-                <span
-                  className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
-                    hecho
-                      ? "bg-foreground text-background"
-                      : actual
-                        ? "bg-highlight text-highlight-foreground"
-                        : "border border-input text-muted-foreground"
-                  }`}
-                >
-                  {hecho ? (
-                    <Check className="h-3.5 w-3.5" strokeWidth={3} aria-hidden="true" />
-                  ) : (
-                    i + 1
-                  )}
-                </span>
-                <span className={actual ? "text-highlight" : "text-muted-foreground"}>
-                  {hecho ? "Hecho" : actual ? "Ahora" : "Después"}
-                </span>
-              </span>
-              <span
-                className={`block font-extrabold leading-snug ${
-                  actual ? "text-lg" : "text-base md:text-lg"
-                } ${hecho ? "text-muted-foreground" : ""}`}
-              >
-                {paso.titulo}
-              </span>
-              <span
-                className={`flex-1 text-sm leading-6 text-muted-foreground ${
-                  actual ? "block" : "hidden md:block"
-                }`}
-              >
-                {paso.detalle}
-              </span>
-              {actual && (
-                <Button asChild variant="highlight" className="h-11">
-                  {destinoPaso(paso, ruta.ejeDebil?.id, c.hayFichas)}
-                </Button>
-              )}
-            </li>
-          );
-        })}
-      </ol>
+              {hecho ? <Check className="h-3.5 w-3.5" strokeWidth={3} aria-hidden="true" /> : i + 1}
+            </span>
+            <span
+              className={`leading-snug ${
+                actual ? "font-bold text-foreground" : "text-muted-foreground"
+              } ${hecho ? "line-through decoration-1" : ""}`}
+            >
+              {paso.titulo}
+            </span>
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
 
-      <p className="text-xs leading-5 text-muted-foreground">
-        La preparación es un indicador de esta plataforma, calculado con tu último ensayo y las
-        preguntas que ya dominas. No es una predicción oficial de la ECEP.
-      </p>
-    </section>
+function Dato({
+  icono,
+  tono,
+  etiqueta,
+  valor,
+  nota,
+  oscuro = false,
+}: {
+  icono: ReactNode;
+  tono: string;
+  etiqueta: string;
+  valor: ReactNode;
+  nota: string;
+  oscuro?: boolean;
+}) {
+  return (
+    <div
+      className={`flex flex-col gap-3 rounded-2xl p-4 ${
+        oscuro ? "bg-primary text-primary-foreground" : "bg-card"
+      }`}
+    >
+      <span className="flex items-center gap-2.5 text-sm font-semibold">
+        <span
+          className={`flex h-8 w-8 items-center justify-center rounded-lg ${
+            oscuro ? "bg-white/15 text-primary-foreground" : tono
+          }`}
+          aria-hidden="true"
+        >
+          {icono}
+        </span>
+        {etiqueta}
+      </span>
+      <span className="font-serif text-4xl font-medium leading-none tabular-nums">{valor}</span>
+      <span
+        className={`text-xs ${oscuro ? "text-primary-foreground/75" : "text-muted-foreground"}`}
+      >
+        {nota}
+      </span>
+    </div>
+  );
+}
+
+function Modo({
+  to,
+  search,
+  tono,
+  icono,
+  titulo,
+  detalle,
+}: {
+  to: "/ensayo" | "/practicar" | "/biblioteca";
+  search?: Record<string, string>;
+  tono: string;
+  icono: ReactNode;
+  titulo: string;
+  detalle: string;
+}) {
+  return (
+    <Link
+      to={to}
+      search={search as never}
+      className={`group flex h-full flex-col gap-4 rounded-2xl p-5 transition-colors ${tono}`}
+    >
+      <span className="flex items-start justify-between">
+        <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-card/70">
+          {icono}
+        </span>
+        <ArrowRight
+          className="h-5 w-5 -translate-x-1 opacity-0 transition-all group-hover:translate-x-0 group-hover:opacity-100"
+          aria-hidden="true"
+        />
+      </span>
+      <span>
+        <span className="block font-serif text-xl font-medium leading-snug">{titulo}</span>
+        <span className="mt-1 block text-sm leading-6 text-foreground/70">{detalle}</span>
+      </span>
+    </Link>
   );
 }
 
@@ -198,50 +218,99 @@ function Index() {
   const ids = c.puntuables.map((q) => q.id);
   const dom = dominio(progreso, ids);
   const racha = rachaDias(progreso.dias);
-  const nivel = nivelDe(progreso.xp);
-  const conProgreso = listo && (dom.respondidas > 0 || progreso.ensayos.length > 0);
   const ultimo = listo ? progreso.ensayos[0] : undefined;
   const marcas = marcasDe(ultimo);
+  // En el servidor y en la primera pintura se muestra el estado inicial, igual que sin historial.
+  const e = listo ? progreso : { ...progreso, ensayos: [], respuestas: {}, fichasVistas: [] };
+  const ruta = calcularRuta(e, c);
+  const prep = calcularPreparacion(e, c);
+  const posNivel = NIVELES.indexOf(prep.nivel);
+  const ultimoPct = ultimo ? Math.round((ultimo.correctas / ultimo.total) * 100) : null;
 
   if (c.cargando) return <Cargando />;
 
   return (
-    <div className="space-y-20 sm:space-y-28">
-      <section className="grid gap-12 lg:grid-cols-2 lg:items-center lg:gap-20">
+    <div className="space-y-8">
+      <header className="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
         <div>
-          <h1 className="max-w-[14ch] text-[2.6rem] leading-[1.02] sm:text-6xl">
-            Practica la ECEP con preguntas reales
-          </h1>
-          <p className="mt-5 max-w-[40ch] text-base leading-7 text-muted-foreground">
+          <h1 className="text-4xl leading-[1.05] sm:text-5xl">Tu preparación</h1>
+          <p className="mt-3 max-w-[52ch] text-base leading-7 text-muted-foreground">
             {c.puntuables.length} preguntas de las pruebas {c.anios[0]} a{" "}
             {c.anios[c.anios.length - 1]}
             {c.hayExplicaciones
-              ? ", con la explicación de cada una."
+              ? ", con la explicación paso a paso de cada una."
               : ", con la respuesta correcta de cada una."}
           </p>
-          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
-            <Button asChild variant="highlight" className="h-13 px-7 text-base">
-              <Link to="/ensayo">
-                {ultimo ? "Rendir mi próximo ensayo" : "Rendir mi primer ensayo"}
-              </Link>
-            </Button>
-            <Link
-              to="/practicar"
-              search={{ modo: "rapida" }}
-              className="font-semibold underline decoration-2 underline-offset-4 hover:decoration-highlight"
-            >
+        </div>
+        <div className="flex flex-wrap items-center gap-3">
+          <Button asChild variant="highlight" className="h-11 rounded-xl px-6 text-base">
+            <Link to="/ensayo">{ultimo ? "Rendir otro ensayo" : "Rendir mi primer ensayo"}</Link>
+          </Button>
+          <Button asChild variant="outline" className="h-11 rounded-xl bg-card px-5 text-base">
+            <Link to="/practicar" search={{ modo: "rapida" }}>
               Practicar sin reloj
             </Link>
-          </div>
-          {conProgreso && (
-            <p className="mt-10 text-sm text-muted-foreground">
-              {dom.dominadas} de {dom.total} dominadas, {racha} {racha === 1 ? "día" : "días"} de
-              racha, nivel {nivel.nivel}.
+          </Button>
+        </div>
+      </header>
+
+      <section aria-label="Resumen" className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+        <Dato
+          oscuro
+          icono={<Check className="h-4 w-4" aria-hidden="true" />}
+          tono=""
+          etiqueta="Dominadas"
+          valor={listo ? dom.dominadas : 0}
+          nota={`de ${dom.total} preguntas`}
+        />
+        <Dato
+          icono={<ListChecks className="h-4 w-4" />}
+          tono="bg-sky text-sky-ink"
+          etiqueta="Último ensayo"
+          valor={ultimoPct !== null ? `${ultimoPct}%` : "—"}
+          nota={ultimo ? `${ultimo.correctas} de ${ultimo.total} correctas` : "Aún no rindes uno"}
+        />
+        <Dato
+          icono={<TrendingUp className="h-4 w-4" />}
+          tono="bg-mint text-mint-ink"
+          etiqueta="Preparación"
+          valor={prep.pct !== null ? `${prep.pct}%` : "—"}
+          nota={ETIQUETAS[prep.nivel]}
+        />
+        <Dato
+          icono={<Flame className="h-4 w-4" />}
+          tono="bg-sun text-sun-ink"
+          etiqueta="Racha"
+          valor={listo ? racha : 0}
+          nota={racha === 1 ? "día seguido" : "días seguidos"}
+        />
+      </section>
+
+      <section
+        aria-labelledby="siguiente-titulo"
+        className="grid gap-6 rounded-2xl bg-sky p-5 sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,20rem)] lg:items-center lg:gap-10"
+      >
+        <div className="flex flex-col gap-5">
+          <div>
+            <p className="text-sm font-semibold text-sky-ink">Tu siguiente paso</p>
+            <h2 id="siguiente-titulo" className="mt-1 text-3xl leading-tight sm:text-4xl">
+              {ruta.actual.titulo}
+            </h2>
+            <p className="mt-2 max-w-[48ch] text-base leading-7 text-foreground/75">
+              {ruta.actual.detalle}
             </p>
-          )}
+          </div>
+          <div>
+            <Button asChild variant="highlight" className="h-11 rounded-xl px-6 text-base">
+              {destinoPaso(ruta.actual, ruta.ejeDebil?.id, c.hayFichas)}
+            </Button>
+          </div>
+          <div className="border-t border-foreground/10 pt-5">
+            <Pasos pasos={ruta.pasos} />
+          </div>
         </div>
 
-        <figure>
+        <figure className="hidden sm:block">
           <HojaRespuestas
             marcas={marcas}
             animar
@@ -250,26 +319,87 @@ function Index() {
                 ? "Hoja de respuestas de tu último ensayo"
                 : "Hoja de respuestas de 60 preguntas"
             }
-            className="gap-1.5 sm:gap-2"
+            grande
+            className="gap-2 [&_li>*]:bg-card/60"
           />
-          <figcaption className="mt-5 text-sm leading-6 text-muted-foreground">
-            {ultimo ? (
-              <>
-                Tu último ensayo: {ultimo.correctas} de {ultimo.total}. Las tachadas vuelven en el
-                próximo.
-              </>
-            ) : (
-              <>60 preguntas en 90 minutos, como la prueba.</>
-            )}
+          <figcaption className="mt-3 text-sm leading-6 text-sky-ink">
+            {ultimo
+              ? `Tu último ensayo: ${ultimo.correctas} de ${ultimo.total}. Las tachadas vuelven en el próximo.`
+              : "60 preguntas en 90 minutos, como la prueba."}
           </figcaption>
         </figure>
       </section>
 
-      <RutaEstudio c={c} />
+      <section aria-labelledby="modos-titulo" className="space-y-4">
+        <h2 id="modos-titulo" className="text-2xl sm:text-3xl">
+          Cómo quieres practicar
+        </h2>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <Modo
+            to="/ensayo"
+            tono="bg-sun hover:bg-sun/70"
+            icono={<Timer className="h-5 w-5 text-sun-ink" />}
+            titulo="Ensayo con reloj"
+            detalle="60 preguntas en 90 minutos, sin ayudas, como la prueba."
+          />
+          <Modo
+            to="/practicar"
+            search={{ modo: "rapida" }}
+            tono="bg-mint hover:bg-mint/70"
+            icono={<Target className="h-5 w-5 text-mint-ink" />}
+            titulo="Práctica sin reloj"
+            detalle="Una pregunta a la vez. Ves al instante si acertaste y por qué."
+          />
+          <Modo
+            to="/practicar"
+            search={{ modo: "errores" }}
+            tono="bg-rose hover:bg-rose/70"
+            icono={<RotateCcw className="h-5 w-5 text-rose-ink" />}
+            titulo="Repasar errores"
+            detalle={
+              prep.falladas > 0
+                ? `${prep.falladas} ${prep.falladas === 1 ? "pregunta espera" : "preguntas esperan"} un segundo intento.`
+                : "Aquí vuelven las preguntas que falles, con las alternativas en otro orden."
+            }
+          />
+          <Modo
+            to={c.hayFichas ? "/biblioteca" : "/practicar"}
+            tono="bg-lilac hover:bg-lilac/70"
+            icono={<ListChecks className="h-5 w-5 text-lilac-ink" />}
+            titulo={c.hayFichas ? "Estudiar por eje" : "Practicar por eje"}
+            detalle={
+              c.hayFichas
+                ? "Fichas de cada eje temático antes de pasar a las preguntas."
+                : "Elige un eje y resuelve solo sus preguntas."
+            }
+          />
+        </div>
+      </section>
 
-      <section className="space-y-6">
-        <h2 className="text-2xl font-extrabold">Por eje</h2>
-        <ul className="grid gap-x-16 sm:grid-cols-2">
+      <section aria-labelledby="ejes-titulo" className="space-y-4">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <h2 id="ejes-titulo" className="text-2xl sm:text-3xl">
+            Tus ejes
+          </h2>
+          <div className="space-y-1.5" role="img" aria-label={`Preparación: ${prep.etiqueta}`}>
+            <div className="flex w-40 gap-1">
+              {NIVELES.map((n, i) => (
+                <span
+                  key={n}
+                  className={`h-1.5 flex-1 rounded-full transition-colors duration-500 ${
+                    i <= posNivel && prep.pct !== null ? "bg-highlight" : "bg-border"
+                  }`}
+                />
+              ))}
+            </div>
+            <p className="text-xs font-semibold text-muted-foreground">
+              Nivel: {ETIQUETAS[prep.nivel]}
+            </p>
+          </div>
+        </div>
+        <ul
+          className={`grid gap-3 sm:grid-cols-2 ${c.areas.length % 3 === 0 ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}
+        >
           {c.areas.map((a) => {
             const delEje = c.puntuables.filter((q) => q.a === a.id).map((q) => q.id);
             const d = dominio(progreso, delEje);
@@ -279,24 +409,30 @@ function Index() {
                 <Link
                   to="/practicar"
                   search={{ eje: a.id }}
-                  className="group block space-y-2.5 py-4"
+                  className="group flex h-full flex-col justify-between gap-5 rounded-2xl bg-card p-4 transition-colors hover:bg-accent"
                 >
-                  <span className="flex items-baseline justify-between gap-4">
-                    <span className="font-semibold leading-snug group-hover:underline group-hover:underline-offset-4">
-                      {a.nombre}
-                    </span>
-                    <span className="shrink-0 text-xs tabular-nums text-muted-foreground">
-                      {d.dominadas}/{d.total}
-                    </span>
-                  </span>
-                  <span className="block h-[2px] overflow-hidden rounded-full bg-border">
+                  <span className="flex items-start gap-3">
                     <span
-                      className="block h-full rounded-full transition-[width] duration-700"
-                      style={{
-                        width: `${Math.max(w, d.dominadas ? 3 : 0)}%`,
-                        background: areaAccent(a.hue),
-                      }}
+                      aria-hidden="true"
+                      className="mt-1.5 h-3 w-3 shrink-0 rounded-full"
+                      style={{ background: areaAccent(a.hue) }}
                     />
+                    <span className="font-semibold leading-snug">{a.nombre}</span>
+                  </span>
+                  <span className="block space-y-2">
+                    <span className="block h-1.5 overflow-hidden rounded-full bg-border">
+                      <span
+                        className="block h-full rounded-full transition-[width] duration-700"
+                        style={{
+                          width: `${Math.max(w, d.dominadas ? 4 : 0)}%`,
+                          background: areaAccent(a.hue),
+                        }}
+                      />
+                    </span>
+                    <span className="flex justify-between text-xs tabular-nums text-muted-foreground">
+                      <span>{d.dominadas} dominadas</span>
+                      <span>{d.total} preguntas</span>
+                    </span>
                   </span>
                 </Link>
               </li>

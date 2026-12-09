@@ -117,17 +117,15 @@ function SinFichas({ c }: { c: Contenido }) {
           <span className="text-muted-foreground"> para saber qué eje pesa más.</span>
         </p>
       </header>
-      <ul className="grid gap-x-12 sm:grid-cols-2">
+      <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {c.areas.map((a) => (
-          <li key={a.id} className="border-b border-border">
+          <li key={a.id}>
             <Link
               to="/practicar"
               search={{ eje: a.id }}
               className="group flex h-full flex-col gap-2 py-5"
             >
-              <span className="block text-lg font-bold leading-snug group-hover:underline group-hover:underline-offset-4">
-                {a.nombre}
-              </span>
+              <span className="block font-serif text-xl font-medium leading-snug">{a.nombre}</span>
               <span className="block text-sm leading-6 text-muted-foreground">{a.descripcion}</span>
               <span className="mt-auto flex items-center justify-between pt-1 text-xs text-muted-foreground">
                 <span>{preguntas[a.id] ?? 0} preguntas</span>
@@ -175,20 +173,21 @@ function Indice({ c }: { c: Contenido }) {
         </p>
       </header>
 
-      <ul className="grid gap-x-12 sm:grid-cols-2">
+      <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {areas.map((a) => {
           const leidas = a.fichas.filter((f) =>
             progreso.fichasVistas.includes(`${a.id}/${f.id}`),
           ).length;
           return (
-            <li key={a.id} className="border-b border-border">
+            <li key={a.id}>
               <Link
                 to="/biblioteca"
                 search={(prev) => ({ ...prev, eje: a.id, ficha: undefined })}
-                className="group flex h-full flex-col gap-3 py-5"
+                className="group flex h-full flex-col gap-4 rounded-2xl p-5 transition-opacity hover:opacity-85"
+                style={{ background: areaSoft(a.hue) }}
               >
                 <span className="space-y-1">
-                  <span className="block text-lg font-bold leading-snug group-hover:underline group-hover:underline-offset-4">
+                  <span className="block font-serif text-xl font-medium leading-snug">
                     {a.nombre}
                   </span>
                   <span className="block text-sm leading-6 text-muted-foreground">
@@ -202,7 +201,7 @@ function Indice({ c }: { c: Contenido }) {
                     </span>
                     <span>{preguntas[a.id] ?? 0} preguntas</span>
                   </span>
-                  <span className="block h-[3px] overflow-hidden rounded-full bg-border">
+                  <span className="block h-1.5 overflow-hidden rounded-full bg-card/70">
                     <span
                       className="block h-full rounded-full transition-[width] duration-700"
                       style={{
@@ -276,7 +275,7 @@ function Eje({
         </p>
       </header>
 
-      <ul className="divide-y divide-border border-y border-border">
+      <ul className="space-y-3">
         {area.fichas.map((f, idx) => {
           const clave = `${area.id}/${f.id}`;
           const leida = progreso.fichasVistas.includes(clave);
@@ -287,7 +286,7 @@ function Eje({
               ref={(el) => {
                 refs.current[f.id] = el;
               }}
-              className="scroll-mt-24"
+              className="scroll-mt-24 rounded-2xl bg-card px-4"
             >
               <button
                 type="button"
@@ -356,7 +355,7 @@ function Eje({
         })}
       </ul>
 
-      <section className="flex flex-col items-start justify-between gap-4 rounded-lg bg-surface p-5 sm:flex-row sm:items-center">
+      <section className="flex flex-col items-start justify-between gap-4 rounded-2xl bg-sky p-5 sm:flex-row sm:items-center">
         <div>
           <p className="font-bold">¿Listo para comprobarlo?</p>
           <p className="text-sm text-muted-foreground">

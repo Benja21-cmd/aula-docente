@@ -168,7 +168,7 @@ function Practica({
   ];
 
   return (
-    <div className="mx-auto max-w-2xl space-y-8">
+    <div className="max-w-2xl space-y-8">
       <header className="space-y-2">
         <h1 className="text-4xl sm:text-5xl">Practicar</h1>
         <p className="text-muted-foreground">
@@ -319,10 +319,10 @@ function Filtro({
       type="button"
       aria-pressed={activo}
       onClick={onClick}
-      className={`flex h-10 shrink-0 items-center gap-2 whitespace-nowrap rounded-md border px-3.5 text-sm font-semibold transition-colors ${
+      className={`flex h-10 shrink-0 items-center gap-2 whitespace-nowrap rounded-lg border px-3.5 text-sm font-semibold transition-colors ${
         activo
-          ? "border-foreground bg-foreground text-background"
-          : "border-border bg-card text-foreground hover:border-foreground/60"
+          ? "border-highlight bg-highlight text-highlight-foreground"
+          : "border-border bg-card text-foreground hover:border-highlight/60"
       }`}
     >
       {color !== undefined && (
@@ -471,7 +471,7 @@ function Resumen({
         : "Cada error enseña algo";
 
   return (
-    <div className="mx-auto max-w-2xl space-y-10">
+    <div className="max-w-2xl space-y-10">
       <section className="space-y-5">
         <p className="flex items-baseline gap-2 leading-none">
           <span className="text-8xl font-extrabold tabular-nums tracking-tighter">{aciertos}</span>
