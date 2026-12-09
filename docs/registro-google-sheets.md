@@ -1,0 +1,56 @@
+# Registro "avísame de mi prueba": dónde caen los datos
+
+El sitio no tiene base de datos. Cuando alguien deja su nombre, WhatsApp, colegio (RBD) y la fecha de
+su prueba, el navegador los envía a un pequeño script de Google que los anota en **una hoja de cálculo
+tuya**. Es gratis, y la hoja se puede filtrar, ordenar y exportar.
+
+Mientras no configures la dirección del script, **el registro permanece oculto** en el sitio (no
+aparece la campana, ni las invitaciones): así nadie deja sus datos donde no llegan.
+
+## Activarlo (5 minutos)
+
+1. Crea una hoja de cálculo nueva en Google Sheets (por ejemplo "KRENTIA registros").
+2. Menú **Extensiones > Apps Script**. Borra lo que haya y pega el contenido de
+   `docs/registro-apps-script.gs`. Guarda.
+3. **Implementar > Nueva implementación > Aplicación web**:
+   - Ejecutar como: **yo**.
+   - Quién tiene acceso: **cualquier persona**.
+   - Autoriza los permisos que pide Google y copia la **URL de la aplicación web** (termina en `/exec`).
+4. En GitHub, en el repositorio: **Settings > Secrets and variables > Actions > Variables > New
+   repository variable**. Nombre `REGISTRO_URL`, valor: la URL del paso anterior.
+5. En la pestaña **Actions**, vuelve a ejecutar "Publicar en GitHub Pages" (Re-run) o haz cualquier
+   cambio en `main`. Al terminar, el registro queda visible.
+
+Para probarlo: abre el sitio, toca la campana, completa los tres pasos y revisa que aparezca una fila en
+la pestaña **Registros** de la hoja.
+
+## Qué queda en la hoja
+
+Una fila por persona (si corrige sus datos, se actualiza la misma fila, identificada por el WhatsApp):
+nombre, WhatsApp, RBD, colegio, comuna, región, dependencia, fecha de la prueba, especialidad, desde
+dónde se registró (barra, resumen, ensayo o menú) y estado. Las últimas columnas ("Mensaje antes",
+"Mensaje después", "Cómo les fue", "¿Nos recomendaría?", "Comentario") son para que tú anotes a mano
+cuando les escribas.
+
+Si alguien toca **Borrar mis datos**, su fila queda marcada como `BAJA`: no le escribas.
+
+## Cómo escribirles
+
+Recomendado: WhatsApp Business (la app gratuita). Les escribes tú o Víctor, con tu propio número, el día
+antes de la prueba y unos días después. Ordena la hoja por "Fecha de la prueba" para ver a quién
+escribirle cada día. Para pocos cientos de personas no hace falta nada más; si crece mucho, hay que pasar
+a la API oficial de WhatsApp, que exige plantillas aprobadas por Meta y tiene costo.
+
+## Detalles que conviene saber
+
+- El texto de aceptación del formulario promete **máximo 3 mensajes** y que pueden pedir el borrado. Si
+  vas a hacer algo distinto (por ejemplo, enviar promociones), cambia ese texto en
+  `src/components/Registro.tsx` y avisa en él para qué se usarán los datos.
+- El navegador no puede leer la respuesta del script (limitación de Google), así que un registro se da por
+  enviado cuando la petición sale. Si el celular estaba sin conexión, el sitio lo reintenta la próxima vez
+  que se abra.
+- Los datos también quedan en el dispositivo de la persona (para mostrarle su cuenta regresiva). Se borran
+  con **Borrar mis datos**.
+- El directorio de colegios es el Directorio Oficial de Establecimientos del Mineduc (12.004
+  establecimientos funcionando, versión 2026). Se actualiza cada año ejecutando el workflow **Directorio
+  de RBD** en Actions; deja el archivo en `public/data/establecimientos.json`.

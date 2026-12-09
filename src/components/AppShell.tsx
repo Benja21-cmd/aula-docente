@@ -1,9 +1,12 @@
 import { Link, useRouterState } from "@tanstack/react-router";
 import {
+  Bell,
   BookOpen,
+  CalendarDays,
   ChevronsUpDown,
   Flame,
   LayoutDashboard,
+  Settings2,
   Target,
   Timer,
   TrendingUp,
@@ -11,10 +14,20 @@ import {
 } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 import { Logo } from "@/components/Logo";
+import { RegistroGlobal } from "@/components/Registro";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuLabel,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 import { PILOT_ID, SPECIALTIES } from "@/data/specialties";
 import { useEspecialidadActiva } from "@/lib/especialidad";
 import { useEnExamen } from "@/lib/modoExamen";
 import { nivelDe, rachaDias, useProgreso } from "@/lib/progress";
+import { abrirRegistro, diasHasta, REGISTRO_ACTIVO, useRegistro } from "@/lib/registro";
 
 const PRINCIPALES = [
   { to: "/" as const, label: "Resumen", icon: LayoutDashboard },
@@ -60,7 +73,7 @@ function Insignias() {
         <Flame className="h-4 w-4" aria-hidden="true" />
         {racha}
       </span>
-      <span className="flex items-center gap-1 text-foreground">
+      <span className="flex items-center gap-1 text-foreground max-[419px]:hidden">
         <Zap className="h-4 w-4" aria-hidden="true" />
         {xp}
       </span>
@@ -141,41 +154,232 @@ function RachaLateral() {
   );
 }
 
+/** Nombre de la sección que se está viendo, para la barra superior de escritorio. */
+function seccion(pathname: string): string {
+  if (pathname === "/") return "Resumen";
+  if (pathname.startsWith("/biblioteca") || pathname.startsWith("/temario")) return "Estudiar";
+  if (pathname.startsWith("/practicar")) return "Practicar";
+  if (pathname.startsWith("/ensayo")) return "Ensayo";
+  if (pathname.startsWith("/progreso")) return "Progreso";
+  if (pathname.startsWith("/especialidades")) return "Elegir especialidad";
+  return "KRENTIA";
+}
+
+/** Abre el registro "avísame de mi prueba"; muestra la cuenta regresiva si ya dejó la fecha. */
+function BotonRecordatorio({ compacto = false }: { compacto?: boolean }) {
+  const { registro } = useRegistro();
+  if (!REGISTRO_ACTIVO) return null;
+  const dias = registro ? diasHasta(registro.fechaPrueba) : null;
+  const texto = !registro
+    ? "Avísame de mi prueba"
+    : dias === null
+      ? "Recordatorio activo"
+      : dias === 0
+        ? "Tu prueba es hoy"
+        : `Faltan ${dias} ${dias === 1 ? "día" : "días"}`;
+  const Icono = registro && dias !== null ? CalendarDays : Bell;
+  return (
+    <button
+      type="button"
+      onClick={() => abrirRegistro("barra")}
+      aria-label={registro ? `Tu recordatorio: ${texto}` : "Avísame de mi prueba por WhatsApp"}
+      className={`relative flex h-9 items-center gap-2 rounded-lg border text-sm font-semibold transition-colors ${
+        registro
+          ? "border-transparent bg-sun text-sun-ink hover:bg-sun/70"
+          : "border-border bg-card text-foreground hover:border-foreground/40"
+      } ${compacto ? "w-9 shrink-0 justify-center" : "px-3"}`}
+    >
+      <Icono className="h-4 w-4" aria-hidden="true" />
+      {!compacto && <span>{texto}</span>}
+      {!registro && (
+        <span
+          aria-hidden="true"
+          className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full border-2 border-card bg-highlight"
+        />
+      )}
+    </button>
+  );
+}
+
+/** Racha y puntos como píldoras de color, con el mismo significado que en la barra lateral. */
+function Pildoras() {
+  const { racha, xp } = useLogros();
+  return (
+    <Link
+      to="/progreso"
+      aria-label={`Racha de ${racha} días y ${xp} puntos. Ver progreso`}
+      className="flex items-center gap-1.5"
+    >
+      <span
+        className={`flex h-9 items-center gap-1.5 rounded-lg px-3 text-sm font-bold tabular-nums ${
+          racha > 0 ? "bg-sun text-highlight" : "bg-muted text-muted-foreground"
+        }`}
+      >
+        <Flame className="h-4 w-4" aria-hidden="true" />
+        {racha}
+      </span>
+      <span className="flex h-9 items-center gap-1.5 rounded-lg bg-sky px-3 text-sm font-bold tabular-nums text-sky-ink">
+        <Zap className="h-4 w-4" aria-hidden="true" />
+        {xp}
+      </span>
+    </Link>
+  );
+}
+
+function MenuMas() {
+  const actual = useActual();
+  return (
+    <DropdownMenu>
+      <DropdownMenuTrigger asChild>
+        <button
+          type="button"
+          aria-label="Más opciones"
+          className="flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-card text-muted-foreground transition-colors hover:border-foreground/40 hover:text-foreground"
+        >
+          <Settings2 className="h-4 w-4" aria-hidden="true" />
+        </button>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent align="end" className="w-60 rounded-xl p-1.5 shadow-none">
+        <DropdownMenuLabel className="text-xs font-semibold text-muted-foreground">
+          {actual?.name ?? "Tu especialidad"}
+        </DropdownMenuLabel>
+        <DropdownMenuItem asChild className="rounded-lg py-2 font-semibold">
+          <Link to="/especialidades" search={{}}>
+            Cambiar de especialidad
+          </Link>
+        </DropdownMenuItem>
+        <DropdownMenuItem asChild className="rounded-lg py-2 font-semibold">
+          <Link to="/progreso">Ver mi progreso</Link>
+        </DropdownMenuItem>
+        <DropdownMenuItem asChild className="rounded-lg py-2 font-semibold">
+          <Link to="/temario">Mapa de la prueba</Link>
+        </DropdownMenuItem>
+        {REGISTRO_ACTIVO && (
+          <>
+            <DropdownMenuSeparator />
+            <DropdownMenuItem
+              className="rounded-lg py-2 font-semibold"
+              onSelect={() => abrirRegistro("menu")}
+            >
+              Recordatorio de mi prueba
+            </DropdownMenuItem>
+          </>
+        )}
+      </DropdownMenuContent>
+    </DropdownMenu>
+  );
+}
+
+/**
+ * Barra superior. En escritorio acompaña a la barra lateral con la sección y todas las acciones;
+ * en pantallas chicas es la marca con lo esencial (racha, recordatorio y especialidad).
+ */
+function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boolean }) {
+  const actual = useActual();
+  return (
+    <header className="sticky top-0 z-30 h-16 border-b border-border bg-card">
+      <div
+        className={`mx-auto flex h-full items-center justify-between gap-3 px-4 sm:px-6 ${
+          enEnsayo ? "max-w-6xl" : "max-w-6xl xl:max-w-none xl:px-8"
+        }`}
+      >
+        <Link
+          to="/"
+          className={`flex min-w-0 items-center gap-3 ${enEnsayo ? "" : "xl:hidden"}`}
+          aria-label="KRENTIA, inicio"
+        >
+          <Logo size={32} className="shrink-0" />
+          <span className="font-display text-lg font-extrabold tracking-[0.08em] max-[359px]:hidden">
+            KRENTIA
+          </span>
+        </Link>
+
+        {!enEnsayo && (
+          <p className="hidden min-w-0 items-baseline gap-3 xl:flex">
+            <span className="font-serif text-2xl font-medium leading-none">
+              {seccion(pathname)}
+            </span>
+            {actual && (
+              <span data-selector-esp className="truncate text-sm text-muted-foreground">
+                {actual.short ?? actual.name}
+              </span>
+            )}
+          </p>
+        )}
+
+        <div className={`flex min-w-0 items-center gap-2.5 ${enEnsayo ? "" : "xl:hidden"}`}>
+          <Insignias />
+          <BotonRecordatorio compacto />
+          <SelectorCompacto />
+        </div>
+
+        {!enEnsayo && (
+          <div className="hidden items-center gap-2.5 xl:flex">
+            <BotonRecordatorio />
+            <Pildoras />
+            <Link
+              to="/ensayo"
+              className="flex h-9 items-center gap-2 rounded-lg border border-border bg-card px-3.5 text-sm font-semibold transition-colors hover:border-foreground/40"
+            >
+              <Timer className="h-4 w-4 text-muted-foreground" aria-hidden="true" />
+              Hacer un ensayo
+            </Link>
+            <Link
+              to="/practicar"
+              className="flex h-9 items-center gap-2 rounded-lg bg-highlight px-4 text-sm font-bold text-highlight-foreground transition-colors hover:bg-highlight/90"
+            >
+              <Target className="h-4 w-4" aria-hidden="true" />
+              Practicar ahora
+            </Link>
+            <MenuMas />
+          </div>
+        )}
+      </div>
+    </header>
+  );
+}
+
 function BarraLateral({ pathname }: { pathname: string }) {
   return (
-    <aside className="sticky top-0 hidden h-screen flex-col gap-6 overflow-y-auto border-r border-border bg-card p-4 xl:flex">
-      <Link to="/" className="flex items-center gap-3 px-1 pt-1" aria-label="KRENTIA, inicio">
+    <aside className="sticky top-0 hidden h-screen flex-col overflow-y-auto border-r border-border bg-card xl:flex">
+      <Link
+        to="/"
+        className="flex h-16 shrink-0 items-center gap-3 border-b border-border px-5"
+        aria-label="KRENTIA, inicio"
+      >
         <Logo size={36} className="shrink-0" />
         <span className="font-display text-lg font-extrabold tracking-[0.08em]">KRENTIA</span>
       </Link>
 
-      <SelectorLateral />
+      <div className="flex flex-1 flex-col gap-6 p-4">
+        <SelectorLateral />
 
-      <nav aria-label="Navegación principal" className="flex flex-1 flex-col gap-1">
-        {PRINCIPALES.map(({ to, label, icon: Icon }) => {
-          const on = activa(pathname, to);
-          return (
-            <Link
-              key={to}
-              to={to}
-              aria-current={on ? "page" : undefined}
-              className={`flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold transition-colors ${
-                on
-                  ? "bg-primary-soft text-foreground"
-                  : "text-muted-foreground hover:bg-accent hover:text-foreground"
-              }`}
-            >
-              <Icon
-                className={`h-[18px] w-[18px] ${on ? "text-highlight" : ""}`}
-                aria-hidden="true"
-              />
-              {label}
-            </Link>
-          );
-        })}
-      </nav>
+        <nav aria-label="Navegación principal" className="flex flex-1 flex-col gap-1">
+          {PRINCIPALES.map(({ to, label, icon: Icon }) => {
+            const on = activa(pathname, to);
+            return (
+              <Link
+                key={to}
+                to={to}
+                aria-current={on ? "page" : undefined}
+                className={`flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold transition-colors ${
+                  on
+                    ? "bg-primary-soft text-foreground"
+                    : "text-muted-foreground hover:bg-accent hover:text-foreground"
+                }`}
+              >
+                <Icon
+                  className={`h-[18px] w-[18px] ${on ? "text-highlight" : ""}`}
+                  aria-hidden="true"
+                />
+                {label}
+              </Link>
+            );
+          })}
+        </nav>
 
-      <RachaLateral />
+        <RachaLateral />
+      </div>
     </aside>
   );
 }
@@ -196,22 +400,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       {!enEnsayo && <BarraLateral pathname={pathname} />}
 
       <div className="flex min-h-screen min-w-0 flex-col">
-        <header
-          className={`sticky top-0 z-30 border-b border-border bg-card ${enEnsayo ? "" : "xl:hidden"}`}
-        >
-          <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
-            <Link to="/" className="flex min-w-0 items-center gap-3" aria-label="KRENTIA, inicio">
-              <Logo size={32} className="shrink-0" />
-              <span className="font-display text-lg font-extrabold tracking-[0.08em] max-[359px]:hidden">
-                KRENTIA
-              </span>
-            </Link>
-            <div className="flex min-w-0 items-center gap-3">
-              <Insignias />
-              <SelectorCompacto />
-            </div>
-          </div>
-        </header>
+        <BarraSuperior pathname={pathname} enEnsayo={enEnsayo} />
 
         <main
           className={`mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:px-6 ${
@@ -234,6 +423,8 @@ export function AppShell({ children }: { children: ReactNode }) {
           </footer>
         )}
       </div>
+
+      <RegistroGlobal />
 
       {!enEnsayo && (
         <nav

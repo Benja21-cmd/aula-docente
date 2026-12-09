@@ -10,6 +10,7 @@ import {
   TrendingUp,
 } from "lucide-react";
 import type { ReactNode } from "react";
+import { InvitacionRegistro } from "@/components/Registro";
 import { Dato } from "@/components/Dato";
 import { useEffect, useState } from "react";
 import { HojaRespuestas, type MarcaHoja } from "@/components/ecep/HojaRespuestas";
@@ -288,6 +289,8 @@ function Index() {
           </figcaption>
         </figure>
       </section>
+
+      <InvitacionRegistro origen="resumen" />
 
       <section aria-labelledby="modos-titulo" className="space-y-4">
         <h2 id="modos-titulo" className="text-2xl sm:text-3xl">

@@ -28,6 +28,7 @@ import { areaDe, specialtySearch, type Contenido } from "@/data/catalog";
 import { areaAccent, type AreaId } from "@/data/ecep/areas";
 import { LETRAS, type Pregunta } from "@/data/bank";
 import { useContenido } from "@/lib/especialidad";
+import { InvitacionRegistro } from "@/components/Registro";
 import { compartir } from "@/lib/compartir";
 import { armarEnsayoGuiado, vistaPrevia, type PlanEnsayo } from "@/lib/ensayoGuiado";
 import { calcularPreparacion } from "@/lib/preparacion";
@@ -928,6 +929,8 @@ function Resultados({
           )}
         </div>
       </section>
+
+      <InvitacionRegistro origen="ensayo" exigirProgreso={false} />
 
       <section className="grid gap-x-12 gap-y-6 rounded-2xl bg-card p-5 sm:p-7 md:grid-cols-2">
         <div className="space-y-1">

@@ -33,6 +33,8 @@ jobs:
         run: bun run build
         env:
           SITE_BASE: /aula-docente/
+          # Dirección donde se reciben los registros (Variables del repositorio > REGISTRO_URL). Vacía = registro oculto.
+          VITE_REGISTRO_URL: ${{ vars.REGISTRO_URL }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
