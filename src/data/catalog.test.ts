@@ -28,7 +28,13 @@ describe("Specialty content", () => {
     expect(rh.areas.length).toBeGreaterThanOrEqual(8);
     expect(rh.questions.length).toBeGreaterThan(300);
     expect(rh.anios).toEqual([2018, 2019, 2020, 2022, 2023, 2024]);
-    expect(rh.hayFichas).toBe(false);
+    expect(rh.hayFichas).toBe(true);
+    for (const area of rh.areas) {
+      expect(area.fichas.length, area.id).toBeGreaterThanOrEqual(3);
+      for (const f of area.fichas) {
+        expect(f.puntos.length, `${area.id}/${f.id}`).toBeGreaterThanOrEqual(3);
+      }
+    }
     expect(rh.specialty?.resumen).toEqual({
       preguntas: rh.puntuables.length,
       desde: rh.anios[0],

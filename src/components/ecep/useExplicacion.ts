@@ -7,14 +7,13 @@ export function useExplicacion(q: Pregunta | undefined, activo: boolean) {
   const anio = q?.y;
   const id = q?.id;
   useEffect(() => {
-    // Las pruebas de RR.HH. aún no tienen explicaciones redactadas.
-    if (!activo || anio === undefined || !id || id.startsWith("rh-")) {
+    if (!activo || anio === undefined || !id) {
       setHtml(null);
       return;
     }
     let vivo = true;
     setCargando(true);
-    cargarExplicaciones(anio)
+    cargarExplicaciones(anio, id.startsWith("rh-") ? "rh" : "logistica")
       .then((m) => vivo && setHtml(m[id] ?? null))
       .catch(() => vivo && setHtml(null))
       .finally(() => vivo && setCargando(false));

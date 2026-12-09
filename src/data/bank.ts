@@ -122,15 +122,25 @@ export function ensayoMixto(total = 60, base: BaseDeEspecialidad = LOGISTICA): P
 const cargadores = import.meta.glob<{ default: Record<string, string> }>(
   "./ecep/explicaciones/*.json",
 );
-const cache = new Map<number, Promise<Record<string, string>>>();
+const cargadoresRh = import.meta.glob<{ default: Record<string, string> }>(
+  "./ecep/rh/explicaciones/*.json",
+);
+const cache = new Map<string, Promise<Record<string, string>>>();
 
-/** Las explicaciones se cargan por año, solo cuando se necesitan. */
-export function cargarExplicaciones(anio: number): Promise<Record<string, string>> {
-  let p = cache.get(anio);
+/** Las explicaciones se cargan por año (y especialidad), solo cuando se necesitan. */
+export function cargarExplicaciones(
+  anio: number,
+  especialidad: "logistica" | "rh" = "logistica",
+): Promise<Record<string, string>> {
+  const clave = `${especialidad}/${anio}`;
+  let p = cache.get(clave);
   if (!p) {
-    const carga = cargadores[`./ecep/explicaciones/${anio}.json`];
+    const carga =
+      especialidad === "rh"
+        ? cargadoresRh[`./ecep/rh/explicaciones/${anio}.json`]
+        : cargadores[`./ecep/explicaciones/${anio}.json`];
     p = carga ? carga().then((m) => m.default) : Promise.resolve({});
-    cache.set(anio, p);
+    cache.set(clave, p);
   }
   return p;
 }
