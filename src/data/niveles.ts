@@ -35,7 +35,7 @@ export const NIVELES: Nivel[] = [
   {
     id: "media",
     nombre: "Educación Media",
-    detalle: "Docentes de 7° a 4° medio, por asignatura.",
+    detalle: "Docentes de 1° a 4° medio, por asignatura.",
     tono: "bg-mint",
     tinta: "text-mint-ink",
   },
