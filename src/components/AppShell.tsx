@@ -13,6 +13,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { Logo } from "@/components/Logo";
 import { PILOT_ID, SPECIALTIES } from "@/data/specialties";
 import { useEspecialidadActiva } from "@/lib/especialidad";
+import { useEnExamen } from "@/lib/modoExamen";
 import { nivelDe, rachaDias, useProgreso } from "@/lib/progress";
 
 const PRINCIPALES = [
@@ -182,7 +183,8 @@ function BarraLateral({ pathname }: { pathname: string }) {
 export function AppShell({ children }: { children: ReactNode }) {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   // En ensayos solo queda la pregunta: sin menú lateral, barra inferior ni pie de página.
-  const enEnsayo = pathname.startsWith("/ensayo");
+  const rindiendo = useEnExamen();
+  const enEnsayo = pathname.startsWith("/ensayo") && rindiendo;
   const enPractica = pathname.startsWith("/practicar");
 
   return (

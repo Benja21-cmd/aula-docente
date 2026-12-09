@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Download, Trash2, Upload } from "lucide-react";
+import { Check, Download, Flame, ListChecks, Target, Trash2, Upload } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
+import { Dato } from "@/components/Dato";
 import { Button } from "@/components/ui/button";
 import { areaAccent } from "@/data/ecep/areas";
 import { useContenido } from "@/lib/especialidad";
@@ -72,7 +73,7 @@ function ProgresoPage() {
     .sort((x, y) => x.avance - y.avance || x.vistas - y.vistas);
 
   return (
-    <div className="max-w-3xl space-y-10">
+    <div className="space-y-8">
       <header className="space-y-2">
         <h1 className="text-4xl sm:text-5xl">Mi progreso</h1>
         <p className="text-muted-foreground">
@@ -81,9 +82,9 @@ function ProgresoPage() {
       </header>
 
       {vacio ? (
-        <section className="space-y-5">
+        <section className="space-y-5 rounded-2xl bg-sky p-6 sm:p-8">
           <div className="space-y-1">
-            <h2 className="text-2xl font-extrabold">Todavía no hay nada que mostrar</h2>
+            <h2 className="text-2xl sm:text-3xl">Todavía no hay nada que mostrar</h2>
             <p className="text-muted-foreground">
               Rinde un ensayo o responde una ronda de práctica, y aquí verás cómo vas y qué te
               conviene reforzar.
@@ -103,40 +104,68 @@ function ProgresoPage() {
         </section>
       ) : (
         <>
-          <section className="space-y-3">
-            <p className="flex items-baseline gap-2 leading-none">
-              <span className="text-7xl font-extrabold tabular-nums tracking-tighter">
-                {global.respondidas}
-              </span>
-              <span className="text-xl font-bold text-muted-foreground">de {global.total}</span>
-            </p>
-            <h2 className="text-xl font-extrabold">preguntas respondidas</h2>
-            <p className="text-sm leading-6 text-muted-foreground">
-              {global.dominadas} {global.dominadas === 1 ? "dominada" : "dominadas"}: una pregunta
-              se domina al acertarla dos veces seguidas.
-              {prep.pct !== null && ` Preparación: ${ETIQUETAS[prep.nivel]} (${prep.pct} %).`}
-            </p>
-            <p className="text-sm font-semibold">
-              {precision} % de aciertos · racha de {racha} {racha === 1 ? "día" : "días"} · nivel{" "}
-              {nivel.nivel}, {nivel.nombre}
-            </p>
+          <section aria-label="Resumen" className="space-y-3">
+            <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+              <Dato
+                oscuro
+                icono={<ListChecks className="h-4 w-4" />}
+                tono=""
+                etiqueta="Respondidas"
+                valor={global.respondidas}
+                nota={`de ${global.total} preguntas`}
+              />
+              <Dato
+                icono={<Target className="h-4 w-4" />}
+                tono="bg-sky text-sky-ink"
+                etiqueta="Aciertos"
+                valor={`${precision}%`}
+                nota={`${global.acertadas} de ${global.respondidas} respondidas`}
+              />
+              <Dato
+                icono={<Check className="h-4 w-4" />}
+                tono="bg-mint text-mint-ink"
+                etiqueta="Dominadas"
+                valor={global.dominadas}
+                nota="acertadas dos veces seguidas"
+              />
+              <Dato
+                icono={<Flame className="h-4 w-4" />}
+                tono="bg-sun text-sun-ink"
+                etiqueta="Racha"
+                valor={racha}
+                nota={`Nivel ${nivel.nivel}, ${nivel.nombre}`}
+              />
+            </div>
+            {prep.pct !== null && (
+              <p className="text-sm text-muted-foreground">
+                Preparación: {ETIQUETAS[prep.nivel]} ({prep.pct} %). Es un indicador de esta
+                plataforma, no una predicción oficial.
+              </p>
+            )}
           </section>
 
-          <section className="space-y-3">
-            <h2 className="text-xl font-extrabold">Qué reforzar</h2>
-            <p className="text-sm text-muted-foreground">
-              Del eje más flojo al más fuerte. Empieza por el primero.
-            </p>
-            <ul className="divide-y divide-border border-y border-border">
+          <section className="space-y-4">
+            <div>
+              <h2 className="text-2xl sm:text-3xl">Qué reforzar</h2>
+              <p className="mt-1 text-sm text-muted-foreground">
+                Del eje más flojo al más fuerte. Empieza por el primero.
+              </p>
+            </div>
+            <ul className="grid gap-3 sm:grid-cols-2">
               {ejes.map(({ area: a, d, vistas }, i) => (
-                <li key={a.id} className="space-y-2.5 py-4">
+                <li
+                  key={a.id}
+                  className={`flex flex-col gap-3 rounded-2xl p-4 ${
+                    i === 0 ? "bg-highlight-soft sm:col-span-2" : "bg-card"
+                  }`}
+                >
                   <div className="flex items-baseline justify-between gap-3">
                     <span className="font-bold leading-snug">{a.nombre}</span>
                     <span className="shrink-0 text-sm tabular-nums text-muted-foreground">
                       {d.respondidas}/{d.total}
                     </span>
                   </div>
-                  <div className="h-[3px] overflow-hidden rounded-full bg-border">
+                  <div className="h-1.5 overflow-hidden rounded-full bg-border">
                     <div
                       className="h-full rounded-full"
                       style={{ width: `${vistas * 100}%`, background: areaAccent(a.hue) }}
@@ -167,8 +196,8 @@ function ProgresoPage() {
             </ul>
           </section>
 
-          <section className="space-y-3">
-            <h2 className="text-xl font-extrabold">Mis ensayos</h2>
+          <section className="space-y-4">
+            <h2 className="text-2xl sm:text-3xl">Mis ensayos</h2>
             {p.ensayos.length === 0 ? (
               <p className="text-sm text-muted-foreground">
                 Aún no rindes ninguno.{" "}
@@ -180,12 +209,12 @@ function ProgresoPage() {
                 </Link>
               </p>
             ) : (
-              <ul className="divide-y divide-border border-y border-border">
+              <ul className="grid gap-3 sm:grid-cols-2">
                 {p.ensayos.map((e) => {
                   const pct = Math.round((e.correctas / e.total) * 100);
                   return (
-                    <li key={e.id} className="flex items-center gap-4 py-3.5">
-                      <span className="w-16 shrink-0 text-2xl font-extrabold tabular-nums">
+                    <li key={e.id} className="flex items-center gap-4 rounded-2xl bg-card p-4">
+                      <span className="w-16 shrink-0 font-serif text-3xl font-medium tabular-nums">
                         {pct}%
                       </span>
                       <span className="min-w-0 flex-1">
@@ -210,7 +239,7 @@ function ProgresoPage() {
         </>
       )}
 
-      <details className="group border-t border-border pt-6">
+      <details className="group rounded-2xl bg-card p-5">
         <summary className="flex cursor-pointer list-none items-center justify-between font-semibold">
           Guardar o restaurar mi avance
           <span

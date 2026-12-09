@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { useMarcarExamen } from "@/lib/modoExamen";
 import { useHidratado } from "@/hooks/use-hidratado";
 import {
   ArrowLeft,
@@ -216,15 +217,19 @@ function Portada({
         role="radio"
         aria-checked={activa}
         onClick={() => setSel(valor)}
-        className="flex w-full items-center gap-4 py-4 text-left"
+        className={`flex w-full items-center gap-4 rounded-2xl border-2 p-4 text-left transition-colors ${
+          activa
+            ? "border-highlight bg-highlight-soft"
+            : "border-transparent bg-card hover:border-border"
+        }`}
       >
         <span
           aria-hidden="true"
           className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border-[1.5px] transition-colors ${
-            activa ? "border-foreground bg-foreground" : "border-foreground/40"
+            activa ? "border-highlight bg-highlight" : "border-foreground/40"
           }`}
         >
-          {activa && <span className="anim-llenar h-2 w-2 rounded-full bg-background" />}
+          {activa && <span className="anim-llenar h-2 w-2 rounded-full bg-highlight-foreground" />}
         </span>
         <span className="min-w-0 flex-1">
           <span className="block text-lg font-bold leading-snug">{titulo}</span>
@@ -243,7 +248,7 @@ function Portada({
     sel === "guiado" ? (diagnostico ? "Primer ensayo" : "Ensayo guiado") : `Prueba ${sel}`;
 
   return (
-    <div className="mx-auto max-w-2xl space-y-8">
+    <div className="max-w-2xl space-y-8">
       <header className="space-y-3">
         <h1 className="text-4xl sm:text-5xl">Ensayo de 60 preguntas</h1>
         <p className="max-w-[50ch] text-muted-foreground">
@@ -252,11 +257,7 @@ function Portada({
         </p>
       </header>
 
-      <div
-        role="radiogroup"
-        aria-label="Qué ensayo rendir"
-        className="divide-y divide-border border-y border-border"
-      >
+      <div role="radiogroup" aria-label="Qué ensayo rendir" className="space-y-3">
         {opcion(
           "guiado",
           diagnostico ? "Tu primer ensayo de 60" : "Tu próximo ensayo de 60",
@@ -267,8 +268,8 @@ function Portada({
               }`,
           "mixto",
         )}
-        <details className="group" open={sel !== "guiado"}>
-          <summary className="flex cursor-pointer list-none items-center justify-between py-4 font-semibold">
+        <details className="group rounded-2xl bg-card" open={sel !== "guiado"}>
+          <summary className="flex cursor-pointer list-none items-center justify-between p-4 font-semibold">
             Rendir una prueba oficial completa de un año
             <span
               aria-hidden="true"
@@ -277,7 +278,7 @@ function Portada({
               +
             </span>
           </summary>
-          <div className="divide-y divide-border border-t border-border pl-2">
+          <div className="space-y-2 border-t border-border p-3">
             {c.anios
               .slice()
               .reverse()
@@ -293,7 +294,7 @@ function Portada({
         </details>
       </div>
 
-      <section className="space-y-4 rounded-lg bg-surface p-5 sm:p-6">
+      <section className="space-y-4 rounded-2xl bg-sky p-5 sm:p-6">
         <p className="text-lg font-extrabold">
           {nombreSel}: {n} preguntas en {duracionLarga(n * SEGUNDOS_POR_PREGUNTA)}
         </p>
@@ -309,7 +310,7 @@ function Portada({
         </p>
         <Button
           variant="highlight"
-          className="h-14 w-full text-base font-bold"
+          className="h-14 w-full rounded-xl text-base font-bold"
           onClick={() => (sel === "guiado" ? alEmpezarGuiado() : alEmpezarAnio(sel))}
         >
           <Play /> Comenzar ensayo
@@ -334,6 +335,7 @@ function Rindiendo({
   alCancelar: () => void;
 }) {
   const total = preguntas.length * SEGUNDOS_POR_PREGUNTA;
+  useMarcarExamen();
   const fin = useRef(Date.now() + total * 1000);
   const [restante, setRestante] = useState(total);
   const [i, setI] = useState(0);
@@ -705,7 +707,7 @@ function Resultados({
 
   const alCompartir = async () => {
     const r = await compartir(
-      `Saqué ${correctas}/${preguntas.length} (${pct} %) en un ensayo ECEP de Logística en KRENTIA. ¿Te animas a practicar?`,
+      `Saqué ${correctas}/${preguntas.length} (${pct} %) en un ensayo ECEP de ${c.specialty?.name ?? "mi especialidad"} en KRENTIA. ¿Te animas a practicar?`,
     );
     setAviso(r === "whatsapp" ? "Abrimos WhatsApp para que lo envíes." : null);
   };
@@ -766,7 +768,7 @@ function Resultados({
 
   return (
     <div className="mx-auto space-y-5 lg:space-y-6">
-      <section className="grid gap-x-12 gap-y-4 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:items-start">
+      <section className="grid gap-x-12 gap-y-4 rounded-2xl bg-card p-5 sm:p-7 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:items-start">
         <div className="space-y-3 lg:col-start-1 lg:row-start-1">
           <p className="text-sm font-semibold text-muted-foreground">
             {nombreOrigen(origen)} · intento n.º {intento} · {fechaTexto}
@@ -801,7 +803,7 @@ function Resultados({
             </p>
           )}
 
-          <dl className="grid grid-cols-3 gap-x-4 gap-y-3 border-y border-border py-2.5 text-sm">
+          <dl className="grid grid-cols-3 gap-x-4 gap-y-3 rounded-xl bg-surface px-4 py-3 text-sm">
             {[
               { t: "Incorrectas", v: String(incorrectas) },
               { t: "En blanco", v: String(enBlanco) },
@@ -927,7 +929,7 @@ function Resultados({
         </div>
       </section>
 
-      <section className="grid gap-x-12 gap-y-6 border-t border-border pt-4 md:grid-cols-2">
+      <section className="grid gap-x-12 gap-y-6 rounded-2xl bg-card p-5 sm:p-7 md:grid-cols-2">
         <div className="space-y-1">
           <h2 className="text-xl font-extrabold">Dónde te demoraste más</h2>
           {lentas.length === 0 ? (
@@ -1013,7 +1015,7 @@ function Resultados({
         </div>
       </section>
 
-      <section className="space-y-1 border-t border-border pt-4">
+      <section className="space-y-1 rounded-2xl bg-card p-5 sm:p-7">
         <h2 className="text-xl font-extrabold">Resultado por eje</h2>
         <ul className="grid gap-x-12 sm:grid-cols-2 lg:grid-cols-3">
           {ordenadas.map((a) => {
@@ -1038,7 +1040,7 @@ function Resultados({
         </ul>
       </section>
 
-      <details className="group border-t border-border pt-4">
+      <details className="group rounded-2xl bg-card p-5 sm:px-7">
         <summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-xl font-extrabold">
           Cómo se calcula el puntaje estimado
           <ChevronDown
@@ -1084,7 +1086,7 @@ function Resultados({
         </div>
       </details>
 
-      <details className="group border-t border-border pt-4">
+      <details className="group rounded-2xl bg-card p-5 sm:px-7">
         <summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-xl font-extrabold">
           Revisión de preguntas ({preguntas.length})
           <ChevronDown

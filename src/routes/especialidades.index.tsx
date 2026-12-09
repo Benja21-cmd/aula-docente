@@ -56,12 +56,12 @@ function SpecialtiesPage() {
           return (
             <li
               key={s.id}
-              className={`flex flex-col gap-5 rounded-lg border p-6 ${
-                esActual ? "border-highlight bg-highlight-soft" : "border-border bg-card"
+              className={`flex flex-col gap-5 rounded-2xl border-2 p-6 ${
+                esActual ? "border-highlight bg-highlight-soft" : "border-transparent bg-card"
               }`}
             >
               <div className="space-y-1">
-                <h2 className="text-2xl font-extrabold leading-tight">{s.name}</h2>
+                <h2 className="text-2xl leading-tight sm:text-3xl">{s.name}</h2>
                 <p className="text-sm text-muted-foreground">{s.level}</p>
               </div>
               <p className="text-sm leading-6">
@@ -72,7 +72,7 @@ function SpecialtiesPage() {
               <div className="mt-auto flex items-center gap-4">
                 <Button
                   variant={esActual ? "outline" : "highlight"}
-                  className="h-11"
+                  className="h-11 rounded-xl"
                   onClick={() => estudiar(s.id)}
                 >
                   {esActual ? "Seguir con esta" : "Estudiar esta especialidad"} <ArrowRight />
@@ -89,16 +89,13 @@ function SpecialtiesPage() {
       </ul>
 
       {pendientes.length > 0 && (
-        <section className="space-y-3">
-          <h2 className="text-lg font-bold">Próximamente</h2>
-          <ul className="divide-y divide-border border-y border-border">
+        <section className="space-y-4">
+          <h2 className="text-2xl">Próximamente</h2>
+          <ul className="grid gap-3 sm:grid-cols-2">
             {pendientes.map((s) => (
-              <li
-                key={s.id}
-                className="flex flex-wrap items-baseline justify-between gap-x-6 py-3 text-sm"
-              >
-                <span className="font-semibold">{s.name}</span>
-                <span className="text-muted-foreground">{s.level}</span>
+              <li key={s.id} className="flex flex-col gap-1 rounded-2xl bg-lilac p-4">
+                <span className="font-serif text-lg font-medium">{s.name}</span>
+                <span className="text-sm text-lilac-ink">{s.level}</span>
               </li>
             ))}
           </ul>
