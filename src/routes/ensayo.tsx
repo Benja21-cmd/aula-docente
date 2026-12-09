@@ -484,7 +484,7 @@ function Rindiendo({
             }}
           />
           <p className="mt-4 text-xs leading-5 text-muted-foreground">
-            Llena: respondida. Con punto naranja: marcada para revisar. Con aro: la pregunta en que
+            Llena: respondida. Con un punto: marcada para revisar. Con aro: la pregunta en que
             estás.
           </p>
         </Modal>

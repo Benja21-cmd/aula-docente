@@ -38,6 +38,37 @@ export const REGISTRO_URL: string = import.meta.env["VITE_REGISTRO_URL"] ?? "";
 /** Mientras no haya adónde enviar los datos, el registro no se muestra: nadie recibiría el mensaje. */
 export const REGISTRO_ACTIVO = REGISTRO_URL !== "";
 
+/**
+ * Vista previa para ver y probar el registro sin dirección de envío: se enciende abriendo el sitio
+ * con ?registro=vista y se apaga con ?registro=off. Los datos se quedan en el dispositivo.
+ */
+const CLAVE_VISTA = "krentia.registro.vista";
+function vistaPrevia(): boolean {
+  try {
+    return localStorage.getItem(CLAVE_VISTA) === "1";
+  } catch {
+    return false;
+  }
+}
+if (typeof window !== "undefined") {
+  try {
+    const q = new URLSearchParams(window.location.search).get("registro");
+    if (q === "vista") localStorage.setItem(CLAVE_VISTA, "1");
+    else if (q === "off") localStorage.removeItem(CLAVE_VISTA);
+  } catch {
+    // Sin almacenamiento: no hay vista previa.
+  }
+}
+
+/** ¿Se muestra el registro? En el HTML estático solo si hay dirección de envío; la vista previa llega al hidratar. */
+export function useRegistroActivo(): boolean {
+  return useSyncExternalStore(
+    () => () => {},
+    () => REGISTRO_ACTIVO || vistaPrevia(),
+    () => REGISTRO_ACTIVO,
+  );
+}
+
 const VACIO: Estado = { registro: null, descartado: "" };
 let estado: Estado = VACIO;
 let cargado = false;

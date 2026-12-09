@@ -7,6 +7,7 @@ import {
   Flame,
   LayoutDashboard,
   Settings2,
+  UserRound,
   Target,
   Timer,
   TrendingUp,
@@ -27,7 +28,7 @@ import { PILOT_ID, SPECIALTIES } from "@/data/specialties";
 import { useEspecialidadActiva } from "@/lib/especialidad";
 import { useEnExamen } from "@/lib/modoExamen";
 import { nivelDe, rachaDias, useProgreso } from "@/lib/progress";
-import { abrirRegistro, diasHasta, REGISTRO_ACTIVO, useRegistro } from "@/lib/registro";
+import { abrirRegistro, diasHasta, useRegistro, useRegistroActivo } from "@/lib/registro";
 
 const PRINCIPALES = [
   { to: "/" as const, label: "Resumen", icon: LayoutDashboard },
@@ -36,6 +37,9 @@ const PRINCIPALES = [
   { to: "/ensayo" as const, label: "Ensayo", icon: Timer },
   { to: "/progreso" as const, label: "Progreso", icon: TrendingUp },
 ];
+
+/** Fuera del menú principal para no recargar la barra inferior del celular. */
+const SECUNDARIAS = [{ to: "/datos" as const, label: "Mis datos", icon: UserRound }];
 
 /** El mapa de la prueba (Temario) vive dentro de Estudiar, por eso también la deja activa. */
 const RUTAS_DE: Record<string, string[]> = {
@@ -68,7 +72,7 @@ function Insignias() {
       aria-label={`Racha de ${racha} días, ${xp} puntos, nivel ${nivel.nivel}`}
     >
       <span
-        className={`flex items-center gap-1 ${racha > 0 ? "text-highlight" : "text-muted-foreground"}`}
+        className={`flex items-center gap-1 ${racha > 0 ? "text-flame" : "text-muted-foreground"}`}
       >
         <Flame className="h-4 w-4" aria-hidden="true" />
         {racha}
@@ -139,7 +143,7 @@ function RachaLateral() {
     >
       <span className="flex items-center gap-2">
         <Flame
-          className={`h-5 w-5 ${racha > 0 ? "text-highlight" : "text-sun-ink"}`}
+          className={`h-5 w-5 ${racha > 0 ? "text-flame" : "text-sun-ink"}`}
           aria-hidden="true"
         />
         <span className="font-serif text-2xl font-medium tabular-nums">{racha}</span>
@@ -161,6 +165,7 @@ function seccion(pathname: string): string {
   if (pathname.startsWith("/practicar")) return "Practicar";
   if (pathname.startsWith("/ensayo")) return "Ensayo";
   if (pathname.startsWith("/progreso")) return "Progreso";
+  if (pathname.startsWith("/datos")) return "Mis datos";
   if (pathname.startsWith("/especialidades")) return "Elegir especialidad";
   return "KRENTIA";
 }
@@ -168,7 +173,8 @@ function seccion(pathname: string): string {
 /** Abre el registro "avísame de mi prueba"; muestra la cuenta regresiva si ya dejó la fecha. */
 function BotonRecordatorio({ compacto = false }: { compacto?: boolean }) {
   const { registro } = useRegistro();
-  if (!REGISTRO_ACTIVO) return null;
+  const activo = useRegistroActivo();
+  if (!activo) return null;
   const dias = registro ? diasHasta(registro.fechaPrueba) : null;
   const texto = !registro
     ? "Avísame de mi prueba"
@@ -212,7 +218,7 @@ function Pildoras() {
     >
       <span
         className={`flex h-9 items-center gap-1.5 rounded-lg px-3 text-sm font-bold tabular-nums ${
-          racha > 0 ? "bg-sun text-highlight" : "bg-muted text-muted-foreground"
+          racha > 0 ? "bg-sun text-flame" : "bg-muted text-muted-foreground"
         }`}
       >
         <Flame className="h-4 w-4" aria-hidden="true" />
@@ -228,6 +234,7 @@ function Pildoras() {
 
 function MenuMas() {
   const actual = useActual();
+  const activo = useRegistroActivo();
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
@@ -254,7 +261,10 @@ function MenuMas() {
         <DropdownMenuItem asChild className="rounded-lg py-2 font-semibold">
           <Link to="/temario">Mapa de la prueba</Link>
         </DropdownMenuItem>
-        {REGISTRO_ACTIVO && (
+        <DropdownMenuItem asChild className="rounded-lg py-2 font-semibold">
+          <Link to="/datos">Mis datos</Link>
+        </DropdownMenuItem>
+        {activo && (
           <>
             <DropdownMenuSeparator />
             <DropdownMenuItem
@@ -378,6 +388,30 @@ function BarraLateral({ pathname }: { pathname: string }) {
           })}
         </nav>
 
+        <nav aria-label="Cuenta" className="flex flex-col gap-1 border-t border-border pt-4">
+          {SECUNDARIAS.map(({ to, label, icon: Icon }) => {
+            const on = activa(pathname, to);
+            return (
+              <Link
+                key={to}
+                to={to}
+                aria-current={on ? "page" : undefined}
+                className={`flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold transition-colors ${
+                  on
+                    ? "bg-primary-soft text-foreground"
+                    : "text-muted-foreground hover:bg-accent hover:text-foreground"
+                }`}
+              >
+                <Icon
+                  className={`h-[18px] w-[18px] ${on ? "text-highlight" : ""}`}
+                  aria-hidden="true"
+                />
+                {label}
+              </Link>
+            );
+          })}
+        </nav>
+
         <RachaLateral />
       </div>
     </aside>
@@ -418,7 +452,12 @@ export function AppShell({ children }: { children: ReactNode }) {
                 Conocimientos Específicos y Pedagógicos. Plataforma independiente del Ministerio de
                 Educación.
               </p>
-              <p className="text-xs">© {new Date().getFullYear()} KRENTIA</p>
+              <p className="flex items-center gap-4 text-xs">
+                <Link to="/datos" className="font-semibold underline underline-offset-4">
+                  Mis datos
+                </Link>
+                <span>© {new Date().getFullYear()} KRENTIA</span>
+              </p>
             </div>
           </footer>
         )}

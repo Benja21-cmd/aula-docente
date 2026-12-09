@@ -30,7 +30,8 @@ import {
   hoyLocal,
   invitar,
   nombreValido,
-  REGISTRO_ACTIVO,
+  REGISTRO_URL,
+  useRegistroActivo,
   registrar,
   reintentarEnvio,
   useRegistro,
@@ -58,10 +59,11 @@ const fechaLarga = (iso: string) =>
 /** Montada una vez en la app: reintenta envíos pendientes y contiene el formulario. */
 export function RegistroGlobal() {
   const abierto = useRegistroAbierto();
+  const activo = useRegistroActivo();
   useEffect(() => {
-    if (REGISTRO_ACTIVO) void reintentarEnvio();
+    void reintentarEnvio();
   }, []);
-  if (!REGISTRO_ACTIVO) return null;
+  if (!activo) return null;
   return (
     <Dialog open={abierto !== null} onOpenChange={(o) => !o && cerrarRegistro()}>
       <DialogContent className="max-h-[92dvh] gap-0 overflow-y-auto border-0 bg-card p-0 shadow-none max-sm:bottom-0 max-sm:left-0 max-sm:top-auto max-sm:max-w-none max-sm:translate-x-0 max-sm:translate-y-0 max-sm:rounded-t-3xl sm:rounded-3xl">
@@ -86,6 +88,11 @@ function Contenido({ origen }: { origen: string }) {
       <DialogDescription className="sr-only">
         Recibe un mensaje de WhatsApp antes y después de tu prueba.
       </DialogDescription>
+      {!REGISTRO_URL && (
+        <p className="mb-4 rounded-xl bg-sun px-3.5 py-2.5 text-xs font-semibold leading-5 text-sun-ink">
+          Vista previa: los datos se quedan en este dispositivo y no se envían a nadie.
+        </p>
+      )}
       {vista === "form" && (
         <Formulario
           origen={origen}
@@ -643,9 +650,10 @@ export function InvitacionRegistro({
 }) {
   const e = useRegistro();
   const p = useProgreso();
+  const activo = useRegistroActivo();
   const [listo, setListo] = useState(false);
   useEffect(() => setListo(true), []);
-  if (!REGISTRO_ACTIVO || !listo) return null;
+  if (!activo || !listo) return null;
   if (exigirProgreso && p.xp === 0) return null;
   if (!invitar(e, hoyLocal())) return null;
   return (

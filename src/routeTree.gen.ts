@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as BibliotecaRouteImport } from './routes/biblioteca'
+import { Route as DatosRouteImport } from './routes/datos'
 import { Route as EnsayoRouteImport } from './routes/ensayo'
 import { Route as EspecialidadesRouteImport } from './routes/especialidades'
 import { Route as PracticarRouteImport } from './routes/practicar'
@@ -27,6 +28,11 @@ const IndexRoute = IndexRouteImport.update({
 const BibliotecaRoute = BibliotecaRouteImport.update({
   id: '/biblioteca',
   path: '/biblioteca',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DatosRoute = DatosRouteImport.update({
+  id: '/datos',
+  path: '/datos',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EnsayoRoute = EnsayoRouteImport.update({
@@ -69,6 +75,7 @@ const EspecialidadesEspecialidadRoute =
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/biblioteca': typeof BibliotecaRoute
+  '/datos': typeof DatosRoute
   '/ensayo': typeof EnsayoRoute
   '/especialidades': typeof EspecialidadesRouteWithChildren
   '/practicar': typeof PracticarRoute
@@ -80,6 +87,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/biblioteca': typeof BibliotecaRoute
+  '/datos': typeof DatosRoute
   '/ensayo': typeof EnsayoRoute
   '/practicar': typeof PracticarRoute
   '/progreso': typeof ProgresoRoute
@@ -91,6 +99,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/biblioteca': typeof BibliotecaRoute
+  '/datos': typeof DatosRoute
   '/ensayo': typeof EnsayoRoute
   '/especialidades': typeof EspecialidadesRouteWithChildren
   '/practicar': typeof PracticarRoute
@@ -104,6 +113,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/biblioteca'
+    | '/datos'
     | '/ensayo'
     | '/especialidades'
     | '/practicar'
@@ -115,6 +125,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/biblioteca'
+    | '/datos'
     | '/ensayo'
     | '/practicar'
     | '/progreso'
@@ -125,6 +136,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/biblioteca'
+    | '/datos'
     | '/ensayo'
     | '/especialidades'
     | '/practicar'
@@ -137,6 +149,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   BibliotecaRoute: typeof BibliotecaRoute
+  DatosRoute: typeof DatosRoute
   EnsayoRoute: typeof EnsayoRoute
   EspecialidadesRoute: typeof EspecialidadesRouteWithChildren
   PracticarRoute: typeof PracticarRoute
@@ -158,6 +171,13 @@ declare module '@tanstack/react-router' {
       path: '/biblioteca'
       fullPath: '/biblioteca'
       preLoaderRoute: typeof BibliotecaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/datos': {
+      id: '/datos'
+      path: '/datos'
+      fullPath: '/datos'
+      preLoaderRoute: typeof DatosRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ensayo': {
@@ -229,6 +249,7 @@ const EspecialidadesRouteWithChildren = EspecialidadesRoute._addFileChildren(
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   BibliotecaRoute: BibliotecaRoute,
+  DatosRoute: DatosRoute,
   EnsayoRoute: EnsayoRoute,
   EspecialidadesRoute: EspecialidadesRouteWithChildren,
   PracticarRoute: PracticarRoute,
