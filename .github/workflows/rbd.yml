@@ -8,7 +8,7 @@ on:
         description: "explorar (solo imprime) o construir (genera public/data/establecimientos.json)"
         default: explorar
         type: choice
-        options: [explorar, construir]
+        options: [explorar, archivo, construir]
 
 permissions:
   contents: write
@@ -24,3 +24,14 @@ jobs:
       - name: Explorar
         if: inputs.modo == 'explorar'
         run: node scripts/rbd/explorar.mjs
+      - name: Mirar el archivo del año
+        if: inputs.modo == 'archivo'
+        run: |
+          set -x
+          mkdir -p /tmp/rbd && cd /tmp/rbd
+          curl -sSL -o dir.rar "https://datosabiertos.mineduc.cl/wp-content/uploads/2026/12/Directorio-EE-oficial-2026.rar"
+          ls -la dir.rar; file dir.rar
+          sudo apt-get update -qq && sudo apt-get install -y -qq libarchive-tools p7zip-full >/dev/null
+          (bsdtar -xf dir.rar || 7z x -y dir.rar) 2>&1 | tail -5
+          ls -laR . | head -30
+          for f in $(find . -type f \( -iname '*.csv' -o -iname '*.txt' \) | head -3); do echo "== $f"; file "$f"; head -c 1500 "$f" | iconv -f latin1 -t utf-8 || true; echo; wc -l "$f"; done
