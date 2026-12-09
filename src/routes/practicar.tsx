@@ -172,7 +172,9 @@ function Practica({
       <header className="space-y-2">
         <h1 className="text-4xl sm:text-5xl">Practicar</h1>
         <p className="text-muted-foreground">
-          Responde una pregunta a la vez. Al instante ves si acertaste y por qué.
+          {c.hayExplicaciones
+            ? "Responde una pregunta a la vez. Al instante ves si acertaste y por qué."
+            : "Responde una pregunta a la vez. Al instante ves si acertaste y cuál era la respuesta correcta."}
         </p>
       </header>
 

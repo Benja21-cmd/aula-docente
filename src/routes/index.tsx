@@ -215,7 +215,7 @@ function Index() {
           <p className="mt-5 max-w-[40ch] text-base leading-7 text-muted-foreground">
             {c.puntuables.length} preguntas de las pruebas {c.anios[0]} a{" "}
             {c.anios[c.anios.length - 1]}
-            {c.hayFichas
+            {c.hayExplicaciones
               ? ", con la explicación de cada una."
               : ", con la respuesta correcta de cada una."}
           </p>

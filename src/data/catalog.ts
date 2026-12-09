@@ -25,6 +25,8 @@ export interface Contenido extends BaseDeEspecialidad {
   questions: Pregunta[];
   /** Hay fichas de estudio publicadas (si no, se practica con las pruebas oficiales). */
   hayFichas: boolean;
+  /** Las preguntas traen explicación paso a paso redactada. */
+  hayExplicaciones: boolean;
 }
 
 function construir(
@@ -33,6 +35,7 @@ function construir(
   banco: Pregunta[],
   fichas: Record<string, Ficha[]>,
   cargando = false,
+  hayExplicaciones = false,
 ): Contenido {
   const conFichas: AreaConFichas[] = areas.map((a) => ({ ...a, fichas: fichas[a.id] ?? [] }));
   const puntuables = banco.filter((q) => !q.x);
@@ -46,6 +49,7 @@ function construir(
     puntuables,
     anios: [...new Set(puntuables.map((q) => q.y))].sort((a, b) => a - b),
     hayFichas: conFichas.some((a) => a.fichas.length > 0),
+    hayExplicaciones,
   };
 }
 
@@ -53,7 +57,7 @@ const VACIO = (id: string): Contenido => construir(id, [], [], {});
 
 /** Contenidos ya disponibles. Logística viaja con la aplicación; el resto se descarga al usarlo. */
 const CONTENIDOS: Record<string, Contenido> = {
-  [PILOT_ID]: construir(PILOT_ID, AREAS, BANCO, FICHAS),
+  [PILOT_ID]: construir(PILOT_ID, AREAS, BANCO, FICHAS, false, true),
 };
 let version = 0;
 
