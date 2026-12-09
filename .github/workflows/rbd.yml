@@ -1,0 +1,26 @@
+# Trae el directorio oficial de establecimientos del Mineduc (el sandbox de desarrollo no llega a esa web).
+name: Directorio de RBD
+
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "explorar (solo imprime) o construir (genera public/data/establecimientos.json)"
+        default: explorar
+        type: choice
+        options: [explorar, construir]
+
+permissions:
+  contents: write
+
+jobs:
+  rbd:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Explorar
+        if: inputs.modo == 'explorar'
+        run: node scripts/rbd/explorar.mjs
