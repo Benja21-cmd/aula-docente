@@ -1,10 +1,11 @@
 import { conBase } from "@/lib/base";
-import { Bookmark, Check, ChevronDown, Image as ImageIcon, Info, Search, X } from "lucide-react";
+import { Bookmark, Check, ChevronDown, Info, Search, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { areaAccent } from "@/data/ecep/areas";
 import { areaDe } from "@/data/catalog";
 import { LETRAS, type Pregunta } from "@/data/bank";
 import { esNatural } from "@/lib/ordenAlternativas";
+import { partirEnunciado } from "@/lib/enunciado";
 import { useExplicacion } from "./useExplicacion";
 
 /** Visor a tamaño real: en el celular las imágenes de la prueba se reducen y el texto no se lee. */
@@ -47,6 +48,15 @@ function Visor({ src, alt, onCerrar }: { src: string; alt: string; onCerrar: () 
         />
       </div>
     </div>
+  );
+}
+
+/** Texto de contexto del enunciado: párrafos en serif, más sobrios que la pregunta. */
+function Parrafos({ texto }: { texto: string }) {
+  return (
+    <p className="whitespace-pre-line font-serif text-[0.9375rem] leading-[1.6] text-foreground/85 sm:text-base">
+      {texto}
+    </p>
   );
 }
 
@@ -97,7 +107,6 @@ export function PreguntaCard({
   xp,
   orden,
 }: Props) {
-  const [verOriginal, setVerOriginal] = useState(false);
   const [verExplicacion, setVerExplicacion] = useState(true);
   const [ampliada, setAmpliada] = useState<{ src: string; alt: string } | null>(null);
   const respondida = elegida !== null;
@@ -106,14 +115,38 @@ export function PreguntaCard({
   const esImagen = q.m === "i";
   const esHibrido = q.m === "h";
   const acerto = corregida && elegida === q.c;
+  const partido = partirEnunciado(q.s ?? "");
   const reordenada = !esImagen && !esNatural(orden);
   const lugar = (k: number) => (orden && !esImagen ? (orden[k] ?? k) : k);
   const posCorrecta = reordenada && orden ? orden.indexOf(q.c) : q.c;
 
   useEffect(() => {
-    setVerOriginal(false);
     setVerExplicacion(true);
   }, [q.id]);
+
+  const figura = (src: string) => {
+    const alt = esImagen
+      ? `Pregunta ${q.n} de la prueba ${q.y}`
+      : `Figura o tabla de la pregunta ${q.n} de la prueba ${q.y}`;
+    return (
+      <button
+        key={src}
+        type="button"
+        onClick={() => setAmpliada({ src: conBase(src), alt })}
+        aria-label="Ampliar imagen de la pregunta"
+        className="group block w-full cursor-zoom-in lg:mx-auto lg:w-fit lg:max-w-full"
+      >
+        <img
+          src={conBase(src)}
+          alt={alt}
+          className="mx-auto h-auto max-h-[70vh] w-full rounded border border-border bg-white object-contain lg:max-h-[60vh] lg:w-auto lg:max-w-full"
+        />
+        <span className="mt-1.5 flex items-center justify-end gap-1.5 text-xs font-semibold text-muted-foreground group-hover:text-foreground">
+          <Search className="h-3.5 w-3.5" aria-hidden="true" /> Toca para ampliar
+        </span>
+      </button>
+    );
+  };
 
   return (
     <article className="bg-background sm:overflow-hidden sm:rounded-lg sm:border sm:border-border sm:bg-card">
@@ -153,49 +186,20 @@ export function PreguntaCard({
       </header>
 
       <div className="space-y-4 pt-2 sm:p-5 sm:pt-2">
-        {esImagen || verOriginal || esHibrido ? (
-          <div className="space-y-3">
-            {(esHibrido && !verOriginal && q.ie ? q.ie : q.img).map((src) => {
-              const alt = `Enunciado de la pregunta ${q.n} de la prueba ${q.y}`;
-              return (
-                <button
-                  key={src}
-                  type="button"
-                  onClick={() => setAmpliada({ src: conBase(src), alt })}
-                  aria-label="Ampliar imagen de la pregunta"
-                  className="group relative block w-full cursor-zoom-in lg:mx-auto lg:w-fit lg:max-w-full"
-                >
-                  <img
-                    src={conBase(src)}
-                    alt={alt}
-                    className="mx-auto h-auto max-h-[70vh] w-full rounded border border-border bg-white object-contain lg:max-h-[60vh] lg:w-auto lg:max-w-full"
-                  />
-                  <span className="absolute bottom-2 right-2 flex items-center gap-1.5 rounded bg-foreground/85 px-2.5 py-1.5 text-xs font-semibold text-background">
-                    <Search className="h-3.5 w-3.5" aria-hidden="true" /> Toca para ampliar
-                  </span>
-                </button>
-              );
-            })}
-          </div>
+        {esImagen ? (
+          <div className="space-y-3">{q.img.map(figura)}</div>
         ) : (
-          <p className="whitespace-pre-line font-serif text-[0.9375rem] leading-[1.6] sm:text-base">
-            {q.s}
-          </p>
-        )}
-
-        {!esImagen && !reordenada && (
-          <button
-            type="button"
-            onClick={() => setVerOriginal((v) => !v)}
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
-          >
-            <ImageIcon className="h-3.5 w-3.5" aria-hidden="true" />
-            {verOriginal
-              ? esHibrido
-                ? "Ver solo el enunciado"
-                : "Ver como texto"
-              : "Ver imagen original"}
-          </button>
+          <div className="space-y-4">
+            {esHibrido && q.pre && <Parrafos texto={q.pre} />}
+            {esHibrido && q.ie && q.ie.length > 0 && (
+              <div className="space-y-3">{q.ie.map(figura)}</div>
+            )}
+            {partido.contexto && <Parrafos texto={partido.contexto} />}
+            <p className="whitespace-pre-line border-l-4 border-foreground pl-3 font-serif text-lg font-semibold leading-snug sm:text-xl">
+              {partido.pregunta}
+            </p>
+            {partido.notas && <Parrafos texto={partido.notas} />}
+          </div>
         )}
 
         <div

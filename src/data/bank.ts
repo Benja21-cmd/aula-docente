@@ -13,7 +13,7 @@ export interface Pregunta {
   /**
    * Modo de presentación:
    * t = enunciado y alternativas en texto;
-   * h = enunciado como imagen (figuras o tablas) y alternativas en texto;
+   * h = texto del enunciado más una figura o tabla en imagen, y alternativas en texto;
    * i = todo en imagen (las alternativas son figuras o símbolos).
    */
   m: "t" | "h" | "i";
@@ -21,8 +21,10 @@ export interface Pregunta {
   c: number;
   /** Imagen completa de la pregunta, tal como salió en la prueba. */
   img: string[];
-  /** Solo en modo h: imagen del enunciado, sin las alternativas. */
+  /** Solo en modo h: la figura, tabla o liquidación del enunciado, recortada (sin el texto ni las alternativas). */
   ie?: string[];
+  /** Solo en modo h: texto que presenta la situación y va antes de la figura. */
+  pre?: string;
   /** Estado de verificación contra la planilla oficial. */
   v: "ok" | "libro" | "corregida" | "discrepa" | "sin_libro" | "sin_letra";
   s?: string;

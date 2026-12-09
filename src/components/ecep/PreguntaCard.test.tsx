@@ -49,10 +49,17 @@ describe("PreguntaCard", () => {
     expect(screen.getAllByRole("radio").map((r) => r.textContent)).toEqual(["A", "B", "C", "D"]);
   });
 
-  it("permite alternar entre texto e imagen original", () => {
+  it("una pregunta de texto no ofrece la imagen original con las alternativas", () => {
     render(<PreguntaCard q={texto} elegida={null} onElegir={() => {}} revelar />);
-    fireEvent.click(screen.getByText("Ver imagen original"));
-    expect(screen.getByText("Ver como texto")).toBeTruthy();
-    expect(screen.getAllByRole("img").length).toBeGreaterThan(0);
+    expect(screen.queryByText("Ver imagen original")).toBeNull();
+    expect(screen.queryAllByRole("img")).toHaveLength(0);
+  });
+
+  it("en las preguntas con figura el texto va aparte y la imagen solo trae la figura", () => {
+    const conFigura = PUNTUABLES.find((q) => q.m === "h" && q.pre)!;
+    render(<PreguntaCard q={conFigura} elegida={null} onElegir={() => {}} revelar />);
+    expect(screen.getByText(conFigura.pre!)).toBeTruthy();
+    expect(screen.getAllByRole("img")).toHaveLength(conFigura.ie!.length);
+    expect(screen.queryByText("Ver imagen original")).toBeNull();
   });
 });
