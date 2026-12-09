@@ -138,9 +138,11 @@ export function ColegioBuscador({
           </p>
         )}
         {dir && conEjemplos && !q && (
-          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted-foreground">
-            <Check className="h-4 w-4 text-success" aria-hidden="true" />
-            Listado oficial {dir.agno} cargado: {dir.total.toLocaleString("es-CL")} colegios.
+          <p className="flex items-start gap-2 text-sm text-muted-foreground">
+            <Check className="mt-0.5 h-4 w-4 shrink-0 text-success" aria-hidden="true" />
+            <span>
+              Listado oficial {dir.agno} cargado: {dir.total.toLocaleString("es-CL")} colegios.
+            </span>
           </p>
         )}
         {hallado?.dvIncorrecto && (
