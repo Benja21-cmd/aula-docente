@@ -237,8 +237,12 @@ export async function enviarBaja(r: Registro): Promise<boolean> {
 
 /** Guarda y envía; devuelve el registro con el estado de envío ya actualizado. */
 export async function registrar(r: Omit<Registro, "enviado">): Promise<Registro> {
+  asegurar();
+  const anterior = estado.registro;
   const pendiente: Registro = { ...r, enviado: false };
   guardarRegistro(pendiente);
+  // Si cambió de número, el anterior ya no debe recibir mensajes.
+  if (anterior && anterior.whatsapp !== r.whatsapp) void enviarBaja(anterior);
   const ok = await enviarRegistro(pendiente);
   const final = { ...pendiente, enviado: ok };
   if (ok) guardarRegistro(final);

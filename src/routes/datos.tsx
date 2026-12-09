@@ -1,16 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Bell, CalendarDays, MapPin, Phone, User } from "lucide-react";
-import type { ReactNode } from "react";
+import { PerfilForm } from "@/components/PerfilForm";
 import { Respaldo } from "@/components/Respaldo";
 import { SPECIALTIES } from "@/data/specialties";
 import { useEspecialidadActiva } from "@/lib/especialidad";
-import {
-  formatoCelular,
-  abrirRegistro,
-  diasHasta,
-  useRegistro,
-  useRegistroActivo,
-} from "@/lib/registro";
+import { diasHasta, REGISTRO_URL, useRegistro } from "@/lib/registro";
 import { nivelDe, rachaDias, useProgreso } from "@/lib/progress";
 import { useHidratado } from "@/hooks/use-hidratado";
 
@@ -30,42 +23,8 @@ export const Route = createFileRoute("/datos")({
   component: DatosPage,
 });
 
-const fechaLarga = (iso: string) =>
-  new Date(`${iso}T12:00:00`).toLocaleDateString("es-CL", {
-    weekday: "long",
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-  });
-
-function Fila({
-  icono,
-  etiqueta,
-  children,
-}: {
-  icono: ReactNode;
-  etiqueta: string;
-  children: ReactNode;
-}) {
-  return (
-    <div className="flex items-start gap-3.5 px-1 py-3.5">
-      <span
-        aria-hidden="true"
-        className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-primary-soft text-highlight"
-      >
-        {icono}
-      </span>
-      <div className="min-w-0">
-        <p className="text-xs font-semibold text-muted-foreground">{etiqueta}</p>
-        <p className="mt-0.5 text-base font-medium leading-snug">{children}</p>
-      </div>
-    </div>
-  );
-}
-
 function DatosPage() {
   const hidratado = useHidratado();
-  const activo = useRegistroActivo();
   const { registro } = useRegistro();
   const p = useProgreso();
   const espId = useEspecialidadActiva();
@@ -82,164 +41,121 @@ function DatosPage() {
       <header className="space-y-2">
         <h1 className="text-4xl sm:text-5xl">Mis datos</h1>
         <p className="max-w-[58ch] text-muted-foreground">
-          Esto es todo lo que la plataforma guarda sobre ti, para qué lo usa y cómo borrarlo.
+          Tu colegio, tu contacto y lo que guardamos de tu avance. Todo lo puedes cambiar o borrar
+          desde aquí.
         </p>
       </header>
 
-      <div className="grid gap-5 lg:grid-cols-2 lg:items-start">
-        {activo && (
-          <section
-            aria-labelledby="rec-titulo"
-            className={`space-y-4 rounded-2xl p-5 sm:p-6 ${registro ? "bg-card" : "bg-lilac"}`}
-          >
-            <div className="flex items-start justify-between gap-3">
-              <h2 id="rec-titulo" className="text-2xl">
-                Tu recordatorio de la prueba
+      <div className="grid gap-6 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:items-start">
+        <section
+          aria-labelledby="perfil-titulo"
+          className="space-y-5 rounded-2xl bg-card p-5 sm:p-7"
+        >
+          <div className="flex flex-wrap items-start justify-between gap-3">
+            <div>
+              <h2 id="perfil-titulo" className="text-2xl">
+                Colegio y contacto
               </h2>
-              {registro && (
-                <span className="mt-1 shrink-0 rounded-full bg-mint px-2.5 py-1 text-xs font-bold text-mint-ink">
-                  Activo
-                </span>
-              )}
+              <p className="mt-1 text-sm text-muted-foreground">
+                Para escribirte antes y después de tu prueba.
+              </p>
             </div>
-            {registro ? (
-              <>
-                <div className="divide-y divide-border">
-                  <Fila icono={<User className="h-4 w-4" />} etiqueta="Nombre">
-                    {registro.nombre}
-                  </Fila>
-                  <Fila icono={<Phone className="h-4 w-4" />} etiqueta="WhatsApp">
-                    +56 {formatoCelular(registro.whatsapp)}
-                  </Fila>
-                  <Fila icono={<MapPin className="h-4 w-4" />} etiqueta="Colegio">
-                    {registro.colegio ? (
-                      <>
-                        {registro.colegio}
-                        {registro.comuna && (
-                          <span className="block text-sm font-normal text-muted-foreground">
-                            {registro.comuna}
-                            {registro.rbd ? ` · RBD ${registro.rbd}-${registro.rbdDigito}` : ""}
-                          </span>
-                        )}
-                      </>
-                    ) : (
-                      "Sin indicar"
-                    )}
-                  </Fila>
-                  <Fila icono={<CalendarDays className="h-4 w-4" />} etiqueta="Tu prueba">
-                    {registro.fechaPrueba ? (
-                      <>
-                        {fechaLarga(registro.fechaPrueba)}
-                        {dias !== null && (
-                          <span className="block text-sm font-normal text-muted-foreground">
-                            {dias === 0
-                              ? "Es hoy"
-                              : `Faltan ${dias} ${dias === 1 ? "día" : "días"}`}
-                          </span>
-                        )}
-                      </>
-                    ) : (
-                      "Fecha por confirmar"
-                    )}
-                  </Fila>
-                </div>
-                <button
-                  type="button"
-                  onClick={() => abrirRegistro("datos")}
-                  className="inline-flex h-11 items-center justify-center rounded-xl border border-border bg-card px-4 text-sm font-semibold transition-colors hover:border-foreground/40"
-                >
-                  Cambiar o borrar mis datos
-                </button>
-              </>
-            ) : (
-              <>
-                <p className="text-sm leading-6 text-lilac-ink">
-                  Aún no nos dejas tus datos. Si quieres, te escribimos por WhatsApp el día antes de
-                  tu prueba con un repaso corto, y después para saber cómo te fue.
-                </p>
-                <button
-                  type="button"
-                  onClick={() => abrirRegistro("datos")}
-                  className="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-highlight px-5 text-sm font-bold text-highlight-foreground transition-colors hover:bg-highlight/90"
-                >
-                  <Bell className="h-4 w-4" aria-hidden="true" /> Avísame de mi prueba
-                </button>
-              </>
+            {registro && dias !== null && (
+              <span className="rounded-full bg-sun px-3 py-1 text-xs font-bold text-sun-ink">
+                {dias === 0 ? "Tu prueba es hoy" : `Faltan ${dias} ${dias === 1 ? "día" : "días"}`}
+              </span>
             )}
-          </section>
-        )}
+          </div>
 
-        <section aria-labelledby="disp-titulo" className="space-y-4 rounded-2xl bg-card p-5 sm:p-6">
-          <h2 id="disp-titulo" className="text-2xl">
-            En este dispositivo
-          </h2>
-          <dl className="grid grid-cols-2 gap-2">
-            {(
-              [
-                [String(respondidas), "preguntas respondidas"],
-                [String(p.ensayos.length), p.ensayos.length === 1 ? "ensayo" : "ensayos"],
-                [String(rachaDias(p.dias)), "días de racha"],
-                [`Nivel ${nivelDe(p.xp).nivel}`, `${p.xp} puntos`],
-              ] as const
-            ).map(([valor, etiqueta]) => (
-              <div key={etiqueta} className="rounded-xl bg-surface px-3.5 py-3">
-                <dd className="font-serif text-2xl font-medium tabular-nums leading-none">
-                  {valor}
-                </dd>
-                <dt className="mt-1.5 text-xs text-muted-foreground">{etiqueta}</dt>
-              </div>
-            ))}
-          </dl>
-          {esp && (
-            <p className="text-sm text-muted-foreground">
-              Especialidad que estás preparando:{" "}
-              <strong className="text-foreground">{esp.name}</strong>.
+          {!REGISTRO_URL && (
+            <p className="rounded-xl bg-sun px-4 py-3 text-sm leading-6 text-sun-ink">
+              <strong>Modo de prueba.</strong> Todavía no está conectado a la hoja de Google, así
+              que lo que guardes aquí se queda en este dispositivo y no se envía a nadie.
             </p>
           )}
-          <div className="border-t border-border pt-4">
-            <Respaldo vacio={sinNada} />
-          </div>
-          <Link
-            to="/progreso"
-            className="inline-block text-sm font-semibold underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
-          >
-            Ver o reiniciar mi progreso
-          </Link>
-        </section>
-      </div>
+          {REGISTRO_URL && registro && (
+            <p
+              className={`rounded-xl px-4 py-3 text-sm leading-6 ${
+                registro.enviado ? "bg-mint text-mint-ink" : "bg-sun text-sun-ink"
+              }`}
+            >
+              {registro.enviado
+                ? "Tus datos ya llegaron a la hoja de registro."
+                : "Tus datos están guardados aquí y falta enviarlos. Se reintenta al abrir el sitio."}
+            </p>
+          )}
 
-      <section aria-labelledby="que-titulo" className="space-y-4">
-        <h2 id="que-titulo" className="text-2xl">
-          Qué guardamos y para qué
-        </h2>
-        <ul className="grid gap-3 md:grid-cols-3">
-          {(
-            [
-              [
-                "Tu avance",
-                "Preguntas respondidas, ensayos, racha y puntos. Se guardan solo en este dispositivo y no se envían a ningún lado. Sirven para armarte los ensayos y mostrarte cuánto has avanzado.",
-              ],
-              [
-                "Tu especialidad",
-                "La que elegiste para estudiar. También queda solo en este dispositivo.",
-              ],
-              ...(activo
-                ? ([
-                    [
-                      "Tu recordatorio",
-                      "Solo si lo dejas: nombre, WhatsApp, colegio y fecha de tu prueba. Los usamos únicamente para escribirte antes y después de la prueba. Puedes borrarlos desde aquí cuando quieras.",
-                    ],
-                  ] as const)
-                : []),
-            ] as const
-          ).map(([titulo, texto]) => (
-            <li key={titulo} className="rounded-2xl bg-card p-5">
-              <h3 className="text-lg">{titulo}</h3>
-              <p className="mt-2 text-sm leading-6 text-muted-foreground">{texto}</p>
-            </li>
-          ))}
-        </ul>
-      </section>
+          <PerfilForm registro={registro} />
+        </section>
+
+        <div className="space-y-6">
+          <section
+            aria-labelledby="disp-titulo"
+            className="space-y-4 rounded-2xl bg-card p-5 sm:p-6"
+          >
+            <h2 id="disp-titulo" className="text-2xl">
+              En este dispositivo
+            </h2>
+            <dl className="grid grid-cols-2 gap-2">
+              {(
+                [
+                  [String(respondidas), "preguntas respondidas"],
+                  [String(p.ensayos.length), p.ensayos.length === 1 ? "ensayo" : "ensayos"],
+                  [String(rachaDias(p.dias)), "días de racha"],
+                  [`Nivel ${nivelDe(p.xp).nivel}`, `${p.xp} puntos`],
+                ] as const
+              ).map(([valor, etiqueta]) => (
+                <div key={etiqueta} className="rounded-xl bg-surface px-3.5 py-3">
+                  <dd className="font-serif text-2xl font-medium tabular-nums leading-none">
+                    {valor}
+                  </dd>
+                  <dt className="mt-1.5 text-xs text-muted-foreground">{etiqueta}</dt>
+                </div>
+              ))}
+            </dl>
+            {esp && (
+              <p className="text-sm text-muted-foreground">
+                Preparando: <strong className="text-foreground">{esp.name}</strong>
+              </p>
+            )}
+            <div className="border-t border-border pt-4">
+              <Respaldo vacio={sinNada} />
+            </div>
+            <Link
+              to="/progreso"
+              className="inline-block text-sm font-semibold underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+            >
+              Ver o reiniciar mi progreso
+            </Link>
+          </section>
+
+          <section aria-labelledby="que-titulo" className="rounded-2xl bg-card p-5 sm:p-6">
+            <h2 id="que-titulo" className="text-2xl">
+              Qué guardamos y para qué
+            </h2>
+            <dl className="mt-4 divide-y divide-border text-sm leading-6">
+              {(
+                [
+                  [
+                    "Tu avance",
+                    "Preguntas, ensayos, racha y puntos. Solo en este dispositivo; no se envían a ningún lado. Sirven para armar tus ensayos y mostrarte cuánto avanzaste.",
+                  ],
+                  ["Tu especialidad", "La que elegiste. También solo en este dispositivo."],
+                  [
+                    "Colegio y contacto",
+                    "Solo si los dejas. Los usamos únicamente para escribirte antes y después de tu prueba, y para saber desde qué colegios nos usan.",
+                  ],
+                ] as const
+              ).map(([titulo, texto]) => (
+                <div key={titulo} className="py-3 first:pt-0 last:pb-0">
+                  <dt className="font-semibold">{titulo}</dt>
+                  <dd className="mt-0.5 text-muted-foreground">{texto}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        </div>
+      </div>
     </div>
   );
 }

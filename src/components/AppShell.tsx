@@ -236,7 +236,8 @@ function MenuMas() {
   const actual = useActual();
   const activo = useRegistroActivo();
   return (
-    <DropdownMenu>
+    // Sin bloqueo de scroll: abrir el menú no mueve ni hace vibrar la página.
+    <DropdownMenu modal={false}>
       <DropdownMenuTrigger asChild>
         <button
           type="button"
