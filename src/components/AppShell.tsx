@@ -189,14 +189,22 @@ function BotonRecordatorio({ compacto = false }: { compacto?: boolean }) {
       type="button"
       onClick={() => abrirRegistro("barra")}
       aria-label={registro ? `Tu recordatorio: ${texto}` : "Avísame de mi prueba por WhatsApp"}
-      className={`relative flex h-9 items-center gap-2 rounded-lg border text-sm font-semibold transition-colors ${
+      className={`relative flex h-9 items-center gap-2 whitespace-nowrap rounded-lg border text-sm font-semibold transition-colors ${
         registro
           ? "border-transparent bg-sun text-sun-ink hover:bg-sun/70"
           : "border-border bg-card text-foreground hover:border-foreground/40"
       } ${compacto ? "w-9 shrink-0 justify-center" : "px-3"}`}
     >
       <Icono className="h-4 w-4" aria-hidden="true" />
-      {!compacto && <span>{texto}</span>}
+      {!compacto &&
+        (registro ? (
+          <span>{texto}</span>
+        ) : (
+          <>
+            <span className="2xl:hidden">Avísame</span>
+            <span className="hidden 2xl:inline">{texto}</span>
+          </>
+        ))}
       {!registro && (
         <span
           aria-hidden="true"
@@ -307,11 +315,14 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
 
         {!enEnsayo && (
           <p className="hidden min-w-0 items-baseline gap-3 xl:flex">
-            <span className="font-serif text-2xl font-medium leading-none">
+            <span className="whitespace-nowrap font-serif text-2xl font-medium leading-none">
               {seccion(pathname)}
             </span>
             {actual && (
-              <span data-selector-esp className="truncate text-sm text-muted-foreground">
+              <span
+                data-selector-esp
+                className="hidden truncate text-sm text-muted-foreground 2xl:inline"
+              >
                 {actual.short ?? actual.name}
               </span>
             )}
@@ -330,14 +341,14 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
             <Pildoras />
             <Link
               to="/ensayo"
-              className="flex h-9 items-center gap-2 rounded-lg border border-border bg-card px-3.5 text-sm font-semibold transition-colors hover:border-foreground/40"
+              className="flex h-9 items-center gap-2 whitespace-nowrap rounded-lg border border-border bg-card px-3.5 text-sm font-semibold transition-colors hover:border-foreground/40"
             >
               <Timer className="h-4 w-4 text-muted-foreground" aria-hidden="true" />
               Hacer un ensayo
             </Link>
             <Link
               to="/practicar"
-              className="flex h-9 items-center gap-2 rounded-lg bg-highlight px-4 text-sm font-bold text-highlight-foreground transition-colors hover:bg-highlight/90"
+              className="flex h-9 items-center gap-2 whitespace-nowrap rounded-lg bg-highlight px-4 text-sm font-bold text-highlight-foreground transition-colors hover:bg-highlight/90"
             >
               <Target className="h-4 w-4" aria-hidden="true" />
               Practicar ahora

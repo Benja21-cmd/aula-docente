@@ -290,7 +290,7 @@ function Index() {
         </figure>
       </section>
 
-      <InvitacionRegistro origen="resumen" />
+      <InvitacionRegistro origen="resumen" exigirProgreso={false} />
 
       <section aria-labelledby="modos-titulo" className="space-y-4">
         <h2 id="modos-titulo" className="text-2xl sm:text-3xl">

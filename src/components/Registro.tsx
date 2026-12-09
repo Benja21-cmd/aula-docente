@@ -519,32 +519,32 @@ export function InvitacionRegistro({
   return (
     <section
       aria-label="Recordatorio de tu prueba"
-      className="flex flex-col gap-4 rounded-2xl bg-lilac p-5 sm:flex-row sm:items-center sm:justify-between"
+      className="flex flex-col gap-4 rounded-2xl bg-highlight-soft p-5 sm:flex-row sm:items-center sm:justify-between"
     >
       <div className="flex items-start gap-3.5">
         <span
           aria-hidden="true"
-          className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-card text-lilac-ink"
+          className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-card text-highlight"
         >
           <Bell className="h-5 w-5" />
         </span>
         <div>
           <h2 className="font-serif text-xl font-medium leading-tight">
-            ¿Cuándo rindes la prueba?
+            Cuéntanos cómo te va en la prueba
           </h2>
-          <p className="mt-1 max-w-[52ch] text-sm leading-6 text-lilac-ink">
-            Déjanos tu WhatsApp y te escribimos el día antes con un repaso corto, y después para
-            saber cómo te fue.
+          <p className="mt-1 max-w-[52ch] text-sm leading-6 text-foreground/75">
+            Déjanos tus datos y el día que rindes. Te escribimos para saber cómo te fue y mejorar la
+            plataforma con lo que nos cuentes.
           </p>
         </div>
       </div>
       <div className="flex shrink-0 gap-2">
         <button type="button" className={boton} onClick={() => abrirRegistro(origen)}>
-          Avísame
+          Dejar mis datos
         </button>
         <button
           type="button"
-          className="inline-flex h-11 items-center rounded-xl px-3 text-sm font-semibold text-lilac-ink hover:underline"
+          className="inline-flex h-11 items-center rounded-xl px-3 text-sm font-semibold text-foreground/75 hover:underline"
           onClick={() => descartarInvitacion(hoyLocal())}
         >
           Ahora no

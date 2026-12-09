@@ -172,15 +172,19 @@ export function PreguntaCard({
             type="button"
             onClick={onMarcar}
             aria-pressed={marcada}
-            aria-label={marcada ? "Quitar de marcadas" : "Marcar para repasar"}
-            className={`-mr-2.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full transition-colors ${
-              marcada ? "text-highlight" : "text-muted-foreground hover:text-foreground"
+            aria-label={marcada ? "Quitar de guardadas" : "Guardar para repasar"}
+            className={`-mr-2 inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full px-3 text-sm font-semibold transition-colors ${
+              marcada
+                ? "bg-highlight-soft text-highlight"
+                : "text-muted-foreground hover:bg-accent hover:text-foreground"
             }`}
           >
             <Bookmark
-              className={`h-5 w-5 transition-transform ${marcada ? "scale-110" : ""}`}
+              className="h-4 w-4"
               fill={marcada ? "currentColor" : "none"}
+              aria-hidden="true"
             />
+            {marcada ? "Guardada" : "Guardar"}
           </button>
         )}
       </header>

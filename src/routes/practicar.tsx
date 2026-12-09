@@ -76,7 +76,7 @@ type Sesion = { modo: Modo; eje?: AreaId | undefined; anio?: number | undefined 
 const DESCRIPCION: Record<Modo, string> = {
   rapida: "Mezcla preguntas que aún no ves con las que fallaste.",
   errores: "Las que fallaste, con las alternativas en otro orden.",
-  marcadas: "Las que guardaste con el marcador.",
+  marcadas: "Las preguntas que guardaste.",
 };
 
 function Practica({
@@ -151,7 +151,7 @@ function Practica({
     modoActual === "errores"
       ? `Repasar mis errores (${cuantas})`
       : modoActual === "marcadas"
-        ? `Practicar mis marcadas (${cuantas})`
+        ? `Practicar mis guardadas (${cuantas})`
         : `Empezar ronda de ${cuantas || tam} preguntas`;
 
   // Otras formas de practicar: solo se ofrecen las que tienen algo que mostrar.
@@ -163,7 +163,7 @@ function Practica({
       ? [{ modo: "errores" as const, texto: "Repasar mis errores", cantidad: errores }]
       : []),
     ...(modoActual !== "marcadas" && marcadas > 0
-      ? [{ modo: "marcadas" as const, texto: "Practicar mis marcadas", cantidad: marcadas }]
+      ? [{ modo: "marcadas" as const, texto: "Practicar mis guardadas", cantidad: marcadas }]
       : []),
   ];
 
