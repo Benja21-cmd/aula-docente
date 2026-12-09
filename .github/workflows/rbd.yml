@@ -34,4 +34,15 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq libarchive-tools p7zip-full >/dev/null
           (bsdtar -xf dir.rar || 7z x -y dir.rar) 2>&1 | tail -5
           ls -laR . | head -30
-          for f in $(find . -type f \( -iname '*.csv' -o -iname '*.txt' \) | head -3); do echo "== $f"; file "$f"; head -c 1500 "$f" | iconv -f latin1 -t utf-8 || true; echo; wc -l "$f"; done
+          f=$(ls *.csv | head -1)
+          head -1 "$f" | tr -d '\r\357\273\277' | tr ';' '\n' | nl | tr '\n' ' '; echo
+          python3 - "$f" <<'PY'
+          import csv,sys,collections
+          rows=list(csv.reader(open(sys.argv[1],encoding='utf-8-sig'),delimiter=';'))
+          h=rows[0]; print(len(rows)-1,'filas')
+          for col in ['ESTADO_ESTAB','COD_DEPE','COD_DEPE2','RURAL_RBD','AGNO','COD_REG_RBD','NOM_REG_RBD_A']:
+              if col in h:
+                  i=h.index(col); print(col, collections.Counter(r[i].strip() for r in rows[1:] if len(r)>i).most_common(20))
+          i=h.index('NOM_RBD'); print([r[i] for r in rows[1:6]], [r[i] for r in rows[-3:]])
+          print('rbd max', max(int(r[1]) for r in rows[1:] if r[1].strip().isdigit()))
+          PY
