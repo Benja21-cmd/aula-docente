@@ -2,19 +2,18 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useHidratado } from "@/hooks/use-hidratado";
 import { ArrowRight, RotateCcw } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
-import { entero, enumerado } from "@/lib/busqueda";
-import { ContentEmpty } from "@/components/ContentEmpty";
+import { entero, enumerado, texto } from "@/lib/busqueda";
+import { useContenido } from "@/lib/especialidad";
+import { Cargando, ContentEmpty } from "@/components/ContentEmpty";
 import { ChipEje, PreguntaCard } from "@/components/ecep/PreguntaCard";
 import { usePrecargarImagenes } from "@/components/ecep/usePrecarga";
 import { Button } from "@/components/ui/button";
-import { especialidadValida, getStudyContent, specialtySearch } from "@/data/catalog";
-import { AREAS, areaAccent, type AreaId } from "@/data/ecep/areas";
-import { ANIOS, PUNTUABLES, conteoPorArea, type Pregunta } from "@/data/bank";
+import { specialtySearch, type Contenido } from "@/data/catalog";
+import { areaAccent, type AreaId } from "@/data/ecep/areas";
+import { conteoPorArea, type Pregunta } from "@/data/bank";
 import { alternarMarca, dominio, registrarRespuesta, useProgreso } from "@/lib/progress";
 import { ordenesPara } from "@/lib/ordenAlternativas";
 import { armarSesion, candidatas, type Modo } from "@/lib/seleccion";
-
-const ejeIds = AREAS.map((a) => a.id) as [AreaId, ...AreaId[]];
 
 type PracticarBusqueda = {
   especialidad?: string | undefined;
@@ -26,13 +25,13 @@ type PracticarBusqueda = {
 export const Route = createFileRoute("/practicar")({
   validateSearch: (search: PracticarBusqueda): PracticarBusqueda => ({
     ...specialtySearch(search),
-    eje: enumerado(search.eje, ejeIds),
+    eje: texto(search.eje),
     modo: enumerado(search.modo, ["rapida", "errores", "marcadas"] as const),
     anio: entero(search.anio),
   }),
   head: () => ({
     meta: [
-      { title: "Practicar — KRENTIA · Logística TP" },
+      { title: "Practicar — KRENTIA" },
       {
         name: "description",
         content:
@@ -54,14 +53,16 @@ function PracticarPage() {
   const buscado = Route.useSearch();
   const hidratado = useHidratado();
   const search = hidratado ? buscado : ({} as typeof buscado);
-  const especialidad = especialidadValida(search.especialidad);
-  const { specialty, questions } = getStudyContent(especialidad);
+  const c = useContenido();
+  const { specialty, questions } = c;
+  if (c.cargando) return <Cargando />;
   if (!questions.length) return <ContentEmpty name={specialty?.name ?? "esta especialidad"} />;
   // La clave reinicia la práctica al aplicar los parámetros del enlace tras hidratar.
   return (
     <Practica
-      key={hidratado ? "enlace" : "html"}
-      eje={search.eje}
+      key={`${hidratado ? "enlace" : "html"}-${specialty?.id}`}
+      c={c}
+      eje={search.eje && c.areaPorId[search.eje] ? search.eje : undefined}
       modo={search.modo}
       anio={search.anio}
     />
@@ -79,10 +80,12 @@ const DESCRIPCION: Record<Modo, string> = {
 };
 
 function Practica({
+  c,
   eje,
   modo,
   anio,
 }: {
+  c: Contenido;
   eje: AreaId | undefined;
   modo: Modo | undefined;
   anio: number | undefined;
@@ -99,13 +102,13 @@ function Practica({
   const actual: Sesion = { modo: modoActual, eje, anio };
 
   const disponibles = useMemo(
-    () => candidatas({ modo: modoActual, eje, anio }, progreso).length,
-    [modoActual, eje, anio, progreso],
+    () => candidatas({ modo: modoActual, eje, anio }, progreso, c.puntuables).length,
+    [modoActual, eje, anio, progreso, c],
   );
 
   /** En «Mis errores» las preguntas vuelven con las alternativas en otro orden. */
   const iniciar = (sesion: Sesion) => {
-    const preguntas = armarSesion(sesion, progreso, tam);
+    const preguntas = armarSesion(sesion, progreso, tam, Math.random, c.puntuables);
     setRonda({
       preguntas,
       ordenes: sesion.modo === "errores" ? ordenesPara(preguntas) : {},
@@ -135,14 +138,12 @@ function Practica({
     );
   }
 
-  const porArea = conteoPorArea();
-  const errores = PUNTUABLES.filter((q) => progreso.respuestas[q.id]?.ok === false).length;
-  const marcadas = progreso.marcadas.length;
+  const porArea = conteoPorArea(c.puntuables, c.areas);
+  const errores = c.puntuables.filter((q) => progreso.respuestas[q.id]?.ok === false).length;
+  const propias = new Set(c.puntuables.map((q) => q.id));
+  const marcadas = progreso.marcadas.filter((id) => propias.has(id)).length;
   const cuantas = Math.min(tam, disponibles);
-  const filtros = [
-    eje ? AREAS.find((a) => a.id === eje)?.nombre : null,
-    anio ? `Prueba ${anio}` : null,
-  ]
+  const filtros = [eje ? c.areaPorId[eje]?.nombre : null, anio ? `Prueba ${anio}` : null]
     .filter(Boolean)
     .join(", ");
 
@@ -244,10 +245,10 @@ function Practica({
               <Filtro activo={!eje} onClick={() => ir({ eje: undefined })}>
                 Todos
               </Filtro>
-              {AREAS.map((a) => {
+              {c.areas.map((a) => {
                 const d = dominio(
                   progreso,
-                  PUNTUABLES.filter((q) => q.a === a.id).map((q) => q.id),
+                  c.puntuables.filter((q) => q.a === a.id).map((q) => q.id),
                 );
                 return (
                   <Filtro
@@ -274,7 +275,7 @@ function Practica({
               <Filtro activo={!anio} onClick={() => ir({ anio: undefined })}>
                 Todos los años
               </Filtro>
-              {ANIOS.map((y) => (
+              {c.anios.map((y) => (
                 <Filtro key={y} activo={anio === y} onClick={() => ir({ anio: y })}>
                   {y}
                 </Filtro>
@@ -494,7 +495,7 @@ function Resumen({
           <ul className="divide-y divide-border border-y border-border">
             {falladas.map(({ q }) => (
               <li key={q.id} className="flex items-center gap-4 py-3">
-                <ChipEje area={q.a} />
+                <ChipEje q={q} />
                 <span className="min-w-0 flex-1 text-sm text-muted-foreground">
                   ECEP {q.y}, pregunta {q.n}
                 </span>

@@ -1,10 +1,13 @@
 import { describe, expect, it } from "vitest";
+import { getStudyContent } from "@/data/catalog";
 import { cuposPorArea } from "@/data/bank";
 import { AREAS } from "@/data/ecep/areas";
 import { claveGrupo, estadoDe, unicas } from "./grupos";
 import { armarEnsayoGuiado, TOPE_FALLADAS, vistaPrevia } from "./ensayoGuiado";
 import { barajarAlternativas, esNatural, esReordenable, ordenesPara } from "./ordenAlternativas";
 import type { Estado } from "./progress";
+
+const LOG = getStudyContent("logistica-tp");
 
 const vacio = (): Estado => ({
   v: 1,
@@ -55,7 +58,7 @@ describe("cuposPorArea", () => {
 });
 
 describe("barajarAlternativas", () => {
-  const reordenables = unicas().filter(esReordenable);
+  const reordenables = unicas(LOG.puntuables).filter(esReordenable);
 
   it("hay preguntas reordenables suficientes", () => {
     expect(reordenables.length).toBeGreaterThan(200);
@@ -72,7 +75,7 @@ describe("barajarAlternativas", () => {
   });
 
   it("no genera orden para las preguntas que son solo imagen", () => {
-    const soloImagen = unicas().filter((q) => !esReordenable(q));
+    const soloImagen = unicas(LOG.puntuables).filter((q) => !esReordenable(q));
     expect(soloImagen.length).toBeGreaterThan(0);
     expect(Object.keys(ordenesPara(soloImagen))).toHaveLength(0);
   });
@@ -80,7 +83,7 @@ describe("barajarAlternativas", () => {
 
 describe("armarEnsayoGuiado", () => {
   it("sin historial es un diagnóstico de 60 preguntas distintas y sin reordenar", () => {
-    const plan = armarEnsayoGuiado(vacio(), semilla());
+    const plan = armarEnsayoGuiado(vacio(), LOG, semilla());
     expect(plan.etapa).toBe("diagnostico");
     expect(plan.preguntas).toHaveLength(60);
     expect(new Set(plan.preguntas.map(claveGrupo)).size).toBe(60);
@@ -89,21 +92,21 @@ describe("armarEnsayoGuiado", () => {
   });
 
   it("reparte las preguntas entre los ejes como en la prueba", () => {
-    const plan = armarEnsayoGuiado(vacio(), semilla());
+    const plan = armarEnsayoGuiado(vacio(), LOG, semilla());
     const cupos = cuposPorArea(60);
     for (const a of AREAS) {
       const n = plan.preguntas.filter((q) => q.a === a.id).length;
-      expect(Math.abs(n - cupos[a.id])).toBeLessThanOrEqual(2);
+      expect(Math.abs(n - (cupos[a.id] ?? 0))).toBeLessThanOrEqual(2);
     }
   });
 
   it("incluye las falladas, con otro orden, y no pasa del tope", () => {
     const e = vacio();
-    const base = unicas().filter(esReordenable);
+    const base = unicas(LOG.puntuables).filter(esReordenable);
     const falladas = base.slice(0, 35);
     for (const q of falladas) e.respuestas[q.id] = intento(false);
     e.ensayos = [ensayoPrevio(20)];
-    const plan = armarEnsayoGuiado(e, semilla());
+    const plan = armarEnsayoGuiado(e, LOG, semilla());
     expect(plan.etapa).toBe("guiado");
     expect(plan.preguntas).toHaveLength(60);
     expect(new Set(plan.preguntas.map(claveGrupo)).size).toBe(60);
@@ -123,9 +126,9 @@ describe("armarEnsayoGuiado", () => {
 
   it("completa con repaso cuando las preguntas nuevas se acaban", () => {
     const e = vacio();
-    for (const q of unicas()) e.respuestas[q.id] = intento(true, 3, 5);
+    for (const q of unicas(LOG.puntuables)) e.respuestas[q.id] = intento(true, 3, 5);
     e.ensayos = [ensayoPrevio(50)];
-    const plan = armarEnsayoGuiado(e, semilla());
+    const plan = armarEnsayoGuiado(e, LOG, semilla());
     expect(plan.preguntas).toHaveLength(60);
     expect(plan.nuevas).toBe(0);
     expect(plan.repaso).toBe(60);
@@ -133,7 +136,7 @@ describe("armarEnsayoGuiado", () => {
   });
 
   it("siempre arma 60 distintas, sea cual sea el historial", () => {
-    const todas = unicas();
+    const todas = unicas(LOG.puntuables);
     for (let semillaN = 1; semillaN <= 40; semillaN++) {
       const azar = semilla(semillaN);
       const e = vacio();
@@ -144,7 +147,7 @@ describe("armarEnsayoGuiado", () => {
           azar() < pFalla ? intento(false) : intento(true, 1 + Math.floor(azar() * 3));
       }
       if (vistas > 0) e.ensayos = [ensayoPrevio(30)];
-      const plan = armarEnsayoGuiado(e, azar);
+      const plan = armarEnsayoGuiado(e, LOG, azar);
       expect(plan.preguntas).toHaveLength(60);
       expect(new Set(plan.preguntas.map(claveGrupo)).size).toBe(60);
       expect(plan.falladas + plan.nuevas + plan.repaso).toBe(60);
@@ -154,10 +157,10 @@ describe("armarEnsayoGuiado", () => {
 
   it("la vista previa coincide con lo que arma el ensayo", () => {
     const e = vacio();
-    for (const q of unicas().slice(0, 40)) e.respuestas[q.id] = intento(false);
+    for (const q of unicas(LOG.puntuables).slice(0, 40)) e.respuestas[q.id] = intento(false);
     e.ensayos = [ensayoPrevio(25)];
-    const plan = armarEnsayoGuiado(e, semilla());
-    const previa = vistaPrevia(e);
+    const plan = armarEnsayoGuiado(e, LOG, semilla());
+    const previa = vistaPrevia(e, LOG);
     expect(previa.falladas).toBe(plan.falladas);
     expect(previa.nuevas).toBe(plan.nuevas);
     expect(previa.repaso).toBe(plan.repaso);
@@ -166,7 +169,7 @@ describe("armarEnsayoGuiado", () => {
 
 describe("estado de un grupo de preguntas repetidas", () => {
   it("fallar una variante marca el grupo como fallado", () => {
-    const grupo = unicas().find((q) => q.g && q.rep && q.rep.length > 1);
+    const grupo = unicas(LOG.puntuables).find((q) => q.g && q.rep && q.rep.length > 1);
     expect(grupo).toBeDefined();
     const e = vacio();
     e.respuestas[grupo!.id] = intento(false);

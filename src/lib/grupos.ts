@@ -1,4 +1,5 @@
-import { PUNTUABLES, type Pregunta } from "@/data/bank";
+import { type Pregunta } from "@/data/bank";
+import { todasLasPreguntas, versionContenidos } from "@/data/catalog";
 import { esReordenable } from "@/lib/ordenAlternativas";
 import type { Estado, Intento } from "@/lib/progress";
 
@@ -6,10 +7,12 @@ import type { Estado, Intento } from "@/lib/progress";
 export const claveGrupo = (q: Pregunta): string => q.g ?? q.id;
 
 let variantes: Map<string, Pregunta[]> | null = null;
+let versionMapa = -1;
 function mapa(): Map<string, Pregunta[]> {
-  if (!variantes) {
+  if (!variantes || versionMapa !== versionContenidos()) {
+    versionMapa = versionContenidos();
     variantes = new Map();
-    for (const q of PUNTUABLES) {
+    for (const q of todasLasPreguntas()) {
       const k = claveGrupo(q);
       variantes.set(k, [...(variantes.get(k) ?? []), q]);
     }
@@ -48,6 +51,8 @@ export function estadoDe(q: Pregunta, e: Estado): EstadoPregunta {
 }
 
 /** Una pregunta por grupo (la que se muestra). */
-export function unicas(): Pregunta[] {
-  return [...mapa().values()].map(representante);
+export function unicas(base: Pregunta[]): Pregunta[] {
+  const grupos = new Map<string, Pregunta[]>();
+  for (const q of base) grupos.set(claveGrupo(q), [...(grupos.get(claveGrupo(q)) ?? []), q]);
+  return [...grupos.values()].map(representante);
 }

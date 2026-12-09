@@ -2,10 +2,11 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Download, Trash2, Upload } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
-import { AREAS, areaAccent } from "@/data/ecep/areas";
-import { PUNTUABLES } from "@/data/bank";
+import { areaAccent } from "@/data/ecep/areas";
+import { useContenido } from "@/lib/especialidad";
 import { calcularPreparacion, ETIQUETAS } from "@/lib/preparacion";
 import {
+  delEspecialidad,
   dominio,
   exportarProgreso,
   hoy,
@@ -34,38 +35,41 @@ export const Route = createFileRoute("/progreso")({
 });
 
 function ProgresoPage() {
-  const p = useProgreso();
+  const c = useContenido();
+  const p = delEspecialidad(useProgreso(), c.id);
   const [listo, setListo] = useState(false);
   const [borrar, setBorrar] = useState(false);
   useEffect(() => setListo(true), []);
 
-  if (!listo) return <div className="min-h-[60vh]" aria-busy="true" />;
+  if (!listo || c.cargando) return <div className="min-h-[60vh]" aria-busy="true" />;
 
   const nivel = nivelDe(p.xp);
   const racha = rachaDias(p.dias);
   const global = dominio(
     p,
-    PUNTUABLES.map((q) => q.id),
+    c.puntuables.map((q) => q.id),
   );
   const precision = global.respondidas
     ? Math.round((global.acertadas / global.respondidas) * 100)
     : 0;
-  const prep = calcularPreparacion(p);
+  const prep = calcularPreparacion(p, c);
   const vacio = global.respondidas === 0 && p.ensayos.length === 0;
 
   // Del eje más flojo al más fuerte: arriba queda lo que conviene trabajar primero.
-  const ejes = AREAS.map((a) => {
-    const d = dominio(
-      p,
-      PUNTUABLES.filter((q) => q.a === a.id).map((q) => q.id),
-    );
-    return {
-      area: a,
-      d,
-      avance: d.total ? d.dominadas / d.total : 0,
-      vistas: d.total ? d.respondidas / d.total : 0,
-    };
-  }).sort((x, y) => x.avance - y.avance || x.vistas - y.vistas);
+  const ejes = c.areas
+    .map((a) => {
+      const d = dominio(
+        p,
+        c.puntuables.filter((q) => q.a === a.id).map((q) => q.id),
+      );
+      return {
+        area: a,
+        d,
+        avance: d.total ? d.dominadas / d.total : 0,
+        vistas: d.total ? d.respondidas / d.total : 0,
+      };
+    })
+    .sort((x, y) => x.avance - y.avance || x.vistas - y.vistas);
 
   return (
     <div className="mx-auto max-w-2xl space-y-10">
@@ -140,13 +144,15 @@ function ProgresoPage() {
                   </div>
                   {i === 0 && (
                     <p className="flex gap-5 pt-1 text-sm font-semibold">
-                      <Link
-                        to="/biblioteca"
-                        search={{ eje: a.id }}
-                        className="underline decoration-2 underline-offset-4 hover:decoration-highlight"
-                      >
-                        Estudiar
-                      </Link>
+                      {c.hayFichas && (
+                        <Link
+                          to="/biblioteca"
+                          search={{ eje: a.id }}
+                          className="underline decoration-2 underline-offset-4 hover:decoration-highlight"
+                        >
+                          Estudiar
+                        </Link>
+                      )}
                       <Link
                         to="/practicar"
                         search={{ eje: a.id }}

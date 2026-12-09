@@ -14,3 +14,8 @@ export function ContentEmpty({ name }: { name: string }) {
     </section>
   );
 }
+
+/** Espacio mientras se descarga el banco de preguntas de una especialidad. */
+export function Cargando() {
+  return <div className="min-h-[60vh]" role="status" aria-busy="true" aria-label="Cargando" />;
+}

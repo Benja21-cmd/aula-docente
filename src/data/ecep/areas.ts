@@ -1,12 +1,5 @@
-export type AreaId =
-  | "almacenamiento"
-  | "cubicaje"
-  | "inventarios"
-  | "despacho"
-  | "trazabilidad"
-  | "seguridad"
-  | "gestion"
-  | "didactica";
+/** Identificador de un eje temático; cada especialidad define los suyos. */
+export type AreaId = string;
 
 export interface Area {
   id: AreaId;
@@ -23,7 +16,14 @@ export interface Area {
     | "barcode"
     | "shield"
     | "briefcase"
-    | "graduation";
+    | "graduation"
+    | "compass"
+    | "landmark"
+    | "contract"
+    | "calculator"
+    | "userMinus"
+    | "users"
+    | "coins";
 }
 
 export const AREAS: Area[] = [

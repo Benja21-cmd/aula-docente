@@ -33,7 +33,7 @@ export const Route = createFileRoute("/especialidades/$especialidad")({
 });
 function SpecialtyPage() {
   const specialty = Route.useLoaderData();
-  const { areas, questions } = getStudyContent(specialty.id);
+  const { areas, questions, anios, hayFichas } = getStudyContent(specialty.id);
   return (
     <div className="space-y-8">
       <Button asChild variant="ghost">
@@ -52,7 +52,9 @@ function SpecialtyPage() {
         {(
           [
             { to: "/temario", title: "Mapa de la prueba", icon: BookOpen },
-            { to: "/biblioteca", title: "Estudiar", icon: Library },
+            ...(hayFichas
+              ? ([{ to: "/biblioteca", title: "Estudiar", icon: Library }] as const)
+              : []),
             { to: "/practicar", title: "Practicar", icon: ListChecks },
             { to: "/ensayo", title: "Ensayo", icon: Timer },
           ] as const
@@ -82,8 +84,8 @@ function SpecialtyPage() {
             </div>
           ))}
           <p className="text-sm text-muted-foreground">
-            Preguntas oficiales de la ECEP (2017 a 2024); fichas de estudio y explicaciones de
-            KRENTIA.
+            Preguntas oficiales de la ECEP ({anios[0]} a {anios[anios.length - 1]})
+            {hayFichas ? "; fichas de estudio y explicaciones de KRENTIA." : "."}
           </p>
         </section>
       )}

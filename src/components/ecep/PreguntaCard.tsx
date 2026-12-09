@@ -1,6 +1,7 @@
 import { Bookmark, Check, ChevronDown, Image as ImageIcon, Info, Search, X } from "lucide-react";
 import { useEffect, useState } from "react";
-import { AREA_POR_ID, areaAccent } from "@/data/ecep/areas";
+import { areaAccent } from "@/data/ecep/areas";
+import { areaDe } from "@/data/catalog";
 import { LETRAS, type Pregunta } from "@/data/bank";
 import { esNatural } from "@/lib/ordenAlternativas";
 import { useExplicacion } from "./useExplicacion";
@@ -48,8 +49,9 @@ function Visor({ src, alt, onCerrar }: { src: string; alt: string; onCerrar: () 
   );
 }
 
-export function ChipEje({ area }: { area: Pregunta["a"] }) {
-  const a = AREA_POR_ID[area];
+export function ChipEje({ q }: { q: Pick<Pregunta, "id" | "a"> }) {
+  const a = areaDe(q);
+  if (!a) return null;
   return (
     <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-foreground">
       <span
@@ -121,7 +123,7 @@ export function PreguntaCard({
               {numero} <span className="font-medium text-muted-foreground">de {total}</span>
             </span>
           )}
-          <ChipEje area={q.a} />
+          <ChipEje q={q} />
           <span className="text-xs text-muted-foreground">
             ECEP {q.y}, pregunta {q.n}
           </span>

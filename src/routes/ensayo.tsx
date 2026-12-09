@@ -18,19 +18,20 @@ import {
 } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { entero } from "@/lib/busqueda";
-import { ContentEmpty } from "@/components/ContentEmpty";
+import { Cargando, ContentEmpty } from "@/components/ContentEmpty";
 import { HojaRespuestas, type MarcaHoja } from "@/components/ecep/HojaRespuestas";
 import { PreguntaCard } from "@/components/ecep/PreguntaCard";
 import { usePrecargarImagenes } from "@/components/ecep/usePrecarga";
 import { Button } from "@/components/ui/button";
-import { especialidadValida, getStudyContent, specialtySearch } from "@/data/catalog";
-import { AREA_POR_ID, AREAS, areaAccent, type AreaId } from "@/data/ecep/areas";
-import { ANIOS, LETRAS, PUNTUABLES, type Pregunta } from "@/data/bank";
+import { areaDe, specialtySearch, type Contenido } from "@/data/catalog";
+import { areaAccent, type AreaId } from "@/data/ecep/areas";
+import { LETRAS, type Pregunta } from "@/data/bank";
+import { useContenido } from "@/lib/especialidad";
 import { compartir } from "@/lib/compartir";
 import { armarEnsayoGuiado, vistaPrevia, type PlanEnsayo } from "@/lib/ensayoGuiado";
 import { calcularPreparacion } from "@/lib/preparacion";
-import { estimarPuntaje, INTERPRETACION, TRAMOS } from "@/lib/puntaje";
-import { guardarEnsayo, registrarRespuesta, useProgreso } from "@/lib/progress";
+import { estimarPuntaje, INTERPRETACION, INTERPRETACION_SIN_FICHAS, TRAMOS } from "@/lib/puntaje";
+import { delEspecialidad, guardarEnsayo, registrarRespuesta, useProgreso } from "@/lib/progress";
 
 export const Route = createFileRoute("/ensayo")({
   validateSearch: (search: {
@@ -42,7 +43,7 @@ export const Route = createFileRoute("/ensayo")({
   }),
   head: () => ({
     meta: [
-      { title: "Ensayo cronometrado — KRENTIA · Logística TP" },
+      { title: "Ensayo cronometrado — KRENTIA" },
       {
         name: "description",
         content:
@@ -101,14 +102,17 @@ function EnsayoPage() {
   const buscado = Route.useSearch();
   const hidratado = useHidratado();
   const search = hidratado ? buscado : ({} as typeof buscado);
-  const especialidad = especialidadValida(search.especialidad);
-  const { specialty, questions } = getStudyContent(especialidad);
+  const c = useContenido();
+  const { specialty, questions } = c;
+  if (c.cargando) return <Cargando />;
   if (!questions.length) return <ContentEmpty name={specialty?.name ?? "esta especialidad"} />;
-  return <Ensayo key={hidratado ? "enlace" : "html"} anioInicial={search.anio} />;
+  return (
+    <Ensayo key={`${hidratado ? "enlace" : "html"}-${c.id}`} c={c} anioInicial={search.anio} />
+  );
 }
 
-function Ensayo({ anioInicial }: { anioInicial: number | undefined }) {
-  const progreso = useProgreso();
+function Ensayo({ c, anioInicial }: { c: Contenido; anioInicial: number | undefined }) {
+  const progreso = delEspecialidad(useProgreso(), c.id);
   const [rendido, setRendido] = useState<
     | (Sesion & {
         respuestas: Record<string, number>;
@@ -120,7 +124,7 @@ function Ensayo({ anioInicial }: { anioInicial: number | undefined }) {
   const [activo, setActivo] = useState<Sesion | null>(null);
 
   const empezarGuiado = () => {
-    const plan = armarEnsayoGuiado(progreso);
+    const plan = armarEnsayoGuiado(progreso, c);
     setRendido(null);
     setActivo({
       origen: { tipo: "guiado", plan },
@@ -133,6 +137,7 @@ function Ensayo({ anioInicial }: { anioInicial: number | undefined }) {
     return (
       <Resultados
         {...rendido}
+        c={c}
         alSiguiente={empezarGuiado}
         alReiniciar={() => {
           setRendido(null);
@@ -154,12 +159,13 @@ function Ensayo({ anioInicial }: { anioInicial: number | undefined }) {
   }
   return (
     <Portada
+      c={c}
       anioInicial={anioInicial}
       alEmpezarGuiado={empezarGuiado}
       alEmpezarAnio={(anio) =>
         setActivo({
           origen: { tipo: "anio", anio },
-          preguntas: PUNTUABLES.filter((q) => q.y === anio).sort((a, b) => a.n - b.n),
+          preguntas: c.puntuables.filter((q) => q.y === anio).sort((a, b) => a.n - b.n),
           ordenes: {},
         })
       }
@@ -173,21 +179,23 @@ function nombreOrigen(o: Origen) {
 }
 
 function Portada({
+  c,
   anioInicial,
   alEmpezarGuiado,
   alEmpezarAnio,
 }: {
+  c: Contenido;
   anioInicial: number | undefined;
   alEmpezarGuiado: () => void;
   alEmpezarAnio: (anio: number) => void;
 }) {
-  const progreso = useProgreso();
+  const progreso = delEspecialidad(useProgreso(), c.id);
   const [sel, setSel] = useState<"guiado" | number>(
-    anioInicial && ANIOS.includes(anioInicial) ? anioInicial : "guiado",
+    anioInicial && c.anios.includes(anioInicial) ? anioInicial : "guiado",
   );
   const diagnostico = progreso.ensayos.length === 0;
-  const previa = useMemo(() => vistaPrevia(progreso), [progreso]);
-  const n = sel === "guiado" ? 60 : PUNTUABLES.filter((q) => q.y === sel).length;
+  const previa = useMemo(() => vistaPrevia(progreso, c), [progreso, c]);
+  const n = sel === "guiado" ? 60 : c.puntuables.filter((q) => q.y === sel).length;
   const mejores = useMemo(() => {
     const m = new Map<string, number>();
     for (const e of progreso.ensayos) {
@@ -270,13 +278,14 @@ function Portada({
             </span>
           </summary>
           <div className="divide-y divide-border border-t border-border pl-2">
-            {ANIOS.slice()
+            {c.anios
+              .slice()
               .reverse()
               .map((y) =>
                 opcion(
                   y,
                   `Prueba ${y}`,
-                  `${PUNTUABLES.filter((q) => q.y === y).length} preguntas oficiales`,
+                  `${c.puntuables.filter((q) => q.y === y).length} preguntas oficiales`,
                   String(y),
                 ),
               )}
@@ -546,6 +555,7 @@ function Modal({
 }
 
 function Resultados({
+  c,
   origen,
   preguntas,
   ordenes,
@@ -555,13 +565,14 @@ function Resultados({
   alSiguiente,
   alReiniciar,
 }: Sesion & {
+  c: Contenido;
   respuestas: Record<string, number>;
   segundos: number;
   tiempos: Record<string, number>;
   alSiguiente: () => void;
   alReiniciar: () => void;
 }) {
-  const progreso = useProgreso();
+  const progreso = delEspecialidad(useProgreso(), c.id);
   const guardado = useRef(false);
   const [listo, setListo] = useState(false);
   const [xp, setXp] = useState(0);
@@ -601,6 +612,7 @@ function Resultados({
     }
     setXp(
       guardarEnsayo({
+        esp: c.id,
         anio: origen.tipo === "anio" ? origen.anio : "mixto",
         tipo:
           origen.tipo === "anio"
@@ -627,14 +639,17 @@ function Resultados({
       }),
     );
     setListo(true);
-  }, [preguntas, respuestas, origen, correctas, segundos, tiempos, porArea]);
+  }, [preguntas, respuestas, origen, correctas, segundos, tiempos, porArea, c.id]);
 
   useEffect(() => {
     window.scrollTo({ top: 0 });
   }, [revisando]);
 
-  const prep = useMemo(() => (listo ? calcularPreparacion(progreso) : null), [listo, progreso]);
-  const previa = useMemo(() => (listo ? vistaPrevia(progreso) : null), [listo, progreso]);
+  const prep = useMemo(
+    () => (listo ? calcularPreparacion(progreso, c) : null),
+    [listo, progreso, c],
+  );
+  const previa = useMemo(() => (listo ? vistaPrevia(progreso, c) : null), [listo, progreso, c]);
 
   const veredicto =
     pct >= 80
@@ -642,9 +657,9 @@ function Resultados({
       : pct >= 60
         ? "Vas por buen camino"
         : "Hay mucho por ganar";
-  const ordenadas = AREAS.filter((a) => porArea[a.id]).sort(
-    (a, b) => porArea[a.id]![0] / porArea[a.id]![1] - porArea[b.id]![0] / porArea[b.id]![1],
-  );
+  const ordenadas = c.areas
+    .filter((a) => porArea[a.id])
+    .sort((a, b) => porArea[a.id]![0] / porArea[a.id]![1] - porArea[b.id]![0] / porArea[b.id]![1]);
   const peor = ordenadas[0];
   const diferencia = previo.current
     ? pct - Math.round((previo.current.correctas / previo.current.total) * 100)
@@ -653,6 +668,7 @@ function Resultados({
   const lista = soloErrores ? errores.map((e) => e.i) : preguntas.map((_, i) => i);
 
   const estimado = estimarPuntaje(correctas, preguntas.length);
+  const interpretacion = c.hayFichas ? INTERPRETACION : INTERPRETACION_SIN_FICHAS;
   const disponible = preguntas.length * SEGUNDOS_POR_PREGUNTA;
   const ritmo = Math.round(segundos / preguntas.length);
   // Las que más tiempo se llevaron: si fueron correctas, igual dicen dónde se duda.
@@ -805,9 +821,9 @@ function Resultados({
           </dl>
 
           <p className="text-sm leading-6">
-            <strong>{INTERPRETACION[estimado.categoria].split(".")[0]}.</strong>{" "}
+            <strong>{interpretacion[estimado.categoria].split(".")[0]}.</strong>{" "}
             <span className="text-muted-foreground">
-              {INTERPRETACION[estimado.categoria].split(". ").slice(1).join(". ")}
+              {interpretacion[estimado.categoria].split(". ").slice(1).join(". ")}
             </span>
           </p>
           <p className="text-sm leading-6 text-muted-foreground">
@@ -932,7 +948,7 @@ function Resultados({
                       </span>
                       <span className="min-w-0 flex-1 leading-snug">
                         <strong>Pregunta {x.i + 1}</strong>
-                        <span className="text-muted-foreground"> · {AREA_POR_ID[x.q.a].corto}</span>
+                        <span className="text-muted-foreground"> · {areaDe(x.q)?.corto}</span>
                       </span>
                       <span
                         className={`shrink-0 text-xs font-bold ${ok ? "text-success" : "text-destructive"}`}
@@ -972,13 +988,15 @@ function Resultados({
                       </span>
                     </span>
                     <span className="flex gap-4 font-semibold">
-                      <Link
-                        to="/biblioteca"
-                        search={{ eje: a.id }}
-                        className="underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
-                      >
-                        Estudiar
-                      </Link>
+                      {c.hayFichas && (
+                        <Link
+                          to="/biblioteca"
+                          search={{ eje: a.id }}
+                          className="underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+                        >
+                          Estudiar
+                        </Link>
+                      )}
                       <Link
                         to="/practicar"
                         search={{ eje: a.id }}
@@ -1113,7 +1131,7 @@ function Resultados({
                   <span className="min-w-0 flex-1 text-sm leading-snug">
                     <span className="flex flex-wrap items-center gap-x-3 text-xs text-muted-foreground">
                       <strong className="text-foreground">Pregunta {i + 1}</strong>
-                      <span>{AREA_POR_ID[q.a].corto}</span>
+                      <span>{areaDe(q)?.corto}</span>
                       {tiempos[q.id] !== undefined && (
                         <span className={idsLentas.has(q.id) ? "font-bold text-foreground" : ""}>
                           {tiempoCorto(tiempos[q.id]!)}

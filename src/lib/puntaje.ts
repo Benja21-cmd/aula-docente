@@ -45,3 +45,10 @@ export const INTERPRETACION: Record<Categoria, string> = {
   C: "Riesgo moderado. Refuerza los ejes con más errores con las fichas de estudio y vuelve a practicar.",
   D: "Riesgo alto. Parte por las fichas de estudio de tus ejes más débiles y practica de a poco antes de rendir otro ensayo completo.",
 };
+
+/** Igual que INTERPRETACION, para las especialidades que aún no tienen fichas de estudio. */
+export const INTERPRETACION_SIN_FICHAS: Record<Categoria, string> = {
+  ...INTERPRETACION,
+  C: "Riesgo moderado. Refuerza los ejes con más errores practicando por eje y vuelve a rendir un ensayo.",
+  D: "Riesgo alto. Parte practicando tus ejes más débiles, de a poco, antes de rendir otro ensayo completo.",
+};

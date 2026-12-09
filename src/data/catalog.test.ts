@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { getStudyContent, especialidadValida } from "./catalog";
+import { cargarContenido, getStudyContent, especialidadValida } from "./catalog";
 import { ANIOS, BANCO, PUNTUABLES, ensayoMixto, sinRepetidas } from "./bank";
 import { AREAS } from "./ecep/areas";
 import { FICHAS } from "./ecep/study";
@@ -11,7 +11,7 @@ describe("Specialty content", () => {
     expect(content.questions).toHaveLength(BANCO.length);
     expect(content.areas.every((a) => a.fichas.length >= 4)).toBe(true);
   });
-  it.each(["administracion-tp", "matematica-media", "lenguaje-basica"])(
+  it.each(["matematica-media", "lenguaje-basica"])(
     "does not present logistics content as %s",
     (id) => {
       const content = getStudyContent(id);
@@ -20,6 +20,34 @@ describe("Specialty content", () => {
       expect(content.questions).toEqual([]);
     },
   );
+  it("serves the Human Resources bank as its own specialty", async () => {
+    expect(getStudyContent("administracion-rrhh-tp").cargando).toBe(true);
+    const rh = await cargarContenido("administracion-rrhh-tp");
+    expect(rh.cargando).toBe(false);
+    expect(rh.specialty?.active).toBe(true);
+    expect(rh.areas.length).toBeGreaterThanOrEqual(8);
+    expect(rh.questions.length).toBeGreaterThan(300);
+    expect(rh.anios).toEqual([2018, 2019, 2020, 2022, 2023, 2024]);
+    expect(rh.hayFichas).toBe(false);
+    expect(rh.specialty?.resumen).toEqual({
+      preguntas: rh.puntuables.length,
+      desde: rh.anios[0],
+      hasta: rh.anios[rh.anios.length - 1],
+      ejes: rh.areas.length,
+    });
+    const ids = new Set(rh.questions.map((q) => q.id));
+    expect(ids.size).toBe(rh.questions.length);
+    const logisticaIds = new Set(getStudyContent("logistica-tp").questions.map((q) => q.id));
+    for (const id of ids) expect(logisticaIds.has(id)).toBe(false);
+    const ejes = new Set(rh.areas.map((a) => a.id));
+    for (const q of rh.questions) {
+      expect(ejes.has(q.a)).toBe(true);
+      expect(q.c).toBeGreaterThanOrEqual(0);
+      expect(q.c).toBeLessThanOrEqual(3);
+      if (q.m !== "i") expect(q.o).toHaveLength(4);
+      if (q.m === "h") expect(q.ie?.length).toBeGreaterThan(0);
+    }
+  });
   it("does not fall back to logistics for an unknown specialty", () => {
     expect(getStudyContent("desconocida").specialty).toBeUndefined();
     expect(getStudyContent("desconocida").questions).toEqual([]);
@@ -61,6 +89,6 @@ describe("ECEP bank integrity", () => {
     expect(new Set(ensayo.map((q) => q.a)).size).toBe(AREAS.length);
   });
   it("has study cards for every area", () => {
-    for (const a of AREAS) expect(FICHAS[a.id].length).toBeGreaterThan(0);
+    for (const a of AREAS) expect(FICHAS[a.id]?.length ?? 0).toBeGreaterThan(0);
   });
 });

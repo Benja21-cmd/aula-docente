@@ -1,15 +1,15 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ContentEmpty } from "@/components/ContentEmpty";
+import { Cargando, ContentEmpty } from "@/components/ContentEmpty";
 import { Button } from "@/components/ui/button";
-import { especialidadValida, getStudyContent, specialtySearch } from "@/data/catalog";
+import { specialtySearch } from "@/data/catalog";
 import { areaAccent } from "@/data/ecep/areas";
-import { ANIOS, PUNTUABLES } from "@/data/bank";
+import { useContenido } from "@/lib/especialidad";
 
 export const Route = createFileRoute("/temario")({
   validateSearch: specialtySearch,
   head: () => ({
     meta: [
-      { title: "Mapa de la prueba — KRENTIA · Logística TP" },
+      { title: "Mapa de la prueba — KRENTIA" },
       {
         name: "description",
         content:
@@ -28,8 +28,9 @@ export const Route = createFileRoute("/temario")({
 });
 
 function TemarioPage() {
-  const id = especialidadValida(Route.useSearch().especialidad);
-  const { specialty, areas } = getStudyContent(id);
+  const c = useContenido();
+  const { specialty, areas, puntuables: PUNTUABLES, anios: ANIOS, hayFichas } = c;
+  if (c.cargando) return <Cargando />;
   if (!areas.length) return <ContentEmpty name={specialty?.name ?? "esta especialidad"} />;
 
   const conteo = (area: string, anio: number) =>
@@ -100,13 +101,15 @@ function TemarioPage() {
               </div>
 
               <div className="flex flex-wrap gap-2">
-                <Button asChild variant="outline" className="h-10 flex-1 sm:flex-none">
-                  <Link to="/biblioteca" search={{ especialidad: id, eje: a.id }}>
-                    Estudiar
-                  </Link>
-                </Button>
+                {hayFichas && (
+                  <Button asChild variant="outline" className="h-10 flex-1 sm:flex-none">
+                    <Link to="/biblioteca" search={{ eje: a.id }}>
+                      Estudiar
+                    </Link>
+                  </Button>
+                )}
                 <Button asChild className="h-10 flex-1 sm:flex-none">
-                  <Link to="/practicar" search={{ especialidad: id, eje: a.id }}>
+                  <Link to="/practicar" search={{ eje: a.id }}>
                     Practicar
                   </Link>
                 </Button>

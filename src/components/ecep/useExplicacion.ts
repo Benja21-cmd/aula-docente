@@ -7,7 +7,8 @@ export function useExplicacion(q: Pregunta | undefined, activo: boolean) {
   const anio = q?.y;
   const id = q?.id;
   useEffect(() => {
-    if (!activo || anio === undefined || !id) {
+    // Las pruebas de RR.HH. aún no tienen explicaciones redactadas.
+    if (!activo || anio === undefined || !id || id.startsWith("rh-")) {
       setHtml(null);
       return;
     }

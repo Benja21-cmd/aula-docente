@@ -1,5 +1,5 @@
 import raw from "./ecep/banco.json";
-import { AREAS, type AreaId } from "./ecep/areas";
+import { AREAS, type Area, type AreaId } from "./ecep/areas";
 
 export interface Pregunta {
   id: string;
@@ -34,6 +34,13 @@ export interface Pregunta {
   rep?: number[];
 }
 
+/** Lo que necesitan las funciones de selección para trabajar con una especialidad. */
+export interface BaseDeEspecialidad {
+  areas: Area[];
+  puntuables: Pregunta[];
+  anios: number[];
+}
+
 export const BANCO = raw as unknown as Pregunta[];
 export const ANIOS = [...new Set(BANCO.map((q) => q.y))].sort((a, b) => a - b);
 export const PUNTUABLES = BANCO.filter((q) => !q.x);
@@ -65,46 +72,49 @@ export function barajar<T>(items: T[], azar: () => number = Math.random): T[] {
   return copia;
 }
 
-export function conteoPorArea(lista: Pregunta[] = PUNTUABLES): Record<AreaId, number> {
-  const base = Object.fromEntries(AREAS.map((a) => [a.id, 0])) as Record<AreaId, number>;
-  for (const q of lista) base[q.a]++;
+export function conteoPorArea(
+  lista: Pregunta[] = PUNTUABLES,
+  areas: Area[] = AREAS,
+): Record<AreaId, number> {
+  const base: Record<AreaId, number> = Object.fromEntries(areas.map((a) => [a.id, 0]));
+  for (const q of lista) base[q.a] = (base[q.a] ?? 0) + 1;
   return base;
 }
 
-export function conteoPorAnio(area?: AreaId): Record<number, number> {
-  const out: Record<number, number> = {};
-  for (const y of ANIOS) out[y] = 0;
-  for (const q of PUNTUABLES) if (!area || q.a === area) out[q.y] = (out[q.y] ?? 0) + 1;
-  return out;
-}
+const LOGISTICA: BaseDeEspecialidad = { areas: AREAS, puntuables: PUNTUABLES, anios: ANIOS };
 
 /** Cuántas preguntas de cada eje lleva un ensayo: mantiene el peso de la prueba más reciente. */
-export function cuposPorArea(total = 60): Record<AreaId, number> {
-  const ultimo = ANIOS[ANIOS.length - 1] ?? 2024;
-  const pesos = conteoPorArea(PUNTUABLES.filter((q) => q.y === ultimo));
+export function cuposPorArea(
+  total = 60,
+  base: BaseDeEspecialidad = LOGISTICA,
+): Record<AreaId, number> {
+  const ultimo = base.anios[base.anios.length - 1] ?? 2024;
+  const pesos = conteoPorArea(
+    base.puntuables.filter((q) => q.y === ultimo),
+    base.areas,
+  );
   const suma = Object.values(pesos).reduce((a, b) => a + b, 0) || 1;
-  const exactos = AREAS.map((a) => ({ id: a.id, x: (pesos[a.id] / suma) * total }));
-  const cupos = Object.fromEntries(exactos.map((e) => [e.id, Math.floor(e.x)])) as Record<
-    AreaId,
-    number
-  >;
+  const exactos = base.areas.map((a) => ({ id: a.id, x: ((pesos[a.id] ?? 0) / suma) * total }));
+  const cupos: Record<AreaId, number> = Object.fromEntries(
+    exactos.map((e) => [e.id, Math.floor(e.x)]),
+  );
   let falta = total - Object.values(cupos).reduce((a, b) => a + b, 0);
   // Reparte lo que falta a los ejes con mayor parte decimal.
   for (const e of [...exactos].sort((a, b) => (b.x % 1) - (a.x % 1))) {
     if (falta <= 0) break;
-    cupos[e.id]++;
+    cupos[e.id] = (cupos[e.id] ?? 0) + 1;
     falta--;
   }
   return cupos;
 }
 
 /** Ensayo mixto: mantiene el peso por eje de la prueba más reciente, sin repetidas. */
-export function ensayoMixto(total = 60): Pregunta[] {
-  const cupos = cuposPorArea(total);
-  const pool = sinRepetidas(PUNTUABLES);
+export function ensayoMixto(total = 60, base: BaseDeEspecialidad = LOGISTICA): Pregunta[] {
+  const cupos = cuposPorArea(total, base);
+  const pool = sinRepetidas(base.puntuables);
   const elegidas: Pregunta[] = [];
-  for (const area of AREAS) {
-    elegidas.push(...barajar(pool.filter((q) => q.a === area.id)).slice(0, cupos[area.id]));
+  for (const area of base.areas) {
+    elegidas.push(...barajar(pool.filter((q) => q.a === area.id)).slice(0, cupos[area.id] ?? 0));
   }
   return barajar(elegidas);
 }

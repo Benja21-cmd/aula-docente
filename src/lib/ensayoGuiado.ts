@@ -1,5 +1,5 @@
-import { AREAS, type AreaId } from "@/data/ecep/areas";
-import { barajar, cuposPorArea, type Pregunta } from "@/data/bank";
+import type { AreaId } from "@/data/ecep/areas";
+import { barajar, cuposPorArea, type BaseDeEspecialidad, type Pregunta } from "@/data/bank";
 import { estadoDe, representante, ultimoIntento, unicas, variantesDe } from "@/lib/grupos";
 import { ordenesPara } from "@/lib/ordenAlternativas";
 import type { Estado } from "@/lib/progress";
@@ -41,17 +41,18 @@ function describir(q: Pregunta, e: Estado): Candidata {
  */
 export function armarEnsayoGuiado(
   e: Estado,
+  base: BaseDeEspecialidad,
   azar: () => number = Math.random,
   total = TOTAL_ENSAYO,
 ): PlanEnsayo {
-  const todas = unicas().map((q) => describir(q, e));
+  const todas = unicas(base.puntuables).map((q) => describir(q, e));
   const falladasTodas = todas
     .filter((c) => c.estado === "fallada")
     .sort((a, b) => b.errores - a.errores || b.t - a.t);
   const tope = Math.min(TOPE_FALLADAS, Math.floor(total / 3));
   const falladas = falladasTodas.slice(0, tope);
 
-  const cupos = cuposPorArea(total);
+  const cupos = cuposPorArea(total, base);
   const elegidas = new Map<string, Candidata>();
   const tomar = (c: Candidata) => elegidas.set(c.q.id, c);
   falladas.forEach(tomar);
@@ -59,9 +60,9 @@ export function armarEnsayoGuiado(
   const porArea = (lista: Candidata[], a: AreaId) => lista.filter((c) => c.q.a === a);
   const nuevasPool = todas.filter((c) => c.estado === "nueva");
   const nuevasElegidas: Candidata[] = [];
-  for (const area of AREAS) {
+  for (const area of base.areas) {
     const yaHay = falladas.filter((c) => c.q.a === area.id).length;
-    const faltan = Math.max(0, cupos[area.id] - yaHay);
+    const faltan = Math.max(0, (cupos[area.id] ?? 0) - yaHay);
     nuevasElegidas.push(...barajar(porArea(nuevasPool, area.id), azar).slice(0, faltan));
   }
   // Si las falladas de un eje superan su cupo, otros ejes no deben pasarse del total: se quita de
@@ -70,10 +71,10 @@ export function armarEnsayoGuiado(
     const exceso = (id: AreaId) =>
       falladas.filter((c) => c.q.a === id).length +
       nuevasElegidas.filter((c) => c.q.a === id).length -
-      cupos[id];
-    const eje = AREAS.filter((a) => nuevasElegidas.some((c) => c.q.a === a.id)).sort(
-      (x, y) => exceso(y.id) - exceso(x.id),
-    )[0];
+      (cupos[id] ?? 0);
+    const eje = base.areas
+      .filter((a) => nuevasElegidas.some((c) => c.q.a === a.id))
+      .sort((x, y) => exceso(y.id) - exceso(x.id))[0];
     if (!eje) break;
     const pos = nuevasElegidas.findIndex((c) => c.q.a === eje.id);
     nuevasElegidas.splice(pos, 1);
@@ -127,8 +128,11 @@ export function armarEnsayoGuiado(
 }
 
 /** Cuántas preguntas de cada tipo llevaría el próximo ensayo, sin armarlo. */
-export function vistaPrevia(e: Estado): { falladas: number; nuevas: number; repaso: number } {
-  const todas = unicas().map((q) => estadoDe(q, e));
+export function vistaPrevia(
+  e: Estado,
+  base: BaseDeEspecialidad,
+): { falladas: number; nuevas: number; repaso: number } {
+  const todas = unicas(base.puntuables).map((q) => estadoDe(q, e));
   const falladas = Math.min(TOPE_FALLADAS, todas.filter((s) => s === "fallada").length);
   const nuevasDisp = todas.filter((s) => s === "nueva").length;
   const nuevas = Math.min(TOTAL_ENSAYO - falladas, nuevasDisp);

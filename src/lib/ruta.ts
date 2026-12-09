@@ -1,4 +1,5 @@
 import type { Area, AreaId } from "@/data/ecep/areas";
+import type { BaseDeEspecialidad } from "@/data/bank";
 import type { Estado } from "@/lib/progress";
 import { calcularPreparacion } from "@/lib/preparacion";
 
@@ -25,11 +26,21 @@ export interface Ruta {
  * La ruta es un ciclo: primer ensayo, estudiar el eje más débil, repasar lo fallado y rendir un
  * ensayo nuevo. Cada ensayo reinicia el ciclo con el eje que ahora esté más bajo.
  */
-export function calcularRuta(e: Estado): Ruta {
-  const prep = calcularPreparacion(e);
+export function calcularRuta(
+  e: Estado,
+  contenido: BaseDeEspecialidad & { hayFichas?: boolean },
+): Ruta {
+  const prep = calcularPreparacion(e, contenido);
   const hayEnsayo = e.ensayos.length > 0;
   const eje = prep.ejeDebil;
-  const estudiado = (id: AreaId) => e.fichasVistas.some((k) => k.startsWith(`${id}/`));
+  const conFichas = contenido.hayFichas !== false;
+  const desde = e.ensayos[0]?.fecha ?? 0;
+  // Sin fichas publicadas, "estudiar" es practicar el eje: cuenta con 5 preguntas hechas tras el ensayo.
+  const estudiado = (id: AreaId) =>
+    conFichas
+      ? e.fichasVistas.some((k) => k.startsWith(`${id}/`))
+      : contenido.puntuables.filter((q) => q.a === id && (e.respuestas[q.id]?.t ?? 0) > desde)
+          .length >= 5;
 
   const diagnosticoHecho = hayEnsayo;
   const estudiarHecho = hayEnsayo && (!eje || estudiado(eje.id));
@@ -44,11 +55,21 @@ export function calcularRuta(e: Estado): Ruta {
     },
     {
       id: "estudiar",
-      titulo: eje ? `Estudia ${eje.corto}` : "Estudia tu eje más débil",
+      titulo: eje
+        ? `${conFichas ? "Estudia" : "Practica"} ${eje.corto}`
+        : conFichas
+          ? "Estudia tu eje más débil"
+          : "Practica tu eje más débil",
       detalle: eje
-        ? `Es tu eje más bajo. Lee sus fichas antes de seguir.`
+        ? conFichas
+          ? `Es tu eje más bajo. Lee sus fichas antes de seguir.`
+          : "Es tu eje más bajo. Resuelve al menos 5 preguntas de ese eje antes de seguir."
         : "Después del primer ensayo sabremos cuál reforzar primero.",
-      accion: eje ? `Estudiar ${eje.corto}` : "Estudiar fichas",
+      accion: eje
+        ? `${conFichas ? "Estudiar" : "Practicar"} ${eje.corto}`
+        : conFichas
+          ? "Estudiar fichas"
+          : "Practicar por eje",
     },
     {
       id: "repasar",

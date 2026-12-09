@@ -1,9 +1,11 @@
-import { AREAS, type Area } from "./ecep/areas";
+import { AREAS, areaAccent, type Area } from "./ecep/areas";
+import { AREAS_RH } from "./ecep/rh/areas";
 import { FICHAS, type Ficha } from "./ecep/study";
-import { BANCO, type Pregunta } from "./bank";
-import { PILOT_ID, SPECIALTIES } from "./specialties";
+import { BANCO, type BaseDeEspecialidad, type Pregunta } from "./bank";
+import { PILOT_ID, RRHH_ID, SPECIALTIES } from "./specialties";
 
 export { busquedaEspecialidad as specialtySearch } from "@/lib/busqueda";
+export { areaAccent };
 
 export function getSpecialty(id: string = PILOT_ID) {
   return SPECIALTIES.find((specialty) => specialty.id === id);
@@ -13,27 +15,104 @@ export interface AreaConFichas extends Area {
   fichas: Ficha[];
 }
 
-const AREAS_PILOTO: AreaConFichas[] = AREAS.map((a) => ({ ...a, fichas: FICHAS[a.id] }));
+export interface Contenido extends BaseDeEspecialidad {
+  id: string;
+  /** Las preguntas de esta especialidad se están descargando. */
+  cargando: boolean;
+  specialty: ReturnType<typeof getSpecialty>;
+  areas: AreaConFichas[];
+  areaPorId: Record<string, AreaConFichas>;
+  questions: Pregunta[];
+  /** Hay fichas de estudio publicadas (si no, se practica con las pruebas oficiales). */
+  hayFichas: boolean;
+}
+
+function construir(
+  id: string,
+  areas: Area[],
+  banco: Pregunta[],
+  fichas: Record<string, Ficha[]>,
+  cargando = false,
+): Contenido {
+  const conFichas: AreaConFichas[] = areas.map((a) => ({ ...a, fichas: fichas[a.id] ?? [] }));
+  const puntuables = banco.filter((q) => !q.x);
+  return {
+    id,
+    cargando,
+    specialty: getSpecialty(id),
+    areas: conFichas,
+    areaPorId: Object.fromEntries(conFichas.map((a) => [a.id, a])),
+    questions: banco,
+    puntuables,
+    anios: [...new Set(puntuables.map((q) => q.y))].sort((a, b) => a - b),
+    hayFichas: conFichas.some((a) => a.fichas.length > 0),
+  };
+}
+
+const VACIO = (id: string): Contenido => construir(id, [], [], {});
+
+/** Contenidos ya disponibles. Logística viaja con la aplicación; el resto se descarga al usarlo. */
+const CONTENIDOS: Record<string, Contenido> = {
+  [PILOT_ID]: construir(PILOT_ID, AREAS, BANCO, FICHAS),
+};
+let version = 0;
+
+const CARGADORES: Record<string, () => Promise<Contenido>> = {
+  [RRHH_ID]: () =>
+    import("./ecep/rh/banco.json").then((m) =>
+      construir(RRHH_ID, AREAS_RH, m.default as unknown as Pregunta[], {}),
+    ),
+};
+const EN_CURSO = new Map<string, Promise<Contenido>>();
+
+/** Descarga (una sola vez) el contenido de una especialidad que no viaja con la aplicación. */
+export function cargarContenido(id: string): Promise<Contenido> {
+  const listo = CONTENIDOS[id];
+  if (listo) return Promise.resolve(listo);
+  const cargador = CARGADORES[id];
+  if (!cargador) return Promise.resolve(VACIO(id));
+  let p = EN_CURSO.get(id);
+  if (!p) {
+    p = cargador().then((c) => {
+      CONTENIDOS[id] = c;
+      version++;
+      return c;
+    });
+    EN_CURSO.set(id, p);
+  }
+  return p;
+}
+
+/** Cambia cuando se incorpora un contenido nuevo, para rehacer lo que dependa de todas las preguntas. */
+export const versionContenidos = () => version;
+
+/** Preguntas de los contenidos ya cargados: sirve para agrupar las que se repiten entre años. */
+export function todasLasPreguntas(): Pregunta[] {
+  return Object.values(CONTENIDOS).flatMap((c) => c.puntuables);
+}
 
 /**
  * Único punto de entrada al contenido. Una especialidad sin material publicado
  * devuelve colecciones vacías, para no mostrar contenido de otra especialidad.
  */
-export function getStudyContent(id: string = PILOT_ID): {
-  specialty: ReturnType<typeof getSpecialty>;
-  areas: AreaConFichas[];
-  questions: Pregunta[];
-} {
-  const specialty = getSpecialty(id);
-  const hayContenido = specialty?.id === PILOT_ID;
-  return {
-    specialty,
-    areas: hayContenido ? AREAS_PILOTO : [],
-    questions: hayContenido ? BANCO : [],
-  };
+export function getStudyContent(id: string = PILOT_ID): Contenido {
+  const listo = CONTENIDOS[id];
+  if (listo) return listo;
+  // Mientras se descarga se conocen los ejes pero aún no las preguntas.
+  if (id === RRHH_ID) return construir(id, AREAS_RH, [], {}, true);
+  return VACIO(id);
 }
 
-/** Normaliza el parámetro de búsqueda: solo especialidades que existen. */
+/** Normaliza el identificador: solo especialidades que existen. */
 export function especialidadValida(id: string | undefined): string {
   return id && getSpecialty(id) ? id : PILOT_ID;
+}
+
+/** Contenido al que pertenece una pregunta, según el prefijo de su identificador. */
+export function especialidadDe(q: Pick<Pregunta, "id">): string {
+  return q.id.startsWith("rh-") ? RRHH_ID : PILOT_ID;
+}
+
+export function areaDe(q: Pick<Pregunta, "id" | "a">): Area | undefined {
+  return getStudyContent(especialidadDe(q)).areaPorId[q.a];
 }

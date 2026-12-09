@@ -4,26 +4,32 @@ import {
   ArrowRight,
   Boxes,
   Briefcase,
+  Calculator,
   Check,
   ChevronDown,
   ClipboardList,
+  Coins,
+  Compass,
+  FileSignature,
   GraduationCap,
+  Landmark,
   Lightbulb,
   QrCode,
   ShieldAlert,
   Truck,
+  UserMinus,
+  Users,
   Warehouse,
 } from "lucide-react";
 import { useEffect, useRef, useState, type ComponentType } from "react";
-import { enumerado, texto } from "@/lib/busqueda";
-import { ContentEmpty } from "@/components/ContentEmpty";
+import { texto } from "@/lib/busqueda";
+import { useContenido } from "@/lib/especialidad";
+import { Cargando, ContentEmpty } from "@/components/ContentEmpty";
 import { Button } from "@/components/ui/button";
-import { especialidadValida, getStudyContent, specialtySearch } from "@/data/catalog";
-import { AREAS, areaAccent, areaSoft, type Area, type AreaId } from "@/data/ecep/areas";
+import { getStudyContent, specialtySearch, type Contenido } from "@/data/catalog";
+import { areaAccent, areaSoft, type Area, type AreaId } from "@/data/ecep/areas";
 import { conteoPorArea } from "@/data/bank";
 import { marcarFicha, useProgreso } from "@/lib/progress";
-
-const ejeIds = AREAS.map((a) => a.id) as [AreaId, ...AreaId[]];
 
 export const Route = createFileRoute("/biblioteca")({
   validateSearch: (search: {
@@ -36,12 +42,12 @@ export const Route = createFileRoute("/biblioteca")({
     ficha?: string | undefined;
   } => ({
     ...specialtySearch(search),
-    eje: enumerado(search.eje, ejeIds),
+    eje: texto(search.eje),
     ficha: texto(search.ficha),
   }),
   head: () => ({
     meta: [
-      { title: "Estudiar — KRENTIA · Logística TP" },
+      { title: "Estudiar — KRENTIA" },
       {
         name: "description",
         content:
@@ -68,22 +74,79 @@ const ICONOS: Record<Area["icono"], ComponentType<{ className?: string }>> = {
   shield: ShieldAlert,
   briefcase: Briefcase,
   graduation: GraduationCap,
+  compass: Compass,
+  landmark: Landmark,
+  contract: FileSignature,
+  calculator: Calculator,
+  userMinus: UserMinus,
+  users: Users,
+  coins: Coins,
 };
 
 function BibliotecaPage() {
   const buscado = Route.useSearch();
-  const { especialidad, eje, ficha } = useHidratado() ? buscado : ({} as typeof buscado);
-  const id = especialidadValida(especialidad);
-  const { specialty, areas } = getStudyContent(id);
+  const { eje, ficha } = useHidratado() ? buscado : ({} as typeof buscado);
+  const c = useContenido();
+  const { specialty, areas } = c;
+  if (c.cargando) return <Cargando />;
   if (!areas.length) return <ContentEmpty name={specialty?.name ?? "esta especialidad"} />;
+  if (!c.hayFichas) return <SinFichas c={c} />;
   const actual = areas.find((a) => a.id === eje);
-  return actual ? <Eje area={actual} fichaAbierta={ficha} /> : <Indice />;
+  return actual ? <Eje area={actual} fichaAbierta={ficha} /> : <Indice c={c} />;
 }
 
-function Indice() {
-  const { areas } = getStudyContent(especialidadValida(Route.useSearch().especialidad));
+/** Especialidades que aún no tienen fichas: se aprende practicando con las pruebas oficiales. */
+function SinFichas({ c }: { c: Contenido }) {
+  const preguntas = conteoPorArea(c.puntuables, c.areas);
+  return (
+    <div className="space-y-8">
+      <header className="space-y-2">
+        <h1 className="text-4xl sm:text-5xl">Estudiar</h1>
+        <p className="max-w-[56ch] text-muted-foreground">
+          Las fichas de estudio de {c.specialty?.name ?? "esta especialidad"} se están preparando.
+          Mientras tanto, estudia practicando: cada pregunta oficial se corrige al instante y te
+          muestra la respuesta correcta.
+        </p>
+        <p className="text-sm">
+          <Link
+            to="/temario"
+            className="font-semibold underline decoration-2 underline-offset-4 hover:decoration-highlight"
+          >
+            Ver el mapa de la prueba
+          </Link>
+          <span className="text-muted-foreground"> para saber qué eje pesa más.</span>
+        </p>
+      </header>
+      <ul className="grid gap-x-12 sm:grid-cols-2">
+        {c.areas.map((a) => (
+          <li key={a.id} className="border-b border-border">
+            <Link
+              to="/practicar"
+              search={{ eje: a.id }}
+              className="group flex h-full flex-col gap-2 py-5"
+            >
+              <span className="block text-lg font-bold leading-snug group-hover:underline group-hover:underline-offset-4">
+                {a.nombre}
+              </span>
+              <span className="block text-sm leading-6 text-muted-foreground">{a.descripcion}</span>
+              <span className="mt-auto flex items-center justify-between pt-1 text-xs text-muted-foreground">
+                <span>{preguntas[a.id] ?? 0} preguntas</span>
+                <span className="inline-flex items-center gap-1 font-semibold text-foreground">
+                  Practicar <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </span>
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function Indice({ c }: { c: Contenido }) {
+  const { areas } = c;
   const progreso = useProgreso();
-  const preguntas = conteoPorArea();
+  const preguntas = conteoPorArea(c.puntuables, c.areas);
   const total = areas.reduce((s, a) => s + a.fichas.length, 0);
   const vistas = areas.reduce(
     (s, a) => s + a.fichas.filter((f) => progreso.fichasVistas.includes(`${a.id}/${f.id}`)).length,
@@ -95,8 +158,8 @@ function Indice() {
       <header className="space-y-2">
         <h1 className="text-4xl sm:text-5xl">Estudiar</h1>
         <p className="text-muted-foreground">
-          Ocho ejes, con lo esencial de cada uno. Lee una ficha, y después compruébalo practicando
-          con preguntas reales.
+          {areas.length} ejes, con lo esencial de cada uno. Lee una ficha, y después compruébalo
+          practicando con preguntas reales.
         </p>
         <p className="text-sm font-semibold">
           {vistas} de {total} fichas leídas
@@ -137,7 +200,7 @@ function Indice() {
                     <span>
                       {leidas} de {a.fichas.length} fichas
                     </span>
-                    <span>{preguntas[a.id]} preguntas</span>
+                    <span>{preguntas[a.id] ?? 0} preguntas</span>
                   </span>
                   <span className="block h-[3px] overflow-hidden rounded-full bg-border">
                     <span

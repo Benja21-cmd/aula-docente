@@ -1,4 +1,5 @@
-import { AREAS, type Area, type AreaId } from "@/data/ecep/areas";
+import type { Area, AreaId } from "@/data/ecep/areas";
+import type { BaseDeEspecialidad } from "@/data/bank";
 import { estadoDe } from "@/lib/grupos";
 import { unicas } from "@/lib/grupos";
 import type { Estado } from "@/lib/progress";
@@ -39,8 +40,8 @@ export function nivelDePct(pct: number | null): NivelPrep {
   return "inicial";
 }
 
-export function calcularPreparacion(e: Estado): Preparacion {
-  const lista = unicas();
+export function calcularPreparacion(e: Estado, base: BaseDeEspecialidad): Preparacion {
+  const lista = unicas(base.puntuables);
   const total = lista.length;
   const estados = lista.map((q) => ({ q, s: estadoDe(q, e) }));
   const dominadas = estados.filter((x) => x.s === "dominada").length;
@@ -56,7 +57,7 @@ export function calcularPreparacion(e: Estado): Preparacion {
   const porEje = {} as Record<AreaId, number | null>;
   let ejeDebil: Area | null = null;
   let peor = Infinity;
-  for (const a of AREAS) {
+  for (const a of base.areas) {
     const delEje = estados.filter((x) => x.q.a === a.id);
     const dom = delEje.length
       ? (delEje.filter((x) => x.s === "dominada").length / delEje.length) * 100
@@ -65,7 +66,7 @@ export function calcularPreparacion(e: Estado): Preparacion {
     const ens = par && par[1] ? (par[0] / par[1]) * 100 : null;
     porEje[a.id] =
       ens === null ? (vistas ? Math.round(dom) : null) : Math.round(0.6 * ens + 0.4 * dom);
-    const valor = porEje[a.id];
+    const valor = porEje[a.id] ?? null;
     if (valor !== null && valor < peor) {
       peor = valor;
       ejeDebil = a;

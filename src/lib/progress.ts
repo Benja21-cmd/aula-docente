@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from "react";
 import type { AreaId } from "@/data/ecep/areas";
+import { PILOT_ID } from "@/data/specialties";
 
 export interface Intento {
   /** Índice elegido en el último intento. */
@@ -16,6 +17,8 @@ export interface Intento {
 export interface EnsayoGuardado {
   id: string;
   fecha: number;
+  /** Especialidad del ensayo; los guardados antes de haber varias son de Logística. */
+  esp?: string;
   anio: number | "mixto";
   /** Qué tipo de ensayo fue: el primero (diagnóstico), uno guiado, o una prueba de un año. */
   tipo?: "diagnostico" | "guiado" | "anio" | "mixto";
@@ -171,6 +174,12 @@ export function guardarEnsayo(e: Omit<EnsayoGuardado, "id" | "fecha">): number {
   return xp;
 }
 
+/** Vista del progreso con solo los ensayos de una especialidad; lo demás se comparte. */
+export function delEspecialidad(e: Estado, esp: string): Estado {
+  const propios = e.ensayos.filter((x) => (x.esp ?? PILOT_ID) === esp);
+  return propios.length === e.ensayos.length ? e : { ...e, ensayos: propios };
+}
+
 export function marcarFicha(id: string) {
   asegurar();
   if (estado.fichasVistas.includes(id)) return;
@@ -269,13 +278,13 @@ export interface Nivel {
 }
 
 const NIVELES: [number, string][] = [
-  [0, "Aprendiz de bodega"],
-  [100, "Auxiliar de recepción"],
-  [300, "Operador de picking"],
-  [600, "Jefe de turno"],
-  [1000, "Supervisor de bodega"],
-  [1600, "Coordinador logístico"],
-  [2400, "Jefe de operaciones"],
+  [0, "Aprendiz"],
+  [100, "Estudiante constante"],
+  [300, "Practicante"],
+  [600, "Candidato"],
+  [1000, "Candidato avanzado"],
+  [1600, "Bien preparado"],
+  [2400, "Muy bien preparado"],
   [3500, "Docente certificado"],
 ];
 

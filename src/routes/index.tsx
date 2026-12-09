@@ -2,11 +2,20 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Check } from "lucide-react";
 import { useEffect, useState } from "react";
 import { HojaRespuestas, type MarcaHoja } from "@/components/ecep/HojaRespuestas";
+import { Cargando } from "@/components/ContentEmpty";
 import { Button } from "@/components/ui/button";
-import { ANIOS, PUNTUABLES } from "@/data/bank";
-import { AREAS, areaAccent } from "@/data/ecep/areas";
+import { areaAccent } from "@/data/ecep/areas";
+import type { Contenido } from "@/data/catalog";
+import { useContenido } from "@/lib/especialidad";
 import { calcularPreparacion, ETIQUETAS, type NivelPrep } from "@/lib/preparacion";
-import { dominio, nivelDe, rachaDias, useProgreso, type EnsayoGuardado } from "@/lib/progress";
+import {
+  delEspecialidad,
+  dominio,
+  nivelDe,
+  rachaDias,
+  useProgreso,
+  type EnsayoGuardado,
+} from "@/lib/progress";
 import { calcularRuta, type PasoRuta } from "@/lib/ruta";
 
 export const Route = createFileRoute("/")({
@@ -42,9 +51,18 @@ function marcasDe(e: EnsayoGuardado | undefined): MarcaHoja[] {
 
 const NIVELES: NivelPrep[] = ["inicial", "en-desarrollo", "buen-nivel", "muy-buen-nivel"];
 
-function destinoPaso(paso: PasoRuta, ejeId: string | undefined) {
+function destinoPaso(paso: PasoRuta, ejeId: string | undefined, hayFichas: boolean) {
   switch (paso.id) {
     case "estudiar":
+      if (!hayFichas) {
+        return ejeId ? (
+          <Link to="/practicar" search={{ eje: ejeId as never }}>
+            {paso.accion}
+          </Link>
+        ) : (
+          <Link to="/practicar">{paso.accion}</Link>
+        );
+      }
       return ejeId ? (
         <Link to="/biblioteca" search={{ eje: ejeId as never }}>
           {paso.accion}
@@ -64,14 +82,14 @@ function destinoPaso(paso: PasoRuta, ejeId: string | undefined) {
 }
 
 /** Ruta de estudio: cuatro pasos que se repiten, con el nivel de preparación al lado. */
-function RutaEstudio() {
-  const progreso = useProgreso();
+function RutaEstudio({ c }: { c: Contenido }) {
+  const progreso = delEspecialidad(useProgreso(), c.specialty?.id ?? "");
   const [listo, setListo] = useState(false);
   useEffect(() => setListo(true), []);
   // En el servidor y en la primera pintura se muestra el estado inicial, igual que sin historial.
   const e = listo ? progreso : { ...progreso, ensayos: [], respuestas: {}, fichasVistas: [] };
-  const ruta = calcularRuta(e);
-  const prep = calcularPreparacion(e);
+  const ruta = calcularRuta(e, c);
+  const prep = calcularPreparacion(e, c);
   const posNivel = NIVELES.indexOf(prep.nivel);
 
   return (
@@ -155,7 +173,7 @@ function RutaEstudio() {
               </span>
               {actual && (
                 <Button asChild variant="highlight" className="h-11">
-                  {destinoPaso(paso, ruta.ejeDebil?.id)}
+                  {destinoPaso(paso, ruta.ejeDebil?.id, c.hayFichas)}
                 </Button>
               )}
             </li>
@@ -172,17 +190,20 @@ function RutaEstudio() {
 }
 
 function Index() {
-  const progreso = useProgreso();
+  const c = useContenido();
+  const progreso = delEspecialidad(useProgreso(), c.specialty?.id ?? "");
   const [listo, setListo] = useState(false);
   useEffect(() => setListo(true), []);
 
-  const ids = PUNTUABLES.map((q) => q.id);
+  const ids = c.puntuables.map((q) => q.id);
   const dom = dominio(progreso, ids);
   const racha = rachaDias(progreso.dias);
   const nivel = nivelDe(progreso.xp);
   const conProgreso = listo && (dom.respondidas > 0 || progreso.ensayos.length > 0);
   const ultimo = listo ? progreso.ensayos[0] : undefined;
   const marcas = marcasDe(ultimo);
+
+  if (c.cargando) return <Cargando />;
 
   return (
     <div className="space-y-20 sm:space-y-28">
@@ -192,8 +213,11 @@ function Index() {
             Practica la ECEP con preguntas reales
           </h1>
           <p className="mt-5 max-w-[40ch] text-base leading-7 text-muted-foreground">
-            {PUNTUABLES.length} preguntas de las pruebas {ANIOS[0]} a {ANIOS[ANIOS.length - 1]}, con
-            la explicación de cada una.
+            {c.puntuables.length} preguntas de las pruebas {c.anios[0]} a{" "}
+            {c.anios[c.anios.length - 1]}
+            {c.hayFichas
+              ? ", con la explicación de cada una."
+              : ", con la respuesta correcta de cada una."}
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
             <Button asChild variant="highlight" className="h-13 px-7 text-base">
@@ -241,13 +265,13 @@ function Index() {
         </figure>
       </section>
 
-      <RutaEstudio />
+      <RutaEstudio c={c} />
 
       <section className="space-y-6">
         <h2 className="text-2xl font-extrabold">Por eje</h2>
         <ul className="grid gap-x-16 sm:grid-cols-2">
-          {AREAS.map((a) => {
-            const delEje = PUNTUABLES.filter((q) => q.a === a.id).map((q) => q.id);
+          {c.areas.map((a) => {
+            const delEje = c.puntuables.filter((q) => q.a === a.id).map((q) => q.id);
             const d = dominio(progreso, delEje);
             const w = d.total ? Math.round((d.dominadas / d.total) * 100) : 0;
             return (

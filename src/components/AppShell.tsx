@@ -3,6 +3,7 @@ import { BookOpen, ChevronDown, Flame, Home, Target, Timer, TrendingUp, Zap } fr
 import { useEffect, useState, type ReactNode } from "react";
 import { Logo } from "@/components/Logo";
 import { PILOT_ID, SPECIALTIES } from "@/data/specialties";
+import { useEspecialidadActiva } from "@/lib/especialidad";
 import { nivelDe, rachaDias, useProgreso } from "@/lib/progress";
 
 const PRINCIPALES = [
@@ -54,19 +55,21 @@ function Insignias() {
 
 /** Especialidad que se está estudiando; al tocarla se llega a la lista para cambiarla. */
 function SelectorEspecialidad() {
-  const buscada = useRouterState({
-    select: (s) => (s.location.search as { especialidad?: string }).especialidad,
-  });
+  const activa = useEspecialidadActiva();
+  useEffect(() => {
+    document.documentElement.dataset["hid"] = "1";
+  }, []);
   const actual =
-    SPECIALTIES.find((e) => e.id === buscada) ?? SPECIALTIES.find((e) => e.id === PILOT_ID);
+    SPECIALTIES.find((e) => e.id === activa) ?? SPECIALTIES.find((e) => e.id === PILOT_ID);
   if (!actual) return null;
   return (
     <Link
       to="/especialidades"
+      data-selector-esp
       aria-label={`Especialidad: ${actual.name}. Cambiar`}
       className="flex h-9 items-center gap-1 rounded-md border border-border px-2.5 text-sm font-semibold text-foreground transition-colors hover:border-foreground/60"
     >
-      <span className="max-w-[7.5rem] truncate">{actual.name}</span>
+      <span className="max-w-[7.5rem] truncate">{actual.short ?? actual.name}</span>
       <ChevronDown className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
     </Link>
   );

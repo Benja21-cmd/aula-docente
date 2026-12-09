@@ -36,7 +36,7 @@ describe("App routing", () => {
 
     const malo = router.matchRoutes("/practicar", { eje: "inventado", modo: "otro", anio: "abc" });
     expect(malo.at(-1)?.routeId).toBe("/practicar");
-    expect(malo.at(-1)?.search).not.toHaveProperty("eje", "inventado");
+    // El eje depende de la especialidad: la página lo descarta si no existe en la activa.
     expect(malo.at(-1)?.search).not.toHaveProperty("modo", "otro");
   });
 });
