@@ -10,6 +10,9 @@ import { nitro } from "nitro/vite";
 // (por ejemplo "vercel", "cloudflare-module" o "node-server").
 const DEPLOY_PRESET = process.env["NITRO_PRESET"] ?? "netlify";
 
+// Dirección base del sitio. En GitHub Pages cuelga de "/aula-docente/"; en Netlify, de la raíz.
+const BASE = process.env["SITE_BASE"] ?? "/";
+
 export default defineConfig(({ command, mode }) => {
   // Expone las variables VITE_* también al código que corre en el servidor.
   const viteEnv = loadEnv(mode, process.cwd(), "VITE_");
@@ -21,6 +24,7 @@ export default defineConfig(({ command, mode }) => {
   );
 
   return {
+    base: BASE,
     define,
     plugins: [
       tailwindcss(),

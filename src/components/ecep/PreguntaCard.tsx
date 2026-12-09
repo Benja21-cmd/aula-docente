@@ -1,3 +1,4 @@
+import { conBase } from "@/lib/base";
 import { Bookmark, Check, ChevronDown, Image as ImageIcon, Info, Search, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { areaAccent } from "@/data/ecep/areas";
@@ -160,12 +161,12 @@ export function PreguntaCard({
                 <button
                   key={src}
                   type="button"
-                  onClick={() => setAmpliada({ src, alt })}
+                  onClick={() => setAmpliada({ src: conBase(src), alt })}
                   aria-label="Ampliar imagen de la pregunta"
                   className="group relative block w-full cursor-zoom-in lg:mx-auto lg:w-fit lg:max-w-full"
                 >
                   <img
-                    src={src}
+                    src={conBase(src)}
                     alt={alt}
                     className="mx-auto h-auto max-h-[70vh] w-full rounded border border-border bg-white object-contain lg:max-h-[60vh] lg:w-auto lg:max-w-full"
                   />

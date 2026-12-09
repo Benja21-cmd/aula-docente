@@ -1,8 +1,10 @@
+import { conBase } from "@/lib/base";
+
 export type ResultadoCompartir = "compartido" | "whatsapp" | "cancelado";
 
 /** Comparte un texto con el enlace del sitio: menú del celular o, si no hay, WhatsApp. */
 export async function compartir(texto: string): Promise<ResultadoCompartir> {
-  const url = typeof window !== "undefined" ? window.location.origin : "";
+  const url = typeof window !== "undefined" ? window.location.origin + conBase("/") : "";
   if (typeof navigator !== "undefined" && typeof navigator.share === "function") {
     try {
       await navigator.share({ text: texto, url });

@@ -1,4 +1,5 @@
 import raw from "./ecep/banco.json";
+import { htmlConBase } from "@/lib/base";
 import { AREAS, type Area, type AreaId } from "./ecep/areas";
 
 export interface Pregunta {
@@ -139,7 +140,13 @@ export function cargarExplicaciones(
       especialidad === "rh"
         ? cargadoresRh[`./ecep/rh/explicaciones/${anio}.json`]
         : cargadores[`./ecep/explicaciones/${anio}.json`];
-    p = carga ? carga().then((m) => m.default) : Promise.resolve({});
+    p = carga
+      ? carga().then((m) =>
+          Object.fromEntries(
+            Object.entries(m.default).map(([id, html]) => [id, htmlConBase(html)]),
+          ),
+        )
+      : Promise.resolve({});
     cache.set(clave, p);
   }
   return p;

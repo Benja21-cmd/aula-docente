@@ -1,3 +1,4 @@
+import { conBase } from "@/lib/base";
 import {
   Outlet,
   Link,
@@ -60,7 +61,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
             Reintentar
           </button>
           <a
-            href="/"
+            href={conBase("/")}
             className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
           >
             Volver al inicio
@@ -115,8 +116,8 @@ export const Route = createRootRoute({
         href: archivo700,
         crossOrigin: "anonymous",
       },
-      { rel: "icon", href: "/favicon.png", type: "image/png" },
-      { rel: "apple-touch-icon", href: "/favicon.png" },
+      { rel: "icon", href: conBase("/favicon.png"), type: "image/png" },
+      { rel: "apple-touch-icon", href: conBase("/favicon.png") },
     ],
   }),
   shellComponent: RootShell,
