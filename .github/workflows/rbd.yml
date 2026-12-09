@@ -1,17 +1,16 @@
-# Trae el directorio oficial de establecimientos del Mineduc (el sandbox de desarrollo no llega a esa web).
+# Trae el directorio oficial de establecimientos del Mineduc (el entorno de desarrollo no llega a esa web)
+# y lo deja como artefacto "establecimientos" para guardarlo en public/data/.
 name: Directorio de RBD
 
 on:
   workflow_dispatch:
     inputs:
-      modo:
-        description: "explorar (solo imprime) o construir (genera public/data/establecimientos.json)"
-        default: explorar
-        type: choice
-        options: [explorar, archivo, construir]
+      archivo:
+        description: "Archivo .rar del directorio en datosabiertos.mineduc.cl"
+        default: "https://datosabiertos.mineduc.cl/wp-content/uploads/2026/12/Directorio-EE-oficial-2026.rar"
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   rbd:
@@ -21,28 +20,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Explorar
-        if: inputs.modo == 'explorar'
-        run: node scripts/rbd/explorar.mjs
-      - name: Mirar el archivo del año
-        if: inputs.modo == 'archivo'
+      - name: Descargar y descomprimir
         run: |
-          set -x
           mkdir -p /tmp/rbd && cd /tmp/rbd
-          curl -sSL -o dir.rar "https://datosabiertos.mineduc.cl/wp-content/uploads/2026/12/Directorio-EE-oficial-2026.rar"
-          ls -la dir.rar; file dir.rar
-          sudo apt-get update -qq && sudo apt-get install -y -qq libarchive-tools p7zip-full >/dev/null
-          (bsdtar -xf dir.rar || 7z x -y dir.rar) 2>&1 | tail -5
-          ls -laR . | head -30
-          f=$(ls *.csv | head -1)
-          head -1 "$f" | tr -d '\r\357\273\277' | tr ';' '\n' | nl | tr '\n' ' '; echo
-          python3 - "$f" <<'PY'
-          import csv,sys,collections
-          rows=list(csv.reader(open(sys.argv[1],encoding='utf-8-sig'),delimiter=';'))
-          h=rows[0]; print(len(rows)-1,'filas')
-          for col in ['ESTADO_ESTAB','COD_DEPE','COD_DEPE2','RURAL_RBD','AGNO','COD_REG_RBD','NOM_REG_RBD_A']:
-              if col in h:
-                  i=h.index(col); print(col, collections.Counter(r[i].strip() for r in rows[1:] if len(r)>i).most_common(20))
-          i=h.index('NOM_RBD'); print([r[i] for r in rows[1:6]], [r[i] for r in rows[-3:]])
-          print('rbd max', max(int(r[1]) for r in rows[1:] if r[1].strip().isdigit()))
-          PY
+          curl -fsSL -o directorio.rar "${{ inputs.archivo }}"
+          sudo apt-get update -qq && sudo apt-get install -y -qq libarchive-tools >/dev/null
+          bsdtar -xf directorio.rar
+          ls -la
+      - name: Construir el JSON
+        run: |
+          mkdir -p salida
+          node scripts/rbd/construir.mjs "$(ls /tmp/rbd/*Directorio*.csv | head -1)" salida/establecimientos.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: establecimientos
+          path: salida/establecimientos.json
