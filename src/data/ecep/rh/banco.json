@@ -306,8 +306,8 @@
     "c": 2,
     "img": ["/ecep/rh/q/2018-19.webp"],
     "v": "ok",
-    "s": "Una estudiante finalizará en una semana más un reemplazo de dos meses que fue realizado durante sus vacaciones de verano y fue prolongado debido a una extensión de la licencia médica del trabajador a quien reemplaza. Su jefe le ha comentado que están muy contentos con su trabajo y profesionalismo, por lo que quieren que siga trabajando con ellos durante el año. Además, le propone seguir inmediatamente por un mes más, pues otra trabajadora sufrió un accidente laboral y necesitan que tome su lugar en la empresa. La estudiante responde que está interesada en continuar, pues los plazos le permiten realizar este segundo reemplazo antes del inicio de sus clases. Una vez que tenga mayor claridad de su horario podrán conversar y acordar la situación laboral para el año, ya que sabrá con qué tiempo dispondrá para cumplir tanto en sus estudios como en el trabajo. Considerando el caso anterior, ¿qué tipo de contrato es el más adecuado para la situación de la joven de acuerdo con la normativa vigente? A Por faena.",
-    "o": ["honorarios.", "Indefinido.", "A plazo fijo.", "A honorarios."]
+    "s": "Una estudiante finalizará en una semana más un reemplazo de dos meses que fue realizado durante sus vacaciones de verano y fue prolongado debido a una extensión de la licencia médica del trabajador a quien reemplaza. Su jefe le ha comentado que están muy contentos con su trabajo y profesionalismo, por lo que quieren que siga trabajando con ellos durante el año. Además, le propone seguir inmediatamente por un mes más, pues otra trabajadora sufrió un accidente laboral y necesitan que tome su lugar en la empresa. La estudiante responde que está interesada en continuar, pues los plazos le permiten realizar este segundo reemplazo antes del inicio de sus clases. Una vez que tenga mayor claridad de su horario podrán conversar y acordar la situación laboral para el año, ya que sabrá con qué tiempo dispondrá para cumplir tanto en sus estudios como en el trabajo. Considerando el caso anterior, ¿qué tipo de contrato es el más adecuado para la situación de la joven de acuerdo con la normativa vigente?",
+    "o": ["Por faena.", "Indefinido.", "A plazo fijo.", "A honorarios."]
   },
   {
     "id": "rh-2018-20",
@@ -2091,8 +2091,8 @@
     "c": 3,
     "img": ["/ecep/rh/q/2020-13.webp"],
     "v": "ok",
-    "s": "Una consultora requiere un asesor para desarrollar un producto para un área de la organización en un plazo de dos meses. Para ello, realizan un proceso de reclutamiento y selección, siendo elegido un trabajador de la misma empresa que cuenta con contrato indefinido, pues cumple con el perfil requerido para desarrollar dicho producto. Considerando la normativa vigente, ¿qué vínculo laboral se debe establecer con dicho trabajador? A A trato.",
-    "o": ["honorarios.", "Por obra.", "A plazo fijo.", "A honorarios."]
+    "s": "Una consultora requiere un asesor para desarrollar un producto para un área de la organización en un plazo de dos meses. Para ello, realizan un proceso de reclutamiento y selección, siendo elegido un trabajador de la misma empresa que cuenta con contrato indefinido, pues cumple con el perfil requerido para desarrollar dicho producto. Considerando la normativa vigente, ¿qué vínculo laboral se debe establecer con dicho trabajador?",
+    "o": ["A trato.", "Por obra.", "A plazo fijo.", "A honorarios."]
   },
   {
     "id": "rh-2020-14",
@@ -2120,8 +2120,8 @@
     "c": 1,
     "img": ["/ecep/rh/q/2020-15.webp"],
     "v": "ok",
-    "s": "El contrato laboral de un trabajador contempla la posibilidad de que su empleador acuerde una distribución de la jornada ordinaria de trabajo distinta cada semana, siempre y cuando cumpla con su hora de llegada y salida. Esto, debido a que las ventas aumentan a final de mes, por lo que debe estar más tiempo en la tienda, permitiéndole cumplir de mejor manera sus funciones. Esta situación le acomoda, pues aunque gana proporcionalmente menos que sus colegas, le permite tener más tiempo personal. Así, las dos últimas semanas del mes, trabaja un máximo de 10 horas diarias, considerando las 2 horas extras establecidas por ley, contando con 45 minutos para su colación. De acuerdo con la normativa laboral vigente, ¿qué tipo de contrato posee el trabajador? A Por obra.",
-    "o": ["honorarios.", "Indefinido.", "A plazo fijo.", "A honorarios."]
+    "s": "El contrato laboral de un trabajador contempla la posibilidad de que su empleador acuerde una distribución de la jornada ordinaria de trabajo distinta cada semana, siempre y cuando cumpla con su hora de llegada y salida. Esto, debido a que las ventas aumentan a final de mes, por lo que debe estar más tiempo en la tienda, permitiéndole cumplir de mejor manera sus funciones. Esta situación le acomoda, pues aunque gana proporcionalmente menos que sus colegas, le permite tener más tiempo personal. Así, las dos últimas semanas del mes, trabaja un máximo de 10 horas diarias, considerando las 2 horas extras establecidas por ley, contando con 45 minutos para su colación. De acuerdo con la normativa laboral vigente, ¿qué tipo de contrato posee el trabajador?",
+    "o": ["Por obra.", "Indefinido.", "A plazo fijo.", "A honorarios."]
   },
   {
     "id": "rh-2020-16",
@@ -2751,8 +2751,8 @@
     "c": 0,
     "img": ["/ecep/rh/q/2020-56.webp"],
     "v": "ok",
-    "s": "Lea la siguiente competencia laboral: Desarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico. ¿A qué dimensión de la competencia corresponde la parte subrayada? A A la actitud.",
-    "o": ["la habilidad.", "A la destreza.", "A la habilidad.", "Al conocimiento."]
+    "s": "Lea la siguiente competencia laboral: Desarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico. ¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."]
   },
   {
     "id": "rh-2020-57",
@@ -4673,9 +4673,9 @@
     "c": 3,
     "img": ["/ecep/rh/q/2024-22.webp"],
     "v": "ok",
-    "s": "¿A qué corresponde el indicador Cash Flow de una empresa? A A la proporción del endeudamiento de la empresa que es a corto plazo.",
+    "s": "¿A qué corresponde el indicador Cash Flow de una empresa?",
     "o": [
-      "la capacidad de la empresa de devolver la deuda a largo plazo, indicando tanto como rentabilidad.",
+      "A la proporción del endeudamiento de la empresa que es a corto plazo.",
       "A la proporción del endeudamiento de la empresa que es a largo plazo.",
       "A la proporción de deuda respecto a todo el pasivo, que corresponde a un indicador de la dependencia de la empresa.",
       "A la capacidad de la empresa de devolver la deuda a largo plazo, indicando tanto endeudamiento como rentabilidad."
@@ -5015,9 +5015,9 @@
     "c": 1,
     "img": ["/ecep/rh/q/2024-44.webp"],
     "v": "ok",
-    "s": "De acuerdo con la normativa vigente, ¿en cuál de los siguientes casos se puede hacer un contrato a honorarios a un trabajador? A A un asistente social, encargado de gestionar beneficios para los empleados de una empresa.",
+    "s": "De acuerdo con la normativa vigente, ¿en cuál de los siguientes casos se puede hacer un contrato a honorarios a un trabajador?",
     "o": [
-      "un operador telefónico part time, encargado de atender reclamos fines de semana y festivos una empresa de servicios.",
+      "A un asistente social, encargado de gestionar beneficios para los empleados de una empresa.",
       "A un sociólogo, encargado de elaborar un estudio de conducta de consumidores de una marca.",
       "A un auxiliar de aseo, encargado de limpiar las oficinas de una empresa en reemplazo del titular.",
       "A un operador telefónico part time, encargado de atender reclamos fines de semana y festivos en una empresa de servicios."
@@ -5085,10 +5085,10 @@
     "v": "ok",
     "s": "Para una faena específica, la empresa A ha contratado a la empresa B, contratista, la que cuenta con trabajadores que provienen de la empresa C, subcontratista. Actualmente, existe una deuda previsional con uno de los trabajadores subcontratados, quien va a colocar una demanda contra su empleador directo y en contra de los que puedan responder por sus derechos previsionales pendientes de pago. Considerando la situación descrita, ¿qué empresa debe responder ante la demanda del trabajador?",
     "o": [
-      "Solo la empresa Solo la empresa",
-      "y C, pues son los responsables de las obligaciones de estos trabajadores.",
-      "Las tres empresas,",
-      "Las empresas"
+      "Solo la empresa C, pues es su empleador directo.",
+      "Solo la empresa A, pues es la empresa principal a cargo de la obra.",
+      "Las tres empresas, pues todas deben responder por sus derechos previsionales.",
+      "Las empresas B y C, pues son los responsables de las obligaciones de estos trabajadores."
     ]
   },
   {

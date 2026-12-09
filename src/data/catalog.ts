@@ -65,7 +65,14 @@ const CARGADORES: Record<string, () => Promise<Contenido>> = {
   [RRHH_ID]: () =>
     Promise.all([import("./ecep/rh/banco.json"), import("./ecep/rh/study")]).then(
       ([banco, estudio]) =>
-        construir(RRHH_ID, AREAS_RH, banco.default as unknown as Pregunta[], estudio.FICHAS_RH),
+        construir(
+          RRHH_ID,
+          AREAS_RH,
+          banco.default as unknown as Pregunta[],
+          estudio.FICHAS_RH,
+          false,
+          true,
+        ),
     ),
 };
 const EN_CURSO = new Map<string, Promise<Contenido>>();
