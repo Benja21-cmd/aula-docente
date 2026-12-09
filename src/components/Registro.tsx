@@ -41,6 +41,7 @@ import {
   type Registro,
 } from "@/lib/registro";
 import { useProgreso } from "@/lib/progress";
+import { reintentarReportes } from "@/lib/reportes";
 import { ColegioBuscador } from "@/components/ColegioBuscador";
 import { boton, botonSuave, campo } from "@/components/estilosRegistro";
 
@@ -57,6 +58,7 @@ export function RegistroGlobal() {
   const activo = useRegistroActivo();
   useEffect(() => {
     void reintentarEnvio();
+    void reintentarReportes();
   }, []);
   if (!activo) return null;
   return (

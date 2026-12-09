@@ -41,6 +41,16 @@ cuando les escribas.
 
 Si alguien toca **Borrar mis datos**, su fila queda marcada como `BAJA`: no le escribas.
 
+## Reportes de preguntas
+
+El botón **Reportar pregunta** (al final de cada pregunta, en práctica y ensayo) usa la misma dirección
+del script y crea una pestaña **Reportes** con una fila por aviso: fecha, pregunta (por ejemplo
+`2023-28`), prueba y número, especialidad, motivo (ortografía o redacción, respuesta correcta distinta,
+imagen, error en la explicación u otra cosa), lo que escribió la persona, la alternativa que marcó y un
+estado "Nuevo". La última columna ("Qué se corrigió") es para ti. No se guarda nombre ni contacto. Si ya
+tenías el script pegado, **vuelve a pegar el archivo nuevo** y publícalo otra vez ("Administrar
+implementaciones" → editar → nueva versión) para que reciba los reportes.
+
 ## Cómo escribirles
 
 Recomendado: WhatsApp Business (la app gratuita). Les escribes tú o Víctor, con tu propio número, el día

@@ -6,6 +6,7 @@ import { areaDe } from "@/data/catalog";
 import { LETRAS, type Pregunta } from "@/data/bank";
 import { esNatural } from "@/lib/ordenAlternativas";
 import { partirEnunciado } from "@/lib/enunciado";
+import { ReportarPregunta } from "./ReportarPregunta";
 import { useExplicacion } from "./useExplicacion";
 
 /** Visor a tamaño real: en el celular las imágenes de la prueba se reducen y el texto no se lee. */
@@ -167,26 +168,32 @@ export function PreguntaCard({
             </span>
           )}
         </div>
-        {onMarcar && (
-          <button
-            type="button"
-            onClick={onMarcar}
-            aria-pressed={marcada}
-            aria-label={marcada ? "Quitar de guardadas" : "Guardar para repasar"}
-            className={`-mr-2 inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full px-3 text-sm font-semibold transition-colors ${
-              marcada
-                ? "bg-highlight-soft text-highlight"
-                : "text-muted-foreground hover:bg-accent hover:text-foreground"
-            }`}
-          >
-            <Bookmark
-              className="h-4 w-4"
-              fill={marcada ? "currentColor" : "none"}
-              aria-hidden="true"
-            />
-            {marcada ? "Guardada" : "Guardar"}
-          </button>
-        )}
+        <div className="-mr-2 flex shrink-0 items-center">
+          <ReportarPregunta
+            pregunta={q}
+            marco={elegida !== null && elegida >= 0 ? (LETRAS[elegida] ?? "") : ""}
+          />
+          {onMarcar && (
+            <button
+              type="button"
+              onClick={onMarcar}
+              aria-pressed={marcada}
+              aria-label={marcada ? "Quitar de guardadas" : "Guardar para repasar"}
+              className={`inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full px-3 text-sm font-semibold transition-colors ${
+                marcada
+                  ? "bg-highlight-soft text-highlight"
+                  : "text-muted-foreground hover:bg-accent hover:text-foreground"
+              }`}
+            >
+              <Bookmark
+                className="h-4 w-4"
+                fill={marcada ? "currentColor" : "none"}
+                aria-hidden="true"
+              />
+              {marcada ? "Guardada" : "Guardar"}
+            </button>
+          )}
+        </div>
       </header>
 
       <div className="space-y-4 pt-2 sm:p-5 sm:pt-2">

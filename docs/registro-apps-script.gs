@@ -1,5 +1,6 @@
 /**
- * Recibe los registros de KRENTIA ("avísame de mi prueba") y los guarda en esta hoja de cálculo.
+ * Recibe los registros de KRENTIA ("avísame de mi prueba") y los reportes de preguntas con errores,
+ * y los guarda en esta hoja de cálculo (pestañas "Registros" y "Reportes").
  * Se pega en Extensiones > Apps Script, desde la hoja de Google donde quieres ver los datos.
  * Guía paso a paso: docs/registro-google-sheets.md
  */
@@ -39,6 +40,8 @@ function doPost(e) {
       marcarBaja(hoja, d.whatsapp);
     } else if (d.accion === "registro") {
       guardarRegistro(hoja, d);
+    } else if (d.accion === "reporte") {
+      guardarReporte(d);
     }
   } catch (err) {
     // Se ignora lo que no sea un mensaje válido de KRENTIA.
@@ -115,4 +118,59 @@ function marcarBaja(hoja, whatsapp) {
   if (!celularValido(whatsapp)) return;
   const fila = filaDe(hoja, whatsapp);
   if (fila) hoja.getRange(fila, COL_ESTADO).setValue("BAJA (pidió borrar sus datos)");
+}
+
+// ---- Reportes de preguntas con errores -------------------------------------------------------
+
+const NOMBRE_HOJA_REPORTES = "Reportes";
+const COLUMNAS_REPORTES = [
+  "Recibido",
+  "Pregunta",
+  "Prueba (año)",
+  "N°",
+  "Especialidad",
+  "Motivo",
+  "Qué vio",
+  "Alternativa que marcó",
+  "Estado",
+  // Esta la llenas tú a mano:
+  "Qué se corrigió",
+];
+const MOTIVOS = {
+  ortografia: "Ortografía o redacción",
+  respuesta: "La respuesta correcta no es esa",
+  imagen: "Falta una imagen o no se ve bien",
+  explicacion: "Error en la explicación",
+  otro: "Otra cosa",
+};
+
+function obtenerHojaReportes() {
+  const libro = SpreadsheetApp.getActiveSpreadsheet();
+  let hoja = libro.getSheetByName(NOMBRE_HOJA_REPORTES);
+  if (!hoja) {
+    hoja = libro.insertSheet(NOMBRE_HOJA_REPORTES);
+    hoja
+      .getRange(1, 1, 1, COLUMNAS_REPORTES.length)
+      .setValues([COLUMNAS_REPORTES])
+      .setFontWeight("bold");
+    hoja.setFrozenRows(1);
+  }
+  return hoja;
+}
+
+function guardarReporte(d) {
+  if (!/^\d{4}-\d{1,3}$/.test(String(d.pregunta || ""))) return;
+  if (!MOTIVOS[d.motivo]) return;
+  const comentario = String(d.comentario || "").slice(0, 600);
+  obtenerHojaReportes().appendRow([
+    new Date(),
+    limpiar(d.pregunta),
+    Number(d.anio) || "",
+    Number(d.numero) || "",
+    limpiar(d.especialidad),
+    MOTIVOS[d.motivo],
+    /^[=+\-@]/.test(comentario) ? "'" + comentario : comentario,
+    limpiar(d.marco),
+    "Nuevo",
+  ]);
 }

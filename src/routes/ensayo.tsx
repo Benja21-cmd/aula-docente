@@ -63,8 +63,8 @@ export const Route = createFileRoute("/ensayo")({
   component: EnsayoPage,
 });
 
-/** 90 minutos para 60 preguntas: 1,5 minutos por pregunta. */
-const SEGUNDOS_POR_PREGUNTA = 90;
+/** La prueba real dura 2 h 30 min (150 min) para 60 preguntas: 2,5 minutos por pregunta. */
+const SEGUNDOS_POR_PREGUNTA = 150;
 
 function reloj(total: number) {
   const t = Math.max(0, total);
@@ -306,8 +306,9 @@ function Portada({
           </p>
         )}
         <p className="text-sm leading-6 text-muted-foreground">
-          El tiempo de la prueba es de 90 minutos para 60 preguntas. Puedes cambiar de respuesta,
-          marcar preguntas para volver y moverte libremente con el mapa.
+          La prueba real dura 2 horas y 30 minutos para 60 preguntas: unos 2,5 minutos por cada una.
+          Las incorrectas no restan puntos, así que responde todas antes de que termine el tiempo.
+          Puedes cambiar de respuesta, guardar preguntas para volver y moverte con el mapa.
         </p>
         <Button
           variant="highlight"

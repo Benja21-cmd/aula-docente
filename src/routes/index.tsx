@@ -104,7 +104,7 @@ function Pasos({ pasos }: { pasos: PasoRuta[] }) {
           <li
             key={paso.id}
             aria-current={actual ? "step" : undefined}
-            className="flex items-center gap-2.5 text-sm"
+            className="flex min-w-0 items-center gap-2.5 text-sm"
           >
             <span
               className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
@@ -118,7 +118,7 @@ function Pasos({ pasos }: { pasos: PasoRuta[] }) {
               {hecho ? <Check className="h-3.5 w-3.5" strokeWidth={3} aria-hidden="true" /> : i + 1}
             </span>
             <span
-              className={`leading-snug ${
+              className={`min-w-0 break-words leading-snug ${
                 actual ? "font-bold text-foreground" : "text-muted-foreground"
               } ${hecho ? "line-through decoration-1" : ""}`}
             >
@@ -285,7 +285,7 @@ function Index() {
           <figcaption className="mt-3 text-sm leading-6 text-sky-ink">
             {ultimo
               ? `Tu último ensayo: ${ultimo.correctas} de ${ultimo.total}. Las tachadas vuelven en el próximo.`
-              : "60 preguntas en 90 minutos, como la prueba."}
+              : "60 preguntas en 2 h 30 min, como la prueba."}
           </figcaption>
         </figure>
       </section>
@@ -302,7 +302,7 @@ function Index() {
             tono="bg-sun hover:bg-sun/70"
             icono={<Timer className="h-5 w-5 text-sun-ink" />}
             titulo="Ensayo con reloj"
-            detalle="60 preguntas en 90 minutos, sin ayudas, como la prueba."
+            detalle="60 preguntas en 2 h 30 min, sin ayudas, como la prueba."
           />
           <Modo
             to="/practicar"

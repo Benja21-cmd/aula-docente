@@ -5,6 +5,7 @@ import {
   CalendarDays,
   ChevronsUpDown,
   Flame,
+  GraduationCap,
   LayoutDashboard,
   Settings2,
   UserRound,
@@ -118,17 +119,23 @@ function SelectorLateral() {
     <Link
       to="/especialidades"
       data-selector-esp
+      title={actual.name}
       aria-label={`Especialidad: ${actual.name}. Cambiar`}
-      className="group block rounded-xl bg-sky p-3.5 transition-colors hover:bg-sky/70"
+      className="group flex items-center gap-3 rounded-xl border border-border px-3 py-2.5 transition-colors hover:border-foreground/40 hover:bg-accent"
     >
-      <span className="block text-xs font-semibold text-sky-ink">Estás preparando</span>
-      <span className="mt-1 flex items-start justify-between gap-2">
-        <span className="font-serif text-lg font-medium leading-tight text-foreground">
-          {actual.name}
-        </span>
-        <ChevronsUpDown className="mt-1 h-4 w-4 shrink-0 text-sky-ink" aria-hidden="true" />
+      <span
+        aria-hidden="true"
+        className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-highlight-soft text-highlight"
+      >
+        <GraduationCap className="h-5 w-5" />
       </span>
-      <span className="mt-1 block text-xs text-muted-foreground">{actual.level}</span>
+      <span className="min-w-0 flex-1">
+        <span className="block text-xs text-muted-foreground">Estás preparando</span>
+        <span className="line-clamp-2 text-sm font-semibold leading-snug">
+          {actual.short ?? actual.name}
+        </span>
+      </span>
+      <ChevronsUpDown className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
     </Link>
   );
 }
@@ -138,21 +145,16 @@ function RachaLateral() {
   return (
     <Link
       to="/progreso"
-      className="block rounded-xl bg-sun p-3.5 transition-colors hover:bg-sun/70"
+      className="flex items-center gap-2 rounded-lg bg-sun px-3 py-2 text-sun-ink transition-colors hover:bg-sun/70"
       aria-label={`Racha de ${racha} días, ${xp} puntos, nivel ${nivel.nivel}`}
     >
-      <span className="flex items-center gap-2">
-        <Flame
-          className={`h-5 w-5 ${racha > 0 ? "text-flame" : "text-sun-ink"}`}
-          aria-hidden="true"
-        />
-        <span className="font-serif text-2xl font-medium tabular-nums">{racha}</span>
-        <span className="text-sm font-semibold text-sun-ink">
-          {racha === 1 ? "día de racha" : "días de racha"}
-        </span>
-      </span>
-      <span className="mt-1.5 block text-xs text-sun-ink">
-        {racha > 0 ? `Nivel ${nivel.nivel}, ${xp} puntos.` : "Practica hoy y parte tu racha."}
+      <Flame
+        className={`h-4 w-4 shrink-0 ${racha > 0 ? "text-flame" : "text-sun-ink"}`}
+        aria-hidden="true"
+      />
+      <span className="text-sm font-bold tabular-nums text-foreground">{racha}</span>
+      <span className="text-xs font-semibold">
+        {racha === 1 ? "día de racha" : "días de racha"}
       </span>
     </Link>
   );
@@ -225,14 +227,14 @@ function Pildoras() {
       className="flex items-center gap-1.5"
     >
       <span
-        className={`flex h-9 items-center gap-1.5 rounded-lg px-3 text-sm font-bold tabular-nums ${
+        className={`flex h-8 items-center gap-1.5 rounded-lg px-2.5 text-sm font-bold tabular-nums ${
           racha > 0 ? "bg-sun text-flame" : "bg-muted text-muted-foreground"
         }`}
       >
         <Flame className="h-4 w-4" aria-hidden="true" />
         {racha}
       </span>
-      <span className="flex h-9 items-center gap-1.5 rounded-lg bg-sky px-3 text-sm font-bold tabular-nums text-sky-ink">
+      <span className="flex h-8 items-center gap-1.5 rounded-lg bg-sky px-2.5 text-sm font-bold tabular-nums text-sky-ink">
         <Zap className="h-4 w-4" aria-hidden="true" />
         {xp}
       </span>
