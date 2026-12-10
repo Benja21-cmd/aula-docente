@@ -277,7 +277,7 @@ export function PreguntaCard({
                   )}
                 </span>
                 {!esImagen && (
-                  <span className="min-w-0 flex-1">
+                  <span className="min-w-0 flex-1 whitespace-pre-line">
                     <Texto>{q.o?.[i]}</Texto>
                   </span>
                 )}

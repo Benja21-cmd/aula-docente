@@ -76,3 +76,34 @@ describe("Explicaciones Logística", () => {
     });
   }
 });
+
+describe("Cobertura Matemática", () => {
+  const ids = new Set(Object.values(explicacionesMat).flatMap((datos) => Object.keys(datos)));
+  const preguntas = bancoMat as {
+    id: string;
+    m: string;
+    s?: string;
+    o?: string[];
+    ie?: string[];
+    pre?: string;
+  }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+
+  it("las fórmulas \\( \\) están balanceadas", () => {
+    const campos = (q: (typeof preguntas)[number]) => [q.s ?? "", q.pre ?? "", ...(q.o ?? [])];
+    const mal = preguntas.filter((q) =>
+      campos(q).some((t) => t.split("\\(").length !== t.split("\\)").length),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});

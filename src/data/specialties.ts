@@ -49,7 +49,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Enseñanza Media",
     nivel: "media",
     active: true,
-    resumen: { preguntas: 392, desde: 2017, hasta: 2024, ejes: 4 },
+    resumen: { preguntas: 388, desde: 2017, hasta: 2024, ejes: 4 },
   },
   {
     id: "lenguaje-basica",
