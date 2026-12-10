@@ -758,7 +758,7 @@ function Resultados({
 
   return (
     <div className="mx-auto space-y-5 lg:space-y-6">
-      <section className="grid gap-x-12 gap-y-4 rounded-2xl bg-card p-5 sm:p-7 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:items-start">
+      <section className="grid gap-x-12 gap-y-4 rounded-2xl bg-card p-5 sm:p-7 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:items-center lg:gap-x-10">
         <div className="space-y-4 lg:col-start-1 lg:row-start-1">
           <p className="text-sm text-muted-foreground">
             {nombreOrigen(origen)} · {fechaTexto} · {duracionLarga(segundos)}
@@ -820,7 +820,7 @@ function Resultados({
           )}
         </div>
 
-        <div className="space-y-3 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:max-w-[33rem]">
+        <div className="space-y-4 rounded-2xl bg-surface p-4 sm:p-6 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:w-full lg:max-w-[34rem] lg:justify-self-center lg:self-center">
           <HojaRespuestas
             marcas={marcasHoja}
             animar
@@ -900,43 +900,49 @@ function Resultados({
 
       <section className="space-y-1 rounded-2xl bg-card p-5 sm:p-7">
         <h2 className="text-xl font-extrabold">Resultado por eje</h2>
-        <ul className="grid gap-x-12 sm:grid-cols-2 lg:grid-cols-3">
+        <ul>
           {ordenadas.map((a) => {
             const [ok, n] = porArea[a.id]!;
+            const reforzar = riesgo.some((r) => r.id === a.id);
             return (
-              <li key={a.id} className="space-y-1.5 border-b border-border py-2.5">
-                <div className="flex items-baseline justify-between gap-3 text-sm">
-                  <span className="font-bold leading-snug">{a.nombre}</span>
-                  <span className="shrink-0 tabular-nums text-muted-foreground">
-                    {ok} de {n}
-                  </span>
-                </div>
-                <div className="h-[3px] overflow-hidden rounded-full bg-border">
+              <li
+                key={a.id}
+                className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-1.5 border-b border-border py-3 text-sm md:grid-cols-[minmax(0,17rem)_minmax(0,1fr)_3.5rem_9.5rem]"
+              >
+                <span className="font-bold leading-snug">{a.nombre}</span>
+                <span className="text-right tabular-nums text-muted-foreground md:order-3">
+                  {ok} de {n}
+                </span>
+                <div className="col-span-2 h-1.5 overflow-hidden rounded-full bg-border md:order-2 md:col-span-1">
                   <div
                     className="h-full rounded-full transition-[width] duration-700"
                     style={{ width: `${(ok / n) * 100}%`, background: areaAccent(a.hue) }}
                   />
                 </div>
-                {riesgo.some((r) => r.id === a.id) && (
-                  <p className="flex gap-4 pt-0.5 text-sm font-semibold">
-                    {c.hayFichas && (
+                <p
+                  className={`col-span-2 gap-4 font-semibold md:order-4 md:col-span-1 md:flex md:justify-end ${reforzar ? "flex" : "hidden"}`}
+                >
+                  {reforzar && (
+                    <>
+                      {c.hayFichas && (
+                        <Link
+                          to="/biblioteca"
+                          search={{ eje: a.id }}
+                          className="underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+                        >
+                          Estudiar
+                        </Link>
+                      )}
                       <Link
-                        to="/biblioteca"
+                        to="/practicar"
                         search={{ eje: a.id }}
                         className="underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
                       >
-                        Estudiar
+                        Practicar
                       </Link>
-                    )}
-                    <Link
-                      to="/practicar"
-                      search={{ eje: a.id }}
-                      className="underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
-                    >
-                      Practicar
-                    </Link>
-                  </p>
-                )}
+                    </>
+                  )}
+                </p>
               </li>
             );
           })}
