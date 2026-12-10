@@ -7,7 +7,8 @@ export function useExplicacion(q: Pregunta | undefined, activo: boolean) {
   const anio = q?.y;
   const id = q?.id;
   useEffect(() => {
-    if (!activo || anio === undefined || !id) {
+    // Matemática aún no tiene explicaciones: no se descarga nada.
+    if (!activo || anio === undefined || !id || id.startsWith("ma-")) {
       setHtml(null);
       return;
     }

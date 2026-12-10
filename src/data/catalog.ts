@@ -1,9 +1,10 @@
 import { AREAS, areaAccent, type Area } from "./ecep/areas";
 import { AREAS_RH } from "./ecep/rh/areas";
 import { AREAS_LL } from "./ecep/lyl/areas";
+import { AREAS_MAT } from "./ecep/mat/areas";
 import type { Ficha } from "./ecep/study";
 import type { BaseDeEspecialidad, Pregunta } from "./bank";
-import { LL_ID, PILOT_ID, RRHH_ID, SPECIALTIES } from "./specialties";
+import { LL_ID, MAT_ID, PILOT_ID, RRHH_ID, SPECIALTIES } from "./specialties";
 
 export { busquedaEspecialidad as specialtySearch } from "@/lib/busqueda";
 export { areaAccent };
@@ -88,6 +89,11 @@ const CARGADORES: Record<string, () => Promise<Contenido>> = {
     import("./ecep/lyl/banco.json").then((banco) =>
       construir(LL_ID, AREAS_LL, banco.default as unknown as Pregunta[], {}, false, true),
     ),
+  // Matemática: solo la pregunta en imagen y su clave; aún sin explicaciones ni fichas.
+  [MAT_ID]: () =>
+    import("./ecep/mat/banco.json").then((banco) =>
+      construir(MAT_ID, AREAS_MAT, banco.default as unknown as Pregunta[], {}, false, false),
+    ),
 };
 const EN_CURSO = new Map<string, Promise<Contenido>>();
 
@@ -142,6 +148,7 @@ export function getStudyContent(id: string = PILOT_ID): Contenido {
   if (id === PILOT_ID) return construir(id, AREAS, [], {}, true);
   if (id === RRHH_ID) return construir(id, AREAS_RH, [], {}, true);
   if (id === LL_ID) return construir(id, AREAS_LL, [], {}, true);
+  if (id === MAT_ID) return construir(id, AREAS_MAT, [], {}, true);
   return VACIO(id);
 }
 
@@ -150,7 +157,8 @@ export function getStudyContent(id: string = PILOT_ID): Contenido {
  * debe dibujar el navegador al hidratar aunque el banco ya haya llegado, para que ambos coincidan.
  */
 export function contenidoEnEspera(id: string = PILOT_ID): Contenido {
-  const areas = id === RRHH_ID ? AREAS_RH : id === LL_ID ? AREAS_LL : AREAS;
+  const areas =
+    id === RRHH_ID ? AREAS_RH : id === LL_ID ? AREAS_LL : id === MAT_ID ? AREAS_MAT : AREAS;
   return construir(id, areas, [], {}, true);
 }
 
@@ -163,6 +171,7 @@ export function especialidadValida(id: string | undefined): string {
 export function especialidadDe(q: Pick<Pregunta, "id">): string {
   if (q.id.startsWith("rh-")) return RRHH_ID;
   if (q.id.startsWith("ll-")) return LL_ID;
+  if (q.id.startsWith("ma-")) return MAT_ID;
   return PILOT_ID;
 }
 

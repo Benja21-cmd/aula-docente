@@ -26,7 +26,10 @@ export interface Area {
     | "coins"
     | "book"
     | "newspaper"
-    | "pen";
+    | "pen"
+    | "sigma"
+    | "triangle"
+    | "chart";
 }
 
 export const AREAS: Area[] = [

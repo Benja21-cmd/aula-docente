@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { cargarContenido, getStudyContent, especialidadValida } from "./catalog";
 import { ensayoMixto, sinRepetidas } from "./bank";
@@ -12,15 +14,12 @@ describe("Specialty content", () => {
     expect(content.questions).toHaveLength(BANCO.length);
     expect(content.areas.every((a) => a.fichas.length >= 4)).toBe(true);
   });
-  it.each(["matematica-media", "lenguaje-basica"])(
-    "does not present logistics content as %s",
-    (id) => {
-      const content = getStudyContent(id);
-      expect(content.specialty?.id).toBe(id);
-      expect(content.areas).toEqual([]);
-      expect(content.questions).toEqual([]);
-    },
-  );
+  it.each(["lenguaje-basica"])("does not present logistics content as %s", (id) => {
+    const content = getStudyContent(id);
+    expect(content.specialty?.id).toBe(id);
+    expect(content.areas).toEqual([]);
+    expect(content.questions).toEqual([]);
+  });
   it("serves the Human Resources bank as its own specialty", async () => {
     expect(getStudyContent("administracion-rrhh-tp").cargando).toBe(true);
     const rh = await cargarContenido("administracion-rrhh-tp");
@@ -98,6 +97,46 @@ describe("Specialty content", () => {
     // Las repetidas comparten la letra correcta.
     const porGrupo = new Map<string, Set<number>>();
     for (const q of ll.questions) {
+      if (q.g) porGrupo.set(q.g, (porGrupo.get(q.g) ?? new Set()).add(q.c));
+    }
+    for (const [g, cs] of porGrupo) expect(cs.size, g).toBe(1);
+  });
+  it("serves the Matemática bank as its own specialty", async () => {
+    expect(getStudyContent("matematica-media").cargando).toBe(true);
+    const ma = await cargarContenido("matematica-media");
+    expect(ma.cargando).toBe(false);
+    expect(ma.specialty?.nivel).toBe("media");
+    expect(ma.areas.map((a) => a.id)).toEqual(["numeros", "algebra", "geometria", "probabilidad"]);
+    expect(ma.anios).toEqual([2017, 2018, 2019, 2020, 2021, 2022, 2024]);
+    expect(ma.specialty?.resumen).toEqual({
+      preguntas: ma.puntuables.length,
+      desde: ma.anios[0],
+      hasta: ma.anios[ma.anios.length - 1],
+      ejes: ma.areas.length,
+    });
+    expect(ma.hayExplicaciones).toBe(false);
+    const ids = new Set(ma.questions.map((q) => q.id));
+    expect(ids.size).toBe(ma.questions.length);
+    const ejes = new Set(ma.areas.map((a) => a.id));
+    for (const area of ma.areas) {
+      expect(ma.questions.filter((q) => q.a === area.id).length, area.id).toBeGreaterThanOrEqual(
+        50,
+      );
+    }
+    for (const q of ma.questions) {
+      expect(q.id.startsWith("ma-")).toBe(true);
+      expect(ejes.has(q.a)).toBe(true);
+      expect(q.c).toBeGreaterThanOrEqual(0);
+      expect(q.c).toBeLessThanOrEqual(3);
+      expect(q.m).toBe("i");
+      expect(q.img.length, q.id).toBeGreaterThan(0);
+      for (const f of q.img) {
+        expect(existsSync(path.join(process.cwd(), "public", f)), f).toBe(true);
+      }
+    }
+    // Las repetidas comparten la letra correcta.
+    const porGrupo = new Map<string, Set<number>>();
+    for (const q of ma.questions) {
       if (q.g) porGrupo.set(q.g, (porGrupo.get(q.g) ?? new Set()).add(q.c));
     }
     for (const [g, cs] of porGrupo) expect(cs.size, g).toBe(1);

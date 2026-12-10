@@ -17,6 +17,9 @@ import {
   Lightbulb,
   Newspaper,
   PenLine,
+  Sigma,
+  Triangle,
+  ChartColumn,
   QrCode,
   ShieldAlert,
   Truck,
@@ -87,6 +90,9 @@ const ICONOS: Record<Area["icono"], ComponentType<{ className?: string }>> = {
   book: BookOpen,
   newspaper: Newspaper,
   pen: PenLine,
+  sigma: Sigma,
+  triangle: Triangle,
+  chart: ChartColumn,
 };
 
 function BibliotecaPage() {
