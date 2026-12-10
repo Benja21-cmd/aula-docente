@@ -117,12 +117,15 @@ const cargadoresRh = import.meta.glob<{ default: Record<string, string> }>(
 const cargadoresLl = import.meta.glob<{ default: Record<string, string> }>(
   "./ecep/lyl/explicaciones/*.json",
 );
+const cargadoresMa = import.meta.glob<{ default: Record<string, string> }>(
+  "./ecep/mat/explicaciones/*.json",
+);
 const cache = new Map<string, Promise<Record<string, string>>>();
 
 /** Las explicaciones se cargan por año (y especialidad), solo cuando se necesitan. */
 export function cargarExplicaciones(
   anio: number,
-  especialidad: "logistica" | "rh" | "lyl" = "logistica",
+  especialidad: "logistica" | "rh" | "lyl" | "mat" = "logistica",
 ): Promise<Record<string, string>> {
   const clave = `${especialidad}/${anio}`;
   let p = cache.get(clave);
@@ -132,7 +135,9 @@ export function cargarExplicaciones(
         ? cargadoresRh[`./ecep/rh/explicaciones/${anio}.json`]
         : especialidad === "lyl"
           ? cargadoresLl[`./ecep/lyl/explicaciones/${anio}.json`]
-          : cargadores[`./ecep/explicaciones/${anio}.json`];
+          : especialidad === "mat"
+            ? cargadoresMa[`./ecep/mat/explicaciones/${anio}.json`]
+            : cargadores[`./ecep/explicaciones/${anio}.json`];
     p = carga
       ? carga().then((m) =>
           Object.fromEntries(

@@ -89,10 +89,9 @@ const CARGADORES: Record<string, () => Promise<Contenido>> = {
     import("./ecep/lyl/banco.json").then((banco) =>
       construir(LL_ID, AREAS_LL, banco.default as unknown as Pregunta[], {}, false, true),
     ),
-  // Matemática: solo la pregunta en imagen y su clave; aún sin explicaciones ni fichas.
   [MAT_ID]: () =>
     import("./ecep/mat/banco.json").then((banco) =>
-      construir(MAT_ID, AREAS_MAT, banco.default as unknown as Pregunta[], {}, false, false),
+      construir(MAT_ID, AREAS_MAT, banco.default as unknown as Pregunta[], {}, false, true),
     ),
 };
 const EN_CURSO = new Map<string, Promise<Contenido>>();

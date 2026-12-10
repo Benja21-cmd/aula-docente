@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import bancoLogistica from "./banco.json";
 import bancoRrhh from "./rh/banco.json";
 import bancoLyl from "./lyl/banco.json";
+import bancoMat from "./mat/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -10,6 +11,10 @@ const explicacionesRrhh = import.meta.glob<Record<string, string>>("./rh/explica
   import: "default",
 });
 const explicacionesLyl = import.meta.glob<Record<string, string>>("./lyl/explicaciones/*.json", {
+  eager: true,
+  import: "default",
+});
+const explicacionesMat = import.meta.glob<Record<string, string>>("./mat/explicaciones/*.json", {
   eager: true,
   import: "default",
 });
@@ -52,6 +57,7 @@ function revisar(nombre: string, banco: Banco, archivos: Record<string, Record<s
 
 revisar("Explicaciones RRHH", bancoRrhh as Banco, explicacionesRrhh);
 revisar("Explicaciones Lengua y Literatura", bancoLyl as Banco, explicacionesLyl);
+revisar("Explicaciones Matemática", bancoMat as Banco, explicacionesMat);
 
 describe("Explicaciones Lengua y Literatura: cobertura", () => {
   it("cada pregunta del banco tiene su explicación", () => {

@@ -331,6 +331,15 @@
 .prose-ecep th {
   background: var(--muted);
 }
+.prose-ecep th:first-child {
+  white-space: nowrap;
+}
+/* Fórmulas de KaTeX: las centradas largas se desplazan en vez de ensanchar la página. */
+.prose-ecep .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
 .prose-ecep math {
   font-size: 1.05em;
 }

@@ -7,14 +7,19 @@ export function useExplicacion(q: Pregunta | undefined, activo: boolean) {
   const anio = q?.y;
   const id = q?.id;
   useEffect(() => {
-    // Matemática aún no tiene explicaciones: no se descarga nada.
-    if (!activo || anio === undefined || !id || id.startsWith("ma-")) {
+    if (!activo || anio === undefined || !id) {
       setHtml(null);
       return;
     }
     let vivo = true;
     setCargando(true);
-    const especialidad = id.startsWith("rh-") ? "rh" : id.startsWith("ll-") ? "lyl" : "logistica";
+    const especialidad = id.startsWith("rh-")
+      ? "rh"
+      : id.startsWith("ll-")
+        ? "lyl"
+        : id.startsWith("ma-")
+          ? "mat"
+          : "logistica";
     cargarExplicaciones(anio, especialidad)
       .then((m) => vivo && setHtml(m[id] ?? null))
       .catch(() => vivo && setHtml(null))

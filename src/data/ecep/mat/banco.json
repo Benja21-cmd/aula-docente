@@ -4,10 +4,17 @@
     "y": 2017,
     "n": 1,
     "a": "probabilidad",
-    "m": "i",
+    "m": "t",
     "c": 3,
     "img": ["/ecep/mat/q/2017-01.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Tres de las siguientes opciones presentan sucesos equiprobables entre sí. ¿Qué opción presenta un suceso no equiprobable a los demás?",
+    "o": [
+      "Acertar por azar a una pregunta de “verdadero y falso” en un examen.",
+      "Extraer un número primo de una urna con 8 bolitas numeradas del 1 al 8.",
+      "Seleccionar al azar una carta de un naipe inglés y que esta sea diamante o roja.",
+      "Tirar dos dados comunes no cargados y que la suma de sus puntuaciones sea menor o igual a seis."
+    ]
   },
   {
     "id": "ma-2017-02",
@@ -50,20 +57,34 @@
     "y": 2017,
     "n": 5,
     "a": "probabilidad",
-    "m": "i",
+    "m": "t",
     "c": 2,
     "img": ["/ecep/mat/q/2017-05.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Una caja de té surtido contiene 6 bolsitas de manzanilla, 2 bolsitas de boldo, 5 bolsitas de menta y 7 bolsitas de cedrón. Luego de almorzar, Roberto y Fernando preparan té de hierbas. Si ambos escogen al azar su bolsita, consecutivamente, ¿cuál es la probabilidad de que Roberto prepare té de menta y Fernando, té de manzanilla?",
+    "o": [
+      "\\(\\frac{10}{30}\\)",
+      "\\(\\frac{3}{40}\\)",
+      "\\(\\frac{3}{38}\\)",
+      "\\(\\frac{11}{20}\\)"
+    ]
   },
   {
     "id": "ma-2017-06",
     "y": 2017,
     "n": 6,
     "a": "probabilidad",
-    "m": "i",
+    "m": "t",
     "c": 3,
     "img": ["/ecep/mat/q/2017-06.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "En una degustación de un jugo de frutas se pide a 5 personas responder si es o no de su agrado, teniendo ambas opciones la misma probabilidad.\n¿Cuál es la probabilidad de que solo a tres de ellos les haya agradado?",
+    "o": [
+      "\\(\\frac{1}{32}\\)",
+      "\\(\\frac{5}{32}\\)",
+      "\\(\\frac{6}{32}\\)",
+      "\\(\\frac{10}{32}\\)"
+    ]
   },
   {
     "id": "ma-2017-07",
@@ -82,20 +103,24 @@
     "y": 2017,
     "n": 8,
     "a": "probabilidad",
-    "m": "i",
+    "m": "t",
     "c": 0,
     "img": ["/ecep/mat/q/2017-08.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Las edades, en años, de 5 niños son: 3, 2, 1, 3, 6.\n¿Cuál es la varianza de las edades?",
+    "o": ["2,8", "3", "4,6", "5"]
   },
   {
     "id": "ma-2017-09",
     "y": 2017,
     "n": 9,
     "a": "probabilidad",
-    "m": "i",
+    "m": "t",
     "c": 3,
     "img": ["/ecep/mat/q/2017-09.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "En una casa se han instalado dos alarmas de seguridad. La probabilidad de que la primera alarma falle es del 20 %. Si esta falla, la probabilidad de que la segunda alarma falle es del 15 %. Pero si la primera funciona, la probabilidad de que la segunda falle es del 10 %.\n¿Cuál es la probabilidad de que al menos una de las dos alarmas funcione?",
+    "o": ["0,03", "0,25", "0,72", "0,97"]
   },
   {
     "id": "ma-2017-10",
@@ -138,10 +163,12 @@
     "y": 2017,
     "n": 13,
     "a": "numeros",
-    "m": "i",
+    "m": "t",
     "c": 1,
     "img": ["/ecep/mat/q/2017-13.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Dados los siguientes números reales:\n\\(m=\\frac{-1}{2-\\sqrt{3}},\\quad p=\\frac{-\\sqrt{3}}{2},\\quad q=\\frac{1}{2\\sqrt{2}}.\\)\n¿Cuáles de ellos están entre \\(-2\\) y \\(1\\)?",
+    "o": ["Solo \\(p\\)", "\\(p\\) y \\(q\\)", "\\(m\\) y \\(p\\)", "\\(m\\) y \\(q\\)"]
   },
   {
     "id": "ma-2017-14",
@@ -172,20 +199,29 @@
     "y": 2017,
     "n": 16,
     "a": "numeros",
-    "m": "i",
+    "m": "t",
     "c": 3,
     "img": ["/ecep/mat/q/2017-16.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Sea \\(a\\) un número racional distinto de 0 y \\(b\\) un número irracional. De las siguientes afirmaciones, ¿cuál es siempre verdadera respecto de \\(a\\) y \\(b\\)?",
+    "o": [
+      "\\(b\\cdot b\\) es un número racional.",
+      "\\(\\sqrt{a}\\) es un número irracional.",
+      "\\(a+b\\) es un número racional.",
+      "\\(a\\cdot b\\) es un número irracional."
+    ]
   },
   {
     "id": "ma-2017-17",
     "y": 2017,
     "n": 17,
     "a": "numeros",
-    "m": "i",
+    "m": "t",
     "c": 0,
     "img": ["/ecep/mat/q/2017-17.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Si \\(p<0\\) y \\(n\\) es par, ¿qué condición debe cumplir \\(q\\) para que \\(\\sqrt[n]{p^{-q}}\\) esté definida siempre en \\(\\mathbb{R}\\)?",
+    "o": ["Ser número par.", "Ser número impar.", "Ser número positivo.", "Ser número negativo."]
   },
   {
     "id": "ma-2017-18",
@@ -204,10 +240,17 @@
     "y": 2017,
     "n": 19,
     "a": "numeros",
-    "m": "i",
+    "m": "t",
     "c": 2,
     "img": ["/ecep/mat/q/2017-19.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Dos camiones transportan 1 000 cajas en total. Cada caja contiene en su interior 100 paquetes. En cada paquete hay 10 CD y en cada CD hay 50 archivos. Si ambos camiones transportan la misma cantidad de cajas, ¿cuántos archivos lleva cada camión?",
+    "o": [
+      "\\(5\\cdot 10^{6}\\)",
+      "\\(5\\cdot 10^{7}\\)",
+      "\\(5^{2}\\cdot 10^{6}\\)",
+      "\\(5^{2}\\cdot 10^{7}\\)"
+    ]
   },
   {
     "id": "ma-2017-20",
@@ -238,10 +281,12 @@
     "y": 2017,
     "n": 22,
     "a": "algebra",
-    "m": "i",
+    "m": "t",
     "c": 1,
     "img": ["/ecep/mat/q/2017-22.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "¿Cuál es el mayor intervalo en el que está definida la fracción \\(\\frac{\\sqrt{4-x^{2}}}{x^{4}-2x^{3}-8x+16}\\)?",
+    "o": ["\\(-2<x<2\\)", "\\(-2\\le x<2\\)", "\\(-2<x\\le 2\\)", "\\(-2\\le x\\le 2\\)"]
   },
   {
     "id": "ma-2017-23",

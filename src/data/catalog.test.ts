@@ -114,7 +114,7 @@ describe("Specialty content", () => {
       hasta: ma.anios[ma.anios.length - 1],
       ejes: ma.areas.length,
     });
-    expect(ma.hayExplicaciones).toBe(false);
+    expect(ma.hayExplicaciones).toBe(true);
     const ids = new Set(ma.questions.map((q) => q.id));
     expect(ids.size).toBe(ma.questions.length);
     const ejes = new Set(ma.areas.map((a) => a.id));
@@ -128,8 +128,11 @@ describe("Specialty content", () => {
       expect(ejes.has(q.a)).toBe(true);
       expect(q.c).toBeGreaterThanOrEqual(0);
       expect(q.c).toBeLessThanOrEqual(3);
-      expect(q.m).toBe("i");
       expect(q.img.length, q.id).toBeGreaterThan(0);
+      if (q.m === "i") continue;
+      expect(q.o, q.id).toHaveLength(4);
+      expect(q.s?.length, q.id).toBeGreaterThan(5);
+      if (q.m === "h") expect(q.ie?.length, q.id).toBeGreaterThan(0);
       for (const f of q.img) {
         expect(existsSync(path.join(process.cwd(), "public", f)), f).toBe(true);
       }

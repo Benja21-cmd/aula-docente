@@ -8,6 +8,8 @@ import { esNatural } from "@/lib/ordenAlternativas";
 import { partirEnunciado } from "@/lib/enunciado";
 import { ReportarPregunta } from "./ReportarPregunta";
 import { useExplicacion } from "./useExplicacion";
+import { Texto } from "./Texto";
+import { htmlConFormulas, textoPlano, tieneFormulas, useKatex } from "@/lib/matematica";
 
 /** Visor a tamaño real: en el celular las imágenes de la prueba se reducen y el texto no se lee. */
 function Visor({ src, alt, onCerrar }: { src: string; alt: string; onCerrar: () => void }) {
@@ -56,7 +58,7 @@ function Visor({ src, alt, onCerrar }: { src: string; alt: string; onCerrar: () 
 function Parrafos({ texto }: { texto: string }) {
   return (
     <p className="whitespace-pre-line font-serif text-[0.9375rem] leading-[1.6] text-foreground/85 sm:text-base">
-      {texto}
+      <Texto>{texto}</Texto>
     </p>
   );
 }
@@ -112,7 +114,13 @@ export function PreguntaCard({
   const [ampliada, setAmpliada] = useState<{ src: string; alt: string } | null>(null);
   const respondida = elegida !== null;
   const corregida = revelar && respondida;
-  const { html, cargando } = useExplicacion(q, corregida);
+  const { html: htmlCrudo, cargando } = useExplicacion(q, corregida);
+  const katex = useKatex(tieneFormulas(htmlCrudo ?? ""));
+  const html = !htmlCrudo
+    ? htmlCrudo
+    : katex
+      ? htmlConFormulas(htmlCrudo, katex)
+      : textoPlano(htmlCrudo);
   const esImagen = q.m === "i";
   const esHibrido = q.m === "h";
   const acerto = corregida && elegida === q.c;
@@ -209,7 +217,7 @@ export function PreguntaCard({
             )}
             {partido.contexto && <Parrafos texto={partido.contexto} />}
             <p className="whitespace-pre-line border-l-4 border-foreground pl-3 font-serif text-lg font-semibold leading-snug sm:text-xl">
-              {partido.pregunta}
+              <Texto>{partido.pregunta}</Texto>
             </p>
             {partido.notas && <Parrafos texto={partido.notas} />}
           </div>
@@ -268,7 +276,11 @@ export function PreguntaCard({
                     letra
                   )}
                 </span>
-                {!esImagen && <span className="min-w-0 flex-1">{q.o?.[i]}</span>}
+                {!esImagen && (
+                  <span className="min-w-0 flex-1">
+                    <Texto>{q.o?.[i]}</Texto>
+                  </span>
+                )}
                 {corregida && reordenada && (
                   <span className="shrink-0 text-[11px] font-semibold text-muted-foreground">
                     En la prueba: {LETRAS[i]}

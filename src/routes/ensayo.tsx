@@ -32,6 +32,7 @@ import { InvitacionRegistro } from "@/components/Registro";
 import { compartir } from "@/lib/compartir";
 import { armarEnsayoGuiado, vistaPrevia, type PlanEnsayo } from "@/lib/ensayoGuiado";
 import { estimarPuntaje, TRAMOS } from "@/lib/puntaje";
+import { textoPlano } from "@/lib/matematica";
 import { delEspecialidad, guardarEnsayo, registrarRespuesta, useProgreso } from "@/lib/progress";
 
 export const Route = createFileRoute("/ensayo")({
@@ -1097,7 +1098,7 @@ function Resultados({
                       )}
                     </span>
                     <span className="mt-0.5 line-clamp-2 block">
-                      {q.s ?? "Pregunta con imagen: ábrela para verla completa."}
+                      {q.s ? textoPlano(q.s) : "Pregunta con imagen: ábrela para verla completa."}
                     </span>
                   </span>
                   <ChevronDown
