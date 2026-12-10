@@ -7,6 +7,7 @@ import {
   Flame,
   GraduationCap,
   LayoutDashboard,
+  Menu,
   Settings2,
   UserRound,
   Target,
@@ -17,6 +18,14 @@ import {
 import { useEffect, useState, type ReactNode } from "react";
 import { Logo } from "@/components/Logo";
 import { RegistroGlobal } from "@/components/Registro";
+import {
+  Sheet,
+  SheetClose,
+  SheetContent,
+  SheetDescription,
+  SheetTitle,
+  SheetTrigger,
+} from "@/components/ui/sheet";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -95,22 +104,6 @@ function useActual() {
   return SPECIALTIES.find((e) => e.id === id) ?? SPECIALTIES.find((e) => e.id === PILOT_ID);
 }
 
-function SelectorCompacto() {
-  const actual = useActual();
-  if (!actual) return null;
-  return (
-    <Link
-      to="/especialidades"
-      data-selector-esp
-      aria-label={`Especialidad: ${actual.name}. Cambiar`}
-      className="flex h-9 items-center gap-1 rounded-lg border border-border bg-card px-2.5 text-sm font-semibold text-foreground transition-colors hover:border-foreground/40"
-    >
-      <span className="max-w-[7.5rem] truncate">{actual.short ?? actual.name}</span>
-      <ChevronsUpDown className="h-3.5 w-3.5 shrink-0 text-muted-foreground" aria-hidden="true" />
-    </Link>
-  );
-}
-
 /** Tarjeta de la barra lateral: qué especialidad se prepara y cómo cambiarla. */
 function SelectorLateral() {
   const actual = useActual();
@@ -173,7 +166,7 @@ function seccion(pathname: string): string {
 }
 
 /** Abre el registro "avísame de mi prueba"; muestra la cuenta regresiva si ya dejó la fecha. */
-function BotonRecordatorio({ compacto = false }: { compacto?: boolean }) {
+function BotonRecordatorio() {
   const { registro } = useRegistro();
   const activo = useRegistroActivo();
   if (!activo) return null;
@@ -195,18 +188,17 @@ function BotonRecordatorio({ compacto = false }: { compacto?: boolean }) {
         registro
           ? "border-transparent bg-sun text-sun-ink hover:bg-sun/70"
           : "border-border bg-card text-foreground hover:border-foreground/40"
-      } ${compacto ? "w-9 shrink-0 justify-center" : "px-3"}`}
+      } px-3`}
     >
       <Icono className="h-4 w-4" aria-hidden="true" />
-      {!compacto &&
-        (registro ? (
-          <span>{texto}</span>
-        ) : (
-          <>
-            <span className="2xl:hidden">Avísame</span>
-            <span className="hidden 2xl:inline">{texto}</span>
-          </>
-        ))}
+      {registro ? (
+        <span>{texto}</span>
+      ) : (
+        <>
+          <span className="2xl:hidden">Avísame</span>
+          <span className="hidden 2xl:inline">{texto}</span>
+        </>
+      )}
       {!registro && (
         <span
           aria-hidden="true"
@@ -291,6 +283,110 @@ function MenuMas() {
   );
 }
 
+/** Menú de pantallas chicas: especialidad, logros y accesos que no caben en la barra inferior. */
+function MenuMovil() {
+  const actual = useActual();
+  const activo = useRegistroActivo();
+  const { registro } = useRegistro();
+  const dias = registro ? diasHasta(registro.fechaPrueba) : null;
+  const pathname = useRouterState({ select: (r) => r.location.pathname });
+  const [abierto, setAbierto] = useState(false);
+  useEffect(() => setAbierto(false), [pathname]);
+  const enlace =
+    "flex min-h-12 items-center rounded-xl px-3 text-base font-semibold text-foreground transition-colors hover:bg-accent";
+  return (
+    <Sheet open={abierto} onOpenChange={setAbierto}>
+      <SheetTrigger asChild>
+        <button
+          type="button"
+          aria-label="Abrir menú"
+          className="relative flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-card text-foreground transition-colors hover:border-foreground/40"
+        >
+          <Menu className="h-5 w-5" aria-hidden="true" />
+          {activo && !registro && (
+            <span
+              aria-hidden="true"
+              className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full border-2 border-card bg-highlight"
+            />
+          )}
+        </button>
+      </SheetTrigger>
+      <SheetContent side="right" className="flex w-[19rem] max-w-[85vw] flex-col gap-6 p-5">
+        <div className="flex items-center gap-3">
+          <Logo size={32} className="shrink-0" />
+          <SheetTitle className="font-display text-lg font-extrabold tracking-[0.08em]">
+            KRENTIA
+          </SheetTitle>
+        </div>
+        <SheetDescription className="sr-only">Especialidad, progreso y accesos</SheetDescription>
+
+        <SheetClose asChild>
+          <Link
+            to="/especialidades"
+            search={{}}
+            data-selector-esp
+            aria-label={`Especialidad: ${actual?.name ?? ""}. Cambiar`}
+            className="flex items-center gap-3 rounded-xl border border-border px-3 py-3 transition-colors hover:bg-accent"
+          >
+            <span
+              aria-hidden="true"
+              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-highlight-soft text-highlight"
+            >
+              <GraduationCap className="h-5 w-5" />
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-xs text-muted-foreground">Estás preparando</span>
+              <span className="block text-sm font-semibold leading-snug">
+                {actual?.name ?? "Tu especialidad"}
+              </span>
+            </span>
+            <ChevronsUpDown className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+          </Link>
+        </SheetClose>
+
+        {/* Un toque en las píldoras lleva a Progreso, así que también cierra el menú. */}
+        <div onClick={() => setAbierto(false)}>
+          <Pildoras />
+        </div>
+
+        <nav aria-label="Más opciones" className="-mx-1 flex flex-col">
+          <SheetClose asChild>
+            <Link to="/progreso" className={enlace}>
+              Ver mi progreso
+            </Link>
+          </SheetClose>
+          <SheetClose asChild>
+            <Link to="/temario" className={enlace}>
+              Mapa de la prueba
+            </Link>
+          </SheetClose>
+          <SheetClose asChild>
+            <Link to="/datos" className={enlace}>
+              Mis datos
+            </Link>
+          </SheetClose>
+          {activo && (
+            <SheetClose asChild>
+              <button
+                type="button"
+                onClick={() => abrirRegistro("menu")}
+                className={`${enlace} justify-between text-left`}
+              >
+                Recordatorio de mi prueba
+                {registro && dias !== null && (
+                  <span className="text-sm font-bold text-flame">
+                    {dias === 0 ? "Hoy" : `${dias} d`}
+                  </span>
+                )}
+              </button>
+            </SheetClose>
+          )}
+        </nav>
+      </SheetContent>
+    </Sheet>
+  );
+}
+
 /**
  * Barra superior. En escritorio acompaña a la barra lateral con la sección y todas las acciones;
  * en pantallas chicas es la marca con lo esencial (racha, recordatorio y especialidad).
@@ -333,9 +429,7 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
 
         <div className={`flex min-w-0 items-center gap-2.5 ${enEnsayo ? "" : "xl:hidden"}`}>
           <Insignias />
-          <BotonRecordatorio compacto />
-          <SelectorCompacto />
-          <MenuMas />
+          <MenuMovil />
         </div>
 
         {!enEnsayo && (
