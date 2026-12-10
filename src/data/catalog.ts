@@ -145,6 +145,15 @@ export function getStudyContent(id: string = PILOT_ID): Contenido {
   return VACIO(id);
 }
 
+/**
+ * Contenido "en espera" de una especialidad: lo que muestra el HTML estático y, por tanto, lo que
+ * debe dibujar el navegador al hidratar aunque el banco ya haya llegado, para que ambos coincidan.
+ */
+export function contenidoEnEspera(id: string = PILOT_ID): Contenido {
+  const areas = id === RRHH_ID ? AREAS_RH : id === LL_ID ? AREAS_LL : AREAS;
+  return construir(id, areas, [], {}, true);
+}
+
 /** Normaliza el identificador: solo especialidades que existen. */
 export function especialidadValida(id: string | undefined): string {
   return id && getSpecialty(id) ? id : PILOT_ID;

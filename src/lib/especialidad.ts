@@ -1,6 +1,12 @@
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { useRouterState } from "@tanstack/react-router";
-import { cargarContenido, getStudyContent, getSpecialty, type Contenido } from "@/data/catalog";
+import {
+  cargarContenido,
+  contenidoEnEspera,
+  getStudyContent,
+  getSpecialty,
+  type Contenido,
+} from "@/data/catalog";
 import { useHidratado } from "@/hooks/use-hidratado";
 import { PILOT_ID } from "@/data/specialties";
 
@@ -53,19 +59,28 @@ export function useEspecialidadActiva(): string {
   return delEnlace ?? valida(recordada) ?? PILOT_ID;
 }
 
-/** Contenido de la especialidad activa; `cargando` es verdadero mientras se descarga su banco. */
-export function useContenido(): Contenido {
-  const id = useEspecialidadActiva();
+/**
+ * Contenido de una especialidad; `cargando` es verdadero mientras se descarga su banco.
+ * Al hidratar siempre devuelve el contenido en espera (lo mismo que trae el HTML estático),
+ * aunque el banco ya esté en memoria, para no provocar errores de hidratación.
+ */
+export function useContenidoDe(id: string): Contenido {
+  const hidratado = useHidratado();
   const [, avisar] = useState(0);
-  const c = getStudyContent(id);
+  const c = hidratado ? getStudyContent(id) : contenidoEnEspera(id);
   const pendiente = c.cargando;
   useEffect(() => {
-    if (!pendiente) return;
+    if (!hidratado || !pendiente) return;
     let vivo = true;
     void cargarContenido(id).then(() => vivo && avisar((n) => n + 1));
     return () => {
       vivo = false;
     };
-  }, [id, pendiente]);
+  }, [id, hidratado, pendiente]);
   return c;
+}
+
+/** Contenido de la especialidad activa. */
+export function useContenido(): Contenido {
+  return useContenidoDe(useEspecialidadActiva());
 }

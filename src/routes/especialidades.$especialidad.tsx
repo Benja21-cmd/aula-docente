@@ -1,6 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { BookOpen, Library, Timer, ListChecks, ArrowLeft } from "lucide-react";
-import { getSpecialty, getStudyContent } from "@/data/catalog";
+import { getSpecialty } from "@/data/catalog";
+import { useContenidoDe } from "@/lib/especialidad";
 import { Button } from "@/components/ui/button";
 import { ContentEmpty } from "@/components/ContentEmpty";
 
@@ -33,7 +34,7 @@ export const Route = createFileRoute("/especialidades/$especialidad")({
 });
 function SpecialtyPage() {
   const specialty = Route.useLoaderData();
-  const { areas, questions, anios, hayFichas } = getStudyContent(specialty.id);
+  const { areas, questions, anios, hayFichas } = useContenidoDe(specialty.id);
   return (
     <div className="space-y-8">
       <Button asChild variant="ghost">
@@ -83,10 +84,12 @@ function SpecialtyPage() {
               <p className="text-sm text-muted-foreground">{area.descripcion}</p>
             </div>
           ))}
-          <p className="text-sm text-muted-foreground">
-            Preguntas oficiales de la ECEP ({anios[0]} a {anios[anios.length - 1]})
-            {hayFichas ? "; fichas de estudio y explicaciones de KRENTIA." : "."}
-          </p>
+          {anios.length > 0 && (
+            <p className="text-sm text-muted-foreground">
+              Preguntas oficiales de la ECEP ({anios[0]} a {anios[anios.length - 1]})
+              {hayFichas ? "; fichas de estudio y explicaciones de KRENTIA." : "."}
+            </p>
+          )}
         </section>
       )}
     </div>
