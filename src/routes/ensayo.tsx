@@ -31,8 +31,7 @@ import { useContenido } from "@/lib/especialidad";
 import { InvitacionRegistro } from "@/components/Registro";
 import { compartir } from "@/lib/compartir";
 import { armarEnsayoGuiado, vistaPrevia, type PlanEnsayo } from "@/lib/ensayoGuiado";
-import { calcularPreparacion } from "@/lib/preparacion";
-import { estimarPuntaje, INTERPRETACION, INTERPRETACION_SIN_FICHAS, TRAMOS } from "@/lib/puntaje";
+import { estimarPuntaje, TRAMOS } from "@/lib/puntaje";
 import { delEspecialidad, guardarEnsayo, registrarRespuesta, useProgreso } from "@/lib/progress";
 
 export const Route = createFileRoute("/ensayo")({
@@ -649,18 +648,10 @@ function Resultados({
     window.scrollTo({ top: 0 });
   }, [revisando]);
 
-  const prep = useMemo(
-    () => (listo ? calcularPreparacion(progreso, c) : null),
-    [listo, progreso, c],
-  );
   const previa = useMemo(() => (listo ? vistaPrevia(progreso, c) : null), [listo, progreso, c]);
 
   const veredicto =
-    pct >= 80
-      ? "¡Resultado sobresaliente!"
-      : pct >= 60
-        ? "Vas por buen camino"
-        : "Hay mucho por ganar";
+    pct >= 80 ? "Excelente resultado" : pct >= 60 ? "Vas bien" : "A seguir practicando";
   const ordenadas = c.areas
     .filter((a) => porArea[a.id])
     .sort((a, b) => porArea[a.id]![0] / porArea[a.id]![1] - porArea[b.id]![0] / porArea[b.id]![1]);
@@ -672,9 +663,6 @@ function Resultados({
   const lista = soloErrores ? errores.map((e) => e.i) : preguntas.map((_, i) => i);
 
   const estimado = estimarPuntaje(correctas, preguntas.length);
-  const interpretacion = c.hayFichas ? INTERPRETACION : INTERPRETACION_SIN_FICHAS;
-  const disponible = preguntas.length * SEGUNDOS_POR_PREGUNTA;
-  const ritmo = Math.round(segundos / preguntas.length);
   // Las que más tiempo se llevaron: si fueron correctas, igual dicen dónde se duda.
   const lentas = useMemo(
     () =>
@@ -700,7 +688,7 @@ function Resultados({
       minute: "2-digit",
     }),
   );
-  const riesgo = ordenadas.filter((a) => porArea[a.id]![0] < porArea[a.id]![1]).slice(0, 2);
+  const riesgo = porReforzar.slice(0, 2);
 
   const abrirRevision = (desde: number, filtrar: boolean) => {
     setSoloErrores(filtrar);
@@ -771,9 +759,9 @@ function Resultados({
   return (
     <div className="mx-auto space-y-5 lg:space-y-6">
       <section className="grid gap-x-12 gap-y-4 rounded-2xl bg-card p-5 sm:p-7 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:items-start">
-        <div className="space-y-3 lg:col-start-1 lg:row-start-1">
-          <p className="text-sm font-semibold text-muted-foreground">
-            {nombreOrigen(origen)} · intento n.º {intento} · {fechaTexto}
+        <div className="space-y-4 lg:col-start-1 lg:row-start-1">
+          <p className="text-sm text-muted-foreground">
+            {nombreOrigen(origen)} · {fechaTexto} · {duracionLarga(segundos)}
           </p>
           <p
             className="flex items-baseline gap-2 leading-none"
@@ -801,57 +789,35 @@ function Resultados({
               )}
               {diferencia === 0
                 ? "Igual que tu ensayo anterior"
-                : `${diferencia > 0 ? "+" : ""}${diferencia} puntos respecto a tu ensayo anterior`}
+                : `${diferencia > 0 ? "+" : ""}${diferencia} puntos respecto al anterior`}
             </p>
           )}
 
-          <dl className="grid grid-cols-3 gap-x-4 gap-y-3 rounded-xl bg-surface px-4 py-3 text-sm">
+          <dl className="grid grid-cols-3 gap-3">
             {[
-              { t: "Incorrectas", v: String(incorrectas) },
-              { t: "En blanco", v: String(enBlanco) },
               {
-                t: "Tiempo usado",
-                v: `${duracionLarga(segundos)} de ${duracionLarga(disponible)}`,
+                t: "Puntaje estimado",
+                v: estimado.puntaje.toFixed(2).replace(".", ","),
+                s: `Categoría ${estimado.categoria}`,
               },
-              { t: "Puntaje estimado", v: estimado.puntaje.toFixed(2).replace(".", ",") },
-              { t: "Categoría", v: estimado.categoria },
-              { t: "Ritmo por pregunta", v: tiempoCorto(ritmo) },
+              { t: "Incorrectas", v: String(incorrectas), s: null },
+              { t: "En blanco", v: String(enBlanco), s: null },
             ].map((k) => (
-              <div key={k.t}>
-                <dt className="text-muted-foreground">{k.t}</dt>
-                <dd className="text-base font-extrabold tabular-nums leading-tight">{k.v}</dd>
+              <div key={k.t} className="rounded-xl bg-surface px-3.5 py-3">
+                <dt className="text-xs text-muted-foreground">{k.t}</dt>
+                <dd className="text-2xl font-extrabold tabular-nums leading-tight">{k.v}</dd>
+                {k.s && <p className="text-xs font-semibold text-muted-foreground">{k.s}</p>}
               </div>
             ))}
           </dl>
 
-          <p className="text-sm leading-6">
-            <strong>{interpretacion[estimado.categoria].split(".")[0]}.</strong>{" "}
-            <span className="text-muted-foreground">
-              {interpretacion[estimado.categoria].split(". ").slice(1).join(". ")}
-            </span>
-          </p>
-          <p className="text-sm leading-6 text-muted-foreground">
-            {riesgo.length > 0 ? (
-              <>
-                Tu principal riesgo está en{" "}
-                <strong className="text-foreground">{riesgo[0]!.nombre}</strong>
-                {riesgo[1] && (
-                  <>
-                    {" "}
-                    y en <strong className="text-foreground">{riesgo[1].nombre}</strong>
-                  </>
-                )}
-                .{" "}
-              </>
-            ) : (
-              <>Respondiste bien todos los ejes de este ensayo. </>
-            )}
-            {prep && prep.pct !== null && (
-              <>
-                Preparación: <strong className="text-foreground">{prep.etiqueta}</strong>.
-              </>
-            )}
-          </p>
+          {riesgo.length > 0 && (
+            <p className="text-sm leading-6 text-muted-foreground">
+              Refuerza primero:{" "}
+              <strong className="text-foreground">{riesgo.map((a) => a.nombre).join(" y ")}</strong>
+              .
+            </p>
+          )}
         </div>
 
         <div className="space-y-3 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:max-w-[33rem]">
@@ -902,8 +868,7 @@ function Resultados({
           </div>
           {previa && (
             <p className="text-sm leading-6 text-muted-foreground">
-              El próximo ensayo trae preguntas distintas: {previa.falladas} que fallaste (con las
-              alternativas en otro orden) y {previa.nuevas} nuevas
+              Trae {previa.falladas} que fallaste y {previa.nuevas} nuevas
               {previa.repaso ? `, más ${previa.repaso} de repaso` : ""}.
             </p>
           )}
@@ -933,9 +898,60 @@ function Resultados({
 
       <InvitacionRegistro origen="ensayo" exigirProgreso={false} />
 
-      <section className="grid gap-x-12 gap-y-6 rounded-2xl bg-card p-5 sm:p-7 md:grid-cols-2">
-        <div className="space-y-1">
-          <h2 className="text-xl font-extrabold">Dónde te demoraste más</h2>
+      <section className="space-y-1 rounded-2xl bg-card p-5 sm:p-7">
+        <h2 className="text-xl font-extrabold">Resultado por eje</h2>
+        <ul className="grid gap-x-12 sm:grid-cols-2 lg:grid-cols-3">
+          {ordenadas.map((a) => {
+            const [ok, n] = porArea[a.id]!;
+            return (
+              <li key={a.id} className="space-y-1.5 border-b border-border py-2.5">
+                <div className="flex items-baseline justify-between gap-3 text-sm">
+                  <span className="font-bold leading-snug">{a.nombre}</span>
+                  <span className="shrink-0 tabular-nums text-muted-foreground">
+                    {ok} de {n}
+                  </span>
+                </div>
+                <div className="h-[3px] overflow-hidden rounded-full bg-border">
+                  <div
+                    className="h-full rounded-full transition-[width] duration-700"
+                    style={{ width: `${(ok / n) * 100}%`, background: areaAccent(a.hue) }}
+                  />
+                </div>
+                {riesgo.some((r) => r.id === a.id) && (
+                  <p className="flex gap-4 pt-0.5 text-sm font-semibold">
+                    {c.hayFichas && (
+                      <Link
+                        to="/biblioteca"
+                        search={{ eje: a.id }}
+                        className="underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+                      >
+                        Estudiar
+                      </Link>
+                    )}
+                    <Link
+                      to="/practicar"
+                      search={{ eje: a.id }}
+                      className="underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+                    >
+                      Practicar
+                    </Link>
+                  </p>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+
+      <details className="group rounded-2xl bg-card p-5 sm:px-7">
+        <summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-xl font-extrabold">
+          Dónde te demoraste más
+          <ChevronDown
+            className="h-5 w-5 transition-transform group-open:rotate-180"
+            aria-hidden="true"
+          />
+        </summary>
+        <div className="mt-3 space-y-1">
           {lentas.length === 0 ? (
             <p className="py-2 text-sm text-muted-foreground">No hay tiempos registrados.</p>
           ) : (
@@ -972,77 +988,7 @@ function Resultados({
             </ol>
           )}
         </div>
-        <div className="space-y-1">
-          <h2 className="text-xl font-extrabold">Conceptos por reforzar</h2>
-          {porReforzar.length === 0 ? (
-            <p className="py-2 text-sm text-muted-foreground">
-              Ningún eje quedó bajo el 60 %. Sigue practicando para mantenerlo.
-            </p>
-          ) : (
-            <ul>
-              {porReforzar.map((a) => {
-                const [ok, n] = porArea[a.id]!;
-                return (
-                  <li
-                    key={a.id}
-                    className="flex flex-wrap items-center gap-x-4 gap-y-1 border-b border-border py-2.5 text-sm"
-                  >
-                    <span className="min-w-0 flex-1 font-bold leading-snug">
-                      {a.nombre}{" "}
-                      <span className="font-normal tabular-nums text-muted-foreground">
-                        {ok} de {n}
-                      </span>
-                    </span>
-                    <span className="flex gap-4 font-semibold">
-                      {c.hayFichas && (
-                        <Link
-                          to="/biblioteca"
-                          search={{ eje: a.id }}
-                          className="underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
-                        >
-                          Estudiar
-                        </Link>
-                      )}
-                      <Link
-                        to="/practicar"
-                        search={{ eje: a.id }}
-                        className="underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
-                      >
-                        Practicar
-                      </Link>
-                    </span>
-                  </li>
-                );
-              })}
-            </ul>
-          )}
-        </div>
-      </section>
-
-      <section className="space-y-1 rounded-2xl bg-card p-5 sm:p-7">
-        <h2 className="text-xl font-extrabold">Resultado por eje</h2>
-        <ul className="grid gap-x-12 sm:grid-cols-2 lg:grid-cols-3">
-          {ordenadas.map((a) => {
-            const [ok, n] = porArea[a.id]!;
-            return (
-              <li key={a.id} className="space-y-1.5 border-b border-border py-2.5">
-                <div className="flex items-baseline justify-between gap-3 text-sm">
-                  <span className="font-bold leading-snug">{a.nombre}</span>
-                  <span className="shrink-0 tabular-nums text-muted-foreground">
-                    {ok} de {n}
-                  </span>
-                </div>
-                <div className="h-[3px] overflow-hidden rounded-full bg-border">
-                  <div
-                    className="h-full rounded-full transition-[width] duration-700"
-                    style={{ width: `${(ok / n) * 100}%`, background: areaAccent(a.hue) }}
-                  />
-                </div>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
+      </details>
 
       <details className="group rounded-2xl bg-card p-5 sm:px-7">
         <summary className="flex cursor-pointer list-none items-center justify-between gap-3 text-xl font-extrabold">
