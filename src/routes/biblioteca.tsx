@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useHidratado } from "@/hooks/use-hidratado";
 import {
   ArrowRight,
+  BookOpen,
   Boxes,
   Briefcase,
   Calculator,
@@ -14,6 +15,8 @@ import {
   GraduationCap,
   Landmark,
   Lightbulb,
+  Newspaper,
+  PenLine,
   QrCode,
   ShieldAlert,
   Truck,
@@ -81,6 +84,9 @@ const ICONOS: Record<Area["icono"], ComponentType<{ className?: string }>> = {
   userMinus: UserMinus,
   users: Users,
   coins: Coins,
+  book: BookOpen,
+  newspaper: Newspaper,
+  pen: PenLine,
 };
 
 function BibliotecaPage() {

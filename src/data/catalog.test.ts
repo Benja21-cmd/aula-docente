@@ -54,6 +54,53 @@ describe("Specialty content", () => {
       if (q.m === "h") expect(q.ie?.length).toBeGreaterThan(0);
     }
   });
+  it("serves the Lengua y Literatura bank as its own specialty", async () => {
+    expect(getStudyContent("lengua-literatura-media").cargando).toBe(true);
+    const ll = await cargarContenido("lengua-literatura-media");
+    expect(ll.cargando).toBe(false);
+    expect(ll.specialty?.nivel).toBe("media");
+    expect(ll.areas.map((a) => a.id)).toEqual([
+      "literarios",
+      "noliterarios",
+      "escritura",
+      "ensenanza",
+      "evaluacion",
+    ]);
+    expect(ll.anios).toEqual([2017, 2018, 2019, 2020, 2021, 2023, 2024]);
+    expect(ll.specialty?.resumen).toEqual({
+      preguntas: ll.puntuables.length,
+      desde: ll.anios[0],
+      hasta: ll.anios[ll.anios.length - 1],
+      ejes: ll.areas.length,
+    });
+    const ids = new Set(ll.questions.map((q) => q.id));
+    expect(ids.size).toBe(ll.questions.length);
+    const ejes = new Set(ll.areas.map((a) => a.id));
+    for (const area of ll.areas) {
+      expect(ll.questions.filter((q) => q.a === area.id).length, area.id).toBeGreaterThanOrEqual(
+        20,
+      );
+    }
+    for (const q of ll.questions) {
+      expect(q.id.startsWith("ll-")).toBe(true);
+      expect(ejes.has(q.a)).toBe(true);
+      expect(q.c).toBeGreaterThanOrEqual(0);
+      expect(q.c).toBeLessThanOrEqual(3);
+      if (q.m !== "i") {
+        expect(q.o, q.id).toHaveLength(4);
+        expect(q.s?.length, q.id).toBeGreaterThan(5);
+      } else {
+        expect(q.img.length, q.id).toBeGreaterThan(0);
+      }
+      if (q.m === "h") expect(q.ie?.length, q.id).toBeGreaterThan(0);
+    }
+    // Las repetidas comparten la letra correcta.
+    const porGrupo = new Map<string, Set<number>>();
+    for (const q of ll.questions) {
+      if (q.g) porGrupo.set(q.g, (porGrupo.get(q.g) ?? new Set()).add(q.c));
+    }
+    for (const [g, cs] of porGrupo) expect(cs.size, g).toBe(1);
+  });
   it("does not fall back to logistics for an unknown specialty", () => {
     expect(getStudyContent("desconocida").specialty).toBeUndefined();
     expect(getStudyContent("desconocida").questions).toEqual([]);

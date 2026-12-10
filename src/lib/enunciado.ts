@@ -34,7 +34,8 @@ export function partirEnunciado(texto: string): EnunciadoPartido {
   // Párrafo único: separar la última oración que contiene la pregunta.
   const abre = pregunta.indexOf("¿");
   if (abre > 0) {
-    const previo = pregunta.slice(0, abre);
+    // Se incluye el signo de apertura para que la oración anterior, que cierra justo antes de «¿», cuente como límite.
+    const previo = pregunta.slice(0, abre + 1);
     let corte = -1;
     const re = /[.:;] (?=[A-ZÁÉÍÓÚÑ¿¡])/g;
     for (let m = re.exec(previo); m; m = re.exec(previo)) {

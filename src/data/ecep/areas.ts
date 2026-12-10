@@ -23,7 +23,10 @@ export interface Area {
     | "calculator"
     | "userMinus"
     | "users"
-    | "coins";
+    | "coins"
+    | "book"
+    | "newspaper"
+    | "pen";
 }
 
 export const AREAS: Area[] = [

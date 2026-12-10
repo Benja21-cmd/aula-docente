@@ -1,8 +1,9 @@
 import { AREAS, areaAccent, type Area } from "./ecep/areas";
 import { AREAS_RH } from "./ecep/rh/areas";
+import { AREAS_LL } from "./ecep/lyl/areas";
 import { FICHAS, type Ficha } from "./ecep/study";
 import { BANCO, type BaseDeEspecialidad, type Pregunta } from "./bank";
-import { PILOT_ID, RRHH_ID, SPECIALTIES } from "./specialties";
+import { LL_ID, PILOT_ID, RRHH_ID, SPECIALTIES } from "./specialties";
 
 export { busquedaEspecialidad as specialtySearch } from "@/lib/busqueda";
 export { areaAccent };
@@ -74,6 +75,10 @@ const CARGADORES: Record<string, () => Promise<Contenido>> = {
           true,
         ),
     ),
+  [LL_ID]: () =>
+    import("./ecep/lyl/banco.json").then((banco) =>
+      construir(LL_ID, AREAS_LL, banco.default as unknown as Pregunta[], {}, false, false),
+    ),
 };
 const EN_CURSO = new Map<string, Promise<Contenido>>();
 
@@ -112,6 +117,7 @@ export function getStudyContent(id: string = PILOT_ID): Contenido {
   if (listo) return listo;
   // Mientras se descarga se conocen los ejes pero aún no las preguntas.
   if (id === RRHH_ID) return construir(id, AREAS_RH, [], {}, true);
+  if (id === LL_ID) return construir(id, AREAS_LL, [], {}, true);
   return VACIO(id);
 }
 
@@ -122,7 +128,9 @@ export function especialidadValida(id: string | undefined): string {
 
 /** Contenido al que pertenece una pregunta, según el prefijo de su identificador. */
 export function especialidadDe(q: Pick<Pregunta, "id">): string {
-  return q.id.startsWith("rh-") ? RRHH_ID : PILOT_ID;
+  if (q.id.startsWith("rh-")) return RRHH_ID;
+  if (q.id.startsWith("ll-")) return LL_ID;
+  return PILOT_ID;
 }
 
 export function areaDe(q: Pick<Pregunta, "id" | "a">): Area | undefined {

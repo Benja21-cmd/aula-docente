@@ -15,6 +15,7 @@ export interface Specialty {
 
 export const PILOT_ID = "logistica-tp";
 export const RRHH_ID = "administracion-rrhh-tp";
+export const LL_ID = "lengua-literatura-media";
 
 export const SPECIALTIES: Specialty[] = [
   {
@@ -32,6 +33,14 @@ export const SPECIALTIES: Specialty[] = [
     nivel: "tp",
     active: true,
     resumen: { preguntas: 338, desde: 2018, hasta: 2024, ejes: 9 },
+  },
+  {
+    id: LL_ID,
+    name: "Lengua y Literatura",
+    level: "Enseñanza Media",
+    nivel: "media",
+    active: true,
+    resumen: { preguntas: 389, desde: 2017, hasta: 2024, ejes: 5 },
   },
   {
     id: "matematica-media",

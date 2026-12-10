@@ -30,6 +30,16 @@ describe("partirEnunciado", () => {
     expect(r.pregunta).toBe("Según el Art. 160 del Código, ¿qué corresponde?");
   });
 
+  it("separa la pregunta cuando viene justo después de una oración completa", () => {
+    const r = partirEnunciado(
+      "Una docente propone una tarea. Luego, los estudiantes reúnen fuentes. ¿Cuál actividad sería la más adecuada?",
+    );
+    expect(r.contexto).toBe(
+      "Una docente propone una tarea. Luego, los estudiantes reúnen fuentes.",
+    );
+    expect(r.pregunta).toBe("¿Cuál actividad sería la más adecuada?");
+  });
+
   it("deja las indicaciones finales como notas", () => {
     const r = partirEnunciado("Contexto.\n¿Cuánto es?\nConsidere factor 1,75.");
     expect(r.pregunta).toBe("¿Cuánto es?");
