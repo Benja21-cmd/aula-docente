@@ -13,7 +13,8 @@ export function useExplicacion(q: Pregunta | undefined, activo: boolean) {
     }
     let vivo = true;
     setCargando(true);
-    cargarExplicaciones(anio, id.startsWith("rh-") ? "rh" : "logistica")
+    const especialidad = id.startsWith("rh-") ? "rh" : id.startsWith("ll-") ? "lyl" : "logistica";
+    cargarExplicaciones(anio, especialidad)
       .then((m) => vivo && setHtml(m[id] ?? null))
       .catch(() => vivo && setHtml(null))
       .finally(() => vivo && setCargando(false));

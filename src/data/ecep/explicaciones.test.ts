@@ -1,10 +1,15 @@
 import { describe, expect, it } from "vitest";
 import bancoLogistica from "./banco.json";
 import bancoRrhh from "./rh/banco.json";
+import bancoLyl from "./lyl/banco.json";
 
 type Banco = { id: string; c: number }[];
 
 const explicacionesRrhh = import.meta.glob<Record<string, string>>("./rh/explicaciones/*.json", {
+  eager: true,
+  import: "default",
+});
+const explicacionesLyl = import.meta.glob<Record<string, string>>("./lyl/explicaciones/*.json", {
   eager: true,
   import: "default",
 });
@@ -46,6 +51,15 @@ function revisar(nombre: string, banco: Banco, archivos: Record<string, Record<s
 }
 
 revisar("Explicaciones RRHH", bancoRrhh as Banco, explicacionesRrhh);
+revisar("Explicaciones Lengua y Literatura", bancoLyl as Banco, explicacionesLyl);
+
+describe("Explicaciones Lengua y Literatura: cobertura", () => {
+  it("cada pregunta del banco tiene su explicación", () => {
+    const con = new Set(Object.values(explicacionesLyl).flatMap((d) => Object.keys(d)));
+    const sin = (bancoLyl as Banco).filter((q) => !con.has(q.id)).map((q) => q.id);
+    expect(sin).toEqual([]);
+  });
+});
 
 // Logística conserva su formato original: solo se exige que cada id exista en el banco.
 describe("Explicaciones Logística", () => {

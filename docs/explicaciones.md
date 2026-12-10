@@ -4,6 +4,7 @@ Cada pregunta tiene una explicación en HTML dentro de un JSON por año:
 
 - Logística: `src/data/ecep/explicaciones/AAAA.json` (ids `AAAA-NN`).
 - RRHH: `src/data/ecep/rh/explicaciones/AAAA.json` (ids `rh-AAAA-NN`).
+- Lengua y Literatura: `src/data/ecep/lyl/explicaciones/AAAA.json` (ids `ll-AAAA-NN`; las preguntas repetidas entre años comparten el mismo texto).
 - Otra especialidad: la misma carpeta `explicaciones/` junto a su `banco.json`, con un prefijo de id propio.
 
 Se cargan con `cargarExplicaciones(anio, especialidad)` en `src/data/bank.ts` y se muestran dentro de `.prose-ecep`.

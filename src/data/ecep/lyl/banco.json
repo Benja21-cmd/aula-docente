@@ -44,29 +44,33 @@
     "y": 2017,
     "n": 3,
     "a": "noliterarios",
-    "m": "t",
+    "m": "h",
     "c": 2,
     "img": [],
     "v": "ok",
+    "ie": ["/ecep/lyl/q/2017-03-e.webp"],
     "s": "¿Cuál es el contexto de enunciación del fragmento anterior?",
     "o": [
       "Reseña de un nuevo cómic nacional.",
       "Presentación de una nueva webcomic nacional.",
       "Conversación con el editor de un nuevo cómic chileno.",
       "Presentación de un nuevo personaje de un cómic nacional."
-    ]
+    ],
+    "pre": "Lea el siguiente fragmento de entrevista:"
   },
   {
     "id": "ll-2017-04",
     "y": 2017,
     "n": 4,
     "a": "noliterarios",
-    "m": "t",
+    "m": "h",
     "c": 2,
     "img": [],
     "v": "ok",
+    "ie": ["/ecep/lyl/q/2017-03-e.webp"],
     "s": "¿Qué tipo de relación se establece en el segmento subrayado del fragmento anterior?",
-    "o": ["Causal.", "Disyuntiva.", "Concesiva.", "Adversativa."]
+    "o": ["Causal.", "Disyuntiva.", "Concesiva.", "Adversativa."],
+    "pre": "Lea el siguiente fragmento de entrevista:"
   },
   {
     "id": "ll-2017-05",
@@ -2379,10 +2383,11 @@
     "y": 2019,
     "n": 22,
     "a": "literarios",
-    "m": "t",
+    "m": "h",
     "c": 3,
     "img": [],
     "v": "ok",
+    "ie": ["/ecep/lyl/q/2019-22-e.webp"],
     "s": "¿Cuál es el motivo lírico del poema anterior?",
     "o": [
       "Los defectos del sistema capitalista.",
@@ -2391,6 +2396,7 @@
       "La sociedad burguesa del siglo XX."
     ],
     "g": "ll-r2019-22",
+    "pre": "Lea el siguiente poema:",
     "rep": [2019, 2020]
   },
   {
@@ -2398,10 +2404,11 @@
     "y": 2019,
     "n": 23,
     "a": "literarios",
-    "m": "t",
+    "m": "h",
     "c": 1,
     "img": [],
     "v": "ok",
+    "ie": ["/ecep/lyl/q/2019-22-e.webp"],
     "s": "¿Quién es el hablante lírico del poema anterior?",
     "o": [
       "Eva.",
@@ -2410,6 +2417,7 @@
       "Winétt de Rokha, esposa de Pablo de Rokha."
     ],
     "g": "ll-r2019-23",
+    "pre": "Lea el siguiente poema:",
     "rep": [2019, 2020]
   },
   {
@@ -3483,10 +3491,11 @@
     "y": 2020,
     "n": 22,
     "a": "literarios",
-    "m": "t",
+    "m": "h",
     "c": 3,
     "img": [],
     "v": "ok",
+    "ie": ["/ecep/lyl/q/2020-22-e.webp"],
     "s": "¿Cuál es el motivo lírico del poema anterior?",
     "o": [
       "Los defectos del sistema capitalista.",
@@ -3495,6 +3504,7 @@
       "La sociedad burguesa del siglo XX."
     ],
     "g": "ll-r2019-22",
+    "pre": "Lea el siguiente poema:",
     "rep": [2019, 2020]
   },
   {
@@ -3502,10 +3512,11 @@
     "y": 2020,
     "n": 23,
     "a": "literarios",
-    "m": "t",
+    "m": "h",
     "c": 1,
     "img": [],
     "v": "ok",
+    "ie": ["/ecep/lyl/q/2020-22-e.webp"],
     "s": "¿Quién es el hablante lírico del poema anterior?",
     "o": [
       "Eva.",
@@ -3514,6 +3525,7 @@
       "Winétt de Rokha, esposa de Pablo de Rokha."
     ],
     "g": "ll-r2019-23",
+    "pre": "Lea el siguiente poema:",
     "rep": [2019, 2020]
   },
   {
@@ -4973,8 +4985,9 @@
     "img": [],
     "v": "ok",
     "ie": ["/ecep/lyl/q/2021-42-e.webp"],
-    "s": "Lea el siguiente fragmento de entrevista y responda la pregunta:",
-    "o": ["Elipsis.", "Sinonimia.", "Hiponimia.", "Pronominalización."]
+    "s": "¿Qué procedimiento de cohesión textual se emplea en la oración subrayada del fragmento anterior?",
+    "o": ["Elipsis.", "Sinonimia.", "Hiponimia.", "Pronominalización."],
+    "pre": "Lea el siguiente fragmento de entrevista y responda la pregunta:"
   },
   {
     "id": "ll-2021-43",
@@ -6716,8 +6729,9 @@
     "img": [],
     "v": "ok",
     "ie": ["/ecep/lyl/q/2024-46-e.webp"],
-    "s": "Lea el título principal de la portada del periódico:",
-    "o": ["Metáfora.", "Antítesis.", "Aliteración.", "Hipérbaton."]
+    "s": "¿Cuál es la figura literaria presente en el título leído?",
+    "o": ["Metáfora.", "Antítesis.", "Aliteración.", "Hipérbaton."],
+    "pre": "Lea el título principal de la portada del periódico:"
   },
   {
     "id": "ll-2024-47",

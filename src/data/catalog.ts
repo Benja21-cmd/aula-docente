@@ -77,7 +77,7 @@ const CARGADORES: Record<string, () => Promise<Contenido>> = {
     ),
   [LL_ID]: () =>
     import("./ecep/lyl/banco.json").then((banco) =>
-      construir(LL_ID, AREAS_LL, banco.default as unknown as Pregunta[], {}, false, false),
+      construir(LL_ID, AREAS_LL, banco.default as unknown as Pregunta[], {}, false, true),
     ),
 };
 const EN_CURSO = new Map<string, Promise<Contenido>>();
