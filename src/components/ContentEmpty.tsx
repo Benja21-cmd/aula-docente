@@ -15,7 +15,33 @@ export function ContentEmpty({ name }: { name: string }) {
   );
 }
 
-/** Espacio mientras se descarga el banco de preguntas de una especialidad. */
+function Bloque({ className }: { className: string }) {
+  return <div className={`rounded-xl bg-border motion-safe:animate-pulse ${className}`} />;
+}
+
+/**
+ * Esqueleto de la pantalla mientras se descarga el banco de preguntas de una especialidad:
+ * encabezado, botones, cuatro tarjetas y un bloque, como la portada.
+ */
 export function Cargando() {
-  return <div className="min-h-[60vh]" role="status" aria-busy="true" aria-label="Cargando" />;
+  return (
+    <div className="space-y-8" role="status" aria-busy="true" aria-label="Cargando">
+      <div className="space-y-3">
+        <Bloque className="h-10 w-3/4 sm:w-1/2" />
+        <Bloque className="h-4 w-full max-w-[52ch]" />
+        <Bloque className="h-4 w-2/3 max-w-[36ch]" />
+        <div className="flex flex-wrap gap-3 pt-3">
+          <Bloque className="h-12 w-48" />
+          <Bloque className="h-12 w-40" />
+        </div>
+      </div>
+      <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+        <Bloque className="h-36 rounded-2xl" />
+        <Bloque className="h-36 rounded-2xl" />
+        <Bloque className="h-36 rounded-2xl" />
+        <Bloque className="h-36 rounded-2xl" />
+      </div>
+      <Bloque className="h-44 rounded-2xl" />
+    </div>
+  );
 }

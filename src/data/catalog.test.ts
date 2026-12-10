@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { cargarContenido, getStudyContent, especialidadValida } from "./catalog";
-import { ANIOS, BANCO, PUNTUABLES, ensayoMixto, sinRepetidas } from "./bank";
+import { ensayoMixto, sinRepetidas } from "./bank";
+import { ANIOS, BANCO, LOGISTICA, PUNTUABLES } from "@/test/logistica";
 import { AREAS } from "./ecep/areas";
 import { FICHAS } from "./ecep/study";
 
@@ -136,7 +137,7 @@ describe("ECEP bank integrity", () => {
     expect(new Set(grupos).size).toBe(grupos.length);
   });
   it("builds a mixed exam without repeats and with every area represented", () => {
-    const ensayo = ensayoMixto(60);
+    const ensayo = ensayoMixto(60, LOGISTICA);
     expect(ensayo.length).toBeGreaterThan(40);
     expect(new Set(ensayo.map((q) => q.id)).size).toBe(ensayo.length);
     expect(new Set(ensayo.map((q) => q.a)).size).toBe(AREAS.length);

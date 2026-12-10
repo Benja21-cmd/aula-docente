@@ -1,8 +1,8 @@
 import { AREAS, areaAccent, type Area } from "./ecep/areas";
 import { AREAS_RH } from "./ecep/rh/areas";
 import { AREAS_LL } from "./ecep/lyl/areas";
-import { FICHAS, type Ficha } from "./ecep/study";
-import { BANCO, type BaseDeEspecialidad, type Pregunta } from "./bank";
+import type { Ficha } from "./ecep/study";
+import type { BaseDeEspecialidad, Pregunta } from "./bank";
 import { LL_ID, PILOT_ID, RRHH_ID, SPECIALTIES } from "./specialties";
 
 export { busquedaEspecialidad as specialtySearch } from "@/lib/busqueda";
@@ -56,13 +56,22 @@ function construir(
 
 const VACIO = (id: string): Contenido => construir(id, [], [], {});
 
-/** Contenidos ya disponibles. Logística viaja con la aplicación; el resto se descarga al usarlo. */
-const CONTENIDOS: Record<string, Contenido> = {
-  [PILOT_ID]: construir(PILOT_ID, AREAS, BANCO, FICHAS, false, true),
-};
+/** Contenidos ya disponibles: cada especialidad descarga su banco la primera vez que se usa. */
+const CONTENIDOS: Record<string, Contenido> = {};
 let version = 0;
 
 const CARGADORES: Record<string, () => Promise<Contenido>> = {
+  [PILOT_ID]: () =>
+    Promise.all([import("./ecep/banco.json"), import("./ecep/study")]).then(([banco, estudio]) =>
+      construir(
+        PILOT_ID,
+        AREAS,
+        banco.default as unknown as Pregunta[],
+        estudio.FICHAS,
+        false,
+        true,
+      ),
+    ),
   [RRHH_ID]: () =>
     Promise.all([import("./ecep/rh/banco.json"), import("./ecep/rh/study")]).then(
       ([banco, estudio]) =>
@@ -107,7 +116,7 @@ export function cargarContenido(id: string): Promise<Contenido> {
 if (typeof window !== "undefined") {
   try {
     const enlace = new URLSearchParams(window.location.search).get("especialidad");
-    const id = enlace ?? window.localStorage.getItem("krentia.especialidad.v1");
+    const id = enlace ?? window.localStorage.getItem("krentia.especialidad.v1") ?? PILOT_ID;
     if (id && CARGADORES[id]) void cargarContenido(id);
   } catch {
     // Sin almacenamiento o sin red: el banco se pedirá cuando se necesite.
@@ -130,6 +139,7 @@ export function getStudyContent(id: string = PILOT_ID): Contenido {
   const listo = CONTENIDOS[id];
   if (listo) return listo;
   // Mientras se descarga se conocen los ejes pero aún no las preguntas.
+  if (id === PILOT_ID) return construir(id, AREAS, [], {}, true);
   if (id === RRHH_ID) return construir(id, AREAS_RH, [], {}, true);
   if (id === LL_ID) return construir(id, AREAS_LL, [], {}, true);
   return VACIO(id);

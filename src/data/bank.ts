@@ -1,4 +1,3 @@
-import raw from "./ecep/banco.json";
 import { htmlConBase } from "@/lib/base";
 import { AREAS, type Area, type AreaId } from "./ecep/areas";
 
@@ -44,11 +43,6 @@ export interface BaseDeEspecialidad {
   anios: number[];
 }
 
-export const BANCO = raw as unknown as Pregunta[];
-export const ANIOS = [...new Set(BANCO.map((q) => q.y))].sort((a, b) => a - b);
-export const PUNTUABLES = BANCO.filter((q) => !q.x);
-export const POR_ID = new Map(BANCO.map((q) => [q.id, q]));
-
 export const LETRAS = ["A", "B", "C", "D"] as const;
 
 /** Una sola pregunta por grupo de repetidas (la más reciente). */
@@ -75,22 +69,14 @@ export function barajar<T>(items: T[], azar: () => number = Math.random): T[] {
   return copia;
 }
 
-export function conteoPorArea(
-  lista: Pregunta[] = PUNTUABLES,
-  areas: Area[] = AREAS,
-): Record<AreaId, number> {
+export function conteoPorArea(lista: Pregunta[], areas: Area[]): Record<AreaId, number> {
   const base: Record<AreaId, number> = Object.fromEntries(areas.map((a) => [a.id, 0]));
   for (const q of lista) base[q.a] = (base[q.a] ?? 0) + 1;
   return base;
 }
 
-const LOGISTICA: BaseDeEspecialidad = { areas: AREAS, puntuables: PUNTUABLES, anios: ANIOS };
-
 /** Cuántas preguntas de cada eje lleva un ensayo: mantiene el peso de la prueba más reciente. */
-export function cuposPorArea(
-  total = 60,
-  base: BaseDeEspecialidad = LOGISTICA,
-): Record<AreaId, number> {
+export function cuposPorArea(total: number, base: BaseDeEspecialidad): Record<AreaId, number> {
   const ultimo = base.anios[base.anios.length - 1] ?? 2024;
   const pesos = conteoPorArea(
     base.puntuables.filter((q) => q.y === ultimo),
@@ -112,7 +98,7 @@ export function cuposPorArea(
 }
 
 /** Ensayo mixto: mantiene el peso por eje de la prueba más reciente, sin repetidas. */
-export function ensayoMixto(total = 60, base: BaseDeEspecialidad = LOGISTICA): Pregunta[] {
+export function ensayoMixto(total: number, base: BaseDeEspecialidad): Pregunta[] {
   const cupos = cuposPorArea(total, base);
   const pool = sinRepetidas(base.puntuables);
   const elegidas: Pregunta[] = [];

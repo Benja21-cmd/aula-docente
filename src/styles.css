@@ -400,35 +400,12 @@
   animation: sube-xp 260ms ease-out both;
 }
 
-/* Antes de hidratar, el HTML estático muestra Logística: si se estudia otra especialidad se oculta
-   ese instante (con salida de emergencia si el script no llega). */
-html[data-esp]:not([data-esp="logistica-tp"]):not([data-hid]) main,
+/* Antes de hidratar, el selector del encabezado dice Logística: si se estudia otra especialidad se
+   oculta ese instante (con salida de emergencia si el script no llega). El contenido de la página
+   no hace falta ocultarlo: el HTML estático trae solo el esqueleto de carga. */
 html[data-esp]:not([data-esp="logistica-tp"]):not([data-hid]) [data-selector-esp] {
   visibility: hidden;
   animation: krentia-mostrar 0s 2.5s forwards;
-}
-/* Mientras tanto se muestra un esqueleto en lugar de una pantalla en blanco. */
-html[data-esp]:not([data-esp="logistica-tp"]):not([data-hid]) main::before {
-  content: "";
-  display: block;
-  visibility: visible;
-  height: 26rem;
-  border-radius: 1rem;
-  background:
-    linear-gradient(var(--border), var(--border)) 0 0 / 70% 2.25rem no-repeat,
-    linear-gradient(var(--border), var(--border)) 0 3.5rem / 92% 1rem no-repeat,
-    linear-gradient(var(--border), var(--border)) 0 5.25rem / 60% 1rem no-repeat,
-    linear-gradient(var(--border), var(--border)) 0 8rem / 58% 3rem no-repeat,
-    linear-gradient(var(--border), var(--border)) 0 13rem / 48% 8rem no-repeat,
-    linear-gradient(var(--border), var(--border)) 100% 13rem / 48% 8rem no-repeat;
-  opacity: 0.55;
-  animation: krentia-ocultar 0s 2.5s forwards;
-}
-@keyframes krentia-ocultar {
-  to {
-    height: 0;
-    opacity: 0;
-  }
 }
 @keyframes krentia-mostrar {
   to {

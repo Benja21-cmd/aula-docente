@@ -1,5 +1,5 @@
 import type { AreaId } from "@/data/ecep/areas";
-import { PUNTUABLES, barajar, type Pregunta } from "@/data/bank";
+import { barajar, type Pregunta } from "@/data/bank";
 import { claveGrupo, estadoDe, representante } from "@/lib/grupos";
 import type { Estado } from "@/lib/progress";
 
@@ -27,7 +27,7 @@ function unaPorGrupo(lista: Pregunta[]): Pregunta[] {
   return [...grupos.values()].map(representante);
 }
 
-export function candidatas(f: Filtro, e: Estado, base: Pregunta[] = PUNTUABLES): Pregunta[] {
+export function candidatas(f: Filtro, e: Estado, base: Pregunta[]): Pregunta[] {
   let lista = base;
   if (f.eje) lista = lista.filter((q) => q.a === f.eje);
   if (f.anio) lista = lista.filter((q) => q.y === f.anio);
@@ -42,7 +42,7 @@ export function armarSesion(
   e: Estado,
   n = 10,
   azar: () => number = Math.random,
-  base: Pregunta[] = PUNTUABLES,
+  base: Pregunta[],
 ): Pregunta[] {
   const pool = candidatas(f, e, base);
   if (f.modo === "errores" || f.modo === "marcadas") return barajar(pool, azar).slice(0, n);

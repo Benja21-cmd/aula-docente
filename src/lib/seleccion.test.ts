@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { PUNTUABLES } from "@/data/bank";
+import { PUNTUABLES } from "@/test/logistica";
 import type { Estado } from "./progress";
-import { armarSesion, candidatas } from "./seleccion";
+import { armarSesion as armar, candidatas as candidatasDe, type Filtro } from "./seleccion";
 
 const base = (): Estado => ({
   v: 1,
@@ -22,6 +22,9 @@ const intento = (ok: boolean, racha = ok ? 1 : 0) => ({
   t: 0,
 });
 const fijo = () => 0.5;
+const candidatas = (f: Filtro, e: Estado) => candidatasDe(f, e, PUNTUABLES);
+const armarSesion = (f: Filtro, e: Estado, n = 10, azar: () => number = Math.random) =>
+  armar(f, e, n, azar, PUNTUABLES);
 
 describe("armarSesion", () => {
   it("devuelve la cantidad pedida sin repetir preguntas", () => {

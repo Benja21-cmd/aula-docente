@@ -50,7 +50,7 @@ const ensayoPrevio = (correctas: number) => ({
 describe("cuposPorArea", () => {
   it("reparte exactamente el total pedido entre los ejes", () => {
     for (const total of [60, 30, 10, 61]) {
-      const c = cuposPorArea(total);
+      const c = cuposPorArea(total, LOG);
       expect(Object.values(c).reduce((a, b) => a + b, 0)).toBe(total);
       expect(Object.keys(c)).toHaveLength(AREAS.length);
     }
@@ -93,7 +93,7 @@ describe("armarEnsayoGuiado", () => {
 
   it("reparte las preguntas entre los ejes como en la prueba", () => {
     const plan = armarEnsayoGuiado(vacio(), LOG, semilla());
-    const cupos = cuposPorArea(60);
+    const cupos = cuposPorArea(60, LOG);
     for (const a of AREAS) {
       const n = plan.preguntas.filter((q) => q.a === a.id).length;
       expect(Math.abs(n - (cupos[a.id] ?? 0))).toBeLessThanOrEqual(2);

@@ -18,3 +18,8 @@ Object.defineProperty(window, "matchMedia", {
     dispatchEvent: () => {},
   }),
 });
+
+// Logística ya no viaja dentro del código: se deja cargada para las pruebas que la usan.
+import { cargarContenido } from "@/data/catalog";
+import { PILOT_ID } from "@/data/specialties";
+await cargarContenido(PILOT_ID);
