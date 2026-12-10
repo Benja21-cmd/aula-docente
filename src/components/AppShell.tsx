@@ -335,6 +335,7 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
           <Insignias />
           <BotonRecordatorio compacto />
           <SelectorCompacto />
+          <MenuMas />
         </div>
 
         {!enEnsayo && (
