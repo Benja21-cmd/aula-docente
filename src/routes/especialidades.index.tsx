@@ -80,7 +80,13 @@ function Niveles() {
               >
                 <span className={`block h-40 overflow-hidden ${n.tono}`}>
                   {n.foto ? (
-                    <img src={n.foto} alt="" className="h-full w-full object-cover" />
+                    <img
+                      src={n.foto}
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                      className="h-full w-full object-cover"
+                    />
                   ) : (
                     <NivelArte
                       id={n.id}
@@ -171,6 +177,8 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
             <img
               src={nivel.foto}
               alt=""
+              loading="lazy"
+              decoding="async"
               className="hidden h-28 w-44 rounded-xl object-cover md:block"
             />
           ) : (

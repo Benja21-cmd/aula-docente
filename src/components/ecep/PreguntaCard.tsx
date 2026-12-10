@@ -140,6 +140,8 @@ export function PreguntaCard({
         <img
           src={conBase(src)}
           alt={alt}
+          loading="lazy"
+          decoding="async"
           className="mx-auto h-auto max-h-[70vh] w-full rounded border border-border bg-white object-contain lg:max-h-[60vh] lg:w-auto lg:max-w-full"
         />
         <span className="mt-1.5 flex items-center justify-end gap-1.5 text-xs font-semibold text-muted-foreground group-hover:text-foreground">

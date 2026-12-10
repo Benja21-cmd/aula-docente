@@ -100,6 +100,20 @@ export function cargarContenido(id: string): Promise<Contenido> {
   return p;
 }
 
+/**
+ * Empieza a descargar el banco de la especialidad recordada (o la del enlace) apenas carga el
+ * código, en paralelo con la hidratación, para que al pintar el contenido ya esté disponible.
+ */
+if (typeof window !== "undefined") {
+  try {
+    const enlace = new URLSearchParams(window.location.search).get("especialidad");
+    const id = enlace ?? window.localStorage.getItem("krentia.especialidad.v1");
+    if (id && CARGADORES[id]) void cargarContenido(id);
+  } catch {
+    // Sin almacenamiento o sin red: el banco se pedirá cuando se necesite.
+  }
+}
+
 /** Cambia cuando se incorpora un contenido nuevo, para rehacer lo que dependa de todas las preguntas. */
 export const versionContenidos = () => version;
 
