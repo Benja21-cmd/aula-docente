@@ -3,7 +3,8 @@ import { useSyncExternalStore } from "react";
 /**
  * Registro voluntario "avísame de mi prueba": nombre, WhatsApp, colegio (RBD) y fecha de la prueba.
  * No hay base de datos: se guarda en este dispositivo y se envía a la dirección configurada en
- * VITE_REGISTRO_URL (ver docs/registro-google-sheets.md). Sin esa dirección el registro queda solo aquí.
+ * VITE_REGISTRO_URL (ver docs/registro-google-sheets.md). Sin esa dirección el registro queda solo aquí
+ * y se envía después, cuando se configure.
  */
 export interface Registro {
   v: 1;
@@ -35,38 +36,15 @@ interface Estado {
 const CLAVE = "krentia.registro.v1";
 const DIAS_SIN_INSISTIR = 14;
 export const REGISTRO_URL: string = import.meta.env["VITE_REGISTRO_URL"] ?? "";
-/** Mientras no haya adónde enviar los datos, el registro no se muestra: nadie recibiría el mensaje. */
-export const REGISTRO_ACTIVO = REGISTRO_URL !== "";
-
 /**
- * Vista previa para ver y probar el registro sin dirección de envío: se enciende abriendo el sitio
- * con ?registro=vista y se apaga con ?registro=off. Los datos se quedan en el dispositivo.
+ * El registro se muestra siempre. Mientras no haya dirección de envío (REGISTRO_URL) los datos se
+ * quedan en el dispositivo, los formularios lo avisan y se mandan solos en cuanto se configure.
  */
-const CLAVE_VISTA = "krentia.registro.vista";
-function vistaPrevia(): boolean {
-  try {
-    return localStorage.getItem(CLAVE_VISTA) === "1";
-  } catch {
-    return false;
-  }
-}
-if (typeof window !== "undefined") {
-  try {
-    const q = new URLSearchParams(window.location.search).get("registro");
-    if (q === "vista") localStorage.setItem(CLAVE_VISTA, "1");
-    else if (q === "off") localStorage.removeItem(CLAVE_VISTA);
-  } catch {
-    // Sin almacenamiento: no hay vista previa.
-  }
-}
+export const REGISTRO_ACTIVO = true;
 
-/** ¿Se muestra el registro? En el HTML estático solo si hay dirección de envío; la vista previa llega al hidratar. */
+/** ¿Se muestra el registro? Siempre (ver REGISTRO_ACTIVO). */
 export function useRegistroActivo(): boolean {
-  return useSyncExternalStore(
-    () => () => {},
-    () => REGISTRO_ACTIVO || vistaPrevia(),
-    () => REGISTRO_ACTIVO,
-  );
+  return REGISTRO_ACTIVO;
 }
 
 const VACIO: Estado = { registro: null, descartado: "" };

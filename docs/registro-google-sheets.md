@@ -4,15 +4,10 @@ El sitio no tiene base de datos. Cuando alguien deja su nombre, WhatsApp, colegi
 su prueba, el navegador los envía a un pequeño script de Google que los anota en **una hoja de cálculo
 tuya**. Es gratis, y la hoja se puede filtrar, ordenar y exportar.
 
-Mientras no configures la dirección del script, **el registro permanece oculto** en el sitio (no
-aparece la campana, ni las invitaciones): así nadie deja sus datos donde no llegan.
-
-## Verlo antes de activarlo
-
-Abre el sitio con `?registro=vista` al final de la dirección (por ejemplo
-`https://benja21-cmd.github.io/aula-docente/?registro=vista`). En ese navegador aparece la campana, las
-invitaciones y la página **Mis datos**, con un aviso de que es vista previa: los datos se quedan en el
-dispositivo y no se envían. Para apagarla, abre el sitio con `?registro=off`.
+Mientras no configures la dirección del script, **el registro se muestra igual** (campana, invitaciones y
+página **Mis datos**), con un aviso de que es vista previa: los datos se quedan en el dispositivo y no se
+envían. Quien ya dejó sus datos los manda solo cuando vuelva a abrir el sitio una vez configurada la
+dirección.
 
 ## Activarlo (5 minutos)
 
