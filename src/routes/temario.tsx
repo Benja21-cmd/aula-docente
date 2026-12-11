@@ -30,7 +30,7 @@ export const Route = createFileRoute("/temario")({
 function TemarioPage() {
   const c = useContenido();
   const { specialty, areas, puntuables: PUNTUABLES, anios: ANIOS, hayFichas } = c;
-  if (c.cargando) return <Cargando />;
+  if (c.cargando) return <Cargando tipo="temario" />;
   if (!areas.length) return <ContentEmpty name={specialty?.name ?? "esta especialidad"} />;
 
   const conteo = (area: string, anio: number) =>

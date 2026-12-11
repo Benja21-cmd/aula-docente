@@ -106,7 +106,7 @@ function EnsayoPage() {
   const search = hidratado ? buscado : ({} as typeof buscado);
   const c = useContenido();
   const { specialty, questions } = c;
-  if (c.cargando) return <Cargando />;
+  if (c.cargando) return <Cargando tipo="ensayo" />;
   if (!questions.length) return <ContentEmpty name={specialty?.name ?? "esta especialidad"} />;
   return (
     <Ensayo key={`${hidratado ? "enlace" : "html"}-${c.id}`} c={c} anioInicial={search.anio} />

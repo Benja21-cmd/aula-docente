@@ -1,3 +1,4 @@
+import { Cargando } from "@/components/ContentEmpty";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Check, Flame, ListChecks, Target, Trash2 } from "lucide-react";
 import { useEffect, useState } from "react";
@@ -40,7 +41,7 @@ function ProgresoPage() {
   const [borrar, setBorrar] = useState(false);
   useEffect(() => setListo(true), []);
 
-  if (!listo || c.cargando) return <div className="min-h-[60vh]" aria-busy="true" />;
+  if (!listo || c.cargando) return <Cargando tipo="progreso" />;
 
   const nivel = nivelDe(p.xp);
   const racha = rachaDias(p.dias);

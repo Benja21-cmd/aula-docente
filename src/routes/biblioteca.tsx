@@ -100,7 +100,7 @@ function BibliotecaPage() {
   const { eje, ficha } = useHidratado() ? buscado : ({} as typeof buscado);
   const c = useContenido();
   const { specialty, areas } = c;
-  if (c.cargando) return <Cargando />;
+  if (c.cargando) return <Cargando tipo="estudiar" />;
   if (!areas.length) return <ContentEmpty name={specialty?.name ?? "esta especialidad"} />;
   if (!c.hayFichas) return <SinFichas c={c} />;
   const actual = areas.find((a) => a.id === eje);

@@ -55,7 +55,7 @@ function PracticarPage() {
   const search = hidratado ? buscado : ({} as typeof buscado);
   const c = useContenido();
   const { specialty, questions } = c;
-  if (c.cargando) return <Cargando />;
+  if (c.cargando) return <Cargando tipo="practicar" />;
   if (!questions.length) return <ContentEmpty name={specialty?.name ?? "esta especialidad"} />;
   // La clave reinicia la práctica al aplicar los parámetros del enlace tras hidratar.
   return (

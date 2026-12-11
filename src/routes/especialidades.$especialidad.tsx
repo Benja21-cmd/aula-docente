@@ -3,7 +3,7 @@ import { BookOpen, Library, Timer, ListChecks, ArrowLeft } from "lucide-react";
 import { getSpecialty } from "@/data/catalog";
 import { useContenidoDe } from "@/lib/especialidad";
 import { Button } from "@/components/ui/button";
-import { ContentEmpty } from "@/components/ContentEmpty";
+import { Bloque, ContentEmpty, EsqueletoEspecialidad } from "@/components/ContentEmpty";
 
 export const Route = createFileRoute("/especialidades/$especialidad")({
   loader: ({ params }) => {
@@ -34,7 +34,7 @@ export const Route = createFileRoute("/especialidades/$especialidad")({
 });
 function SpecialtyPage() {
   const specialty = Route.useLoaderData();
-  const { areas, questions, anios, hayFichas } = useContenidoDe(specialty.id);
+  const { areas, questions, anios, hayFichas, cargando } = useContenidoDe(specialty.id);
   return (
     <div className="space-y-8">
       <Button asChild variant="ghost">
@@ -45,9 +45,11 @@ function SpecialtyPage() {
       <header className="space-y-2">
         <p className="text-sm text-primary font-semibold">{specialty.level}</p>
         <h1 className="text-3xl font-semibold">{specialty.name}</h1>
-        <p className="text-muted-foreground">
-          {areas.length} ejes de estudio · {questions.length} preguntas disponibles
-        </p>
+        {cargando ? (
+          <Bloque className="h-4 w-64 max-w-full" />
+        ) : (
+          <p className="text-muted-foreground">{`${areas.length} ejes de estudio · ${questions.length} preguntas disponibles`}</p>
+        )}
       </header>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {(
@@ -70,7 +72,9 @@ function SpecialtyPage() {
           </Button>
         ))}
       </div>
-      {areas.length === 0 ? (
+      {cargando ? (
+        <EsqueletoEspecialidad />
+      ) : areas.length === 0 ? (
         <ContentEmpty name={specialty.name} />
       ) : (
         <section className="space-y-4">
