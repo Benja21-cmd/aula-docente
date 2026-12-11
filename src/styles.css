@@ -522,6 +522,7 @@ html[data-lat="min"] {
   margin-left: 0.75rem;
   max-width: 16rem;
   overflow: hidden;
+  white-space: nowrap;
   opacity: 1;
   transition:
     opacity 0.3s ease 0.12s,

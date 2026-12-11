@@ -143,11 +143,14 @@ function SelectorLateral() {
         <GraduationCap className="h-[22px] w-[22px]" />
       </span>
       <span className="lat-txt min-w-0 flex-1">
-        <span className="block text-sm text-muted-foreground">
-          {actual ? "Estás preparando" : "Aún sin especialidad"}
-        </span>
-        <span className="line-clamp-2 text-base font-semibold leading-snug">
-          {actual ? (actual.short ?? actual.name) : "Elige la tuya"}
+        {/* Ancho fijo: el texto no se re-acomoda (ni cambia de alto) mientras el menú se abre o se cierra. */}
+        <span className="block w-[7.8rem] whitespace-normal">
+          <span className="block text-sm text-muted-foreground">
+            {actual ? "Estás preparando" : "Aún sin especialidad"}
+          </span>
+          <span className="line-clamp-2 text-base font-semibold leading-snug">
+            {actual ? (actual.short ?? actual.name) : "Elige la tuya"}
+          </span>
         </span>
       </span>
       <ChevronsUpDown
