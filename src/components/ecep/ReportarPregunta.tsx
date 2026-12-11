@@ -3,7 +3,6 @@ import { useId, useState } from "react";
 import { boton, botonSuave } from "@/components/estilosRegistro";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { useEspecialidadActiva } from "@/lib/especialidad";
-import { REGISTRO_URL } from "@/lib/registro";
 import {
   MAX_COMENTARIO,
   MOTIVOS,
@@ -85,9 +84,7 @@ function Formulario({ pregunta, marco, alCerrar }: Props & { alCerrar: () => voi
         </span>
         <h2 className="text-2xl leading-tight">Gracias por avisarnos</h2>
         <p className="text-sm leading-6 text-muted-foreground">
-          {REGISTRO_URL
-            ? "Revisaremos la pregunta y la corregiremos si hace falta."
-            : "Vista previa: el reporte quedó guardado en este dispositivo y no se envió a nadie."}
+          Revisaremos la pregunta y la corregiremos si hace falta.
         </p>
         <button type="button" className={boton} onClick={alCerrar}>
           Seguir practicando
@@ -118,11 +115,6 @@ function Formulario({ pregunta, marco, alCerrar }: Props & { alCerrar: () => voi
         pedimos tu nombre ni tu contacto.
       </p>
 
-      {!REGISTRO_URL && (
-        <p className="rounded-xl bg-sun px-3.5 py-2.5 text-xs font-semibold leading-5 text-sun-ink">
-          Vista previa: el reporte se queda en este dispositivo y no se envía a nadie.
-        </p>
-      )}
       {previo && (
         <p className="text-sm text-muted-foreground">
           Ya nos avisaste de esta pregunta. Si envías otro reporte, reemplaza al anterior.

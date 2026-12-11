@@ -170,6 +170,14 @@ function seccion(pathname: string): string {
   return "KRENTIA";
 }
 
+/**
+ * Abre el registro cuando el menú de donde se tocó ya terminó de cerrarse: si los dos están a la vez,
+ * pelean por el foco y el bloqueo del scroll, y la pantalla se mueve.
+ */
+function abrirDespues(origen: string, ms: number) {
+  window.setTimeout(() => abrirRegistro(origen), ms);
+}
+
 /** Abre el registro "avísame de mi prueba"; muestra la cuenta regresiva si ya dejó la fecha. */
 function BotonRecordatorio() {
   const { registro } = useRegistro();
@@ -196,7 +204,7 @@ function BotonRecordatorio() {
           : "border-border bg-card text-foreground hover:border-foreground/40"
       } px-3`}
     >
-      <Icono className="h-4 w-4" aria-hidden="true" />
+      <Icono className={`h-4 w-4 ${registro ? "" : "campana"}`} aria-hidden="true" />
       {registro ? (
         <span>{texto}</span>
       ) : (
@@ -288,7 +296,7 @@ function MenuMas() {
             <DropdownMenuSeparator />
             <DropdownMenuItem
               className="rounded-lg py-2 font-semibold"
-              onSelect={() => (sinEleccion ? avisarEleccion() : abrirRegistro("menu"))}
+              onSelect={() => (sinEleccion ? avisarEleccion() : abrirDespues("menu", 150))}
             >
               Recordatorio de mi prueba
             </DropdownMenuItem>
@@ -384,7 +392,7 @@ function MenuMovil() {
             <SheetClose asChild>
               <button
                 type="button"
-                onClick={() => (sinEleccion ? avisarEleccion() : abrirRegistro("menu"))}
+                onClick={() => (sinEleccion ? avisarEleccion() : abrirDespues("menu", 350))}
                 className={`${enlace} justify-between text-left`}
               >
                 Recordatorio de mi prueba

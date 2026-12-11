@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PerfilForm } from "@/components/PerfilForm";
+import { OfertaDescuento } from "@/components/Registro";
 import { Respaldo } from "@/components/Respaldo";
 import { SPECIALTIES } from "@/data/specialties";
 import { useEspecialidadActiva } from "@/lib/especialidad";
@@ -67,12 +68,7 @@ function DatosPage() {
             )}
           </div>
 
-          {!REGISTRO_URL && (
-            <p className="rounded-xl bg-sun px-4 py-3 text-sm leading-6 text-sun-ink">
-              <strong>Modo de prueba.</strong> Todavía no está conectado a la hoja de Google, así
-              que lo que guardes aquí se queda en este dispositivo y no se envía a nadie.
-            </p>
-          )}
+          {!registro && <OfertaDescuento />}
           {REGISTRO_URL && registro && (
             <p
               className={`rounded-xl px-4 py-3 text-sm leading-6 ${

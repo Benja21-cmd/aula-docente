@@ -3,6 +3,7 @@ import {
   Bell,
   CalendarDays,
   Check,
+  Gift,
   Loader2,
   MessageCircle,
   School,
@@ -30,7 +31,6 @@ import {
   hoyLocal,
   invitar,
   nombreValido,
-  REGISTRO_URL,
   useRegistroActivo,
   registrar,
   reintentarEnvio,
@@ -52,6 +52,18 @@ const fechaLarga = (iso: string) =>
     month: "long",
   });
 
+/** Aviso del beneficio por dejar los datos. */
+export function OfertaDescuento({ className = "" }: { className?: string }) {
+  return (
+    <p
+      className={`flex items-start gap-2.5 rounded-xl bg-highlight-soft px-3.5 py-3 text-sm font-semibold leading-5 ${className}`}
+    >
+      <Gift className="mt-0.5 h-4 w-4 shrink-0 text-highlight" aria-hidden="true" />
+      Completa estos datos y recibe un descuento especial en tu plan mensual o anual.
+    </p>
+  );
+}
+
 /** Montada una vez en la app: reintenta envíos pendientes y contiene el formulario. */
 export function RegistroGlobal() {
   const abierto = useRegistroAbierto();
@@ -63,7 +75,15 @@ export function RegistroGlobal() {
   if (!activo) return null;
   return (
     <Dialog open={abierto !== null} onOpenChange={(o) => !o && cerrarRegistro()}>
-      <DialogContent className="max-h-[92dvh] gap-0 overflow-y-auto border-0 bg-card p-0 shadow-none max-sm:bottom-0 max-sm:left-0 max-sm:top-auto max-sm:max-w-none max-sm:translate-x-0 max-sm:translate-y-0 max-sm:rounded-t-3xl sm:rounded-3xl">
+      <DialogContent
+        // El foco no salta al campo de fecha: en el celular abría el selector y el teclado de golpe
+        // y la pantalla se movía.
+        onOpenAutoFocus={(e) => {
+          e.preventDefault();
+          (e.currentTarget as HTMLElement).focus({ preventScroll: true });
+        }}
+        className="max-h-[92dvh] gap-0 overflow-y-auto border-0 bg-card p-0 shadow-none max-sm:bottom-0 max-sm:left-0 max-sm:top-auto max-sm:max-w-none max-sm:translate-x-0 max-sm:translate-y-0 max-sm:rounded-t-3xl max-sm:data-[state=open]:slide-in-from-bottom-full max-sm:data-[state=open]:zoom-in-100 max-sm:data-[state=closed]:slide-out-to-bottom-full max-sm:data-[state=closed]:zoom-out-100 sm:rounded-3xl"
+      >
         {abierto && <Contenido origen={abierto.origen} />}
       </DialogContent>
     </Dialog>
@@ -85,11 +105,7 @@ function Contenido({ origen }: { origen: string }) {
       <DialogDescription className="sr-only">
         Recibe un mensaje de WhatsApp antes y después de tu prueba.
       </DialogDescription>
-      {!REGISTRO_URL && (
-        <p className="mb-4 rounded-xl bg-sun px-3.5 py-2.5 text-xs font-semibold leading-5 text-sun-ink">
-          Vista previa: los datos se quedan en este dispositivo y no se envían a nadie.
-        </p>
-      )}
+      {vista === "form" && <OfertaDescuento className="mb-4" />}
       {vista === "form" && (
         <Formulario
           origen={origen}
@@ -535,8 +551,8 @@ export function InvitacionRegistro({
             Cuéntanos cómo te va en la prueba
           </h2>
           <p className="mt-1 max-w-[52ch] text-sm leading-6 text-foreground/75">
-            Déjanos tus datos y el día que rindes. Te escribimos para saber cómo te fue y mejorar la
-            plataforma con lo que nos cuentes.
+            Déjanos tus datos y el día que rindes y recibe un descuento especial en tu plan mensual
+            o anual. Te escribimos para saber cómo te fue y mejorar la plataforma.
           </p>
         </div>
       </div>

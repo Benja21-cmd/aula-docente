@@ -556,3 +556,61 @@ html[data-lat="min"] .lat-txt {
     max-width: 82rem;
   }
 }
+
+/* Campanita del recordatorio: suena un instante cada tanto (y al pasar el cursor) para llamar la atención. */
+.campana {
+  transform-origin: 50% 8%;
+  animation: campana-sonar 7s ease-in-out 2s infinite;
+}
+button:hover > .campana {
+  animation: campana-sonar-una 0.9s ease-in-out;
+}
+@keyframes campana-sonar {
+  0%,
+  14%,
+  100% {
+    transform: rotate(0deg);
+  }
+  2% {
+    transform: rotate(18deg);
+  }
+  4% {
+    transform: rotate(-16deg);
+  }
+  6% {
+    transform: rotate(12deg);
+  }
+  8% {
+    transform: rotate(-9deg);
+  }
+  10% {
+    transform: rotate(5deg);
+  }
+  12% {
+    transform: rotate(-2deg);
+  }
+}
+@keyframes campana-sonar-una {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  15% {
+    transform: rotate(18deg);
+  }
+  35% {
+    transform: rotate(-16deg);
+  }
+  55% {
+    transform: rotate(10deg);
+  }
+  75% {
+    transform: rotate(-5deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .campana,
+  button:hover > .campana {
+    animation: none;
+  }
+}

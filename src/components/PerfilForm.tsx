@@ -12,7 +12,6 @@ import {
   formatoCelular,
   hoyLocal,
   nombreValido,
-  REGISTRO_URL,
   registrar,
   whatsappInternacional,
   type Registro,
@@ -218,7 +217,7 @@ export function PerfilForm({ registro }: { registro: Registro | null }) {
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-success"
           >
             <Check className="h-4 w-4" aria-hidden="true" />
-            {REGISTRO_URL ? "Guardado y enviado" : "Guardado en este dispositivo"}
+            Guardado
           </span>
         )}
         {registro &&
