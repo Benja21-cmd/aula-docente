@@ -240,8 +240,7 @@ export function importarProgreso(texto: string): { ok: true } | { ok: false; mot
     return { ok: false, motivo: "El archivo no se puede leer. ¿Es un respaldo de DeProfe!?" };
   }
   const d = datos as { formato?: string; estado?: unknown };
-  // También se aceptan los respaldos hechos antes del cambio de nombre.
-  if (d?.formato !== FORMATO && d?.formato !== "krentia-respaldo") {
+  if (d?.formato !== FORMATO) {
     return { ok: false, motivo: "Este archivo no es un respaldo de DeProfe!." };
   }
   const valido = validarEstado(d.estado);
