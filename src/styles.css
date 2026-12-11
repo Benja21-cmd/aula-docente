@@ -560,34 +560,34 @@ html[data-lat="min"] .lat-txt {
 /* Campanita del recordatorio: suena un instante cada tanto (y al pasar el cursor) para llamar la atención. */
 .campana {
   transform-origin: 50% 8%;
-  animation: campana-sonar 7s ease-in-out 2s infinite;
+  animation: campana-sonar 4.5s ease-in-out 1.2s infinite;
 }
 button:hover > .campana {
   animation: campana-sonar-una 0.9s ease-in-out;
 }
 @keyframes campana-sonar {
   0%,
-  14%,
+  21%,
   100% {
     transform: rotate(0deg);
   }
-  2% {
-    transform: rotate(18deg);
-  }
-  4% {
-    transform: rotate(-16deg);
+  3% {
+    transform: rotate(24deg);
   }
   6% {
-    transform: rotate(12deg);
+    transform: rotate(-22deg);
   }
-  8% {
-    transform: rotate(-9deg);
-  }
-  10% {
-    transform: rotate(5deg);
+  9% {
+    transform: rotate(16deg);
   }
   12% {
-    transform: rotate(-2deg);
+    transform: rotate(-12deg);
+  }
+  15% {
+    transform: rotate(7deg);
+  }
+  18% {
+    transform: rotate(-3deg);
   }
 }
 @keyframes campana-sonar-una {
@@ -613,4 +613,13 @@ button:hover > .campana {
   button:hover > .campana {
     animation: none;
   }
+}
+
+/* Al abrir o cerrar un modal el navegador quita y devuelve la barra de desplazamiento y la página
+   «salta» ese ancho. Reservando siempre su sitio no hay nada que compensar. */
+html {
+  scrollbar-gutter: stable;
+}
+html body[data-scroll-locked] {
+  margin-right: 0 !important;
 }

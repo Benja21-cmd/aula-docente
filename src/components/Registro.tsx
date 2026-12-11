@@ -544,7 +544,7 @@ export function InvitacionRegistro({
           aria-hidden="true"
           className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-card text-highlight"
         >
-          <Bell className="h-5 w-5" />
+          <Bell className="campana h-5 w-5" />
         </span>
         <div>
           <h2 className="font-serif text-xl font-medium leading-tight">

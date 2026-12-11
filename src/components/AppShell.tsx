@@ -395,7 +395,10 @@ function MenuMovil() {
                 onClick={() => (sinEleccion ? avisarEleccion() : abrirDespues("menu", 350))}
                 className={`${enlace} justify-between text-left`}
               >
-                Recordatorio de mi prueba
+                <span className="flex items-center gap-2.5">
+                  <Bell className={`h-4 w-4 ${registro ? "" : "campana"}`} aria-hidden="true" />
+                  Recordatorio de mi prueba
+                </span>
                 {registro && dias !== null && (
                   <span className="text-sm font-bold text-flame">
                     {dias === 0 ? "Hoy" : `${dias} d`}
