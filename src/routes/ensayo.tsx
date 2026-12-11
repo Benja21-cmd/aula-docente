@@ -249,7 +249,7 @@ function Portada({
     sel === "guiado" ? (diagnostico ? "Primer ensayo" : "Ensayo guiado") : `Prueba ${sel}`;
 
   return (
-    <div className="max-w-2xl space-y-8">
+    <div className="mx-auto max-w-2xl space-y-8">
       <header className="space-y-3">
         <h1 className="text-4xl sm:text-5xl">Ensayo de 60 preguntas</h1>
         <p className="max-w-[50ch] text-muted-foreground">
