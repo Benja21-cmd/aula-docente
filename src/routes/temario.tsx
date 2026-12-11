@@ -9,13 +9,13 @@ export const Route = createFileRoute("/temario")({
   validateSearch: specialtySearch,
   head: () => ({
     meta: [
-      { title: "Mapa de la prueba — KRENTIA" },
+      { title: "Mapa de la prueba — DeProfe!" },
       {
         name: "description",
         content:
           "Qué evalúa la ECEP y cuánto pesa cada eje temático, año por año, con acceso a su estudio y práctica.",
       },
-      { property: "og:title", content: "Mapa de la prueba — KRENTIA" },
+      { property: "og:title", content: "Mapa de la prueba — DeProfe!" },
       {
         property: "og:description",
         content: "El mapa de la prueba: ejes, peso por año y atajos para estudiar.",
@@ -53,7 +53,7 @@ function TemarioPage() {
           conviene invertir más tiempo.
         </p>
         <p className="max-w-[60ch] border-l-[3px] border-highlight pl-4 text-sm leading-6">
-          Los ejes los armó KRENTIA agrupando las preguntas por contenido: no son una clasificación
+          Los ejes los armó DeProfe! agrupando las preguntas por contenido: no son una clasificación
           oficial del Ministerio.
         </p>
       </header>

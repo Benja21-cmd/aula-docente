@@ -237,11 +237,11 @@ export function importarProgreso(texto: string): { ok: true } | { ok: false; mot
   try {
     datos = JSON.parse(texto);
   } catch {
-    return { ok: false, motivo: "El archivo no se puede leer. ¿Es un respaldo de KRENTIA?" };
+    return { ok: false, motivo: "El archivo no se puede leer. ¿Es un respaldo de DeProfe!?" };
   }
   const d = datos as { formato?: string; estado?: unknown };
   if (d?.formato !== FORMATO) {
-    return { ok: false, motivo: "Este archivo no es un respaldo de KRENTIA." };
+    return { ok: false, motivo: "Este archivo no es un respaldo de DeProfe!." };
   }
   const valido = validarEstado(d.estado);
   if (!valido) return { ok: false, motivo: "El respaldo está incompleto o dañado." };

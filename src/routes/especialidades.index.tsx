@@ -20,13 +20,13 @@ export const Route = createFileRoute("/especialidades/")({
   }),
   head: () => ({
     meta: [
-      { title: "Especialidades docentes — KRENTIA" },
+      { title: "Especialidades docentes — DeProfe!" },
       {
         name: "description",
         content:
-          "Encuentra tu especialidad y accede a sus temarios, ejercicios y ensayos en KRENTIA.",
+          "Encuentra tu especialidad y accede a sus temarios, ejercicios y ensayos en DeProfe!.",
       },
-      { property: "og:title", content: "Especialidades docentes — KRENTIA" },
+      { property: "og:title", content: "Especialidades docentes — DeProfe!" },
       { property: "og:description", content: "Preparación por especialidad y nivel educativo." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

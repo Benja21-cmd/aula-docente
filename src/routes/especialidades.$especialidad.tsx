@@ -13,14 +13,14 @@ export const Route = createFileRoute("/especialidades/$especialidad")({
   },
   head: ({ loaderData }) => ({
     meta: [
-      { title: `${loaderData?.name ?? "Especialidad no encontrada"} — KRENTIA` },
+      { title: `${loaderData?.name ?? "Especialidad no encontrada"} — DeProfe!` },
       {
         name: "description",
-        content: `Temarios y preparación docente de ${loaderData?.name ?? "especialidades"} en KRENTIA.`,
+        content: `Temarios y preparación docente de ${loaderData?.name ?? "especialidades"} en DeProfe!.`,
       },
       {
         property: "og:title",
-        content: `${loaderData?.name ?? "Especialidad no encontrada"} — KRENTIA`,
+        content: `${loaderData?.name ?? "Especialidad no encontrada"} — DeProfe!`,
       },
       {
         property: "og:description",
@@ -91,7 +91,7 @@ function SpecialtyPage() {
           {anios.length > 0 && (
             <p className="text-sm text-muted-foreground">
               Preguntas oficiales de la ECEP ({anios[0]} a {anios[anios.length - 1]})
-              {hayFichas ? "; fichas de estudio y explicaciones de KRENTIA." : "."}
+              {hayFichas ? "; fichas de estudio y explicaciones de DeProfe!." : "."}
             </p>
           )}
         </section>

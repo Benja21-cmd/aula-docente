@@ -80,13 +80,13 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1, viewport-fit=cover" },
-      { title: "KRENTIA — Entrenamiento para la Prueba de Conocimientos Docentes" },
+      { title: "DeProfe! — Entrenamiento para la Prueba de Conocimientos Docentes" },
       {
         name: "description",
         content:
-          "KRENTIA: estudio por especialidad, ejercicios y ensayos para preparar la evaluación de conocimientos docentes.",
+          "DeProfe!: estudio por especialidad, ejercicios y ensayos para preparar la evaluación de conocimientos docentes.",
       },
-      { property: "og:title", content: "KRENTIA — Preparación docente" },
+      { property: "og:title", content: "DeProfe! — Preparación docente" },
       {
         property: "og:description",
         content:
@@ -116,8 +116,9 @@ export const Route = createRootRoute({
         href: archivo700,
         crossOrigin: "anonymous",
       },
+      { rel: "icon", href: conBase("/deprofe-isotipo.svg"), type: "image/svg+xml" },
       { rel: "icon", href: conBase("/favicon.png"), type: "image/png" },
-      { rel: "apple-touch-icon", href: conBase("/favicon.png") },
+      { rel: "apple-touch-icon", href: conBase("/apple-touch-icon.png") },
     ],
   }),
   shellComponent: RootShell,

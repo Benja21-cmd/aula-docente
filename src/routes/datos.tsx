@@ -11,12 +11,12 @@ import { useHidratado } from "@/hooks/use-hidratado";
 export const Route = createFileRoute("/datos")({
   head: () => ({
     meta: [
-      { title: "Mis datos — KRENTIA" },
+      { title: "Mis datos — DeProfe!" },
       {
         name: "description",
         content: "Qué datos guarda la plataforma sobre ti, para qué se usan y cómo borrarlos.",
       },
-      { property: "og:title", content: "Mis datos — KRENTIA" },
+      { property: "og:title", content: "Mis datos — DeProfe!" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],

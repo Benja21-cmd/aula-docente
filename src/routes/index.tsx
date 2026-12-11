@@ -33,13 +33,13 @@ import { calcularRuta, type PasoRuta } from "@/lib/ruta";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "KRENTIA — Practica la ECEP con las preguntas que ya salieron" },
+      { title: "DeProfe! — Practica la ECEP con las preguntas que ya salieron" },
       {
         name: "description",
         content:
           "Estudia por eje, practica con preguntas reales de la ECEP y rinde ensayos cronometrados con explicación paso a paso.",
       },
-      { property: "og:title", content: "KRENTIA — Prepara la ECEP practicando" },
+      { property: "og:title", content: "DeProfe! — Prepara la ECEP practicando" },
       {
         property: "og:description",
         content:

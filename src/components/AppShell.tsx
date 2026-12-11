@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 import { Llama } from "@/components/Llama";
-import { Logo } from "@/components/Logo";
+import { Logo, LogoCompleto } from "@/components/Logo";
 import { InvitacionAutomatica, RegistroGlobal } from "@/components/Registro";
 import {
   Sheet,
@@ -167,7 +167,7 @@ function seccion(pathname: string): string {
   if (pathname.startsWith("/progreso")) return "Progreso";
   if (pathname.startsWith("/datos")) return "Mis datos";
   if (pathname.startsWith("/especialidades")) return "Elegir especialidad";
-  return "KRENTIA";
+  return "DeProfe!";
 }
 
 /**
@@ -339,10 +339,8 @@ function MenuMovil() {
       </SheetTrigger>
       <SheetContent side="right" className="flex w-[19rem] max-w-[85vw] flex-col gap-6 p-5">
         <div className="flex items-center gap-3">
-          <Logo size={32} className="shrink-0" />
-          <SheetTitle className="font-display text-lg font-extrabold tracking-[0.08em]">
-            KRENTIA
-          </SheetTitle>
+          <LogoCompleto alto={30} className="shrink-0" />
+          <SheetTitle className="sr-only">DeProfe!</SheetTitle>
         </div>
         <SheetDescription className="sr-only">Especialidad, progreso y accesos</SheetDescription>
 
@@ -429,13 +427,10 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
       >
         <Link
           to="/"
-          className={`flex min-w-0 items-center gap-3 ${enEnsayo ? "" : "xl:hidden"}`}
-          aria-label="KRENTIA, inicio"
+          className={`flex min-w-0 items-center ${enEnsayo ? "" : "xl:hidden"}`}
+          aria-label="DeProfe!, inicio"
         >
-          <Logo size={32} className="shrink-0" />
-          <span className="font-display text-lg font-extrabold tracking-[0.08em] max-[359px]:hidden">
-            KRENTIA
-          </span>
+          <LogoCompleto alto={28} className="shrink-0" />
         </Link>
 
         {!enEnsayo && (
@@ -511,12 +506,10 @@ function BarraLateral({ pathname }: { pathname: string }) {
       <Link
         to="/"
         className="flex h-16 shrink-0 items-center border-b border-border px-5"
-        aria-label="KRENTIA, inicio"
+        aria-label="DeProfe!, inicio"
       >
-        <Logo size={36} className="shrink-0" />
-        <span className="lat-txt font-display text-lg font-extrabold tracking-[0.08em]">
-          KRENTIA
-        </span>
+        <LogoCompleto alto={34} className="shrink-0 lat-min:hidden" />
+        <Logo size={36} className="hidden shrink-0 lat-min:block" />
       </Link>
 
       <div className="flex flex-1 flex-col gap-6 p-4">
@@ -638,7 +631,7 @@ export function AppShell({ children }: { children: ReactNode }) {
                 <Link to="/datos" className="font-semibold underline underline-offset-4">
                   Mis datos
                 </Link>
-                <span>© {new Date().getFullYear()} KRENTIA</span>
+                <span>© {new Date().getFullYear()} DeProfe!</span>
               </p>
             </div>
           </footer>

@@ -20,12 +20,12 @@ import {
 export const Route = createFileRoute("/progreso")({
   head: () => ({
     meta: [
-      { title: "Mi progreso — KRENTIA" },
+      { title: "Mi progreso — DeProfe!" },
       {
         name: "description",
         content: "Tu nivel, tu racha de estudio y tu dominio por eje temático de la ECEP.",
       },
-      { property: "og:title", content: "Mi progreso — KRENTIA" },
+      { property: "og:title", content: "Mi progreso — DeProfe!" },
       { property: "og:description", content: "Mira cuánto has avanzado y qué te falta reforzar." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

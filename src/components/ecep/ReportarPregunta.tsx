@@ -111,7 +111,7 @@ function Formulario({ pregunta, marco, alCerrar }: Props & { alCerrar: () => voi
       <p className="rounded-xl bg-highlight-soft px-4 py-3 text-sm leading-6">
         Úsalo para avisarnos si una pregunta tiene faltas de ortografía, está mal redactada, la
         respuesta correcta no es la que dice, se ve mal una imagen o la explicación tiene un error.
-        Tu mensaje llega directo al equipo de KRENTIA, que revisa la pregunta y la corrige. No
+        Tu mensaje llega directo al equipo de DeProfe!, que revisa la pregunta y la corrige. No
         pedimos tu nombre ni tu contacto.
       </p>
 

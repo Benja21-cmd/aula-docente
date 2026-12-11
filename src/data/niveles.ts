@@ -72,7 +72,7 @@ export const NIVELES: Nivel[] = [
 export const nivelPorId = (id: NivelId) => NIVELES.find((n) => n.id === id);
 
 /**
- * Asignaturas del nivel que todavía no tienen banco de preguntas en KRENTIA. Solo se muestran
+ * Asignaturas del nivel que todavía no tienen banco de preguntas en DeProfe!. Solo se muestran
  * como "próximamente": no se pueden elegir. Las que ya existen como especialidad (aunque aún
  * no estén activas) viven en `SPECIALTIES` y no se repiten aquí.
  * Referencia del listado: ProfeIA (profeia.cl/asignaturas), a cotejar con el oficial del CPEIP.

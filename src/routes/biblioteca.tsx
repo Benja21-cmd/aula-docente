@@ -53,13 +53,13 @@ export const Route = createFileRoute("/biblioteca")({
   }),
   head: () => ({
     meta: [
-      { title: "Estudiar — KRENTIA" },
+      { title: "Estudiar — DeProfe!" },
       {
         name: "description",
         content:
           "Fichas de estudio por eje temático con lo esencial de cada contenido que evalúa la ECEP.",
       },
-      { property: "og:title", content: "Estudiar — KRENTIA" },
+      { property: "og:title", content: "Estudiar — DeProfe!" },
       {
         property: "og:description",
         content: "Resúmenes claros por eje, con las reglas y fórmulas que más se preguntan.",

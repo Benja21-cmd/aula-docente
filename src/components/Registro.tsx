@@ -364,7 +364,7 @@ function Formulario({
                 className="mt-0.5 h-5 w-5 shrink-0 accent-[var(--highlight)]"
               />
               <span>
-                Acepto que KRENTIA me escriba por WhatsApp sobre mi prueba (máximo 3 mensajes).
+                Acepto que DeProfe! me escriba por WhatsApp sobre mi prueba (máximo 3 mensajes).
                 Puedo pedir que me borren cuando quiera.
               </span>
             </label>

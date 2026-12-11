@@ -31,13 +31,13 @@ export const Route = createFileRoute("/practicar")({
   }),
   head: () => ({
     meta: [
-      { title: "Practicar — KRENTIA" },
+      { title: "Practicar — DeProfe!" },
       {
         name: "description",
         content:
           "Rondas rápidas de preguntas reales de la ECEP con corrección inmediata y explicación paso a paso.",
       },
-      { property: "og:title", content: "Practicar — KRENTIA" },
+      { property: "og:title", content: "Practicar — DeProfe!" },
       {
         property: "og:description",
         content: "Responde preguntas ECEP reales y aprende de cada error.",

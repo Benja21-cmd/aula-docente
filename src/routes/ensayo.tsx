@@ -45,13 +45,13 @@ export const Route = createFileRoute("/ensayo")({
   }),
   head: () => ({
     meta: [
-      { title: "Ensayo cronometrado — KRENTIA" },
+      { title: "Ensayo cronometrado — DeProfe!" },
       {
         name: "description",
         content:
           "Rinde una prueba ECEP real o un ensayo mixto con reloj, mapa de preguntas y resultado por eje.",
       },
-      { property: "og:title", content: "Ensayo cronometrado — KRENTIA" },
+      { property: "og:title", content: "Ensayo cronometrado — DeProfe!" },
       {
         property: "og:description",
         content: "Simula la prueba: tiempo real, sin ayudas y con resultados por eje.",
@@ -698,7 +698,7 @@ function Resultados({
 
   const alCompartir = async () => {
     const r = await compartir(
-      `Saqué ${correctas}/${preguntas.length} (${pct} %) en un ensayo ECEP de ${c.specialty?.name ?? "mi especialidad"} en KRENTIA. ¿Te animas a practicar?`,
+      `Saqué ${correctas}/${preguntas.length} (${pct} %) en un ensayo ECEP de ${c.specialty?.name ?? "mi especialidad"} en DeProfe!. ¿Te animas a practicar?`,
     );
     setAviso(r === "whatsapp" ? "Abrimos WhatsApp para que lo envíes." : null);
   };
