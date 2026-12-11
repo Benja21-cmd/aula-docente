@@ -70,6 +70,8 @@ function PracticarPage() {
 }
 
 const TAMANOS = [5, 10, 20] as const;
+/** Tope de una ronda escrita a mano. */
+const MAX_RONDA = 100;
 
 type Sesion = { modo: Modo; eje?: AreaId | undefined; anio?: number | undefined };
 
@@ -97,7 +99,9 @@ function Practica({
     ordenes: Record<string, number[]>;
     sesion: Sesion;
   } | null>(null);
-  const [tam, setTam] = useState<(typeof TAMANOS)[number]>(10);
+  const [tam, setTam] = useState<number>(10);
+  // Lo que el usuario escribe en «Otra»: queda vacío mientras use uno de los tres botones.
+  const [otra, setOtra] = useState("");
   const modoActual: Modo = modo ?? "rapida";
   const actual: Sesion = { modo: modoActual, eje, anio };
 
@@ -276,26 +280,56 @@ function Practica({
           </FilaAjuste>
 
           <FilaAjuste etiqueta="Preguntas por ronda" id="cantidad">
-            <div
-              role="group"
-              aria-labelledby="cantidad"
-              className="inline-flex rounded-xl bg-muted p-1"
-            >
-              {TAMANOS.map((t) => (
-                <button
-                  key={t}
-                  type="button"
-                  aria-pressed={tam === t}
-                  onClick={() => setTam(t)}
-                  className={`h-9 min-w-14 rounded-lg px-4 text-sm font-bold tabular-nums transition-colors ${
-                    tam === t
-                      ? "bg-highlight text-highlight-foreground"
-                      : "text-muted-foreground hover:text-foreground"
-                  }`}
+            <div className="space-y-2">
+              <div className="flex flex-wrap items-center gap-3">
+                <div
+                  role="group"
+                  aria-labelledby="cantidad"
+                  className="inline-flex rounded-xl bg-muted p-1"
                 >
-                  {t}
-                </button>
-              ))}
+                  {TAMANOS.map((t) => {
+                    const on = tam === t && otra === "";
+                    return (
+                      <button
+                        key={t}
+                        type="button"
+                        aria-pressed={on}
+                        onClick={() => {
+                          setTam(t);
+                          setOtra("");
+                        }}
+                        className={`h-9 min-w-14 rounded-lg px-4 text-sm font-bold tabular-nums transition-colors ${
+                          on
+                            ? "bg-highlight text-highlight-foreground"
+                            : "text-muted-foreground hover:text-foreground"
+                        }`}
+                      >
+                        {t}
+                      </button>
+                    );
+                  })}
+                </div>
+                <input
+                  type="text"
+                  inputMode="numeric"
+                  autoComplete="off"
+                  aria-label="Otra cantidad de preguntas"
+                  placeholder="Otra"
+                  value={otra}
+                  onChange={(e) => {
+                    const digitos = e.target.value.replace(/\D/g, "").slice(0, 3);
+                    const n = Math.min(Number(digitos), MAX_RONDA);
+                    setOtra(n < 1 ? "" : String(n));
+                    setTam(n < 1 ? 10 : n);
+                  }}
+                  className={`h-11 w-24 rounded-xl border bg-background px-3 text-center text-sm font-bold tabular-nums outline-none transition-colors placeholder:font-semibold placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-highlight/30 ${
+                    otra !== "" ? "border-highlight" : "border-border hover:border-highlight/60"
+                  }`}
+                />
+              </div>
+              <p className="text-xs text-muted-foreground">
+                Elige una cantidad o escribe la tuya (hasta {MAX_RONDA}).
+              </p>
             </div>
           </FilaAjuste>
         </div>
