@@ -425,7 +425,7 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
     <header className="sticky top-0 z-30 h-16 border-b border-border bg-card">
       <div
         className={`mx-auto flex h-full items-center justify-between gap-3 px-4 sm:px-6 ${
-          enEnsayo ? "max-w-6xl" : "max-w-6xl xl:max-w-none xl:px-8"
+          enEnsayo ? "max-w-6xl" : "max-w-6xl xl:max-w-none xl:px-10 xl:lat-min:px-12"
         }`}
       >
         <Link
@@ -618,7 +618,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         <BarraSuperior pathname={pathname} enEnsayo={enEnsayo} />
 
         <main
-          className={`ancho-contenido mx-auto w-full flex-1 px-4 py-6 sm:px-6 ${
+          className={`ancho-contenido mx-auto w-full flex-1 px-4 py-6 sm:px-6 xl:px-10 xl:lat-min:px-12 ${
             enEnsayo || enPractica ? "md:py-6" : "md:py-10"
           } ${enEnsayo ? "" : "pb-28 xl:pb-10"}`}
         >
@@ -627,7 +627,7 @@ export function AppShell({ children }: { children: ReactNode }) {
 
         {!enEnsayo && !enPractica && (
           <footer className="border-t border-border">
-            <div className="ancho-contenido mx-auto flex flex-col gap-3 px-4 pb-28 pt-6 text-sm text-muted-foreground sm:px-6 xl:flex-row xl:items-center xl:justify-between xl:pb-6">
+            <div className="ancho-contenido mx-auto flex flex-col gap-3 px-4 pb-28 pt-6 text-sm text-muted-foreground sm:px-6 xl:px-10 xl:lat-min:px-12 xl:flex-row xl:items-center xl:justify-between xl:pb-6">
               <p className="max-w-[60ch] leading-6">
                 Material de estudio, ejercicios y ensayos para preparar la Evaluación de
                 Conocimientos Específicos y Pedagógicos. Plataforma independiente del Ministerio de
