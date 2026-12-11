@@ -4,7 +4,6 @@ import {
   Bell,
   BookOpen,
   CalendarDays,
-  ChevronsUpDown,
   GraduationCap,
   LayoutDashboard,
   PanelLeftClose,
@@ -144,7 +143,7 @@ function SelectorLateral() {
       </span>
       <span className="lat-txt min-w-0 flex-1">
         {/* Ancho fijo: el texto no se re-acomoda (ni cambia de alto) mientras el menú se abre o se cierra. */}
-        <span className="block w-[7.8rem] whitespace-normal">
+        <span className="block w-[9.5rem] whitespace-normal">
           <span className="block text-sm text-muted-foreground">
             {actual ? "Estás preparando" : "Sin especialidad"}
           </span>
@@ -153,10 +152,6 @@ function SelectorLateral() {
           </span>
         </span>
       </span>
-      <ChevronsUpDown
-        className="lat-txt h-5 w-5 shrink-0 text-muted-foreground"
-        aria-hidden="true"
-      />
     </Link>
   );
 }
@@ -369,7 +364,6 @@ function MenuMovil() {
                 {actual?.name ?? "Elige la tuya"}
               </span>
             </span>
-            <ChevronsUpDown className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
           </Link>
         </SheetClose>
 
