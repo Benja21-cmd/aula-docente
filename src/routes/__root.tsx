@@ -86,7 +86,7 @@ export const Route = createRootRoute({
         content:
           "DeProfe!: estudio por especialidad, ejercicios y ensayos para preparar la evaluación de conocimientos docentes.",
       },
-      { property: "og:title", content: "DeProfe! — Preparación docente" },
+      { property: "og:title", content: "DeProfe! — Hoy la clase es para ti." },
       {
         property: "og:description",
         content:

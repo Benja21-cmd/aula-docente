@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 import { Llama } from "@/components/Llama";
-import { Logo, LogoCompleto } from "@/components/Logo";
+import { Logo, LogoCompleto, LogoEslogan } from "@/components/Logo";
 import { InvitacionAutomatica, RegistroGlobal } from "@/components/Registro";
 import {
   Sheet,
@@ -339,7 +339,7 @@ function MenuMovil() {
       </SheetTrigger>
       <SheetContent side="right" className="flex w-[19rem] max-w-[85vw] flex-col gap-6 p-5">
         <div className="flex items-center gap-3">
-          <LogoCompleto alto={30} className="shrink-0" />
+          <LogoEslogan ancho={216} className="shrink-0" />
           <SheetTitle className="sr-only">DeProfe!</SheetTitle>
         </div>
         <SheetDescription className="sr-only">Especialidad, progreso y accesos</SheetDescription>
@@ -505,10 +505,10 @@ function BarraLateral({ pathname }: { pathname: string }) {
     <aside className="sticky top-0 hidden h-screen flex-col overflow-y-auto overflow-x-hidden border-r border-border bg-card xl:flex">
       <Link
         to="/"
-        className="flex h-16 shrink-0 items-center border-b border-border px-5"
+        className="flex h-[5.25rem] shrink-0 items-center border-b border-transparent px-5 lat-min:h-16 lat-min:border-border"
         aria-label="DeProfe!, inicio"
       >
-        <LogoCompleto alto={34} className="shrink-0 lat-min:hidden" />
+        <LogoEslogan ancho={208} className="shrink-0 lat-min:hidden" />
         <Logo size={36} className="hidden shrink-0 lat-min:block" />
       </Link>
 

@@ -1,6 +1,7 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, Check, Search } from "lucide-react";
 import { useState } from "react";
+import { LogoEslogan } from "@/components/Logo";
 import { NivelArte } from "@/components/NivelArte";
 import { Button } from "@/components/ui/button";
 import { getStudyContent } from "@/data/catalog";
@@ -61,6 +62,7 @@ function Niveles() {
   return (
     <div className="animate-in space-y-8 duration-300 fade-in">
       <header className="space-y-2">
+        <LogoEslogan ancho={240} className="mb-6 xl:hidden" />
         <h1 className="text-4xl sm:text-5xl">Elige qué vas a estudiar</h1>
         <p className="max-w-[56ch] text-muted-foreground">
           Primero el nivel donde enseñas o quieres enseñar; después, tu especialidad. Cada una tiene

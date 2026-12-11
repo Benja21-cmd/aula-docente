@@ -29,3 +29,27 @@ export function LogoCompleto({ alto = 32, className = "" }: { alto?: number; cla
     />
   );
 }
+
+/**
+ * Marca con eslogan ("Hoy la clase es para ti."). `ancho` es el ancho en px; bajo ~180 px
+ * el eslogan se vuelve difícil de leer, así que en espacios chicos se usa LogoCompleto.
+ */
+export function LogoEslogan({
+  ancho = 220,
+  className = "",
+}: {
+  ancho?: number;
+  className?: string;
+}) {
+  return (
+    <img
+      src={conBase("/deprofe-eslogan.svg")}
+      alt="DeProfe! Hoy la clase es para ti."
+      width={ancho}
+      height={Math.round(ancho / 3.46)}
+      decoding="async"
+      style={{ width: ancho, height: "auto" }}
+      className={className}
+    />
+  );
+}
