@@ -134,24 +134,24 @@ function SelectorLateral() {
       data-selector-esp
       title={actual?.name}
       aria-label={actual ? `Especialidad: ${actual.name}. Cambiar` : "Elegir especialidad"}
-      className="group flex items-center overflow-hidden rounded-xl border border-border px-3 py-2.5 transition-colors hover:border-foreground/40 hover:bg-accent lat-min:border-transparent lat-min:px-[3px]"
+      className="group flex items-center overflow-hidden rounded-xl border border-border px-3.5 py-3 transition-colors hover:border-foreground/40 hover:bg-accent lat-min:border-transparent lat-min:px-px"
     >
       <span
         aria-hidden="true"
-        className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-highlight-soft text-highlight"
+        className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-highlight-soft text-highlight"
       >
-        <GraduationCap className="h-5 w-5" />
+        <GraduationCap className="h-[22px] w-[22px]" />
       </span>
       <span className="lat-txt min-w-0 flex-1">
-        <span className="block text-xs text-muted-foreground">
+        <span className="block text-sm text-muted-foreground">
           {actual ? "Estás preparando" : "Aún sin especialidad"}
         </span>
-        <span className="line-clamp-2 text-sm font-semibold leading-snug">
+        <span className="line-clamp-2 text-base font-semibold leading-snug">
           {actual ? (actual.short ?? actual.name) : "Elige la tuya"}
         </span>
       </span>
       <ChevronsUpDown
-        className="lat-txt h-4 w-4 shrink-0 text-muted-foreground"
+        className="lat-txt h-5 w-5 shrink-0 text-muted-foreground"
         aria-hidden="true"
       />
     </Link>
@@ -525,14 +525,14 @@ function BarraLateral({ pathname }: { pathname: string }) {
                 onClick={guardia}
                 aria-current={on ? "page" : undefined}
                 title={min ? label : undefined}
-                className={`flex items-center whitespace-nowrap rounded-lg px-[13px] py-2.5 text-sm font-semibold transition-colors ${
+                className={`flex items-center whitespace-nowrap rounded-lg px-3 py-3 text-base font-semibold transition-colors ${
                   on
                     ? "bg-primary-soft text-foreground"
                     : "text-muted-foreground hover:bg-accent hover:text-foreground"
                 }`}
               >
                 <Icon
-                  className={`h-[18px] w-[18px] shrink-0 ${on ? "text-highlight" : ""}`}
+                  className={`h-5 w-5 shrink-0 ${on ? "text-highlight" : ""}`}
                   aria-hidden="true"
                 />
                 <span className="lat-txt">{label}</span>
@@ -552,14 +552,14 @@ function BarraLateral({ pathname }: { pathname: string }) {
                   onClick={guardia}
                   aria-current={on ? "page" : undefined}
                   title={min ? label : undefined}
-                  className={`flex items-center whitespace-nowrap rounded-lg px-[13px] py-2.5 text-sm font-semibold transition-colors ${
+                  className={`flex items-center whitespace-nowrap rounded-lg px-3 py-3 text-base font-semibold transition-colors ${
                     on
                       ? "bg-primary-soft text-foreground"
                       : "text-muted-foreground hover:bg-accent hover:text-foreground"
                   }`}
                 >
                   <Icon
-                    className={`h-[18px] w-[18px] shrink-0 ${on ? "text-highlight" : ""}`}
+                    className={`h-5 w-5 shrink-0 ${on ? "text-highlight" : ""}`}
                     aria-hidden="true"
                   />
                   <span className="lat-txt">{label}</span>
@@ -574,12 +574,12 @@ function BarraLateral({ pathname }: { pathname: string }) {
             aria-expanded={!min}
             aria-label={min ? "Expandir menú lateral" : "Contraer menú lateral"}
             title={min ? "Expandir menú" : undefined}
-            className="flex items-center whitespace-nowrap rounded-lg px-[13px] py-2.5 text-sm font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+            className="flex items-center whitespace-nowrap rounded-lg px-3 py-3 text-base font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
           >
             {min ? (
-              <PanelLeftOpen className="h-[18px] w-[18px] shrink-0" aria-hidden="true" />
+              <PanelLeftOpen className="h-5 w-5 shrink-0" aria-hidden="true" />
             ) : (
-              <PanelLeftClose className="h-[18px] w-[18px] shrink-0" aria-hidden="true" />
+              <PanelLeftClose className="h-5 w-5 shrink-0" aria-hidden="true" />
             )}
             <span className="lat-txt">Contraer menú</span>
           </button>
