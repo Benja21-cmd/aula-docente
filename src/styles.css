@@ -17,6 +17,8 @@
 @import "@fontsource/source-serif-4/latin-600.css";
 
 @custom-variant dark (&:is(.dark *));
+/* Menú lateral contraído (escritorio): se activa con html[data-lat="min"], que fija un script antes de pintar. */
+@custom-variant lat-min (html[data-lat="min"] &);
 
 /*
  * Design system.
@@ -99,6 +101,7 @@
 }
 
 :root {
+  --lateral: 17rem;
   --radius: 0.75rem;
   --background: oklch(0.978 0.004 200);
   --surface: oklch(0.953 0.008 200);
@@ -503,5 +506,14 @@ html[data-esp]:not([data-hid]) [data-selector-esp] {
 @keyframes krentia-mostrar {
   to {
     visibility: visible;
+  }
+}
+
+html[data-lat="min"] {
+  --lateral: 4.75rem;
+}
+@media (min-width: 80rem) {
+  .rejilla-lateral {
+    transition: grid-template-columns 0.25s cubic-bezier(0.4, 0, 0.2, 1);
   }
 }

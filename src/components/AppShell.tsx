@@ -7,6 +7,8 @@ import {
   ChevronsUpDown,
   GraduationCap,
   LayoutDashboard,
+  PanelLeftClose,
+  PanelLeftOpen,
   Menu,
   Settings2,
   UserRound,
@@ -133,7 +135,7 @@ function SelectorLateral() {
       data-selector-esp
       title={actual?.name}
       aria-label={actual ? `Especialidad: ${actual.name}. Cambiar` : "Elegir especialidad"}
-      className="group flex items-center gap-3 rounded-xl border border-border px-3 py-2.5 transition-colors hover:border-foreground/40 hover:bg-accent"
+      className="group flex items-center gap-3 rounded-xl border border-border px-3 py-2.5 transition-colors hover:border-foreground/40 hover:bg-accent lat-min:justify-center lat-min:border-transparent lat-min:px-0"
     >
       <span
         aria-hidden="true"
@@ -141,7 +143,7 @@ function SelectorLateral() {
       >
         <GraduationCap className="h-5 w-5" />
       </span>
-      <span className="min-w-0 flex-1">
+      <span className="min-w-0 flex-1 lat-min:hidden">
         <span className="block text-xs text-muted-foreground">
           {actual ? "Estás preparando" : "Aún sin especialidad"}
         </span>
@@ -149,7 +151,10 @@ function SelectorLateral() {
           {actual ? (actual.short ?? actual.name) : "Elige la tuya"}
         </span>
       </span>
-      <ChevronsUpDown className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+      <ChevronsUpDown
+        className="h-4 w-4 shrink-0 text-muted-foreground lat-min:hidden"
+        aria-hidden="true"
+      />
     </Link>
   );
 }
@@ -161,12 +166,13 @@ function RachaLateral() {
     <Link
       to="/progreso"
       onClick={guardia}
-      className="flex items-center gap-2 rounded-lg bg-sun px-3 py-2 text-sun-ink transition-colors hover:bg-sun/70"
+      title={racha === 1 ? "1 día de racha" : `${racha} días de racha`}
+      className="flex items-center gap-2 rounded-lg bg-sun px-3 py-2 text-sun-ink transition-colors hover:bg-sun/70 lat-min:flex-col lat-min:gap-0.5 lat-min:px-0 lat-min:py-2.5"
       aria-label={`Racha de ${racha} días, ${xp} puntos, nivel ${nivel.nivel}`}
     >
       <Llama racha={racha} listo={listo} apagada="text-sun-ink" />
       <span className="text-sm font-bold tabular-nums text-foreground">{racha}</span>
-      <span className="text-xs font-semibold">
+      <span className="text-xs font-semibold lat-min:hidden">
         {racha === 1 ? "día de racha" : "días de racha"}
       </span>
     </Link>
@@ -496,17 +502,36 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
   );
 }
 
+const CLAVE_LATERAL = "krentia.lateral.v1";
+
 function BarraLateral({ pathname }: { pathname: string }) {
   const guardia = useGuardia();
+  // El script del <head> ya dejó puesto data-lat antes de pintar; aquí solo se lee y se alterna.
+  const [min, setMin] = useState(false);
+  useEffect(() => setMin(document.documentElement.getAttribute("data-lat") === "min"), []);
+  const alternar = () => {
+    const siguiente = !min;
+    setMin(siguiente);
+    if (siguiente) document.documentElement.setAttribute("data-lat", "min");
+    else document.documentElement.removeAttribute("data-lat");
+    try {
+      if (siguiente) localStorage.setItem(CLAVE_LATERAL, "min");
+      else localStorage.removeItem(CLAVE_LATERAL);
+    } catch {
+      /* sin almacenamiento: queda contraído solo mientras dure la visita */
+    }
+  };
   return (
-    <aside className="sticky top-0 hidden h-screen flex-col overflow-y-auto border-r border-border bg-card xl:flex">
+    <aside className="sticky top-0 hidden h-screen flex-col overflow-y-auto overflow-x-hidden border-r border-border bg-card xl:flex">
       <Link
         to="/"
-        className="flex h-16 shrink-0 items-center gap-3 border-b border-border px-5"
+        className="flex h-16 shrink-0 items-center gap-3 border-b border-border px-5 lat-min:justify-center lat-min:px-0"
         aria-label="KRENTIA, inicio"
       >
         <Logo size={36} className="shrink-0" />
-        <span className="font-display text-lg font-extrabold tracking-[0.08em]">KRENTIA</span>
+        <span className="font-display text-lg font-extrabold tracking-[0.08em] lat-min:hidden">
+          KRENTIA
+        </span>
       </Link>
 
       <div className="flex flex-1 flex-col gap-6 p-4">
@@ -521,17 +546,18 @@ function BarraLateral({ pathname }: { pathname: string }) {
                 to={to}
                 onClick={guardia}
                 aria-current={on ? "page" : undefined}
-                className={`flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold transition-colors ${
+                title={min ? label : undefined}
+                className={`flex items-center gap-3 whitespace-nowrap rounded-lg px-3 py-2.5 text-sm font-semibold transition-colors lat-min:justify-center lat-min:px-0 ${
                   on
                     ? "bg-primary-soft text-foreground"
                     : "text-muted-foreground hover:bg-accent hover:text-foreground"
                 }`}
               >
                 <Icon
-                  className={`h-[18px] w-[18px] ${on ? "text-highlight" : ""}`}
+                  className={`h-[18px] w-[18px] shrink-0 ${on ? "text-highlight" : ""}`}
                   aria-hidden="true"
                 />
-                {label}
+                <span className="lat-min:hidden">{label}</span>
               </Link>
             );
           })}
@@ -546,23 +572,40 @@ function BarraLateral({ pathname }: { pathname: string }) {
                 to={to}
                 onClick={guardia}
                 aria-current={on ? "page" : undefined}
-                className={`flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold transition-colors ${
+                title={min ? label : undefined}
+                className={`flex items-center gap-3 whitespace-nowrap rounded-lg px-3 py-2.5 text-sm font-semibold transition-colors lat-min:justify-center lat-min:px-0 ${
                   on
                     ? "bg-primary-soft text-foreground"
                     : "text-muted-foreground hover:bg-accent hover:text-foreground"
                 }`}
               >
                 <Icon
-                  className={`h-[18px] w-[18px] ${on ? "text-highlight" : ""}`}
+                  className={`h-[18px] w-[18px] shrink-0 ${on ? "text-highlight" : ""}`}
                   aria-hidden="true"
                 />
-                {label}
+                <span className="lat-min:hidden">{label}</span>
               </Link>
             );
           })}
         </nav>
 
         <RachaLateral />
+
+        <button
+          type="button"
+          onClick={alternar}
+          aria-expanded={!min}
+          aria-label={min ? "Expandir menú lateral" : "Contraer menú lateral"}
+          title={min ? "Expandir menú" : undefined}
+          className="flex items-center gap-3 whitespace-nowrap rounded-lg px-3 py-2.5 text-sm font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-foreground lat-min:justify-center lat-min:px-0"
+        >
+          {min ? (
+            <PanelLeftOpen className="h-[18px] w-[18px] shrink-0" aria-hidden="true" />
+          ) : (
+            <PanelLeftClose className="h-[18px] w-[18px] shrink-0" aria-hidden="true" />
+          )}
+          <span className="lat-min:hidden">Contraer menú</span>
+        </button>
       </div>
     </aside>
   );
@@ -582,7 +625,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   return (
     <div
       className={`min-h-screen bg-background text-foreground ${
-        enEnsayo ? "" : "xl:grid xl:grid-cols-[17rem_minmax(0,1fr)]"
+        enEnsayo ? "" : "rejilla-lateral xl:grid xl:grid-cols-[var(--lateral)_minmax(0,1fr)]"
       }`}
     >
       {!enEnsayo && <BarraLateral pathname={pathname} />}

@@ -130,12 +130,12 @@ function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="es">
       <head>
-        {/* Si la última especialidad elegida no es Logística, el HTML estático (que parte con
+        {/* (También recuerda si el menú lateral quedó contraído.) Si la última especialidad elegida no es Logística, el HTML estático (que parte con
             Logística) se oculta hasta que la página se hidrata, para no mostrar la equivocada. */}
         <script
           dangerouslySetInnerHTML={{
             __html:
-              'try{var e=new URLSearchParams(location.search).get("especialidad")||localStorage.getItem("krentia.especialidad.v1");if(e)document.documentElement.dataset.esp=e}catch(_){}',
+              'try{var e=new URLSearchParams(location.search).get("especialidad")||localStorage.getItem("krentia.especialidad.v1");if(e)document.documentElement.dataset.esp=e;if(localStorage.getItem("krentia.lateral.v1")==="min")document.documentElement.dataset.lat="min"}catch(_){}',
           }}
         />
         <HeadContent />
