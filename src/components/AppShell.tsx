@@ -614,7 +614,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         <BarraSuperior pathname={pathname} enEnsayo={enEnsayo} />
 
         <main
-          className={`mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:px-6 ${
+          className={`ancho-contenido mx-auto w-full flex-1 px-4 py-6 sm:px-6 ${
             enEnsayo || enPractica ? "md:py-6" : "md:py-10"
           } ${enEnsayo ? "" : "pb-28 xl:pb-10"}`}
         >
@@ -623,7 +623,7 @@ export function AppShell({ children }: { children: ReactNode }) {
 
         {!enEnsayo && !enPractica && (
           <footer className="border-t border-border">
-            <div className="mx-auto flex max-w-5xl flex-col gap-3 px-4 pb-28 pt-6 text-sm text-muted-foreground sm:px-6 xl:flex-row xl:items-center xl:justify-between xl:pb-6">
+            <div className="ancho-contenido mx-auto flex flex-col gap-3 px-4 pb-28 pt-6 text-sm text-muted-foreground sm:px-6 xl:flex-row xl:items-center xl:justify-between xl:pb-6">
               <p className="max-w-[60ch] leading-6">
                 Material de estudio, ejercicios y ensayos para preparar la Evaluación de
                 Conocimientos Específicos y Pedagógicos. Plataforma independiente del Ministerio de

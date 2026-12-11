@@ -543,3 +543,16 @@ html[data-lat="min"] .lat-txt {
     transition: none !important;
   }
 }
+
+/* Ancho del contenido: con el menú contraído sobra espacio, así que la página lo aprovecha (y lo devuelve al expandir). */
+.ancho-contenido {
+  max-width: 64rem;
+}
+@media (min-width: 80rem) {
+  .ancho-contenido {
+    transition: max-width 0.55s cubic-bezier(0.45, 0, 0.2, 1);
+  }
+  html[data-lat="min"] .ancho-contenido {
+    max-width: 82rem;
+  }
+}
