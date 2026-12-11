@@ -505,11 +505,14 @@ function BarraLateral({ pathname }: { pathname: string }) {
     <aside className="sticky top-0 hidden h-screen flex-col overflow-y-auto overflow-x-hidden border-r border-border bg-card xl:flex">
       <Link
         to="/"
-        className="flex h-[5.25rem] shrink-0 items-center border-b border-transparent px-5 lat-min:h-16 lat-min:border-border"
+        className="lat-cabecera relative flex h-[5.25rem] shrink-0 items-center border-b border-transparent px-5 lat-min:h-16 lat-min:border-border"
         aria-label="DeProfe!, inicio"
       >
-        <LogoEslogan ancho={208} className="shrink-0 lat-min:hidden" />
-        <Logo size={36} className="hidden shrink-0 lat-min:block" />
+        <LogoEslogan ancho={208} className="lat-logo-completo shrink-0" />
+        <Logo
+          size={36}
+          className="lat-logo-simbolo absolute left-[1.3rem] top-1/2 -translate-y-1/2"
+        />
       </Link>
 
       <div className="flex flex-1 flex-col gap-6 p-4">

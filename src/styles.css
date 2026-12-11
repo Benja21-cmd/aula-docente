@@ -538,8 +538,45 @@ html[data-lat="min"] .lat-txt {
     max-width 0.55s cubic-bezier(0.45, 0, 0.2, 1),
     margin-left 0.55s cubic-bezier(0.45, 0, 0.2, 1);
 }
+/* Logo del menú lateral: se desvanece uno y aparece el otro, en vez de cambiar de golpe mientras el menú aún se mueve. */
+.lat-cabecera {
+  transition:
+    height 0.55s cubic-bezier(0.45, 0, 0.2, 1),
+    border-color 0.55s cubic-bezier(0.45, 0, 0.2, 1);
+}
+.lat-logo-completo {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 0.3s ease 0.2s,
+    visibility 0s linear 0.2s;
+}
+.lat-logo-simbolo {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.15s ease,
+    visibility 0s linear 0.15s;
+}
+html[data-lat="min"] .lat-logo-completo {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.15s ease,
+    visibility 0s linear 0.15s;
+}
+html[data-lat="min"] .lat-logo-simbolo {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 0.3s ease 0.18s,
+    visibility 0s linear 0.18s;
+}
 @media (prefers-reduced-motion: reduce) {
-  .lat-txt {
+  .lat-txt,
+  .lat-cabecera,
+  .lat-logo-completo,
+  .lat-logo-simbolo {
     transition: none !important;
   }
 }
