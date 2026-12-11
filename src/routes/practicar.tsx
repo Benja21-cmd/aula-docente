@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useHidratado } from "@/hooks/use-hidratado";
-import { ArrowRight, RotateCcw } from "lucide-react";
+import { ArrowRight, ChevronDown, RotateCcw } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { entero, enumerado, texto } from "@/lib/busqueda";
 import { useContenido } from "@/lib/especialidad";
@@ -9,7 +9,7 @@ import { ChipEje, PreguntaCard } from "@/components/ecep/PreguntaCard";
 import { usePrecargarImagenes } from "@/components/ecep/usePrecarga";
 import { Button } from "@/components/ui/button";
 import { specialtySearch, type Contenido } from "@/data/catalog";
-import { areaAccent, type AreaId } from "@/data/ecep/areas";
+import { type AreaId } from "@/data/ecep/areas";
 import { conteoPorArea, type Pregunta } from "@/data/bank";
 import { alternarMarca, dominio, registrarRespuesta, useProgreso } from "@/lib/progress";
 import { ordenesPara } from "@/lib/ordenAlternativas";
@@ -238,102 +238,122 @@ function Practica({
           </span>
         </summary>
 
-        <div className="mt-5 space-y-6">
-          <section aria-labelledby="eje" className="space-y-3">
-            <h2 id="eje" className="text-base font-extrabold">
-              Eje temático
-            </h2>
-            <div className="flex flex-wrap gap-2">
-              <Filtro activo={!eje} onClick={() => ir({ eje: undefined })}>
-                Todos
-              </Filtro>
+        <div className="mt-4 divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card">
+          <FilaAjuste etiqueta="Eje temático" id="eje">
+            <Selector
+              id="eje"
+              valor={eje ?? ""}
+              alCambiar={(v) => ir({ eje: v ? (v as AreaId) : undefined })}
+            >
+              <option value="">Todos los ejes</option>
               {c.areas.map((a) => {
                 const d = dominio(
                   progreso,
                   c.puntuables.filter((q) => q.a === a.id).map((q) => q.id),
                 );
                 return (
-                  <Filtro
-                    key={a.id}
-                    activo={eje === a.id}
-                    onClick={() => ir({ eje: a.id })}
-                    color={a.hue}
-                  >
-                    {a.corto}
-                    <span className="ml-1.5 text-[11px] opacity-70">
-                      {d.dominadas}/{porArea[a.id]}
-                    </span>
-                  </Filtro>
+                  <option key={a.id} value={a.id}>
+                    {a.corto} ({d.dominadas}/{porArea[a.id]})
+                  </option>
                 );
               })}
-            </div>
-          </section>
+            </Selector>
+          </FilaAjuste>
 
-          <section aria-labelledby="anio" className="space-y-3">
-            <h2 id="anio" className="text-base font-extrabold">
-              Prueba de un año
-            </h2>
-            <div className="flex flex-wrap gap-2">
-              <Filtro activo={!anio} onClick={() => ir({ anio: undefined })}>
-                Todos los años
-              </Filtro>
+          <FilaAjuste etiqueta="Prueba de un año" id="anio">
+            <Selector
+              id="anio"
+              valor={anio ? String(anio) : ""}
+              alCambiar={(v) => ir({ anio: v ? Number(v) : undefined })}
+            >
+              <option value="">Todos los años</option>
               {c.anios.map((y) => (
-                <Filtro key={y} activo={anio === y} onClick={() => ir({ anio: y })}>
+                <option key={y} value={y}>
                   {y}
-                </Filtro>
+                </option>
               ))}
-            </div>
-          </section>
+            </Selector>
+          </FilaAjuste>
 
-          <section aria-labelledby="cantidad" className="space-y-3">
-            <h2 id="cantidad" className="text-base font-extrabold">
-              Preguntas por ronda
-            </h2>
-            <div className="flex flex-wrap gap-2">
+          <FilaAjuste etiqueta="Preguntas por ronda" id="cantidad">
+            <div
+              role="group"
+              aria-labelledby="cantidad"
+              className="inline-flex rounded-xl bg-muted p-1"
+            >
               {TAMANOS.map((t) => (
-                <Filtro key={t} activo={tam === t} onClick={() => setTam(t)}>
+                <button
+                  key={t}
+                  type="button"
+                  aria-pressed={tam === t}
+                  onClick={() => setTam(t)}
+                  className={`h-9 min-w-14 rounded-lg px-4 text-sm font-bold tabular-nums transition-colors ${
+                    tam === t
+                      ? "bg-highlight text-highlight-foreground"
+                      : "text-muted-foreground hover:text-foreground"
+                  }`}
+                >
                   {t}
-                </Filtro>
+                </button>
               ))}
             </div>
-          </section>
+          </FilaAjuste>
         </div>
       </details>
     </div>
   );
 }
 
-function Filtro({
-  activo,
-  onClick,
+/** Una fila del panel de ajustes: etiqueta a la izquierda y el control a la derecha (arriba en móvil). */
+function FilaAjuste({
+  etiqueta,
+  id,
   children,
-  color,
 }: {
-  activo: boolean;
-  onClick: () => void;
+  etiqueta: string;
+  id: string;
   children: React.ReactNode;
-  color?: number;
 }) {
   return (
-    <button
-      type="button"
-      aria-pressed={activo}
-      onClick={onClick}
-      className={`flex h-10 shrink-0 items-center gap-2 whitespace-nowrap rounded-lg border px-3.5 text-sm font-semibold transition-colors ${
-        activo
-          ? "border-highlight bg-highlight text-highlight-foreground"
-          : "border-border bg-card text-foreground hover:border-highlight/60"
-      }`}
-    >
-      {color !== undefined && (
-        <span
-          aria-hidden="true"
-          className="h-2 w-2 shrink-0 rounded-full"
-          style={{ background: activo ? "currentColor" : areaAccent(color) }}
-        />
-      )}
-      {children}
-    </button>
+    <div className="grid gap-2 p-4 sm:grid-cols-[12rem_1fr] sm:items-center sm:gap-4">
+      <label
+        id={id}
+        htmlFor={id === "cantidad" ? undefined : `${id}-sel`}
+        className="text-sm font-bold"
+      >
+        {etiqueta}
+      </label>
+      <div>{children}</div>
+    </div>
+  );
+}
+
+function Selector({
+  id,
+  valor,
+  alCambiar,
+  children,
+}: {
+  id: string;
+  valor: string;
+  alCambiar: (v: string) => void;
+  children: React.ReactNode;
+}) {
+  return (
+    <div className="relative">
+      <select
+        id={`${id}-sel`}
+        value={valor}
+        onChange={(e) => alCambiar(e.target.value)}
+        className="h-11 w-full cursor-pointer appearance-none rounded-xl border border-border bg-background pl-4 pr-11 text-sm font-semibold outline-none transition-colors hover:border-highlight/60 focus-visible:border-highlight focus-visible:ring-2 focus-visible:ring-highlight/30"
+      >
+        {children}
+      </select>
+      <ChevronDown
+        className="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground"
+        aria-hidden="true"
+      />
+    </div>
   );
 }
 
