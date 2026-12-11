@@ -33,7 +33,7 @@ interface Estado {
   descartado: string;
 }
 
-const CLAVE = "krentia.registro.v1";
+const CLAVE = "deprofe.registro.v1";
 const DIAS_SIN_INSISTIR = 14;
 export const REGISTRO_URL: string = import.meta.env["VITE_REGISTRO_URL"] ?? "";
 /**

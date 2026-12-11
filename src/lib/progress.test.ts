@@ -25,7 +25,7 @@ const vacio = (): Estado => ({
 });
 
 function estadoActual(): Estado {
-  return JSON.parse(localStorage.getItem("krentia.progreso.v1") ?? "null") as Estado;
+  return JSON.parse(localStorage.getItem("deprofe.progreso.v1") ?? "null") as Estado;
 }
 
 describe("racha de días", () => {
@@ -150,7 +150,7 @@ describe("respaldo del progreso", () => {
     expect(importarProgreso("esto no es json").ok).toBe(false);
     expect(importarProgreso(JSON.stringify({ hola: 1 })).ok).toBe(false);
     expect(
-      importarProgreso(JSON.stringify({ formato: "krentia-respaldo", estado: { v: 1, xp: "x" } }))
+      importarProgreso(JSON.stringify({ formato: "deprofe-respaldo", estado: { v: 1, xp: "x" } }))
         .ok,
     ).toBe(false);
     expect(estadoActual()).toEqual(antes);

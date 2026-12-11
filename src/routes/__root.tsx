@@ -136,7 +136,7 @@ function RootShell({ children }: { children: ReactNode }) {
         <script
           dangerouslySetInnerHTML={{
             __html:
-              'try{var e=new URLSearchParams(location.search).get("especialidad")||localStorage.getItem("krentia.especialidad.v1");if(e)document.documentElement.dataset.esp=e;if(localStorage.getItem("krentia.lateral.v1")==="min")document.documentElement.dataset.lat="min"}catch(_){}',
+              'try{var e=new URLSearchParams(location.search).get("especialidad")||localStorage.getItem("deprofe.especialidad.v1");if(e)document.documentElement.dataset.esp=e;if(localStorage.getItem("deprofe.lateral.v1")==="min")document.documentElement.dataset.lat="min"}catch(_){}',
           }}
         />
         <HeadContent />

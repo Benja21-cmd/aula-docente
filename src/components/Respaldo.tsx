@@ -13,7 +13,7 @@ export function Respaldo({ vacio }: { vacio: boolean }) {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `krentia-respaldo-${hoy()}.json`;
+    a.download = `deprofe-respaldo-${hoy()}.json`;
     a.click();
     URL.revokeObjectURL(url);
     setMensaje({ ok: true, texto: "Respaldo descargado. Guárdalo en un lugar seguro." });

@@ -10,7 +10,7 @@ import {
 import { useHidratado } from "@/hooks/use-hidratado";
 import { PILOT_ID } from "@/data/specialties";
 
-const CLAVE = "krentia.especialidad.v1";
+const CLAVE = "deprofe.especialidad.v1";
 const oyentes = new Set<() => void>();
 
 function guardada(): string | null {

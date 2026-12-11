@@ -34,7 +34,7 @@ describe("reportes", () => {
   it("un segundo reporte de la misma pregunta reemplaza al anterior", async () => {
     await reportar(base);
     await reportar({ ...base, motivo: "respuesta", comentario: "" });
-    const guardado = JSON.parse(localStorage.getItem("krentia.reportes.v1") ?? "[]");
+    const guardado = JSON.parse(localStorage.getItem("deprofe.reportes.v1") ?? "[]");
     expect(guardado).toHaveLength(1);
     expect(guardado[0].motivo).toBe("respuesta");
   });

@@ -84,12 +84,12 @@ describe("invitación", () => {
   });
   it("guarda y borra el registro en el dispositivo", () => {
     guardarRegistro(ejemplo);
-    expect(JSON.parse(localStorage.getItem("krentia.registro.v1") ?? "null").registro.nombre).toBe(
+    expect(JSON.parse(localStorage.getItem("deprofe.registro.v1") ?? "null").registro.nombre).toBe(
       "Ana",
     );
     descartarInvitacion("2026-12-09");
     borrarRegistro();
-    const guardado = JSON.parse(localStorage.getItem("krentia.registro.v1") ?? "null");
+    const guardado = JSON.parse(localStorage.getItem("deprofe.registro.v1") ?? "null");
     expect(guardado.registro).toBeNull();
     expect(guardado.descartado).toBe("2026-12-09");
   });

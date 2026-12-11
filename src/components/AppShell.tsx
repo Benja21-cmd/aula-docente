@@ -482,7 +482,7 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
   );
 }
 
-const CLAVE_LATERAL = "krentia.lateral.v1";
+const CLAVE_LATERAL = "deprofe.lateral.v1";
 
 function BarraLateral({ pathname }: { pathname: string }) {
   const guardia = useGuardia();

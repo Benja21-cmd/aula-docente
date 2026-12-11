@@ -46,7 +46,7 @@ export interface Estado {
   fichasVistas: string[];
 }
 
-const CLAVE = "krentia.progreso.v1";
+const CLAVE = "deprofe.progreso.v1";
 const VACIO: Estado = {
   v: 1,
   respuestas: {},
@@ -193,7 +193,7 @@ export function marcarFicha(id: string) {
 
 /* ---------- respaldo ---------- */
 
-const FORMATO = "krentia-respaldo";
+const FORMATO = "deprofe-respaldo";
 
 function esIntento(x: unknown): x is Intento {
   const r = x as Intento;
@@ -240,7 +240,8 @@ export function importarProgreso(texto: string): { ok: true } | { ok: false; mot
     return { ok: false, motivo: "El archivo no se puede leer. ¿Es un respaldo de DeProfe!?" };
   }
   const d = datos as { formato?: string; estado?: unknown };
-  if (d?.formato !== FORMATO) {
+  // También se aceptan los respaldos hechos antes del cambio de nombre.
+  if (d?.formato !== FORMATO && d?.formato !== "krentia-respaldo") {
     return { ok: false, motivo: "Este archivo no es un respaldo de DeProfe!." };
   }
   const valido = validarEstado(d.estado);

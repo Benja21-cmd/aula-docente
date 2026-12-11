@@ -11,7 +11,7 @@ dirección.
 
 ## Activarlo (5 minutos)
 
-1. Crea una hoja de cálculo nueva en Google Sheets (por ejemplo "KRENTIA registros").
+1. Crea una hoja de cálculo nueva en Google Sheets (por ejemplo "DeProfe! registros").
 2. Menú **Extensiones > Apps Script**. Borra lo que haya y pega el contenido de
    `docs/registro-apps-script.gs`. Guarda.
 3. **Implementar > Nueva implementación > Aplicación web**:

@@ -1,5 +1,5 @@
 /**
- * Recibe los registros de KRENTIA ("avísame de mi prueba") y los reportes de preguntas con errores,
+ * Recibe los registros de DeProfe! ("avísame de mi prueba") y los reportes de preguntas con errores,
  * y los guarda en esta hoja de cálculo (pestañas "Registros" y "Reportes").
  * Se pega en Extensiones > Apps Script, desde la hoja de Google donde quieres ver los datos.
  * Guía paso a paso: docs/registro-google-sheets.md
@@ -44,7 +44,7 @@ function doPost(e) {
       guardarReporte(d);
     }
   } catch (err) {
-    // Se ignora lo que no sea un mensaje válido de KRENTIA.
+    // Se ignora lo que no sea un mensaje válido de DeProfe!.
   } finally {
     candado.releaseLock();
   }
@@ -52,7 +52,7 @@ function doPost(e) {
 }
 
 function doGet() {
-  return ContentService.createTextOutput("KRENTIA registro activo");
+  return ContentService.createTextOutput("DeProfe! registro activo");
 }
 
 function obtenerHoja() {

@@ -501,9 +501,9 @@
    esqueleto de carga. */
 html[data-esp]:not([data-hid]) [data-selector-esp] {
   visibility: hidden;
-  animation: krentia-mostrar 0s 2.5s forwards;
+  animation: deprofe-mostrar 0s 2.5s forwards;
 }
-@keyframes krentia-mostrar {
+@keyframes deprofe-mostrar {
   to {
     visibility: visible;
   }

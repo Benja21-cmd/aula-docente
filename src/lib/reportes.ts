@@ -33,7 +33,7 @@ export interface Reporte {
   enviado: boolean;
 }
 
-const CLAVE = "krentia.reportes.v1";
+const CLAVE = "deprofe.reportes.v1";
 const MAX_GUARDADOS = 100;
 
 function leer(): Reporte[] {

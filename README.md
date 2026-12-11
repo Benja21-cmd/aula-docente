@@ -1,4 +1,4 @@
-# Aula Docente (KRENTIA)
+# Aula Docente (DeProfe!)
 
 Plataforma web, pensada también para móvil, para preparar la evaluación de conocimientos que el Ministerio aplica cada año a los docentes (liceos científico-humanistas, liceos técnico-profesionales, escuelas, etc.).
 
@@ -58,7 +58,7 @@ El contenido se consulta siempre a través de `src/data/catalog.ts`, por especia
 
 ### Cosas que conviene saber
 
-- **Los ejes son de KRENTIA**, no oficiales: los archivos del Ministerio no traen un temario por eje, así que las preguntas se agruparon por contenido.
+- **Los ejes son de DeProfe!**, no oficiales: los archivos del Ministerio no traen un temario por eje, así que las preguntas se agruparon por contenido.
 - Cada pregunta trae `v` (verificación contra la planilla oficial de respuestas), `x` (excluida del puntaje) y `obs` (observación para el estudiante). Las preguntas idénticas entre años comparten un grupo `g`.
 - Las preguntas con figuras, tablas o símbolos se muestran como imagen (`m: "i"`); el resto, como texto con opción de ver la imagen original.
 - El progreso no usa cuentas: vive en el navegador de cada persona.
