@@ -575,7 +575,6 @@ html[data-lat="min"] .lat-logo-simbolo {
 }
 @media (prefers-reduced-motion: reduce) {
   .rejilla-lateral,
-  .ancho-contenido,
   .lat-txt,
   .lat-cabecera,
   .lat-logo-completo,
@@ -584,21 +583,8 @@ html[data-lat="min"] .lat-logo-simbolo {
   }
 }
 
-/* Ancho del contenido: con el menú contraído sobra espacio, así que la página lo aprovecha (y lo devuelve al expandir). */
+/* Ancho del contenido: las páginas usan casi todo el espacio y se adaptan al abrir o contraer el menú. */
 .ancho-contenido {
-  max-width: 64rem;
-}
-@media (min-width: 80rem) {
-  .ancho-contenido {
-    transition: max-width 0.55s cubic-bezier(0.45, 0, 0.2, 1);
-  }
-  html[data-lat="min"] .ancho-contenido {
-    max-width: 82rem;
-  }
-}
-
-/* Páginas para elegir especialidad: usan casi todo el ancho disponible. */
-.ancho-amplio {
   max-width: 96rem;
 }
 

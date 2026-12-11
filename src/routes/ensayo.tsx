@@ -249,7 +249,7 @@ function Portada({
     sel === "guiado" ? (diagnostico ? "Primer ensayo" : "Ensayo guiado") : `Prueba ${sel}`;
 
   return (
-    <div className="mx-auto max-w-2xl space-y-8">
+    <div className="max-w-5xl space-y-8">
       <header className="space-y-3">
         <h1 className="text-4xl sm:text-5xl">Ensayo de 60 preguntas</h1>
         <p className="max-w-[50ch] text-muted-foreground">
@@ -401,7 +401,7 @@ function Rindiendo({
   const poco = restante <= 300;
 
   return (
-    <div className="mx-auto space-y-3">
+    <div className="mx-auto max-w-5xl space-y-3">
       <div className="sticky top-14 z-20 -mx-4 flex items-center gap-4 border-b border-border bg-background px-4 py-2 sm:mx-0 xl:top-16">
         <span
           className={`flex items-center gap-1.5 text-xl font-extrabold tabular-nums ${
@@ -708,7 +708,7 @@ function Resultados({
     const q = preguntas[revisando]!;
     const r = respuestas[q.id];
     return (
-      <div className="mx-auto space-y-3">
+      <div className="mx-auto max-w-5xl space-y-3">
         <div className="flex items-center justify-between gap-3">
           <button
             type="button"

@@ -603,8 +603,6 @@ export function AppShell({ children }: { children: ReactNode }) {
   const enPractica = pathname.startsWith("/practicar");
   const guardia = useGuardia();
   const sinEleccion = useSinEleccion();
-  // Las páginas para elegir especialidad aprovechan todo el ancho disponible.
-  const ancho = pathname.startsWith("/especialidades") ? "ancho-amplio" : "ancho-contenido";
   // Sin especialidad elegida, las páginas que dependen de ella no se abren.
   const bloqueada = sinEleccion && RUTAS_CON_ESPECIALIDAD.some((r) => pathname.startsWith(r));
 
@@ -620,7 +618,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         <BarraSuperior pathname={pathname} enEnsayo={enEnsayo} />
 
         <main
-          className={`${ancho} mx-auto w-full flex-1 px-4 py-6 sm:px-6 ${
+          className={`ancho-contenido mx-auto w-full flex-1 px-4 py-6 sm:px-6 ${
             enEnsayo || enPractica ? "md:py-6" : "md:py-10"
           } ${enEnsayo ? "" : "pb-28 xl:pb-10"}`}
         >
@@ -629,9 +627,7 @@ export function AppShell({ children }: { children: ReactNode }) {
 
         {!enEnsayo && !enPractica && (
           <footer className="border-t border-border">
-            <div
-              className={`${ancho} mx-auto flex flex-col gap-3 px-4 pb-28 pt-6 text-sm text-muted-foreground sm:px-6 xl:flex-row xl:items-center xl:justify-between xl:pb-6`}
-            >
+            <div className="ancho-contenido mx-auto flex flex-col gap-3 px-4 pb-28 pt-6 text-sm text-muted-foreground sm:px-6 xl:flex-row xl:items-center xl:justify-between xl:pb-6">
               <p className="max-w-[60ch] leading-6">
                 Material de estudio, ejercicios y ensayos para preparar la Evaluación de
                 Conocimientos Específicos y Pedagógicos. Plataforma independiente del Ministerio de

@@ -172,7 +172,7 @@ function Practica({
   ];
 
   return (
-    <div className="mx-auto max-w-2xl space-y-8">
+    <div className="max-w-5xl space-y-8">
       <header className="space-y-2">
         <h1 className="text-4xl sm:text-5xl">Practicar</h1>
         <p className="text-muted-foreground">
@@ -437,7 +437,7 @@ function Ronda({
   const aciertos = resultados.filter((r) => r.ok).length;
 
   return (
-    <div className="mx-auto space-y-3">
+    <div className="mx-auto max-w-5xl space-y-3">
       <div className="flex items-center gap-3">
         <button
           type="button"
@@ -525,7 +525,7 @@ function Resumen({
         : "Cada error enseña algo";
 
   return (
-    <div className="mx-auto max-w-2xl space-y-10">
+    <div className="max-w-5xl space-y-10">
       <section className="space-y-5">
         <p className="flex items-baseline gap-2 leading-none">
           <span className="text-8xl font-extrabold tabular-nums tracking-tighter">{aciertos}</span>
