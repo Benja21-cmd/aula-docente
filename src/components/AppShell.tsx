@@ -80,11 +80,10 @@ function useLogros() {
   return { racha, xp, nivel: nivelDe(xp), listo };
 }
 
-/** Llama y puntos en la barra superior de pantallas chicas; aparecen cuando hay algo que mostrar. */
+/** Llama y puntos siempre a la vista en la barra superior de pantallas chicas (ya no van dentro del menú). */
 function Insignias() {
   const { racha, xp, nivel, listo } = useLogros();
   const guardia = useGuardia();
-  if (racha === 0 && xp === 0) return null;
   return (
     <Link
       to="/progreso"
@@ -96,7 +95,7 @@ function Insignias() {
         <Llama racha={racha} listo={listo} />
         <span className={racha > 0 ? "text-flame" : "text-muted-foreground"}>{racha}</span>
       </span>
-      <span className="flex items-center gap-1 text-foreground max-[419px]:hidden">
+      <span className="flex items-center gap-1 text-foreground">
         <Zap className="h-4 w-4" aria-hidden="true" />
         {xp}
       </span>
@@ -364,11 +363,6 @@ function MenuMovil() {
             <ChevronsUpDown className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
           </Link>
         </SheetClose>
-
-        {/* Un toque en las píldoras lleva a Progreso, así que también cierra el menú. */}
-        <div onClick={() => setAbierto(false)}>
-          <Pildoras />
-        </div>
 
         <nav aria-label="Más opciones" className="-mx-1 flex flex-col">
           <SheetClose asChild>
