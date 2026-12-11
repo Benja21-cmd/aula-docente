@@ -41,6 +41,7 @@ import {
   digitosCelular,
   type Registro,
 } from "@/lib/registro";
+import { useHidratado } from "@/hooks/use-hidratado";
 import { useSinEleccion } from "@/lib/especialidad";
 import { useProgreso } from "@/lib/progress";
 import { reintentarReportes } from "@/lib/reportes";
@@ -578,46 +579,32 @@ export function InvitacionRegistro({
   );
 }
 
-const CLAVE_SESION = "krentia.invitacion.sesion";
-
 /**
- * En el celular (donde no hay campanita en la barra) la invitación aparece sola, una vez por visita,
- * después de unos segundos y nunca encima de una práctica o un ensayo. Si la persona la cierra, se le
- * avisa que no volverá a salir por 14 días y dónde puede dejar sus datos cuando quiera.
+ * La invitación aparece sola apenas la persona entra a Resumen con su especialidad ya elegida, en
+ * cualquier dispositivo: necesitamos esos datos. Solo se va si deja sus datos o la cierra; en ese caso
+ * se avisa que no volverá a salir por 14 días y dónde puede dejarlos cuando quiera. Si recarga sin
+ * responder, vuelve a salir.
  */
 export function InvitacionAutomatica() {
   const e = useRegistro();
   const abierto = useRegistroAbierto();
   const sinEleccion = useSinEleccion();
+  const hidratado = useHidratado();
   const pathname = useRouterState({ select: (st) => st.location.pathname });
   const [fase, setFase] = useState<"cerrada" | "invita" | "oculta">("cerrada");
-  const ahora = useRef({ e, abierto, sinEleccion, pathname });
-  ahora.current = { e, abierto, sinEleccion, pathname };
+  const yaSalio = useRef(false);
 
+  const enResumen = pathname === "/" || pathname === "";
+  const toca = hidratado && enResumen && !sinEleccion && !abierto && invitar(e, hoyLocal());
   useEffect(() => {
-    if (!window.matchMedia("(max-width: 1279px)").matches) return;
-    try {
-      if (sessionStorage.getItem(CLAVE_SESION)) return;
-    } catch {
-      /* sin almacenamiento: puede repetirse al recargar */
-    }
-    const inicio = Date.now();
-    const t = window.setInterval(() => {
-      if (Date.now() - inicio < 15_000) return;
-      const r = ahora.current;
-      if (r.abierto || r.sinEleccion) return;
-      if (/\/(ensayo|practicar|especialidades)(\/|$)/.test(r.pathname)) return;
-      window.clearInterval(t);
-      if (!invitar(r.e, hoyLocal())) return;
-      try {
-        sessionStorage.setItem(CLAVE_SESION, "1");
-      } catch {
-        /* nada */
-      }
+    if (!toca || yaSalio.current) return;
+    // Un respiro para que la página termine de cargar antes de mostrarla.
+    const t = window.setTimeout(() => {
+      yaSalio.current = true;
       setFase("invita");
-    }, 3000);
-    return () => window.clearInterval(t);
-  }, []);
+    }, 800);
+    return () => window.clearTimeout(t);
+  }, [toca]);
 
   const ocultar = () => {
     descartarInvitacion(hoyLocal());
