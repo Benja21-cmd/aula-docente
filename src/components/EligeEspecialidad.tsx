@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Link } from "@tanstack/react-router";
 import { GraduationCap, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -16,21 +17,21 @@ export const RUTAS_CON_ESPECIALIDAD = [
 /** Lo que se ve en lugar de una página bloqueada (por ejemplo, al abrir el enlace directo). */
 export function EligeEspecialidad() {
   return (
-    <section className="max-w-xl space-y-5 rounded-2xl bg-sky p-6 sm:p-8">
+    <section className="mx-auto flex min-h-[60vh] max-w-lg flex-col items-center justify-center gap-6 py-10 text-center">
       <span
         aria-hidden="true"
-        className="flex h-11 w-11 items-center justify-center rounded-xl bg-card/70"
+        className="flex h-20 w-20 items-center justify-center rounded-full bg-sky text-foreground"
       >
-        <GraduationCap className="h-6 w-6" />
+        <GraduationCap className="h-9 w-9" />
       </span>
-      <div className="space-y-2">
+      <div className="space-y-3">
         <h1 className="text-3xl sm:text-4xl">Primero elige tu especialidad</h1>
-        <p className="text-muted-foreground">
-          Cada especialidad tiene sus propias preguntas, ensayos y progreso. Elige la tuya para
-          poder entrar aquí.
+        <p className="text-balance text-muted-foreground">
+          Cada especialidad tiene sus propias preguntas, ensayos y progreso. Elige la tuya y podrás
+          entrar aquí.
         </p>
       </div>
-      <Button asChild variant="highlight" className="h-12 px-6 text-base">
+      <Button asChild variant="highlight" className="h-12 px-8 text-base">
         <Link to="/especialidades" search={{}}>
           Elegir mi especialidad
         </Link>
@@ -39,37 +40,58 @@ export function EligeEspecialidad() {
   );
 }
 
-/** Aviso que aparece al tocar un acceso del menú sin haber elegido especialidad. */
+/** Aviso al tocar un acceso del menú sin haber elegido especialidad: tarjeta al centro de la pantalla. */
 export function AvisoEleccion() {
   const visible = useAvisoEleccion();
+  useEffect(() => {
+    if (!visible) return;
+    const alTeclear = (e: KeyboardEvent) => e.key === "Escape" && cerrarAviso();
+    window.addEventListener("keydown", alTeclear);
+    return () => window.removeEventListener("keydown", alTeclear);
+  }, [visible]);
   if (!visible) return null;
   return (
-    <div
-      role="alert"
-      className="fixed inset-x-4 top-20 z-[70] mx-auto flex max-w-md items-start gap-3 rounded-2xl border border-border bg-card p-4 shadow-lg"
-    >
-      <div className="min-w-0 flex-1 space-y-2">
-        <p className="font-bold">Primero elige tu especialidad</p>
-        <p className="text-sm text-muted-foreground">
-          Sin elegirla no podemos mostrarte las preguntas ni el progreso que te corresponden.
-        </p>
-        <Link
-          to="/especialidades"
-          search={{}}
-          onClick={cerrarAviso}
-          className="inline-block text-sm font-bold underline decoration-2 underline-offset-4 hover:decoration-highlight"
-        >
-          Elegir mi especialidad
-        </Link>
-      </div>
+    <div className="fixed inset-0 z-[70] flex items-center justify-center p-5">
       <button
         type="button"
-        onClick={cerrarAviso}
         aria-label="Cerrar aviso"
-        className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-muted-foreground hover:bg-accent"
+        tabIndex={-1}
+        onClick={cerrarAviso}
+        className="absolute inset-0 cursor-default bg-foreground/25 backdrop-blur-[2px]"
+      />
+      <div
+        role="alertdialog"
+        aria-labelledby="aviso-eleccion-titulo"
+        className="relative flex w-full max-w-sm flex-col items-center gap-5 rounded-3xl bg-card p-7 text-center shadow-2xl animate-in fade-in zoom-in-95 duration-200"
       >
-        <X className="h-4 w-4" aria-hidden="true" />
-      </button>
+        <button
+          type="button"
+          onClick={cerrarAviso}
+          aria-label="Cerrar aviso"
+          className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full text-muted-foreground hover:bg-accent"
+        >
+          <X className="h-4 w-4" aria-hidden="true" />
+        </button>
+        <span
+          aria-hidden="true"
+          className="flex h-16 w-16 items-center justify-center rounded-full bg-sky text-foreground"
+        >
+          <GraduationCap className="h-8 w-8" />
+        </span>
+        <div className="space-y-2">
+          <h2 id="aviso-eleccion-titulo" className="text-2xl">
+            Primero elige tu especialidad
+          </h2>
+          <p className="text-balance text-sm text-muted-foreground">
+            Sin ella no podemos mostrarte las preguntas ni el progreso que te corresponden.
+          </p>
+        </div>
+        <Button asChild variant="highlight" className="h-12 w-full text-base">
+          <Link to="/especialidades" search={{}} onClick={cerrarAviso}>
+            Elegir mi especialidad
+          </Link>
+        </Button>
+      </div>
     </div>
   );
 }
