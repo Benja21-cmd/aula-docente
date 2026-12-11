@@ -135,7 +135,7 @@ function SelectorLateral() {
       data-selector-esp
       title={actual?.name}
       aria-label={actual ? `Especialidad: ${actual.name}. Cambiar` : "Elegir especialidad"}
-      className="group flex items-center gap-3 rounded-xl border border-border px-3 py-2.5 transition-colors hover:border-foreground/40 hover:bg-accent lat-min:justify-center lat-min:border-transparent lat-min:px-0"
+      className="group flex items-center overflow-hidden rounded-xl border border-border px-3 py-2.5 transition-colors hover:border-foreground/40 hover:bg-accent lat-min:border-transparent lat-min:px-[3px]"
     >
       <span
         aria-hidden="true"
@@ -143,7 +143,7 @@ function SelectorLateral() {
       >
         <GraduationCap className="h-5 w-5" />
       </span>
-      <span className="min-w-0 flex-1 lat-min:hidden">
+      <span className="lat-txt min-w-0 flex-1">
         <span className="block text-xs text-muted-foreground">
           {actual ? "Estás preparando" : "Aún sin especialidad"}
         </span>
@@ -152,29 +152,9 @@ function SelectorLateral() {
         </span>
       </span>
       <ChevronsUpDown
-        className="h-4 w-4 shrink-0 text-muted-foreground lat-min:hidden"
+        className="lat-txt h-4 w-4 shrink-0 text-muted-foreground"
         aria-hidden="true"
       />
-    </Link>
-  );
-}
-
-function RachaLateral() {
-  const { racha, xp, nivel, listo } = useLogros();
-  const guardia = useGuardia();
-  return (
-    <Link
-      to="/progreso"
-      onClick={guardia}
-      title={racha === 1 ? "1 día de racha" : `${racha} días de racha`}
-      className="flex items-center gap-2 rounded-lg bg-sun px-3 py-2 text-sun-ink transition-colors hover:bg-sun/70 lat-min:flex-col lat-min:gap-0.5 lat-min:px-0 lat-min:py-2.5"
-      aria-label={`Racha de ${racha} días, ${xp} puntos, nivel ${nivel.nivel}`}
-    >
-      <Llama racha={racha} listo={listo} apagada="text-sun-ink" />
-      <span className="text-sm font-bold tabular-nums text-foreground">{racha}</span>
-      <span className="text-xs font-semibold lat-min:hidden">
-        {racha === 1 ? "día de racha" : "días de racha"}
-      </span>
     </Link>
   );
 }
@@ -525,11 +505,11 @@ function BarraLateral({ pathname }: { pathname: string }) {
     <aside className="sticky top-0 hidden h-screen flex-col overflow-y-auto overflow-x-hidden border-r border-border bg-card xl:flex">
       <Link
         to="/"
-        className="flex h-16 shrink-0 items-center gap-3 border-b border-border px-5 lat-min:justify-center lat-min:px-0"
+        className="flex h-16 shrink-0 items-center border-b border-border px-5"
         aria-label="KRENTIA, inicio"
       >
         <Logo size={36} className="shrink-0" />
-        <span className="font-display text-lg font-extrabold tracking-[0.08em] lat-min:hidden">
+        <span className="lat-txt font-display text-lg font-extrabold tracking-[0.08em]">
           KRENTIA
         </span>
       </Link>
@@ -547,7 +527,7 @@ function BarraLateral({ pathname }: { pathname: string }) {
                 onClick={guardia}
                 aria-current={on ? "page" : undefined}
                 title={min ? label : undefined}
-                className={`flex items-center gap-3 whitespace-nowrap rounded-lg px-3 py-2.5 text-sm font-semibold transition-colors lat-min:justify-center lat-min:px-0 ${
+                className={`flex items-center whitespace-nowrap rounded-lg px-[13px] py-2.5 text-sm font-semibold transition-colors ${
                   on
                     ? "bg-primary-soft text-foreground"
                     : "text-muted-foreground hover:bg-accent hover:text-foreground"
@@ -557,55 +537,55 @@ function BarraLateral({ pathname }: { pathname: string }) {
                   className={`h-[18px] w-[18px] shrink-0 ${on ? "text-highlight" : ""}`}
                   aria-hidden="true"
                 />
-                <span className="lat-min:hidden">{label}</span>
+                <span className="lat-txt">{label}</span>
               </Link>
             );
           })}
         </nav>
 
-        <nav aria-label="Cuenta" className="flex flex-col gap-1 border-t border-border pt-4">
-          {SECUNDARIAS.map(({ to, label, icon: Icon }) => {
-            const on = activa(pathname, to);
-            return (
-              <Link
-                key={to}
-                to={to}
-                onClick={guardia}
-                aria-current={on ? "page" : undefined}
-                title={min ? label : undefined}
-                className={`flex items-center gap-3 whitespace-nowrap rounded-lg px-3 py-2.5 text-sm font-semibold transition-colors lat-min:justify-center lat-min:px-0 ${
-                  on
-                    ? "bg-primary-soft text-foreground"
-                    : "text-muted-foreground hover:bg-accent hover:text-foreground"
-                }`}
-              >
-                <Icon
-                  className={`h-[18px] w-[18px] shrink-0 ${on ? "text-highlight" : ""}`}
-                  aria-hidden="true"
-                />
-                <span className="lat-min:hidden">{label}</span>
-              </Link>
-            );
-          })}
-        </nav>
+        <div className="flex flex-col gap-1 border-t border-border pt-4">
+          <nav aria-label="Cuenta" className="flex flex-col gap-1">
+            {SECUNDARIAS.map(({ to, label, icon: Icon }) => {
+              const on = activa(pathname, to);
+              return (
+                <Link
+                  key={to}
+                  to={to}
+                  onClick={guardia}
+                  aria-current={on ? "page" : undefined}
+                  title={min ? label : undefined}
+                  className={`flex items-center whitespace-nowrap rounded-lg px-[13px] py-2.5 text-sm font-semibold transition-colors ${
+                    on
+                      ? "bg-primary-soft text-foreground"
+                      : "text-muted-foreground hover:bg-accent hover:text-foreground"
+                  }`}
+                >
+                  <Icon
+                    className={`h-[18px] w-[18px] shrink-0 ${on ? "text-highlight" : ""}`}
+                    aria-hidden="true"
+                  />
+                  <span className="lat-txt">{label}</span>
+                </Link>
+              );
+            })}
+          </nav>
 
-        <RachaLateral />
-
-        <button
-          type="button"
-          onClick={alternar}
-          aria-expanded={!min}
-          aria-label={min ? "Expandir menú lateral" : "Contraer menú lateral"}
-          title={min ? "Expandir menú" : undefined}
-          className="flex items-center gap-3 whitespace-nowrap rounded-lg px-3 py-2.5 text-sm font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-foreground lat-min:justify-center lat-min:px-0"
-        >
-          {min ? (
-            <PanelLeftOpen className="h-[18px] w-[18px] shrink-0" aria-hidden="true" />
-          ) : (
-            <PanelLeftClose className="h-[18px] w-[18px] shrink-0" aria-hidden="true" />
-          )}
-          <span className="lat-min:hidden">Contraer menú</span>
-        </button>
+          <button
+            type="button"
+            onClick={alternar}
+            aria-expanded={!min}
+            aria-label={min ? "Expandir menú lateral" : "Contraer menú lateral"}
+            title={min ? "Expandir menú" : undefined}
+            className="flex items-center whitespace-nowrap rounded-lg px-[13px] py-2.5 text-sm font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+          >
+            {min ? (
+              <PanelLeftOpen className="h-[18px] w-[18px] shrink-0" aria-hidden="true" />
+            ) : (
+              <PanelLeftClose className="h-[18px] w-[18px] shrink-0" aria-hidden="true" />
+            )}
+            <span className="lat-txt">Contraer menú</span>
+          </button>
+        </div>
       </div>
     </aside>
   );

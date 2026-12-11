@@ -512,8 +512,34 @@ html[data-esp]:not([data-hid]) [data-selector-esp] {
 html[data-lat="min"] {
   --lateral: 4.75rem;
 }
+/* Contracción suave: el ancho cede despacio y los textos se desvanecen antes de que se acabe el sitio. */
 @media (min-width: 80rem) {
   .rejilla-lateral {
-    transition: grid-template-columns 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: grid-template-columns 0.55s cubic-bezier(0.45, 0, 0.2, 1);
+  }
+}
+.lat-txt {
+  margin-left: 0.75rem;
+  max-width: 16rem;
+  overflow: hidden;
+  opacity: 1;
+  transition:
+    opacity 0.3s ease 0.12s,
+    max-width 0.55s cubic-bezier(0.45, 0, 0.2, 1),
+    margin-left 0.55s cubic-bezier(0.45, 0, 0.2, 1);
+}
+html[data-lat="min"] .lat-txt {
+  margin-left: 0;
+  max-width: 0;
+  opacity: 0;
+  white-space: nowrap;
+  transition:
+    opacity 0.15s ease,
+    max-width 0.55s cubic-bezier(0.45, 0, 0.2, 1),
+    margin-left 0.55s cubic-bezier(0.45, 0, 0.2, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .lat-txt {
+    transition: none !important;
   }
 }
