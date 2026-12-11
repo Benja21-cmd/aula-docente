@@ -5,7 +5,6 @@ import {
   BookOpen,
   CalendarDays,
   ChevronsUpDown,
-  Flame,
   GraduationCap,
   LayoutDashboard,
   Menu,
@@ -17,6 +16,7 @@ import {
   Zap,
 } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
+import { Llama } from "@/components/Llama";
 import { Logo } from "@/components/Logo";
 import { RegistroGlobal } from "@/components/Registro";
 import {
@@ -75,12 +75,12 @@ function useLogros() {
   useEffect(() => setListo(true), []);
   const racha = listo ? rachaDias(p.dias) : 0;
   const xp = listo ? p.xp : 0;
-  return { racha, xp, nivel: nivelDe(xp) };
+  return { racha, xp, nivel: nivelDe(xp), listo };
 }
 
 /** Llama y puntos en la barra superior de pantallas chicas; aparecen cuando hay algo que mostrar. */
 function Insignias() {
-  const { racha, xp, nivel } = useLogros();
+  const { racha, xp, nivel, listo } = useLogros();
   const guardia = useGuardia();
   if (racha === 0 && xp === 0) return null;
   return (
@@ -90,11 +90,9 @@ function Insignias() {
       className="flex items-center gap-3 text-sm font-bold tabular-nums"
       aria-label={`Racha de ${racha} días, ${xp} puntos, nivel ${nivel.nivel}`}
     >
-      <span
-        className={`flex items-center gap-1 ${racha > 0 ? "text-flame" : "text-muted-foreground"}`}
-      >
-        <Flame className="h-4 w-4" aria-hidden="true" />
-        {racha}
+      <span className="flex items-center gap-1">
+        <Llama racha={racha} listo={listo} />
+        <span className={racha > 0 ? "text-flame" : "text-muted-foreground"}>{racha}</span>
       </span>
       <span className="flex items-center gap-1 text-foreground max-[419px]:hidden">
         <Zap className="h-4 w-4" aria-hidden="true" />
@@ -157,7 +155,7 @@ function SelectorLateral() {
 }
 
 function RachaLateral() {
-  const { racha, xp, nivel } = useLogros();
+  const { racha, xp, nivel, listo } = useLogros();
   const guardia = useGuardia();
   return (
     <Link
@@ -166,10 +164,7 @@ function RachaLateral() {
       className="flex items-center gap-2 rounded-lg bg-sun px-3 py-2 text-sun-ink transition-colors hover:bg-sun/70"
       aria-label={`Racha de ${racha} días, ${xp} puntos, nivel ${nivel.nivel}`}
     >
-      <Flame
-        className={`h-4 w-4 shrink-0 ${racha > 0 ? "text-flame" : "text-sun-ink"}`}
-        aria-hidden="true"
-      />
+      <Llama racha={racha} listo={listo} apagada="text-sun-ink" />
       <span className="text-sm font-bold tabular-nums text-foreground">{racha}</span>
       <span className="text-xs font-semibold">
         {racha === 1 ? "día de racha" : "días de racha"}
@@ -237,7 +232,7 @@ function BotonRecordatorio() {
 
 /** Racha y puntos como píldoras de color, con el mismo significado que en la barra lateral. */
 function Pildoras() {
-  const { racha, xp } = useLogros();
+  const { racha, xp, listo } = useLogros();
   const guardia = useGuardia();
   return (
     <Link
@@ -251,7 +246,7 @@ function Pildoras() {
           racha > 0 ? "bg-sun text-flame" : "bg-muted text-muted-foreground"
         }`}
       >
-        <Flame className="h-4 w-4" aria-hidden="true" />
+        <Llama racha={racha} listo={listo} apagada="" />
         {racha}
       </span>
       <span className="flex h-8 items-center gap-1.5 rounded-lg bg-sky px-2.5 text-sm font-bold tabular-nums text-sky-ink">
