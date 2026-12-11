@@ -548,8 +548,8 @@ html[data-lat="min"] .lat-txt {
   opacity: 1;
   visibility: visible;
   transition:
-    opacity 0.3s ease 0.2s,
-    visibility 0s linear 0.2s;
+    opacity 0.25s ease 0.3s,
+    visibility 0s linear 0.3s;
 }
 .lat-logo-simbolo {
   opacity: 0;
