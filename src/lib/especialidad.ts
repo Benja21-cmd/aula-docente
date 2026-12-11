@@ -60,21 +60,32 @@ export function useEspecialidadActiva(): string {
 }
 
 /**
- * Verdadero cuando ya se hidrató y la persona aún no eligió especialidad: ni viene una en el
- * enlace (?especialidad=…) ni hay una recordada en este dispositivo. La portada la manda a elegir.
+ * Lo que la persona eligió: la del enlace (?especialidad=…) o la recordada en este dispositivo.
+ * `listo` es falso hasta hidratar (el HTML estático no sabe qué eligió); `id` es null si aún no
+ * eligió ninguna. No hay especialidad por defecto: quien no eligió no está estudiando ninguna.
  */
-export function useSinEleccion(): boolean {
+function useEleccion(): { listo: boolean; id: string | null } {
   const enUrl = useRouterState({
     select: (s) => (s.location.search as { especialidad?: unknown }).especialidad,
   });
   const recordada = useSyncExternalStore(suscribir, guardada, () => "pendiente");
   const hidratado = useHidratado();
-  return (
-    hidratado &&
-    recordada !== "pendiente" &&
-    !valida(typeof enUrl === "string" ? enUrl : undefined) &&
-    !valida(recordada)
-  );
+  const listo = hidratado && recordada !== "pendiente";
+  const id = listo
+    ? (valida(typeof enUrl === "string" ? enUrl : undefined) ?? valida(recordada) ?? null)
+    : null;
+  return { listo, id };
+}
+
+/** Verdadero cuando ya se hidrató y la persona aún no eligió especialidad. */
+export function useSinEleccion(): boolean {
+  const { listo, id } = useEleccion();
+  return listo && id === null;
+}
+
+/** La especialidad elegida, o null si todavía no eligió (o aún no se hidrata). */
+export function useEspecialidadElegida(): string | null {
+  return useEleccion().id;
 }
 
 /**

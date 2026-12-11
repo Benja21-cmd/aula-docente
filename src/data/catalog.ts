@@ -121,7 +121,7 @@ export function cargarContenido(id: string): Promise<Contenido> {
 if (typeof window !== "undefined") {
   try {
     const enlace = new URLSearchParams(window.location.search).get("especialidad");
-    const id = enlace ?? window.localStorage.getItem("krentia.especialidad.v1") ?? PILOT_ID;
+    const id = enlace ?? window.localStorage.getItem("krentia.especialidad.v1");
     if (id && CARGADORES[id]) void cargarContenido(id);
   } catch {
     // Sin almacenamiento o sin red: el banco se pedirá cuando se necesite.

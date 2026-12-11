@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { getStudyContent } from "@/data/catalog";
 import { NIVELES, nivelPorId, PROXIMAMENTE, type Nivel, type NivelId } from "@/data/niveles";
 import { SPECIALTIES } from "@/data/specialties";
-import { elegirEspecialidad, useEspecialidadActiva } from "@/lib/especialidad";
+import { elegirEspecialidad, useEspecialidadElegida } from "@/lib/especialidad";
 
 export const Route = createFileRoute("/especialidades/")({
   validateSearch: (
@@ -130,7 +130,7 @@ function Niveles() {
 }
 
 function VistaNivel({ nivel }: { nivel: Nivel }) {
-  const actual = useEspecialidadActiva();
+  const actual = useEspecialidadElegida();
   const navigate = useNavigate();
   const [busca, setBusca] = useState("");
   const [todas, setTodas] = useState(false);

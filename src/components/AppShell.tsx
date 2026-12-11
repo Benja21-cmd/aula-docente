@@ -1,4 +1,5 @@
 import { Link, useRouterState } from "@tanstack/react-router";
+import type { MouseEvent } from "react";
 import {
   Bell,
   BookOpen,
@@ -34,8 +35,14 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import { PILOT_ID, SPECIALTIES } from "@/data/specialties";
-import { useEspecialidadActiva } from "@/lib/especialidad";
+import {
+  AvisoEleccion,
+  EligeEspecialidad,
+  RUTAS_CON_ESPECIALIDAD,
+} from "@/components/EligeEspecialidad";
+import { SPECIALTIES } from "@/data/specialties";
+import { avisarEleccion } from "@/lib/avisoEleccion";
+import { useEspecialidadElegida, useSinEleccion } from "@/lib/especialidad";
 import { useEnExamen } from "@/lib/modoExamen";
 import { nivelDe, rachaDias, useProgreso } from "@/lib/progress";
 import { abrirRegistro, diasHasta, useRegistro, useRegistroActivo } from "@/lib/registro";
@@ -74,10 +81,12 @@ function useLogros() {
 /** Llama y puntos en la barra superior de pantallas chicas; aparecen cuando hay algo que mostrar. */
 function Insignias() {
   const { racha, xp, nivel } = useLogros();
+  const guardia = useGuardia();
   if (racha === 0 && xp === 0) return null;
   return (
     <Link
       to="/progreso"
+      onClick={guardia}
       className="flex items-center gap-3 text-sm font-bold tabular-nums"
       aria-label={`Racha de ${racha} días, ${xp} puntos, nivel ${nivel.nivel}`}
     >
@@ -95,25 +104,37 @@ function Insignias() {
   );
 }
 
-/** Especialidad que se está estudiando; al tocarla se llega a la lista para cambiarla. */
+/** Especialidad elegida; undefined mientras no haya elegido ninguna (no hay una por defecto). */
 function useActual() {
-  const id = useEspecialidadActiva();
+  const id = useEspecialidadElegida();
   useEffect(() => {
     document.documentElement.dataset["hid"] = "1";
   }, []);
-  return SPECIALTIES.find((e) => e.id === id) ?? SPECIALTIES.find((e) => e.id === PILOT_ID);
+  return SPECIALTIES.find((e) => e.id === id);
+}
+
+/**
+ * Sin especialidad elegida no se puede entrar a las páginas que dependen de ella: el toque no
+ * navega y muestra un aviso que lleva a elegir.
+ */
+function useGuardia() {
+  const sinEleccion = useSinEleccion();
+  return (e: MouseEvent) => {
+    if (!sinEleccion) return;
+    e.preventDefault();
+    avisarEleccion();
+  };
 }
 
 /** Tarjeta de la barra lateral: qué especialidad se prepara y cómo cambiarla. */
 function SelectorLateral() {
   const actual = useActual();
-  if (!actual) return null;
   return (
     <Link
       to="/especialidades"
       data-selector-esp
-      title={actual.name}
-      aria-label={`Especialidad: ${actual.name}. Cambiar`}
+      title={actual?.name}
+      aria-label={actual ? `Especialidad: ${actual.name}. Cambiar` : "Elegir especialidad"}
       className="group flex items-center gap-3 rounded-xl border border-border px-3 py-2.5 transition-colors hover:border-foreground/40 hover:bg-accent"
     >
       <span
@@ -123,9 +144,11 @@ function SelectorLateral() {
         <GraduationCap className="h-5 w-5" />
       </span>
       <span className="min-w-0 flex-1">
-        <span className="block text-xs text-muted-foreground">Estás preparando</span>
+        <span className="block text-xs text-muted-foreground">
+          {actual ? "Estás preparando" : "Aún sin especialidad"}
+        </span>
         <span className="line-clamp-2 text-sm font-semibold leading-snug">
-          {actual.short ?? actual.name}
+          {actual ? (actual.short ?? actual.name) : "Elige la tuya"}
         </span>
       </span>
       <ChevronsUpDown className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
@@ -135,9 +158,11 @@ function SelectorLateral() {
 
 function RachaLateral() {
   const { racha, xp, nivel } = useLogros();
+  const guardia = useGuardia();
   return (
     <Link
       to="/progreso"
+      onClick={guardia}
       className="flex items-center gap-2 rounded-lg bg-sun px-3 py-2 text-sun-ink transition-colors hover:bg-sun/70"
       aria-label={`Racha de ${racha} días, ${xp} puntos, nivel ${nivel.nivel}`}
     >
@@ -169,6 +194,7 @@ function seccion(pathname: string): string {
 function BotonRecordatorio() {
   const { registro } = useRegistro();
   const activo = useRegistroActivo();
+  const sinEleccion = useSinEleccion();
   if (!activo) return null;
   const dias = registro ? diasHasta(registro.fechaPrueba) : null;
   const texto = !registro
@@ -182,7 +208,7 @@ function BotonRecordatorio() {
   return (
     <button
       type="button"
-      onClick={() => abrirRegistro("barra")}
+      onClick={() => (sinEleccion ? avisarEleccion() : abrirRegistro("barra"))}
       aria-label={registro ? `Tu recordatorio: ${texto}` : "Avísame de mi prueba por WhatsApp"}
       className={`relative flex h-9 items-center gap-2 whitespace-nowrap rounded-lg border text-sm font-semibold transition-colors ${
         registro
@@ -212,9 +238,11 @@ function BotonRecordatorio() {
 /** Racha y puntos como píldoras de color, con el mismo significado que en la barra lateral. */
 function Pildoras() {
   const { racha, xp } = useLogros();
+  const guardia = useGuardia();
   return (
     <Link
       to="/progreso"
+      onClick={guardia}
       aria-label={`Racha de ${racha} días y ${xp} puntos. Ver progreso`}
       className="flex items-center gap-1.5"
     >
@@ -237,6 +265,8 @@ function Pildoras() {
 function MenuMas() {
   const actual = useActual();
   const activo = useRegistroActivo();
+  const guardia = useGuardia();
+  const sinEleccion = useSinEleccion();
   return (
     // Sin bloqueo de scroll: abrir el menú no mueve ni hace vibrar la página.
     <DropdownMenu modal={false}>
@@ -251,28 +281,34 @@ function MenuMas() {
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end" className="w-60 rounded-xl p-1.5 shadow-none">
         <DropdownMenuLabel className="text-xs font-semibold text-muted-foreground">
-          {actual?.name ?? "Tu especialidad"}
+          {actual?.name ?? "Aún sin especialidad"}
         </DropdownMenuLabel>
         <DropdownMenuItem asChild className="rounded-lg py-2 font-semibold">
           <Link to="/especialidades" search={{}}>
-            Cambiar de especialidad
+            {actual ? "Cambiar de especialidad" : "Elegir especialidad"}
           </Link>
         </DropdownMenuItem>
         <DropdownMenuItem asChild className="rounded-lg py-2 font-semibold">
-          <Link to="/progreso">Ver mi progreso</Link>
+          <Link to="/progreso" onClick={guardia}>
+            Ver mi progreso
+          </Link>
         </DropdownMenuItem>
         <DropdownMenuItem asChild className="rounded-lg py-2 font-semibold">
-          <Link to="/temario">Mapa de la prueba</Link>
+          <Link to="/temario" onClick={guardia}>
+            Mapa de la prueba
+          </Link>
         </DropdownMenuItem>
         <DropdownMenuItem asChild className="rounded-lg py-2 font-semibold">
-          <Link to="/datos">Mis datos</Link>
+          <Link to="/datos" onClick={guardia}>
+            Mis datos
+          </Link>
         </DropdownMenuItem>
         {activo && (
           <>
             <DropdownMenuSeparator />
             <DropdownMenuItem
               className="rounded-lg py-2 font-semibold"
-              onSelect={() => abrirRegistro("menu")}
+              onSelect={() => (sinEleccion ? avisarEleccion() : abrirRegistro("menu"))}
             >
               Recordatorio de mi prueba
             </DropdownMenuItem>
@@ -287,6 +323,8 @@ function MenuMas() {
 function MenuMovil() {
   const actual = useActual();
   const activo = useRegistroActivo();
+  const guardia = useGuardia();
+  const sinEleccion = useSinEleccion();
   const { registro } = useRegistro();
   const dias = registro ? diasHasta(registro.fechaPrueba) : null;
   const pathname = useRouterState({ select: (r) => r.location.pathname });
@@ -325,7 +363,7 @@ function MenuMovil() {
             to="/especialidades"
             search={{}}
             data-selector-esp
-            aria-label={`Especialidad: ${actual?.name ?? ""}. Cambiar`}
+            aria-label={actual ? `Especialidad: ${actual.name}. Cambiar` : "Elegir especialidad"}
             className="flex items-center gap-3 rounded-xl border border-border px-3 py-3 transition-colors hover:bg-accent"
           >
             <span
@@ -335,9 +373,11 @@ function MenuMovil() {
               <GraduationCap className="h-5 w-5" />
             </span>
             <span className="min-w-0 flex-1">
-              <span className="block text-xs text-muted-foreground">Estás preparando</span>
+              <span className="block text-xs text-muted-foreground">
+                {actual ? "Estás preparando" : "Aún sin especialidad"}
+              </span>
               <span className="block text-sm font-semibold leading-snug">
-                {actual?.name ?? "Tu especialidad"}
+                {actual?.name ?? "Elige la tuya"}
               </span>
             </span>
             <ChevronsUpDown className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
@@ -351,17 +391,17 @@ function MenuMovil() {
 
         <nav aria-label="Más opciones" className="-mx-1 flex flex-col">
           <SheetClose asChild>
-            <Link to="/progreso" className={enlace}>
+            <Link to="/progreso" onClick={guardia} className={enlace}>
               Ver mi progreso
             </Link>
           </SheetClose>
           <SheetClose asChild>
-            <Link to="/temario" className={enlace}>
+            <Link to="/temario" onClick={guardia} className={enlace}>
               Mapa de la prueba
             </Link>
           </SheetClose>
           <SheetClose asChild>
-            <Link to="/datos" className={enlace}>
+            <Link to="/datos" onClick={guardia} className={enlace}>
               Mis datos
             </Link>
           </SheetClose>
@@ -369,7 +409,7 @@ function MenuMovil() {
             <SheetClose asChild>
               <button
                 type="button"
-                onClick={() => abrirRegistro("menu")}
+                onClick={() => (sinEleccion ? avisarEleccion() : abrirRegistro("menu"))}
                 className={`${enlace} justify-between text-left`}
               >
                 Recordatorio de mi prueba
@@ -393,6 +433,7 @@ function MenuMovil() {
  */
 function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boolean }) {
   const actual = useActual();
+  const guardia = useGuardia();
   return (
     <header className="sticky top-0 z-30 h-16 border-b border-border bg-card">
       <div
@@ -438,6 +479,7 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
             <Pildoras />
             <Link
               to="/ensayo"
+              onClick={guardia}
               className="flex h-9 items-center gap-2 whitespace-nowrap rounded-lg border border-border bg-card px-3.5 text-sm font-semibold transition-colors hover:border-foreground/40"
             >
               <Timer className="h-4 w-4 text-muted-foreground" aria-hidden="true" />
@@ -445,6 +487,7 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
             </Link>
             <Link
               to="/practicar"
+              onClick={guardia}
               className="flex h-9 items-center gap-2 whitespace-nowrap rounded-lg bg-highlight px-4 text-sm font-bold text-highlight-foreground transition-colors hover:bg-highlight/90"
             >
               <Target className="h-4 w-4" aria-hidden="true" />
@@ -459,6 +502,7 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
 }
 
 function BarraLateral({ pathname }: { pathname: string }) {
+  const guardia = useGuardia();
   return (
     <aside className="sticky top-0 hidden h-screen flex-col overflow-y-auto border-r border-border bg-card xl:flex">
       <Link
@@ -480,6 +524,7 @@ function BarraLateral({ pathname }: { pathname: string }) {
               <Link
                 key={to}
                 to={to}
+                onClick={guardia}
                 aria-current={on ? "page" : undefined}
                 className={`flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold transition-colors ${
                   on
@@ -504,6 +549,7 @@ function BarraLateral({ pathname }: { pathname: string }) {
               <Link
                 key={to}
                 to={to}
+                onClick={guardia}
                 aria-current={on ? "page" : undefined}
                 className={`flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-semibold transition-colors ${
                   on
@@ -533,6 +579,10 @@ export function AppShell({ children }: { children: ReactNode }) {
   const rindiendo = useEnExamen();
   const enEnsayo = pathname.startsWith("/ensayo") && rindiendo;
   const enPractica = pathname.startsWith("/practicar");
+  const guardia = useGuardia();
+  const sinEleccion = useSinEleccion();
+  // Sin especialidad elegida, las páginas que dependen de ella no se abren.
+  const bloqueada = sinEleccion && RUTAS_CON_ESPECIALIDAD.some((r) => pathname.startsWith(r));
 
   return (
     <div
@@ -550,7 +600,7 @@ export function AppShell({ children }: { children: ReactNode }) {
             enEnsayo || enPractica ? "md:py-6" : "md:py-10"
           } ${enEnsayo ? "" : "pb-28 xl:pb-10"}`}
         >
-          {children}
+          {bloqueada ? <EligeEspecialidad /> : children}
         </main>
 
         {!enEnsayo && !enPractica && (
@@ -573,6 +623,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       </div>
 
       <RegistroGlobal />
+      <AvisoEleccion />
 
       {!enEnsayo && (
         <nav
@@ -586,6 +637,7 @@ export function AppShell({ children }: { children: ReactNode }) {
                 <li key={to}>
                   <Link
                     to={to}
+                    onClick={guardia}
                     className={`relative flex flex-col items-center gap-0.5 px-1 pb-2 pt-3 text-[11px] font-semibold transition-colors ${
                       on ? "text-foreground" : "text-muted-foreground"
                     }`}
