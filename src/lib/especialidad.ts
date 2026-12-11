@@ -60,6 +60,24 @@ export function useEspecialidadActiva(): string {
 }
 
 /**
+ * Verdadero cuando ya se hidrató y la persona aún no eligió especialidad: ni viene una en el
+ * enlace (?especialidad=…) ni hay una recordada en este dispositivo. La portada la manda a elegir.
+ */
+export function useSinEleccion(): boolean {
+  const enUrl = useRouterState({
+    select: (s) => (s.location.search as { especialidad?: unknown }).especialidad,
+  });
+  const recordada = useSyncExternalStore(suscribir, guardada, () => "pendiente");
+  const hidratado = useHidratado();
+  return (
+    hidratado &&
+    recordada !== "pendiente" &&
+    !valida(typeof enUrl === "string" ? enUrl : undefined) &&
+    !valida(recordada)
+  );
+}
+
+/**
  * Contenido de una especialidad; `cargando` es verdadero mientras se descarga su banco.
  * Al hidratar siempre devuelve el contenido en espera (lo mismo que trae el HTML estático),
  * aunque el banco ya esté en memoria, para no provocar errores de hidratación.

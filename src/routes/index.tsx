@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import {
   ArrowRight,
   Check,
@@ -18,7 +18,7 @@ import { Cargando } from "@/components/ContentEmpty";
 import { Button } from "@/components/ui/button";
 import { areaAccent } from "@/data/ecep/areas";
 import type { Contenido } from "@/data/catalog";
-import { useContenido } from "@/lib/especialidad";
+import { useContenido, useSinEleccion } from "@/lib/especialidad";
 import { calcularPreparacion, ETIQUETAS, type NivelPrep } from "@/lib/preparacion";
 import {
   delEspecialidad,
@@ -171,6 +171,12 @@ function Modo({
 
 function Index() {
   const c = useContenido();
+  const sinEleccion = useSinEleccion();
+  const navigate = useNavigate();
+  // Quien llega por primera vez elige primero nivel y especialidad, en vez de caer en una por defecto.
+  useEffect(() => {
+    if (sinEleccion) void navigate({ to: "/especialidades", replace: true });
+  }, [sinEleccion, navigate]);
   const progreso = delEspecialidad(useProgreso(), c.specialty?.id ?? "");
   const [listo, setListo] = useState(false);
   useEffect(() => setListo(true), []);
@@ -187,7 +193,7 @@ function Index() {
   const posNivel = NIVELES.indexOf(prep.nivel);
   const ultimoPct = ultimo ? Math.round((ultimo.correctas / ultimo.total) * 100) : null;
 
-  if (c.cargando) return <Cargando />;
+  if (sinEleccion || c.cargando) return <Cargando />;
 
   return (
     <div className="space-y-8">
