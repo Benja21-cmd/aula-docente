@@ -578,47 +578,85 @@ function Resumen({
     return [...mapa.values()];
   }, [resultados]);
 
+  // El eje con peor resultado de la ronda (a igualdad, el que tuvo más preguntas).
+  const reforzar = porEje
+    .filter((e) => e.ok < e.total)
+    .sort((a, b) => a.ok / a.total - b.ok / b.total || b.total - a.total)[0];
+
   return (
-    <div className="grid max-w-5xl gap-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:items-start lg:gap-8">
-      <section className="space-y-6 rounded-2xl bg-card p-5 sm:p-7 lg:sticky lg:top-6">
+    <div className="space-y-5 lg:space-y-6">
+      <section className="grid gap-6 rounded-2xl bg-card p-5 sm:p-7 lg:grid-cols-[auto_minmax(0,1fr)_17rem] lg:items-center lg:gap-10 lg:p-8">
         <div className="flex items-center gap-5 sm:gap-6">
           <AnilloResultado aciertos={aciertos} total={total} />
-          <div className="min-w-0 space-y-2">
+          <div className="min-w-0 space-y-1.5 lg:hidden">
             <h1 className="text-2xl leading-tight sm:text-3xl">{mensaje}</h1>
             <p className="text-sm text-muted-foreground">{pct} % de aciertos</p>
-            <p className="anim-xp text-sm font-extrabold text-highlight">+{xp} XP</p>
           </div>
         </div>
 
-        <div
-          className="flex gap-1.5"
-          role="img"
-          aria-label={`Respuestas de la ronda: ${aciertos} correctas y ${falladas.length} incorrectas`}
-        >
-          {resultados.map(({ q, ok }, k) => (
-            <span
-              key={q.id}
-              title={`Pregunta ${k + 1}: ${ok ? "correcta" : "incorrecta"}`}
-              className={`h-2 flex-1 rounded-full ${ok ? "bg-success" : "bg-destructive/40"}`}
-            />
-          ))}
+        <div className="min-w-0 space-y-5">
+          <div className="hidden space-y-1.5 lg:block">
+            <h1 className="text-4xl leading-tight">{mensaje}</h1>
+            <p className="text-muted-foreground">{pct} % de aciertos en esta ronda</p>
+          </div>
+
+          <dl className="grid grid-cols-3 gap-3">
+            <div className="rounded-xl bg-surface px-4 py-3">
+              <dt className="text-xs text-muted-foreground">Correctas</dt>
+              <dd className="text-2xl font-extrabold tabular-nums leading-tight text-success">
+                {aciertos}
+              </dd>
+            </div>
+            <div className="rounded-xl bg-surface px-4 py-3">
+              <dt className="text-xs text-muted-foreground">Incorrectas</dt>
+              <dd className="text-2xl font-extrabold tabular-nums leading-tight text-destructive">
+                {falladas.length}
+              </dd>
+            </div>
+            <div className="rounded-xl bg-surface px-4 py-3">
+              <dt className="text-xs text-muted-foreground">Puntos</dt>
+              <dd className="anim-xp whitespace-nowrap text-xl font-extrabold tabular-nums leading-tight text-highlight sm:text-2xl">
+                +{xp} XP
+              </dd>
+            </div>
+          </dl>
+
+          <div
+            className="flex gap-1.5"
+            role="img"
+            aria-label={`Respuestas de la ronda: ${aciertos} correctas y ${falladas.length} incorrectas`}
+          >
+            {resultados.map(({ q, ok }, k) => (
+              <span
+                key={q.id}
+                title={`Pregunta ${k + 1}: ${ok ? "correcta" : "incorrecta"}`}
+                className={`h-2 flex-1 rounded-full ${ok ? "bg-success" : "bg-destructive/40"}`}
+              />
+            ))}
+          </div>
         </div>
 
-        <div className="grid gap-3 sm:grid-cols-2">
+        <div className="grid gap-3">
           <Button variant="highlight" className="h-12 font-bold" onClick={alRepetir}>
             <RotateCcw /> Otra ronda
           </Button>
           <Button variant="outline" className="h-12" onClick={alSalir}>
             Cambiar filtros
           </Button>
+          <Link
+            to="/progreso"
+            className="pt-1 text-center text-sm font-semibold underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+          >
+            Ver mi progreso
+          </Link>
         </div>
       </section>
 
-      <div className="space-y-6">
+      <div className="grid gap-5 lg:grid-cols-2 lg:gap-6">
         {porEje.length > 0 && (
-          <section className="space-y-3 rounded-2xl bg-card p-5 sm:p-7">
+          <section className="flex flex-col gap-4 rounded-2xl bg-card p-5 sm:p-7">
             <h2 className="text-xl">Por eje</h2>
-            <ul className="space-y-4">
+            <ul className="flex flex-1 flex-col justify-between gap-4">
               {porEje.map((e) => (
                 <li key={e.nombre} className="space-y-1.5">
                   <div className="flex items-baseline justify-between gap-3 text-sm">
@@ -646,6 +684,12 @@ function Resumen({
                 </li>
               ))}
             </ul>
+            {reforzar && (
+              <p className="mt-auto border-t border-border pt-4 text-sm leading-6 text-muted-foreground">
+                Refuerza primero <strong className="text-foreground">{reforzar.nombre}</strong>:
+                acertaste {reforzar.ok} de {reforzar.total}.
+              </p>
+            )}
           </section>
         )}
 
@@ -677,15 +721,6 @@ function Resumen({
             </>
           )}
         </section>
-
-        <p className="text-sm">
-          <Link
-            to="/progreso"
-            className="font-semibold underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
-          >
-            Ver mi progreso
-          </Link>
-        </p>
       </div>
     </div>
   );
