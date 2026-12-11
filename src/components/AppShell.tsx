@@ -20,7 +20,7 @@ import {
 import { useEffect, useState, type ReactNode } from "react";
 import { Llama } from "@/components/Llama";
 import { Logo } from "@/components/Logo";
-import { RegistroGlobal } from "@/components/Registro";
+import { InvitacionAutomatica, RegistroGlobal } from "@/components/Registro";
 import {
   Sheet,
   SheetClose,
@@ -646,6 +646,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       </div>
 
       <RegistroGlobal />
+      <InvitacionAutomatica />
       <AvisoEleccion />
 
       {!enEnsayo && (

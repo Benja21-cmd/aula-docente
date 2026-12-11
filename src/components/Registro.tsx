@@ -9,7 +9,8 @@ import {
   School,
   Search,
 } from "lucide-react";
-import { useEffect, useId, useMemo, useState, type ReactNode } from "react";
+import { Link, useRouterState } from "@tanstack/react-router";
+import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { useEspecialidadActiva } from "@/lib/especialidad";
 import {
@@ -40,6 +41,7 @@ import {
   digitosCelular,
   type Registro,
 } from "@/lib/registro";
+import { useSinEleccion } from "@/lib/especialidad";
 import { useProgreso } from "@/lib/progress";
 import { reintentarReportes } from "@/lib/reportes";
 import { ColegioBuscador } from "@/components/ColegioBuscador";
@@ -51,6 +53,10 @@ const fechaLarga = (iso: string) =>
     day: "numeric",
     month: "long",
   });
+
+/** Ventana que en el celular sube desde abajo (como una hoja) y en pantallas grandes va al centro. */
+const HOJA =
+  "max-h-[92dvh] gap-0 overflow-y-auto border-0 bg-card p-0 shadow-none max-sm:bottom-0 max-sm:left-0 max-sm:top-auto max-sm:max-w-none max-sm:translate-x-0 max-sm:translate-y-0 max-sm:rounded-t-3xl max-sm:data-[state=open]:slide-in-from-bottom-full max-sm:data-[state=open]:zoom-in-100 max-sm:data-[state=closed]:slide-out-to-bottom-full max-sm:data-[state=closed]:zoom-out-100 sm:rounded-3xl";
 
 /** Aviso del beneficio por dejar los datos. */
 export function OfertaDescuento({ className = "" }: { className?: string }) {
@@ -82,7 +88,7 @@ export function RegistroGlobal() {
           e.preventDefault();
           (e.currentTarget as HTMLElement).focus({ preventScroll: true });
         }}
-        className="max-h-[92dvh] gap-0 overflow-y-auto border-0 bg-card p-0 shadow-none max-sm:bottom-0 max-sm:left-0 max-sm:top-auto max-sm:max-w-none max-sm:translate-x-0 max-sm:translate-y-0 max-sm:rounded-t-3xl max-sm:data-[state=open]:slide-in-from-bottom-full max-sm:data-[state=open]:zoom-in-100 max-sm:data-[state=closed]:slide-out-to-bottom-full max-sm:data-[state=closed]:zoom-out-100 sm:rounded-3xl"
+        className={HOJA}
       >
         {abierto && <Contenido origen={abierto.origen} />}
       </DialogContent>
@@ -569,5 +575,142 @@ export function InvitacionRegistro({
         </button>
       </div>
     </section>
+  );
+}
+
+const CLAVE_SESION = "krentia.invitacion.sesion";
+
+/**
+ * En el celular (donde no hay campanita en la barra) la invitación aparece sola, una vez por visita,
+ * después de unos segundos y nunca encima de una práctica o un ensayo. Si la persona la cierra, se le
+ * avisa que no volverá a salir por 14 días y dónde puede dejar sus datos cuando quiera.
+ */
+export function InvitacionAutomatica() {
+  const e = useRegistro();
+  const abierto = useRegistroAbierto();
+  const sinEleccion = useSinEleccion();
+  const pathname = useRouterState({ select: (st) => st.location.pathname });
+  const [fase, setFase] = useState<"cerrada" | "invita" | "oculta">("cerrada");
+  const ahora = useRef({ e, abierto, sinEleccion, pathname });
+  ahora.current = { e, abierto, sinEleccion, pathname };
+
+  useEffect(() => {
+    if (!window.matchMedia("(max-width: 1279px)").matches) return;
+    try {
+      if (sessionStorage.getItem(CLAVE_SESION)) return;
+    } catch {
+      /* sin almacenamiento: puede repetirse al recargar */
+    }
+    const inicio = Date.now();
+    const t = window.setInterval(() => {
+      if (Date.now() - inicio < 15_000) return;
+      const r = ahora.current;
+      if (r.abierto || r.sinEleccion) return;
+      if (/\/(ensayo|practicar|especialidades)(\/|$)/.test(r.pathname)) return;
+      window.clearInterval(t);
+      if (!invitar(r.e, hoyLocal())) return;
+      try {
+        sessionStorage.setItem(CLAVE_SESION, "1");
+      } catch {
+        /* nada */
+      }
+      setFase("invita");
+    }, 3000);
+    return () => window.clearInterval(t);
+  }, []);
+
+  const ocultar = () => {
+    descartarInvitacion(hoyLocal());
+    setFase("oculta");
+  };
+
+  return (
+    <Dialog
+      open={fase !== "cerrada"}
+      onOpenChange={(o) => {
+        if (o) return;
+        if (fase === "invita") ocultar();
+        else setFase("cerrada");
+      }}
+    >
+      <DialogContent
+        onOpenAutoFocus={(ev) => {
+          ev.preventDefault();
+          (ev.currentTarget as HTMLElement).focus({ preventScroll: true });
+        }}
+        className={HOJA}
+      >
+        {fase === "invita" && (
+          <div className="p-5 sm:p-7">
+            <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-highlight-soft text-highlight">
+              <Gift className="h-6 w-6" aria-hidden="true" />
+            </span>
+            <DialogTitle className="mt-4 text-2xl leading-tight">
+              Cuéntanos cómo te va en la prueba
+            </DialogTitle>
+            <DialogDescription className="mt-2 text-sm leading-6 text-muted-foreground">
+              Déjanos tus datos y el día que rindes y recibe un descuento especial en tu plan
+              mensual o anual. Te escribimos para saber cómo te fue y mejorar la plataforma.
+            </DialogDescription>
+            <div className="mt-6 flex flex-col gap-2">
+              <button
+                type="button"
+                className={boton}
+                onClick={() => {
+                  setFase("cerrada");
+                  // Espera a que esta ventana termine de cerrarse antes de abrir el formulario.
+                  window.setTimeout(() => abrirRegistro("automatico"), 300);
+                }}
+              >
+                Dejar mis datos
+              </button>
+              <button type="button" className={botonSuave} onClick={ocultar}>
+                Ahora no
+              </button>
+            </div>
+          </div>
+        )}
+        {fase === "oculta" && (
+          <div className="p-5 sm:p-7">
+            <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-mint text-mint-ink">
+              <Check className="h-6 w-6" aria-hidden="true" />
+            </span>
+            <DialogTitle className="mt-4 text-2xl leading-tight">
+              Te lo mostraremos en 14 días
+            </DialogTitle>
+            <DialogDescription className="mt-2 text-sm leading-6 text-muted-foreground">
+              Este aviso se oculta por 14 días. Si quieres dejar tus datos antes, puedes hacerlo
+              cuando quieras desde estos dos lugares:
+            </DialogDescription>
+            <ul className="mt-4 space-y-2 text-sm font-semibold">
+              <li className="flex items-center gap-3 rounded-xl bg-muted px-3.5 py-3">
+                <Bell className="h-4 w-4 shrink-0 text-highlight" aria-hidden="true" />
+                <span>En el menú (☰ arriba a la derecha), en «Recordatorio de mi prueba»</span>
+              </li>
+              <li className="flex items-center gap-3 rounded-xl bg-muted px-3.5 py-3">
+                <CalendarDays className="h-4 w-4 shrink-0 text-highlight" aria-hidden="true" />
+                <span>
+                  En{" "}
+                  <Link
+                    to="/datos"
+                    onClick={() => setFase("cerrada")}
+                    className="underline underline-offset-2"
+                  >
+                    Mis datos
+                  </Link>
+                </span>
+              </li>
+            </ul>
+            <button
+              type="button"
+              className={`${boton} mt-6 w-full`}
+              onClick={() => setFase("cerrada")}
+            >
+              Entendido
+            </button>
+          </div>
+        )}
+      </DialogContent>
+    </Dialog>
   );
 }
