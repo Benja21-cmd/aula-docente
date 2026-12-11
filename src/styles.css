@@ -574,6 +574,8 @@ html[data-lat="min"] .lat-logo-simbolo {
     visibility 0s linear 0.18s;
 }
 @media (prefers-reduced-motion: reduce) {
+  .rejilla-lateral,
+  .ancho-contenido,
   .lat-txt,
   .lat-cabecera,
   .lat-logo-completo,
@@ -593,6 +595,11 @@ html[data-lat="min"] .lat-logo-simbolo {
   html[data-lat="min"] .ancho-contenido {
     max-width: 82rem;
   }
+}
+
+/* Páginas para elegir especialidad: usan casi todo el ancho disponible. */
+.ancho-amplio {
+  max-width: 96rem;
 }
 
 /* Campanita del recordatorio: suena un instante cada tanto (y al pasar el cursor) para llamar la atención. */

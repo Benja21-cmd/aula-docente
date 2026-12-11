@@ -63,14 +63,14 @@ function Niveles() {
     <div className="animate-in space-y-8 duration-300 fade-in">
       <header className="space-y-2">
         <LogoEslogan ancho={240} className="mb-6 xl:hidden" />
-        <h1 className="text-4xl sm:text-5xl">Elige qué vas a estudiar</h1>
-        <p className="max-w-[56ch] text-muted-foreground">
+        <h1 className="text-4xl sm:text-5xl xl:text-6xl">Elige qué vas a estudiar</h1>
+        <p className="max-w-[64ch] text-muted-foreground xl:text-lg">
           Primero el nivel donde enseñas o quieres enseñar; después, tu especialidad. Cada una tiene
           sus propias preguntas, ensayos y progreso: lo que avances en una no se mezcla con la otra.
         </p>
       </header>
 
-      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 xl:gap-6">
         {NIVELES.map((n) => {
           const { disponibles, proximas } = delNivel(n.id);
           return (
@@ -80,7 +80,7 @@ function Niveles() {
                 search={{ nivel: n.id }}
                 className="group flex h-full flex-col overflow-hidden rounded-2xl bg-card transition-shadow focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-highlight"
               >
-                <span className={`block h-40 overflow-hidden ${n.tono}`}>
+                <span className={`block h-40 overflow-hidden xl:h-52 2xl:h-60 ${n.tono}`}>
                   {n.foto ? (
                     <img
                       src={n.foto}
@@ -96,12 +96,12 @@ function Niveles() {
                     />
                   )}
                 </span>
-                <span className="flex flex-1 flex-col gap-3 p-4">
+                <span className="flex flex-1 flex-col gap-3 p-4 xl:p-6">
                   <span className="block">
-                    <span className="block font-serif text-xl font-medium leading-snug">
+                    <span className="block font-serif text-xl font-medium leading-snug xl:text-2xl">
                       {n.nombre}
                     </span>
-                    <span className="mt-1 block text-sm leading-6 text-muted-foreground">
+                    <span className="mt-1 block text-sm leading-6 text-muted-foreground xl:text-base xl:leading-7">
                       {n.detalle}
                     </span>
                   </span>
@@ -150,7 +150,7 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
   };
 
   return (
-    <div className="animate-in space-y-8 duration-300 fade-in slide-in-from-right-4">
+    <div className="mx-auto max-w-5xl animate-in space-y-8 duration-300 fade-in slide-in-from-right-4">
       <div className="space-y-4">
         <Link
           to="/especialidades"
