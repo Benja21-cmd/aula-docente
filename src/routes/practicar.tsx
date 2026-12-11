@@ -8,7 +8,7 @@ import { Cargando, ContentEmpty } from "@/components/ContentEmpty";
 import { ChipEje, PreguntaCard } from "@/components/ecep/PreguntaCard";
 import { usePrecargarImagenes } from "@/components/ecep/usePrecarga";
 import { Button } from "@/components/ui/button";
-import { specialtySearch, type Contenido } from "@/data/catalog";
+import { areaAccent, areaDe, specialtySearch, type Contenido } from "@/data/catalog";
 import { type AreaId } from "@/data/ecep/areas";
 import { conteoPorArea, type Pregunta } from "@/data/bank";
 import { alternarMarca, dominio, registrarRespuesta, useProgreso } from "@/lib/progress";
@@ -504,6 +504,45 @@ function Ronda({
   );
 }
 
+/** Anillo con los aciertos de la ronda: el arco se dibuja una vez al llegar. */
+function AnilloResultado({ aciertos, total }: { aciertos: number; total: number }) {
+  const r = 52;
+  const largo = 2 * Math.PI * r;
+  const fraccion = total ? aciertos / total : 0;
+  const [dibujado, setDibujado] = useState(false);
+  useEffect(() => {
+    const id = requestAnimationFrame(() => setDibujado(true));
+    return () => cancelAnimationFrame(id);
+  }, []);
+  return (
+    <div className="relative h-36 w-36 shrink-0 sm:h-40 sm:w-40">
+      <svg viewBox="0 0 120 120" className="h-full w-full -rotate-90" aria-hidden="true">
+        <circle cx="60" cy="60" r={r} fill="none" strokeWidth="9" className="stroke-border" />
+        <circle
+          cx="60"
+          cy="60"
+          r={r}
+          fill="none"
+          strokeWidth="9"
+          strokeLinecap="round"
+          className="stroke-highlight"
+          style={{
+            strokeDasharray: largo,
+            strokeDashoffset: dibujado ? largo * (1 - fraccion) : largo,
+            transition: "stroke-dashoffset 0.9s cubic-bezier(0.3, 0, 0.2, 1)",
+          }}
+        />
+      </svg>
+      <p className="absolute inset-0 flex flex-col items-center justify-center leading-none">
+        <span className="text-5xl font-extrabold tabular-nums tracking-tight sm:text-6xl">
+          {aciertos}
+        </span>
+        <span className="mt-1 text-sm font-semibold text-muted-foreground">de {total}</span>
+      </p>
+    </div>
+  );
+}
+
 function Resumen({
   resultados,
   alSalir,
@@ -513,8 +552,9 @@ function Resumen({
   alSalir: () => void;
   alRepetir: () => void;
 }) {
+  const total = resultados.length;
   const aciertos = resultados.filter((r) => r.ok).length;
-  const pct = resultados.length ? Math.round((aciertos / resultados.length) * 100) : 0;
+  const pct = total ? Math.round((aciertos / total) * 100) : 0;
   const xp = resultados.reduce((s, r) => s + r.xp, 0);
   const falladas = resultados.filter((r) => !r.ok);
   const mensaje =
@@ -524,18 +564,47 @@ function Resumen({
         ? "Buen avance, sigue así"
         : "Cada error enseña algo";
 
+  // Aciertos por eje, en el orden en que aparecieron en la ronda.
+  const porEje = useMemo(() => {
+    const mapa = new Map<string, { nombre: string; hue: number; ok: number; total: number }>();
+    for (const { q, ok } of resultados) {
+      const a = areaDe(q);
+      if (!a) continue;
+      const e = mapa.get(a.id) ?? { nombre: a.corto, hue: a.hue, ok: 0, total: 0 };
+      e.total += 1;
+      if (ok) e.ok += 1;
+      mapa.set(a.id, e);
+    }
+    return [...mapa.values()];
+  }, [resultados]);
+
   return (
-    <div className="max-w-5xl space-y-10">
-      <section className="space-y-5">
-        <p className="flex items-baseline gap-2 leading-none">
-          <span className="text-8xl font-extrabold tabular-nums tracking-tighter">{aciertos}</span>
-          <span className="text-2xl font-bold text-muted-foreground">de {resultados.length}</span>
-        </p>
-        <h1 className="text-2xl sm:text-3xl">
-          {pct} %. {mensaje}
-        </h1>
-        <p className="anim-xp text-sm font-extrabold text-highlight">+{xp} XP en esta ronda</p>
-        <div className="grid gap-3 pt-2 sm:grid-cols-2">
+    <div className="grid max-w-5xl gap-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:items-start lg:gap-8">
+      <section className="space-y-6 rounded-2xl bg-card p-5 sm:p-7 lg:sticky lg:top-6">
+        <div className="flex items-center gap-5 sm:gap-6">
+          <AnilloResultado aciertos={aciertos} total={total} />
+          <div className="min-w-0 space-y-2">
+            <h1 className="text-2xl leading-tight sm:text-3xl">{mensaje}</h1>
+            <p className="text-sm text-muted-foreground">{pct} % de aciertos</p>
+            <p className="anim-xp text-sm font-extrabold text-highlight">+{xp} XP</p>
+          </div>
+        </div>
+
+        <div
+          className="flex gap-1.5"
+          role="img"
+          aria-label={`Respuestas de la ronda: ${aciertos} correctas y ${falladas.length} incorrectas`}
+        >
+          {resultados.map(({ q, ok }, k) => (
+            <span
+              key={q.id}
+              title={`Pregunta ${k + 1}: ${ok ? "correcta" : "incorrecta"}`}
+              className={`h-2 flex-1 rounded-full ${ok ? "bg-success" : "bg-destructive/40"}`}
+            />
+          ))}
+        </div>
+
+        <div className="grid gap-3 sm:grid-cols-2">
           <Button variant="highlight" className="h-12 font-bold" onClick={alRepetir}>
             <RotateCcw /> Otra ronda
           </Button>
@@ -545,32 +614,79 @@ function Resumen({
         </div>
       </section>
 
-      {falladas.length > 0 && (
-        <section className="space-y-3">
-          <h2 className="text-xl font-extrabold">Para repasar ({falladas.length})</h2>
-          <ul className="divide-y divide-border border-y border-border">
-            {falladas.map(({ q }) => (
-              <li key={q.id} className="flex items-center gap-4 py-3">
-                <ChipEje q={q} />
-                <span className="min-w-0 flex-1 text-sm text-muted-foreground">
-                  ECEP {q.y}, pregunta {q.n}
-                </span>
-              </li>
-            ))}
-          </ul>
-          <p className="text-sm text-muted-foreground">
-            Quedaron guardadas en «Mis errores» para que las repases cuando quieras.
-          </p>
+      <div className="space-y-6">
+        {porEje.length > 0 && (
+          <section className="space-y-3 rounded-2xl bg-card p-5 sm:p-7">
+            <h2 className="text-xl">Por eje</h2>
+            <ul className="space-y-4">
+              {porEje.map((e) => (
+                <li key={e.nombre} className="space-y-1.5">
+                  <div className="flex items-baseline justify-between gap-3 text-sm">
+                    <span className="inline-flex min-w-0 items-center gap-2 font-semibold">
+                      <span
+                        aria-hidden="true"
+                        className="h-2 w-2 shrink-0 rounded-full"
+                        style={{ background: areaAccent(e.hue) }}
+                      />
+                      <span className="truncate">{e.nombre}</span>
+                    </span>
+                    <span className="shrink-0 tabular-nums text-muted-foreground">
+                      {e.ok} de {e.total}
+                    </span>
+                  </div>
+                  <div className="h-1.5 overflow-hidden rounded-full bg-border">
+                    <div
+                      className="h-full rounded-full"
+                      style={{
+                        width: `${(e.ok / e.total) * 100}%`,
+                        background: areaAccent(e.hue),
+                      }}
+                    />
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        <section className="space-y-3 rounded-2xl bg-card p-5 sm:p-7">
+          {falladas.length > 0 ? (
+            <>
+              <h2 className="text-xl">Para repasar ({falladas.length})</h2>
+              <ul className="divide-y divide-border">
+                {falladas.map(({ q }) => (
+                  <li key={q.id} className="flex items-center justify-between gap-4 py-2.5">
+                    <ChipEje q={q} />
+                    <span className="shrink-0 text-sm text-muted-foreground">
+                      Pregunta {q.n} · ECEP {q.y}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              <p className="pt-1 text-sm text-muted-foreground">
+                Quedaron guardadas en «Mis errores» para que las repases cuando quieras.
+              </p>
+            </>
+          ) : (
+            <>
+              <h2 className="text-xl">Sin errores</h2>
+              <p className="text-sm text-muted-foreground">
+                Respondiste bien todas las preguntas de esta ronda. Prueba con otra para seguir
+                sumando.
+              </p>
+            </>
+          )}
         </section>
-      )}
-      <p className="text-center text-sm">
-        <Link
-          to="/progreso"
-          className="font-semibold underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
-        >
-          Ver mi progreso
-        </Link>
-      </p>
+
+        <p className="text-sm">
+          <Link
+            to="/progreso"
+            className="font-semibold underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+          >
+            Ver mi progreso
+          </Link>
+        </p>
+      </div>
     </div>
   );
 }
