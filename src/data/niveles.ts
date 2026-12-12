@@ -15,6 +15,8 @@ export interface Nivel {
   tinta: string;
   /** Foto opcional (ruta bajo /public); si falta se usa la ilustración propia del nivel. */
   foto?: string;
+  /** Qué parte de la foto debe quedar a la vista al recortarla (CSS object-position). */
+  fotoEnfoque?: string;
 }
 
 export const NIVELES: Nivel[] = [

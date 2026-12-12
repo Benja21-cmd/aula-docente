@@ -2,6 +2,8 @@ import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, Check, Search } from "lucide-react";
 import { useState } from "react";
 import { NivelArte } from "@/components/NivelArte";
+import { PORTADA } from "@/data/portada";
+import { conBase } from "@/lib/base";
 import { Button } from "@/components/ui/button";
 import { getStudyContent } from "@/data/catalog";
 import { NIVELES, nivelPorId, PROXIMAMENTE, type Nivel, type NivelId } from "@/data/niveles";
@@ -57,9 +59,50 @@ function SpecialtiesPage() {
   return nivel ? <VistaNivel key={nivel.id} nivel={nivel} /> : <Niveles />;
 }
 
+/** Franja de bienvenida con foto. Solo aparece cuando hay una foto cargada en `PORTADA`. */
+function Portada() {
+  if (!PORTADA.foto) return null;
+  return (
+    <section
+      aria-label="Bienvenida"
+      className="overflow-hidden rounded-2xl bg-[#0d2448] text-white md:grid md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]"
+    >
+      <div className="flex flex-col justify-center gap-3 p-6 sm:p-8 xl:gap-4 xl:p-12">
+        <p className="flex items-center gap-3 text-sm font-semibold text-white/80">
+          <span aria-hidden="true" className="h-0.5 w-8 bg-[#f2a900]" />
+          Preparación ECEP
+        </p>
+        <p className="font-serif text-4xl leading-[1.1] sm:text-5xl xl:text-6xl">
+          Hoy la clase
+          <span className="block">
+            es <em className="text-[#ffce63]">para ti.</em>
+          </span>
+        </p>
+        <p className="max-w-[40ch] text-base leading-7 text-white/85 xl:text-lg">
+          Practica con casos de tu disciplina y comprende el fundamento de cada respuesta.
+        </p>
+      </div>
+      <div className="relative h-36 sm:h-44 md:h-auto md:min-h-[16rem] xl:min-h-[19rem]">
+        <img
+          src={conBase(PORTADA.foto)}
+          alt={PORTADA.alt}
+          decoding="async"
+          style={PORTADA.enfoque ? { objectPosition: PORTADA.enfoque } : undefined}
+          className="absolute inset-0 h-full w-full object-cover"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-gradient-to-b from-[#0d2448] via-[#0d2448]/20 to-transparent md:bg-gradient-to-r md:via-[#0d2448]/15"
+        />
+      </div>
+    </section>
+  );
+}
+
 function Niveles() {
   return (
     <div className="animate-in space-y-8 duration-300 fade-in">
+      <Portada />
       <header className="space-y-2">
         <h1 className="text-4xl sm:text-5xl xl:text-6xl">Elige qué vas a estudiar</h1>
         <p className="max-w-[64ch] text-muted-foreground xl:text-lg">
@@ -81,11 +124,12 @@ function Niveles() {
                 <span className={`block h-40 overflow-hidden xl:h-52 2xl:h-60 ${n.tono}`}>
                   {n.foto ? (
                     <img
-                      src={n.foto}
+                      src={conBase(n.foto)}
                       alt=""
                       loading="lazy"
                       decoding="async"
-                      className="h-full w-full object-cover"
+                      style={n.fotoEnfoque ? { objectPosition: n.fotoEnfoque } : undefined}
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                   ) : (
                     <NivelArte
@@ -175,10 +219,11 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
           </div>
           {nivel.foto ? (
             <img
-              src={nivel.foto}
+              src={conBase(nivel.foto)}
               alt=""
               loading="lazy"
               decoding="async"
+              style={nivel.fotoEnfoque ? { objectPosition: nivel.fotoEnfoque } : undefined}
               className="hidden h-28 w-44 rounded-xl object-cover md:block"
             />
           ) : (
