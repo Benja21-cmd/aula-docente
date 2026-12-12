@@ -51,9 +51,12 @@ for (const ruta of rutas) {
     `[prerender] ${ruta} -> ${path.relative(raiz, destino)} (${(html.length / 1024).toFixed(1)} kB)`,
   );
 }
-// GitHub Pages muestra 404.html en las direcciones que no existen: se deja la página de inicio.
+// GitHub Pages y Cloudflare Pages muestran 404.html en las direcciones que no existen (con estado
+// 404): se deja la página de inicio. Sin este archivo, Cloudflare trataría el sitio como una
+// aplicación de una sola página y respondería 200 con el inicio en cualquier dirección.
+await writeFile(path.join(salida, "404.html"), await readFile(path.join(salida, "index.html")));
+// Solo GitHub Pages necesita saltarse Jekyll.
 if (process.env.SITE_BASE) {
-  await writeFile(path.join(salida, "404.html"), await readFile(path.join(salida, "index.html")));
   await writeFile(path.join(salida, ".nojekyll"), "");
 }
 if (fallos) process.exit(1);

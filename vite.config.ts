@@ -44,6 +44,29 @@ export default defineConfig(({ command, mode }) => {
               preset: DEPLOY_PRESET,
               // Las imágenes de preguntas casi no cambian: que el navegador las guarde una semana.
               routeRules: {
+                // Cabeceras de seguridad para todo el sitio. Si más adelante se conecta Supabase u otro
+                // servicio, hay que agregar su dirección a connect-src.
+                "/**": {
+                  headers: {
+                    "x-content-type-options": "nosniff",
+                    "x-frame-options": "DENY",
+                    "referrer-policy": "strict-origin-when-cross-origin",
+                    "permissions-policy": "camera=(), microphone=(), geolocation=()",
+                    "strict-transport-security": "max-age=31536000",
+                    "content-security-policy": [
+                      "default-src 'self'",
+                      "script-src 'self' 'unsafe-inline'",
+                      "style-src 'self' 'unsafe-inline'",
+                      "img-src 'self' data: blob:",
+                      "font-src 'self' data:",
+                      "connect-src 'self'",
+                      "object-src 'none'",
+                      "base-uri 'self'",
+                      "form-action 'self'",
+                      "frame-ancestors 'none'",
+                    ].join("; "),
+                  },
+                },
                 "/ecep/**": { headers: { "cache-control": "public, max-age=604800" } },
                 "/favicon.png": { headers: { "cache-control": "public, max-age=604800" } },
               },
