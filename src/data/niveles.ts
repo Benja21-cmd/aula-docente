@@ -44,6 +44,8 @@ export const NIVELES: Nivel[] = [
     detalle: "Docentes de 1° a 4° medio, por asignatura.",
     tono: "bg-mint",
     tinta: "text-mint-ink",
+    foto: "/img/nivel-media.webp",
+    fotoEnfoque: "50% 45%",
   },
   {
     id: "especial",
