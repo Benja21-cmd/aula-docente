@@ -8,5 +8,6 @@ export const PORTADA: {
   enfoque?: string;
   alt: string;
 } = {
+  foto: "/img/portada.webp",
   alt: "Docentes conversando y revisando material de estudio.",
 };

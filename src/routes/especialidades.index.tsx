@@ -82,7 +82,7 @@ function Portada() {
           Practica con casos de tu disciplina y comprende el fundamento de cada respuesta.
         </p>
       </div>
-      <div className="relative h-36 sm:h-44 md:h-auto md:min-h-[16rem] xl:min-h-[19rem]">
+      <div className="relative h-44 sm:h-56 md:h-auto md:min-h-[16rem] xl:min-h-[19rem]">
         <img
           src={conBase(PORTADA.foto)}
           alt={PORTADA.alt}
@@ -92,7 +92,7 @@ function Portada() {
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-b from-[#0d2448] via-[#0d2448]/20 to-transparent md:bg-gradient-to-r md:via-[#0d2448]/15"
+          className="absolute inset-0 bg-gradient-to-b from-[#0d2448] via-[#0d2448]/20 to-transparent md:bg-[linear-gradient(to_right,#0d2448_0%,rgba(13,36,72,0)_30%)]"
         />
       </div>
     </section>
