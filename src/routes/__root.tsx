@@ -9,6 +9,7 @@ import {
   type ErrorComponentProps,
 } from "@tanstack/react-router";
 import type { ReactNode } from "react";
+import { SCRIPT_REINICIO } from "../lib/reinicioDatos";
 
 import appCss from "../styles.css?url";
 import archivo400 from "@fontsource/archivo/files/archivo-latin-400-normal.woff2?url";
@@ -136,6 +137,7 @@ function RootShell({ children }: { children: ReactNode }) {
         <script
           dangerouslySetInnerHTML={{
             __html:
+              SCRIPT_REINICIO +
               'try{var e=new URLSearchParams(location.search).get("especialidad")||localStorage.getItem("deprofe.especialidad.v1");if(e)document.documentElement.dataset.esp=e;if(localStorage.getItem("deprofe.lateral.v1")==="min")document.documentElement.dataset.lat="min"}catch(_){}',
           }}
         />
