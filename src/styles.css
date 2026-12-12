@@ -651,6 +651,17 @@ button:hover > .campana {
 html {
   scrollbar-gutter: stable;
 }
+
+/* Sin barra de desplazamiento visible (la página y el menú lateral se siguen moviendo con la
+   rueda, el trackpad, el teclado y el dedo). Sin barra tampoco hay ancho que reservar. */
+html,
+aside {
+  scrollbar-width: none;
+}
+html::-webkit-scrollbar,
+aside::-webkit-scrollbar {
+  display: none;
+}
 html body[data-scroll-locked] {
   margin-right: 0 !important;
 }
