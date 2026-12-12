@@ -665,3 +665,65 @@ aside::-webkit-scrollbar {
 html body[data-scroll-locked] {
   margin-right: 0 !important;
 }
+
+/* Entrada de la bienvenida: el fondo se oscurece y la tarjeta sube suave (en el celular, la hoja sube
+   desde abajo). Con «reducir movimiento» queda solo un desvanecido, sin desplazamiento, y por eso se
+   exceptúa de la regla general que apaga las animaciones. */
+@keyframes bienvenida-fondo {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes bienvenida-sube {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes bienvenida-sube-movil {
+  from {
+    opacity: 0.6;
+    transform: translateY(100%);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.bienvenida-fondo[data-state="open"] {
+  animation: bienvenida-fondo 0.4s ease-out both !important;
+}
+.bienvenida-fondo[data-state="closed"] {
+  animation: bienvenida-fondo 0.2s ease-in reverse both !important;
+}
+.bienvenida-hoja[data-state="open"] {
+  animation: bienvenida-sube 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.05s both !important;
+}
+.bienvenida-hoja[data-state="closed"] {
+  animation: bienvenida-sube 0.2s ease-in reverse both !important;
+}
+@media (max-width: 639px) {
+  .bienvenida-hoja[data-state="open"] {
+    animation: bienvenida-sube-movil 0.5s cubic-bezier(0.16, 1, 0.3, 1) both !important;
+  }
+  .bienvenida-hoja[data-state="closed"] {
+    animation: bienvenida-sube-movil 0.25s ease-in reverse both !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bienvenida-fondo[data-state="open"],
+  .bienvenida-hoja[data-state="open"] {
+    animation: bienvenida-fondo 0.45s ease-out both !important;
+  }
+  .bienvenida-fondo[data-state="closed"],
+  .bienvenida-hoja[data-state="closed"] {
+    animation: bienvenida-fondo 0.15s ease-in reverse both !important;
+  }
+}

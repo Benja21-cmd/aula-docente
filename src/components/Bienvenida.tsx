@@ -50,7 +50,8 @@ export function Bienvenida({ destinoId }: { destinoId: string }) {
           ev.preventDefault();
           (ev.currentTarget as HTMLElement).focus({ preventScroll: true });
         }}
-        className={`${HOJA} outline-none sm:max-w-md`}
+        overlayClassName="bienvenida-fondo"
+        className={`${HOJA} bienvenida-hoja outline-none sm:max-w-md`}
       >
         <div className="space-y-6 p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] sm:p-8">
           <LogoCompleto alto={30} />
