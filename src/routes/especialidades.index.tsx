@@ -104,16 +104,10 @@ function Portada() {
 function Niveles() {
   return (
     <div className="animate-in space-y-8 duration-300 fade-in">
-      <Bienvenida destinoId="elige-nivel" />
+      <Bienvenida />
       <Portada />
       <header className="space-y-2">
-        <h1
-          id="elige-nivel"
-          tabIndex={-1}
-          className="scroll-mt-20 outline-none xl:scroll-mt-8 text-4xl sm:text-5xl xl:text-6xl"
-        >
-          Elige qué vas a estudiar
-        </h1>
+        <h1 className="text-4xl sm:text-5xl xl:text-6xl">Elige qué vas a estudiar</h1>
         <p className="max-w-[64ch] text-muted-foreground xl:text-lg">
           Primero el nivel donde enseñas o quieres enseñar; después, tu especialidad. Cada una tiene
           sus propias preguntas, ensayos y progreso: lo que avances en una no se mezcla con la otra.

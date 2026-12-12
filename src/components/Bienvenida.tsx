@@ -21,7 +21,7 @@ let cerradaEnEstaVisita = false;
  * Sale apenas carga la página y en cada visita mientras no haya elegido una especialidad; al elegirla
  * no vuelve a salir. Si lo cierra, no reaparece hasta que recargue o vuelva a entrar.
  */
-export function Bienvenida({ destinoId }: { destinoId: string }) {
+export function Bienvenida() {
   const hidratado = useHidratado();
   const sinEleccion = useSinEleccion();
   const registroAbierto = useRegistroAbierto();
@@ -31,16 +31,6 @@ export function Bienvenida({ destinoId }: { destinoId: string }) {
   const cerrar = () => {
     cerradaEnEstaVisita = true;
     setCerrada(true);
-  };
-
-  const irAElegir = () => {
-    cerrar();
-    // Espera a que el diálogo suelte el foco y el scroll para llevar a quien llega hasta las opciones.
-    window.setTimeout(() => {
-      const destino = document.getElementById(destinoId);
-      destino?.scrollIntoView({ block: "start" });
-      destino?.focus({ preventScroll: true });
-    }, 120);
   };
 
   return (
@@ -74,8 +64,8 @@ export function Bienvenida({ destinoId }: { destinoId: string }) {
             ))}
           </ul>
           <div className="space-y-3">
-            <button type="button" onClick={irAElegir} className={`${boton} w-full`}>
-              Elegir mi especialidad
+            <button type="button" onClick={cerrar} className={`${boton} w-full`}>
+              Empezar
             </button>
             <p className="text-center text-sm text-muted-foreground">
               Sin cuenta: tu avance se guarda en este dispositivo.
