@@ -1,10 +1,9 @@
 import { BookOpenCheck, ListChecks, Timer } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import { LogoCompleto } from "@/components/Logo";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { boton, HOJA } from "@/components/estilosRegistro";
 import { useHidratado } from "@/hooks/use-hidratado";
-import { bienvenidaVista, marcarBienvenidaVista } from "@/lib/bienvenida";
 import { useSinEleccion } from "@/lib/especialidad";
 import { useRegistroAbierto } from "@/lib/registro";
 
@@ -14,32 +13,28 @@ const PUNTOS = [
   { Icono: BookOpenCheck, texto: "La explicación de cada respuesta, paso a paso." },
 ];
 
+/** Una vez cerrado, no vuelve a abrirse mientras la persona siga navegando sin recargar la página. */
+let cerradaEnEstaVisita = false;
+
 /**
- * Mensaje de bienvenida que se abre solo la primera vez que alguien entra a la plataforma, es decir,
- * cuando aún no eligió especialidad y nunca lo había visto. Se monta en la pantalla «Elige qué vas a
- * estudiar», que es adonde llega toda persona nueva.
+ * Mensaje de bienvenida de «Elige qué vas a estudiar», que es adonde llega toda persona nueva.
+ * Sale apenas carga la página y en cada visita mientras no haya elegido una especialidad; al elegirla
+ * no vuelve a salir. Si lo cierra, no reaparece hasta que recargue o vuelva a entrar.
  */
 export function Bienvenida({ destinoId }: { destinoId: string }) {
   const hidratado = useHidratado();
   const sinEleccion = useSinEleccion();
   const registroAbierto = useRegistroAbierto();
-  const [abierta, setAbierta] = useState(false);
-  const yaSalio = useRef(false);
+  const [cerrada, setCerrada] = useState(cerradaEnEstaVisita);
 
-  const toca = hidratado && sinEleccion && !registroAbierto && !bienvenidaVista();
-  useEffect(() => {
-    if (!toca || yaSalio.current) return;
-    // Un respiro para que se vea la pantalla antes de que aparezca el mensaje.
-    const t = window.setTimeout(() => {
-      yaSalio.current = true;
-      marcarBienvenidaVista();
-      setAbierta(true);
-    }, 600);
-    return () => window.clearTimeout(t);
-  }, [toca]);
+  const abierta = hidratado && sinEleccion && !registroAbierto && !cerrada;
+  const cerrar = () => {
+    cerradaEnEstaVisita = true;
+    setCerrada(true);
+  };
 
   const irAElegir = () => {
-    setAbierta(false);
+    cerrar();
     // Espera a que el diálogo suelte el foco y el scroll para llevar a quien llega hasta las opciones.
     window.setTimeout(() => {
       const destino = document.getElementById(destinoId);
@@ -49,7 +44,7 @@ export function Bienvenida({ destinoId }: { destinoId: string }) {
   };
 
   return (
-    <Dialog open={abierta} onOpenChange={setAbierta}>
+    <Dialog open={abierta} onOpenChange={(o) => !o && cerrar()}>
       <DialogContent
         onOpenAutoFocus={(ev) => {
           ev.preventDefault();
