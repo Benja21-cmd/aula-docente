@@ -76,9 +76,7 @@ function Portada() {
             style={{ fontSize: "clamp(2.5rem, 14.5cqi, 4.5rem)" }}
           >
             <span className="block whitespace-nowrap">Hoy la clase</span>
-            <span className="block whitespace-nowrap">
-              es <em className="font-normal text-[#ffce63]">para ti.</em>
-            </span>
+            <span className="block whitespace-nowrap">es para ti.</span>
           </p>
           <p className="max-w-[42ch] text-[1.0625rem] leading-[1.65] text-white/90 xl:text-xl xl:leading-[1.6]">
             Practica con preguntas de ediciones anteriores de la ECEP, rinde ensayos con reloj y lee
