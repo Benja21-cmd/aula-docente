@@ -35,6 +35,8 @@ export const NIVELES: Nivel[] = [
     detalle: "Docentes de 1° a 8° básico: generalistas y de cada asignatura.",
     tono: "bg-sky",
     tinta: "text-sky-ink",
+    foto: "/img/nivel-basica.webp",
+    fotoEnfoque: "30% 30%",
   },
   {
     id: "media",
