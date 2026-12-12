@@ -26,6 +26,8 @@ export const NIVELES: Nivel[] = [
     detalle: "Educadoras y educadores de párvulos, de sala cuna a kínder.",
     tono: "bg-sun",
     tinta: "text-sun-ink",
+    foto: "/img/nivel-parvularia.webp",
+    fotoEnfoque: "50% 40%",
   },
   {
     id: "basica",
