@@ -46,7 +46,7 @@ import { useSinEleccion } from "@/lib/especialidad";
 import { useProgreso } from "@/lib/progress";
 import { reintentarReportes } from "@/lib/reportes";
 import { ColegioBuscador } from "@/components/ColegioBuscador";
-import { boton, botonSuave, campo } from "@/components/estilosRegistro";
+import { boton, botonSuave, campo, HOJA } from "@/components/estilosRegistro";
 
 const fechaLarga = (iso: string) =>
   new Date(`${iso}T12:00:00`).toLocaleDateString("es-CL", {
@@ -54,10 +54,6 @@ const fechaLarga = (iso: string) =>
     day: "numeric",
     month: "long",
   });
-
-/** Ventana que en el celular sube desde abajo (como una hoja) y en pantallas grandes va al centro. */
-const HOJA =
-  "max-h-[92dvh] gap-0 overflow-y-auto border-0 bg-card p-0 shadow-none max-sm:bottom-0 max-sm:left-0 max-sm:top-auto max-sm:max-w-none max-sm:translate-x-0 max-sm:translate-y-0 max-sm:rounded-t-3xl max-sm:data-[state=open]:slide-in-from-bottom-full max-sm:data-[state=open]:zoom-in-100 max-sm:data-[state=closed]:slide-out-to-bottom-full max-sm:data-[state=closed]:zoom-out-100 sm:rounded-3xl";
 
 /** Aviso del beneficio por dejar los datos. */
 export function OfertaDescuento({ className = "" }: { className?: string }) {
