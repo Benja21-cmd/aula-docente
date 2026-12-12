@@ -67,20 +67,23 @@ function Portada() {
       aria-label="Bienvenida"
       className="overflow-hidden rounded-2xl bg-[#0d2448] text-white md:grid md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]"
     >
-      <div className="flex flex-col justify-center gap-3 p-6 sm:p-8 xl:gap-4 xl:p-12">
-        <p className="flex items-center gap-3 text-sm font-semibold text-white/80">
-          <span aria-hidden="true" className="h-0.5 w-8 bg-[#f2a900]" />
-          Preparación ECEP
-        </p>
-        <p className="font-serif text-4xl leading-[1.1] sm:text-5xl xl:text-6xl">
-          Hoy la clase
-          <span className="block">
-            es <em className="text-[#ffce63]">para ti.</em>
-          </span>
-        </p>
-        <p className="max-w-[40ch] text-base leading-7 text-white/85 xl:text-lg">
-          Practica con casos de tu disciplina y comprende el fundamento de cada respuesta.
-        </p>
+      <div className="flex flex-col justify-center p-6 sm:p-8 xl:p-12">
+        {/* El titular se ajusta al ancho de su columna para no partirse en tres líneas. */}
+        <div className="flex flex-col gap-4 xl:gap-5" style={{ containerType: "inline-size" }}>
+          <p
+            className="font-serif font-medium leading-[1.04] tracking-[-0.025em]"
+            style={{ fontSize: "clamp(2.5rem, 14.5cqi, 4.5rem)" }}
+          >
+            <span className="block whitespace-nowrap">Hoy la clase</span>
+            <span className="block whitespace-nowrap">
+              es <em className="font-normal text-[#ffce63]">para ti.</em>
+            </span>
+          </p>
+          <p className="max-w-[42ch] text-[1.0625rem] leading-[1.65] text-white/90 xl:text-xl xl:leading-[1.6]">
+            Practica con preguntas de ediciones anteriores de la ECEP, rinde ensayos con reloj y lee
+            la explicación de cada respuesta.
+          </p>
+        </div>
       </div>
       <div className="relative h-44 sm:h-56 md:h-auto md:min-h-[16rem] xl:min-h-[19rem]">
         <img
