@@ -53,6 +53,8 @@ export const NIVELES: Nivel[] = [
     detalle: "Educación diferencial, por tipo de discapacidad o trastorno.",
     tono: "bg-lilac",
     tinta: "text-lilac-ink",
+    foto: "/img/nivel-especial.webp",
+    fotoEnfoque: "60% 35%",
   },
   {
     id: "tp",
