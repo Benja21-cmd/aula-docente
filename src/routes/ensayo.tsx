@@ -127,7 +127,7 @@ function Ensayo({ c, anioInicial }: { c: Contenido; anioInicial: number | undefi
         respuestas: Record<string, number>;
         segundos: number;
         tiempos: Record<string, number>;
-        vista?: { fecha: number; anterior: EnsayoGuardado | undefined };
+        vista?: { fecha: number; anterior: EnsayoGuardado | undefined; aproximado?: boolean };
       })
     | null
   >(null);
@@ -156,10 +156,10 @@ function Ensayo({ c, anioInicial }: { c: Contenido; anioInicial: number | undefi
             },
       preguntas: ultimo,
       ordenes: e.ordenes ?? {},
-      respuestas: e.resp ?? {},
+      respuestas: e.resp ?? respuestasAproximadas(e, ultimo),
       segundos: e.segundos,
       tiempos: e.tiempos ?? {},
-      vista: { fecha: e.fecha, anterior: progreso.ensayos[1] },
+      vista: { fecha: e.fecha, anterior: progreso.ensayos[1], aproximado: !e.resp },
     });
   };
 
@@ -218,7 +218,7 @@ function Ensayo({ c, anioInicial }: { c: Contenido; anioInicial: number | undefi
 /** Las preguntas del último ensayo, si se guardó lo respondido y todas siguen en el banco. */
 function ultimoVisible(ensayos: EnsayoGuardado[], c: Contenido): Pregunta[] | null {
   const e = ensayos[0];
-  if (!e?.resp || !e.ids?.length) return null;
+  if (!e?.ids?.length) return null;
   const porId = new Map(c.questions.map((q) => [q.id, q]));
   const preguntas: Pregunta[] = [];
   for (const id of e.ids) {
@@ -227,6 +227,17 @@ function ultimoVisible(ensayos: EnsayoGuardado[], c: Contenido): Pregunta[] | nu
     preguntas.push(q);
   }
   return preguntas;
+}
+
+/**
+ * Ensayos guardados antes de anotar lo que se marcó: las correctas se saben (marcó la correcta);
+ * de las demás solo se sabe que no acertó, así que quedan como incorrectas sin alternativa (-1).
+ */
+function respuestasAproximadas(e: EnsayoGuardado, preguntas: Pregunta[]): Record<string, number> {
+  const malas = new Set(e.erradas ?? []);
+  const r: Record<string, number> = {};
+  for (const q of preguntas) r[q.id] = malas.has(q.id) ? -1 : q.c;
+  return r;
 }
 
 function nombreOrigen(o: Origen) {
@@ -710,7 +721,7 @@ function Resultados({
   segundos: number;
   tiempos: Record<string, number>;
   /** Si se está volviendo a ver un ensayo ya guardado: no se guarda otra vez. */
-  vista?: { fecha: number; anterior: EnsayoGuardado | undefined };
+  vista?: { fecha: number; anterior: EnsayoGuardado | undefined; aproximado?: boolean };
   alSiguiente: () => void;
   alReiniciar: () => void;
 }) {
@@ -956,6 +967,13 @@ function Resultados({
             ))}
           </dl>
 
+          {vista?.aproximado && (
+            <p className="rounded-xl bg-surface px-3.5 py-3 text-sm leading-6 text-muted-foreground">
+              Este ensayo se guardó antes de anotar lo que marcaste en cada pregunta, así que las
+              que dejaste en blanco aparecen como incorrectas. Los próximos se guardan completos.
+            </p>
+          )}
+
           {riesgo.length > 0 && (
             <p className="text-sm leading-6 text-muted-foreground">
               Refuerza primero:{" "}
@@ -1199,9 +1217,11 @@ function Resultados({
             const texto = (k: number | undefined) =>
               k === undefined
                 ? "Sin responder"
-                : q.m === "i"
-                  ? `Alternativa ${LETRAS[k]}`
-                  : (q.o?.[k] ?? "");
+                : k < 0
+                  ? "Sin registro de lo que marcaste"
+                  : q.m === "i"
+                    ? `Alternativa ${LETRAS[k]}`
+                    : (q.o?.[k] ?? "");
             return (
               <li key={q.id} className="border-b border-border">
                 <button
