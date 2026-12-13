@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { cargarExplicaciones, type Pregunta } from "@/data/bank";
+import { ebsDePregunta } from "@/data/ecep/ebs/registro";
 
 export function useExplicacion(q: Pregunta | undefined, activo: boolean) {
   const [html, setHtml] = useState<string | null>(null);
@@ -21,7 +22,9 @@ export function useExplicacion(q: Pregunta | undefined, activo: boolean) {
           ? "mat"
           : id.startsWith("eb-")
             ? "eb"
-            : "logistica";
+            : ebsDePregunta(id)
+              ? `ebs/${ebsDePregunta(id)!.slug}`
+              : "logistica";
     cargarExplicaciones(anio, especialidad)
       .then((m) => vivo && setHtml(m[id] ?? null))
       .catch(() => vivo && setHtml(null))

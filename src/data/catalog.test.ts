@@ -5,6 +5,7 @@ import { cargarContenido, getStudyContent, especialidadValida } from "./catalog"
 import { ensayoMixto, sinRepetidas } from "./bank";
 import { ANIOS, BANCO, LOGISTICA, PUNTUABLES } from "@/test/logistica";
 import { AREAS } from "./ecep/areas";
+import { EBS } from "./ecep/ebs/registro";
 import { FICHAS } from "./ecep/study";
 
 describe("Specialty content", () => {
@@ -14,12 +15,50 @@ describe("Specialty content", () => {
     expect(content.questions).toHaveLength(BANCO.length);
     expect(content.areas.every((a) => a.fichas.length >= 4)).toBe(true);
   });
-  it.each(["lenguaje-basica"])("does not present logistics content as %s", (id) => {
+  it.each(["tecnologia-basica"])("does not present logistics content as %s", (id) => {
     const content = getStudyContent(id);
-    expect(content.specialty?.id).toBe(id);
     expect(content.areas).toEqual([]);
     expect(content.questions).toEqual([]);
   });
+  it.each(EBS.map((e) => [e.id, e.prefijo, e.explicaciones] as const))(
+    "serves the segundo ciclo bank %s as its own specialty",
+    async (id, prefijo, explicaciones) => {
+      expect(getStudyContent(id).cargando).toBe(true);
+      const c = await cargarContenido(id);
+      expect(c.cargando).toBe(false);
+      expect(c.specialty?.nivel).toBe("basica");
+      expect(c.specialty?.active).toBe(true);
+      expect(c.hayExplicaciones).toBe(explicaciones);
+      expect(c.anios[0]).toBe(2017);
+      expect(c.anios.at(-1)).toBe(2024);
+      expect(c.specialty?.resumen).toEqual({
+        preguntas: c.puntuables.length,
+        desde: c.anios[0],
+        hasta: c.anios[c.anios.length - 1],
+        ejes: c.areas.length,
+      });
+      expect(new Set(c.questions.map((q) => q.id)).size).toBe(c.questions.length);
+      const ejes = new Set(c.areas.map((a) => a.id));
+      const porGrupo = new Map<string, Set<number>>();
+      for (const q of c.questions) {
+        expect(q.id.startsWith(`${prefijo}-`), q.id).toBe(true);
+        expect(ejes.has(q.a), `${q.id} eje ${q.a}`).toBe(true);
+        expect(q.c).toBeGreaterThanOrEqual(0);
+        expect(q.c).toBeLessThanOrEqual(3);
+        expect(q.img.length, q.id).toBeGreaterThan(0);
+        for (const f of [...q.img, ...(q.ie ?? [])]) {
+          expect(existsSync(path.join(process.cwd(), "public", f)), f).toBe(true);
+        }
+        if (q.g) porGrupo.set(q.g, (porGrupo.get(q.g) ?? new Set()).add(q.c));
+        if (q.m === "i") continue;
+        expect(q.o, q.id).toHaveLength(4);
+        for (const o of q.o ?? []) expect(o.trim().length, q.id).toBeGreaterThan(0);
+        expect(q.s?.length, q.id).toBeGreaterThan(5);
+        if (q.m === "h") expect(q.ie?.length, q.id).toBeGreaterThan(0);
+      }
+      for (const [g, cs] of porGrupo) expect(cs.size, g).toBe(1);
+    },
+  );
   it("serves the Human Resources bank as its own specialty", async () => {
     expect(getStudyContent("administracion-rrhh-tp").cargando).toBe(true);
     const rh = await cargarContenido("administracion-rrhh-tp");

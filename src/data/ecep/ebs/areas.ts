@@ -1,0 +1,264 @@
+import type { Area } from "../areas";
+
+/**
+ * Ejes de las especialidades de Educación Básica de segundo ciclo. Siguen los dominios del temario
+ * oficial 2026 del CPEIP: los de contenido de la asignatura y el último, de enseñanza-aprendizaje.
+ */
+const ENSENANZA = (asignatura: string): Area => ({
+  id: "ensenanza",
+  nombre: "Enseñanza-aprendizaje",
+  corto: "Enseñanza",
+  descripcion: `Cómo enseñar y evaluar ${asignatura}: elegir actividades, planificar, retroalimentar y detectar errores frecuentes de los estudiantes.`,
+  hue: 310,
+  icono: "graduation",
+});
+
+export const AREAS_EBS: Record<string, Area[]> = {
+  lenguaje: [
+    {
+      id: "lectura",
+      nombre: "Lectura",
+      corto: "Lectura",
+      descripcion:
+        "Comprensión de textos literarios y no literarios: narrador, género, propósito, estructura y recursos del lenguaje.",
+      hue: 25,
+      icono: "book",
+    },
+    {
+      id: "escritura",
+      nombre: "Escritura y comunicación oral",
+      corto: "Escritura y oralidad",
+      descripcion:
+        "Coherencia y cohesión, conectores, ortografía, adecuación al registro y a la situación comunicativa.",
+      hue: 55,
+      icono: "pen",
+    },
+    ENSENANZA("Lenguaje y Comunicación"),
+  ],
+  matematica: [
+    {
+      id: "numeros",
+      nombre: "Números",
+      corto: "Números",
+      descripcion:
+        "Operaciones, fracciones, decimales, porcentajes, razones, potencias, múltiplos y divisores.",
+      hue: 250,
+      icono: "calculator",
+    },
+    {
+      id: "algebra",
+      nombre: "Álgebra",
+      corto: "Álgebra",
+      descripcion:
+        "Patrones y sucesiones, expresiones algebraicas, ecuaciones, inecuaciones y funciones.",
+      hue: 225,
+      icono: "sigma",
+    },
+    {
+      id: "geometria",
+      nombre: "Geometría",
+      corto: "Geometría",
+      descripcion:
+        "Figuras y cuerpos geométricos, ángulos, perímetro, área, volumen, transformaciones y plano cartesiano.",
+      hue: 200,
+      icono: "triangle",
+    },
+    {
+      id: "datos",
+      nombre: "Datos y probabilidades",
+      corto: "Datos y azar",
+      descripcion:
+        "Tablas y gráficos, medidas de tendencia central, muestreo y probabilidades de experimentos aleatorios.",
+      hue: 170,
+      icono: "chart",
+    },
+    ENSENANZA("Matemática"),
+  ],
+  ciencias: [
+    {
+      id: "seres_vivos",
+      nombre: "Estructura y función de los seres vivos",
+      corto: "Seres vivos",
+      descripcion:
+        "Célula, órganos y sistemas, nutrición, reproducción, herencia y salud de los seres vivos.",
+      hue: 145,
+      icono: "flask",
+    },
+    {
+      id: "ambiente",
+      nombre: "Organismo, ambiente e interacciones",
+      corto: "Ambiente",
+      descripcion:
+        "Ecosistemas, cadenas y redes tróficas, poblaciones, biodiversidad y cuidado del medioambiente.",
+      hue: 120,
+      icono: "compass",
+    },
+    {
+      id: "materia",
+      nombre: "La materia y sus transformaciones",
+      corto: "Materia",
+      descripcion:
+        "Estados y propiedades de la materia, mezclas, átomos y moléculas, reacciones y cambios químicos.",
+      hue: 195,
+      icono: "flask",
+    },
+    {
+      id: "fuerza",
+      nombre: "Fuerza, energía y movimiento",
+      corto: "Fuerza y energía",
+      descripcion: "Fuerzas, movimiento, energía, calor, luz, sonido, electricidad y magnetismo.",
+      hue: 40,
+      icono: "sigma",
+    },
+    {
+      id: "tierra",
+      nombre: "La Tierra y el universo",
+      corto: "Tierra",
+      descripcion:
+        "Estructura de la Tierra, atmósfera, clima, placas, sismos, sistema solar y universo.",
+      hue: 85,
+      icono: "compass",
+    },
+    {
+      id: "razonamiento",
+      nombre: "Razonamiento científico",
+      corto: "Razonamiento científico",
+      descripcion:
+        "Preguntas de investigación, hipótesis, variables, diseño experimental e interpretación de resultados.",
+      hue: 275,
+      icono: "chart",
+    },
+    ENSENANZA("Ciencias Naturales"),
+  ],
+  historia: [
+    {
+      id: "geografia",
+      nombre: "Pensamiento geográfico",
+      corto: "Geografía",
+      descripcion:
+        "Ubicación y orientación, relieve, clima, paisajes, población, recursos y organización del territorio.",
+      hue: 160,
+      icono: "compass",
+    },
+    {
+      id: "historia",
+      nombre: "Pensamiento histórico",
+      corto: "Historia",
+      descripcion:
+        "Procesos históricos de Chile y el mundo, fuentes, cambio y continuidad, y análisis de épocas.",
+      hue: 35,
+      icono: "landmark",
+    },
+    {
+      id: "ciudadania",
+      nombre: "Formación ciudadana",
+      corto: "Ciudadanía",
+      descripcion:
+        "Derechos y deberes, democracia, instituciones, Constitución, participación y convivencia.",
+      hue: 15,
+      icono: "contract",
+    },
+    ENSENANZA("Historia, Geografía y Ciencias Sociales"),
+  ],
+  edfisica: [
+    {
+      id: "aptitud",
+      nombre: "Aptitud física, salud y bienestar humano",
+      corto: "Aptitud física",
+      descripcion:
+        "Capacidades físicas, calentamiento, nutrición, hidratación, hábitos saludables y prevención de lesiones.",
+      hue: 25,
+      icono: "chart",
+    },
+    {
+      id: "motricidad",
+      nombre: "Manifestaciones de la motricidad humana",
+      corto: "Motricidad",
+      descripcion:
+        "Habilidades motrices, deportes, juegos, danza, expresión corporal y actividades en la naturaleza.",
+      hue: 175,
+      icono: "users",
+    },
+    ENSENANZA("Educación Física y Salud"),
+  ],
+  artes: [
+    {
+      id: "lenguajes",
+      nombre: "Lenguajes artísticos y medios de expresión",
+      corto: "Lenguajes artísticos",
+      descripcion:
+        "Color, línea, forma, textura, composición, técnicas y materiales de la pintura, el dibujo, la escultura y el grabado.",
+      hue: 330,
+      icono: "pen",
+    },
+    {
+      id: "historia",
+      nombre: "Historia del arte y apreciación estética",
+      corto: "Historia del arte",
+      descripcion:
+        "Movimientos, artistas y obras, arte chileno y latinoamericano, y análisis de obras.",
+      hue: 45,
+      icono: "landmark",
+    },
+    ENSENANZA("Artes Visuales"),
+  ],
+  musica: [
+    {
+      id: "lenguaje",
+      nombre: "Lenguaje musical",
+      corto: "Lenguaje musical",
+      descripcion:
+        "Ritmo, melodía, armonía, escalas, notación, partitura, dinámica, timbre y formas musicales.",
+      hue: 285,
+      icono: "book",
+    },
+    {
+      id: "practica",
+      nombre: "Práctica musical",
+      corto: "Práctica musical",
+      descripcion:
+        "Canto, instrumentos, interpretación, improvisación, creación y trabajo en conjunto.",
+      hue: 330,
+      icono: "users",
+    },
+    {
+      id: "contexto",
+      nombre: "Música y contexto social",
+      corto: "Música y contexto",
+      descripcion:
+        "Música chilena y latinoamericana, géneros, épocas, compositores, tradiciones y su sentido cultural.",
+      hue: 50,
+      icono: "landmark",
+    },
+    ENSENANZA("Música"),
+  ],
+  ingles: [
+    {
+      id: "lectora",
+      nombre: "Comprensión lectora",
+      corto: "Comprensión lectora",
+      descripcion:
+        "Comprensión de textos escritos en inglés: idea principal, inferencias, vocabulario y propósito.",
+      hue: 215,
+      icono: "book",
+    },
+    {
+      id: "auditiva",
+      nombre: "Comprensión auditiva",
+      corto: "Comprensión auditiva",
+      descripcion:
+        "Comprensión de audios y diálogos en inglés: información específica, idea general y actitud del hablante.",
+      hue: 190,
+      icono: "newspaper",
+    },
+    {
+      id: "lengua",
+      nombre: "Conocimiento del inglés como lengua extranjera",
+      corto: "Conocimiento del inglés",
+      descripcion: "Gramática, vocabulario, funciones del lenguaje y uso adecuado del inglés.",
+      hue: 20,
+      icono: "pen",
+    },
+    ENSENANZA("Inglés"),
+  ],
+};

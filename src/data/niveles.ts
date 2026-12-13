@@ -95,19 +95,7 @@ export const nivelPorId = (id: NivelId) => NIVELES.find((n) => n.id === id);
  */
 export const PROXIMAMENTE: Record<NivelId, string[]> = {
   parvularia: ["Educación Parvularia"],
-  basica: [
-    "Matemática",
-    "Educación Física",
-    "Artes Visuales",
-    "Ciencias Naturales",
-    "Francés",
-    "Historia, Geografía y Cs. Sociales",
-    "Inglés",
-    "Música",
-    "Religión (Católica)",
-    "Religión (Evangélica)",
-    "Tecnología",
-  ],
+  basica: ["Francés", "Religión (Católica)", "Religión (Evangélica)", "Tecnología"],
   media: [
     "Lengua y Literatura",
     "Artes Visuales",

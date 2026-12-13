@@ -1,0 +1,33 @@
+import type { Area } from "../areas";
+import { AREAS_EBS } from "./areas";
+
+/** Especialidades de Educación Básica de segundo ciclo: todas comparten la misma estructura de datos. */
+export interface EbsInfo {
+  /** Identificador de la especialidad (el que se guarda en la URL y en el almacenamiento). */
+  id: string;
+  /** Carpeta de datos (src/data/ecep/ebs/<slug>) y de imágenes (public/ecep/eb-<slug>). */
+  slug: string;
+  /** Prefijo de los identificadores de sus preguntas (<prefijo>-<año>-<n>). */
+  prefijo: string;
+  /** Ya trae explicaciones paso a paso redactadas. */
+  explicaciones: boolean;
+}
+
+export const EBS: EbsInfo[] = [
+  { id: "lenguaje-basica", slug: "lenguaje", prefijo: "ebl", explicaciones: false },
+  { id: "matematica-basica", slug: "matematica", prefijo: "ebm", explicaciones: false },
+  { id: "ciencias-basica", slug: "ciencias", prefijo: "ebc", explicaciones: false },
+  { id: "historia-basica", slug: "historia", prefijo: "ebh", explicaciones: false },
+  { id: "edfisica-basica", slug: "edfisica", prefijo: "ebe", explicaciones: false },
+  { id: "artes-basica", slug: "artes", prefijo: "eba", explicaciones: false },
+  { id: "ingles-basica", slug: "ingles", prefijo: "ebi", explicaciones: false },
+  { id: "musica-basica", slug: "musica", prefijo: "ebu", explicaciones: false },
+];
+
+export const ebsPorId = (id: string): EbsInfo | undefined => EBS.find((e) => e.id === id);
+
+/** Especialidad de segundo ciclo a la que pertenece una pregunta, según el prefijo de su id. */
+export const ebsDePregunta = (id: string): EbsInfo | undefined =>
+  EBS.find((e) => id.startsWith(`${e.prefijo}-`));
+
+export const areasEbs = (info: EbsInfo): Area[] => AREAS_EBS[info.slug] ?? [];
