@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useHidratado } from "@/hooks/use-hidratado";
-import { ArrowRight, ChevronDown, RotateCcw } from "lucide-react";
+import { Bookmark, Check, ChevronRight, RotateCcw, Shuffle } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { entero, enumerado, texto } from "@/lib/busqueda";
 import { useContenido } from "@/lib/especialidad";
@@ -10,10 +10,10 @@ import { usePrecargarImagenes } from "@/components/ecep/usePrecarga";
 import { Button } from "@/components/ui/button";
 import { areaAccent, areaDe, specialtySearch, type Contenido } from "@/data/catalog";
 import { type AreaId } from "@/data/ecep/areas";
-import { conteoPorArea, type Pregunta } from "@/data/bank";
+import { type Pregunta } from "@/data/bank";
 import { alternarMarca, dominio, registrarRespuesta, useProgreso } from "@/lib/progress";
 import { ordenesPara } from "@/lib/ordenAlternativas";
-import { armarSesion, candidatas, type Modo } from "@/lib/seleccion";
+import { armarSesion, candidatas, composicion, type Modo } from "@/lib/seleccion";
 
 type PracticarBusqueda = {
   especialidad?: string | undefined;
@@ -142,7 +142,6 @@ function Practica({
     );
   }
 
-  const porArea = conteoPorArea(c.puntuables, c.areas);
   const errores = c.puntuables.filter((q) => progreso.respuestas[q.id]?.ok === false).length;
   const propias = new Set(c.puntuables.map((q) => q.id));
   const marcadas = progreso.marcadas.filter((id) => propias.has(id)).length;
@@ -158,18 +157,82 @@ function Practica({
         ? `Practicar mis guardadas (${cuantas})`
         : `Empezar ronda de ${cuantas || tam} preguntas`;
 
+  // De qué estará hecha la ronda: solo se puede anticipar en la mezcla (en el resto es una sola cosa).
+  const mezcla = modoActual === "rapida" && !anio;
+  const comp = mezcla ? composicion(actual, progreso, cuantas, c.puntuables) : null;
+  const segmentos: { tipo: "falladas" | "nuevas" | "repaso"; texto: string }[] = comp
+    ? [
+        ...Array.from({ length: comp.falladas }, () => ({
+          tipo: "falladas" as const,
+          texto: "fallaste",
+        })),
+        ...Array.from({ length: comp.nuevas }, () => ({
+          tipo: "nuevas" as const,
+          texto: "nueva",
+        })),
+        ...Array.from({ length: comp.repaso }, () => ({
+          tipo: "repaso" as const,
+          texto: "repaso",
+        })),
+      ]
+    : Array.from({ length: cuantas }, () => ({ tipo: "nuevas" as const, texto: "" }));
+  const leyenda = comp
+    ? [
+        { tipo: "falladas" as const, n: comp.falladas, texto: (n: number) => `${n} que fallaste` },
+        {
+          tipo: "nuevas" as const,
+          n: comp.nuevas,
+          texto: (n: number) => (n === 1 ? "1 que aún no ves" : `${n} que aún no ves`),
+        },
+        { tipo: "repaso" as const, n: comp.repaso, texto: (n: number) => `${n} de repaso` },
+      ].filter((l) => l.n > 0)
+    : [];
+
   // Otras formas de practicar: solo se ofrecen las que tienen algo que mostrar.
-  const otras: { modo: Modo; texto: string; cantidad: number | null }[] = [
+  const otras: {
+    modo: Modo;
+    texto: string;
+    cantidad: number | null;
+    icono: "mix" | "err" | "mar";
+  }[] = [
     ...(modoActual !== "rapida"
-      ? [{ modo: "rapida" as const, texto: "Ronda mixta", cantidad: null }]
+      ? [{ modo: "rapida" as const, texto: "Ronda mixta", cantidad: null, icono: "mix" as const }]
       : []),
     ...(modoActual !== "errores" && errores > 0
-      ? [{ modo: "errores" as const, texto: "Repasar mis errores", cantidad: errores }]
+      ? [
+          {
+            modo: "errores" as const,
+            texto: "Repasar mis errores",
+            cantidad: errores,
+            icono: "err" as const,
+          },
+        ]
       : []),
     ...(modoActual !== "marcadas" && marcadas > 0
-      ? [{ modo: "marcadas" as const, texto: "Practicar mis guardadas", cantidad: marcadas }]
+      ? [
+          {
+            modo: "marcadas" as const,
+            texto: "Practicar mis guardadas",
+            cantidad: marcadas,
+            icono: "mar" as const,
+          },
+        ]
       : []),
   ];
+
+  const ejes = c.areas.map((a) => {
+    const ids = c.puntuables.filter((q) => q.a === a.id);
+    const d = dominio(
+      progreso,
+      ids.map((q) => q.id),
+    );
+    const falladas = ids.filter((q) => progreso.respuestas[q.id]?.ok === false).length;
+    return { area: a, d, falladas };
+  });
+  const pruebas = c.anios.map((y) => {
+    const ids = c.puntuables.filter((q) => q.y === y).map((q) => q.id);
+    return { anio: y, d: dominio(progreso, ids) };
+  });
 
   return (
     <div className="max-w-5xl space-y-8">
@@ -182,110 +245,69 @@ function Practica({
         </p>
       </header>
 
-      <section className="space-y-3">
-        <Button
-          variant="highlight"
-          className="h-14 w-full text-base font-bold sm:w-auto sm:px-10"
-          disabled={disponibles === 0}
-          onClick={() => iniciar(actual)}
-        >
-          {textoBoton}
-        </Button>
-        <p className="text-sm text-muted-foreground">
-          {anio && modoActual === "rapida"
-            ? `Prueba ${anio} en su orden original, desde la primera pregunta que aún no respondes.`
-            : DESCRIPCION[modoActual]}
-        </p>
-        {filtros && (
-          <p className="text-sm">
-            <span className="font-semibold">Solo: {filtros}.</span>{" "}
-            <button
-              type="button"
-              onClick={() => ir({ eje: undefined, anio: undefined })}
-              className="font-semibold underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
-            >
-              Quitar
-            </button>
-          </p>
-        )}
-        {disponibles === 0 && (
-          <p className="text-sm font-semibold">
-            No hay preguntas con esta selección. Cambia el eje o el año.
-          </p>
-        )}
-      </section>
+      <div className="grid gap-x-6 gap-y-8 lg:grid-cols-[1.25fr_1fr] lg:items-start">
+        <div className="space-y-4 lg:col-start-1 lg:row-start-1">
+          <section className="space-y-5 rounded-2xl bg-card p-5 sm:p-6">
+            <div className="space-y-1">
+              <h2 className="text-2xl sm:text-3xl">Tu próxima ronda</h2>
+              <p className="text-sm text-muted-foreground">
+                {anio && modoActual === "rapida"
+                  ? `Prueba ${anio} en su orden original, desde la primera pregunta que aún no respondes.`
+                  : DESCRIPCION[modoActual]}
+              </p>
+            </div>
 
-      {otras.length > 0 && (
-        <ul className="divide-y divide-border border-y border-border">
-          {otras.map((o) => (
-            <li key={o.modo}>
-              <button
-                type="button"
-                onClick={() => iniciar(o.modo === modoActual ? actual : { modo: o.modo })}
-                className="flex w-full items-center justify-between gap-4 py-4 text-left font-semibold"
-              >
-                <span>{o.texto}</span>
-                <span className="flex items-center gap-2 text-sm text-muted-foreground">
-                  {o.cantidad !== null && <span className="tabular-nums">{o.cantidad}</span>}
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </span>
-              </button>
-            </li>
-          ))}
-        </ul>
-      )}
+            {segmentos.length > 0 && (
+              <div className="space-y-3">
+                <div
+                  className="flex h-3 gap-[3px]"
+                  role="img"
+                  aria-label={
+                    leyenda.length > 0
+                      ? `La ronda trae ${leyenda.map((l) => l.texto(l.n)).join(", ")}.`
+                      : `La ronda trae ${cuantas} preguntas.`
+                  }
+                >
+                  {segmentos.map((sg, i) => (
+                    <span
+                      key={i}
+                      className={`min-w-0 flex-1 rounded-[3px] ${
+                        sg.tipo === "falladas"
+                          ? "bg-ambar"
+                          : sg.tipo === "nuevas"
+                            ? "bg-highlight"
+                            : "bg-highlight/30"
+                      }`}
+                    />
+                  ))}
+                </div>
+                {leyenda.length > 0 && (
+                  <ul className="flex flex-wrap gap-x-5 gap-y-1 text-sm font-semibold">
+                    {leyenda.map((l) => (
+                      <li key={l.tipo} className="flex items-center gap-2">
+                        <span
+                          aria-hidden="true"
+                          className={`h-2.5 w-2.5 rounded-[3px] ${
+                            l.tipo === "falladas"
+                              ? "bg-ambar"
+                              : l.tipo === "nuevas"
+                                ? "bg-highlight"
+                                : "bg-highlight/30"
+                          }`}
+                        />
+                        {l.texto(l.n)}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            )}
 
-      <details className="group" open={Boolean(filtros)}>
-        <summary className="flex cursor-pointer list-none items-center justify-between py-1 font-semibold">
-          Elegir eje, año o cantidad
-          <span
-            aria-hidden="true"
-            className="text-xl leading-none text-muted-foreground transition-transform group-open:rotate-45"
-          >
-            +
-          </span>
-        </summary>
-
-        <div className="mt-4 divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card">
-          <FilaAjuste etiqueta="Eje temático" id="eje">
-            <Selector
-              id="eje"
-              valor={eje ?? ""}
-              alCambiar={(v) => ir({ eje: v ? (v as AreaId) : undefined })}
-            >
-              <option value="">Todos los ejes</option>
-              {c.areas.map((a) => {
-                const d = dominio(
-                  progreso,
-                  c.puntuables.filter((q) => q.a === a.id).map((q) => q.id),
-                );
-                return (
-                  <option key={a.id} value={a.id}>
-                    {a.corto} ({d.dominadas}/{porArea[a.id]})
-                  </option>
-                );
-              })}
-            </Selector>
-          </FilaAjuste>
-
-          <FilaAjuste etiqueta="Prueba de un año" id="anio">
-            <Selector
-              id="anio"
-              valor={anio ? String(anio) : ""}
-              alCambiar={(v) => ir({ anio: v ? Number(v) : undefined })}
-            >
-              <option value="">Todos los años</option>
-              {c.anios.map((y) => (
-                <option key={y} value={y}>
-                  {y}
-                </option>
-              ))}
-            </Selector>
-          </FilaAjuste>
-
-          <FilaAjuste etiqueta="Preguntas por ronda" id="cantidad">
-            <div className="space-y-2">
-              <div className="flex flex-wrap items-center gap-3">
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+              <span id="cantidad" className="text-sm font-bold">
+                Preguntas por ronda
+              </span>
+              <div className="flex items-center gap-3">
                 <div
                   role="group"
                   aria-labelledby="cantidad"
@@ -302,7 +324,7 @@ function Practica({
                           setTam(t);
                           setOtra("");
                         }}
-                        className={`h-9 min-w-14 rounded-lg px-4 text-sm font-bold tabular-nums transition-colors ${
+                        className={`h-9 min-w-12 rounded-lg px-3 text-sm font-bold tabular-nums transition-colors ${
                           on
                             ? "bg-highlight text-highlight-foreground"
                             : "text-muted-foreground hover:text-foreground"
@@ -317,7 +339,7 @@ function Practica({
                   type="text"
                   inputMode="numeric"
                   autoComplete="off"
-                  aria-label="Otra cantidad de preguntas"
+                  aria-label="Otra cantidad de preguntas (hasta 100)"
                   placeholder="Otra"
                   value={otra}
                   onChange={(e) => {
@@ -326,71 +348,190 @@ function Practica({
                     setOtra(n < 1 ? "" : String(n));
                     setTam(n < 1 ? 10 : n);
                   }}
-                  className={`h-11 w-24 rounded-xl border bg-background px-3 text-center text-sm font-bold tabular-nums outline-none transition-colors placeholder:font-semibold placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-highlight/30 ${
+                  className={`h-11 w-20 rounded-xl border bg-background px-3 text-center text-sm font-bold tabular-nums outline-none transition-colors placeholder:font-semibold placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-highlight/30 ${
                     otra !== "" ? "border-highlight" : "border-border hover:border-highlight/60"
                   }`}
                 />
               </div>
-              <p className="text-xs text-muted-foreground">
-                Elige una cantidad o escribe la tuya (hasta {MAX_RONDA}).
+            </div>
+
+            <div className="space-y-3">
+              <Button
+                variant="highlight"
+                className="h-14 w-full text-base font-bold"
+                disabled={disponibles === 0}
+                onClick={() => iniciar(actual)}
+              >
+                {textoBoton}
+              </Button>
+              {filtros && (
+                <p className="text-sm">
+                  <span className="font-semibold">Solo: {filtros}.</span>{" "}
+                  <button
+                    type="button"
+                    onClick={() => ir({ eje: undefined, anio: undefined })}
+                    className="font-semibold underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+                  >
+                    Quitar
+                  </button>
+                </p>
+              )}
+              {disponibles === 0 && (
+                <p className="text-sm font-semibold">
+                  No hay preguntas con esta selección. Quita el filtro o elige otro eje o año.
+                </p>
+              )}
+            </div>
+          </section>
+
+          {otras.length > 0 && (
+            <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+              {otras.map((o) => (
+                <li key={o.modo}>
+                  <button
+                    type="button"
+                    onClick={() => iniciar(o.modo === modoActual ? actual : { modo: o.modo })}
+                    className="flex w-full items-center gap-3 rounded-2xl bg-card p-4 text-left transition-colors hover:bg-highlight-soft"
+                  >
+                    <span
+                      aria-hidden="true"
+                      className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${
+                        o.icono === "err"
+                          ? "bg-ambar-soft text-ambar-ink"
+                          : "bg-highlight-soft text-highlight"
+                      }`}
+                    >
+                      {o.icono === "err" ? (
+                        <RotateCcw className="h-5 w-5" />
+                      ) : o.icono === "mar" ? (
+                        <Bookmark className="h-5 w-5" />
+                      ) : (
+                        <Shuffle className="h-5 w-5" />
+                      )}
+                    </span>
+                    <span className="flex-1 font-bold leading-snug">{o.texto}</span>
+                    {o.cantidad !== null && (
+                      <span className="text-sm font-bold tabular-nums text-muted-foreground">
+                        {o.cantidad}
+                      </span>
+                    )}
+                    <ChevronRight className="h-4 w-4 text-muted-foreground" aria-hidden="true" />
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+
+        <section className="space-y-3 lg:col-span-2 lg:row-start-2" aria-labelledby="por-eje">
+          <div>
+            <h2 id="por-eje" className="text-2xl sm:text-3xl">
+              Por eje
+            </h2>
+            <p className="mt-1 text-sm text-muted-foreground">
+              Toca uno para una ronda de {tam} preguntas de ese eje.
+            </p>
+          </div>
+          <ul className="grid gap-2 sm:grid-cols-2 sm:gap-3">
+            {ejes.map(({ area: a, d, falladas }) => {
+              const elegido = eje === a.id;
+              return (
+                <li key={a.id} className="sm:[&:nth-child(odd):last-child]:col-span-2">
+                  <button
+                    type="button"
+                    onClick={() => iniciar({ modo: "rapida", eje: a.id })}
+                    aria-current={elegido ? "true" : undefined}
+                    className={`group h-full w-full rounded-2xl p-4 text-left transition-colors hover:bg-highlight-soft ${
+                      elegido ? "bg-highlight-soft" : "bg-card"
+                    }`}
+                  >
+                    <span className="flex items-baseline justify-between gap-3">
+                      <span className="flex items-center gap-2.5 font-bold leading-snug">
+                        <span
+                          aria-hidden="true"
+                          className="h-2.5 w-2.5 shrink-0 rounded-full"
+                          style={{ background: areaAccent(a.hue) }}
+                        />
+                        {a.nombre}
+                      </span>
+                      <span className="flex shrink-0 items-center gap-1.5 text-sm tabular-nums text-muted-foreground">
+                        {d.respondidas}/{d.total}
+                        <ChevronRight
+                          className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
+                          aria-hidden="true"
+                        />
+                      </span>
+                    </span>
+                    <span className="mt-2.5 block h-1.5 overflow-hidden rounded-full bg-border">
+                      <span
+                        className="block h-full rounded-full"
+                        style={{
+                          width: `${d.total ? (d.respondidas / d.total) * 100 : 0}%`,
+                          background: areaAccent(a.hue),
+                        }}
+                      />
+                    </span>
+                    {falladas > 0 && (
+                      <span className="mt-2 block text-xs font-bold text-ambar-ink">
+                        {falladas === 1 ? "1 por repasar" : `${falladas} por repasar`}
+                      </span>
+                    )}
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+        {pruebas.length > 0 && (
+          <section className="space-y-3 lg:col-start-2 lg:row-start-1" aria-labelledby="por-prueba">
+            <div>
+              <h2 id="por-prueba" className="text-2xl sm:text-3xl">
+                Por prueba
+              </h2>
+              <p className="mt-1 text-sm text-muted-foreground">
+                Una prueba de un año, en su orden original y desde la primera pregunta que aún no
+                respondes.
               </p>
             </div>
-          </FilaAjuste>
-        </div>
-      </details>
-    </div>
-  );
-}
-
-/** Una fila del panel de ajustes: etiqueta a la izquierda y el control a la derecha (arriba en móvil). */
-function FilaAjuste({
-  etiqueta,
-  id,
-  children,
-}: {
-  etiqueta: string;
-  id: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <div className="grid gap-2 p-4 sm:grid-cols-[12rem_1fr] sm:items-center sm:gap-4">
-      <label
-        id={id}
-        htmlFor={id === "cantidad" ? undefined : `${id}-sel`}
-        className="text-sm font-bold"
-      >
-        {etiqueta}
-      </label>
-      <div>{children}</div>
-    </div>
-  );
-}
-
-function Selector({
-  id,
-  valor,
-  alCambiar,
-  children,
-}: {
-  id: string;
-  valor: string;
-  alCambiar: (v: string) => void;
-  children: React.ReactNode;
-}) {
-  return (
-    <div className="relative">
-      <select
-        id={`${id}-sel`}
-        value={valor}
-        onChange={(e) => alCambiar(e.target.value)}
-        className="h-11 w-full cursor-pointer appearance-none rounded-xl border border-border bg-background pl-4 pr-11 text-sm font-semibold outline-none transition-colors hover:border-highlight/60 focus-visible:border-highlight focus-visible:ring-2 focus-visible:ring-highlight/30"
-      >
-        {children}
-      </select>
-      <ChevronDown
-        className="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground"
-        aria-hidden="true"
-      />
+            <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-2">
+              {pruebas.map(({ anio: y, d }) => {
+                const completa = d.total > 0 && d.respondidas >= d.total;
+                return (
+                  <li key={y}>
+                    <button
+                      type="button"
+                      onClick={() => iniciar({ modo: "rapida", anio: y })}
+                      aria-current={anio === y ? "true" : undefined}
+                      className={`w-full rounded-2xl px-4 py-3.5 text-left transition-colors hover:bg-highlight-soft ${
+                        anio === y ? "bg-highlight-soft" : "bg-card"
+                      }`}
+                    >
+                      <span className="flex items-baseline justify-between gap-2">
+                        <span className="font-serif text-xl font-semibold tabular-nums">{y}</span>
+                        <span className="flex items-center gap-1.5 text-sm tabular-nums text-muted-foreground">
+                          {completa && (
+                            <Check
+                              className="h-4 w-4 text-highlight"
+                              aria-label="Prueba completa"
+                            />
+                          )}
+                          {d.respondidas}/{d.total}
+                        </span>
+                      </span>
+                      <span className="mt-2 block h-1.5 overflow-hidden rounded-full bg-border">
+                        <span
+                          className="block h-full rounded-full bg-highlight"
+                          style={{ width: `${d.total ? (d.respondidas / d.total) * 100 : 0}%` }}
+                        />
+                      </span>
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        )}
+      </div>
     </div>
   );
 }

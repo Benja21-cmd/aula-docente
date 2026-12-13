@@ -60,3 +60,28 @@ export function armarSesion(
     .slice(0, n)
     .sort(() => azar() - 0.5);
 }
+
+export interface Composicion {
+  falladas: number;
+  nuevas: number;
+  repaso: number;
+}
+
+/**
+ * De qué estará hecha una ronda mixta de `n` preguntas, con la misma prioridad con que se arma:
+ * primero lo fallado, luego lo que nunca se vio y al final lo que se acertó.
+ */
+export function composicion(f: Filtro, e: Estado, n: number, base: Pregunta[]): Composicion {
+  const pool = candidatas(f, e, base);
+  let falladas = 0;
+  let nuevas = 0;
+  for (const q of pool) {
+    const s = estadoDe(q, e);
+    if (s === "fallada") falladas++;
+    else if (s === "nueva") nuevas++;
+  }
+  const f1 = Math.min(n, falladas);
+  const n1 = Math.min(n - f1, nuevas);
+  const r1 = Math.min(n - f1 - n1, pool.length - falladas - nuevas);
+  return { falladas: f1, nuevas: n1, repaso: r1 };
+}

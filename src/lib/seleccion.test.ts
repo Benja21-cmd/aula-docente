@@ -1,7 +1,12 @@
 import { describe, expect, it } from "vitest";
 import { PUNTUABLES } from "@/test/logistica";
 import type { Estado } from "./progress";
-import { armarSesion as armar, candidatas as candidatasDe, type Filtro } from "./seleccion";
+import {
+  armarSesion as armar,
+  candidatas as candidatasDe,
+  composicion as composicionDe,
+  type Filtro,
+} from "./seleccion";
 
 const base = (): Estado => ({
   v: 1,
@@ -90,5 +95,31 @@ describe("armarSesion", () => {
 
   it("devuelve vacío si no hay errores", () => {
     expect(armarSesion({ modo: "errores" }, base(), 10)).toEqual([]);
+  });
+});
+
+describe("composicion", () => {
+  it("sin historial, toda la ronda es de preguntas nuevas", () => {
+    const c = composicionDe({ modo: "rapida" }, base(), 10, PUNTUABLES);
+    expect(c).toEqual({ falladas: 0, nuevas: 10, repaso: 0 });
+  });
+
+  it("pone primero las falladas y completa con nuevas, igual que armarSesion", () => {
+    const e = base();
+    const pool = candidatas({ modo: "rapida" }, e);
+    pool.slice(0, 3).forEach((q) => (e.respuestas[q.id] = intento(false)));
+    pool.slice(3, 5).forEach((q) => (e.respuestas[q.id] = intento(true, 1)));
+    const c = composicionDe({ modo: "rapida" }, e, 10, PUNTUABLES);
+    expect(c).toEqual({ falladas: 3, nuevas: 7, repaso: 0 });
+    const ronda = armarSesion({ modo: "rapida" }, e, 10, fijo);
+    expect(ronda.filter((q) => e.respuestas[q.id]?.ok === false)).toHaveLength(c.falladas);
+  });
+
+  it("no pasa del total de la ronda cuando hay de todo", () => {
+    const e = base();
+    const pool = candidatas({ modo: "rapida" }, e);
+    pool.forEach((q, i) => (e.respuestas[q.id] = intento(i % 2 === 0, i % 2 === 0 ? 1 : 0)));
+    const c = composicionDe({ modo: "rapida" }, e, 10, PUNTUABLES);
+    expect(c.falladas + c.nuevas + c.repaso).toBe(10);
   });
 });
