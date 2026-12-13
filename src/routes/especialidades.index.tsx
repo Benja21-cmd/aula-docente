@@ -7,6 +7,7 @@ import { PORTADA } from "@/data/portada";
 import { conBase } from "@/lib/base";
 import { Button } from "@/components/ui/button";
 import { getStudyContent } from "@/data/catalog";
+import { useHidratado } from "@/hooks/use-hidratado";
 import { NIVELES, nivelPorId, PROXIMAMENTE, type Nivel, type NivelId } from "@/data/niveles";
 import { SPECIALTIES } from "@/data/specialties";
 import { elegirEspecialidad, useEspecialidadElegida } from "@/lib/especialidad";
@@ -56,7 +57,10 @@ function delNivel(id: NivelId) {
 
 function SpecialtiesPage() {
   const { nivel: nivelId } = Route.useSearch();
-  const nivel = nivelId ? nivelPorId(nivelId) : undefined;
+  // El HTML estático es el de la lista de niveles: el navegador la dibuja primero al hidratar y
+  // pasa a la vista del nivel enseguida, para que ambos coincidan.
+  const hidratado = useHidratado();
+  const nivel = hidratado && nivelId ? nivelPorId(nivelId) : undefined;
   return nivel ? <VistaNivel key={nivel.id} nivel={nivel} /> : <Niveles />;
 }
 
