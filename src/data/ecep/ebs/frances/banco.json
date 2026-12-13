@@ -611,12 +611,10 @@
     "y": 2024,
     "n": 36,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-frances/q/2024-36.webp"],
-    "v": "ok",
-    "s": "Laquelle des options suivantes complète le mieux la phrase suivante? Je ne peux absolument pas transporter cette table. Elle est beaucoup trop",
-    "o": ["grand", "chère", "lourde", "légère"]
+    "v": "ok"
   },
   {
     "id": "ebf-2024-37",
@@ -657,36 +655,30 @@
     "y": 2024,
     "n": 39,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-frances/q/2024-39.webp"],
-    "v": "ok",
-    "s": "Laquelle des conjonctions suivantes complète le mieux la phrase suivante? Elle ne connaissait pas la piste elle a gagné la course.",
-    "o": ["mais", "puisqu'", "grâce à", "tandis que"]
+    "v": "ok"
   },
   {
     "id": "ebf-2024-40",
     "y": 2024,
     "n": 40,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-frances/q/2024-40.webp"],
-    "v": "ok",
-    "s": "Laquelle des options suivantes exprime une idée semblable au mot souligné? Un technicien de notre compagnie viendra vérifier cette installation.",
-    "o": ["apporter", "changer", "constater", "désinfecter"]
+    "v": "ok"
   },
   {
     "id": "ebf-2024-41",
     "y": 2024,
     "n": 41,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-frances/q/2024-41.webp"],
-    "v": "ok",
-    "s": "Laquelle des options suivantes exprime une idée semblable au mot souligné? Parfois, nous participons à des réunions avec tout le groupe.",
-    "o": ["Jamais", "Souvent", "Toujours", "De temps en temps"]
+    "v": "ok"
   },
   {
     "id": "ebf-2024-42",

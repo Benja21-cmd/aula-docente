@@ -605,12 +605,10 @@
     "y": 2017,
     "n": 35,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-ingles-media/q/2017-35.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: From all the students in the class who took the test, Julia answered .\nWhich of the following options best completes the sentence above?",
-    "o": ["more accurate.", "most accurately.", "more accurately.", "the most accurate."]
+    "v": "ok"
   },
   {
     "id": "min-2017-36",
@@ -634,80 +632,60 @@
     "y": 2017,
     "n": 37,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles-media/q/2017-37.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: The company was reorganized. New employees were recruited. , the managers were given new responsibilities.\nWhich of the following options best completes the previous sentence?",
-    "o": ["Next", "Although", "However", "In addition"]
+    "v": "ok"
   },
   {
     "id": "min-2017-38",
     "y": 2017,
     "n": 38,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles-media/q/2017-38.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: Robert eating late at night.\nWhich of the following options best completes the preceding sentence?",
-    "o": ["used to", "agreed to", "has agreed to", "must be used to"],
-    "g": "min-r2017-38",
-    "rep": [2017, 2018, 2019]
+    "v": "ok"
   },
   {
     "id": "min-2017-39",
     "y": 2017,
     "n": 39,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles-media/q/2017-39.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: Only one of us must be there, so you go I go.\nConsidering the context, which of the following options best completes the sentence above?",
-    "o": ["either / or", "unless / or", "whether / or", "neither / nor"]
+    "v": "ok"
   },
   {
     "id": "min-2017-40",
     "y": 2017,
     "n": 40,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-ingles-media/q/2017-40.webp"],
-    "v": "ok",
-    "s": "Which of the following words best completes the sentence below? I believe that I need to my understanding of technological devices in general.",
-    "o": ["farther", "further", "farthest", "furthest"],
-    "g": "min-r2017-40",
-    "rep": [2017, 2018]
+    "v": "ok"
   },
   {
     "id": "min-2017-41",
     "y": 2017,
     "n": 41,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles-media/q/2017-41.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: Thomas is raising Francisca as his wife passed away a few years ago.\nWhich of the following phrasal verbs can replace the underlined word?",
-    "o": ["holding up", "looking for", "bringing up", "bearing with"],
-    "g": "min-r2017-41",
-    "rep": [2017, 2018]
+    "v": "ok"
   },
   {
     "id": "min-2017-42",
     "y": 2017,
     "n": 42,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles-media/q/2017-42.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: When you arrive in an unknown place, it takes effort to acclimatise to your new surroundings. Your days are packed with new interests and trips on a tight budget and schedule.\nAccording to the context, which of the following options completes the previous text?",
-    "o": ["hectic", "dynamic", "excited", "changing"],
-    "g": "min-r2017-42",
-    "rep": [2017, 2018]
+    "v": "ok"
   },
   {
     "id": "min-2017-43",
@@ -731,12 +709,10 @@
     "y": 2017,
     "n": 44,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles-media/q/2017-44.webp"],
-    "v": "ok",
-    "s": "Which of the following prepositions completes the sentence below? The French Revolution brought many social changes.",
-    "o": ["in", "on", "up", "about"]
+    "v": "ok"
   },
   {
     "id": "min-2017-45",
@@ -1175,12 +1151,10 @@
     "y": 2018,
     "n": 12,
     "a": "auditiva",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles-media/q/2018-12.webp"],
     "v": "ok",
-    "s": "Which of the words below best completes Laferrere’s following comment? “But what’s here is that we did not see that in the diet group, although they lost the same amount of weight”.",
-    "o": ["new", "noticed", "noble", "novel"],
     "au": ["/ecep/eb-ingles-media/a/2018-t4.mp3"]
   },
   {
@@ -1614,42 +1588,30 @@
     "y": 2018,
     "n": 36,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles-media/q/2018-36.webp"],
-    "v": "ok",
-    "s": "Read the following sentence:\nWhen you arrive in an unknown place, it takes effort to acclimatise to your new surroundings. Your days are packed with new interests and trips on a tight budget and schedule.\nAccording to the context, which of the following options completes the previous text?",
-    "o": ["hectic", "dynamic", "excited", "changing"],
-    "g": "min-r2017-42",
-    "rep": [2017, 2018]
+    "v": "ok"
   },
   {
     "id": "min-2018-37",
     "y": 2018,
     "n": 37,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-ingles-media/q/2018-37.webp"],
-    "v": "ok",
-    "s": "Which of the following words best completes the sentence below? I believe that I need to my understanding of technological devices in general.",
-    "o": ["farther", "further", "farthest", "furthest"],
-    "g": "min-r2017-40",
-    "rep": [2017, 2018]
+    "v": "ok"
   },
   {
     "id": "min-2018-38",
     "y": 2018,
     "n": 38,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles-media/q/2018-38.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: Thomas is raising Francisca as his wife passed away a few years ago. Which of the following phrasal verbs can replace the underlined word?",
-    "o": ["holding up", "looking for", "bringing up", "bearing with"],
-    "g": "min-r2017-41",
-    "rep": [2017, 2018]
+    "v": "ok"
   },
   {
     "id": "min-2018-39",
@@ -1668,41 +1630,30 @@
     "y": 2018,
     "n": 40,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles-media/q/2018-40.webp"],
-    "v": "ok",
-    "s": "Which of the following pairs of words best completes the sentence below? The U.N. has always helped countries by peace",
-    "o": [
-      "dealing - treats.",
-      "arranging - negotiations.",
-      "negotiating - treaties.",
-      "discussing - treatments."
-    ]
+    "v": "ok"
   },
   {
     "id": "min-2018-41",
     "y": 2018,
     "n": 41,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles-media/q/2018-41.webp"],
-    "v": "ok",
-    "s": "What kind of clause does the underlined part of the sentence below illustrate? Sara, who is away at school, is coming home tomorrow.",
-    "o": ["Adjective clause.", "Adverb clause.", "Independent clause", "Noun clause."]
+    "v": "ok"
   },
   {
     "id": "min-2018-42",
     "y": 2018,
     "n": 42,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles-media/q/2018-42.webp"],
-    "v": "ok",
-    "s": "What is the underlined word acting as? Speaking, among other skills, has not been included in the new exam yet.",
-    "o": ["Adjective", "Pronoun", "Noun", "Verb"]
+    "v": "ok"
   },
   {
     "id": "min-2018-43",
@@ -1728,31 +1679,20 @@
     "y": 2018,
     "n": 44,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles-media/q/2018-44.webp"],
-    "v": "ok",
-    "s": "Which of the following pairs of words completes the paragraph correctly?\nAt that time Lord Wellington was seen as the most person in town due to his good judgment and way of reasoning. Belonging to the family in the county, he would bring great improvement by introducing electricity.",
-    "o": [
-      "sensible - best off",
-      "sensitive - well off",
-      "well-balanced - well known",
-      "sentient - best known"
-    ]
+    "v": "ok"
   },
   {
     "id": "min-2018-45",
     "y": 2018,
     "n": 45,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles-media/q/2018-45.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: Robert eating late at night. Which of the following options best completes the preceding sentence?",
-    "o": ["used to", "agreed to", "has agreed to", "must be used to"],
-    "g": "min-r2017-38",
-    "rep": [2017, 2018, 2019]
+    "v": "ok"
   },
   {
     "id": "min-2018-46",
@@ -2239,12 +2179,10 @@
     "y": 2019,
     "n": 15,
     "a": "auditiva",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles-media/q/2019-15.webp"],
     "v": "ok",
-    "s": "Read the following sentence: “The National Museum of Scotland features artefacts relating to Scottish antiquities, culture and history.”\nAccording to the audio text, which of the following options can replace the underlined word?",
-    "o": ["shows.", "preserves.", "enhances.", "maintains."],
     "au": ["/ecep/eb-ingles-media/a/2019-t3.mp3"]
   },
   {
@@ -2579,53 +2517,40 @@
     "y": 2019,
     "n": 34,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles-media/q/2019-34.webp"],
-    "v": "ok",
-    "s": "Which of the following options best completes the gaps? I’m a lecturer myself and I believe you will get either a good or bad outcome depending the empathy you achieve with your . So I just can’t get how rude the lecturer was to the people the other day at PTM speech.",
-    "o": [
-      "of - audience - over",
-      "on - public - through",
-      "on - people - through",
-      "on - audience - over"
-    ]
+    "v": "ok"
   },
   {
     "id": "min-2019-35",
     "y": 2019,
     "n": 35,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles-media/q/2019-35.webp"],
-    "v": "ok",
-    "s": "Complete the following question with the best option. Could you just stand there quietly without a sound?",
-    "o": ["producing", "doing", "causing", "making"]
+    "v": "ok"
   },
   {
     "id": "min-2019-36",
     "y": 2019,
     "n": 36,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles-media/q/2019-36.webp"],
-    "v": "ok",
-    "s": "What is the function of the underlined words in the following sentence? After breakfast one Saturday morning I returned to the dormitory and saw the house parent chasing the beautiful monarch butterflies who lived by the hundreds in the azalea bushes strewn around the orphanage.\nTaken from the short story “Butterflies”, by Roger Dean Kiser",
-    "o": ["Clauses.", "Nouns.", "Adverbs.", "Adjectives."]
+    "v": "ok"
   },
   {
     "id": "min-2019-37",
     "y": 2019,
     "n": 37,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles-media/q/2019-37.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: If he doesn’t feel well, then he should stay home.\nWhat kind of clause does the preceding sentence illustrate?",
-    "o": ["Independent clause.", "Noun clause.", "Adverb clause.", "Verbal clause."]
+    "v": "ok"
   },
   {
     "id": "min-2019-38",
@@ -2670,14 +2595,10 @@
     "y": 2019,
     "n": 40,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles-media/q/2019-40.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: Robert eating late at night.\nWhich of the following options best completes the preceding sentence?",
-    "o": ["used to", "agreed to", "has agreed to", "must be used to"],
-    "g": "min-r2017-38",
-    "rep": [2017, 2018, 2019]
+    "v": "ok"
   },
   {
     "id": "min-2019-41",
@@ -3599,69 +3520,50 @@
     "y": 2020,
     "n": 35,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-ingles-media/q/2020-35.webp"],
-    "v": "ok",
-    "s": "Read the following paragraph:\nAngela was chatting with her best friend about a boy she had been dating with lately. One of the sentences Angela used was as follows: “He told me he would call me as soon as possible”.\nWhich of the following could correctly replace the preceding sentence?",
-    "o": [
-      "He told me he would contact me the most soon.",
-      "He told me he would contact me at the soonest possible time.",
-      "He told me he would contact me sooner than later.",
-      "He told me he would contact me more soon than possible."
-    ]
+    "v": "ok"
   },
   {
     "id": "min-2020-36",
     "y": 2020,
     "n": 36,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles-media/q/2020-36.webp"],
-    "v": "ok",
-    "s": "Read the following paragraph:\nWhen all the people had assembled, the king, surrounded by his court, a signal. Then a door beneath him opened, and the accused man stepped out into the arena. Directly opposite him were two doors, exactly and side by side.\nWhich of the following group of words correctly completes the preceding text ?",
-    "o": ["gave / alike", "was given / same", "gives / alike", "gave / the same"]
+    "v": "ok"
   },
   {
     "id": "min-2020-37",
     "y": 2020,
     "n": 37,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles-media/q/2020-37.webp"],
-    "v": "ok",
-    "s": "Read the following sentences: He swims . He actually swims than his little brother. Which of the following group of words correctly completes the preceding sentences?",
-    "o": ["badly / worse", "bad / worse", "badly / most badly", "badly / more badly"],
-    "g": "min-r2020-37",
-    "rep": [2020, 2021]
+    "v": "ok"
   },
   {
     "id": "min-2020-38",
     "y": 2020,
     "n": 38,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles-media/q/2020-38.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: Informe Especial was the only program to that amazing story . Which of the following phrasal verbs best completes the idea of the preceding sentence?",
-    "o": ["watch / out", "tell / off", "show / up", "follow / through"]
+    "v": "ok"
   },
   {
     "id": "min-2020-39",
     "y": 2020,
     "n": 39,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles-media/q/2020-39.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: the students sit for the oral examination, they will take the written part. Which is the correct linker that completes the preceding sentence?",
-    "o": ["Instead", "Meanwhile", "Before", "Until"],
-    "g": "min-r2020-39",
-    "rep": [2020, 2021]
+    "v": "ok"
   },
   {
     "id": "min-2020-40",
@@ -3687,24 +3589,20 @@
     "y": 2020,
     "n": 41,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles-media/q/2020-41.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: The mother-to-be was a baby boy. Which of the following best completes the preceding sentence?",
-    "o": ["waiting for", "hoping", "expecting", "longing"]
+    "v": "ok"
   },
   {
     "id": "min-2020-42",
     "y": 2020,
     "n": 42,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles-media/q/2020-42.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: The French Revolution brought many social changes. Which of the following prepositions completes the preceding sentence?",
-    "o": ["in", "on", "up", "about"]
+    "v": "ok"
   },
   {
     "id": "min-2020-43",
@@ -4585,105 +4483,80 @@
     "y": 2021,
     "n": 35,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles-media/q/2021-35.webp"],
-    "v": "ok",
-    "s": "Read the following sentence:\nThey wouldn't have hired you 1f you some experience abroad.\nWhich of the following correctly completes the preceding sentence?",
-    "o": ["hadn't had", "had", "haven't had", "have"]
+    "v": "ok"
   },
   {
     "id": "min-2021-36",
     "y": 2021,
     "n": 36,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles-media/q/2021-36.webp"],
-    "v": "ok",
-    "s": "Read the following paragraph:\nMore than 50 million light-years away, in the heart of a giant elliptical galaxy called Messier 87, a gargantuan beast is devouring anything that strays too near. Stars, planets, gas, and dust, not even light escapes the monster's grasp once it crosses a threshold called the event horizon. Today, scientists unveiled an image of that object, a supermassive black hole containing the same mass as 6.5 billion suns. Resembling a circular void surrounded by a lopsided ring of light, this landmark image is the world”s first glimpse of a black hole”s silhouette, a picture that creeps right up to the inescapable edge of the black hole”s maw.\nTaken and adapted from: https://www.nationalgeographic.com/science/2019/04/first-picture-black-hole-revealed-m87-event-horizon-telescope-astrophysics\nWhich of the highlighted words corresponds to a noun that is part of a subject?",
-    "o": ["edge", "suns", "beast", "horizon"]
+    "v": "ok"
   },
   {
     "id": "min-2021-37",
     "y": 2021,
     "n": 37,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles-media/q/2021-37.webp"],
-    "v": "ok",
-    "s": "Read the following sentences:\nHe swims . He actually swims than his little brother.\nWhich of the following group of words correctly completes the preceding sentences?",
-    "o": ["badly / worse", "bad / worse", "badly / most badly", "badly / more badly"],
-    "g": "min-r2020-37",
-    "rep": [2020, 2021]
+    "v": "ok"
   },
   {
     "id": "min-2021-38",
     "y": 2021,
     "n": 38,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles-media/q/2021-38.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: She looked at me like she didn't know me. What is the linguistic function of the underlined word?",
-    "o": [
-      "To modify the noun.",
-      "To characterize the verb.",
-      "To join two clauses to become a sentence.",
-      "To show a state of being of the noun."
-    ]
+    "v": "ok"
   },
   {
     "id": "min-2021-39",
     "y": 2021,
     "n": 39,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles-media/q/2021-39.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: the students sit for the oral examination, they will take the written part. Which is the correct linker that completes the preceding sentence?",
-    "o": ["Instead", "Meanwhile", "Before", "Until"],
-    "g": "min-r2020-39",
-    "rep": [2020, 2021]
+    "v": "ok"
   },
   {
     "id": "min-2021-40",
     "y": 2021,
     "n": 40,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles-media/q/2021-40.webp"],
-    "v": "ok",
-    "s": "Read the following paragraph:\nWhat's more, the same issues arise. My two daughters, aged 11 and 13, loudly protest about violations of privacy when they realised I could see every site and app they”ve visited. Once P've reassured them that this is not about snooping, but more about limitation and safety, they grudgingly seem to accept the new controls. Indeed, a 2018 survey of young people between the ages of 11 and 16 by Internet Matters, an online safety no-for-profit organisation, showed that 65 % were in favour of parental control.\nTaken from: BBC Tech Article: How can you stop your kids viewing harmful web content?\nWhat is the idea conveyed by the word grudgingly in the preceding paragraph?",
-    "o": ["Done eagerly.", "Done with no difficulty.", "Done unwillingly.", "Done awkwardly."]
+    "v": "ok"
   },
   {
     "id": "min-2021-41",
     "y": 2021,
     "n": 41,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles-media/q/2021-41.webp"],
-    "v": "ok",
-    "s": "Read the following paragraph:\nLondon is known for its iconic, red double-decker buses, and for good reason. They might get a little rowdy at night, but they*re mostly clean and comfortable and get you farther distance than just from point A to point B. New York City buses tend to be more crowded, slow, and dingy. The biggest perk of the London buses is getting to sit up top and enjoy the view out of the big window in front. It”s like taking a comfortable city tour for £1.50.\nTaken and adapted from: www.businessinsider.com/9-things-london-does-better-than-new-york-2015-5\nWhich of the highlighted words corresponds to an irregular comparative adjective?",
-    "o": ["mostly", "rowdy", "farther", "biggest"]
+    "v": "ok"
   },
   {
     "id": "min-2021-42",
     "y": 2021,
     "n": 42,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles-media/q/2021-42.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: She is determined to be a successful artist, , 1t might be difficult to achieve it. Which of the following words correctly fits in the preceding context?",
-    "o": ["however", "no matter", "even", "yet"]
+    "v": "ok"
   },
   {
     "id": "min-2021-43",
@@ -5616,29 +5489,20 @@
     "y": 2024,
     "n": 36,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles-media/q/2024-36.webp"],
-    "v": "ok",
-    "s": "Which of the following set of words best completes the sentence below? “__________________ you eat, ______________ your body will feel.”",
-    "o": [
-      "The healthiest / the best.",
-      "The healthier / the best.",
-      "The healthiest / the better.",
-      "The healthier / the better."
-    ]
+    "v": "ok"
   },
   {
     "id": "min-2024-37",
     "y": 2024,
     "n": 37,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-ingles-media/q/2024-37.webp"],
-    "v": "ok",
-    "s": "Which of the following alternatives best completes the sentence below?\n“The headmaster said we don’t have enough room for these chairs. We’ll need ___________ chairs for the meeting than we originally planned for.”",
-    "o": ["Less.", "Fewer.", "Lesser.", "Few."]
+    "v": "ok"
   },
   {
     "id": "min-2024-38",
@@ -5669,41 +5533,30 @@
     "y": 2024,
     "n": 40,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-ingles-media/q/2024-40.webp"],
-    "v": "ok",
-    "s": "What is the function of the underlined coordinator in the following sentence?\n“The decline in the flora and fauna in many countries has been attributed to human activities, AS industrialization and deforestation have led to habitat destruction.”",
-    "o": ["Emphasis.", "Cause-effect.", "Comparison.", "Contrast."]
+    "v": "ok"
   },
   {
     "id": "min-2024-41",
     "y": 2024,
     "n": 41,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles-media/q/2024-41.webp"],
-    "v": "ok",
-    "s": "Which pair of the following set of words best fits the following gaps?\n“The name England, after all, ____________ from the Old English word Englaland, literally ‘land of the Angles’. The arrival of these Germanic tribes to what was ___________ the Roman province Britannia took place during the 5th century A.D.”\n(Taken and adapted from: https://www.nationalgeographic.com/premium/article/first-king-of-england-aethelstan)",
-    "o": ["Means / After.", "Comes / Secondly.", "Derives / Formerly.", "Emerges / Eventually."]
+    "v": "ok"
   },
   {
     "id": "min-2024-42",
     "y": 2024,
     "n": 42,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles-media/q/2024-42.webp", "/ecep/eb-ingles-media/q/2024-42-b.webp"],
-    "v": "ok",
-    "s": "What is the FUNCTION of the underlined word in the sentence below?\n“My friend Dani told me once that I should treat people with kindness, and it’s been the greatest piece of advice I’ve ever got in my life.”",
-    "o": [
-      "Direct object.",
-      "Pronoun.",
-      "Noun.",
-      "Complement. TEACHING AND LEARNING SCENARIOS SECTION: You will answer a series of questions (43-60) based on your knowledge of teaching and learning English as a foreign language. Read each scenario and the question carefully."
-    ]
+    "v": "ok"
   },
   {
     "id": "min-2024-43",

@@ -613,12 +613,10 @@
     "y": 2024,
     "n": 37,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-frances-media/q/2024-37.webp"],
-    "v": "ok",
-    "s": "Laquelle des options suivantes complète le mieux la phrase suivante?\nOn vient d’annoncer la fermeture de l’autoroute une collision entre deux camions.",
-    "o": ["à la suite d'", "en prévision d'", "préalablement à", "en même temps que"]
+    "v": "ok"
   },
   {
     "id": "mfr-2024-38",

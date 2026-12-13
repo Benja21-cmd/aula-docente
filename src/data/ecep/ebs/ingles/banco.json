@@ -577,12 +577,10 @@
     "y": 2017,
     "n": 35,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-ingles/q/2017-35.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: From all the students in the class who took the test, Julia answered .\nWhich of the following options best completes the sentence above?",
-    "o": ["more accurate.", "most accurately.", "more accurately.", "the most accurate."]
+    "v": "ok"
   },
   {
     "id": "ebi-2017-36",
@@ -606,26 +604,20 @@
     "y": 2017,
     "n": 37,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles/q/2017-37.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: The company was reorganized. New employees were recruited. , the managers were given new responsibilities.\nWhich of the following alternatives best completes the previous sentence?",
-    "o": ["Next", "Although", "However", "In addition"],
-    "g": "ebi-r2017-37",
-    "rep": [2017, 2018]
+    "v": "ok"
   },
   {
     "id": "ebi-2017-38",
     "y": 2017,
     "n": 38,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles/q/2017-38.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: Robert eating late at night.\nWhich of the following best completes the preceding sentence?",
-    "o": ["used to", "agreed to", "has agreed to", "must be used to"]
+    "v": "ok"
   },
   {
     "id": "ebi-2017-39",
@@ -651,76 +643,50 @@
     "y": 2017,
     "n": 40,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles/q/2017-40.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: Thomas is raising Francisca as his wife passed away a few years ago.\nWhich of the following phrasal verbs can replace the underlined word?",
-    "o": ["holding up", "looking for", "bringing up", "bearing with"]
+    "v": "ok"
   },
   {
     "id": "ebi-2017-41",
     "y": 2017,
     "n": 41,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles/q/2017-41.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: Only one of us must be there, so you go I go.\nWhich of the following options best completes the sentence above?",
-    "o": ["either / or", "unless / or", "whether / or", "neither / nor"],
-    "g": "ebi-r2017-41",
-    "rep": [2017, 2018]
+    "v": "ok"
   },
   {
     "id": "ebi-2017-42",
     "y": 2017,
     "n": 42,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles/q/2017-42.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: She is the account manager at the moment.\nWhich of the following verbs best completes the sentence above?",
-    "o": ["filling in", "filling up", "filling out", "filling in for"],
-    "g": "ebi-r2017-42",
-    "rep": [2017, 2020]
+    "v": "ok"
   },
   {
     "id": "ebi-2017-43",
     "y": 2017,
     "n": 43,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles/q/2017-43.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: My brother is dating a twenty-two-year-old girl.\nHow are the underlined words working as?",
-    "o": [
-      "Compound nouns.",
-      "Adverbs of manner.",
-      "Adjectives of quality.",
-      "Adjectives of quantity."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebi-2017-44",
     "y": 2017,
     "n": 44,
     "a": "lectora",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-ingles/q/2017-44.webp"],
-    "v": "ok",
-    "s": "Read the following paragraph: The Madras High Court on Wednesday questioned the Tamil Nadu Government on why it hasn’t prescribed CBSE syllabus for all schools. A petitioner reportedly claimed that this would help students when it comes to national level entrance exams. The court further directed the government to file an affidavit with respect to the steps it has taken to promote the curriculum.\nWhat do the highlighted words have in common?",
-    "o": [
-      "They are subjects of noun phrases.",
-      "They are direct objects of sentences.",
-      "They are part of the subject of sentences.",
-      "They are indirect objects of noun phrases."
-    ],
-    "g": "ebi-r2017-44",
-    "rep": [2017, 2018, 2019]
+    "v": "ok"
   },
   {
     "id": "ebi-2017-45",
@@ -1567,98 +1533,70 @@
     "y": 2018,
     "n": 36,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles/q/2018-36.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: The company was reorganized. New employees were recruited. , the managers were given new responsibilities. Which of the following alternatives best completes the previous sentence?",
-    "o": ["Next", "Although", "However", "In addition"],
-    "g": "ebi-r2017-37",
-    "rep": [2017, 2018]
+    "v": "ok"
   },
   {
     "id": "ebi-2018-37",
     "y": 2018,
     "n": 37,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles/q/2018-37.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: Only one of us must be there, so you go I go. Which of the following options best completes the sentence above?",
-    "o": ["either / or", "unless / or", "whether / or", "neither / nor"],
-    "g": "ebi-r2017-41",
-    "rep": [2017, 2018]
+    "v": "ok"
   },
   {
     "id": "ebi-2018-38",
     "y": 2018,
     "n": 38,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles/q/2018-38.webp"],
-    "v": "ok",
-    "s": "Which of the following best completes the sentence below? They went to the cinema, but it was a waste of time and money. They to the movies.",
-    "o": ["must not go", "should not go", "should have gone", "should not have gone"]
+    "v": "ok"
   },
   {
     "id": "ebi-2018-39",
     "y": 2018,
     "n": 39,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-ingles/q/2018-39.webp"],
-    "v": "ok",
-    "s": "Which of the following verbs best completes the idea of this sentence? It is high time people start using clean energies instead of on to old fashioned ones.",
-    "o": ["keeping", "holding", "starting", "running"]
+    "v": "ok"
   },
   {
     "id": "ebi-2018-40",
     "y": 2018,
     "n": 40,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-ingles/q/2018-40.webp"],
-    "v": "ok",
-    "s": "Which of the following pairs of words completes the sentence correctly? To the of the crowd and his famous co-stars, the chef used the whites of fish eyes to the sauce.",
-    "o": [
-      "astonish - thickening",
-      "astonishment - thicken",
-      "astonishing - thickness",
-      "astonishment - to make thick"
-    ]
+    "v": "ok"
   },
   {
     "id": "ebi-2018-41",
     "y": 2018,
     "n": 41,
     "a": "lectora",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles/q/2018-41.webp"],
-    "v": "ok",
-    "s": "Which of the following phrasal verbs completes the sentence correctly? It sounded human and yet, not. I thought for a moment that the NCOs were playing a spook game on me. My back was facing the gate - where the sound was coming from - and without turning around, I mocked, “Ooooh, I’m so scared”. Then I thought I’d . I burst out, “Huh!”There was nothing there!",
-    "o": ["play out", "play back", "play along", "play around"]
+    "v": "ok"
   },
   {
     "id": "ebi-2018-42",
     "y": 2018,
     "n": 42,
     "a": "lectora",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles/q/2018-42.webp"],
-    "v": "ok",
-    "s": "Which of the following idioms completes the sentence correctly? Everyone tells a white lie on occasion, it’s just a question of why. Some white lies save relationships, some ease a hectic situation, and others buy us time. The list could go on forever. Stretching the truth is a natural component of human instinct because .",
-    "o": [
-      "it’s across the way.",
-      "people like doing it.",
-      "it’s the easy way out.",
-      "it’s set in people’s ways."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebi-2018-43",
@@ -1682,19 +1620,10 @@
     "y": 2018,
     "n": 44,
     "a": "lectora",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-ingles/q/2018-44.webp"],
-    "v": "ok",
-    "s": "Read the following paragraph: The Madras High Court on Wednesday questioned the Tamil Nadu Government on why it hasn’t prescribed CBSE syllabus for all schools. A petitioner reportedly claimed that this would help students when it comes to national level entrance exams. The court further directed the government to file an affidavit with respect to the steps it has taken to promote the curriculum. What do the highlighted words have in common?",
-    "o": [
-      "They are subjects of noun phrases.",
-      "They are direct objects of sentences.",
-      "They are part of the subject of sentences.",
-      "They are indirect objects of noun phrases."
-    ],
-    "g": "ebi-r2017-44",
-    "rep": [2017, 2018, 2019]
+    "v": "ok"
   },
   {
     "id": "ebi-2018-45",
@@ -2510,89 +2439,60 @@
     "y": 2019,
     "n": 34,
     "a": "lectora",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles/q/2019-34.webp"],
-    "v": "ok",
-    "s": "Read the following paragraph: has been present in schools since it can be recalled. The responsibility of this does not fall on the students themselves but on the education system which has not been able to motivate students to enjoy going to school and to be aware of the importance of it.\nWhich of the following options best completes the gap above?",
-    "o": ["Playing truant.", "Playing thief.", "Playing naughty.", "Playing hooky."]
+    "v": "ok"
   },
   {
     "id": "ebi-2019-35",
     "y": 2019,
     "n": 35,
     "a": "lectora",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles/q/2019-35.webp"],
-    "v": "ok",
-    "s": "Read the following paragraph: It sounded human and yet, not. I thought for a moment that the NCOs were playing a spook game on me. My back was facing the gate -where the sound was coming from- and without turning around, I mocked, “Ooooh, I’m so scared.” Then I thought I’d . I burst out, “Huh!” There was nothing there!\nWhich of the following phrasal verbs completes the sentence correctly in the preceding paragraph?",
-    "o": ["play out", "play back", "play along", "play around"]
+    "v": "ok"
   },
   {
     "id": "ebi-2019-36",
     "y": 2019,
     "n": 36,
     "a": "lectora",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-ingles/q/2019-36.webp"],
-    "v": "ok",
-    "s": "Read the following paragraph: The Madras High Court on Wednesday questioned the Tamil Nadu Government on why it hasn’t prescribed CBSE syllabus for all schools. A petitioner reportedly claimed that this would help students when it comes to national level entrance exams. The court further directed the government to file an affidavit with respect to the steps it has taken to promote the curriculum.\nWhat do the highlighted words have in common?",
-    "o": [
-      "They are subjects of noun phrases.",
-      "They are direct objects of sentences.",
-      "They are part of the subject of sentences.",
-      "They are indirect objects of noun phrases."
-    ],
-    "g": "ebi-r2017-44",
-    "rep": [2017, 2018, 2019]
+    "v": "ok"
   },
   {
     "id": "ebi-2019-37",
     "y": 2019,
     "n": 37,
     "a": "lectora",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles/q/2019-37.webp"],
-    "v": "ok",
-    "s": "Read the following paragraph: The last few decades an increasing interest in developments in constructing time series models and in their important application in forecasting.\nWhich of the following pairs of words correctly completes the sentence?",
-    "o": [
-      "witnessed - theory",
-      "are witnessing - theoretic",
-      "have witnessed - theoretical",
-      "witness - theorical"
-    ]
+    "v": "ok"
   },
   {
     "id": "ebi-2019-38",
     "y": 2019,
     "n": 38,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles/q/2019-38.webp"],
-    "v": "ok",
-    "s": "Read the following sentences: We were him to stop but he just rode away, leaving us all alone and confused. I woke up feeling very sad and angry.\nWhich of the following phrasal verbs correctly completes the previous sentence?",
-    "o": ["calling for", "calling on", "calling in", "calling out"]
+    "v": "ok"
   },
   {
     "id": "ebi-2019-39",
     "y": 2019,
     "n": 39,
     "a": "lectora",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles/q/2019-39.webp"],
-    "v": "ok",
-    "s": "Read the following paragraph: “I carefully watched as he caught these beautiful creatures, one after the other, and then took them from the net and then stuck straight pins through their head and wings, pinning them onto a heavy cardboard sheet.”\nWhich option best describes the function of the underlined word?",
-    "o": [
-      "It introduces a summary of something.",
-      "It shows a result of something.",
-      "It shows the beginning of a statement.",
-      "It introduces additional information."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebi-2019-40",
@@ -3506,24 +3406,20 @@
     "y": 2020,
     "n": 35,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles/q/2020-35.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: Can you hurry up? By the time you arrive, I my presentation. Which of the following options best completes the sentence above?",
-    "o": ["will finish", "am finishing", "will be finishing", "am going to be finished"]
+    "v": "ok"
   },
   {
     "id": "ebi-2020-36",
     "y": 2020,
     "n": 36,
     "a": "lectora",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles/q/2020-36.webp"],
-    "v": "ok",
-    "s": "Read the following paragraph:\nIt sounded human and yet, not. I thought for a moment that the NCOs were playing a spook game on me. My back was facing the gate —where the sound was coming from— and without , I mocked, “Ooooh, I’m so scared”. Then I thought I’d play along. I burst out, “Huh!” There was nothing there!\nWhich of the following phrasal verbs best completes the sentence above?",
-    "o": ["turning round", "turning up", "turning down", "turning away"]
+    "v": "ok"
   },
   {
     "id": "ebi-2020-37",
@@ -3549,46 +3445,30 @@
     "y": 2020,
     "n": 38,
     "a": "lectora",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles/q/2020-38.webp"],
-    "v": "ok",
-    "s": "Read the following paragraph:\nPeople buy a lot of products, maybe more than they really need. Products such as TVs, cell phones, and computers used to be luxuries. Today people can buy these . The market for these goods is growing fast every day.\nWhich of the following phrases correctly completes the previous idea?",
-    "o": [
-      "most easier than before.",
-      "easier than before.",
-      "more easily than before.",
-      "most easily than before."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebi-2020-39",
     "y": 2020,
     "n": 39,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles/q/2020-39.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: In general, time goes by fast. That could explain why students hand in their works late. How are the underlined words classified as?",
-    "o": ["Determiners.", "Adjectives.", "Conjunctions.", "Adverbs."]
+    "v": "ok"
   },
   {
     "id": "ebi-2020-40",
     "y": 2020,
     "n": 40,
     "a": "lectora",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles/q/2020-40.webp"],
-    "v": "ok",
-    "s": "Read the following passage:\nThe USA not have a national university, but the idea for quite some time. George Washington first the idea to Congress. He even an actual site in Washington D.C.\nWhich of the following best completes the passage above?",
-    "o": [
-      "do / had been around / recommended / selected",
-      "does / has been around / recommends / selected",
-      "does / has been around / recommended / selected",
-      "does / has been around / recommend / selects"
-    ]
+    "v": "ok"
   },
   {
     "id": "ebi-2020-41",
@@ -3614,14 +3494,10 @@
     "y": 2020,
     "n": 42,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles/q/2020-42.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: She is the account manager at the moment. Which of the following verbs best completes the sentence above?",
-    "o": ["filling in", "filling up", "filling out", "filling in for"],
-    "g": "ebi-r2017-42",
-    "rep": [2017, 2020]
+    "v": "ok"
   },
   {
     "id": "ebi-2020-43",
@@ -4009,7 +3885,7 @@
     "img": ["/ecep/eb-ingles/q/2021-05.webp"],
     "v": "ok",
     "s": "According to the background sounds and pauses heard, which of the next is this audio most likely to be?",
-    "o": ["Atutorial.", "A conference.", "Adocumentary.", "An advertisement."],
+    "o": ["A tutorial.", "A conference.", "A documentary.", "An advertisement."],
     "au": ["/ecep/eb-ingles/a/2021-t3.mp3"]
   },
   {
@@ -4091,8 +3967,8 @@
     "v": "ok",
     "s": "What type of interview does the audio text correspond to?",
     "o": [
-      "Astructured interview, as speakers are consecutively asked the same planned question.",
-      "Asituational interview, as speakers assume the role of critics reflecting on musical influences.",
+      "A structured interview, as speakers are consecutively asked the same planned question.",
+      "A situational interview, as speakers assume the role of critics reflecting on musical influences.",
       "A group interview, since the same question is asked to more than one person in order to contrast points of view.",
       "A non-directive interview, as speakers seem to follow no set format and their ideas go out of their minds on the spot."
     ],
@@ -4166,10 +4042,10 @@
     "v": "ok",
     "s": "Who does the citizenship certificate mentioned in the audio text belong to?",
     "o": [
-      "To one of the speakers'child.",
+      "To one of the speakers' child.",
       "To one of the speakers' wife.",
       "To one of the speakers' father.",
-      "To one of the speakers” granadfather."
+      "To one of the speakers' grandfather."
     ],
     "au": ["/ecep/eb-ingles/a/2021-t7.mp3"]
   },
@@ -4184,10 +4060,10 @@
     "v": "ok",
     "s": "What can be concluded about the interviewer's comment on the movie seen by the interviewee's father?",
     "o": [
-      "Itis an irony, considering how shocking it must have been for the father.",
-      "Itis pitiful, considering the father's age and problems of social integration.",
-      "Itreveals the father's character, considering his son's age, and stresses his courage.",
-      "Itis interesting, considering the father's lack of knowledge of English, and celebrates his choice."
+      "It is an irony, considering how shocking it must have been for the father.",
+      "It is pitiful, considering the father's age and problems of social integration.",
+      "It reveals the father's character, considering his son's age, and stresses his courage.",
+      "It is interesting, considering the father's lack of knowledge of English, and celebrates his choice."
     ],
     "au": ["/ecep/eb-ingles/a/2021-t7.mp3"]
   },
@@ -4204,7 +4080,7 @@
     "o": [
       "An emotion felt by one of the speakers towards the information revealed.",
       "The change of location of one of the speakers' ancestor in a big journey to America.",
-      "The action performed by one the speakers\" ancestors when preparing himself to be American.",
+      "The action performed by one the speakers' ancestors when preparing himself to be American.",
       "The change of one of the speakers' focus of attention into a new piece of information about his ancestors."
     ],
     "au": ["/ecep/eb-ingles/a/2021-t7.mp3"]
@@ -4329,9 +4205,9 @@
     "s": "Which of the next are the main topics tackled in the preceding text?",
     "o": [
       "It focuses on how Arab states give possible solutions to stop the waste of food.",
-      "Itis mainly about food problems in Arab states and how authorities distribute leftovers in open stands.",
+      "It is mainly about food problems in Arab states and how authorities distribute leftovers in open stands.",
       "It addresses the way Arab authorities react about the waste of food and suggestions given to citizens about stopping the issue.",
-      "Itis mainly about the waste of food in Arab states, some of its possible causes and what they are doing to face it."
+      "It is mainly about the waste of food in Arab states, some of its possible causes and what they are doing to face it."
     ],
     "ie": ["/ecep/eb-ingles/f/pas2-1.webp"]
   },
@@ -4386,10 +4262,10 @@
     "v": "ok",
     "s": "What can be said about The China Study mentioned in paragraph two?",
     "o": [
-      "Itis a study that compares animal food intake with vegetarian and vegan diet.",
-      "Itis an investigation about dairy industry and meat.",
-      "Itis a text that deals with the benefits of vegan food.",
-      "Itis a new diet created by Chinese people."
+      "It is a study that compares animal food intake with vegetarian and vegan diet.",
+      "It is an investigation about dairy industry and meat.",
+      "It is a text that deals with the benefits of vegan food.",
+      "It is a new diet created by Chinese people."
     ],
     "ie": ["/ecep/eb-ingles/f/pas3-1.webp", "/ecep/eb-ingles/f/pas3-2.webp"],
     "g": "ebi-r2020-28",
@@ -4409,7 +4285,7 @@
       "Promoting new regulations and applying the existing ones.",
       "Paralyzing the American political system controlled by lobbyists.",
       "A democratic system that controls and punishes over-enrichment.",
-      "A regulatory regime that attempts to correct tech companies” procedures."
+      "A regulatory regime that attempts to correct tech companies' procedures."
     ],
     "ie": ["/ecep/eb-ingles/f/pas4-1.webp"]
   },
@@ -4520,29 +4396,20 @@
     "y": 2021,
     "n": 35,
     "a": "lectora",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles/q/2021-35.webp"],
-    "v": "ok",
-    "s": "Read the following paragraph:\nWhile Gonzalo was travelling to work on the subway, he remembered that he had forgotten to take his wallet with him so he didn't have any money to buy lunch. Just after this, he asked his friend Pablo if he could borrow some money that day. “Sure, no problem,” said Pablo and gave him 10 dollars.\nWhat is the linguistic function of the sentence in bold?",
-    "o": [
-      "Indirect speech, reporting the question asked by Gonzalo.",
-      "Conditional speech, expressing Gonzalo's hypothetical situation.",
-      "Direct speech, reporting Gonzalo's experience of asking a favor.",
-      "Modal speech, expressing Gonzalo's possibility to perform an action."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebi-2021-36",
     "y": 2021,
     "n": 36,
     "a": "lectora",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-ingles/q/2021-36.webp"],
-    "v": "ok",
-    "s": "Read the following text:\nA man has been accused of taking part in the US Capitol riots after allegedly on a dating app.\nRobert Chapman, from New York, told a user he matched with on the dating app Bumble: “I did storm the\nCapitol,” FBI court filings say.\nThey replied: “We are not a match,” and shared a screenshot of the exchange with authorities.\nMr. Chapman was arrested and charged in New York on Thursday, media reports say.\nWhat is the correct phrasal verb that completes the preceding context?",
-    "o": ["popping in", "showing off", "talking over", "storming out"]
+    "v": "ok"
   },
   {
     "id": "ebi-2021-37",
@@ -4568,46 +4435,30 @@
     "y": 2021,
     "n": 38,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles/q/2021-38.webp"],
-    "v": "ok",
-    "s": "Read the following sentence:\nHigh school counselors insisted that she go to a vocational school instead of college, even though she was in the National Honor Society.\nWhat is the function of the expression in bold?",
-    "o": [
-      "To state she goes to a vocational school.",
-      "To command she goes to a special school.",
-      "To wish she could go to a vocational school.",
-      "To express that in fact, she goes to a different type of school."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebi-2021-39",
     "y": 2021,
     "n": 39,
     "a": "lectora",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles/q/2021-39.webp"],
-    "v": "ok",
-    "s": "Read the following text:\n...While many of these programmes use professional tradespeople, others claim the renovation is all the work of the contestants. But did Julie really manage to repaint those walls between morning tea and lunch by herself? No, the director had some of it done by a professional painter. It probably would have taken Julie all the weekend.\nWhat linguistic function is the sentence in bold performing in the preceding paragraph?",
-    "o": [
-      "To express that an expert did part of the job.",
-      "To state that a painter repainted the walls before being asked.",
-      "To emphasize that a specialist painted the walls between tea and lunchtime.",
-      "To make it clear that the director was the only one responsible for painting the walls."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebi-2021-40",
     "y": 2021,
     "n": 40,
     "a": "lectora",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles/q/2021-40.webp"],
-    "v": "ok",
-    "s": "Read the following text:\nFood has a much broader definition and FDA is reaching down to regulate farm activities. Farmers have a plan for controlling microbes of public health significance and know and document who along the value chain controls a food safety hazard 1f 1t is not their operations. Farmers have trained people on staff to manage food safety and be able to document that anyone who has a role in growing, harvesting and packaging agricultural products that are to be consumed raw have had training to do their job correctly.\nWhich of the following options correctly completes the text above?",
-    "o": ["must - must", "might - should", "could - can", "may- may"]
+    "v": "ok"
   },
   {
     "id": "ebi-2021-41",
@@ -4633,17 +4484,10 @@
     "y": 2021,
     "n": 42,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles/q/2021-42.webp"],
-    "v": "ok",
-    "s": "Read the following sentence: Tightening of the extensive lockdown includes schools closing. What's the function of the word highlighted in the preceding sentence?",
-    "o": [
-      "To modify the extension of the lockdown.",
-      "To provide a characteristic to schools closing.",
-      "To indicate what has to be done in relation to the lockdown.",
-      "To express an action happening at the moment of the lockdown."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebi-2021-43",
@@ -4690,10 +4534,10 @@
     "c": 2,
     "img": ["/ecep/eb-ingles/q/2021-45.webp"],
     "v": "ok",
-    "s": "A 6th Grade teacher ¡is preparing the final assessment for the unit Let's Travel. Throughout the unit, he discovered that his students have different levels of command of the language: some of them are quite advanced in receptive skills and others are quite weak in speaking skills. Also, their performance in terms of writing tasks needed to be constantly monitored. Considering this, the teacher decides to prepare a multiple choice test where students can “Show understanding of explicit information in authentic or adapted audio texts and understanding of authentic or adapted written texts to extract specific information.” The latter considering the use of future tense.\nBased on the previous context, which of the following tests is the correct one to evaluate the stated objective?",
+    "s": "A 6th Grade teacher is preparing the final assessment for the unit Let's Travel. Throughout the unit, he discovered that his students have different levels of command of the language: some of them are quite advanced in receptive skills and others are quite weak in speaking skills. Also, their performance in terms of writing tasks needed to be constantly monitored. Considering this, the teacher decides to prepare a multiple choice test where students can “Show understanding of explicit information in authentic or adapted audio texts and understanding of authentic or adapted written texts to extract specific information.” The latter considering the use of future tense.\nBased on the previous context, which of the following tests is the correct one to evaluate the stated objective?",
     "o": [
-      "Aproficiency test, as students are required to show their command of language skills.",
-      "BA placement test, as students can be grouped according to their language command.",
+      "A proficiency test, as students are required to show their command of language skills.",
+      "A placement test, as students can be grouped according to their language command.",
       "An achievement test, as students are required to show their knowledge in the skills under assessment.",
       "A formative test, as students are required to use their knowledge to improve their language skills."
     ]
@@ -4743,7 +4587,7 @@
     "c": 1,
     "img": ["/ecep/eb-ingles/q/2021-48.webp"],
     "v": "ok",
-    "s": "A 6th Grade teacher in the unit The Natural World decides to foster OA 15: “To write a description of people in terms of personality.” To do so, he decides to request students to describe their best friends. When correcting their works, he finds some mistakes in one of the students' descriptions: “Pedro is my best friend. He ¡s tall. He has got hair short and eyes brown. He is shy. My friend shy likes to play computer games. He ¡s really good. He likes dogs and cats. He is a lover pet.”\nAccording to the previous situation, what type of Ll interference is represented in the student's description?",
+    "s": "A 6th Grade teacher in the unit The Natural World decides to foster OA 15: “To write a description of people in terms of personality.” To do so, he decides to request students to describe their best friends. When correcting their works, he finds some mistakes in one of the students' descriptions: “Pedro is my best friend. He is tall. He has got hair short and eyes brown. He is shy. My friend shy likes to play computer games. He is really good. He likes dogs and cats. He is a lover pet.”\nAccording to the previous situation, what type of L1 interference is represented in the student's description?",
     "o": [
       "Semantic interference, because he is using cognates.",
       "Syntactic interference, because he is using word order incorrectly.",
@@ -4777,10 +4621,10 @@
     "c": 1,
     "img": ["/ecep/eb-ingles/q/2021-50.webp"],
     "v": "ok",
-    "s": "A 7th Grade teacher, during the unit Sports and Free Time Activities, is assessing the correct use of grammar structures that refer to obligation and prohibition (must / must not). To do so, the teacher asks the students to write an email referring to both, activities they are obligated to do and activities they are prohibited to do during sports classes. After the activity is done, the teacher provides feedback on some of the emails and refers to the use of connectors as well as the vocabulary of the unit students used in their emails.\nBased on the previous learning situation, which of the following teacher's interventions corresponds to a correct feedback to inform students” achievements?",
+    "s": "A 7th Grade teacher, during the unit Sports and Free Time Activities, is assessing the correct use of grammar structures that refer to obligation and prohibition (must / must not). To do so, the teacher asks the students to write an email referring to both, activities they are obligated to do and activities they are prohibited to do during sports classes. After the activity is done, the teacher provides feedback on some of the emails and refers to the use of connectors as well as the vocabulary of the unit students used in their emails.\nBased on the previous learning situation, which of the following teacher's interventions corresponds to a correct feedback to inform students' achievements?",
     "o": [
-      "Referto general mistakes made by the students. Then, provide examples of what students could have done better when writing their emails.",
-      "Write on the board correct fragments from students” emails praising their performance. Then, point out what was not achieved and explain how to improve it.",
+      "Refer to general mistakes made by the students. Then, provide examples of what students could have done better when writing their emails.",
+      "Write on the board correct fragments from students' emails praising their performance. Then, point out what was not achieved and explain how to improve it.",
       "Review, with the help of students, when to use the target structures (must / must not) and how to improve possible mistakes.",
       "Ask for volunteers to read their emails while writing on the board some of the mistakes made by the students. Then, mention some of the correct sentences written by them praising their performance."
     ]
@@ -4794,7 +4638,7 @@
     "c": 3,
     "img": ["/ecep/eb-ingles/q/2021-51.webp"],
     "v": "ok",
-    "s": "A teacher's 5th Grade writing lesson objective is to describe students” families stressing the correct use of singular and plural nouns. She started the lesson by providing family members vocabulary and supporting the words with the use of images. Then she provided examples of these words in singular and in plural forms and played a short competition game where students had to classify cards containing singular and plural forms of words in the corresponding category. Next she showed a short text describing a Japanese family stressing the words written in singular and plural forms. Finally she asked students to use the text as a model to describe their own families. When correcting the written assignments, she found that most of her students had written words such as “childs”, “womans” or “mans”. In the following lesson, she explained to students that these words were incorrect. Most of them got confused as they told her that they had applied the rule she had taught them the previous lesson, to add an “s” to the noun to form the plural.\nConsidering the errors found in these students” written family descriptions, which of the following should be emphasized to overcome such errors?",
+    "s": "A teacher's 5th Grade writing lesson objective is to describe students' families stressing the correct use of singular and plural nouns. She started the lesson by providing family members vocabulary and supporting the words with the use of images. Then she provided examples of these words in singular and in plural forms and played a short competition game where students had to classify cards containing singular and plural forms of words in the corresponding category. Next she showed a short text describing a Japanese family stressing the words written in singular and plural forms. Finally she asked students to use the text as a model to describe their own families. When correcting the written assignments, she found that most of her students had written words such as “childs”, “womans' or “mans”. In the following lesson, she explained to students that these words were incorrect. Most of them got confused as they told her that they had applied the rule she had taught them the previous lesson, to add an “s' to the noun to form the plural.\nConsidering the errors found in these students' written family descriptions, which of the following should be emphasized to overcome such errors?",
     "o": [
       "To analyse some sample sentences and have students correct their mistakes.",
       "To select better pictures that clearly establish the difference between singular and plural nouns.",
@@ -4832,11 +4676,11 @@
     "c": 3,
     "img": ["/ecep/eb-ingles/q/2021-53.webp"],
     "v": "ok",
-    "s": "A teacher of 8th Grade is very happy with his students” progress in terms of reading comprehension. Nevertheless, he is concerned about their writing skills. His students tend to get easily confused if they have to freely create a text. Even though they have improved in their vocabulary knowledge, their command of grammar structures is still weak and needs to be reinforced. In Unit 2 Countries, Culture and Customs the teacher is working on OA 15: “To write in order to inform, express an opinion and narrate.” To do so, he selects the topic Chilean Traditions.\nBased on the previous context, which of the following activities is coherent with the students” level and learning objective?",
+    "s": "A teacher of 8th Grade is very happy with his students' progress in terms of reading comprehension. Nevertheless, he is concerned about their writing skills. His students tend to get easily confused if they have to freely create a text. Even though they have improved in their vocabulary knowledge, their command of grammar structures is still weak and needs to be reinforced. In Unit 2 Countries, Culture and Customs the teacher is working on OA 15: “To write in order to inform, express an opinion and narrate.” To do so, he selects the topic Chilean Traditions.\nBased on the previous context, which of the following activities is coherent with the students' level and learning objective?",
     "o": [
       "Have students narrate the steps to perform the dance “La Cueca”.",
       "Have students choose a picture of a Chilean tradition and write a 10-line description of it.",
-      "Have students analyze a short paragraph about “El Rodeo” highlighting key grammar structures.",
+      "Have students analyze a short paragraph about “El Rodeo' highlighting key grammar structures.",
       "Have students write short guided paragraphs on what they think about visiting Chile vs. visiting other countries during our national holidays."
     ]
   },
@@ -4851,7 +4695,7 @@
     "v": "ok",
     "s": "A 7th Grade teacher in the Unit Sports and Free Time is working on the following objective: “To write texts about obligations and prohibitions using the corresponding structures and vocabulary.” For this purpose, she asks students to create sentences using must and mustn't in relation to things that are an obligation or a prohibition when practicing sports. Students begin working on their first drafts and the teacher goes around monitoring their work,\nBased on the previous situation, which of the next is an activity that collects evidence about the students' level of achievement of the learning objective?",
     "o": [
-      "Describing students” responsibilities when doing sports in a written paragraph.",
+      "Describing students' responsibilities when doing sports in a written paragraph.",
       "Writing an opinion on what students think must be allowed to do when practicing sports.",
       "Creating a poster where students state what they are obliged and/or prohibited to do when doing sports.",
       "Filling in an Exit Ticket with “what you think you know about prohibitions and permissions when practicing sports.”"
@@ -4866,7 +4710,7 @@
     "c": 3,
     "img": ["/ecep/eb-ingles/q/2021-55.webp"],
     "v": "ok",
-    "s": "Students of a 7th Grade are highly motivated to move from guided to free text production as they feel itis a real challenge. When addressing the following OA 15: “Writing to inform, express an opinion and narrate information,” the teacher selects the topic “Recycling” as in previous lessons students were exposed to recorded and written texts with information about it.\nAccording to the previous context, which of the following activities best leads to the achievement of the stated objective?",
+    "s": "Students of a 7th Grade are highly motivated to move from guided to free text production as they feel it is a real challenge. When addressing the following OA 15: “Writing to inform, express an opinion and narrate information,” the teacher selects the topic “Recycling' as in previous lessons students were exposed to recorded and written texts with information about it.\nAccording to the previous context, which of the following activities best leads to the achievement of the stated objective?",
     "o": [
       "Giving students a flowchart on waste recycling within their community. Then asking them to provide written comments on it in order to make their points clear.",
       "Asking students to write an instruction sheet about recycling different materials, with the input of audio texts analyzed in previous lessons. Then asking them to share them with representatives of their district.",
@@ -4883,7 +4727,7 @@
     "c": 1,
     "img": ["/ecep/eb-ingles/q/2021-56.webp"],
     "v": "ok",
-    "s": "A teacher is providing written feedback on his 8th Grade students' short essays on worldwide customs.\nHe noticed that most of them made mistakes concerning simple present tense and cohesion devices\nto provide contrast. He wrote sentences such as “Please check the use of cohesive devices again”,\n“Grammar needs to be improved”, “Too many elementary grammar mistakes on your report”, “Please ” 4 nu\ninclude more contrasting ideas on your next assignment”, He expected improvements in the coming\nassignment about table manners around the world, but he was surprised that the same mistakes were\nmade.\nWhich of the following is the most likely reason why the teacher's written feedback was not effective?",
+    "s": "A teacher is providing written feedback on his 8th Grade students' short essays on worldwide customs. He noticed that most of them made mistakes concerning simple present tense and cohesion devices to provide contrast. He wrote sentences such as “Please check the use of cohesive devices again”, “Grammar needs to be improved”, “Too many elementary grammar mistakes on your report”, “Please include more contrasting ideas on your next assignment”, He expected improvements in the coming assignment about table manners around the world, but he was surprised that the same mistakes were made. \nWhich of the following is the most likely reason why the teacher's written feedback was not effective?",
     "o": [
       "Because he forgot to mention what aspects he was going to consider as elementary mistakes.",
       "Because he did not state what specifically had to be improved.",
@@ -4938,7 +4782,7 @@
     "o": [
       "Process rubric: When finishing each stage of the essay, students write what they learnt.",
       "Achievement test: At the end of each lesson, students answer a short written multiple-choice test to check if they understood the concept taught.",
-      "Selfrevaluation checklist: After each written production activity, students must complete a checklist marking the aspect they considered most difficult.",
+      "Self-evaluation checklist: After each written production activity, students must complete a checklist marking the aspect they considered most difficult.",
       "Written production rubric: After checking the productive activity of each lesson, the teacher hands out a rubric where the aspects to be improved are specified."
     ]
   },
@@ -5556,17 +5400,10 @@
     "y": 2024,
     "n": 36,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ingles/q/2024-36.webp"],
-    "v": "ok",
-    "s": "Which set of verbs best completes the sentence?\n“High temperatures are generated by _______ chemical reactions that split water _______ hydrogen”.",
-    "o": [
-      "Drive / producing.",
-      "To drive / to produce.",
-      "To drive / producing.",
-      "Driving / to produce."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebi-2024-37",
@@ -5602,17 +5439,10 @@
     "y": 2024,
     "n": 39,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ingles/q/2024-39.webp"],
-    "v": "ok",
-    "s": "What are the GRAMMATICAL FUNCTIONS of the words in bold? “All the assistants must send their reports as soon as possible to the manager”",
-    "o": [
-      "Determiner / Indirect Object / Direct Object.",
-      "Determiner / Pre-modifier / Post-modifier.",
-      "Determiner / Direct Object / Indirect Object.",
-      "Determiner / Post-modifier / Pre-modifier."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebi-2024-40",
@@ -5648,17 +5478,10 @@
     "y": 2024,
     "n": 42,
     "a": "lengua",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles/q/2024-42.webp", "/ecep/eb-ingles/q/2024-42-b.webp"],
-    "v": "ok",
-    "s": "What parts of speech can the words in bold be classified into? “I have never visited a city like this. It is very beautiful.”",
-    "o": [
-      "Adverb / Adverb.",
-      "Adjective / Adverb.",
-      "Adverb / Adjective.",
-      "Adjective / Adjective. TEACHING AND LEARNING SCENARIOS SECTION: You will answer a series of questions (43-60) based on your knowledge of teaching and learning English as a foreign language. Read each scenario and the question carefully."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebi-2024-43",
