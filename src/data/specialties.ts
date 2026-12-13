@@ -17,6 +17,7 @@ export const PILOT_ID = "logistica-tp";
 export const RRHH_ID = "administracion-rrhh-tp";
 export const LL_ID = "lengua-literatura-media";
 export const MAT_ID = "matematica-media";
+export const EB_ID = "generalista-basica";
 
 export const SPECIALTIES: Specialty[] = [
   {
@@ -50,6 +51,15 @@ export const SPECIALTIES: Specialty[] = [
     nivel: "media",
     active: true,
     resumen: { preguntas: 388, desde: 2017, hasta: 2024, ejes: 4 },
+  },
+  {
+    id: EB_ID,
+    name: "Generalista, primer ciclo",
+    short: "Generalista",
+    level: "Enseñanza Básica",
+    nivel: "basica",
+    active: true,
+    resumen: { preguntas: 336, desde: 2017, hasta: 2024, ejes: 4 },
   },
   {
     id: "lenguaje-basica",

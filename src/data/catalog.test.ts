@@ -101,6 +101,44 @@ describe("Specialty content", () => {
     }
     for (const [g, cs] of porGrupo) expect(cs.size, g).toBe(1);
   });
+  it("serves the Generalista bank as its own specialty", async () => {
+    expect(getStudyContent("generalista-basica").cargando).toBe(true);
+    const eb = await cargarContenido("generalista-basica");
+    expect(eb.cargando).toBe(false);
+    expect(eb.specialty?.nivel).toBe("basica");
+    expect(eb.areas.map((a) => a.id)).toEqual(["lenguaje", "matematica", "historia", "ciencias"]);
+    expect(eb.areas.every((a) => (a.temario?.length ?? 0) === 2)).toBe(true);
+    expect(eb.anios).toEqual([2017, 2018, 2019, 2020, 2021, 2024]);
+    expect(eb.specialty?.resumen).toEqual({
+      preguntas: eb.puntuables.length,
+      desde: eb.anios[0],
+      hasta: eb.anios[eb.anios.length - 1],
+      ejes: eb.areas.length,
+    });
+    expect(eb.hayExplicaciones).toBe(true);
+    const ids = new Set(eb.questions.map((q) => q.id));
+    expect(ids.size).toBe(eb.questions.length);
+    const ejes = new Set(eb.areas.map((a) => a.id));
+    for (const q of eb.questions) {
+      expect(q.id.startsWith("eb-")).toBe(true);
+      expect(ejes.has(q.a)).toBe(true);
+      expect(q.c).toBeGreaterThanOrEqual(0);
+      expect(q.c).toBeLessThanOrEqual(3);
+      expect(q.img.length, q.id).toBeGreaterThan(0);
+      for (const f of [...q.img, ...(q.ie ?? [])]) {
+        expect(existsSync(path.join(process.cwd(), "public", f)), f).toBe(true);
+      }
+      if (q.m === "i") continue;
+      expect(q.o, q.id).toHaveLength(4);
+      expect(q.s?.length, q.id).toBeGreaterThan(5);
+      if (q.m === "h") expect(q.ie?.length, q.id).toBeGreaterThan(0);
+    }
+    const porGrupo = new Map<string, Set<number>>();
+    for (const q of eb.questions) {
+      if (q.g) porGrupo.set(q.g, (porGrupo.get(q.g) ?? new Set()).add(q.c));
+    }
+    for (const [g, cs] of porGrupo) expect(cs.size, g).toBe(1);
+  });
   it("serves the Matemática bank as its own specialty", async () => {
     expect(getStudyContent("matematica-media").cargando).toBe(true);
     const ma = await cargarContenido("matematica-media");

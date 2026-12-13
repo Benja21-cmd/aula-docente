@@ -19,7 +19,9 @@ export function useExplicacion(q: Pregunta | undefined, activo: boolean) {
         ? "lyl"
         : id.startsWith("ma-")
           ? "mat"
-          : "logistica";
+          : id.startsWith("eb-")
+            ? "eb"
+            : "logistica";
     cargarExplicaciones(anio, especialidad)
       .then((m) => vivo && setHtml(m[id] ?? null))
       .catch(() => vivo && setHtml(null))

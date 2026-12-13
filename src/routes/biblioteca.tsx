@@ -20,6 +20,7 @@ import {
   Sigma,
   Triangle,
   ChartColumn,
+  FlaskConical,
   QrCode,
   ShieldAlert,
   Truck,
@@ -93,6 +94,7 @@ const ICONOS: Record<Area["icono"], ComponentType<{ className?: string }>> = {
   sigma: Sigma,
   triangle: Triangle,
   chart: ChartColumn,
+  flask: FlaskConical,
 };
 
 function BibliotecaPage() {

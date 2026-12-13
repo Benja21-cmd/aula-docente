@@ -53,8 +53,9 @@ function TemarioPage() {
           conviene invertir más tiempo.
         </p>
         <p className="max-w-[60ch] border-l-[3px] border-highlight pl-4 text-sm leading-6">
-          Los ejes los armó DeProfe! agrupando las preguntas por contenido: no son una clasificación
-          oficial del Ministerio.
+          {areas.some((a) => a.temario)
+            ? "Los ejes siguen los dominios del temario oficial 2026 del CPEIP. Despliega cada eje para leer lo que el Ministerio dice que se evalúa."
+            : "Los ejes los armó DeProfe! agrupando las preguntas por contenido: no son una clasificación oficial del Ministerio."}
         </p>
       </header>
 
@@ -99,6 +100,32 @@ function TemarioPage() {
                   );
                 })}
               </div>
+
+              {a.temario && (
+                <details className="group rounded-md border border-border">
+                  <summary className="flex min-h-11 cursor-pointer items-center justify-between gap-3 px-4 text-sm font-semibold">
+                    Temario oficial 2026
+                    <span
+                      aria-hidden="true"
+                      className="text-muted-foreground group-open:rotate-180"
+                    >
+                      ▾
+                    </span>
+                  </summary>
+                  <div className="space-y-5 border-t border-border px-4 py-4">
+                    {a.temario.map((t) => (
+                      <section key={t.titulo} className="space-y-2">
+                        <h3 className="text-sm font-bold leading-snug">{t.titulo}</h3>
+                        <ul className="list-disc space-y-1.5 pl-5 text-sm leading-6 text-muted-foreground">
+                          {t.items.map((item) => (
+                            <li key={item}>{item}</li>
+                          ))}
+                        </ul>
+                      </section>
+                    ))}
+                  </div>
+                </details>
+              )}
 
               <div className="flex flex-wrap gap-2">
                 {hayFichas && (

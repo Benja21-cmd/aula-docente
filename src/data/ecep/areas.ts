@@ -8,6 +8,8 @@ export interface Area {
   descripcion: string;
   /** Tono (hue de oklch) que identifica al eje en tarjetas, barras y chips. */
   hue: number;
+  /** Temario oficial de la prueba para este eje, tal como lo publica el CPEIP (si lo hay). */
+  temario?: { titulo: string; items: string[] }[];
   icono:
     | "warehouse"
     | "boxes"
@@ -29,7 +31,8 @@ export interface Area {
     | "pen"
     | "sigma"
     | "triangle"
-    | "chart";
+    | "chart"
+    | "flask";
 }
 
 export const AREAS: Area[] = [
