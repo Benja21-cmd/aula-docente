@@ -77,6 +77,36 @@ export const EBS: EbsInfo[] = [
     prefijo: "mec",
     explicaciones: false,
   },
+  {
+    id: "dea-especial",
+    slug: "dea-especial",
+    prefijo: "edd",
+    explicaciones: false,
+  },
+  {
+    id: "discapacidad-intelectual",
+    slug: "discapacidad-intelectual",
+    prefijo: "edi",
+    explicaciones: false,
+  },
+  {
+    id: "discapacidad-auditiva",
+    slug: "discapacidad-auditiva",
+    prefijo: "eda",
+    explicaciones: false,
+  },
+  {
+    id: "discapacidad-visual",
+    slug: "discapacidad-visual",
+    prefijo: "edv",
+    explicaciones: false,
+  },
+  {
+    id: "discapacidad-multiple",
+    slug: "discapacidad-multiple",
+    prefijo: "edm",
+    explicaciones: false,
+  },
 ];
 
 export const ebsPorId = (id: string): EbsInfo | undefined => EBS.find((e) => e.id === id);

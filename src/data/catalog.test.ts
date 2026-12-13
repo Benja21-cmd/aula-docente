@@ -30,11 +30,19 @@ describe("Specialty content", () => {
       const c = await cargarContenido(id);
       expect(c.cargando).toBe(false);
       expect(c.specialty?.nivel).toBe(
-        id === "parvularia" ? "parvularia" : id.endsWith("-media") ? "media" : "basica",
+        id === "parvularia"
+          ? "parvularia"
+          : prefijo.startsWith("ed")
+            ? "especial"
+            : id.endsWith("-media")
+              ? "media"
+              : "basica",
       );
       expect(c.specialty?.active).toBe(true);
       expect(c.hayExplicaciones).toBe(explicaciones);
-      expect(c.anios[0]).toBe(["ebf", "mfr", "mcc", "mec"].includes(prefijo) ? 2024 : 2017);
+      expect(c.anios[0]).toBe(
+        ["ebf", "mfr", "mcc", "mec"].includes(prefijo) ? 2024 : prefijo === "edm" ? 2020 : 2017,
+      );
       // Tecnología de Media se rindió por última vez en 2023.
       expect(c.anios.at(-1)).toBe(prefijo === "mte" ? 2022 : 2024);
       expect(c.specialty?.resumen).toEqual({

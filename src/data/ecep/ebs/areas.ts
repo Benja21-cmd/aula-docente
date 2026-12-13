@@ -697,3 +697,64 @@ AREAS_EBS["edfisica-media"] = AREAS_EBS["edfisica"] ?? [];
 AREAS_EBS["tecnologia-media"] = AREAS_EBS["tecnologia"] ?? [];
 AREAS_EBS["religion-catolica-media"] = AREAS_EBS["religion-catolica"] ?? [];
 AREAS_EBS["religion-evangelica-media"] = AREAS_EBS["religion-evangelica"] ?? [];
+
+/**
+ * Ejes de las pruebas de Educación Especial. Las cinco especialidades comparten la misma estructura:
+ * un bloque común de fundamentos y normativa, y los demás ejes se aplican a cada discapacidad.
+ */
+const EJES_ESPECIAL: Area[] = [
+  {
+    id: "fundamentos",
+    nombre: "Fundamentos, enfoques y normativa",
+    corto: "Fundamentos",
+    descripcion:
+      "Modelo biopsicosocial, enfoque ecológico funcional, DUA, inclusión y los decretos y leyes que regulan la educación especial.",
+    hue: 215,
+    icono: "landmark",
+  },
+  {
+    id: "evaluacion",
+    nombre: "Evaluación y diagnóstico",
+    corto: "Evaluación",
+    descripcion:
+      "Evaluación diagnóstica integral, instrumentos, criterios de ingreso al PIE, reevaluación y uso de los resultados.",
+    hue: 145,
+    icono: "clipboard",
+  },
+  {
+    id: "curriculo",
+    nombre: "Currículo, adecuaciones y planificación",
+    corto: "Currículo",
+    descripcion:
+      "Diversificación de la enseñanza, adecuaciones curriculares, planes de apoyo y planificación con co-docencia.",
+    hue: 25,
+    icono: "book",
+  },
+  {
+    id: "especifico",
+    nombre: "Apoyos propios de cada discapacidad",
+    corto: "Apoyos específicos",
+    descripcion:
+      "Características de los estudiantes, recursos, sistemas de comunicación y estrategias propias de cada discapacidad o dificultad.",
+    hue: 310,
+    icono: "users",
+  },
+  {
+    id: "colaboracion",
+    nombre: "Familia, equipo y comunidad",
+    corto: "Familia y equipo",
+    descripcion:
+      "Trabajo colaborativo del equipo de aula, participación de la familia, redes de apoyo y transición a la vida adulta.",
+    hue: 55,
+    icono: "compass",
+  },
+];
+for (const id of [
+  "dea-especial",
+  "discapacidad-intelectual",
+  "discapacidad-auditiva",
+  "discapacidad-visual",
+  "discapacidad-multiple",
+]) {
+  AREAS_EBS[id] = EJES_ESPECIAL;
+}
