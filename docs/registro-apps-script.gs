@@ -132,6 +132,8 @@ const COLUMNAS_REPORTES = [
   "Motivo",
   "Qué vio",
   "Alternativa que marcó",
+  "Nombre",
+  "Contacto",
   "Estado",
   // Esta la llenas tú a mano:
   "Qué se corrigió",
@@ -185,6 +187,8 @@ function guardarReporte(d) {
     MOTIVOS[d.motivo],
     /^[=+\-@]/.test(comentario) ? "'" + comentario : comentario,
     limpiar(d.marco),
+    limpiar(d.nombre),
+    limpiar(d.contacto),
     "Nuevo",
   ]);
 }

@@ -1,11 +1,9 @@
-import { MOTIVOS, REPORTES_AUTOMATICOS, useReportes } from "@/lib/reportes";
-import { EnviarReportes } from "@/components/ecep/EnviarReportes";
+import { MOTIVOS, useReportes } from "@/lib/reportes";
 
-/** Lista de los reportes hechos desde este dispositivo y cuáles faltan por mandar. */
+/** Lista de los reportes hechos desde este dispositivo y si ya llegaron al equipo. */
 export function MisReportes() {
   const lista = useReportes();
   if (!lista.length) return null;
-  const faltan = lista.filter((r) => !r.enviado && !r.compartido);
   const motivo = (id: string) => MOTIVOS.find((m) => m.id === id)?.texto ?? id;
   return (
     <section
@@ -18,11 +16,8 @@ export function MisReportes() {
           Preguntas que reportaste
         </h2>
         <p className="mt-1 text-sm leading-6 text-muted-foreground">
-          {REPORTES_AUTOMATICOS
-            ? "Los reportes llegan solos al equipo. Aquí ves cuáles hiciste."
-            : faltan.length
-              ? `Faltan por mandar ${faltan.length}. Mándalos juntos con un toque y los revisamos.`
-              : "Ya mandaste todos tus reportes. Gracias por ayudarnos a corregir."}
+          Llegan solas al equipo de DeProfe!. Si alguno quedó pendiente por falta de conexión, se
+          envía cuando vuelvas a abrir el sitio.
         </p>
       </div>
       <ul className="divide-y divide-border text-sm">
@@ -39,15 +34,14 @@ export function MisReportes() {
             </div>
             <span
               className={`shrink-0 rounded-full px-2.5 py-1 text-xs font-semibold ${
-                r.enviado || r.compartido ? "bg-mint text-mint-ink" : "bg-ambar-soft text-ambar-ink"
+                r.enviado ? "bg-mint text-mint-ink" : "bg-ambar-soft text-ambar-ink"
               }`}
             >
-              {r.enviado ? "Enviado" : r.compartido ? "Mandado" : "Por mandar"}
+              {r.enviado ? "Enviado" : "Pendiente"}
             </span>
           </li>
         ))}
       </ul>
-      {!REPORTES_AUTOMATICOS && <EnviarReportes lista={faltan} />}
     </section>
   );
 }

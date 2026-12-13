@@ -29,12 +29,17 @@ jobs:
           node-version: 22
       - run: bun install --frozen-lockfile
       - run: bun run test
+      - name: Avisar si falta la dirección del registro
+        run: |
+          if [ -z "$URL" ]; then echo "::warning::REGISTRO_URL no está configurada: los reportes NO se enviarán."; else echo "REGISTRO_URL configurada."; fi
+        env:
+          URL: ${{ vars.REGISTRO_URL || secrets.REGISTRO_URL }}
       - name: Compilar para GitHub Pages
         run: bun run build
         env:
           SITE_BASE: /aula-docente/
           # Dirección donde se reciben los registros (Variables del repositorio > REGISTRO_URL). Vacía = registro oculto.
-          VITE_REGISTRO_URL: ${{ vars.REGISTRO_URL }}
+          VITE_REGISTRO_URL: ${{ vars.REGISTRO_URL || secrets.REGISTRO_URL }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

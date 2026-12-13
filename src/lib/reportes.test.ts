@@ -1,5 +1,12 @@
 import { beforeEach, describe, expect, it } from "vitest";
-import { MAX_COMENTARIO, reporteValido, reportar, yaReporto } from "./reportes";
+import {
+  MAX_COMENTARIO,
+  contactoValido,
+  normalizarContacto,
+  reporteValido,
+  reportar,
+  yaReporto,
+} from "./reportes";
 
 const base = {
   pregunta: "2023-28",
@@ -40,24 +47,13 @@ describe("reportes", () => {
   });
 });
 
-describe("envío de reportes sin hoja de Google", () => {
-  beforeEach(() => localStorage.clear());
-
-  it("arma un texto legible con la prueba, la pregunta y el detalle", async () => {
-    const { textoDeReportes, porMandar } = await import("./reportes");
-    const r = await reportar(base);
-    expect(porMandar()).toHaveLength(1);
-    const t = textoDeReportes([r]);
-    expect(t).toContain("Prueba 2023, pregunta 28");
-    expect(t).toContain("Falta una tilde en el enunciado.");
-    expect(t).toContain("Marqué: B");
-  });
-
-  it("al copiar, los reportes dejan de estar por mandar", async () => {
-    const { copiarReportes, porMandar } = await import("./reportes");
-    const r = await reportar(base);
-    Object.assign(navigator, { clipboard: { writeText: async () => undefined } });
-    expect(await copiarReportes([r])).toBe(true);
-    expect(porMandar()).toHaveLength(0);
+describe("contacto para avisar la corrección", () => {
+  it("acepta correo o celular chileno y rechaza lo demás", () => {
+    expect(normalizarContacto(" Ana@Correo.cl ")).toBe("ana@correo.cl");
+    expect(normalizarContacto("9 1234 5678")).toBe("56912345678");
+    expect(normalizarContacto("12345")).toBeNull();
+    expect(contactoValido("Ana Pérez", "ana@correo.cl")).toBe(true);
+    expect(contactoValido("A", "ana@correo.cl")).toBe(false);
+    expect(contactoValido("Ana Pérez", "")).toBe(false);
   });
 });

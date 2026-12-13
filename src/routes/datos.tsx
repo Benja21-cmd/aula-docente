@@ -144,6 +144,10 @@ function DatosPage() {
                     "Colegio y contacto",
                     "Solo si los dejas. Los usamos únicamente para escribirte antes y después de tu prueba, y para saber desde qué colegios nos usan.",
                   ],
+                  [
+                    "Reportes de preguntas",
+                    "Lo que escribes sobre una pregunta, con tu nombre y tu correo o WhatsApp, solo para avisarte cuando la corrijamos.",
+                  ],
                 ] as const
               ).map(([titulo, texto]) => (
                 <div key={titulo} className="py-3 first:pt-0 last:pb-0">

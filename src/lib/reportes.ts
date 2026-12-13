@@ -1,5 +1,12 @@
 import { useSyncExternalStore } from "react";
-import { REGISTRO_URL } from "@/lib/registro";
+import {
+  celularValido,
+  digitosCelular,
+  nombreValido,
+  useRegistro,
+  whatsappInternacional,
+  REGISTRO_URL,
+} from "@/lib/registro";
 
 /**
  * Reportes de preguntas con errores. Igual que el registro, no hay base de datos: el reporte se
@@ -16,19 +23,6 @@ export const MOTIVOS = [
 
 export type MotivoId = (typeof MOTIVOS)[number]["id"];
 
-/**
- * Número de WhatsApp (con código de país, sin «+», p. ej. 56912345678) al que se mandan los
- * reportes cuando no hay hoja de Google. Se define con VITE_REPORTES_WHATSAPP; sin él se usa el
- * menú de compartir del dispositivo (la persona elige a quién se lo manda).
- */
-export const REPORTES_WHATSAPP: string = (import.meta.env["VITE_REPORTES_WHATSAPP"] ?? "").replace(
-  /\D/g,
-  "",
-);
-
-/** ¿Los reportes llegan solos al equipo (hoja de Google)? Si no, hay que mandarlos con un toque. */
-export const REPORTES_AUTOMATICOS: boolean = Boolean(REGISTRO_URL);
-
 export const MAX_COMENTARIO = 600;
 const MIN_COMENTARIO_OTRO = 10;
 
@@ -43,10 +37,11 @@ export interface Reporte {
   /** Letra de la alternativa que marcó la persona, o vacío. */
   marco: string;
   especialidad: string;
+  /** Con quién avisar cuando se corrija la pregunta. */
+  nombre?: string;
+  contacto?: string;
   creado: string;
   enviado: boolean;
-  /** La persona ya lo mandó por WhatsApp o lo copió. */
-  compartido?: boolean;
 }
 
 const CLAVE = "deprofe.reportes.v1";
@@ -120,6 +115,8 @@ export async function enviarReporte(r: Reporte): Promise<boolean> {
         comentario: r.comentario,
         marco: r.marco,
         especialidad: r.especialidad,
+        nombre: r.nombre ?? "",
+        contacto: r.contacto ?? "",
         creado: r.creado,
       }),
     });
@@ -150,74 +147,6 @@ export async function reportar(
   return pendiente;
 }
 
-/** Reportes que todavía no llegaron al equipo: ni enviados solos ni mandados por la persona. */
-export const porMandar = () => leer().filter((r) => !r.enviado && !r.compartido);
-
-/** El texto que se manda: legible para quien lo recibe, una línea por dato. */
-export function textoDeReportes(lista: Reporte[]): string {
-  const motivo = (id: MotivoId) => MOTIVOS.find((m) => m.id === id)?.texto ?? id;
-  const bloques = lista.map((r, i) =>
-    [
-      `${i + 1}) Prueba ${r.anio}, pregunta ${r.numero} (${r.especialidad}) [${r.pregunta}]`,
-      `   Problema: ${motivo(r.motivo)}`,
-      r.marco ? `   Marqué: ${r.marco}` : "",
-      r.comentario ? `   Detalle: ${r.comentario}` : "",
-    ]
-      .filter(Boolean)
-      .join("\n"),
-  );
-  return `Reportes de preguntas de DeProfe! (${lista.length})\n\n${bloques.join("\n\n")}`;
-}
-
-function marcarCompartidos(ids: string[]) {
-  const set = new Set(ids);
-  escribir(leer().map((r) => (set.has(r.pregunta) ? { ...r, compartido: true } : r)));
-}
-
-export type ResultadoEnvio = "mandado" | "copiado" | "cancelado" | "error";
-
-/**
- * Manda los reportes: por WhatsApp al número configurado o, si no hay, con el menú de compartir del
- * dispositivo; en un computador sin ese menú los deja copiados para pegarlos donde se quiera.
- */
-export async function mandarReportes(lista: Reporte[]): Promise<ResultadoEnvio> {
-  if (!lista.length) return "cancelado";
-  const texto = textoDeReportes(lista);
-  const ids = lista.map((r) => r.pregunta);
-  try {
-    if (REPORTES_WHATSAPP) {
-      window.open(
-        `https://wa.me/${REPORTES_WHATSAPP}?text=${encodeURIComponent(texto)}`,
-        "_blank",
-        "noopener",
-      );
-      marcarCompartidos(ids);
-      return "mandado";
-    }
-    if (typeof navigator.share === "function") {
-      await navigator.share({ title: "Reportes de DeProfe!", text: texto });
-      marcarCompartidos(ids);
-      return "mandado";
-    }
-    await navigator.clipboard.writeText(texto);
-    marcarCompartidos(ids);
-    return "copiado";
-  } catch (e) {
-    return e instanceof DOMException && e.name === "AbortError" ? "cancelado" : "error";
-  }
-}
-
-/** Copia el texto de los reportes al portapapeles (para pegarlo donde se quiera). */
-export async function copiarReportes(lista: Reporte[]): Promise<boolean> {
-  try {
-    await navigator.clipboard.writeText(textoDeReportes(lista));
-    marcarCompartidos(lista.map((r) => r.pregunta));
-    return true;
-  } catch {
-    return false;
-  }
-}
-
 export async function reintentarReportes() {
   if (!REGISTRO_URL) return;
   for (const r of leer().filter((x) => !x.enviado)) {
@@ -225,4 +154,58 @@ export async function reintentarReportes() {
       escribir(leer().map((x) => (x.pregunta === r.pregunta ? { ...r, enviado: true } : x)));
     }
   }
+}
+
+// ---- A quién avisar cuando se corrige --------------------------------------------------------
+
+const CLAVE_CONTACTO = "deprofe.contactoReporte.v1";
+
+export interface Contacto {
+  nombre: string;
+  /** Correo, o celular en formato internacional (569XXXXXXXX). */
+  contacto: string;
+}
+
+const CORREO = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+/** Acepta un correo o un celular chileno y devuelve el valor limpio, o null si no sirve. */
+export function normalizarContacto(texto: string): string | null {
+  const t = texto.trim();
+  if (CORREO.test(t) && t.length <= 120) return t.toLowerCase();
+  if (celularValido(t)) return whatsappInternacional(t);
+  return null;
+}
+
+export const contactoValido = (nombre: string, contacto: string) =>
+  nombreValido(nombre) && normalizarContacto(contacto) !== null;
+
+function leerContacto(): Contacto | null {
+  try {
+    const d = JSON.parse(localStorage.getItem(CLAVE_CONTACTO) ?? "null") as Contacto | null;
+    return d && typeof d.nombre === "string" && typeof d.contacto === "string" ? d : null;
+  } catch {
+    return null;
+  }
+}
+
+export function guardarContacto(c: Contacto) {
+  try {
+    localStorage.setItem(CLAVE_CONTACTO, JSON.stringify(c));
+  } catch {
+    // Sin almacenamiento: se volverá a pedir.
+  }
+  window.dispatchEvent(new Event(EVENTO));
+}
+
+/**
+ * El contacto que ya tenemos: el del registro «avísame de mi prueba» o el que dejó en un reporte
+ * anterior. Si no hay ninguno, el formulario de reporte lo pide una sola vez.
+ */
+export function useContactoConocido(): Contacto | null {
+  const { registro } = useRegistro();
+  useReportes();
+  if (registro?.nombre && digitosCelular(registro.whatsapp).length >= 9) {
+    return { nombre: registro.nombre, contacto: registro.whatsapp.replace(/\D/g, "") };
+  }
+  return leerContacto();
 }

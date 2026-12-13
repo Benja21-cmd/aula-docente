@@ -1,15 +1,17 @@
 import { Check, Flag } from "lucide-react";
 import { useId, useState } from "react";
-import { boton, botonSuave } from "@/components/estilosRegistro";
+import { boton, botonSuave, campo } from "@/components/estilosRegistro";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
-import { EnviarReportes } from "@/components/ecep/EnviarReportes";
 import { useEspecialidadActiva } from "@/lib/especialidad";
 import {
   MAX_COMENTARIO,
   MOTIVOS,
-  REPORTES_AUTOMATICOS,
+  contactoValido,
+  guardarContacto,
+  normalizarContacto,
   reporteValido,
   reportar,
+  useContactoConocido,
   useReportes,
   type MotivoId,
   type Reporte,
@@ -66,12 +68,21 @@ function Formulario({ pregunta, marco, alCerrar }: Props & { alCerrar: () => voi
   const [listo, setListo] = useState<null | Reporte>(null);
   const [trampa, setTrampa] = useState("");
   const previo = useReportes().some((r) => r.pregunta === pregunta.id);
-  const valido = reporteValido(motivo, comentario);
+  const conocido = useContactoConocido();
+  const [nombre, setNombre] = useState("");
+  const [medio, setMedio] = useState("");
+  const contactoOk = conocido !== null || contactoValido(nombre, medio);
+  const valido = reporteValido(motivo, comentario) && contactoOk;
 
   async function enviar() {
     if (!motivo || !valido) return;
     setEnviando(true);
     if (!trampa) {
+      const quien = conocido ?? {
+        nombre: nombre.trim(),
+        contacto: normalizarContacto(medio) ?? "",
+      };
+      if (!conocido) guardarContacto(quien);
       const r = await reportar({
         pregunta: pregunta.id,
         anio: pregunta.y,
@@ -80,6 +91,8 @@ function Formulario({ pregunta, marco, alCerrar }: Props & { alCerrar: () => voi
         comentario,
         marco: marco ?? "",
         especialidad,
+        nombre: quien.nombre,
+        contacto: quien.contacto,
       });
       setListo(r);
     }
@@ -87,23 +100,21 @@ function Formulario({ pregunta, marco, alCerrar }: Props & { alCerrar: () => voi
   }
 
   if (listo !== null) {
-    const llega = listo.enviado || REPORTES_AUTOMATICOS;
     return (
       <div className="space-y-4 p-5 sm:p-7">
-        <DialogTitle className="sr-only">Reporte guardado</DialogTitle>
+        <DialogTitle className="sr-only">Reporte enviado</DialogTitle>
         <DialogDescription className="sr-only">Gracias por avisarnos.</DialogDescription>
         <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-mint text-mint-ink">
           <Check className="h-6 w-6" aria-hidden="true" />
         </span>
         <h2 className="text-2xl leading-tight">Gracias por avisarnos</h2>
         <p className="text-sm leading-6 text-muted-foreground">
-          {llega
-            ? "Revisaremos la pregunta y la corregiremos si hace falta."
-            : "Quedó guardado en tu dispositivo. Para que lo veamos, mándalo ahora con un toque, o sigue y manda todos juntos al final desde «Mis datos»."}
+          {listo.enviado
+            ? "Revisaremos la pregunta y te avisaremos cuando esté corregida."
+            : "No pudimos enviarlo ahora. Quedó guardado y lo intentamos de nuevo solo cuando abras el sitio."}
         </p>
-        {!llega && <EnviarReportes lista={[listo]} />}
-        <button type="button" className={llega ? boton : botonSuave} onClick={alCerrar}>
-          {llega ? "Seguir practicando" : "Mandar después y seguir"}
+        <button type="button" className={boton} onClick={alCerrar}>
+          Seguir practicando
         </button>
       </div>
     );
@@ -127,7 +138,7 @@ function Formulario({ pregunta, marco, alCerrar }: Props & { alCerrar: () => voi
       <p className="rounded-xl bg-highlight-soft px-4 py-3 text-sm leading-6">
         Úsalo para avisarnos si una pregunta tiene faltas de ortografía, está mal redactada, la
         respuesta correcta no es la que dice, se ve mal una imagen o la explicación tiene un error.
-        Lo revisa el equipo de DeProfe! y corrige la pregunta. No pedimos tu nombre ni tu contacto.
+        Lo revisa el equipo de DeProfe! y corrige la pregunta.
       </p>
 
       {previo && (
@@ -176,6 +187,50 @@ function Formulario({ pregunta, marco, alCerrar }: Props & { alCerrar: () => voi
           className="mt-2 w-full resize-y rounded-xl border border-input bg-card px-3.5 py-3 text-sm outline-none focus-visible:border-highlight focus-visible:ring-2 focus-visible:ring-highlight/30"
         />
       </div>
+
+      {conocido ? (
+        <p className="text-sm text-muted-foreground">
+          Te avisaremos a <strong className="text-foreground">{conocido.nombre}</strong> cuando esté
+          corregida.
+        </p>
+      ) : (
+        <fieldset className="space-y-3">
+          <legend className="text-sm font-semibold">¿Cómo te avisamos cuando la corrijamos?</legend>
+          <div className="grid gap-3 sm:grid-cols-2">
+            <div>
+              <label className="block text-sm" htmlFor={`${id}-nombre`}>
+                Tu nombre
+              </label>
+              <input
+                id={`${id}-nombre`}
+                value={nombre}
+                onChange={(e) => setNombre(e.target.value)}
+                autoComplete="name"
+                maxLength={60}
+                className={`${campo} mt-1.5`}
+              />
+            </div>
+            <div>
+              <label className="block text-sm" htmlFor={`${id}-medio`}>
+                Correo o WhatsApp
+              </label>
+              <input
+                id={`${id}-medio`}
+                value={medio}
+                onChange={(e) => setMedio(e.target.value)}
+                autoComplete="email"
+                inputMode="email"
+                maxLength={120}
+                placeholder="tu@correo.cl o 9 1234 5678"
+                className={`${campo} mt-1.5`}
+              />
+            </div>
+          </div>
+          <p className="text-xs leading-5 text-muted-foreground">
+            Lo usamos solo para avisarte de esta corrección. Lo pedimos una vez.
+          </p>
+        </fieldset>
+      )}
 
       <input
         tabIndex={-1}
