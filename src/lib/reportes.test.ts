@@ -39,3 +39,25 @@ describe("reportes", () => {
     expect(guardado[0].motivo).toBe("respuesta");
   });
 });
+
+describe("envío de reportes sin hoja de Google", () => {
+  beforeEach(() => localStorage.clear());
+
+  it("arma un texto legible con la prueba, la pregunta y el detalle", async () => {
+    const { textoDeReportes, porMandar } = await import("./reportes");
+    const r = await reportar(base);
+    expect(porMandar()).toHaveLength(1);
+    const t = textoDeReportes([r]);
+    expect(t).toContain("Prueba 2023, pregunta 28");
+    expect(t).toContain("Falta una tilde en el enunciado.");
+    expect(t).toContain("Marqué: B");
+  });
+
+  it("al copiar, los reportes dejan de estar por mandar", async () => {
+    const { copiarReportes, porMandar } = await import("./reportes");
+    const r = await reportar(base);
+    Object.assign(navigator, { clipboard: { writeText: async () => undefined } });
+    expect(await copiarReportes([r])).toBe(true);
+    expect(porMandar()).toHaveLength(0);
+  });
+});

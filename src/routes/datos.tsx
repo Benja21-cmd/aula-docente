@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { MisReportes } from "@/components/ecep/MisReportes";
 import { PerfilForm } from "@/components/PerfilForm";
 import { OfertaDescuento } from "@/components/Registro";
 import { Respaldo } from "@/components/Respaldo";
@@ -124,6 +125,8 @@ function DatosPage() {
               Ver o reiniciar mi progreso
             </Link>
           </section>
+
+          <MisReportes />
 
           <section aria-labelledby="que-titulo" className="rounded-2xl bg-card p-5 sm:p-6">
             <h2 id="que-titulo" className="text-2xl">

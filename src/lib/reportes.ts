@@ -1,3 +1,4 @@
+import { useSyncExternalStore } from "react";
 import { REGISTRO_URL } from "@/lib/registro";
 
 /**
@@ -15,6 +16,19 @@ export const MOTIVOS = [
 
 export type MotivoId = (typeof MOTIVOS)[number]["id"];
 
+/**
+ * Número de WhatsApp (con código de país, sin «+», p. ej. 56912345678) al que se mandan los
+ * reportes cuando no hay hoja de Google. Se define con VITE_REPORTES_WHATSAPP; sin él se usa el
+ * menú de compartir del dispositivo (la persona elige a quién se lo manda).
+ */
+export const REPORTES_WHATSAPP: string = (import.meta.env["VITE_REPORTES_WHATSAPP"] ?? "").replace(
+  /\D/g,
+  "",
+);
+
+/** ¿Los reportes llegan solos al equipo (hoja de Google)? Si no, hay que mandarlos con un toque. */
+export const REPORTES_AUTOMATICOS: boolean = Boolean(REGISTRO_URL);
+
 export const MAX_COMENTARIO = 600;
 const MIN_COMENTARIO_OTRO = 10;
 
@@ -31,6 +45,8 @@ export interface Reporte {
   especialidad: string;
   creado: string;
   enviado: boolean;
+  /** La persona ya lo mandó por WhatsApp o lo copió. */
+  compartido?: boolean;
 }
 
 const CLAVE = "deprofe.reportes.v1";
@@ -47,13 +63,35 @@ function leer(): Reporte[] {
   }
 }
 
+const EVENTO = "deprofe:reportes";
+
 function escribir(lista: Reporte[]) {
   try {
     localStorage.setItem(CLAVE, JSON.stringify(lista.slice(-MAX_GUARDADOS)));
   } catch {
     // Sin almacenamiento: el reporte igual se intenta enviar.
   }
+  window.dispatchEvent(new Event(EVENTO));
 }
+
+/** Los reportes guardados en este dispositivo; la pantalla se actualiza sola al cambiar. */
+export function useReportes(): Reporte[] {
+  const crudo = useSyncExternalStore(
+    (avisar) => {
+      window.addEventListener(EVENTO, avisar);
+      window.addEventListener("storage", avisar);
+      return () => {
+        window.removeEventListener(EVENTO, avisar);
+        window.removeEventListener("storage", avisar);
+      };
+    },
+    () => localStorage.getItem(CLAVE) ?? "",
+    () => "",
+  );
+  return crudo ? leer() : [];
+}
+
+export const reportesGuardados = leer;
 
 /** ¿Esta persona ya avisó de esta pregunta desde este dispositivo? */
 export const yaReporto = (pregunta: string) => leer().some((r) => r.pregunta === pregunta);
@@ -110,6 +148,74 @@ export async function reportar(
     return final;
   }
   return pendiente;
+}
+
+/** Reportes que todavía no llegaron al equipo: ni enviados solos ni mandados por la persona. */
+export const porMandar = () => leer().filter((r) => !r.enviado && !r.compartido);
+
+/** El texto que se manda: legible para quien lo recibe, una línea por dato. */
+export function textoDeReportes(lista: Reporte[]): string {
+  const motivo = (id: MotivoId) => MOTIVOS.find((m) => m.id === id)?.texto ?? id;
+  const bloques = lista.map((r, i) =>
+    [
+      `${i + 1}) Prueba ${r.anio}, pregunta ${r.numero} (${r.especialidad}) [${r.pregunta}]`,
+      `   Problema: ${motivo(r.motivo)}`,
+      r.marco ? `   Marqué: ${r.marco}` : "",
+      r.comentario ? `   Detalle: ${r.comentario}` : "",
+    ]
+      .filter(Boolean)
+      .join("\n"),
+  );
+  return `Reportes de preguntas de DeProfe! (${lista.length})\n\n${bloques.join("\n\n")}`;
+}
+
+function marcarCompartidos(ids: string[]) {
+  const set = new Set(ids);
+  escribir(leer().map((r) => (set.has(r.pregunta) ? { ...r, compartido: true } : r)));
+}
+
+export type ResultadoEnvio = "mandado" | "copiado" | "cancelado" | "error";
+
+/**
+ * Manda los reportes: por WhatsApp al número configurado o, si no hay, con el menú de compartir del
+ * dispositivo; en un computador sin ese menú los deja copiados para pegarlos donde se quiera.
+ */
+export async function mandarReportes(lista: Reporte[]): Promise<ResultadoEnvio> {
+  if (!lista.length) return "cancelado";
+  const texto = textoDeReportes(lista);
+  const ids = lista.map((r) => r.pregunta);
+  try {
+    if (REPORTES_WHATSAPP) {
+      window.open(
+        `https://wa.me/${REPORTES_WHATSAPP}?text=${encodeURIComponent(texto)}`,
+        "_blank",
+        "noopener",
+      );
+      marcarCompartidos(ids);
+      return "mandado";
+    }
+    if (typeof navigator.share === "function") {
+      await navigator.share({ title: "Reportes de DeProfe!", text: texto });
+      marcarCompartidos(ids);
+      return "mandado";
+    }
+    await navigator.clipboard.writeText(texto);
+    marcarCompartidos(ids);
+    return "copiado";
+  } catch (e) {
+    return e instanceof DOMException && e.name === "AbortError" ? "cancelado" : "error";
+  }
+}
+
+/** Copia el texto de los reportes al portapapeles (para pegarlo donde se quiera). */
+export async function copiarReportes(lista: Reporte[]): Promise<boolean> {
+  try {
+    await navigator.clipboard.writeText(textoDeReportes(lista));
+    marcarCompartidos(lista.map((r) => r.pregunta));
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 export async function reintentarReportes() {
