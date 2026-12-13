@@ -158,9 +158,23 @@ function obtenerHojaReportes() {
   return hoja;
 }
 
+/**
+ * Freno contra abuso: la dirección de este script queda a la vista en el sitio (como en cualquier
+ * página sin servidor), así que se limita a 40 reportes por minuto y 3.000 filas en total.
+ */
+function demasiadosReportes() {
+  const cache = CacheService.getScriptCache();
+  const n = Number(cache.get("reportes_minuto") || 0);
+  if (n >= 40) return true;
+  cache.put("reportes_minuto", String(n + 1), 60);
+  return obtenerHojaReportes().getLastRow() > 3000;
+}
+
 function guardarReporte(d) {
-  if (!/^\d{4}-\d{1,3}$/.test(String(d.pregunta || ""))) return;
+  // Los identificadores reales son como "ebm-2024-06" o "2023-28".
+  if (!/^[a-z0-9]{1,12}(-[a-z0-9]{1,12}){0,3}$/i.test(String(d.pregunta || ""))) return;
   if (!MOTIVOS[d.motivo]) return;
+  if (demasiadosReportes()) return;
   const comentario = String(d.comentario || "").slice(0, 600);
   obtenerHojaReportes().appendRow([
     new Date(),
