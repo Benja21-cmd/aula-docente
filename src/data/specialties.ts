@@ -133,4 +133,13 @@ export const SPECIALTIES: Specialty[] = [
     active: true,
     resumen: { preguntas: 414, desde: 2017, hasta: 2024, ejes: 4 },
   },
+  {
+    id: "frances-basica",
+    name: "Francés, segundo ciclo",
+    short: "Francés",
+    level: "Enseñanza Básica",
+    nivel: "basica",
+    active: true,
+    resumen: { preguntas: 60, desde: 2024, hasta: 2024, ejes: 4 },
+  },
 ];

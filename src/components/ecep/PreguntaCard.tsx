@@ -207,6 +207,16 @@ export function PreguntaCard({
       </header>
 
       <div className="space-y-4 pt-2 sm:p-5 sm:pt-2">
+        {q.au && q.au.length > 0 && (
+          <div className="space-y-2 rounded border border-border bg-muted/40 p-3">
+            <p className="text-sm font-semibold">Escucha el audio antes de responder</p>
+            {q.au.map((src) => (
+              <audio key={src} controls preload="none" src={conBase(src)} className="w-full">
+                Tu navegador no puede reproducir este audio.
+              </audio>
+            ))}
+          </div>
+        )}
         {esImagen ? (
           <div className="space-y-3">{q.img.map(figura)}</div>
         ) : (

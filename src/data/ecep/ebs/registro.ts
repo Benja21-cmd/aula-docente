@@ -22,6 +22,7 @@ export const EBS: EbsInfo[] = [
   { id: "artes-basica", slug: "artes", prefijo: "eba", explicaciones: false },
   { id: "ingles-basica", slug: "ingles", prefijo: "ebi", explicaciones: false },
   { id: "musica-basica", slug: "musica", prefijo: "ebu", explicaciones: false },
+  { id: "frances-basica", slug: "frances", prefijo: "ebf", explicaciones: false },
 ];
 
 export const ebsPorId = (id: string): EbsInfo | undefined => EBS.find((e) => e.id === id);

@@ -24,6 +24,8 @@ export interface Pregunta {
   ie?: string[];
   /** Solo en modo h: texto que presenta la situación y va antes de la figura. */
   pre?: string;
+  /** Audios que hay que escuchar para responder (ruta pública, p. ej. /ecep/eb-frances/a/track1.mp3). */
+  au?: string[];
   /** Estado de verificación contra la planilla oficial. */
   v: "ok" | "libro" | "corregida" | "discrepa" | "sin_libro" | "sin_letra";
   s?: string;

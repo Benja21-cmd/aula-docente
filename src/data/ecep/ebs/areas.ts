@@ -261,4 +261,33 @@ export const AREAS_EBS: Record<string, Area[]> = {
     },
     ENSENANZA("Inglés"),
   ],
+  frances: [
+    {
+      id: "lectora",
+      nombre: "Comprensión escrita",
+      corto: "Comprensión escrita",
+      descripcion:
+        "Comprensión de textos escritos en francés: idea principal, información específica, registro y sentido de expresiones.",
+      hue: 215,
+      icono: "book",
+    },
+    {
+      id: "auditiva",
+      nombre: "Comprensión oral",
+      corto: "Comprensión oral",
+      descripcion:
+        "Comprensión de documentos sonoros en francés: idea general, información específica, registro y propósito comunicativo.",
+      hue: 190,
+      icono: "newspaper",
+    },
+    {
+      id: "lengua",
+      nombre: "Conocimiento del francés como lengua extranjera",
+      corto: "Conocimiento del francés",
+      descripcion: "Gramática, vocabulario, conectores y uso adecuado del francés.",
+      hue: 20,
+      icono: "pen",
+    },
+    ENSENANZA("Francés"),
+  ],
 };

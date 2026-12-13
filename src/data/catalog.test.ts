@@ -29,7 +29,7 @@ describe("Specialty content", () => {
       expect(c.specialty?.nivel).toBe("basica");
       expect(c.specialty?.active).toBe(true);
       expect(c.hayExplicaciones).toBe(explicaciones);
-      expect(c.anios[0]).toBe(2017);
+      expect(c.anios[0]).toBe(prefijo === "ebf" ? 2024 : 2017);
       expect(c.anios.at(-1)).toBe(2024);
       expect(c.specialty?.resumen).toEqual({
         preguntas: c.puntuables.length,
@@ -46,7 +46,7 @@ describe("Specialty content", () => {
         expect(q.c).toBeGreaterThanOrEqual(0);
         expect(q.c).toBeLessThanOrEqual(3);
         expect(q.img.length, q.id).toBeGreaterThan(0);
-        for (const f of [...q.img, ...(q.ie ?? [])]) {
+        for (const f of [...q.img, ...(q.ie ?? []), ...(q.au ?? [])]) {
           expect(existsSync(path.join(process.cwd(), "public", f)), f).toBe(true);
         }
         if (q.g) porGrupo.set(q.g, (porGrupo.get(q.g) ?? new Set()).add(q.c));
