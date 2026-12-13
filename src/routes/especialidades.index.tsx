@@ -1,5 +1,5 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, Check, Search } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, GraduationCap, Search } from "lucide-react";
 import { useState } from "react";
 import { NivelArte } from "@/components/NivelArte";
 import { Bienvenida } from "@/components/Bienvenida";
@@ -192,6 +192,7 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
   const LIMITE = 18;
   const recorta = !q && !todas && verProx.length > LIMITE;
   const conBuscador = proximas.length > 12;
+  const total = disponibles.reduce((t, s) => t + (s.resumen?.preguntas ?? 0), 0);
 
   const estudiar = (id: string) => {
     elegirEspecialidad(id);
@@ -199,8 +200,8 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
   };
 
   return (
-    <div className="mx-auto max-w-5xl animate-in space-y-8 duration-300 fade-in slide-in-from-right-4">
-      <div className="space-y-4">
+    <div className="animate-in space-y-10 duration-300 fade-in slide-in-from-right-4">
+      <div className="space-y-6">
         <Link
           to="/especialidades"
           search={{}}
@@ -209,79 +210,123 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
           <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Todos los niveles
         </Link>
 
-        <header
-          className={`flex items-center justify-between gap-6 overflow-hidden rounded-2xl px-5 py-4 sm:px-7 ${nivel.tono}`}
-        >
-          <div className="space-y-2.5 py-1">
-            <h1 className="text-3xl leading-tight sm:text-4xl">{nivel.nombre}</h1>
-            <p className="max-w-[46ch] text-sm leading-6 text-foreground/75">{nivel.detalle}</p>
-            <p className="flex flex-wrap gap-2 text-xs font-semibold">
-              <span className="rounded-full bg-card px-2.5 py-1 text-mint-ink">
-                {disponibles.length} {disponibles.length === 1 ? "disponible" : "disponibles"}
-              </span>
-              {proximas.length > 0 && (
-                <span className="rounded-full bg-card/70 px-2.5 py-1 text-muted-foreground">
-                  {proximas.length} próximamente
-                </span>
-              )}
+        <header className="grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,27rem)] xl:gap-14">
+          <div className="space-y-5">
+            <h1 className="text-5xl leading-[1.02] sm:text-6xl xl:text-7xl">{nivel.nombre}</h1>
+            <p className="max-w-[46ch] text-lg leading-8 text-muted-foreground xl:text-xl">
+              {nivel.detalle}
             </p>
+            <dl className="flex flex-wrap gap-x-8 gap-y-3">
+              <div>
+                <dd className="font-serif text-4xl font-medium leading-none text-highlight">
+                  {disponibles.length}
+                </dd>
+                <dt className="mt-1 text-sm text-muted-foreground">
+                  {disponibles.length === 1 ? "especialidad lista" : "especialidades listas"}
+                </dt>
+              </div>
+              {total > 0 && (
+                <div>
+                  <dd className="font-serif text-4xl font-medium leading-none text-highlight">
+                    {total.toLocaleString("es-CL")}
+                  </dd>
+                  <dt className="mt-1 text-sm text-muted-foreground">preguntas oficiales</dt>
+                </div>
+              )}
+              {proximas.length > 0 && (
+                <div>
+                  <dd className="font-serif text-4xl font-medium leading-none text-ambar">
+                    {proximas.length}
+                  </dd>
+                  <dt className="mt-1 text-sm text-muted-foreground">por llegar</dt>
+                </div>
+              )}
+            </dl>
           </div>
-          {nivel.foto ? (
-            <img
-              src={conBase(nivel.foto)}
-              alt=""
-              loading="lazy"
-              decoding="async"
-              style={nivel.fotoEnfoque ? { objectPosition: nivel.fotoEnfoque } : undefined}
-              className="hidden h-28 w-44 rounded-xl object-cover md:block"
-            />
-          ) : (
-            <NivelArte id={nivel.id} className="hidden h-28 w-44 shrink-0 md:block" />
-          )}
+
+          {/* La foto lleva la esquina inferior izquierda recta, como el globo de diálogo del logo. */}
+          <div className="relative">
+            <div className="aspect-[16/10] overflow-hidden rounded-[2rem] rounded-bl-md bg-highlight-soft">
+              {nivel.foto ? (
+                <img
+                  src={conBase(nivel.foto)}
+                  alt=""
+                  decoding="async"
+                  style={nivel.fotoEnfoque ? { objectPosition: nivel.fotoEnfoque } : undefined}
+                  className="h-full w-full object-cover"
+                />
+              ) : (
+                <NivelArte id={nivel.id} className="h-full w-full" />
+              )}
+            </div>
+            <span
+              aria-hidden="true"
+              className="absolute -right-2 -top-2 flex h-9 w-9 items-center justify-center rounded-full bg-ambar font-serif text-xl font-semibold text-marino"
+            >
+              !
+            </span>
+          </div>
         </header>
       </div>
 
       <section aria-labelledby="disp-titulo" className="space-y-4">
-        <h2 id="disp-titulo" className="text-2xl">
-          Disponibles ahora
+        <h2 id="disp-titulo" className="text-3xl">
+          Elige tu especialidad
         </h2>
         {disponibles.length === 0 ? (
-          <p className="rounded-2xl bg-card p-5 text-sm leading-6 text-muted-foreground">
+          <p className="rounded-2xl border border-border bg-card p-5 text-sm leading-6 text-muted-foreground">
             Este nivel todavía no tiene banco de preguntas. Las asignaturas de más abajo llegan
             pronto.
           </p>
         ) : (
-          <ul className="divide-y divide-border overflow-hidden rounded-2xl bg-card">
+          <ul className="divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card">
             {disponibles.map((s) => {
               const c = getStudyContent(s.id);
               const esActual = s.id === actual;
               const n = s.resumen?.preguntas ?? c.puntuables.length;
               const ejes = s.resumen?.ejes ?? c.areas.length;
+              const desde = s.resumen?.desde;
+              const hasta = s.resumen?.hasta;
               return (
-                <li
-                  key={s.id}
-                  className="flex flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:gap-6 sm:px-5"
-                >
-                  <div className="min-w-0">
-                    <h3 className="text-xl leading-snug">{s.name}</h3>
-                    <p className="mt-0.5 text-sm text-muted-foreground">
-                      {s.level} · {n} preguntas · {ejes} ejes
-                    </p>
-                  </div>
-                  <div className="flex shrink-0 items-center gap-3">
-                    {esActual && (
-                      <span className="inline-flex items-center gap-1 text-sm font-semibold text-highlight">
-                        <Check className="h-4 w-4" aria-hidden="true" /> Estudiando
+                <li key={s.id}>
+                  <button
+                    type="button"
+                    onClick={() => estudiar(s.id)}
+                    className="group flex w-full items-start gap-4 p-5 text-left transition-colors hover:bg-highlight-soft/60 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-highlight sm:items-center sm:gap-5 sm:p-6"
+                  >
+                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-highlight-soft text-highlight">
+                      <GraduationCap className="h-5 w-5" aria-hidden="true" />
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                        <span className="font-serif text-2xl font-medium leading-snug">
+                          {s.name}
+                        </span>
+                        {esActual && (
+                          <span className="inline-flex items-center gap-1 rounded-full bg-highlight px-2.5 py-0.5 text-xs font-bold text-highlight-foreground">
+                            <Check className="h-3 w-3" aria-hidden="true" /> Estudiando
+                          </span>
+                        )}
                       </span>
-                    )}
-                    <Button
-                      variant={esActual ? "outline" : "highlight"}
-                      className="h-10 rounded-xl px-4"
-                      onClick={() => estudiar(s.id)}
-                    >
-                      {esActual ? "Seguir" : "Estudiar"} <ArrowRight />
-                    </Button>
-                  </div>
+                      <span className="mt-1 block text-sm tabular-nums text-muted-foreground">
+                        {n.toLocaleString("es-CL")} preguntas · {ejes} ejes
+                        {desde && hasta ? ` · ECEP ${desde}–${hasta}` : ""}
+                      </span>
+                      {c.areas.length > 0 && (
+                        <span className="mt-2 line-clamp-2 hidden text-sm leading-6 text-foreground/70 sm:block">
+                          {c.areas.map((a) => a.nombre).join(" · ")}
+                        </span>
+                      )}
+                    </span>
+                    <span className="hidden h-11 shrink-0 items-center gap-2 rounded-xl bg-highlight px-5 text-sm font-bold text-highlight-foreground transition-colors group-hover:bg-highlight/90 sm:inline-flex">
+                      {esActual ? "Seguir" : "Estudiar"}
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </span>
+                    <ArrowRight
+                      className="mt-3 h-5 w-5 shrink-0 text-highlight sm:hidden"
+                      aria-hidden="true"
+                    />
+                  </button>
                 </li>
               );
             })}
@@ -292,7 +337,7 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
       {proximas.length > 0 && (
         <section aria-labelledby="prox-titulo" className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <h2 id="prox-titulo" className="text-2xl">
+            <h2 id="prox-titulo" className="text-3xl">
               Próximamente
             </h2>
             {conBuscador && (
@@ -319,8 +364,9 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
               {(recorta ? verProx.slice(0, LIMITE) : verProx).map((t) => (
                 <li
                   key={t}
-                  className="rounded-full border border-border bg-card px-3.5 py-1.5 text-sm text-muted-foreground"
+                  className="flex items-center gap-2 rounded-full border border-border bg-card px-3.5 py-1.5 text-sm text-muted-foreground"
                 >
+                  <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-ambar" />
                   {t}
                 </li>
               ))}
@@ -329,7 +375,7 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
                   <button
                     type="button"
                     onClick={() => setTodas(true)}
-                    className="px-1 py-1.5 text-sm font-semibold underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+                    className="px-1 py-1.5 text-sm font-semibold text-highlight underline underline-offset-4 hover:decoration-2"
                   >
                     Ver las {verProx.length - LIMITE} restantes
                   </button>
