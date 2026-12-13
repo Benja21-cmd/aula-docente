@@ -1,1234 +1,1007 @@
 [
- {
-  "id": "ebf-2024-01",
-  "y": 2024,
-  "n": 1,
-  "a": "auditiva",
-  "m": "t",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-01.webp"
-  ],
-  "v": "ok",
-  "s": "Quelle phrase résume l’idée principale du texte?",
-  "o": [
-   "L'intestin produit un travail dont les gens ne sont pas très fiers.",
-   "L'intestin et le cerveau ont la même complexité chimique et les mêmes types de connexion.",
-   "L’intestin et le cerveau, sont des organes apparemment très différents mais qui ont des ressemblances étonnantes.",
-   "Le cerveau est un organe très admiré par les scientifiques puisqu'on lui attribue toute la responsabilité de nos expériences."
-  ],
-  "au": [
-   "/ecep/eb-frances/a/track1.mp3"
-  ]
- },
- {
-  "id": "ebf-2024-02",
-  "y": 2024,
-  "n": 2,
-  "a": "auditiva",
-  "m": "t",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-02.webp"
-  ],
-  "v": "ok",
-  "s": "Laquelle des phrases suivantes représente l’ordre logique de l'information donnée dans le document audio?",
-  "o": [
-   "Présentation de l'intestin et de son importance, comparaison avec le cerveau, suprématie du cerveau.",
-   "Comparaison entre le cerveau et l'intestin, présentation de l’importance du cerveau, ensuite de l'intestin.",
-   "Présentation de l'importance du cerveau, la comparaison avec l'intestin, les fonctions complexes de l'intestin.",
-   "Présentation du cerveau et de ses fonctions, présentation des fonctions de l'intestin, comparaison des deux organes."
-  ],
-  "au": [
-   "/ecep/eb-frances/a/track1.mp3"
-  ]
- },
- {
-  "id": "ebf-2024-03",
-  "y": 2024,
-  "n": 3,
-  "a": "auditiva",
-  "m": "t",
-  "c": 3,
-  "img": [
-   "/ecep/eb-frances/q/2024-03.webp"
-  ],
-  "v": "ok",
-  "s": "D'après le document auditif, quelle particularité de l'intestin a permis de le comparer avec le cerveau?",
-  "o": [
-   "Ses complexités inconnues.",
-   "Sa suprématie sur le cerveau.",
-   "Sa capacité de soulager le corps humain.",
-   "Son complexe et élaboré système nerveux."
-  ],
-  "au": [
-   "/ecep/eb-frances/a/track1.mp3"
-  ]
- },
- {
-  "id": "ebf-2024-04",
-  "y": 2024,
-  "n": 4,
-  "a": "auditiva",
-  "m": "t",
-  "c": 3,
-  "img": [
-   "/ecep/eb-frances/q/2024-04.webp"
-  ],
-  "v": "ok",
-  "s": "Selon le texte, laquelle des phrases suivantes correspond à une information spécifique sur le cerveau?",
-  "o": [
-   "Le cerveau a un grand ascendant sur nos émotions et nos comportements.",
-   "Nous attribuons au cerveau presque toute la responsabilité de nos expériences.",
-   "Le cerveau est capable de déclencher en nous une série d’activités très complexes.",
-   "Le cerveau nous permet de développer notre pensée sur des questions d'ordre ontologique."
-  ],
-  "au": [
-   "/ecep/eb-frances/a/track1.mp3"
-  ]
- },
- {
-  "id": "ebf-2024-05",
-  "y": 2024,
-  "n": 5,
-  "a": "auditiva",
-  "m": "t",
-  "c": 1,
-  "img": [
-   "/ecep/eb-frances/q/2024-05.webp"
-  ],
-  "v": "ok",
-  "s": "Quel est le type de registre prédominant dans ce document auditif?",
-  "o": [
-   "Formel",
-   "Courant",
-   "Soutenu",
-   "Informel"
-  ],
-  "au": [
-   "/ecep/eb-frances/a/track2.mp3"
-  ]
- },
- {
-  "id": "ebf-2024-06",
-  "y": 2024,
-  "n": 6,
-  "a": "auditiva",
-  "m": "t",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-06.webp",
-   "/ecep/eb-frances/q/2024-06-b.webp"
-  ],
-  "v": "ok",
-  "s": "Quel est le fait principal transmis dans ce document?",
-  "o": [
-   "La collaboration entre différents producteurs.",
-   "Les maraîchers doivent passer des commandes par téléphone.",
-   "Le confinement a impliqué l’augmentation de la vente directe entre les producteurs et les clients.",
-   "Tous les clients découvrent aujourd’hui, les bienfaits de la vente directe entre eux et les producteurs."
-  ],
-  "au": [
-   "/ecep/eb-frances/a/track2.mp3"
-  ]
- },
- {
-  "id": "ebf-2024-07",
-  "y": 2024,
-  "n": 7,
-  "a": "auditiva",
-  "m": "t",
-  "c": 3,
-  "img": [
-   "/ecep/eb-frances/q/2024-07.webp"
-  ],
-  "v": "ok",
-  "s": "Laquelle des options suivantes représente une conclusion sur les risques du cannabis exprimés dans cette conversation?",
-  "o": [
-   "Donc, jamais un joint à l’adolescence.",
-   "Ça complique l’apprentissage des jeunes à l’école.",
-   "Ça peut obérer l’évolution plus tard, en matière de performance.",
-   "Si je dois passer un message c’est que le cannabis doit être absolument proscrit pour les jeunes."
-  ],
-  "au": [
-   "/ecep/eb-frances/a/track3.mp3"
-  ]
- },
- {
-  "id": "ebf-2024-08",
-  "y": 2024,
-  "n": 8,
-  "a": "auditiva",
-  "m": "t",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-08.webp"
-  ],
-  "v": "ok",
-  "s": "Quels principes de la devise nationale de la France pourriez-vous identifier dans cet enregistrement?",
-  "o": [
-   "Égalité",
-   "Liberté",
-   "Liberté et fraternité",
-   "Liberté, fraternité et égalité"
-  ],
-  "au": [
-   "/ecep/eb-frances/a/track3.mp3"
-  ]
- },
- {
-  "id": "ebf-2024-09",
-  "y": 2024,
-  "n": 9,
-  "a": "auditiva",
-  "m": "t",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-09.webp"
-  ],
-  "v": "ok",
-  "s": "Lequel des énoncés suivants représente une relation de cause-effet mentionnée dans l'enregistrement?",
-  "o": [
-   "Éviter de consommer jeune - C’est une question du législateur.",
-   "La prise en charge est psycho-sociale - Ça complique l’apprentissage.",
-   "La consommation précoce du cannabis - Ça complique l’apprentissage.",
-   "Ça peut obérer l'évolution en matière de performance - Il y a des repercussions dans l’environnement."
-  ],
-  "au": [
-   "/ecep/eb-frances/a/track3.mp3"
-  ]
- },
- {
-  "id": "ebf-2024-10",
-  "y": 2024,
-  "n": 10,
-  "a": "auditiva",
-  "m": "t",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-10.webp",
-   "/ecep/eb-frances/q/2024-10-b.webp"
-  ],
-  "v": "ok",
-  "s": "À partir de l'information reçue dans cette conversation, que veut dire le psychiatre quand il parle des aires pensées?",
-  "o": [
-   "Il prétend faire allusion aux aspects de la motricité fine.",
-   "Il essaie de montrer sa préoccupation face au décrochage scolaire.",
-   "Il essaie de présenter les difficultés au niveau du système neuronal chez les adolescents.",
-   "Il prétend montrer les inquiétudes, des effets du cannabis sur les plans psychiatriques et psychologiques."
-  ],
-  "au": [
-   "/ecep/eb-frances/a/track3.mp3"
-  ]
- },
- {
-  "id": "ebf-2024-11",
-  "y": 2024,
-  "n": 11,
-  "a": "auditiva",
-  "m": "t",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-11.webp"
-  ],
-  "v": "ok",
-  "s": "À quel type de message ce document correspond-il?",
-  "o": [
-   "Sportif",
-   "Educatif",
-   "Informatif",
-   "Publicitaire"
-  ],
-  "au": [
-   "/ecep/eb-frances/a/track4.mp3"
-  ]
- },
- {
-  "id": "ebf-2024-12",
-  "y": 2024,
-  "n": 12,
-  "a": "auditiva",
-  "m": "t",
-  "c": 0,
-  "img": [
-   "/ecep/eb-frances/q/2024-12.webp"
-  ],
-  "v": "ok",
-  "s": "Quel est le contenu général de ce document auditif?",
-  "o": [
-   "Le récit d’une aventure peu courante.",
-   "L’énumération des pays visités lors d’un tour du monde à vélo.",
-   "Les difficultés que ces personnes ont rencontrées sur leur chemin.",
-   "L'importance du lieu où l'homme a demandé en mariage sa future femme."
-  ],
-  "au": [
-   "/ecep/eb-frances/a/track4.mp3"
-  ]
- },
- {
-  "id": "ebf-2024-13",
-  "y": 2024,
-  "n": 13,
-  "a": "auditiva",
-  "m": "t",
-  "c": 3,
-  "img": [
-   "/ecep/eb-frances/q/2024-13.webp"
-  ],
-  "v": "ok",
-  "s": "Selon l’audio, quels sont les traits de caractères des deux cyclistes?",
-  "o": [
-   "Méfiants et gais.",
-   "Optimistes et nerveux.",
-   "Aventureux et anxieux.",
-   "Tenaces et enthousiastes."
-  ],
-  "au": [
-   "/ecep/eb-frances/a/track4.mp3"
-  ]
- },
- {
-  "id": "ebf-2024-14",
-  "y": 2024,
-  "n": 14,
-  "a": "auditiva",
-  "m": "t",
-  "c": 1,
-  "img": [
-   "/ecep/eb-frances/q/2024-14.webp"
-  ],
-  "v": "ok",
-  "s": "Quel est le but communicatif du document audio?",
-  "o": [
-   "Expliquer les rapports de travail dans un commissariat.",
-   "Narrer les enjeux et les rapports de travail dans un commissariat.",
-   "Décrire une discussion dans une scène de travail dans un commissariat.",
-   "Argumenter en faveur de démarrer une enquête policière dans un commissariat."
-  ],
-  "au": [
-   "/ecep/eb-frances/a/track5.mp3"
-  ]
- },
- {
-  "id": "ebf-2024-15",
-  "y": 2024,
-  "n": 15,
-  "a": "auditiva",
-  "m": "t",
-  "c": 0,
-  "img": [
-   "/ecep/eb-frances/q/2024-15.webp"
-  ],
-  "v": "ok",
-  "s": "Quelles sont les actions et les attitudes présentées par les personnages au début du dialogue?",
-  "o": [
-   "Une personne frappe à la porte et est reçue sans surprise avec un certain désagrément.",
-   "Une personne arrive sur le lieu en ouvrant la porte sans demander la permission pour entrer.",
-   "Une personne arrive sur le lieu, déclenche la colère de l’autre personne et commence une discussion.",
-   "Une personne qui est dans le lieu attend avec impatience l’arrivée d’une autre personne qui entre en colère."
-  ],
-  "au": [
-   "/ecep/eb-frances/a/track5.mp3"
-  ]
- },
- {
-  "id": "ebf-2024-16",
-  "y": 2024,
-  "n": 16,
-  "a": "auditiva",
-  "m": "t",
-  "c": 1,
-  "img": [
-   "/ecep/eb-frances/q/2024-16.webp"
-  ],
-  "v": "ok",
-  "s": "Dans quelle acception est utilisé le mot affaire dans le contexte du document auditif?",
-  "o": [
-   "Pour exprimer les soucis personnels de l’inspecteur dans son travail.",
-   "Pour parler des cas d’ordre délictueux qui se présentent dans la ville.",
-   "Pour signaler les difficultés de travail que les enquêteurs rencontrent quotidiennement.",
-   "Pour indiquer qu’il y a des personnes travaillant dans les finances, impliquées dans un délit."
-  ],
-  "au": [
-   "/ecep/eb-frances/a/track5.mp3"
-  ]
- },
- {
-  "id": "ebf-2024-17",
-  "y": 2024,
-  "n": 17,
-  "a": "lectora",
-  "m": "h",
-  "c": 3,
-  "img": [
-   "/ecep/eb-frances/q/2024-17.webp"
-  ],
-  "v": "ok",
-  "s": "Laquelle des phrases suivantes résume le contenu général du texte?",
-  "o": [
-   "Rome est une ville Fellinesque.",
-   "Les salons de coiffure de Rome gardent l'esprit des anciennes boutiques.",
-   "Aller chez le barbier à Rome est une expérience artistique et sensorielle inoubliable.",
-   "Acqua di Parma est une expérience barbière exceptionnelle qu’on peut vivre dans les villes les plus importantes du monde."
-  ],
-  "ie": [
-   "/ecep/eb-frances/f/pas1-1.webp"
-  ]
- },
- {
-  "id": "ebf-2024-18",
-  "y": 2024,
-  "n": 18,
-  "a": "lectora",
-  "m": "h",
-  "c": 3,
-  "img": [
-   "/ecep/eb-frances/q/2024-18.webp"
-  ],
-  "v": "ok",
-  "s": "Laquelle des phrases suivantes correspond à une information spécifique du texte?",
-  "o": [
-   "Dans une vie de journaliste, il est des missions plus périlleuses que d’autres.",
-   "Acqua di Parma est une petite boutique chic où un barbier expert offre un rituel ancien.",
-   "Les blaireaux utilisés dans les salons Acqua di Parma sont fabriqués spécialement pour ses boutiques.",
-   "C'est au fond qu'officie Pierpaolo Viglietti, barbier napolitain ce qui chez les manipulateurs de coupe-chou est un gage d'excellence."
-  ],
-  "ie": [
-   "/ecep/eb-frances/f/pas1-1.webp"
-  ]
- },
- {
-  "id": "ebf-2024-19",
-  "y": 2024,
-  "n": 19,
-  "a": "lectora",
-  "m": "h",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-19.webp"
-  ],
-  "v": "ok",
-  "s": "Parmi les propositions suivantes, laquelle exprime l’idée centrale de l’article?",
-  "o": [
-   "Les dettes de Bombardier Transport ont attiré l’attention du géant tricolore.",
-   "Le siège-social au Québec marquera la présence française chez Bombardier.",
-   "Alstom acquiert la branche ferroviaire de Bombardier et contribue à sa révitalisation.",
-   "Bombardier transport et son chiffre d’affaires manquaient de force pour poursuivre ses activités."
-  ],
-  "ie": [
-   "/ecep/eb-frances/f/pas2-1.webp"
-  ]
- },
- {
-  "id": "ebf-2024-20",
-  "y": 2024,
-  "n": 20,
-  "a": "lectora",
-  "m": "h",
-  "c": 0,
-  "img": [
-   "/ecep/eb-frances/q/2024-20.webp"
-  ],
-  "v": "ok",
-  "s": "Quelle signification a la phrase: plantera son drapeau au Québec?",
-  "o": [
-   "Alstom et Bombardier vont créer une alliance économique.",
-   "Alstom fermera son usine française pour s'installer au Canada.",
-   "Alstom a décidé d'augmenter ses revenus à l’aide de Bombardier.",
-   "Alstom a contacté Bombardier pour acheter sa branche ferroviaire."
-  ],
-  "ie": [
-   "/ecep/eb-frances/f/pas2-1.webp"
-  ]
- },
- {
-  "id": "ebf-2024-21",
-  "y": 2024,
-  "n": 21,
-  "a": "lectora",
-  "m": "h",
-  "c": 3,
-  "img": [
-   "/ecep/eb-frances/q/2024-21.webp"
-  ],
-  "v": "ok",
-  "s": "Quel est le type de registre de ce texte?",
-  "o": [
-   "Courant",
-   "Soutenu",
-   "Quotidien",
-   "Familier"
-  ],
-  "ie": [
-   "/ecep/eb-frances/f/pas3-1.webp"
-  ]
- },
- {
-  "id": "ebf-2024-22",
-  "y": 2024,
-  "n": 22,
-  "a": "lectora",
-  "m": "h",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-22.webp"
-  ],
-  "v": "ok",
-  "s": "Quelle est l'expression qui résume ce texte?",
-  "o": [
-   "Souvenirs et tabac",
-   "Vagabondage matinal",
-   "Tromperies d'enfance",
-   "Promenade en empereurs"
-  ],
-  "ie": [
-   "/ecep/eb-frances/f/pas3-1.webp"
-  ]
- },
- {
-  "id": "ebf-2024-23",
-  "y": 2024,
-  "n": 23,
-  "a": "lectora",
-  "m": "h",
-  "c": 0,
-  "img": [
-   "/ecep/eb-frances/q/2024-23.webp"
-  ],
-  "v": "ok",
-  "s": "Quelle expression utilise l’enfant dans le texte pour montrer sa façon de convaincre le pharmacien?",
-  "o": [
-   "Il fallait baratiner pas mal.",
-   "Ça marchait le plus souvent.",
-   "Je levais un œil triste sur le potard.",
-   "Je voudrais des cigarettes à l'eucalyptus, mon grand-père est asthmatique."
-  ],
-  "ie": [
-   "/ecep/eb-frances/f/pas3-1.webp"
-  ]
- },
- {
-  "id": "ebf-2024-24",
-  "y": 2024,
-  "n": 24,
-  "a": "lectora",
-  "m": "h",
-  "c": 1,
-  "img": [
-   "/ecep/eb-frances/q/2024-24.webp"
-  ],
-  "v": "ok",
-  "s": "Quel est le message principal que donne l’auteur du texte?",
-  "o": [
-   "Dénigrer les actions des écologistes vis-à-vis du zoo.",
-   "Sauvegarder les efforts réalisés à l'égard du zoo du Parc de la Tête d'Or.",
-   "Mettre en valeur le bien-être des animaux sauvages en danger d'extinction.",
-   "Alerter la société lyonnaise sur les conditions du zoo pendant le confinement."
-  ],
-  "ie": [
-   "/ecep/eb-frances/f/pas4-1.webp"
-  ]
- },
- {
-  "id": "ebf-2024-25",
-  "y": 2024,
-  "n": 25,
-  "a": "lectora",
-  "m": "h",
-  "c": 0,
-  "img": [
-   "/ecep/eb-frances/q/2024-25.webp"
-  ],
-  "v": "ok",
-  "s": "Quel problème Grégory Doucet, relève-t-il quant au fonctionnement actuel du zoo du Parc de la Tête d'Or?",
-  "o": [
-   "Qu'il y a des animaux sauvages.",
-   "Que les espèces contribuent à un zoo dépaysant.",
-   "Qu'il y a de nombreuses espèces menacées d'extinction.",
-   "Que les animaux sauvages coexistent avec les animaux de la région."
-  ],
-  "ie": [
-   "/ecep/eb-frances/f/pas4-1.webp"
-  ]
- },
- {
-  "id": "ebf-2024-26",
-  "y": 2024,
-  "n": 26,
-  "a": "lectora",
-  "m": "h",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-26.webp"
-  ],
-  "v": "ok",
-  "s": "Que signifie la phrase suivante dans le texte? Profitez vite de la réouverture du zoo, car ça risque de ne pas durer.",
-  "o": [
-   "Qu'il y aura un nouveau confinement.",
-   "Qu'il faut profiter de visiter le zoo avant le départ des animaux sauvages.",
-   "Que le zoo peut bientôt refermer ses portes si les écologistes gagnent les élections.",
-   "Qu'il ne faut pas se presser pour visiter le parc avant les élections, parce qu'il ne va pas fermer."
-  ],
-  "ie": [
-   "/ecep/eb-frances/f/pas4-1.webp"
-  ]
- },
- {
-  "id": "ebf-2024-27",
-  "y": 2024,
-  "n": 27,
-  "a": "lectora",
-  "m": "h",
-  "c": 0,
-  "img": [
-   "/ecep/eb-frances/q/2024-27.webp"
-  ],
-  "v": "ok",
-  "s": "Selon le texte, quelle importance a le zoo du Parc la Tête d'Or pour la société lyonnaise?",
-  "o": [
-   "C'est la représentation d'une ancienne tradition.",
-   "C'est un zoo placé à l’intérieur du plus grand parc de Lyon.",
-   "C'est l'occasion de continuer à sauver les espèces en extinction.",
-   "C'est l'endroit où les habitants et les visiteurs peuvent approcher de près des animaux sauvages."
-  ],
-  "ie": [
-   "/ecep/eb-frances/f/pas4-1.webp"
-  ]
- },
- {
-  "id": "ebf-2024-28",
-  "y": 2024,
-  "n": 28,
-  "a": "lectora",
-  "m": "h",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-28.webp"
-  ],
-  "v": "ok",
-  "s": "De quelle manière l’auteur communique l'importance de la télé dans la vie de Stéphane?",
-  "o": [
-   "L'auteur indique que la télé a le pouvoir de parler de choses sérieuses.",
-   "L'auteur indique comment à travers un simple branchement la télé a le pouvoir de s’animer.",
-   "L'auteur parle de la page des programmes comme des produits savoureux d'un petit déjeuner.",
-   "L'auteur signale que Stéphane se prépare un petit emploi du temps d'émissions télévisées pour sa soirée."
-  ],
-  "ie": [
-   "/ecep/eb-frances/f/pas5-1.webp"
-  ]
- },
- {
-  "id": "ebf-2024-29",
-  "y": 2024,
-  "n": 29,
-  "a": "lectora",
-  "m": "h",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-29.webp"
-  ],
-  "v": "ok",
-  "s": "Dans l’histoire La télévision de Stéphane, à quoi Stéphane compare-t-il la télé?",
-  "o": [
-   "À un chanteur, à un danseur.",
-   "À un film fabuleux, à un beau concert.",
-   "À un cube grisâtre, à une boîte à surprises.",
-   "À un petit-déjeuner, à une baguette magique."
-  ],
-  "ie": [
-   "/ecep/eb-frances/f/pas5-1.webp"
-  ]
- },
- {
-  "id": "ebf-2024-30",
-  "y": 2024,
-  "n": 30,
-  "a": "lectora",
-  "m": "h",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-30.webp"
-  ],
-  "v": "ok",
-  "s": "Laquelle des options suivantes est-elle vraie par rapport au héros de l’histoire?",
-  "o": [
-   "Stéphane passe son temps chez lui car il regarde toute la journée la télé.",
-   "Stéphane aime regarder la télévision et prendre son petit déjeuner en même temps.",
-   "Stéphane adore la télévision. Pour lui c'est un objet magique où est contenue la vie entière.",
-   "Stéphane est une personne passionnée par la télévision. Il adore lire le journal pour s'informer des événements mondiaux."
-  ],
-  "ie": [
-   "/ecep/eb-frances/f/pas5-1.webp"
-  ]
- },
- {
-  "id": "ebf-2024-31",
-  "y": 2024,
-  "n": 31,
-  "a": "lectora",
-  "m": "h",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-31.webp"
-  ],
-  "v": "ok",
-  "s": "Quel est l'objectif principal du texte?",
-  "o": [
-   "Aider les personnes qui veulent arrêter de fumer.",
-   "Mettre en garde sur les risques du tabagisme passif.",
-   "Donner des informations sur les problèmes provoqués par le tabac.",
-   "Démontrer l'irritation que le tabagisme passif provoque chez les autres."
-  ],
-  "ie": [
-   "/ecep/eb-frances/f/pas6-1.webp"
-  ]
- },
- {
-  "id": "ebf-2024-32",
-  "y": 2024,
-  "n": 32,
-  "a": "lectora",
-  "m": "h",
-  "c": 0,
-  "img": [
-   "/ecep/eb-frances/q/2024-32.webp"
-  ],
-  "v": "ok",
-  "s": "Cette brochure est destinée à informer quel type de public?",
-  "o": [
-   "Tout public.",
-   "Les fumeurs passifs.",
-   "Les professionnels de la santé.",
-   "Les enfants et leurs parents fumeurs."
-  ],
-  "ie": [
-   "/ecep/eb-frances/f/pas6-1.webp"
-  ]
- },
- {
-  "id": "ebf-2024-33",
-  "y": 2024,
-  "n": 33,
-  "a": "lengua",
-  "m": "t",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-33.webp"
-  ],
-  "v": "ok",
-  "s": "Lisez le texte suivant:\nDepuis le début de l'épidémie, cette sexagénaire évite les coureurs sur son chemin, et s'engage dans des petites allées ou change de trottoir dès qu'elle les voit arriver.\nDans la phrase précédente, pourquoi maintient-on l’article au pluriel à: des petites allées?",
-  "o": [
-   "Pour accorder l’article et l’adjectif.",
-   "Parce que toute la phrase est au pluriel.",
-   "Parce que nom et adjectif sont un concept.",
-   "Parce que la règle indique que l’article de devant l'adjectif petits-petites, devient des."
-  ]
- },
- {
-  "id": "ebf-2024-34",
-  "y": 2024,
-  "n": 34,
-  "a": "lengua",
-  "m": "t",
-  "c": 0,
-  "img": [
-   "/ecep/eb-frances/q/2024-34.webp"
-  ],
-  "v": "ok",
-  "s": "Quel est le noyau d'un groupe nominal et le noyau d'un groupe verbal?",
-  "o": [
-   "Le noyau d'un groupe verbal est le verbe et le noyau d’un groupe nominal est le nom.",
-   "Le noyau d'un groupe verbal est le nom et le noyau d’un groupe nominal est le déterminant qui accompagne le nom.",
-   "Le noyau d'un groupe verbal est le verbe et le noyau d’un groupe nominal est le déterminant qui accompagne le nom.",
-   "Le noyau d’un groupe verbal est le déterminant qui accompagne le nom et le noyau d’un groupe nominal est le complément qui caractérise le verbe."
-  ]
- },
- {
-  "id": "ebf-2024-35",
-  "y": 2024,
-  "n": 35,
-  "a": "lengua",
-  "m": "t",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-35.webp"
-  ],
-  "v": "ok",
-  "s": "Des phrases suivantes, quelle est la phrase qui utilise le superlatif?",
-  "o": [
-   "Il cuisine mieux que nous tous.",
-   "Son français est meilleur que le mien.",
-   "C'est Pierre qui a le meilleur vélo du groupe.",
-   "Est-ce que vous avez une meilleure solution?"
-  ]
- },
- {
-  "id": "ebf-2024-36",
-  "y": 2024,
-  "n": 36,
-  "a": "lengua",
-  "m": "t",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-36.webp"
-  ],
-  "v": "ok",
-  "s": "Laquelle des options suivantes complète le mieux la phrase suivante? Je ne peux absolument pas transporter cette table. Elle est beaucoup trop",
-  "o": [
-   "grand",
-   "chère",
-   "lourde",
-   "légère"
-  ]
- },
- {
-  "id": "ebf-2024-37",
-  "y": 2024,
-  "n": 37,
-  "a": "lengua",
-  "m": "t",
-  "c": 3,
-  "img": [
-   "/ecep/eb-frances/q/2024-37.webp"
-  ],
-  "v": "ok",
-  "s": "Laquelle des options correspond au féminin/pluriel de la phrase suivante? Le réalisateur a participé à un festival de cinéma. Son assistant l’a accompagné.",
-  "o": [
-   "Les réalisateurs ont participé à des festivals de cinéma. Leur assistante les ont accompagnés.",
-   "Les réalisatrices ont participé à des festivals de cinéma. Ses assistantes les ont accompagnées.",
-   "Les réalisatrices ont participé à des festivaux de cinéma. Leurs assistantes les ont accompagnées.",
-   "Les réalisatrices ont participé à des festivals de cinéma. Leurs assistantes les ont accompagnées."
-  ]
- },
- {
-  "id": "ebf-2024-38",
-  "y": 2024,
-  "n": 38,
-  "a": "lengua",
-  "m": "t",
-  "c": 0,
-  "img": [
-   "/ecep/eb-frances/q/2024-38.webp"
-  ],
-  "v": "ok",
-  "s": "Laquelle des phrases suivantes comporte-t-elle la formulation correcte de la syntaxe?",
-  "o": [
-   "Le roman que vous devez lire est une oeuvre de Camus.",
-   "Il se rappelle de ses jours d’enfance qui étaient si heureux.",
-   "Elle ne savait pas quoi répondre, alors elle disait n’importe quoi.",
-   "Véritablement, la fantaisie l’emporte sur le concret largement dans ce poème."
-  ]
- },
- {
-  "id": "ebf-2024-39",
-  "y": 2024,
-  "n": 39,
-  "a": "lengua",
-  "m": "t",
-  "c": 0,
-  "img": [
-   "/ecep/eb-frances/q/2024-39.webp"
-  ],
-  "v": "ok",
-  "s": "Laquelle des conjonctions suivantes complète le mieux la phrase suivante? Elle ne connaissait pas la piste elle a gagné la course.",
-  "o": [
-   "mais",
-   "puisqu'",
-   "grâce à",
-   "tandis que"
-  ]
- },
- {
-  "id": "ebf-2024-40",
-  "y": 2024,
-  "n": 40,
-  "a": "lengua",
-  "m": "t",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-40.webp"
-  ],
-  "v": "ok",
-  "s": "Laquelle des options suivantes exprime une idée semblable au mot souligné? Un technicien de notre compagnie viendra vérifier cette installation.",
-  "o": [
-   "apporter",
-   "changer",
-   "constater",
-   "désinfecter"
-  ]
- },
- {
-  "id": "ebf-2024-41",
-  "y": 2024,
-  "n": 41,
-  "a": "lengua",
-  "m": "t",
-  "c": 3,
-  "img": [
-   "/ecep/eb-frances/q/2024-41.webp"
-  ],
-  "v": "ok",
-  "s": "Laquelle des options suivantes exprime une idée semblable au mot souligné? Parfois, nous participons à des réunions avec tout le groupe.",
-  "o": [
-   "Jamais",
-   "Souvent",
-   "Toujours",
-   "De temps en temps"
-  ]
- },
- {
-  "id": "ebf-2024-42",
-  "y": 2024,
-  "n": 42,
-  "a": "lengua",
-  "m": "i",
-  "c": 0,
-  "img": [
-   "/ecep/eb-frances/q/2024-42.webp"
-  ],
-  "v": "ok"
- },
- {
-  "id": "ebf-2024-43",
-  "y": 2024,
-  "n": 43,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 0,
-  "img": [
-   "/ecep/eb-frances/q/2024-43.webp"
-  ],
-  "v": "ok",
-  "s": "C'est la fin de 7° Básico. Les étudiants ont déjà acquis le niveau A1. À l'oral, ils peuvent donner des informations simples à l’aide de phrases courtes. Leurs idées s’enchaînent appuyées par les connecteurs et et alors. L'enseignant vise à obtenir des étudiants, des informations sur les activités quotidiennes. Ainsi leurs idées s’enchaînent, ils déclenchent le parcours pour le niveau A2.\nQuels connecteurs et verbes sont-ils stratégiques de travailler avec les élèves pour arriver à ce niveau plus avancé de l’expression orale?",
-  "o": [
-   "Les connecteurs de séquence: d'abord, ensuite et les verbes pronominaux.",
-   "Les connecteurs de séquence: d’abord, ensuite et les verbes au passé composé.",
-   "Les connecteurs de justification: c'est-à-dire, en effet et les verbes pronominaux.",
-   "Les connecteurs d'opposition: mais, cependant, pourtant et les verbes au futur proche."
-  ]
- },
- {
-  "id": "ebf-2024-44",
-  "y": 2024,
-  "n": 44,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 1,
-  "img": [
-   "/ecep/eb-frances/q/2024-44.webp"
-  ],
-  "v": "ok",
-  "s": "Dans une classe de 8° Básico un professeur prépare un cours d'expression orale. L'objectif est:\"Se présenter et parler de ses loisirs”. Il cherche une activité dans le cadre de la perspective actionnelle.\nSelon le contexte, laquelle des activités suivantes pourrait préparer le professeur?",
-  "o": [
-   "Un jeu de rôle et préparation de dialogues de simulation.",
-   "Enregistrement d’un podcast pour être publié sur l’Instagram de l'école.",
-   "Un exposé de présentation personnel avec des détails de sa vie familiale.",
-   "Une présentation des vidéos enregistrées lors des rencontres entre jeunes francophones."
-  ]
- },
- {
-  "id": "ebf-2024-45",
-  "y": 2024,
-  "n": 45,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 1,
-  "img": [
-   "/ecep/eb-frances/q/2024-45.webp"
-  ],
-  "v": "ok",
-  "s": "Dans le contexte d’une prochaine conversation virtuelle avec des enfants français, le professeur de 8° Básico a comme objectif que les élèves améliorent leur compréhension orale.\nLaquelle des stratégies suivantes est pertinente, pour atteindre l'objectif?",
-  "o": [
-   "Écouter une petite-annonce à la radio et la traduire.",
-   "Écouter un dialogue et prélever les informations importantes de cet échange.",
-   "Écouter une publicité et produire des phrases avec les mots qui ont été compris.",
-   "Écouter un monologue et le reproduire en faisant attention à la prononciation."
-  ]
- },
- {
-  "id": "ebf-2024-46",
-  "y": 2024,
-  "n": 46,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 0,
-  "img": [
-   "/ecep/eb-frances/q/2024-46.webp"
-  ],
-  "v": "ok",
-  "s": "Une classe de 8° Básico travaille l’objectif: “Donner et recevoir de l’information”. Dans une activité de production orale, les élèves devront présenter une simulation de conversation téléphonique entre deux amis.\nQuelle stratégie est-elle correcte pour corriger les erreurs des élèves?",
-  "o": [
-   "Attendre la fin de la tâche pour corriger et proposer une reprise à l'élève.",
-   "Corriger les principales erreurs de prononciation au fur et à mesure de la production.",
-   "Écouter une conversation téléphonique entre deux personnes dans leur langue native.",
-   "Écrire les erreurs dans une grille d'évaluation pendant la production et la rendre aux élèves à la fin de l’activité."
-  ]
- },
- {
-  "id": "ebf-2024-47",
-  "y": 2024,
-  "n": 47,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 3,
-  "img": [
-   "/ecep/eb-frances/q/2024-47.webp"
-  ],
-  "v": "ok",
-  "s": "Les élèves d'une classe de 8° Básico travaillent sur la prononciation en français, afin de bien faire passer leur message oralement.\nLequel des supports méthodologiques permet d’atteindre l'objectif?",
-  "o": [
-   "Écouter et répéter les strophes de chansons en langue française.",
-   "Un livre de phonétique avec tous les sons et phonèmes représentés.",
-   "Des exercices de prosodie, d’expression des sentiments et de phonie-graphie.",
-   "Des jeux de respiration, d’accentuation de rythmes de syllabes et de sons en opposition."
-  ]
- },
- {
-  "id": "ebf-2024-48",
-  "y": 2024,
-  "n": 48,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-48.webp"
-  ],
-  "v": "ok",
-  "s": "Dans une classe de 8° Básico un professeur réalise une évaluation diagnostique pour évaluer l’acquisition des contenus grammaticaux et lexicaux à l'écrit.\nQuelle activité serait pertinente pour réaliser ce diagnostique?",
-  "o": [
-   "Raconter leurs vacances.",
-   "Copier un extrait d’un récit.",
-   "Créer une bande dessinée.",
-   "Chercher sur des journaux ou des revues, des mots français et les lister."
-  ]
- },
- {
-  "id": "ebf-2024-49",
-  "y": 2024,
-  "n": 49,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 3,
-  "img": [
-   "/ecep/eb-frances/q/2024-49.webp"
-  ],
-  "v": "ok",
-  "s": "Le professeur de 5° Básico travaille une unité sur la nourriture. L'objectif est: “Demander et donner oralement de l'information sur les aliments qu'ils aiment”.\nQuelle est la stratégie qui permettra le mieux, d'atteindre cet objectif de production orale?",
-  "o": [
-   "Produire une recette et la préparer à ses camarades.",
-   "Compléter un mot-croisé avec les produits alimentaires vus en classe.",
-   "Construire un jeu de cartes où sont indiqués les produits alimentaires et le magasin qui leur correspond.",
-   "Organiser un petit déjeuner en classe, nommer les produits alimentaires apportés et indiquer les préférences."
-  ]
- },
- {
-  "id": "ebf-2024-50",
-  "y": 2024,
-  "n": 50,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 3,
-  "img": [
-   "/ecep/eb-frances/q/2024-50.webp"
-  ],
-  "v": "ok",
-  "s": "Quelles seraient les stratégies qui pourraient favoriser l’apprentissage écrit et oral des verbes?",
-  "o": [
-   "1. Mémoriser les verbes. 2. Faire une dictée de verbes.",
-   "1. Mémoriser les verbes. 2. Les copier plusieurs fois sur le cahier.",
-   "1. Observer les terminaisons des verbes irréguliers, leur forme de base et leurs radicaux. 2. Faire des exercices à trous.",
-   "1. Observer les ressemblances des verbes irréguliers entre eux, leur forme de base et leurs radicaux. 2. Former des équipes et faire un concours oral et écrit de verbes."
-  ]
- },
- {
-  "id": "ebf-2024-51",
-  "y": 2024,
-  "n": 51,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 3,
-  "img": [
-   "/ecep/eb-frances/q/2024-51.webp"
-  ],
-  "v": "ok",
-  "s": "Un élève se prépare pour passer un DELF B1 à l'oral. Parmi les acquis il doit être capable de prendre part à une conversation, d'obtenir un bien ou un service sans s'être préparé.\nLaquelles des options suivantes montre que l'élève a acquis cette compétence à l’oral?",
-  "o": [
-   "Demander poliment quelque chose à quelqu'un ou le lui répondre à sa demande.",
-   "Exposer ses raisons pour obtenir un dédommagement en utilisant un discours convaincant.",
-   "Obtenir des renseignements simples sur un voyage, demander son chemin et acheter des billets.",
-   "Faire face à une situation quelque peu inhabituelle dans un magasin, en demandant à retourner un achat défectueux."
-  ]
- },
- {
-  "id": "ebf-2024-52",
-  "y": 2024,
-  "n": 52,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-52.webp"
-  ],
-  "v": "ok",
-  "s": "Quelle est l’approche privilegiée, dans l’enseignement des langues, aujourd’hui?",
-  "o": [
-   "La méthode audio-orale.",
-   "La méthode traditionnelle.",
-   "La perspective actionnelle.",
-   "L'approche communicative."
-  ]
- },
- {
-  "id": "ebf-2024-53",
-  "y": 2024,
-  "n": 53,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 1,
-  "img": [
-   "/ecep/eb-frances/q/2024-53.webp"
-  ],
-  "v": "ok",
-  "s": "Voici des pratiques pédagogiques, laquelle facilite le plus l’action pédagogique?",
-  "o": [
-   "Évaluer tous les élèves de la même façon et avec la même méthode.",
-   "Changer régulièrement le type des activités proposées pour motiver les apprenants.",
-   "Choisir uniquement des documents issus du manuel pour ne pas déstabiliser les apprenants.",
-   "Adopter toujours le même style d’enseignement pour habituer les apprenants à sa manière de travailler."
-  ]
- },
- {
-  "id": "ebf-2024-54",
-  "y": 2024,
-  "n": 54,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-54.webp"
-  ],
-  "v": "ok",
-  "s": "Dans une classe de 5° Básico l'objectif est: “Se saluer et se présenter”. Le professeur sait que le pronom personnel tu offre une difficulté phonétique pour les apprenants.\nQuelle stratégie permettra d’aborder cette difficulté?",
-  "o": [
-   "Travailler en paires minimales les sons y -i.",
-   "Travailler le son y à partir des répétitions du son.",
-   "Travailler le son y à l’aide de comptines et de jeux audiovisuels.",
-   "Travailler le son y à partir des sons u et i de la langue maternelle."
-  ]
- },
- {
-  "id": "ebf-2024-55",
-  "y": 2024,
-  "n": 55,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 2,
-  "img": [
-   "/ecep/eb-frances/q/2024-55.webp"
-  ],
-  "v": "ok",
-  "s": "L'enseignant cherche un support méthodologique pour améliorer la compréhension de l'écrit. Quel est le support méthodologique qui permet de développer la compréhension de l'écrit?",
-  "o": [
-   "Une vidéo: visionner et lire les sous-titres de la vidéo.",
-   "Un discours: produire un discours et le lire à ses camarades.",
-   "Un article: lire, poser et répondre à des questions à l'oral sur l’article.",
-   "Une chanson: écouter la chanson et répondre à des questions écrites."
-  ]
- },
- {
-  "id": "ebf-2024-56",
-  "y": 2024,
-  "n": 56,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 3,
-  "img": [
-   "/ecep/eb-frances/q/2024-56.webp"
-  ],
-  "v": "ok",
-  "s": "Dans une classe de 7° Básico les apprenants travaillent la production écrite. L'objectif est: “Écrire des phrases de plus en plus complexes”. Quelle est l’option qui correspond à la stratégie pour atteindre cet objectif?",
-  "o": [
-   "Écouter un audio et transcrire le message.",
-   "À partir de la lecture d’un texte, écrire la liste du vocabulaire inconnu.",
-   "À partir d’un support déterminé, retrouver les indices écrits et indiquer le type de texte dont il s’agit.",
-   "À partir d’une image sur un thème déterminé, noter librement des questions ouvertes et/ ou fermées puis créer un article sur l’image."
-  ]
- },
- {
-  "id": "ebf-2024-57",
-  "y": 2024,
-  "n": 57,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 1,
-  "img": [
-   "/ecep/eb-frances/q/2024-57.webp"
-  ],
-  "v": "ok",
-  "s": "Un professeur de 6° Básico travaille la production orale avec ses étudiants. L'objectif est: “Saluer et se présenter avec des phrases simples”.\nQuelle est la composante socio-culturelle à tenir en compte?",
-  "o": [
-   "L’intonation.",
-   "Les formules de politesse.",
-   "La conjugaison des verbes.",
-   "La discrimination des sons [y] et [u]."
-  ]
- },
- {
-  "id": "ebf-2024-58",
-  "y": 2024,
-  "n": 58,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 3,
-  "img": [
-   "/ecep/eb-frances/q/2024-58.webp"
-  ],
-  "v": "ok",
-  "s": "Un professeur de 8° Básico pense à l'évaluation formative en tant que pratique évaluative qui permet une amélioration de l'apprentissage.\nQuel est l’atout de cette pratique?",
-  "o": [
-   "Elle sert à classer les apprenants les uns par rapport aux autres.",
-   "Elle attribue des notes ou prises de décision à la suite d’un examen.",
-   "Elle contrôle les acquis à la fin du cours et leur attribue une note ou un rang.",
-   "Elle recueille des informations sur les points forts et faibles et permet une remédiation."
-  ]
- },
- {
-  "id": "ebf-2024-59",
-  "y": 2024,
-  "n": 59,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 3,
-  "img": [
-   "/ecep/eb-frances/q/2024-59.webp"
-  ],
-  "v": "ok",
-  "s": "Pour un groupe de primaire qui commencera une nouvelle unité, avec l'objectif: “Indiquer un itinéraire”, le professeur veut connaître les connaissances préalables de la classe.\nQuelle évaluation devrait-il choisir, par rapport à l'objectif?",
-  "o": [
-   "À travers un questionnaire à choix multiple, il peut vérifier si les étudiants connaissent les verbes de mouvement.",
-   "À travers l'écoute d’un audio, il vérifie si les étudiants comprennent les verbes pour indiquer un chemin, à l'impératif.",
-   "À travers un devoir noté, il demande une recherche sur l’histoire de la ville de Paris et d’une autre grande ville française.",
-   "À travers une évaluation formative, l'enseignant leur demande de situer certains lieux, pour vérifier s'ils peuvent les situer dans l’espace."
-  ]
- },
- {
-  "id": "ebf-2024-60",
-  "y": 2024,
-  "n": 60,
-  "a": "ensenanza",
-  "m": "t",
-  "c": 3,
-  "img": [
-   "/ecep/eb-frances/q/2024-60.webp",
-   "/ecep/eb-frances/q/2024-60-b.webp"
-  ],
-  "v": "ok",
-  "s": "Laquelle des activités suivantes correspond à une approche actionnelle dans l’enseignement du français?",
-  "o": [
-   "Les élèves font une évaluation sur les contenus grammaticaux de toute l’année.",
-   "En classe, les élèves produisent un dialogue écrit entre un vendeur et un client dans un magasin.",
-   "Les élèves lisent un texte. Ils produisent des questions sur ce texte qu'ils posent à leurs camarades.",
-   "Pour fêter les anniversaires de la classe, les élèves organisent un déjeuner. En groupe, ils réalisent les différentes tâches que ce projet implique."
-  ]
- }
+  {
+    "id": "ebf-2024-01",
+    "y": 2024,
+    "n": 1,
+    "a": "auditiva",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-01.webp"],
+    "v": "ok",
+    "s": "Quelle phrase résume l’idée principale du texte?",
+    "o": [
+      "L'intestin produit un travail dont les gens ne sont pas très fiers.",
+      "L'intestin et le cerveau ont la même complexité chimique et les mêmes types de connexion.",
+      "L’intestin et le cerveau, sont des organes apparemment très différents mais qui ont des ressemblances étonnantes.",
+      "Le cerveau est un organe très admiré par les scientifiques puisqu'on lui attribue toute la responsabilité de nos expériences."
+    ],
+    "au": ["/ecep/eb-frances/a/track1.mp3"]
+  },
+  {
+    "id": "ebf-2024-02",
+    "y": 2024,
+    "n": 2,
+    "a": "auditiva",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-02.webp"],
+    "v": "ok",
+    "s": "Laquelle des phrases suivantes représente l’ordre logique de l'information donnée dans le document audio?",
+    "o": [
+      "Présentation de l'intestin et de son importance, comparaison avec le cerveau, suprématie du cerveau.",
+      "Comparaison entre le cerveau et l'intestin, présentation de l’importance du cerveau, ensuite de l'intestin.",
+      "Présentation de l'importance du cerveau, la comparaison avec l'intestin, les fonctions complexes de l'intestin.",
+      "Présentation du cerveau et de ses fonctions, présentation des fonctions de l'intestin, comparaison des deux organes."
+    ],
+    "au": ["/ecep/eb-frances/a/track1.mp3"]
+  },
+  {
+    "id": "ebf-2024-03",
+    "y": 2024,
+    "n": 3,
+    "a": "auditiva",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances/q/2024-03.webp"],
+    "v": "ok",
+    "s": "D'après le document auditif, quelle particularité de l'intestin a permis de le comparer avec le cerveau?",
+    "o": [
+      "Ses complexités inconnues.",
+      "Sa suprématie sur le cerveau.",
+      "Sa capacité de soulager le corps humain.",
+      "Son complexe et élaboré système nerveux."
+    ],
+    "au": ["/ecep/eb-frances/a/track1.mp3"]
+  },
+  {
+    "id": "ebf-2024-04",
+    "y": 2024,
+    "n": 4,
+    "a": "auditiva",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances/q/2024-04.webp"],
+    "v": "ok",
+    "s": "Selon le texte, laquelle des phrases suivantes correspond à une information spécifique sur le cerveau?",
+    "o": [
+      "Le cerveau a un grand ascendant sur nos émotions et nos comportements.",
+      "Nous attribuons au cerveau presque toute la responsabilité de nos expériences.",
+      "Le cerveau est capable de déclencher en nous une série d’activités très complexes.",
+      "Le cerveau nous permet de développer notre pensée sur des questions d'ordre ontologique."
+    ],
+    "au": ["/ecep/eb-frances/a/track1.mp3"]
+  },
+  {
+    "id": "ebf-2024-05",
+    "y": 2024,
+    "n": 5,
+    "a": "auditiva",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances/q/2024-05.webp"],
+    "v": "ok",
+    "s": "Quel est le type de registre prédominant dans ce document auditif?",
+    "o": ["Formel", "Courant", "Soutenu", "Informel"],
+    "au": ["/ecep/eb-frances/a/track2.mp3"]
+  },
+  {
+    "id": "ebf-2024-06",
+    "y": 2024,
+    "n": 6,
+    "a": "auditiva",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-06.webp", "/ecep/eb-frances/q/2024-06-b.webp"],
+    "v": "ok",
+    "s": "Quel est le fait principal transmis dans ce document?",
+    "o": [
+      "La collaboration entre différents producteurs.",
+      "Les maraîchers doivent passer des commandes par téléphone.",
+      "Le confinement a impliqué l’augmentation de la vente directe entre les producteurs et les clients.",
+      "Tous les clients découvrent aujourd’hui, les bienfaits de la vente directe entre eux et les producteurs."
+    ],
+    "au": ["/ecep/eb-frances/a/track2.mp3"]
+  },
+  {
+    "id": "ebf-2024-07",
+    "y": 2024,
+    "n": 7,
+    "a": "auditiva",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances/q/2024-07.webp"],
+    "v": "ok",
+    "s": "Laquelle des options suivantes représente une conclusion sur les risques du cannabis exprimés dans cette conversation?",
+    "o": [
+      "Donc, jamais un joint à l’adolescence.",
+      "Ça complique l’apprentissage des jeunes à l’école.",
+      "Ça peut obérer l’évolution plus tard, en matière de performance.",
+      "Si je dois passer un message c’est que le cannabis doit être absolument proscrit pour les jeunes."
+    ],
+    "au": ["/ecep/eb-frances/a/track3.mp3"]
+  },
+  {
+    "id": "ebf-2024-08",
+    "y": 2024,
+    "n": 8,
+    "a": "auditiva",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-08.webp"],
+    "v": "ok",
+    "s": "Quels principes de la devise nationale de la France pourriez-vous identifier dans cet enregistrement?",
+    "o": ["Égalité", "Liberté", "Liberté et fraternité", "Liberté, fraternité et égalité"],
+    "au": ["/ecep/eb-frances/a/track3.mp3"]
+  },
+  {
+    "id": "ebf-2024-09",
+    "y": 2024,
+    "n": 9,
+    "a": "auditiva",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-09.webp"],
+    "v": "ok",
+    "s": "Lequel des énoncés suivants représente une relation de cause-effet mentionnée dans l'enregistrement?",
+    "o": [
+      "Éviter de consommer jeune - C’est une question du législateur.",
+      "La prise en charge est psycho-sociale - Ça complique l’apprentissage.",
+      "La consommation précoce du cannabis - Ça complique l’apprentissage.",
+      "Ça peut obérer l'évolution en matière de performance - Il y a des repercussions dans l’environnement."
+    ],
+    "au": ["/ecep/eb-frances/a/track3.mp3"]
+  },
+  {
+    "id": "ebf-2024-10",
+    "y": 2024,
+    "n": 10,
+    "a": "auditiva",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-10.webp", "/ecep/eb-frances/q/2024-10-b.webp"],
+    "v": "ok",
+    "s": "À partir de l'information reçue dans cette conversation, que veut dire le psychiatre quand il parle des aires pensées?",
+    "o": [
+      "Il prétend faire allusion aux aspects de la motricité fine.",
+      "Il essaie de montrer sa préoccupation face au décrochage scolaire.",
+      "Il essaie de présenter les difficultés au niveau du système neuronal chez les adolescents.",
+      "Il prétend montrer les inquiétudes, des effets du cannabis sur les plans psychiatriques et psychologiques."
+    ],
+    "au": ["/ecep/eb-frances/a/track3.mp3"]
+  },
+  {
+    "id": "ebf-2024-11",
+    "y": 2024,
+    "n": 11,
+    "a": "auditiva",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-11.webp"],
+    "v": "ok",
+    "s": "À quel type de message ce document correspond-il?",
+    "o": ["Sportif", "Educatif", "Informatif", "Publicitaire"],
+    "au": ["/ecep/eb-frances/a/track4.mp3"]
+  },
+  {
+    "id": "ebf-2024-12",
+    "y": 2024,
+    "n": 12,
+    "a": "auditiva",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-frances/q/2024-12.webp"],
+    "v": "ok",
+    "s": "Quel est le contenu général de ce document auditif?",
+    "o": [
+      "Le récit d’une aventure peu courante.",
+      "L’énumération des pays visités lors d’un tour du monde à vélo.",
+      "Les difficultés que ces personnes ont rencontrées sur leur chemin.",
+      "L'importance du lieu où l'homme a demandé en mariage sa future femme."
+    ],
+    "au": ["/ecep/eb-frances/a/track4.mp3"]
+  },
+  {
+    "id": "ebf-2024-13",
+    "y": 2024,
+    "n": 13,
+    "a": "auditiva",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances/q/2024-13.webp"],
+    "v": "ok",
+    "s": "Selon l’audio, quels sont les traits de caractères des deux cyclistes?",
+    "o": [
+      "Méfiants et gais.",
+      "Optimistes et nerveux.",
+      "Aventureux et anxieux.",
+      "Tenaces et enthousiastes."
+    ],
+    "au": ["/ecep/eb-frances/a/track4.mp3"]
+  },
+  {
+    "id": "ebf-2024-14",
+    "y": 2024,
+    "n": 14,
+    "a": "auditiva",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances/q/2024-14.webp"],
+    "v": "ok",
+    "s": "Quel est le but communicatif du document audio?",
+    "o": [
+      "Expliquer les rapports de travail dans un commissariat.",
+      "Narrer les enjeux et les rapports de travail dans un commissariat.",
+      "Décrire une discussion dans une scène de travail dans un commissariat.",
+      "Argumenter en faveur de démarrer une enquête policière dans un commissariat."
+    ],
+    "au": ["/ecep/eb-frances/a/track5.mp3"]
+  },
+  {
+    "id": "ebf-2024-15",
+    "y": 2024,
+    "n": 15,
+    "a": "auditiva",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-frances/q/2024-15.webp"],
+    "v": "ok",
+    "s": "Quelles sont les actions et les attitudes présentées par les personnages au début du dialogue?",
+    "o": [
+      "Une personne frappe à la porte et est reçue sans surprise avec un certain désagrément.",
+      "Une personne arrive sur le lieu en ouvrant la porte sans demander la permission pour entrer.",
+      "Une personne arrive sur le lieu, déclenche la colère de l’autre personne et commence une discussion.",
+      "Une personne qui est dans le lieu attend avec impatience l’arrivée d’une autre personne qui entre en colère."
+    ],
+    "au": ["/ecep/eb-frances/a/track5.mp3"]
+  },
+  {
+    "id": "ebf-2024-16",
+    "y": 2024,
+    "n": 16,
+    "a": "auditiva",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances/q/2024-16.webp"],
+    "v": "ok",
+    "s": "Dans quelle acception est utilisé le mot affaire dans le contexte du document auditif?",
+    "o": [
+      "Pour exprimer les soucis personnels de l’inspecteur dans son travail.",
+      "Pour parler des cas d’ordre délictueux qui se présentent dans la ville.",
+      "Pour signaler les difficultés de travail que les enquêteurs rencontrent quotidiennement.",
+      "Pour indiquer qu’il y a des personnes travaillant dans les finances, impliquées dans un délit."
+    ],
+    "au": ["/ecep/eb-frances/a/track5.mp3"]
+  },
+  {
+    "id": "ebf-2024-17",
+    "y": 2024,
+    "n": 17,
+    "a": "lectora",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-frances/q/2024-17.webp"],
+    "v": "ok",
+    "s": "Laquelle des phrases suivantes résume le contenu général du texte?",
+    "o": [
+      "Rome est une ville Fellinesque.",
+      "Les salons de coiffure de Rome gardent l'esprit des anciennes boutiques.",
+      "Aller chez le barbier à Rome est une expérience artistique et sensorielle inoubliable.",
+      "Acqua di Parma est une expérience barbière exceptionnelle qu’on peut vivre dans les villes les plus importantes du monde."
+    ],
+    "ie": ["/ecep/eb-frances/f/pas1-1.webp"]
+  },
+  {
+    "id": "ebf-2024-18",
+    "y": 2024,
+    "n": 18,
+    "a": "lectora",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-frances/q/2024-18.webp"],
+    "v": "ok",
+    "s": "Laquelle des phrases suivantes correspond à une information spécifique du texte?",
+    "o": [
+      "Dans une vie de journaliste, il est des missions plus périlleuses que d’autres.",
+      "Acqua di Parma est une petite boutique chic où un barbier expert offre un rituel ancien.",
+      "Les blaireaux utilisés dans les salons Acqua di Parma sont fabriqués spécialement pour ses boutiques.",
+      "C'est au fond qu'officie Pierpaolo Viglietti, barbier napolitain ce qui chez les manipulateurs de coupe-chou est un gage d'excellence."
+    ],
+    "ie": ["/ecep/eb-frances/f/pas1-1.webp"]
+  },
+  {
+    "id": "ebf-2024-19",
+    "y": 2024,
+    "n": 19,
+    "a": "lectora",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-19.webp"],
+    "v": "ok",
+    "s": "Parmi les propositions suivantes, laquelle exprime l’idée centrale de l’article?",
+    "o": [
+      "Les dettes de Bombardier Transport ont attiré l’attention du géant tricolore.",
+      "Le siège-social au Québec marquera la présence française chez Bombardier.",
+      "Alstom acquiert la branche ferroviaire de Bombardier et contribue à sa révitalisation.",
+      "Bombardier transport et son chiffre d’affaires manquaient de force pour poursuivre ses activités."
+    ],
+    "ie": ["/ecep/eb-frances/f/pas2-1.webp"]
+  },
+  {
+    "id": "ebf-2024-20",
+    "y": 2024,
+    "n": 20,
+    "a": "lectora",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-frances/q/2024-20.webp"],
+    "v": "ok",
+    "s": "Quelle signification a la phrase: plantera son drapeau au Québec?",
+    "o": [
+      "Alstom et Bombardier vont créer une alliance économique.",
+      "Alstom fermera son usine française pour s'installer au Canada.",
+      "Alstom a décidé d'augmenter ses revenus à l’aide de Bombardier.",
+      "Alstom a contacté Bombardier pour acheter sa branche ferroviaire."
+    ],
+    "ie": ["/ecep/eb-frances/f/pas2-1.webp"]
+  },
+  {
+    "id": "ebf-2024-21",
+    "y": 2024,
+    "n": 21,
+    "a": "lectora",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-frances/q/2024-21.webp"],
+    "v": "ok",
+    "s": "Quel est le type de registre de ce texte?",
+    "o": ["Courant", "Soutenu", "Quotidien", "Familier"],
+    "ie": ["/ecep/eb-frances/f/pas3-1.webp"]
+  },
+  {
+    "id": "ebf-2024-22",
+    "y": 2024,
+    "n": 22,
+    "a": "lectora",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-22.webp"],
+    "v": "ok",
+    "s": "Quelle est l'expression qui résume ce texte?",
+    "o": [
+      "Souvenirs et tabac",
+      "Vagabondage matinal",
+      "Tromperies d'enfance",
+      "Promenade en empereurs"
+    ],
+    "ie": ["/ecep/eb-frances/f/pas3-1.webp"]
+  },
+  {
+    "id": "ebf-2024-23",
+    "y": 2024,
+    "n": 23,
+    "a": "lectora",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-frances/q/2024-23.webp"],
+    "v": "ok",
+    "s": "Quelle expression utilise l’enfant dans le texte pour montrer sa façon de convaincre le pharmacien?",
+    "o": [
+      "Il fallait baratiner pas mal.",
+      "Ça marchait le plus souvent.",
+      "Je levais un œil triste sur le potard.",
+      "Je voudrais des cigarettes à l'eucalyptus, mon grand-père est asthmatique."
+    ],
+    "ie": ["/ecep/eb-frances/f/pas3-1.webp"]
+  },
+  {
+    "id": "ebf-2024-24",
+    "y": 2024,
+    "n": 24,
+    "a": "lectora",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-frances/q/2024-24.webp"],
+    "v": "ok",
+    "s": "Quel est le message principal que donne l’auteur du texte?",
+    "o": [
+      "Dénigrer les actions des écologistes vis-à-vis du zoo.",
+      "Sauvegarder les efforts réalisés à l'égard du zoo du Parc de la Tête d'Or.",
+      "Mettre en valeur le bien-être des animaux sauvages en danger d'extinction.",
+      "Alerter la société lyonnaise sur les conditions du zoo pendant le confinement."
+    ],
+    "ie": ["/ecep/eb-frances/f/pas4-1.webp"]
+  },
+  {
+    "id": "ebf-2024-25",
+    "y": 2024,
+    "n": 25,
+    "a": "lectora",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-frances/q/2024-25.webp"],
+    "v": "ok",
+    "s": "Quel problème Grégory Doucet, relève-t-il quant au fonctionnement actuel du zoo du Parc de la Tête d'Or?",
+    "o": [
+      "Qu'il y a des animaux sauvages.",
+      "Que les espèces contribuent à un zoo dépaysant.",
+      "Qu'il y a de nombreuses espèces menacées d'extinction.",
+      "Que les animaux sauvages coexistent avec les animaux de la région."
+    ],
+    "ie": ["/ecep/eb-frances/f/pas4-1.webp"]
+  },
+  {
+    "id": "ebf-2024-26",
+    "y": 2024,
+    "n": 26,
+    "a": "lectora",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-26.webp"],
+    "v": "ok",
+    "s": "Que signifie la phrase suivante dans le texte? Profitez vite de la réouverture du zoo, car ça risque de ne pas durer.",
+    "o": [
+      "Qu'il y aura un nouveau confinement.",
+      "Qu'il faut profiter de visiter le zoo avant le départ des animaux sauvages.",
+      "Que le zoo peut bientôt refermer ses portes si les écologistes gagnent les élections.",
+      "Qu'il ne faut pas se presser pour visiter le parc avant les élections, parce qu'il ne va pas fermer."
+    ],
+    "ie": ["/ecep/eb-frances/f/pas4-1.webp"]
+  },
+  {
+    "id": "ebf-2024-27",
+    "y": 2024,
+    "n": 27,
+    "a": "lectora",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-frances/q/2024-27.webp"],
+    "v": "ok",
+    "s": "Selon le texte, quelle importance a le zoo du Parc la Tête d'Or pour la société lyonnaise?",
+    "o": [
+      "C'est la représentation d'une ancienne tradition.",
+      "C'est un zoo placé à l’intérieur du plus grand parc de Lyon.",
+      "C'est l'occasion de continuer à sauver les espèces en extinction.",
+      "C'est l'endroit où les habitants et les visiteurs peuvent approcher de près des animaux sauvages."
+    ],
+    "ie": ["/ecep/eb-frances/f/pas4-1.webp"]
+  },
+  {
+    "id": "ebf-2024-28",
+    "y": 2024,
+    "n": 28,
+    "a": "lectora",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-28.webp"],
+    "v": "ok",
+    "s": "De quelle manière l’auteur communique l'importance de la télé dans la vie de Stéphane?",
+    "o": [
+      "L'auteur indique que la télé a le pouvoir de parler de choses sérieuses.",
+      "L'auteur indique comment à travers un simple branchement la télé a le pouvoir de s’animer.",
+      "L'auteur parle de la page des programmes comme des produits savoureux d'un petit déjeuner.",
+      "L'auteur signale que Stéphane se prépare un petit emploi du temps d'émissions télévisées pour sa soirée."
+    ],
+    "ie": ["/ecep/eb-frances/f/pas5-1.webp"]
+  },
+  {
+    "id": "ebf-2024-29",
+    "y": 2024,
+    "n": 29,
+    "a": "lectora",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-29.webp"],
+    "v": "ok",
+    "s": "Dans l’histoire La télévision de Stéphane, à quoi Stéphane compare-t-il la télé?",
+    "o": [
+      "À un chanteur, à un danseur.",
+      "À un film fabuleux, à un beau concert.",
+      "À un cube grisâtre, à une boîte à surprises.",
+      "À un petit-déjeuner, à une baguette magique."
+    ],
+    "ie": ["/ecep/eb-frances/f/pas5-1.webp"]
+  },
+  {
+    "id": "ebf-2024-30",
+    "y": 2024,
+    "n": 30,
+    "a": "lectora",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-30.webp"],
+    "v": "ok",
+    "s": "Laquelle des options suivantes est-elle vraie par rapport au héros de l’histoire?",
+    "o": [
+      "Stéphane passe son temps chez lui car il regarde toute la journée la télé.",
+      "Stéphane aime regarder la télévision et prendre son petit déjeuner en même temps.",
+      "Stéphane adore la télévision. Pour lui c'est un objet magique où est contenue la vie entière.",
+      "Stéphane est une personne passionnée par la télévision. Il adore lire le journal pour s'informer des événements mondiaux."
+    ],
+    "ie": ["/ecep/eb-frances/f/pas5-1.webp"]
+  },
+  {
+    "id": "ebf-2024-31",
+    "y": 2024,
+    "n": 31,
+    "a": "lectora",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-31.webp"],
+    "v": "ok",
+    "s": "Quel est l'objectif principal du texte?",
+    "o": [
+      "Aider les personnes qui veulent arrêter de fumer.",
+      "Mettre en garde sur les risques du tabagisme passif.",
+      "Donner des informations sur les problèmes provoqués par le tabac.",
+      "Démontrer l'irritation que le tabagisme passif provoque chez les autres."
+    ],
+    "ie": ["/ecep/eb-frances/f/pas6-1.webp"]
+  },
+  {
+    "id": "ebf-2024-32",
+    "y": 2024,
+    "n": 32,
+    "a": "lectora",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-frances/q/2024-32.webp"],
+    "v": "ok",
+    "s": "Cette brochure est destinée à informer quel type de public?",
+    "o": [
+      "Tout public.",
+      "Les fumeurs passifs.",
+      "Les professionnels de la santé.",
+      "Les enfants et leurs parents fumeurs."
+    ],
+    "ie": ["/ecep/eb-frances/f/pas6-1.webp"]
+  },
+  {
+    "id": "ebf-2024-33",
+    "y": 2024,
+    "n": 33,
+    "a": "lengua",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-33.webp"],
+    "v": "ok",
+    "s": "Lisez le texte suivant:\nDepuis le début de l'épidémie, cette sexagénaire évite les coureurs sur son chemin, et s'engage dans des petites allées ou change de trottoir dès qu'elle les voit arriver.\nDans la phrase précédente, pourquoi maintient-on l’article au pluriel à: des petites allées?",
+    "o": [
+      "Pour accorder l’article et l’adjectif.",
+      "Parce que toute la phrase est au pluriel.",
+      "Parce que nom et adjectif sont un concept.",
+      "Parce que la règle indique que l’article de devant l'adjectif petits-petites, devient des."
+    ]
+  },
+  {
+    "id": "ebf-2024-34",
+    "y": 2024,
+    "n": 34,
+    "a": "lengua",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-frances/q/2024-34.webp"],
+    "v": "ok",
+    "s": "Quel est le noyau d'un groupe nominal et le noyau d'un groupe verbal?",
+    "o": [
+      "Le noyau d'un groupe verbal est le verbe et le noyau d’un groupe nominal est le nom.",
+      "Le noyau d'un groupe verbal est le nom et le noyau d’un groupe nominal est le déterminant qui accompagne le nom.",
+      "Le noyau d'un groupe verbal est le verbe et le noyau d’un groupe nominal est le déterminant qui accompagne le nom.",
+      "Le noyau d’un groupe verbal est le déterminant qui accompagne le nom et le noyau d’un groupe nominal est le complément qui caractérise le verbe."
+    ]
+  },
+  {
+    "id": "ebf-2024-35",
+    "y": 2024,
+    "n": 35,
+    "a": "lengua",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-35.webp"],
+    "v": "ok",
+    "s": "Des phrases suivantes, quelle est la phrase qui utilise le superlatif?",
+    "o": [
+      "Il cuisine mieux que nous tous.",
+      "Son français est meilleur que le mien.",
+      "C'est Pierre qui a le meilleur vélo du groupe.",
+      "Est-ce que vous avez une meilleure solution?"
+    ]
+  },
+  {
+    "id": "ebf-2024-36",
+    "y": 2024,
+    "n": 36,
+    "a": "lengua",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-36.webp"],
+    "v": "ok",
+    "s": "Laquelle des options suivantes complète le mieux la phrase suivante? Je ne peux absolument pas transporter cette table. Elle est beaucoup trop",
+    "o": ["grand", "chère", "lourde", "légère"]
+  },
+  {
+    "id": "ebf-2024-37",
+    "y": 2024,
+    "n": 37,
+    "a": "lengua",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances/q/2024-37.webp"],
+    "v": "ok",
+    "s": "Laquelle des options correspond au féminin/pluriel de la phrase suivante? Le réalisateur a participé à un festival de cinéma. Son assistant l’a accompagné.",
+    "o": [
+      "Les réalisateurs ont participé à des festivals de cinéma. Leur assistante les ont accompagnés.",
+      "Les réalisatrices ont participé à des festivals de cinéma. Ses assistantes les ont accompagnées.",
+      "Les réalisatrices ont participé à des festivaux de cinéma. Leurs assistantes les ont accompagnées.",
+      "Les réalisatrices ont participé à des festivals de cinéma. Leurs assistantes les ont accompagnées."
+    ]
+  },
+  {
+    "id": "ebf-2024-38",
+    "y": 2024,
+    "n": 38,
+    "a": "lengua",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-frances/q/2024-38.webp"],
+    "v": "ok",
+    "s": "Laquelle des phrases suivantes comporte-t-elle la formulation correcte de la syntaxe?",
+    "o": [
+      "Le roman que vous devez lire est une oeuvre de Camus.",
+      "Il se rappelle de ses jours d’enfance qui étaient si heureux.",
+      "Elle ne savait pas quoi répondre, alors elle disait n’importe quoi.",
+      "Véritablement, la fantaisie l’emporte sur le concret largement dans ce poème."
+    ]
+  },
+  {
+    "id": "ebf-2024-39",
+    "y": 2024,
+    "n": 39,
+    "a": "lengua",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-frances/q/2024-39.webp"],
+    "v": "ok",
+    "s": "Laquelle des conjonctions suivantes complète le mieux la phrase suivante? Elle ne connaissait pas la piste elle a gagné la course.",
+    "o": ["mais", "puisqu'", "grâce à", "tandis que"]
+  },
+  {
+    "id": "ebf-2024-40",
+    "y": 2024,
+    "n": 40,
+    "a": "lengua",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-40.webp"],
+    "v": "ok",
+    "s": "Laquelle des options suivantes exprime une idée semblable au mot souligné? Un technicien de notre compagnie viendra vérifier cette installation.",
+    "o": ["apporter", "changer", "constater", "désinfecter"]
+  },
+  {
+    "id": "ebf-2024-41",
+    "y": 2024,
+    "n": 41,
+    "a": "lengua",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances/q/2024-41.webp"],
+    "v": "ok",
+    "s": "Laquelle des options suivantes exprime une idée semblable au mot souligné? Parfois, nous participons à des réunions avec tout le groupe.",
+    "o": ["Jamais", "Souvent", "Toujours", "De temps en temps"]
+  },
+  {
+    "id": "ebf-2024-42",
+    "y": 2024,
+    "n": 42,
+    "a": "lengua",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-frances/q/2024-42.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "ebf-2024-43",
+    "y": 2024,
+    "n": 43,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-frances/q/2024-43.webp"],
+    "v": "ok",
+    "s": "C'est la fin de 7° Básico. Les étudiants ont déjà acquis le niveau A1. À l'oral, ils peuvent donner des informations simples à l’aide de phrases courtes. Leurs idées s’enchaînent appuyées par les connecteurs et et alors. L'enseignant vise à obtenir des étudiants, des informations sur les activités quotidiennes. Ainsi leurs idées s’enchaînent, ils déclenchent le parcours pour le niveau A2.\nQuels connecteurs et verbes sont-ils stratégiques de travailler avec les élèves pour arriver à ce niveau plus avancé de l’expression orale?",
+    "o": [
+      "Les connecteurs de séquence: d'abord, ensuite et les verbes pronominaux.",
+      "Les connecteurs de séquence: d’abord, ensuite et les verbes au passé composé.",
+      "Les connecteurs de justification: c'est-à-dire, en effet et les verbes pronominaux.",
+      "Les connecteurs d'opposition: mais, cependant, pourtant et les verbes au futur proche."
+    ]
+  },
+  {
+    "id": "ebf-2024-44",
+    "y": 2024,
+    "n": 44,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances/q/2024-44.webp"],
+    "v": "ok",
+    "s": "Dans une classe de 8° Básico un professeur prépare un cours d'expression orale. L'objectif est:\"Se présenter et parler de ses loisirs”. Il cherche une activité dans le cadre de la perspective actionnelle.\nSelon le contexte, laquelle des activités suivantes pourrait préparer le professeur?",
+    "o": [
+      "Un jeu de rôle et préparation de dialogues de simulation.",
+      "Enregistrement d’un podcast pour être publié sur l’Instagram de l'école.",
+      "Un exposé de présentation personnel avec des détails de sa vie familiale.",
+      "Une présentation des vidéos enregistrées lors des rencontres entre jeunes francophones."
+    ]
+  },
+  {
+    "id": "ebf-2024-45",
+    "y": 2024,
+    "n": 45,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances/q/2024-45.webp"],
+    "v": "ok",
+    "s": "Dans le contexte d’une prochaine conversation virtuelle avec des enfants français, le professeur de 8° Básico a comme objectif que les élèves améliorent leur compréhension orale.\nLaquelle des stratégies suivantes est pertinente, pour atteindre l'objectif?",
+    "o": [
+      "Écouter une petite-annonce à la radio et la traduire.",
+      "Écouter un dialogue et prélever les informations importantes de cet échange.",
+      "Écouter une publicité et produire des phrases avec les mots qui ont été compris.",
+      "Écouter un monologue et le reproduire en faisant attention à la prononciation."
+    ]
+  },
+  {
+    "id": "ebf-2024-46",
+    "y": 2024,
+    "n": 46,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-frances/q/2024-46.webp"],
+    "v": "ok",
+    "s": "Une classe de 8° Básico travaille l’objectif: “Donner et recevoir de l’information”. Dans une activité de production orale, les élèves devront présenter une simulation de conversation téléphonique entre deux amis.\nQuelle stratégie est-elle correcte pour corriger les erreurs des élèves?",
+    "o": [
+      "Attendre la fin de la tâche pour corriger et proposer une reprise à l'élève.",
+      "Corriger les principales erreurs de prononciation au fur et à mesure de la production.",
+      "Écouter une conversation téléphonique entre deux personnes dans leur langue native.",
+      "Écrire les erreurs dans une grille d'évaluation pendant la production et la rendre aux élèves à la fin de l’activité."
+    ]
+  },
+  {
+    "id": "ebf-2024-47",
+    "y": 2024,
+    "n": 47,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances/q/2024-47.webp"],
+    "v": "ok",
+    "s": "Les élèves d'une classe de 8° Básico travaillent sur la prononciation en français, afin de bien faire passer leur message oralement.\nLequel des supports méthodologiques permet d’atteindre l'objectif?",
+    "o": [
+      "Écouter et répéter les strophes de chansons en langue française.",
+      "Un livre de phonétique avec tous les sons et phonèmes représentés.",
+      "Des exercices de prosodie, d’expression des sentiments et de phonie-graphie.",
+      "Des jeux de respiration, d’accentuation de rythmes de syllabes et de sons en opposition."
+    ]
+  },
+  {
+    "id": "ebf-2024-48",
+    "y": 2024,
+    "n": 48,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-48.webp"],
+    "v": "ok",
+    "s": "Dans une classe de 8° Básico un professeur réalise une évaluation diagnostique pour évaluer l’acquisition des contenus grammaticaux et lexicaux à l'écrit.\nQuelle activité serait pertinente pour réaliser ce diagnostique?",
+    "o": [
+      "Raconter leurs vacances.",
+      "Copier un extrait d’un récit.",
+      "Créer une bande dessinée.",
+      "Chercher sur des journaux ou des revues, des mots français et les lister."
+    ]
+  },
+  {
+    "id": "ebf-2024-49",
+    "y": 2024,
+    "n": 49,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances/q/2024-49.webp"],
+    "v": "ok",
+    "s": "Le professeur de 5° Básico travaille une unité sur la nourriture. L'objectif est: “Demander et donner oralement de l'information sur les aliments qu'ils aiment”.\nQuelle est la stratégie qui permettra le mieux, d'atteindre cet objectif de production orale?",
+    "o": [
+      "Produire une recette et la préparer à ses camarades.",
+      "Compléter un mot-croisé avec les produits alimentaires vus en classe.",
+      "Construire un jeu de cartes où sont indiqués les produits alimentaires et le magasin qui leur correspond.",
+      "Organiser un petit déjeuner en classe, nommer les produits alimentaires apportés et indiquer les préférences."
+    ]
+  },
+  {
+    "id": "ebf-2024-50",
+    "y": 2024,
+    "n": 50,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances/q/2024-50.webp"],
+    "v": "ok",
+    "s": "Quelles seraient les stratégies qui pourraient favoriser l’apprentissage écrit et oral des verbes?",
+    "o": [
+      "1. Mémoriser les verbes. 2. Faire une dictée de verbes.",
+      "1. Mémoriser les verbes. 2. Les copier plusieurs fois sur le cahier.",
+      "1. Observer les terminaisons des verbes irréguliers, leur forme de base et leurs radicaux. 2. Faire des exercices à trous.",
+      "1. Observer les ressemblances des verbes irréguliers entre eux, leur forme de base et leurs radicaux. 2. Former des équipes et faire un concours oral et écrit de verbes."
+    ]
+  },
+  {
+    "id": "ebf-2024-51",
+    "y": 2024,
+    "n": 51,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances/q/2024-51.webp"],
+    "v": "ok",
+    "s": "Un élève se prépare pour passer un DELF B1 à l'oral. Parmi les acquis il doit être capable de prendre part à une conversation, d'obtenir un bien ou un service sans s'être préparé.\nLaquelles des options suivantes montre que l'élève a acquis cette compétence à l’oral?",
+    "o": [
+      "Demander poliment quelque chose à quelqu'un ou le lui répondre à sa demande.",
+      "Exposer ses raisons pour obtenir un dédommagement en utilisant un discours convaincant.",
+      "Obtenir des renseignements simples sur un voyage, demander son chemin et acheter des billets.",
+      "Faire face à une situation quelque peu inhabituelle dans un magasin, en demandant à retourner un achat défectueux."
+    ]
+  },
+  {
+    "id": "ebf-2024-52",
+    "y": 2024,
+    "n": 52,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-52.webp"],
+    "v": "ok",
+    "s": "Quelle est l’approche privilegiée, dans l’enseignement des langues, aujourd’hui?",
+    "o": [
+      "La méthode audio-orale.",
+      "La méthode traditionnelle.",
+      "La perspective actionnelle.",
+      "L'approche communicative."
+    ]
+  },
+  {
+    "id": "ebf-2024-53",
+    "y": 2024,
+    "n": 53,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances/q/2024-53.webp"],
+    "v": "ok",
+    "s": "Voici des pratiques pédagogiques, laquelle facilite le plus l’action pédagogique?",
+    "o": [
+      "Évaluer tous les élèves de la même façon et avec la même méthode.",
+      "Changer régulièrement le type des activités proposées pour motiver les apprenants.",
+      "Choisir uniquement des documents issus du manuel pour ne pas déstabiliser les apprenants.",
+      "Adopter toujours le même style d’enseignement pour habituer les apprenants à sa manière de travailler."
+    ]
+  },
+  {
+    "id": "ebf-2024-54",
+    "y": 2024,
+    "n": 54,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-54.webp"],
+    "v": "ok",
+    "s": "Dans une classe de 5° Básico l'objectif est: “Se saluer et se présenter”. Le professeur sait que le pronom personnel tu offre une difficulté phonétique pour les apprenants.\nQuelle stratégie permettra d’aborder cette difficulté?",
+    "o": [
+      "Travailler en paires minimales les sons y -i.",
+      "Travailler le son y à partir des répétitions du son.",
+      "Travailler le son y à l’aide de comptines et de jeux audiovisuels.",
+      "Travailler le son y à partir des sons u et i de la langue maternelle."
+    ]
+  },
+  {
+    "id": "ebf-2024-55",
+    "y": 2024,
+    "n": 55,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances/q/2024-55.webp"],
+    "v": "ok",
+    "s": "L'enseignant cherche un support méthodologique pour améliorer la compréhension de l'écrit. Quel est le support méthodologique qui permet de développer la compréhension de l'écrit?",
+    "o": [
+      "Une vidéo: visionner et lire les sous-titres de la vidéo.",
+      "Un discours: produire un discours et le lire à ses camarades.",
+      "Un article: lire, poser et répondre à des questions à l'oral sur l’article.",
+      "Une chanson: écouter la chanson et répondre à des questions écrites."
+    ]
+  },
+  {
+    "id": "ebf-2024-56",
+    "y": 2024,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances/q/2024-56.webp"],
+    "v": "ok",
+    "s": "Dans une classe de 7° Básico les apprenants travaillent la production écrite. L'objectif est: “Écrire des phrases de plus en plus complexes”. Quelle est l’option qui correspond à la stratégie pour atteindre cet objectif?",
+    "o": [
+      "Écouter un audio et transcrire le message.",
+      "À partir de la lecture d’un texte, écrire la liste du vocabulaire inconnu.",
+      "À partir d’un support déterminé, retrouver les indices écrits et indiquer le type de texte dont il s’agit.",
+      "À partir d’une image sur un thème déterminé, noter librement des questions ouvertes et/ ou fermées puis créer un article sur l’image."
+    ]
+  },
+  {
+    "id": "ebf-2024-57",
+    "y": 2024,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances/q/2024-57.webp"],
+    "v": "ok",
+    "s": "Un professeur de 6° Básico travaille la production orale avec ses étudiants. L'objectif est: “Saluer et se présenter avec des phrases simples”.\nQuelle est la composante socio-culturelle à tenir en compte?",
+    "o": [
+      "L’intonation.",
+      "Les formules de politesse.",
+      "La conjugaison des verbes.",
+      "La discrimination des sons [y] et [u]."
+    ]
+  },
+  {
+    "id": "ebf-2024-58",
+    "y": 2024,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances/q/2024-58.webp"],
+    "v": "ok",
+    "s": "Un professeur de 8° Básico pense à l'évaluation formative en tant que pratique évaluative qui permet une amélioration de l'apprentissage.\nQuel est l’atout de cette pratique?",
+    "o": [
+      "Elle sert à classer les apprenants les uns par rapport aux autres.",
+      "Elle attribue des notes ou prises de décision à la suite d’un examen.",
+      "Elle contrôle les acquis à la fin du cours et leur attribue une note ou un rang.",
+      "Elle recueille des informations sur les points forts et faibles et permet une remédiation."
+    ]
+  },
+  {
+    "id": "ebf-2024-59",
+    "y": 2024,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances/q/2024-59.webp"],
+    "v": "ok",
+    "s": "Pour un groupe de primaire qui commencera une nouvelle unité, avec l'objectif: “Indiquer un itinéraire”, le professeur veut connaître les connaissances préalables de la classe.\nQuelle évaluation devrait-il choisir, par rapport à l'objectif?",
+    "o": [
+      "À travers un questionnaire à choix multiple, il peut vérifier si les étudiants connaissent les verbes de mouvement.",
+      "À travers l'écoute d’un audio, il vérifie si les étudiants comprennent les verbes pour indiquer un chemin, à l'impératif.",
+      "À travers un devoir noté, il demande une recherche sur l’histoire de la ville de Paris et d’une autre grande ville française.",
+      "À travers une évaluation formative, l'enseignant leur demande de situer certains lieux, pour vérifier s'ils peuvent les situer dans l’espace."
+    ]
+  },
+  {
+    "id": "ebf-2024-60",
+    "y": 2024,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances/q/2024-60.webp", "/ecep/eb-frances/q/2024-60-b.webp"],
+    "v": "ok",
+    "s": "Laquelle des activités suivantes correspond à une approche actionnelle dans l’enseignement du français?",
+    "o": [
+      "Les élèves font une évaluation sur les contenus grammaticaux de toute l’année.",
+      "En classe, les élèves produisent un dialogue écrit entre un vendeur et un client dans un magasin.",
+      "Les élèves lisent un texte. Ils produisent des questions sur ce texte qu'ils posent à leurs camarades.",
+      "Pour fêter les anniversaires de la classe, les élèves organisent un déjeuner. En groupe, ils réalisent les différentes tâches que ce projet implique."
+    ]
+  }
 ]

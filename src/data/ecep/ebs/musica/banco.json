@@ -3042,6 +3042,7 @@
       "Se basa en una frase con antecedente y consecuente.",
       "Consiste en la ejecución de seis semifrases consecutivas."
     ],
+    "au": ["/ecep/eb-musica/a/2020-t1.mp3"],
     "g": "ebu-r2019-19",
     "rep": [2019, 2020, 2021]
   },
@@ -3056,6 +3057,7 @@
     "v": "ok",
     "s": "¿Qué tipo de procedimiento de desarrollo musical se observa en el fragmento del track 2? (Escuche el track 2 en el reproductor mp3).",
     "o": ["Repetición.", "Variación.", "Imitación.", "Progresión."],
+    "au": ["/ecep/eb-musica/a/2020-t2.mp3"],
     "g": "ebu-r2019-20",
     "rep": [2019, 2020, 2021, 2022]
   },
@@ -3134,6 +3136,7 @@
       "Fiesta religiosa con cantores a lo divino.",
       "Fiesta del convido, del pueblo Lican Antai."
     ],
+    "au": ["/ecep/eb-musica/a/2020-t3.mp3"],
     "g": "ebu-r2019-25",
     "rep": [2019, 2020, 2021]
   },
@@ -3175,6 +3178,7 @@
     "v": "ok",
     "s": "¿Cómo se llama el instrumento que acompaña a la guitarra en el audio del track 4? (Escuche el track 4 en el reproductor mp3).",
     "o": ["Rabel.", "Viela.", "Bajuela.", "Violín."],
+    "au": ["/ecep/eb-musica/a/2020-t4.mp3"],
     "g": "ebu-r2019-28",
     "rep": [2019, 2020]
   },
@@ -3220,6 +3224,7 @@
       "Altiplano central boliviano.",
       "Costa caribe colombiana."
     ],
+    "au": ["/ecep/eb-musica/a/2020-t5.mp3"],
     "g": "ebu-r2019-31",
     "rep": [2019, 2020]
   },
@@ -3234,6 +3239,7 @@
     "v": "ok",
     "s": "¿A qué género musical chileno corresponde el audio presente en el track 6? (Escuche el track 6 en el reproductor mp3).",
     "o": ["Cueca nortina.", "Huayno.", "Cachimbo.", "Mazamorra."],
+    "au": ["/ecep/eb-musica/a/2020-t6.mp3"],
     "g": "ebu-r2019-32",
     "rep": [2019, 2020]
   },
@@ -3385,6 +3391,7 @@
       "Introducir a los personajes que participarán en el aria que prosigue a la sección musical escuchada.",
       "Otorgar continuidad lírica a los distintos actos en un musical."
     ],
+    "au": ["/ecep/eb-musica/a/2020-t7.mp3"],
     "g": "ebu-r2019-41",
     "rep": [2019, 2020]
   },
@@ -3404,6 +3411,7 @@
       "La voz femenina improvisa cuatro compases y termina en la “dominante”, luego la voz masculina improvisa cuatro compases y termina en “tónica”.",
       "Ambas voces improvisan sobre una base armónica tradicional de blues, las cuales se reparten de manera equitativa, primero la voz femenina y luego la masculina."
     ],
+    "au": ["/ecep/eb-musica/a/2020-t8.mp3"],
     "g": "ebu-r2019-42",
     "rep": [2019, 2020, 2021, 2022]
   },
@@ -3423,6 +3431,7 @@
       "Siglo XIX, poema sinfónico para coro y orquesta.",
       "Siglo XIX, oratorio para coro y orquesta sinfónica."
     ],
+    "au": ["/ecep/eb-musica/a/2020-t9.mp3"],
     "g": "ebu-r2019-43",
     "rep": [2019, 2020, 2021]
   },
@@ -4937,7 +4946,8 @@
     "img": ["/ecep/eb-musica/q/2022-19.webp"],
     "v": "ok",
     "s": "¿Qué elemento de articulación musical predomina en el audio del track 1? (Escuche el track 1 en el reproductor mp3)",
-    "o": ["Legato.", "Portato.", "Marcato.", "Glissando."]
+    "o": ["Legato.", "Portato.", "Marcato.", "Glissando."],
+    "au": ["/ecep/eb-musica/a/2022-t1.mp3"]
   },
   {
     "id": "ebu-2022-20",
@@ -4950,6 +4960,7 @@
     "v": "ok",
     "s": "¿Cuál es el diseño melódico de las alturas ejecutadas por la cantante en el track 2? (Escuche el track 2 en el reproductor mp3)",
     "o": ["Ascendente.", "Ondulante.", "Progresivo.", "Continuo."],
+    "au": ["/ecep/eb-musica/a/2022-t2.mp3"],
     "g": "ebu-r2017-14",
     "rep": [2017, 2021, 2022]
   },
@@ -5694,7 +5705,8 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-musica/q/2024-11.webp"],
-    "v": "ok"
+    "v": "ok",
+    "au": ["/ecep/eb-musica/a/2024-a1.mp3"]
   },
   {
     "id": "ebu-2024-12",
@@ -5723,7 +5735,8 @@
     "img": ["/ecep/eb-musica/q/2024-13.webp"],
     "v": "ok",
     "s": "Escuchar audio N°2 ¿A qué registro vocal corresponde el coro que puede escucharse en el siguiente audio?",
-    "o": ["Sopranos.", "Voces mixtas.", "Voces blancas.", "Voz de cabeza."]
+    "o": ["Sopranos.", "Voces mixtas.", "Voces blancas.", "Voz de cabeza."],
+    "au": ["/ecep/eb-musica/a/2024-a2.mp3"]
   },
   {
     "id": "ebu-2024-14",
@@ -6096,7 +6109,8 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-musica/q/2024-40.webp"],
-    "v": "ok"
+    "v": "ok",
+    "au": ["/ecep/eb-musica/a/2024-a3.mp3"]
   },
   {
     "id": "ebu-2024-41",
