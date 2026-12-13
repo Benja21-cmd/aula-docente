@@ -169,4 +169,13 @@ export const SPECIALTIES: Specialty[] = [
     active: true,
     resumen: { preguntas: 414, desde: 2017, hasta: 2024, ejes: 4 },
   },
+  {
+    id: "parvularia",
+    name: "Educación Parvularia",
+    short: "Parvularia",
+    level: "Educación Parvularia",
+    nivel: "parvularia",
+    active: true,
+    resumen: { preguntas: 394, desde: 2017, hasta: 2024, ejes: 5 },
+  },
 ];

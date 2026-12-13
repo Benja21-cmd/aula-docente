@@ -380,4 +380,51 @@ export const AREAS_EBS: Record<string, Area[]> = {
     },
     ENSENANZA("Religión Evangélica"),
   ],
+  parvularia: [
+    {
+      id: "fundamentos",
+      nombre: "Currículum, fundamentos, políticas y normativas",
+      corto: "Currículum y normativa",
+      descripcion:
+        "Bases Curriculares, principios pedagógicos, ambientes de aprendizaje, institucionalidad y leyes de la Educación Parvularia.",
+      hue: 215,
+      icono: "landmark",
+    },
+    {
+      id: "desarrollo",
+      nombre: "Desarrollo integral de niñas y niños",
+      corto: "Desarrollo integral",
+      descripcion:
+        "Desarrollo cognitivo, socioemocional y psicomotor, apego, bienestar y teorías del desarrollo infantil.",
+      hue: 340,
+      icono: "compass",
+    },
+    {
+      id: "personal",
+      nombre: "Desarrollo Personal y Social",
+      corto: "Personal y social",
+      descripcion:
+        "Identidad y Autonomía, Corporalidad y Movimiento, y Convivencia y Ciudadanía: estrategias de enseñanza y evaluación.",
+      hue: 40,
+      icono: "users",
+    },
+    {
+      id: "comunicacion",
+      nombre: "Comunicación Integral",
+      corto: "Comunicación",
+      descripcion:
+        "Lenguaje verbal (oral y escrito, conciencia fonológica) y Lenguajes Artísticos: estrategias de enseñanza y evaluación.",
+      hue: 20,
+      icono: "pen",
+    },
+    {
+      id: "entorno",
+      nombre: "Interacción y comprensión del entorno",
+      corto: "Entorno",
+      descripcion:
+        "Exploración del entorno natural y sociocultural, y Pensamiento Matemático: estrategias de enseñanza y evaluación.",
+      hue: 150,
+      icono: "flask",
+    },
+  ],
 };

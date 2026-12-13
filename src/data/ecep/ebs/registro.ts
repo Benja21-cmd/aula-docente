@@ -1,7 +1,7 @@
 import type { Area } from "../areas";
 import { AREAS_EBS } from "./areas";
 
-/** Especialidades de Educación Básica de segundo ciclo: todas comparten la misma estructura de datos. */
+/** Especialidades de Educación Básica de segundo ciclo (y Parvularia, que usa el mismo formato): todas comparten la misma estructura de datos. */
 export interface EbsInfo {
   /** Identificador de la especialidad (el que se guarda en la URL y en el almacenamiento). */
   id: string;
@@ -36,6 +36,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "ebv",
     explicaciones: false,
   },
+  { id: "parvularia", slug: "parvularia", prefijo: "epp", explicaciones: false },
 ];
 
 export const ebsPorId = (id: string): EbsInfo | undefined => EBS.find((e) => e.id === id);

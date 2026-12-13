@@ -94,7 +94,7 @@ export const nivelPorId = (id: NivelId) => NIVELES.find((n) => n.id === id);
  * Referencia del listado: ProfeIA (profeia.cl/asignaturas), a cotejar con el oficial del CPEIP.
  */
 export const PROXIMAMENTE: Record<NivelId, string[]> = {
-  parvularia: ["Educación Parvularia"],
+  parvularia: [],
   basica: [],
   media: [
     "Lengua y Literatura",
