@@ -9,7 +9,8 @@
     "img": ["/ecep/eb-ingles/q/2017-01.webp"],
     "v": "ok",
     "s": "According to the text, which option can replace the expression “strive for”?",
-    "o": ["Run for", "Seek for", "Call for", "Make for"]
+    "o": ["Run for", "Seek for", "Call for", "Make for"],
+    "au": ["/ecep/eb-ingles/a/2017-t1.mp3"]
   },
   {
     "id": "ebi-2017-02",
@@ -22,7 +23,7 @@
     "v": "ok",
     "s": "In relation to the audio text, which alternative can replace the expression “slam dunk”?",
     "o": ["Option", "Amount", "Success", "Balance"],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2017-t1.mp3"]
   },
   {
     "id": "ebi-2017-03",
@@ -34,7 +35,8 @@
     "img": ["/ecep/eb-ingles/q/2017-03.webp", "/ecep/eb-ingles/q/2017-03-b.webp"],
     "v": "ok",
     "s": "According to the text, which option can replace the expression “bang for the buck”?",
-    "o": ["Benefit", "Protection", "Nutrient", "Health"]
+    "o": ["Benefit", "Protection", "Nutrient", "Health"],
+    "au": ["/ecep/eb-ingles/a/2017-t1.mp3"]
   },
   {
     "id": "ebi-2017-04",
@@ -49,7 +51,7 @@
     "o": ["He is ironic.", "He is serious.", "He is doubtful.", "He is confused."],
     "g": "ebi-r2017-04",
     "rep": [2017, 2020],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2017-t2.mp3"]
   },
   {
     "id": "ebi-2017-05",
@@ -59,7 +61,8 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ingles/q/2017-05.webp", "/ecep/eb-ingles/q/2017-05-b.webp"],
-    "v": "ok"
+    "v": "ok",
+    "au": ["/ecep/eb-ingles/a/2017-t2.mp3"]
   },
   {
     "id": "ebi-2017-06",
@@ -77,7 +80,7 @@
       "Because his condition only allowed him to play auxiliary instruments.",
       "Because his disease prevented him from marching along with the band."
     ],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2017-t3.mp3"]
   },
   {
     "id": "ebi-2017-07",
@@ -94,7 +97,8 @@
       "It has been a drawback to accomplish new dreams.",
       "It has been an obstacle in his personal development.",
       "It has given him the opportunity to develop new skills."
-    ]
+    ],
+    "au": ["/ecep/eb-ingles/a/2017-t3.mp3"]
   },
   {
     "id": "ebi-2017-08",
@@ -114,7 +118,7 @@
     ],
     "g": "ebi-r2017-08",
     "rep": [2017, 2018],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2017-t4.mp3"]
   },
   {
     "id": "ebi-2017-09",
@@ -133,7 +137,8 @@
       "She still likes the sculpture and she believes that everyone should visit it."
     ],
     "g": "ebi-r2017-09",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018],
+    "au": ["/ecep/eb-ingles/a/2017-t4.mp3"]
   },
   {
     "id": "ebi-2017-10",
@@ -153,7 +158,7 @@
     ],
     "g": "ebi-r2017-10",
     "rep": [2017, 2018],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2017-t4.mp3"]
   },
   {
     "id": "ebi-2017-11",
@@ -173,7 +178,7 @@
     ],
     "g": "ebi-r2017-11",
     "rep": [2017, 2018],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2017-t5.mp3"]
   },
   {
     "id": "ebi-2017-12",
@@ -193,7 +198,7 @@
     ],
     "g": "ebi-r2017-12",
     "rep": [2017, 2018],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2017-t5.mp3"]
   },
   {
     "id": "ebi-2017-13",
@@ -211,7 +216,7 @@
       "To persuade people to change their lifestyle to more sustainable practices.",
       "To describe the process of how to transform a piece of cotton into a T-shirt."
     ],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2017-t6.mp3"]
   },
   {
     "id": "ebi-2017-14",
@@ -228,7 +233,8 @@
       "Because the process behind the production of a T-shirt is questionable.",
       "Because T-shirts are the most popular piece of garment donated to the poor.",
       "Because about 12,5 million people are involved in the manufacturing of T-shirts in the world."
-    ]
+    ],
+    "au": ["/ecep/eb-ingles/a/2017-t6.mp3"]
   },
   {
     "id": "ebi-2017-15",
@@ -241,7 +247,7 @@
     "v": "ok",
     "s": "in relation to the audio text, which of the following options orders the next events in Hemingway’s life?\n1. He was part of a selective artistic group in Europe. 2. He became an international reporter. 3. He was wounded in the war. 4. He was nominated for a Pulitzer Prize.",
     "o": ["2 - 1 - 4 - 3", "3 - 1 - 2 - 4", "2 - 1 - 3 - 4", "3 - 2 - 1 - 4"],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2017-t7.mp3"]
   },
   {
     "id": "ebi-2017-16",
@@ -258,7 +264,8 @@
       "To narrate Hemingway’s experiences as a war reporter.",
       "To speak of Hemingway’s life, pointing out some of his literary works.",
       "To describe Hemingway’s life, making references to all his literary contributions."
-    ]
+    ],
+    "au": ["/ecep/eb-ingles/a/2017-t7.mp3"]
   },
   {
     "id": "ebi-2017-17",
@@ -275,7 +282,8 @@
       "They were both popular novels published in the 1920’s. However, the second one inspired more novels than the first one.",
       "Although the first one was iconic and influenced other authors, they were both equally popular when they were published.",
       "They are both iconic novels. However, the second one was more realistic since it was based on Hemingway’s real life episodes."
-    ]
+    ],
+    "au": ["/ecep/eb-ingles/a/2017-t7.mp3"]
   },
   {
     "id": "ebi-2017-18",
@@ -946,7 +954,8 @@
       "He wants to find a higher being.",
       "He believes consolation comes from life.",
       "He provides comfort to ungrounded people."
-    ]
+    ],
+    "au": ["/ecep/eb-ingles/a/2018-t1.mp3"]
   },
   {
     "id": "ebi-2018-02",
@@ -964,7 +973,7 @@
       "Responsible, since people expect him to be happy all the time.",
       "Tired with the fact that being the happiest man is a responsibility."
     ],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2018-t1.mp3"]
   },
   {
     "id": "ebi-2018-03",
@@ -982,7 +991,7 @@
       "People are brought up to avoid joking and laughing about ethnic backgrounds.",
       "People get along very well though they laugh and joke with and about other ethnic groups."
     ],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2018-t1.mp3"]
   },
   {
     "id": "ebi-2018-04",
@@ -1000,7 +1009,7 @@
       "They do not have grounded lives as happiness guides them.",
       "They believe in a higher being that comforts and guides them."
     ],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2018-t1.mp3"]
   },
   {
     "id": "ebi-2018-05",
@@ -1012,7 +1021,8 @@
     "img": ["/ecep/eb-ingles/q/2018-05.webp"],
     "v": "ok",
     "s": "Which of the following words is similar in meaning to the phrase vanishing forever, mentioned by the girl in the passage?",
-    "o": ["Dying", "Killing", "Dissolving", "Dispersing"]
+    "o": ["Dying", "Killing", "Dissolving", "Dispersing"],
+    "au": ["/ecep/eb-ingles/a/2018-t2.mp3"]
   },
   {
     "id": "ebi-2018-06",
@@ -1029,7 +1039,8 @@
       "They have something to say about environmental issues.",
       "They have no fears when it comes to fight for their country.",
       "They were sponsored by an international environmental organization."
-    ]
+    ],
+    "au": ["/ecep/eb-ingles/a/2018-t2.mp3"]
   },
   {
     "id": "ebi-2018-07",
@@ -1041,7 +1052,8 @@
     "img": ["/ecep/eb-ingles/q/2018-07.webp"],
     "v": "ok",
     "s": "According to the passage, which of the following is certainly part of the audience of this conference?",
-    "o": ["Families.", "Global committees.", "Environmentalists.", "Government delegates."]
+    "o": ["Families.", "Global committees.", "Environmentalists.", "Government delegates."],
+    "au": ["/ecep/eb-ingles/a/2018-t2.mp3"]
   },
   {
     "id": "ebi-2018-08",
@@ -1058,7 +1070,8 @@
       "There are animals left that go nowhere.",
       "There are places where animals cannot go.",
       "There is no place where animals can go anymore."
-    ]
+    ],
+    "au": ["/ecep/eb-ingles/a/2018-t2.mp3"]
   },
   {
     "id": "ebi-2018-09",
@@ -1078,7 +1091,7 @@
     ],
     "g": "ebi-r2017-08",
     "rep": [2017, 2018],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2018-t3.mp3"]
   },
   {
     "id": "ebi-2018-10",
@@ -1097,7 +1110,8 @@
       "She still likes the sculpture and she believes that everyone should visit it."
     ],
     "g": "ebi-r2017-09",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018],
+    "au": ["/ecep/eb-ingles/a/2018-t3.mp3"]
   },
   {
     "id": "ebi-2018-11",
@@ -1117,7 +1131,7 @@
     ],
     "g": "ebi-r2017-10",
     "rep": [2017, 2018],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2018-t3.mp3"]
   },
   {
     "id": "ebi-2018-12",
@@ -1136,7 +1150,8 @@
       "They easily learn how to cheat on cameras by identifying where they are mounted."
     ],
     "g": "ebi-r2018-12",
-    "rep": [2018, 2019]
+    "rep": [2018, 2019],
+    "au": ["/ecep/eb-ingles/a/2018-t4.mp3"]
   },
   {
     "id": "ebi-2018-13",
@@ -1155,7 +1170,8 @@
       "She is against the use of cameras to reduce car accidents."
     ],
     "g": "ebi-r2018-13",
-    "rep": [2018, 2019]
+    "rep": [2018, 2019],
+    "au": ["/ecep/eb-ingles/a/2018-t4.mp3"]
   },
   {
     "id": "ebi-2018-14",
@@ -1174,7 +1190,8 @@
       "It is a method that pulls officers away from crime-fighting."
     ],
     "g": "ebi-r2018-14",
-    "rep": [2018, 2019]
+    "rep": [2018, 2019],
+    "au": ["/ecep/eb-ingles/a/2018-t4.mp3"]
   },
   {
     "id": "ebi-2018-15",
@@ -1193,7 +1210,8 @@
       "Cameras are just money makers used unfairly by cash-strapped communities."
     ],
     "g": "ebi-r2018-15",
-    "rep": [2018, 2019]
+    "rep": [2018, 2019],
+    "au": ["/ecep/eb-ingles/a/2018-t4.mp3"]
   },
   {
     "id": "ebi-2018-16",
@@ -1213,7 +1231,7 @@
     ],
     "g": "ebi-r2017-11",
     "rep": [2017, 2018],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2018-t5.mp3"]
   },
   {
     "id": "ebi-2018-17",
@@ -1233,7 +1251,7 @@
     ],
     "g": "ebi-r2017-12",
     "rep": [2017, 2018],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2018-t5.mp3"]
   },
   {
     "id": "ebi-2018-18",
@@ -1897,7 +1915,8 @@
       "Both provide feedback about different measurements implemented to solve pollution."
     ],
     "g": "ebi-r2019-01",
-    "rep": [2019, 2020, 2021]
+    "rep": [2019, 2020, 2021],
+    "au": ["/ecep/eb-ingles/a/2019-t1.mp3"]
   },
   {
     "id": "ebi-2019-02",
@@ -1909,7 +1928,8 @@
     "img": ["/ecep/eb-ingles/q/2019-02.webp"],
     "v": "ok",
     "s": "What is the second speaker’s (man’s) attitude about our role in relation to pollution?",
-    "o": ["Hope.", "Motivation.", "Commitment.", "Persuasion."]
+    "o": ["Hope.", "Motivation.", "Commitment.", "Persuasion."],
+    "au": ["/ecep/eb-ingles/a/2019-t1.mp3"]
   },
   {
     "id": "ebi-2019-03",
@@ -1928,7 +1948,8 @@
       "That we, human beings, are the main source of urban pollution."
     ],
     "g": "ebi-r2019-03",
-    "rep": [2019, 2020, 2021]
+    "rep": [2019, 2020, 2021],
+    "au": ["/ecep/eb-ingles/a/2019-t1.mp3"]
   },
   {
     "id": "ebi-2019-04",
@@ -1948,7 +1969,7 @@
     ],
     "g": "ebi-r2019-04",
     "rep": [2019, 2020],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2019-t1.mp3"]
   },
   {
     "id": "ebi-2019-05",
@@ -1960,7 +1981,8 @@
     "img": ["/ecep/eb-ingles/q/2019-05.webp"],
     "v": "ok",
     "s": "Who is this text most probably addressed to?",
-    "o": ["Population in general.", "Farmers.", "Oceanographers.", "Company owners."]
+    "o": ["Population in general.", "Farmers.", "Oceanographers.", "Company owners."],
+    "au": ["/ecep/eb-ingles/a/2019-t1.mp3"]
   },
   {
     "id": "ebi-2019-06",
@@ -1979,7 +2001,8 @@
       "It is the fifth force of nature."
     ],
     "g": "ebi-r2019-06",
-    "rep": [2019, 2020]
+    "rep": [2019, 2020],
+    "au": ["/ecep/eb-ingles/a/2019-t2.mp3"]
   },
   {
     "id": "ebi-2019-07",
@@ -1999,7 +2022,7 @@
     ],
     "g": "ebi-r2019-07",
     "rep": [2019, 2020],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2019-t2.mp3"]
   },
   {
     "id": "ebi-2019-08",
@@ -2019,7 +2042,7 @@
     ],
     "g": "ebi-r2019-08",
     "rep": [2019, 2020],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2019-t2.mp3"]
   },
   {
     "id": "ebi-2019-09",
@@ -2037,7 +2060,7 @@
       "To inform about the role dark universe plays in the cosmos.",
       "To invite readers to do further research about dark matter."
     ],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2019-t2.mp3"]
   },
   {
     "id": "ebi-2019-10",
@@ -2056,7 +2079,8 @@
       "They easily learn how to cheat on cameras by identifying where they are mounted."
     ],
     "g": "ebi-r2018-12",
-    "rep": [2018, 2019]
+    "rep": [2018, 2019],
+    "au": ["/ecep/eb-ingles/a/2019-t3.mp3"]
   },
   {
     "id": "ebi-2019-11",
@@ -2075,7 +2099,8 @@
       "She is against the use of cameras to reduce car accidents."
     ],
     "g": "ebi-r2018-13",
-    "rep": [2018, 2019]
+    "rep": [2018, 2019],
+    "au": ["/ecep/eb-ingles/a/2019-t3.mp3"]
   },
   {
     "id": "ebi-2019-12",
@@ -2094,7 +2119,8 @@
       "It is a method that pulls officers away from crime-fighting."
     ],
     "g": "ebi-r2018-14",
-    "rep": [2018, 2019]
+    "rep": [2018, 2019],
+    "au": ["/ecep/eb-ingles/a/2019-t3.mp3"]
   },
   {
     "id": "ebi-2019-13",
@@ -2113,7 +2139,8 @@
       "Cameras are just money makers used unfairly by cash-strapped communities."
     ],
     "g": "ebi-r2018-15",
-    "rep": [2018, 2019]
+    "rep": [2018, 2019],
+    "au": ["/ecep/eb-ingles/a/2019-t3.mp3"]
   },
   {
     "id": "ebi-2019-14",
@@ -2125,7 +2152,8 @@
     "img": ["/ecep/eb-ingles/q/2019-14.webp"],
     "v": "ok",
     "s": "When the speaker refers to the reason why Parkour is practiced, which of the following categories is she referring to?",
-    "o": ["Opinion.", "Argument.", "Evidence.", "Fact."]
+    "o": ["Opinion.", "Argument.", "Evidence.", "Fact."],
+    "au": ["/ecep/eb-ingles/a/2019-t4.mp3"]
   },
   {
     "id": "ebi-2019-15",
@@ -2144,7 +2172,8 @@
       "It is a training method used to strengthen body and mind by overcoming obstacles."
     ],
     "g": "ebi-r2019-15",
-    "rep": [2019, 2020]
+    "rep": [2019, 2020],
+    "au": ["/ecep/eb-ingles/a/2019-t4.mp3"]
   },
   {
     "id": "ebi-2019-16",
@@ -2162,7 +2191,7 @@
       "To describe what Parkour is about.",
       "To say why Parkour may be useful."
     ],
-    "sa": 1
+    "au": ["/ecep/eb-ingles/a/2019-t4.mp3"]
   },
   {
     "id": "ebi-2019-17",
