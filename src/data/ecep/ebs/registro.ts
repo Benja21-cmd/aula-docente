@@ -113,6 +113,12 @@ export const EBS: EbsInfo[] = [
     prefijo: "edt",
     explicaciones: false,
   },
+  {
+    id: "tea-especial",
+    slug: "tea-especial",
+    prefijo: "eds",
+    explicaciones: false,
+  },
 ];
 
 export const ebsPorId = (id: string): EbsInfo | undefined => EBS.find((e) => e.id === id);

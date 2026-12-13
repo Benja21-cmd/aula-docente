@@ -1,4 +1,5 @@
 import type { Area } from "../areas";
+import { TEMARIOS_ESPECIAL, type TemarioEspecial } from "./temarios-especial";
 
 /**
  * Ejes de las especialidades de Educación Básica de segundo ciclo. Siguen los dominios del temario
@@ -699,63 +700,60 @@ AREAS_EBS["religion-catolica-media"] = AREAS_EBS["religion-catolica"] ?? [];
 AREAS_EBS["religion-evangelica-media"] = AREAS_EBS["religion-evangelica"] ?? [];
 
 /**
- * Ejes de las pruebas de Educación Especial. Las cinco especialidades comparten la misma estructura:
- * un bloque común de fundamentos y normativa, y los demás ejes se aplican a cada discapacidad.
+ * Ejes de las pruebas de Educación Especial. Siguen los cuatro subdominios del temario oficial 2026 del
+ * CPEIP, que son los mismos para las siete especialidades: fundamentos, normativa, caracterización y
+ * necesidades de apoyo, y condiciones y estrategias para la participación y el aprendizaje.
  */
-const EJES_ESPECIAL: Area[] = [
+const ejesEspecial = (t: TemarioEspecial): Area[] => [
   {
     id: "fundamentos",
-    nombre: "Fundamentos, enfoques y normativa",
+    nombre: "Fundamentos de la Educación Especial",
     corto: "Fundamentos",
     descripcion:
-      "Modelo biopsicosocial, enfoque ecológico funcional, DUA, inclusión y los decretos y leyes que regulan la educación especial.",
+      "Modelo biopsicosocial, enfoque ecológico funcional, evolución de la Educación Especial, educación inclusiva y aportes de las normativas.",
     hue: 215,
     icono: "landmark",
+    temario: [
+      { titulo: "Dominio 1.1 · Fundamentos de la Educación Especial", items: t.fundamentos },
+    ],
   },
   {
-    id: "evaluacion",
-    nombre: "Evaluación y diagnóstico",
-    corto: "Evaluación",
+    id: "normativa",
+    nombre: "Normativa y orientaciones de la política vigente",
+    corto: "Normativa",
     descripcion:
-      "Evaluación diagnóstica integral, instrumentos, criterios de ingreso al PIE, reevaluación y uso de los resultados.",
+      "Decreto 170/09, Decreto 83/15, evaluación diagnóstica integral, trabajo colaborativo del equipo de aula y gestión del currículum.",
     hue: 145,
-    icono: "clipboard",
+    icono: "contract",
+    temario: [
+      {
+        titulo:
+          "Dominio 1.2 · Normativa y orientaciones para la implementación de la política vigente",
+        items: t.normativa,
+      },
+    ],
   },
   {
-    id: "curriculo",
-    nombre: "Currículo, adecuaciones y planificación",
-    corto: "Currículo",
+    id: "caracterizacion",
+    nombre: "Caracterización y necesidades de apoyo",
+    corto: "Caracterización",
     descripcion:
-      "Diversificación de la enseñanza, adecuaciones curriculares, planes de apoyo y planificación con co-docencia.",
+      "Quiénes son los estudiantes, qué barreras enfrentan, cómo se evalúan y en qué ámbitos requieren apoyo, desde una mirada multidimensional.",
     hue: 25,
-    icono: "book",
+    icono: "clipboard",
+    temario: [{ titulo: `Dominio 2.1 · ${t.tituloCaracterizacion}`, items: t.caracterizacion }],
   },
   {
-    id: "especifico",
-    nombre: "Apoyos propios de cada discapacidad",
-    corto: "Apoyos específicos",
+    id: "estrategias",
+    nombre: "Estrategias para la participación y el aprendizaje",
+    corto: "Estrategias",
     descripcion:
-      "Características de los estudiantes, recursos, sistemas de comunicación y estrategias propias de cada discapacidad o dificultad.",
+      "Condiciones, apoyos y estrategias pedagógicas para enseñar, evaluar y diversificar con estos estudiantes, junto a la familia y la comunidad.",
     hue: 310,
     icono: "users",
-  },
-  {
-    id: "colaboracion",
-    nombre: "Familia, equipo y comunidad",
-    corto: "Familia y equipo",
-    descripcion:
-      "Trabajo colaborativo del equipo de aula, participación de la familia, redes de apoyo y transición a la vida adulta.",
-    hue: 55,
-    icono: "compass",
+    temario: [{ titulo: `Dominio 2.2 · ${t.tituloEstrategias}`, items: t.estrategias }],
   },
 ];
-for (const id of [
-  "tel-especial",
-  "dea-especial",
-  "discapacidad-intelectual",
-  "discapacidad-auditiva",
-  "discapacidad-visual",
-  "discapacidad-multiple",
-]) {
-  AREAS_EBS[id] = EJES_ESPECIAL;
+for (const [id, temario] of Object.entries(TEMARIOS_ESPECIAL)) {
+  AREAS_EBS[id] = ejesEspecial(temario);
 }

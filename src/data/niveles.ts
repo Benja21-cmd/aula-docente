@@ -97,7 +97,7 @@ export const PROXIMAMENTE: Record<NivelId, string[]> = {
   parvularia: [],
   basica: [],
   media: [],
-  especial: ["Trastorno del Espectro Autista"],
+  especial: [],
   tp: [
     "Acuicultura",
     "Agropecuaria (Agricultura)",

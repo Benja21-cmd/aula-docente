@@ -3,7 +3,7 @@
   "id": "eda-2017-01",
   "y": 2017,
   "n": 1,
-  "a": "curriculo",
+  "a": "caracterizacion",
   "m": "h",
   "c": 2,
   "img": [
@@ -26,7 +26,7 @@
   "id": "eda-2017-02",
   "y": 2017,
   "n": 2,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -45,7 +45,7 @@
   "id": "eda-2017-03",
   "y": 2017,
   "n": 3,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -70,7 +70,7 @@
   "id": "eda-2017-04",
   "y": 2017,
   "n": 4,
-  "a": "especifico",
+  "a": "caracterizacion",
   "m": "t",
   "c": 2,
   "img": [
@@ -89,7 +89,7 @@
   "id": "eda-2017-05",
   "y": 2017,
   "n": 5,
-  "a": "evaluacion",
+  "a": "caracterizacion",
   "m": "t",
   "c": 0,
   "img": [
@@ -108,7 +108,7 @@
   "id": "eda-2017-06",
   "y": 2017,
   "n": 6,
-  "a": "especifico",
+  "a": "fundamentos",
   "m": "t",
   "c": 1,
   "img": [
@@ -133,7 +133,7 @@
   "id": "eda-2017-07",
   "y": 2017,
   "n": 7,
-  "a": "curriculo",
+  "a": "caracterizacion",
   "m": "t",
   "c": 0,
   "img": [
@@ -158,7 +158,7 @@
   "id": "eda-2017-08",
   "y": 2017,
   "n": 8,
-  "a": "especifico",
+  "a": "caracterizacion",
   "m": "t",
   "c": 2,
   "img": [
@@ -177,7 +177,7 @@
   "id": "eda-2017-09",
   "y": 2017,
   "n": 9,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "h",
   "c": 1,
   "img": [
@@ -206,7 +206,7 @@
   "id": "eda-2017-10",
   "y": 2017,
   "n": 10,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "i",
   "c": 0,
   "img": [
@@ -218,7 +218,7 @@
   "id": "eda-2017-11",
   "y": 2017,
   "n": 11,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -243,7 +243,7 @@
   "id": "eda-2017-12",
   "y": 2017,
   "n": 12,
-  "a": "colaboracion",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -262,7 +262,7 @@
   "id": "eda-2017-13",
   "y": 2017,
   "n": 13,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -286,7 +286,7 @@
   "id": "eda-2017-14",
   "y": 2017,
   "n": 14,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -305,7 +305,7 @@
   "id": "eda-2017-15",
   "y": 2017,
   "n": 15,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -329,7 +329,7 @@
   "id": "eda-2017-16",
   "y": 2017,
   "n": 16,
-  "a": "curriculo",
+  "a": "normativa",
   "m": "t",
   "c": 0,
   "img": [
@@ -348,7 +348,7 @@
   "id": "eda-2017-17",
   "y": 2017,
   "n": 17,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -372,7 +372,7 @@
   "id": "eda-2017-18",
   "y": 2017,
   "n": 18,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -397,7 +397,7 @@
   "id": "eda-2017-19",
   "y": 2017,
   "n": 19,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -421,7 +421,7 @@
   "id": "eda-2017-20",
   "y": 2017,
   "n": 20,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -446,7 +446,7 @@
   "id": "eda-2017-21",
   "y": 2017,
   "n": 21,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -465,7 +465,7 @@
   "id": "eda-2017-22",
   "y": 2017,
   "n": 22,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -484,7 +484,7 @@
   "id": "eda-2017-23",
   "y": 2017,
   "n": 23,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -508,7 +508,7 @@
   "id": "eda-2017-24",
   "y": 2017,
   "n": 24,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -527,7 +527,7 @@
   "id": "eda-2017-25",
   "y": 2017,
   "n": 25,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -546,7 +546,7 @@
   "id": "eda-2017-26",
   "y": 2017,
   "n": 26,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -565,7 +565,7 @@
   "id": "eda-2017-27",
   "y": 2017,
   "n": 27,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -590,7 +590,7 @@
   "id": "eda-2017-28",
   "y": 2017,
   "n": 28,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -609,7 +609,7 @@
   "id": "eda-2017-29",
   "y": 2017,
   "n": 29,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -634,7 +634,7 @@
   "id": "eda-2017-30",
   "y": 2017,
   "n": 30,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -659,7 +659,7 @@
   "id": "eda-2017-31",
   "y": 2017,
   "n": 31,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -684,7 +684,7 @@
   "id": "eda-2017-32",
   "y": 2017,
   "n": 32,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -703,7 +703,7 @@
   "id": "eda-2017-33",
   "y": 2017,
   "n": 33,
-  "a": "evaluacion",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -728,7 +728,7 @@
   "id": "eda-2017-34",
   "y": 2017,
   "n": 34,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -747,7 +747,7 @@
   "id": "eda-2017-35",
   "y": 2017,
   "n": 35,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -766,7 +766,7 @@
   "id": "eda-2017-36",
   "y": 2017,
   "n": 36,
-  "a": "colaboracion",
+  "a": "caracterizacion",
   "m": "t",
   "c": 1,
   "img": [
@@ -791,7 +791,7 @@
   "id": "eda-2017-37",
   "y": 2017,
   "n": 37,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -810,7 +810,7 @@
   "id": "eda-2017-38",
   "y": 2017,
   "n": 38,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -834,7 +834,7 @@
   "id": "eda-2017-39",
   "y": 2017,
   "n": 39,
-  "a": "evaluacion",
+  "a": "caracterizacion",
   "m": "t",
   "c": 2,
   "img": [
@@ -853,7 +853,7 @@
   "id": "eda-2017-40",
   "y": 2017,
   "n": 40,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -872,7 +872,7 @@
   "id": "eda-2017-41",
   "y": 2017,
   "n": 41,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -891,7 +891,7 @@
   "id": "eda-2017-42",
   "y": 2017,
   "n": 42,
-  "a": "especifico",
+  "a": "fundamentos",
   "m": "t",
   "c": 0,
   "img": [
@@ -916,7 +916,7 @@
   "id": "eda-2017-43",
   "y": 2017,
   "n": 43,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -935,7 +935,7 @@
   "id": "eda-2017-44",
   "y": 2017,
   "n": 44,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -954,7 +954,7 @@
   "id": "eda-2017-45",
   "y": 2017,
   "n": 45,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -973,7 +973,7 @@
   "id": "eda-2017-46",
   "y": 2017,
   "n": 46,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -992,7 +992,7 @@
   "id": "eda-2017-47",
   "y": 2017,
   "n": 47,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "t",
   "c": 0,
   "img": [
@@ -1011,7 +1011,7 @@
   "id": "eda-2017-48",
   "y": 2017,
   "n": 48,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "t",
   "c": 2,
   "img": [
@@ -1036,7 +1036,7 @@
   "id": "eda-2017-49",
   "y": 2017,
   "n": 49,
-  "a": "evaluacion",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -1055,7 +1055,7 @@
   "id": "eda-2017-50",
   "y": 2017,
   "n": 50,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "t",
   "c": 1,
   "img": [
@@ -1074,7 +1074,7 @@
   "id": "eda-2017-51",
   "y": 2017,
   "n": 51,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -1099,7 +1099,7 @@
   "id": "eda-2017-52",
   "y": 2017,
   "n": 52,
-  "a": "especifico",
+  "a": "normativa",
   "m": "t",
   "c": 0,
   "img": [
@@ -1118,7 +1118,7 @@
   "id": "eda-2017-53",
   "y": 2017,
   "n": 53,
-  "a": "curriculo",
+  "a": "normativa",
   "m": "t",
   "c": 1,
   "img": [
@@ -1137,7 +1137,7 @@
   "id": "eda-2017-54",
   "y": 2017,
   "n": 54,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -1156,7 +1156,7 @@
   "id": "eda-2017-55",
   "y": 2017,
   "n": 55,
-  "a": "curriculo",
+  "a": "normativa",
   "m": "t",
   "c": 3,
   "img": [
@@ -1181,7 +1181,7 @@
   "id": "eda-2017-56",
   "y": 2017,
   "n": 56,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -1200,7 +1200,7 @@
   "id": "eda-2017-57",
   "y": 2017,
   "n": 57,
-  "a": "especifico",
+  "a": "normativa",
   "m": "t",
   "c": 0,
   "img": [
@@ -1219,7 +1219,7 @@
   "id": "eda-2017-58",
   "y": 2017,
   "n": 58,
-  "a": "evaluacion",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -1238,7 +1238,7 @@
   "id": "eda-2018-01",
   "y": 2018,
   "n": 1,
-  "a": "especifico",
+  "a": "caracterizacion",
   "m": "t",
   "c": 2,
   "img": [
@@ -1262,7 +1262,7 @@
   "id": "eda-2018-02",
   "y": 2018,
   "n": 2,
-  "a": "especifico",
+  "a": "caracterizacion",
   "m": "h",
   "c": 2,
   "img": [
@@ -1290,7 +1290,7 @@
   "id": "eda-2018-03",
   "y": 2018,
   "n": 3,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -1315,7 +1315,7 @@
   "id": "eda-2018-04",
   "y": 2018,
   "n": 4,
-  "a": "especifico",
+  "a": "caracterizacion",
   "m": "t",
   "c": 2,
   "img": [
@@ -1339,7 +1339,7 @@
   "id": "eda-2018-05",
   "y": 2018,
   "n": 5,
-  "a": "evaluacion",
+  "a": "caracterizacion",
   "m": "t",
   "c": 0,
   "img": [
@@ -1363,7 +1363,7 @@
   "id": "eda-2018-06",
   "y": 2018,
   "n": 6,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -1382,7 +1382,7 @@
   "id": "eda-2018-07",
   "y": 2018,
   "n": 7,
-  "a": "especifico",
+  "a": "fundamentos",
   "m": "t",
   "c": 1,
   "img": [
@@ -1407,7 +1407,7 @@
   "id": "eda-2018-08",
   "y": 2018,
   "n": 8,
-  "a": "curriculo",
+  "a": "caracterizacion",
   "m": "t",
   "c": 0,
   "img": [
@@ -1432,7 +1432,7 @@
   "id": "eda-2018-09",
   "y": 2018,
   "n": 9,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -1456,7 +1456,7 @@
   "id": "eda-2018-10",
   "y": 2018,
   "n": 10,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "h",
   "c": 1,
   "img": [
@@ -1485,7 +1485,7 @@
   "id": "eda-2018-11",
   "y": 2018,
   "n": 11,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -1509,7 +1509,7 @@
   "id": "eda-2018-12",
   "y": 2018,
   "n": 12,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -1534,7 +1534,7 @@
   "id": "eda-2018-13",
   "y": 2018,
   "n": 13,
-  "a": "curriculo",
+  "a": "caracterizacion",
   "m": "t",
   "c": 1,
   "img": [
@@ -1553,7 +1553,7 @@
   "id": "eda-2018-14",
   "y": 2018,
   "n": 14,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "i",
   "c": 2,
   "img": [
@@ -1565,7 +1565,7 @@
   "id": "eda-2018-15",
   "y": 2018,
   "n": 15,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -1584,7 +1584,7 @@
   "id": "eda-2018-16",
   "y": 2018,
   "n": 16,
-  "a": "especifico",
+  "a": "caracterizacion",
   "m": "t",
   "c": 3,
   "img": [
@@ -1608,7 +1608,7 @@
   "id": "eda-2018-17",
   "y": 2018,
   "n": 17,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -1627,7 +1627,7 @@
   "id": "eda-2018-18",
   "y": 2018,
   "n": 18,
-  "a": "evaluacion",
+  "a": "caracterizacion",
   "m": "t",
   "c": 1,
   "img": [
@@ -1651,7 +1651,7 @@
   "id": "eda-2018-19",
   "y": 2018,
   "n": 19,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -1676,7 +1676,7 @@
   "id": "eda-2018-20",
   "y": 2018,
   "n": 20,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -1695,7 +1695,7 @@
   "id": "eda-2018-21",
   "y": 2018,
   "n": 21,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -1714,7 +1714,7 @@
   "id": "eda-2018-22",
   "y": 2018,
   "n": 22,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -1739,7 +1739,7 @@
   "id": "eda-2018-23",
   "y": 2018,
   "n": 23,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -1763,7 +1763,7 @@
   "id": "eda-2018-24",
   "y": 2018,
   "n": 24,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -1787,7 +1787,7 @@
   "id": "eda-2018-25",
   "y": 2018,
   "n": 25,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -1812,7 +1812,7 @@
   "id": "eda-2018-26",
   "y": 2018,
   "n": 26,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -1831,7 +1831,7 @@
   "id": "eda-2018-27",
   "y": 2018,
   "n": 27,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -1855,7 +1855,7 @@
   "id": "eda-2018-28",
   "y": 2018,
   "n": 28,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -1879,7 +1879,7 @@
   "id": "eda-2018-29",
   "y": 2018,
   "n": 29,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -1904,7 +1904,7 @@
   "id": "eda-2018-30",
   "y": 2018,
   "n": 30,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -1929,7 +1929,7 @@
   "id": "eda-2018-31",
   "y": 2018,
   "n": 31,
-  "a": "evaluacion",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -1954,7 +1954,7 @@
   "id": "eda-2018-32",
   "y": 2018,
   "n": 32,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "i",
   "c": 1,
   "img": [
@@ -1966,7 +1966,7 @@
   "id": "eda-2018-33",
   "y": 2018,
   "n": 33,
-  "a": "colaboracion",
+  "a": "caracterizacion",
   "m": "t",
   "c": 1,
   "img": [
@@ -1991,7 +1991,7 @@
   "id": "eda-2018-34",
   "y": 2018,
   "n": 34,
-  "a": "evaluacion",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -2015,7 +2015,7 @@
   "id": "eda-2018-35",
   "y": 2018,
   "n": 35,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -2034,7 +2034,7 @@
   "id": "eda-2018-36",
   "y": 2018,
   "n": 36,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "i",
   "c": 1,
   "img": [
@@ -2046,7 +2046,7 @@
   "id": "eda-2018-37",
   "y": 2018,
   "n": 37,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -2070,7 +2070,7 @@
   "id": "eda-2018-38",
   "y": 2018,
   "n": 38,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -2095,7 +2095,7 @@
   "id": "eda-2018-39",
   "y": 2018,
   "n": 39,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -2119,7 +2119,7 @@
   "id": "eda-2018-40",
   "y": 2018,
   "n": 40,
-  "a": "especifico",
+  "a": "fundamentos",
   "m": "t",
   "c": 0,
   "img": [
@@ -2144,7 +2144,7 @@
   "id": "eda-2018-41",
   "y": 2018,
   "n": 41,
-  "a": "curriculo",
+  "a": "caracterizacion",
   "m": "h",
   "c": 3,
   "img": [
@@ -2172,7 +2172,7 @@
   "id": "eda-2018-42",
   "y": 2018,
   "n": 42,
-  "a": "curriculo",
+  "a": "caracterizacion",
   "m": "t",
   "c": 3,
   "img": [
@@ -2196,7 +2196,7 @@
   "id": "eda-2018-43",
   "y": 2018,
   "n": 43,
-  "a": "fundamentos",
+  "a": "caracterizacion",
   "m": "t",
   "c": 1,
   "img": [
@@ -2220,7 +2220,7 @@
   "id": "eda-2018-44",
   "y": 2018,
   "n": 44,
-  "a": "curriculo",
+  "a": "caracterizacion",
   "m": "t",
   "c": 3,
   "img": [
@@ -2244,7 +2244,7 @@
   "id": "eda-2018-45",
   "y": 2018,
   "n": 45,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -2268,7 +2268,7 @@
   "id": "eda-2018-46",
   "y": 2018,
   "n": 46,
-  "a": "curriculo",
+  "a": "normativa",
   "m": "t",
   "c": 0,
   "img": [
@@ -2292,7 +2292,7 @@
   "id": "eda-2018-47",
   "y": 2018,
   "n": 47,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "t",
   "c": 3,
   "img": [
@@ -2311,7 +2311,7 @@
   "id": "eda-2018-48",
   "y": 2018,
   "n": 48,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "t",
   "c": 1,
   "img": [
@@ -2335,7 +2335,7 @@
   "id": "eda-2018-49",
   "y": 2018,
   "n": 49,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "t",
   "c": 2,
   "img": [
@@ -2354,7 +2354,7 @@
   "id": "eda-2018-50",
   "y": 2018,
   "n": 50,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "t",
   "c": 2,
   "img": [
@@ -2379,7 +2379,7 @@
   "id": "eda-2018-51",
   "y": 2018,
   "n": 51,
-  "a": "evaluacion",
+  "a": "normativa",
   "m": "t",
   "c": 0,
   "img": [
@@ -2403,7 +2403,7 @@
   "id": "eda-2018-52",
   "y": 2018,
   "n": 52,
-  "a": "curriculo",
+  "a": "normativa",
   "m": "t",
   "c": 0,
   "img": [
@@ -2428,7 +2428,7 @@
   "id": "eda-2018-53",
   "y": 2018,
   "n": 53,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -2453,7 +2453,7 @@
   "id": "eda-2018-54",
   "y": 2018,
   "n": 54,
-  "a": "curriculo",
+  "a": "normativa",
   "m": "t",
   "c": 2,
   "img": [
@@ -2478,7 +2478,7 @@
   "id": "eda-2018-55",
   "y": 2018,
   "n": 55,
-  "a": "curriculo",
+  "a": "normativa",
   "m": "t",
   "c": 3,
   "img": [
@@ -2503,7 +2503,7 @@
   "id": "eda-2018-56",
   "y": 2018,
   "n": 56,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "h",
   "c": 0,
   "img": [
@@ -2531,7 +2531,7 @@
   "id": "eda-2018-57",
   "y": 2018,
   "n": 57,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -2555,7 +2555,7 @@
   "id": "eda-2018-58",
   "y": 2018,
   "n": 58,
-  "a": "curriculo",
+  "a": "normativa",
   "m": "i",
   "c": 3,
   "img": [
@@ -2568,7 +2568,7 @@
   "id": "eda-2019-01",
   "y": 2019,
   "n": 1,
-  "a": "evaluacion",
+  "a": "caracterizacion",
   "m": "t",
   "c": 0,
   "img": [
@@ -2592,7 +2592,7 @@
   "id": "eda-2019-02",
   "y": 2019,
   "n": 2,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -2611,7 +2611,7 @@
   "id": "eda-2019-03",
   "y": 2019,
   "n": 3,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -2636,7 +2636,7 @@
   "id": "eda-2019-04",
   "y": 2019,
   "n": 4,
-  "a": "especifico",
+  "a": "caracterizacion",
   "m": "t",
   "c": 2,
   "img": [
@@ -2660,7 +2660,7 @@
   "id": "eda-2019-05",
   "y": 2019,
   "n": 5,
-  "a": "especifico",
+  "a": "caracterizacion",
   "m": "t",
   "c": 2,
   "img": [
@@ -2684,7 +2684,7 @@
   "id": "eda-2019-06",
   "y": 2019,
   "n": 6,
-  "a": "especifico",
+  "a": "caracterizacion",
   "m": "h",
   "c": 2,
   "img": [
@@ -2712,7 +2712,7 @@
   "id": "eda-2019-07",
   "y": 2019,
   "n": 7,
-  "a": "especifico",
+  "a": "fundamentos",
   "m": "t",
   "c": 1,
   "img": [
@@ -2737,7 +2737,7 @@
   "id": "eda-2019-08",
   "y": 2019,
   "n": 8,
-  "a": "curriculo",
+  "a": "caracterizacion",
   "m": "t",
   "c": 0,
   "img": [
@@ -2762,7 +2762,7 @@
   "id": "eda-2019-09",
   "y": 2019,
   "n": 9,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -2786,7 +2786,7 @@
   "id": "eda-2019-10",
   "y": 2019,
   "n": 10,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "h",
   "c": 1,
   "img": [
@@ -2815,7 +2815,7 @@
   "id": "eda-2019-11",
   "y": 2019,
   "n": 11,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -2839,7 +2839,7 @@
   "id": "eda-2019-12",
   "y": 2019,
   "n": 12,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -2864,7 +2864,7 @@
   "id": "eda-2019-13",
   "y": 2019,
   "n": 13,
-  "a": "especifico",
+  "a": "caracterizacion",
   "m": "t",
   "c": 3,
   "img": [
@@ -2888,7 +2888,7 @@
   "id": "eda-2019-14",
   "y": 2019,
   "n": 14,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -2912,7 +2912,7 @@
   "id": "eda-2019-15",
   "y": 2019,
   "n": 15,
-  "a": "evaluacion",
+  "a": "caracterizacion",
   "m": "t",
   "c": 1,
   "img": [
@@ -2936,7 +2936,7 @@
   "id": "eda-2019-16",
   "y": 2019,
   "n": 16,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -2955,7 +2955,7 @@
   "id": "eda-2019-17",
   "y": 2019,
   "n": 17,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "i",
   "c": 2,
   "img": [
@@ -2967,7 +2967,7 @@
   "id": "eda-2019-18",
   "y": 2019,
   "n": 18,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -2991,7 +2991,7 @@
   "id": "eda-2019-19",
   "y": 2019,
   "n": 19,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -3016,7 +3016,7 @@
   "id": "eda-2019-20",
   "y": 2019,
   "n": 20,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -3040,7 +3040,7 @@
   "id": "eda-2019-21",
   "y": 2019,
   "n": 21,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -3064,7 +3064,7 @@
   "id": "eda-2019-22",
   "y": 2019,
   "n": 22,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -3089,7 +3089,7 @@
   "id": "eda-2019-23",
   "y": 2019,
   "n": 23,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -3113,7 +3113,7 @@
   "id": "eda-2019-24",
   "y": 2019,
   "n": 24,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -3137,7 +3137,7 @@
   "id": "eda-2019-25",
   "y": 2019,
   "n": 25,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -3162,7 +3162,7 @@
   "id": "eda-2019-26",
   "y": 2019,
   "n": 26,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -3186,7 +3186,7 @@
   "id": "eda-2019-27",
   "y": 2019,
   "n": 27,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "i",
   "c": 1,
   "img": [
@@ -3198,7 +3198,7 @@
   "id": "eda-2019-28",
   "y": 2019,
   "n": 28,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -3222,7 +3222,7 @@
   "id": "eda-2019-29",
   "y": 2019,
   "n": 29,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -3247,7 +3247,7 @@
   "id": "eda-2019-30",
   "y": 2019,
   "n": 30,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -3272,7 +3272,7 @@
   "id": "eda-2019-31",
   "y": 2019,
   "n": 31,
-  "a": "evaluacion",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -3297,7 +3297,7 @@
   "id": "eda-2019-32",
   "y": 2019,
   "n": 32,
-  "a": "evaluacion",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -3321,7 +3321,7 @@
   "id": "eda-2019-33",
   "y": 2019,
   "n": 33,
-  "a": "colaboracion",
+  "a": "caracterizacion",
   "m": "t",
   "c": 1,
   "img": [
@@ -3346,7 +3346,7 @@
   "id": "eda-2019-34",
   "y": 2019,
   "n": 34,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "i",
   "c": 1,
   "img": [
@@ -3358,7 +3358,7 @@
   "id": "eda-2019-35",
   "y": 2019,
   "n": 35,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -3382,7 +3382,7 @@
   "id": "eda-2019-36",
   "y": 2019,
   "n": 36,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -3406,7 +3406,7 @@
   "id": "eda-2019-37",
   "y": 2019,
   "n": 37,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -3430,7 +3430,7 @@
   "id": "eda-2019-38",
   "y": 2019,
   "n": 38,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -3455,7 +3455,7 @@
   "id": "eda-2019-39",
   "y": 2019,
   "n": 39,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -3479,7 +3479,7 @@
   "id": "eda-2019-40",
   "y": 2019,
   "n": 40,
-  "a": "especifico",
+  "a": "fundamentos",
   "m": "t",
   "c": 0,
   "img": [
@@ -3504,7 +3504,7 @@
   "id": "eda-2019-41",
   "y": 2019,
   "n": 41,
-  "a": "curriculo",
+  "a": "caracterizacion",
   "m": "t",
   "c": 3,
   "img": [
@@ -3528,7 +3528,7 @@
   "id": "eda-2019-42",
   "y": 2019,
   "n": 42,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -3552,7 +3552,7 @@
   "id": "eda-2019-43",
   "y": 2019,
   "n": 43,
-  "a": "curriculo",
+  "a": "normativa",
   "m": "t",
   "c": 0,
   "img": [
@@ -3576,7 +3576,7 @@
   "id": "eda-2019-44",
   "y": 2019,
   "n": 44,
-  "a": "curriculo",
+  "a": "caracterizacion",
   "m": "h",
   "c": 3,
   "img": [
@@ -3604,7 +3604,7 @@
   "id": "eda-2019-45",
   "y": 2019,
   "n": 45,
-  "a": "curriculo",
+  "a": "caracterizacion",
   "m": "t",
   "c": 3,
   "img": [
@@ -3628,7 +3628,7 @@
   "id": "eda-2019-46",
   "y": 2019,
   "n": 46,
-  "a": "fundamentos",
+  "a": "caracterizacion",
   "m": "t",
   "c": 1,
   "img": [
@@ -3652,7 +3652,7 @@
   "id": "eda-2019-47",
   "y": 2019,
   "n": 47,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "h",
   "c": 0,
   "img": [
@@ -3680,7 +3680,7 @@
   "id": "eda-2019-48",
   "y": 2019,
   "n": 48,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -3704,7 +3704,7 @@
   "id": "eda-2019-49",
   "y": 2019,
   "n": 49,
-  "a": "curriculo",
+  "a": "normativa",
   "m": "t",
   "c": 3,
   "img": [
@@ -3723,7 +3723,7 @@
   "id": "eda-2019-50",
   "y": 2019,
   "n": 50,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "t",
   "c": 2,
   "img": [
@@ -3748,7 +3748,7 @@
   "id": "eda-2019-51",
   "y": 2019,
   "n": 51,
-  "a": "evaluacion",
+  "a": "normativa",
   "m": "t",
   "c": 0,
   "img": [
@@ -3772,7 +3772,7 @@
   "id": "eda-2019-52",
   "y": 2019,
   "n": 52,
-  "a": "curriculo",
+  "a": "normativa",
   "m": "t",
   "c": 0,
   "img": [
@@ -3797,7 +3797,7 @@
   "id": "eda-2019-53",
   "y": 2019,
   "n": 53,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -3822,7 +3822,7 @@
   "id": "eda-2019-54",
   "y": 2019,
   "n": 54,
-  "a": "curriculo",
+  "a": "normativa",
   "m": "t",
   "c": 2,
   "img": [
@@ -3847,7 +3847,7 @@
   "id": "eda-2019-55",
   "y": 2019,
   "n": 55,
-  "a": "curriculo",
+  "a": "normativa",
   "m": "t",
   "c": 3,
   "img": [
@@ -3872,7 +3872,7 @@
   "id": "eda-2019-56",
   "y": 2019,
   "n": 56,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "t",
   "c": 3,
   "img": [
@@ -3891,7 +3891,7 @@
   "id": "eda-2019-57",
   "y": 2019,
   "n": 57,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "t",
   "c": 1,
   "img": [
@@ -3915,7 +3915,7 @@
   "id": "eda-2019-58",
   "y": 2019,
   "n": 58,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "i",
   "c": 2,
   "img": [
@@ -3952,7 +3952,7 @@
   "id": "eda-2020-02",
   "y": 2020,
   "n": 2,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -3976,7 +3976,7 @@
   "id": "eda-2020-03",
   "y": 2020,
   "n": 3,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -4000,7 +4000,7 @@
   "id": "eda-2020-04",
   "y": 2020,
   "n": 4,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "t",
   "c": 2,
   "img": [
@@ -4024,7 +4024,7 @@
   "id": "eda-2020-05",
   "y": 2020,
   "n": 5,
-  "a": "curriculo",
+  "a": "fundamentos",
   "m": "t",
   "c": 2,
   "img": [
@@ -4048,7 +4048,7 @@
   "id": "eda-2020-06",
   "y": 2020,
   "n": 6,
-  "a": "especifico",
+  "a": "fundamentos",
   "m": "t",
   "c": 2,
   "img": [
@@ -4072,7 +4072,7 @@
   "id": "eda-2020-07",
   "y": 2020,
   "n": 7,
-  "a": "evaluacion",
+  "a": "normativa",
   "m": "t",
   "c": 1,
   "img": [
@@ -4096,7 +4096,7 @@
   "id": "eda-2020-08",
   "y": 2020,
   "n": 8,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "t",
   "c": 1,
   "img": [
@@ -4120,7 +4120,7 @@
   "id": "eda-2020-09",
   "y": 2020,
   "n": 9,
-  "a": "curriculo",
+  "a": "normativa",
   "m": "t",
   "c": 1,
   "img": [
@@ -4144,7 +4144,7 @@
   "id": "eda-2020-10",
   "y": 2020,
   "n": 10,
-  "a": "evaluacion",
+  "a": "normativa",
   "m": "t",
   "c": 3,
   "img": [
@@ -4168,7 +4168,7 @@
   "id": "eda-2020-11",
   "y": 2020,
   "n": 11,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "t",
   "c": 0,
   "img": [
@@ -4192,7 +4192,7 @@
   "id": "eda-2020-12",
   "y": 2020,
   "n": 12,
-  "a": "evaluacion",
+  "a": "normativa",
   "m": "t",
   "c": 0,
   "img": [
@@ -4216,7 +4216,7 @@
   "id": "eda-2020-13",
   "y": 2020,
   "n": 13,
-  "a": "colaboracion",
+  "a": "normativa",
   "m": "t",
   "c": 2,
   "img": [
@@ -4240,7 +4240,7 @@
   "id": "eda-2020-14",
   "y": 2020,
   "n": 14,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -4264,7 +4264,7 @@
   "id": "eda-2020-15",
   "y": 2020,
   "n": 15,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "t",
   "c": 2,
   "img": [
@@ -4288,7 +4288,7 @@
   "id": "eda-2020-16",
   "y": 2020,
   "n": 16,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -4312,7 +4312,7 @@
   "id": "eda-2020-17",
   "y": 2020,
   "n": 17,
-  "a": "curriculo",
+  "a": "normativa",
   "m": "t",
   "c": 0,
   "img": [
@@ -4336,7 +4336,7 @@
   "id": "eda-2020-18",
   "y": 2020,
   "n": 18,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -4360,7 +4360,7 @@
   "id": "eda-2020-19",
   "y": 2020,
   "n": 19,
-  "a": "colaboracion",
+  "a": "normativa",
   "m": "t",
   "c": 1,
   "img": [
@@ -4384,7 +4384,7 @@
   "id": "eda-2020-20",
   "y": 2020,
   "n": 20,
-  "a": "colaboracion",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -4408,7 +4408,7 @@
   "id": "eda-2020-21",
   "y": 2020,
   "n": 21,
-  "a": "especifico",
+  "a": "fundamentos",
   "m": "t",
   "c": 1,
   "img": [
@@ -4432,7 +4432,7 @@
   "id": "eda-2020-22",
   "y": 2020,
   "n": 22,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -4456,7 +4456,7 @@
   "id": "eda-2020-23",
   "y": 2020,
   "n": 23,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -4480,7 +4480,7 @@
   "id": "eda-2020-24",
   "y": 2020,
   "n": 24,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -4504,7 +4504,7 @@
   "id": "eda-2020-25",
   "y": 2020,
   "n": 25,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -4528,7 +4528,7 @@
   "id": "eda-2020-26",
   "y": 2020,
   "n": 26,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -4552,7 +4552,7 @@
   "id": "eda-2020-27",
   "y": 2020,
   "n": 27,
-  "a": "evaluacion",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -4576,7 +4576,7 @@
   "id": "eda-2020-28",
   "y": 2020,
   "n": 28,
-  "a": "evaluacion",
+  "a": "caracterizacion",
   "m": "t",
   "c": 2,
   "img": [
@@ -4600,7 +4600,7 @@
   "id": "eda-2020-29",
   "y": 2020,
   "n": 29,
-  "a": "especifico",
+  "a": "caracterizacion",
   "m": "t",
   "c": 0,
   "img": [
@@ -4624,7 +4624,7 @@
   "id": "eda-2020-30",
   "y": 2020,
   "n": 30,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -4648,7 +4648,7 @@
   "id": "eda-2020-31",
   "y": 2020,
   "n": 31,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -4672,7 +4672,7 @@
   "id": "eda-2020-32",
   "y": 2020,
   "n": 32,
-  "a": "especifico",
+  "a": "normativa",
   "m": "t",
   "c": 0,
   "img": [
@@ -4696,7 +4696,7 @@
   "id": "eda-2020-33",
   "y": 2020,
   "n": 33,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -4720,7 +4720,7 @@
   "id": "eda-2020-34",
   "y": 2020,
   "n": 34,
-  "a": "curriculo",
+  "a": "caracterizacion",
   "m": "t",
   "c": 3,
   "img": [
@@ -4744,7 +4744,7 @@
   "id": "eda-2020-35",
   "y": 2020,
   "n": 35,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -4768,7 +4768,7 @@
   "id": "eda-2020-36",
   "y": 2020,
   "n": 36,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -4792,7 +4792,7 @@
   "id": "eda-2020-37",
   "y": 2020,
   "n": 37,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -4816,7 +4816,7 @@
   "id": "eda-2020-38",
   "y": 2020,
   "n": 38,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -4840,7 +4840,7 @@
   "id": "eda-2020-39",
   "y": 2020,
   "n": 39,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -4864,7 +4864,7 @@
   "id": "eda-2020-40",
   "y": 2020,
   "n": 40,
-  "a": "especifico",
+  "a": "caracterizacion",
   "m": "t",
   "c": 1,
   "img": [
@@ -4888,7 +4888,7 @@
   "id": "eda-2020-41",
   "y": 2020,
   "n": 41,
-  "a": "colaboracion",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -4912,7 +4912,7 @@
   "id": "eda-2020-42",
   "y": 2020,
   "n": 42,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -4936,7 +4936,7 @@
   "id": "eda-2020-43",
   "y": 2020,
   "n": 43,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -4960,7 +4960,7 @@
   "id": "eda-2020-44",
   "y": 2020,
   "n": 44,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -4984,7 +4984,7 @@
   "id": "eda-2020-45",
   "y": 2020,
   "n": 45,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -5008,7 +5008,7 @@
   "id": "eda-2020-46",
   "y": 2020,
   "n": 46,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -5032,7 +5032,7 @@
   "id": "eda-2020-47",
   "y": 2020,
   "n": 47,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -5056,7 +5056,7 @@
   "id": "eda-2020-48",
   "y": 2020,
   "n": 48,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -5080,7 +5080,7 @@
   "id": "eda-2020-49",
   "y": 2020,
   "n": 49,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -5104,7 +5104,7 @@
   "id": "eda-2020-50",
   "y": 2020,
   "n": 50,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -5128,7 +5128,7 @@
   "id": "eda-2020-51",
   "y": 2020,
   "n": 51,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -5152,7 +5152,7 @@
   "id": "eda-2020-52",
   "y": 2020,
   "n": 52,
-  "a": "evaluacion",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -5176,7 +5176,7 @@
   "id": "eda-2020-53",
   "y": 2020,
   "n": 53,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -5200,7 +5200,7 @@
   "id": "eda-2020-54",
   "y": 2020,
   "n": 54,
-  "a": "fundamentos",
+  "a": "caracterizacion",
   "m": "t",
   "c": 1,
   "img": [
@@ -5224,7 +5224,7 @@
   "id": "eda-2020-55",
   "y": 2020,
   "n": 55,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -5248,7 +5248,7 @@
   "id": "eda-2020-56",
   "y": 2020,
   "n": 56,
-  "a": "especifico",
+  "a": "normativa",
   "m": "t",
   "c": 2,
   "img": [
@@ -5272,7 +5272,7 @@
   "id": "eda-2020-57",
   "y": 2020,
   "n": 57,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -5296,7 +5296,7 @@
   "id": "eda-2020-58",
   "y": 2020,
   "n": 58,
-  "a": "colaboracion",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -5320,7 +5320,7 @@
   "id": "eda-2020-59",
   "y": 2020,
   "n": 59,
-  "a": "colaboracion",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -5344,7 +5344,7 @@
   "id": "eda-2020-60",
   "y": 2020,
   "n": 60,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "i",
   "c": 3,
   "img": [
@@ -5362,7 +5362,7 @@
   "id": "eda-2024-01",
   "y": 2024,
   "n": 1,
-  "a": "colaboracion",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -5381,7 +5381,7 @@
   "id": "eda-2024-02",
   "y": 2024,
   "n": 2,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -5400,7 +5400,7 @@
   "id": "eda-2024-03",
   "y": 2024,
   "n": 3,
-  "a": "colaboracion",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -5419,7 +5419,7 @@
   "id": "eda-2024-04",
   "y": 2024,
   "n": 4,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -5438,7 +5438,7 @@
   "id": "eda-2024-05",
   "y": 2024,
   "n": 5,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -5457,7 +5457,7 @@
   "id": "eda-2024-06",
   "y": 2024,
   "n": 6,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -5476,7 +5476,7 @@
   "id": "eda-2024-07",
   "y": 2024,
   "n": 7,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -5495,7 +5495,7 @@
   "id": "eda-2024-08",
   "y": 2024,
   "n": 8,
-  "a": "especifico",
+  "a": "caracterizacion",
   "m": "t",
   "c": 2,
   "img": [
@@ -5514,7 +5514,7 @@
   "id": "eda-2024-09",
   "y": 2024,
   "n": 9,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "t",
   "c": 2,
   "img": [
@@ -5533,7 +5533,7 @@
   "id": "eda-2024-10",
   "y": 2024,
   "n": 10,
-  "a": "curriculo",
+  "a": "normativa",
   "m": "t",
   "c": 2,
   "img": [
@@ -5558,7 +5558,7 @@
   "id": "eda-2024-11",
   "y": 2024,
   "n": 11,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -5577,7 +5577,7 @@
   "id": "eda-2024-12",
   "y": 2024,
   "n": 12,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -5596,7 +5596,7 @@
   "id": "eda-2024-13",
   "y": 2024,
   "n": 13,
-  "a": "evaluacion",
+  "a": "caracterizacion",
   "m": "t",
   "c": 0,
   "img": [
@@ -5615,7 +5615,7 @@
   "id": "eda-2024-14",
   "y": 2024,
   "n": 14,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -5634,7 +5634,7 @@
   "id": "eda-2024-15",
   "y": 2024,
   "n": 15,
-  "a": "especifico",
+  "a": "caracterizacion",
   "m": "t",
   "c": 3,
   "img": [
@@ -5653,7 +5653,7 @@
   "id": "eda-2024-16",
   "y": 2024,
   "n": 16,
-  "a": "especifico",
+  "a": "caracterizacion",
   "m": "t",
   "c": 0,
   "img": [
@@ -5672,7 +5672,7 @@
   "id": "eda-2024-17",
   "y": 2024,
   "n": 17,
-  "a": "especifico",
+  "a": "caracterizacion",
   "m": "h",
   "c": 2,
   "img": [
@@ -5695,7 +5695,7 @@
   "id": "eda-2024-18",
   "y": 2024,
   "n": 18,
-  "a": "evaluacion",
+  "a": "caracterizacion",
   "m": "t",
   "c": 0,
   "img": [
@@ -5714,7 +5714,7 @@
   "id": "eda-2024-19",
   "y": 2024,
   "n": 19,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -5733,7 +5733,7 @@
   "id": "eda-2024-20",
   "y": 2024,
   "n": 20,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -5752,7 +5752,7 @@
   "id": "eda-2024-21",
   "y": 2024,
   "n": 21,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -5771,7 +5771,7 @@
   "id": "eda-2024-22",
   "y": 2024,
   "n": 22,
-  "a": "evaluacion",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -5790,7 +5790,7 @@
   "id": "eda-2024-23",
   "y": 2024,
   "n": 23,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -5809,7 +5809,7 @@
   "id": "eda-2024-24",
   "y": 2024,
   "n": 24,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -5828,7 +5828,7 @@
   "id": "eda-2024-25",
   "y": 2024,
   "n": 25,
-  "a": "colaboracion",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -5847,7 +5847,7 @@
   "id": "eda-2024-26",
   "y": 2024,
   "n": 26,
-  "a": "colaboracion",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -5866,7 +5866,7 @@
   "id": "eda-2024-27",
   "y": 2024,
   "n": 27,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -5885,7 +5885,7 @@
   "id": "eda-2024-28",
   "y": 2024,
   "n": 28,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -5904,7 +5904,7 @@
   "id": "eda-2024-29",
   "y": 2024,
   "n": 29,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "t",
   "c": 3,
   "img": [
@@ -5923,7 +5923,7 @@
   "id": "eda-2024-30",
   "y": 2024,
   "n": 30,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "h",
   "c": 1,
   "img": [
@@ -5946,7 +5946,7 @@
   "id": "eda-2024-31",
   "y": 2024,
   "n": 31,
-  "a": "colaboracion",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -5965,7 +5965,7 @@
   "id": "eda-2024-32",
   "y": 2024,
   "n": 32,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -5984,7 +5984,7 @@
   "id": "eda-2024-33",
   "y": 2024,
   "n": 33,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "h",
   "c": 0,
   "img": [
@@ -6007,7 +6007,7 @@
   "id": "eda-2024-34",
   "y": 2024,
   "n": 34,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -6026,7 +6026,7 @@
   "id": "eda-2024-35",
   "y": 2024,
   "n": 35,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -6064,7 +6064,7 @@
   "id": "eda-2024-37",
   "y": 2024,
   "n": 37,
-  "a": "evaluacion",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -6083,7 +6083,7 @@
   "id": "eda-2024-38",
   "y": 2024,
   "n": 38,
-  "a": "evaluacion",
+  "a": "caracterizacion",
   "m": "t",
   "c": 0,
   "img": [
@@ -6102,7 +6102,7 @@
   "id": "eda-2024-39",
   "y": 2024,
   "n": 39,
-  "a": "fundamentos",
+  "a": "normativa",
   "m": "t",
   "c": 2,
   "img": [
@@ -6121,7 +6121,7 @@
   "id": "eda-2024-40",
   "y": 2024,
   "n": 40,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -6140,7 +6140,7 @@
   "id": "eda-2024-41",
   "y": 2024,
   "n": 41,
-  "a": "evaluacion",
+  "a": "caracterizacion",
   "m": "t",
   "c": 2,
   "img": [
@@ -6159,7 +6159,7 @@
   "id": "eda-2024-42",
   "y": 2024,
   "n": 42,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -6178,7 +6178,7 @@
   "id": "eda-2024-43",
   "y": 2024,
   "n": 43,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -6197,7 +6197,7 @@
   "id": "eda-2024-44",
   "y": 2024,
   "n": 44,
-  "a": "colaboracion",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -6216,7 +6216,7 @@
   "id": "eda-2024-45",
   "y": 2024,
   "n": 45,
-  "a": "evaluacion",
+  "a": "estrategias",
   "m": "i",
   "c": 0,
   "img": [
@@ -6228,7 +6228,7 @@
   "id": "eda-2024-46",
   "y": 2024,
   "n": 46,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -6247,7 +6247,7 @@
   "id": "eda-2024-47",
   "y": 2024,
   "n": 47,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -6266,7 +6266,7 @@
   "id": "eda-2024-48",
   "y": 2024,
   "n": 48,
-  "a": "curriculo",
+  "a": "normativa",
   "m": "t",
   "c": 0,
   "img": [
@@ -6291,7 +6291,7 @@
   "id": "eda-2024-49",
   "y": 2024,
   "n": 49,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "t",
   "c": 0,
   "img": [
@@ -6310,7 +6310,7 @@
   "id": "eda-2024-50",
   "y": 2024,
   "n": 50,
-  "a": "curriculo",
+  "a": "estrategias",
   "m": "h",
   "c": 0,
   "img": [
@@ -6333,7 +6333,7 @@
   "id": "eda-2024-51",
   "y": 2024,
   "n": 51,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -6352,7 +6352,7 @@
   "id": "eda-2024-52",
   "y": 2024,
   "n": 52,
-  "a": "colaboracion",
+  "a": "estrategias",
   "m": "h",
   "c": 0,
   "img": [
@@ -6375,7 +6375,7 @@
   "id": "eda-2024-53",
   "y": 2024,
   "n": 53,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -6394,7 +6394,7 @@
   "id": "eda-2024-54",
   "y": 2024,
   "n": 54,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "t",
   "c": 3,
   "img": [
@@ -6413,7 +6413,7 @@
   "id": "eda-2024-55",
   "y": 2024,
   "n": 55,
-  "a": "colaboracion",
+  "a": "estrategias",
   "m": "t",
   "c": 1,
   "img": [
@@ -6432,7 +6432,7 @@
   "id": "eda-2024-56",
   "y": 2024,
   "n": 56,
-  "a": "evaluacion",
+  "a": "caracterizacion",
   "m": "t",
   "c": 2,
   "img": [
@@ -6451,7 +6451,7 @@
   "id": "eda-2024-57",
   "y": 2024,
   "n": 57,
-  "a": "fundamentos",
+  "a": "estrategias",
   "m": "t",
   "c": 2,
   "img": [
@@ -6470,7 +6470,7 @@
   "id": "eda-2024-58",
   "y": 2024,
   "n": 58,
-  "a": "fundamentos",
+  "a": "caracterizacion",
   "m": "t",
   "c": 0,
   "img": [
@@ -6489,7 +6489,7 @@
   "id": "eda-2024-59",
   "y": 2024,
   "n": 59,
-  "a": "especifico",
+  "a": "caracterizacion",
   "m": "t",
   "c": 1,
   "img": [
@@ -6508,7 +6508,7 @@
   "id": "eda-2024-60",
   "y": 2024,
   "n": 60,
-  "a": "especifico",
+  "a": "estrategias",
   "m": "h",
   "c": 2,
   "img": [

@@ -320,7 +320,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Educación Especial",
     nivel: "especial",
     active: true,
-    resumen: { preguntas: 401, desde: 2017, hasta: 2024, ejes: 5 },
+    resumen: { preguntas: 401, desde: 2017, hasta: 2024, ejes: 4 },
   },
   {
     id: "discapacidad-intelectual",
@@ -329,7 +329,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Educación Especial",
     nivel: "especial",
     active: true,
-    resumen: { preguntas: 392, desde: 2017, hasta: 2024, ejes: 5 },
+    resumen: { preguntas: 392, desde: 2017, hasta: 2024, ejes: 4 },
   },
   {
     id: "discapacidad-auditiva",
@@ -338,7 +338,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Educación Especial",
     nivel: "especial",
     active: true,
-    resumen: { preguntas: 294, desde: 2017, hasta: 2024, ejes: 5 },
+    resumen: { preguntas: 294, desde: 2017, hasta: 2024, ejes: 4 },
   },
   {
     id: "discapacidad-visual",
@@ -347,7 +347,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Educación Especial",
     nivel: "especial",
     active: true,
-    resumen: { preguntas: 294, desde: 2017, hasta: 2024, ejes: 5 },
+    resumen: { preguntas: 294, desde: 2017, hasta: 2024, ejes: 4 },
   },
   {
     id: "discapacidad-multiple",
@@ -356,7 +356,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Educación Especial",
     nivel: "especial",
     active: true,
-    resumen: { preguntas: 120, desde: 2020, hasta: 2024, ejes: 5 },
+    resumen: { preguntas: 120, desde: 2020, hasta: 2024, ejes: 4 },
   },
   {
     id: "tel-especial",
@@ -365,6 +365,15 @@ export const SPECIALTIES: Specialty[] = [
     level: "Educación Especial",
     nivel: "especial",
     active: true,
-    resumen: { preguntas: 398, desde: 2017, hasta: 2024, ejes: 5 },
+    resumen: { preguntas: 398, desde: 2017, hasta: 2024, ejes: 4 },
+  },
+  {
+    id: "tea-especial",
+    name: "Trastorno del Espectro Autista",
+    short: "TEA",
+    level: "Educación Especial",
+    nivel: "especial",
+    active: true,
+    resumen: { preguntas: 294, desde: 2017, hasta: 2024, ejes: 4 },
   },
 ];
