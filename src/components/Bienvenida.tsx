@@ -41,7 +41,7 @@ export function Bienvenida() {
           (ev.currentTarget as HTMLElement).focus({ preventScroll: true });
         }}
         overlayClassName="bienvenida-fondo"
-        className={`${HOJA} bienvenida-hoja outline-none sm:max-w-xl`}
+        className={`${HOJA} bienvenida-hoja outline-none sm:max-w-[40rem]`}
       >
         <div className="space-y-6 p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] sm:p-8">
           <LogoCompleto alto={30} />
