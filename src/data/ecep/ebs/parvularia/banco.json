@@ -430,7 +430,7 @@
     "o": [
       "Sintetiza fonemas de palabras simples.",
       "Analiza fonéticamente palabras familiares.",
-      "A socia palabras que tienen la misma sílaba final.",
+      "Asocia palabras que tienen la misma sílaba final.",
       "Reconoce palabras que tienen igual cantidad de sílabas."
     ]
   },
@@ -704,7 +704,7 @@
     "c": 0,
     "img": ["/ecep/eb-parvularia/q/2017-44.webp"],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nUna educadora está trabajando el contenido del océano en el núcleo de Se res Vivos y su Entorno. Para ello, presenta un video en el que se aprecia el mar durante un día de marejadas. Uno de los niños y niñas le pregunta por qué se producen las marejadas.\n¿Cuál de los siguientes fenómenos debería mencionar la educadora como la principal causa de las marejadas?",
+    "s": "Lea la siguiente situación:\nUna educadora está trabajando el contenido del océano en el núcleo de Seres Vivos y su Entorno. Para ello, presenta un video en el que se aprecia el mar durante un día de marejadas. Uno de los niños y niñas le pregunta por qué se producen las marejadas.\n¿Cuál de los siguientes fenómenos debería mencionar la educadora como la principal causa de las marejadas?",
     "o": [
       "El viento.",
       "La fuerza de gravedad de la Luna.",
@@ -921,8 +921,8 @@
     "v": "ok",
     "s": "Como consecuencia de la Guerra del Pacífico, ¿cuál de los siguientes territorios se anexaron a Chile?",
     "o": [
-      "Tacna y A rica.",
-      "A rica y Parinacota.",
+      "Tacna y Arica.",
+      "Arica y Parinacota.",
       "Antofagasta y Tarapacá.",
       "Atacama y Antofagasta."
     ]
@@ -2309,9 +2309,9 @@
     "s": "Considerando los Mapas de Progreso, ¿cuál de los siguientes desempeños se espera en la expresión creativa en un párvulo de NT1?",
     "o": [
       "Crea canciones sencillas recordando la letra y siguiendo el ritmo.",
-      "En tona canciones sencillas recordando su letra y siguiendo el pulso.",
+      "Entona canciones sencillas recordando su letra y siguiendo el pulso.",
       "Crea canciones sencillas recordando su letra y siguiendo la velocidad.",
-      "En tona canciones sencillas recordando con seguridad la letra y alternando intensidad."
+      "Entona canciones sencillas recordando con seguridad la letra y alternando intensidad."
     ]
   },
   {
@@ -2601,7 +2601,7 @@
     "c": 3,
     "img": ["/ecep/eb-parvularia/q/2019-45.webp"],
     "v": "ok",
-    "s": "Una educadora de un NT2 se propone trabajar el siguiente objetivo de aprendizaje con su grupo: “Comunicar algunos relatos sociales sobre hechos significativos del pasado de su comunidad y país”.\nSi decide trabajar la importancia que tuvo Diego de Al magro en la historia de Chile, ¿a cuál de los siguientes hechos relevantes de la historia debe hacer referencia?",
+    "s": "Una educadora de un NT2 se propone trabajar el siguiente objetivo de aprendizaje con su grupo: “Comunicar algunos relatos sociales sobre hechos significativos del pasado de su comunidad y país”.\nSi decide trabajar la importancia que tuvo Diego de Almagro en la historia de Chile, ¿a cuál de los siguientes hechos relevantes de la historia debe hacer referencia?",
     "o": [
       "Conquista de Chile.",
       "Independencia de Chile.",
@@ -2712,11 +2712,18 @@
     "id": "epp-2019-52",
     "y": 2019,
     "n": 52,
-    "a": "fundamentos",
-    "m": "i",
+    "a": "entorno",
+    "m": "t",
     "c": 3,
     "img": ["/ecep/eb-parvularia/q/2019-52.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "¿Qué desempeño por parte de un niño o niña permite evidenciar que ha logrado desarrollar la conservación de cantidad?",
+    "o": [
+      "A Esteban se le presenta un conjunto de ocho lápices, los cuenta y dice que hay ocho. Luego, se le pide que indique en una recta numérica el número de lápices que contó. Esteban señala con su dedo el número ocho.",
+      "A Emilia se le presenta un conjunto de cuatro cubos, los observa y dice cuántos hay. Luego, se agregan al conjunto tres cubos más y se le pregunta: ¿cuántos cubos tengo en total? Emilia dice que hay siete cubos.",
+      "A Javiera se le presenta un conjunto de cinco botones, los mira y dice que hay cinco. Luego, se le muestra un conjunto de seis palos de helado y se le pregunta: ¿cuántos elementos hay en este conjunto?, y contando uno a uno dice que hay seis.",
+      "A Juan se le presenta un conjunto de seis bloques, los cuenta uno a uno y dice que hay seis. Luego, se toman los bloques y se separan en dos grupos iguales y se le pregunta: ¿cuántos bloques tengo en total? Juan dice, inmediatamente, que hay seis."
+    ]
   },
   {
     "id": "epp-2019-53",
@@ -3295,7 +3302,7 @@
     "c": 0,
     "img": ["/ecep/eb-parvularia/q/2020-28.webp"],
     "v": "ok",
-    "s": "Un nivel de Sala Cuna Mayor está compuesto por diez párvulos. To dos se desplazan caminando con seguridad y disfrutan de actividades de movimiento. Han comenzado a manifestar interés por desafíos como trasladar, esconder, apilar y combinar objetos. Por ello, la educadora planifica abordar los siguientes objetivos de aprendizaje: “Experimentar con los objetos, resolviendo situaciones concretas, tales como alcanzar objetos, apretar botones en aparatos sonoros, sacar juguetes de contenedores, juntar objetos, entre otros” y “Manifestar interés y satisfacción al moverse libremente en situaciones cotidianas y lúdicas”.\nConsiderando las características de este grupo de niños y niñas, ¿qué estrategia de aprendizaje permitiría abordar los objetivos seleccionados por la educadora?",
+    "s": "Un nivel de Sala Cuna Mayor está compuesto por diez párvulos. Todos se desplazan caminando con seguridad y disfrutan de actividades de movimiento. Han comenzado a manifestar interés por desafíos como trasladar, esconder, apilar y combinar objetos. Por ello, la educadora planifica abordar los siguientes objetivos de aprendizaje: “Experimentar con los objetos, resolviendo situaciones concretas, tales como alcanzar objetos, apretar botones en aparatos sonoros, sacar juguetes de contenedores, juntar objetos, entre otros” y “Manifestar interés y satisfacción al moverse libremente en situaciones cotidianas y lúdicas”.\nConsiderando las características de este grupo de niños y niñas, ¿qué estrategia de aprendizaje permitiría abordar los objetivos seleccionados por la educadora?",
     "o": [
       "Juego heurístico: los párvulos exploran, manipulan y combinan objetos, descubriendo el mundo a su propio ritmo.",
       "Circuito motor: los párvulos realizan una serie de trayectos con diferentes desafíos, siguiendo un orden determinado.",
@@ -3312,12 +3319,12 @@
     "c": 3,
     "img": ["/ecep/eb-parvularia/q/2020-29.webp"],
     "v": "ok",
-    "s": "Una educadora de un nivel Medio Menor planifica trabajar el área de Lenguaje verbal y además reforzar las habilidades motrices finas. Para esto, realiza la siguiente experiencia educativa: Los párvulos guiados por el relato de un cuento, representan piratas que buscan monedas ocultas en la sala, las que luego deben ingresar por la ranura de un cofre. La educadora observa que A manda guardó sus monedas en el bolsillo, la educadora le pregunta por qué no las puso en el cofre del tesoro y ella respondió: “No puedo meter las monedas, porque se caen”.\n¿Qué intervención de la educadora permitiría retroalimentar formativamente a A manda para alcanzar el objetivo de aprendizaje?",
+    "s": "Una educadora de un nivel Medio Menor planifica trabajar el área de Lenguaje verbal y además reforzar las habilidades motrices finas. Para esto, realiza la siguiente experiencia educativa: Los párvulos guiados por el relato de un cuento, representan piratas que buscan monedas ocultas en la sala, las que luego deben ingresar por la ranura de un cofre. La educadora observa que Amanda guardó sus monedas en el bolsillo, la educadora le pregunta por qué no las puso en el cofre del tesoro y ella respondió: “No puedo meter las monedas, porque se caen”.\n¿Qué intervención de la educadora permitiría retroalimentar formativamente a Amanda para alcanzar el objetivo de aprendizaje?",
     "o": [
-      "“A manda, toma las monedas entre tus dedos y yo te ayudaré a insertarlas”. Guía su mano hasta ingresar algunas monedas. Luego pregunta: “¿puedes intentarlo sola?”.",
-      "“A manda, ¿quieres probar con otra alcancía? Tengo algunas con ranuras más grandes y eso podría resultar más fácil. ¿Quieres intentarlo nuevamente? Te daré más tiempo para ello”.",
-      "“A manda, ¿necesitas ayuda? ¿Quieres que alguien te muestre cómo ingresar las monedas? Mira a ese compañero, lo está realizando correctamente, ubícate junto a él para que lo intentes nuevamente”.",
-      "“A manda, ¿me puedes mostrar cómo lo estás haciendo? ¿Por qué crees que no puedes ingresar las monedas? ¿Podrías hacerlo de otra forma?”. Luego de escuchar sus respuestas, modela la manipulación de la moneda y practican juntas."
+      "“Amanda, toma las monedas entre tus dedos y yo te ayudaré a insertarlas”. Guía su mano hasta ingresar algunas monedas. Luego pregunta: “¿puedes intentarlo sola?”.",
+      "“Amanda, ¿quieres probar con otra alcancía? Tengo algunas con ranuras más grandes y eso podría resultar más fácil. ¿Quieres intentarlo nuevamente? Te daré más tiempo para ello”.",
+      "“Amanda, ¿necesitas ayuda? ¿Quieres que alguien te muestre cómo ingresar las monedas? Mira a ese compañero, lo está realizando correctamente, ubícate junto a él para que lo intentes nuevamente”.",
+      "“Amanda, ¿me puedes mostrar cómo lo estás haciendo? ¿Por qué crees que no puedes ingresar las monedas? ¿Podrías hacerlo de otra forma?”. Luego de escuchar sus respuestas, modela la manipulación de la moneda y practican juntas."
     ]
   },
   {
@@ -3650,7 +3657,7 @@
     "c": 3,
     "img": ["/ecep/eb-parvularia/q/2020-49.webp"],
     "v": "ok",
-    "s": "Lea la siguiente descripción:\nEscritor que se relaciona directamente con el realismo mágico en la literatura, fue famoso tanto por su genialidad como escritor como por su postura política. De nacionalidad colombiana, recibió el Premio No bel de Literatura el año 1982.\n¿A qué autor se refiere la descripción anterior?",
+    "s": "Lea la siguiente descripción:\nEscritor que se relaciona directamente con el realismo mágico en la literatura, fue famoso tanto por su genialidad como escritor como por su postura política. De nacionalidad colombiana, recibió el Premio Nobel de Literatura el año 1982.\n¿A qué autor se refiere la descripción anterior?",
     "o": ["Octavio Paz.", "José Saramago.", "Mario Vargas Llosa.", "Gabriel García Márquez."]
   },
   {
@@ -4013,7 +4020,7 @@
     "c": 2,
     "img": ["/ecep/eb-parvularia/q/2021-10.webp"],
     "v": "ok",
-    "s": "En un nivel Sala Cuna Menor, durante el momento de almuerzo, la educadora observa que To más de ocho meses toma pedazos de fruta picada de un plato, utilizando la almohadilla de su dedo pulgar en oposición al resto de los dedos para agarrarlos, sostenerlos y luego llevárselos a la boca.\n¿Qué tipo de prensión está utilizando To más en la situación descrita?",
+    "s": "En un nivel Sala Cuna Menor, durante el momento de almuerzo, la educadora observa que Tomás de ocho meses toma pedazos de fruta picada de un plato, utilizando la almohadilla de su dedo pulgar en oposición al resto de los dedos para agarrarlos, sostenerlos y luego llevárselos a la boca.\n¿Qué tipo de prensión está utilizando Tomás en la situación descrita?",
     "o": [
       "Prensión pinza.",
       "Prensión de rastrillo.",
@@ -4203,12 +4210,12 @@
     "c": 3,
     "img": ["/ecep/eb-parvularia/q/2021-21.webp"],
     "v": "ok",
-    "s": "Una educadora de un nivel Medio Menor planifica trabajar el área de Lenguaje verbal y además reforzar las habilidades motrices finas. Para esto, realiza la siguiente experiencia educativa: Los párvulos guiados por el relato de un cuento, representan piratas que buscan monedas ocultas en la sala, las que luego deben ingresar por la ranura de un cofre. La educadora al observar que A manda guarda sus monedas en el bolsillo, le pregunta por qué no las coloca en el cofre del tesoro, a lo que la niña responde: “No puedo meter las monedas, porque se caen”.\n¿Qué intervención de la educadora permitiría retroalimentar formativamente a A manda para alcanzar el objetivo de aprendizaje?",
+    "s": "Una educadora de un nivel Medio Menor planifica trabajar el área de Lenguaje verbal y además reforzar las habilidades motrices finas. Para esto, realiza la siguiente experiencia educativa: Los párvulos guiados por el relato de un cuento, representan piratas que buscan monedas ocultas en la sala, las que luego deben ingresar por la ranura de un cofre. La educadora al observar que Amanda guarda sus monedas en el bolsillo, le pregunta por qué no las coloca en el cofre del tesoro, a lo que la niña responde: “No puedo meter las monedas, porque se caen”.\n¿Qué intervención de la educadora permitiría retroalimentar formativamente a Amanda para alcanzar el objetivo de aprendizaje?",
     "o": [
-      "“A manda, toma las monedas entre tus dedos y yo te ayudaré a insertarlas”. Guía su mano hasta ingresar algunas monedas. Luego pregunta: “¿puedes intentarlo sola?”.",
-      "“A manda, ¿quieres probar con otra alcancía? Tengo algunas con ranuras más grandes y eso podría resultar más fácil. ¿Quieres intentarlo nuevamente? Te daré más tiempo para ello”.",
-      "“A manda, ¿necesitas ayuda? ¿Quieres que alguien te muestre cómo ingresar las monedas? Mira a ese compañero, lo está realizando correctamente, ubícate junto a él para que lo intentes nuevamente”.",
-      "“A manda, ¿me puedes mostrar cómo lo estás haciendo? ¿Por qué crees que no puedes ingresar las monedas? ¿Podrías hacerlo de otra forma?”. Luego de escuchar sus respuestas, modela la manipulación de la moneda y practican juntas."
+      "“Amanda, toma las monedas entre tus dedos y yo te ayudaré a insertarlas”. Guía su mano hasta ingresar algunas monedas. Luego pregunta: “¿puedes intentarlo sola?”.",
+      "“Amanda, ¿quieres probar con otra alcancía? Tengo algunas con ranuras más grandes y eso podría resultar más fácil. ¿Quieres intentarlo nuevamente? Te daré más tiempo para ello”.",
+      "“Amanda, ¿necesitas ayuda? ¿Quieres que alguien te muestre cómo ingresar las monedas? Mira a ese compañero, lo está realizando correctamente, ubícate junto a él para que lo intentes nuevamente”.",
+      "“Amanda, ¿me puedes mostrar cómo lo estás haciendo? ¿Por qué crees que no puedes ingresar las monedas? ¿Podrías hacerlo de otra forma?”. Luego de escuchar sus respuestas, modela la manipulación de la moneda y practican juntas."
     ],
     "g": "epp-r2021-21",
     "rep": [2021, 2022]
@@ -4487,7 +4494,7 @@
     "c": 0,
     "img": ["/ecep/eb-parvularia/q/2021-38.webp"],
     "v": "ok",
-    "s": "Un equipo educativo del nivel Sala Cuna se propone recoger evidencia mes a mes respecto del siguiente indicador del núcleo Comprensión del Entorno Sociocultural: “I mita acciones de personas de su entorno cercano, distinguiendo las acciones que cada párvulo realiza y el uso que da a utensilios cotidianos”.\n¿Qué estrategia de evaluación sería más adecuada para la situación descrita?",
+    "s": "Un equipo educativo del nivel Sala Cuna se propone recoger evidencia mes a mes respecto del siguiente indicador del núcleo Comprensión del Entorno Sociocultural: “Imita acciones de personas de su entorno cercano, distinguiendo las acciones que cada párvulo realiza y el uso que da a utensilios cotidianos”.\n¿Qué estrategia de evaluación sería más adecuada para la situación descrita?",
     "o": [
       "Utilizar registros de observación en los momentos de trabajo en la zona de la casa.",
       "Utilizar una rúbrica de evaluación en los momentos de juego libre con el baúl de los disfraces.",
@@ -5048,12 +5055,12 @@
     "c": 3,
     "img": ["/ecep/eb-parvularia/q/2022-30.webp"],
     "v": "ok",
-    "s": "Una educadora de nivel Medio Menor planifica trabajar el área de lenguaje verbal y además reforzar las habilidades motrices finas. Para esto, realiza la siguiente experiencia educativa: los párvulos guiados por el relato de un cuento, representan piratas que buscan monedas ocultas en la sala, las que luego deben ingresar por la ranura de un cofre. La educadora al observar que A manda guarda sus monedas en el bolsillo, le pregunta por qué no las coloca en el cofre del tesoro, a lo que la niña responde: “No puedo meter las monedas, porque se caen”.\n¿Qué intervención de la educadora permite retroalimentar formativamente a A manda para alcanzar el objetivo de aprendizaje?",
+    "s": "Una educadora de nivel Medio Menor planifica trabajar el área de lenguaje verbal y además reforzar las habilidades motrices finas. Para esto, realiza la siguiente experiencia educativa: los párvulos guiados por el relato de un cuento, representan piratas que buscan monedas ocultas en la sala, las que luego deben ingresar por la ranura de un cofre. La educadora al observar que Amanda guarda sus monedas en el bolsillo, le pregunta por qué no las coloca en el cofre del tesoro, a lo que la niña responde: “No puedo meter las monedas, porque se caen”.\n¿Qué intervención de la educadora permite retroalimentar formativamente a Amanda para alcanzar el objetivo de aprendizaje?",
     "o": [
-      "“A manda, toma las monedas entre tus dedos y yo te ayudaré a insertarlas”. Guía su mano hasta ingresar algunas monedas. Luego, pregunta: “¿Puedes intentarlo sola?”.",
-      "“A manda, ¿quieres probar con otra alcancía? Tengo algunas con ranuras más grandes y eso podría resultar más fácil. ¿Quieres intentarlo nuevamente? Te daré más tiempo para ello”.",
-      "“A manda, ¿necesitas ayuda? ¿Quieres que alguien te muestre cómo ingresar las monedas? Mira a ese compañero, lo está realizando correctamente, ubícate junto a él para que lo intentes nuevamente”.",
-      "“A manda, ¿me puedes mostrar cómo lo estás haciendo? ¿Por qué crees que no puedes ingresar las monedas? ¿Podrías hacerlo de otra forma?”. Luego de escuchar sus respuestas, modela la manipulación de la moneda y practican juntas."
+      "“Amanda, toma las monedas entre tus dedos y yo te ayudaré a insertarlas”. Guía su mano hasta ingresar algunas monedas. Luego, pregunta: “¿Puedes intentarlo sola?”.",
+      "“Amanda, ¿quieres probar con otra alcancía? Tengo algunas con ranuras más grandes y eso podría resultar más fácil. ¿Quieres intentarlo nuevamente? Te daré más tiempo para ello”.",
+      "“Amanda, ¿necesitas ayuda? ¿Quieres que alguien te muestre cómo ingresar las monedas? Mira a ese compañero, lo está realizando correctamente, ubícate junto a él para que lo intentes nuevamente”.",
+      "“Amanda, ¿me puedes mostrar cómo lo estás haciendo? ¿Por qué crees que no puedes ingresar las monedas? ¿Podrías hacerlo de otra forma?”. Luego de escuchar sus respuestas, modela la manipulación de la moneda y practican juntas."
     ],
     "g": "epp-r2021-21",
     "rep": [2021, 2022]
@@ -5844,7 +5851,7 @@
     "c": 3,
     "img": ["/ecep/eb-parvularia/q/2024-21.webp"],
     "v": "ok",
-    "s": "Un educador de un nivel Transición ha realizado los siguientes registros de Felipe, un niño de su grupo.\n• En el patio, dice a su compañera: “Mira, yo corro súper rápido”. Luego corre ida y vuelta hasta el árbol del patio.\n• En el juego de zonas, se acerca al educador y dice: “Yo ayudé a A manda, porque ella no sabe hacer la torre y yo sí sé hacer todas las construcciones”.\n• Al finalizar una experiencia en grupo chico, dice a un compañero: “Yo sé escribir mi nombre completo. Mira, ¿te muestro?”.\nConsiderando los registros del educador, ¿qué logro del desarrollo personal y social se evidencia, predominantemente, en el niño?",
+    "s": "Un educador de un nivel Transición ha realizado los siguientes registros de Felipe, un niño de su grupo.\n• En el patio, dice a su compañera: “Mira, yo corro súper rápido”. Luego corre ida y vuelta hasta el árbol del patio.\n• En el juego de zonas, se acerca al educador y dice: “Yo ayudé a Amanda, porque ella no sabe hacer la torre y yo sí sé hacer todas las construcciones”.\n• Al finalizar una experiencia en grupo chico, dice a un compañero: “Yo sé escribir mi nombre completo. Mira, ¿te muestro?”.\nConsiderando los registros del educador, ¿qué logro del desarrollo personal y social se evidencia, predominantemente, en el niño?",
     "o": ["Autonomía.", "Egocentrismo.", "Autoconfianza.", "Autoconcepto."]
   },
   {
@@ -6055,7 +6062,7 @@
     "c": 1,
     "img": ["/ecep/eb-parvularia/q/2024-34.webp"],
     "v": "ok",
-    "s": "Una educadora de nivel Transición Menor se encuentra abordando el siguiente objetivo de aprendizaje: “Descubrir, en contextos lúdicos, atributos fonológicos de palabras conocidas, tales como: conteo de palabras, segmentación y conteo de sílabas, identificación de sonidos iniciales y finales”. Para ello, realiza diversas experiencias lúdicas, una de las cuales se llama “At rapa al intruso”. En este juego, la educadora presenta tarjetas con los dibujos de POLLO, GATO, GORRO y PALA, las deja visibles y pregunta: “¿Cuál es la palabra intrusa? ¿Cómo se puede descubrir?”. Luego, el párvulo que encuentra la respuesta, atrapa la palabra con un matamoscas y justifica su respuesta.\n¿Qué habilidad metalingüística está desarrollando la educadora con la experiencia de aprendizaje planteada?",
+    "s": "Una educadora de nivel Transición Menor se encuentra abordando el siguiente objetivo de aprendizaje: “Descubrir, en contextos lúdicos, atributos fonológicos de palabras conocidas, tales como: conteo de palabras, segmentación y conteo de sílabas, identificación de sonidos iniciales y finales”. Para ello, realiza diversas experiencias lúdicas, una de las cuales se llama “Atrapa al intruso”. En este juego, la educadora presenta tarjetas con los dibujos de POLLO, GATO, GORRO y PALA, las deja visibles y pregunta: “¿Cuál es la palabra intrusa? ¿Cómo se puede descubrir?”. Luego, el párvulo que encuentra la respuesta, atrapa la palabra con un matamoscas y justifica su respuesta.\n¿Qué habilidad metalingüística está desarrollando la educadora con la experiencia de aprendizaje planteada?",
     "o": [
       "Conciencia léxica.",
       "Conciencia fonémica.",
@@ -6288,7 +6295,7 @@
     "s": "Una educadora de nivel Medio Mayor se propone evaluar a los párvulos de su grupo respecto del siguiente objetivo de aprendizaje del núcleo Exploración del Entorno Natural: “Comunicar algunas propiedades básicas de los elementos naturales que explora, tales como colores, texturas, tamaños, temperaturas entre otras”. Para ello, ha organizado estaciones de trabajo en las que dispuso diferentes elementos, como frutas, semillas, hojas y ramas pequeñas de árboles, algodón, esponjas, entre otros, para guiar a los niños y niñas, y registrar cómo exploran de manera libre.\n¿Cuál de los siguientes registros de la educadora evidencia el logro del objetivo seleccionado?",
     "o": [
       "Mientras exploran las semillas, Paulina dice: “Esta no me gusta, porque un día pisé una igual y me dolió el pie, pues era muy dura”.",
-      "Mientras exploran las frutas, Camilo dice: “Mi ren, si juntamos manzana, naranja y kiwi podemos hacer un tutifruti, porque son todas frutas”.",
+      "Mientras exploran las frutas, Camilo dice: “Miren, si juntamos manzana, naranja y kiwi podemos hacer un tutifruti, porque son todas frutas”.",
       "Mientras exploran algodones y esponjas, Patricio dice: “Mi oso de peluche está relleno con algodón y se ve por un hoyo que tiene en su pata”.",
       "Mientras exploran las hojas verdes y secas, Fernanda dice: “Son todas distintas, pero estas son las que aparecen en otoño y se caen de los árboles”."
     ]

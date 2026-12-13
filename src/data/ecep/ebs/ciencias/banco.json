@@ -1226,17 +1226,10 @@
     "y": 2018,
     "n": 13,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ciencias/q/2018-13.webp"],
-    "v": "ok",
-    "s": "Un profesor escribe en la pizarra las siguientes ecuaciones químicas:\nH2O() →H2O(g)\nC2H6O() + O2(g)→CO2(g) + H2O(g)\nLuego pide a los alumnos que identifiquen qué tipo de procesos representan las ecuaciones. La mayoría responde que ambas son reacciones químicas.\n¿Qué preconcepto erróneo se puede reconocer a partir de las respuestas de sus alumnos?",
-    "o": [
-      "Que las reacciones son reversibles.",
-      "Que los cambios químicos son reordenamientos de átomos.",
-      "Que las ecuaciones químicas están asociadas a cambios físicos.",
-      "Que las ecuaciones químicas representan solo reacciones químicas."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebc-2018-14",
@@ -2219,17 +2212,10 @@
     "y": 2019,
     "n": 13,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ciencias/q/2019-13.webp"],
-    "v": "ok",
-    "s": "Un profesor de 8°Básico escribe en la pizarra las siguientes ecuaciones químicas:\nH2O() →H2O(g)\nC2H6O() + O2(g)→CO2(g) + H2O(g)\nLuego pide a los estudiantes que identifiquen qué tipo de procesos representan las ecuaciones. La mayoría responde que ambas son reacciones químicas.\n¿Qué dificultad de aprendizaje se puede detectar a partir de la respuesta de la mayoría los estudiantes?",
-    "o": [
-      "Creer que las reacciones son reversibles.",
-      "Creer que los cambios químicos son reordenamientos de átomos.",
-      "Creer que las ecuaciones químicas están asociadas a cambios físicos.",
-      "Creer que las ecuaciones químicas representan solo reacciones químicas."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebc-2019-14",

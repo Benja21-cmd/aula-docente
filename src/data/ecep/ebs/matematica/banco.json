@@ -35,14 +35,10 @@
     "y": 2017,
     "n": 3,
     "a": "datos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2017-03.webp"],
-    "v": "ok",
-    "s": "Una tómbola contiene 5 bolitas azules y 15 bolitas rojas, todas de igual peso y tamaño.\n¿Cuál de los siguientes conjuntos de bolitas azules (A) y rojas (R) deben agregarse a la tómbola para 2 que la probabilidad de extraer de ella, al azar, una bolita azul sea ? 3",
-    "o": ["5A.", "15A y 5R.", "15A y 15R.", "35A y 5R."],
-    "g": "ebm-r2017-03",
-    "rep": [2017, 2018, 2019]
+    "v": "ok"
   },
   {
     "id": "ebm-2017-04",
@@ -151,14 +147,10 @@
     "y": 2017,
     "n": 11,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2017-11.webp"],
-    "v": "ok",
-    "s": " Dada la fracción , con ̸ = y, ¿qué número debe sumarse al numerador y al denominador para y y obtener ? ",
-    "o": ["−(+ y)", "−(−y) 2 −y2", "y y2 −2", "y"],
-    "g": "ebm-r2017-11",
-    "rep": [2017, 2018]
+    "v": "ok"
   },
   {
     "id": "ebm-2017-12",
@@ -201,14 +193,10 @@
     "y": 2017,
     "n": 15,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2017-15.webp"],
-    "v": "ok",
-    "s": "¿Cuál es el doble de 22+3?",
-    "o": ["22+4", "24+6", "42+3", "44+6"],
-    "g": "ebm-r2017-15",
-    "rep": [2017, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2017-16",
@@ -403,14 +391,10 @@
     "y": 2017,
     "n": 29,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2017-29.webp"],
-    "v": "ok",
-    "s": "¿Cuál es el área sombreada? 3",
-    "o": ["cm2 8", "12 cm2", "18 cm2", "24 cm2"],
-    "ie": ["/ecep/eb-matematica/f/2017-29.webp"],
-    "pre": "En la siguiente figura, ABCD es un rectángulo de lados 8 cm y 6 cm; los puntos E, F y G son puntos medios."
+    "v": "ok"
   },
   {
     "id": "ebm-2017-30",
@@ -475,28 +459,20 @@
     "y": 2017,
     "n": 34,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2017-34.webp"],
-    "v": "ok",
-    "s": "Dada la expresión 2+ 2+1 + 2+2, ¿cuál es su valor si = 100?",
-    "o": ["3 · 2100 + 5", "6 · 2100", "7 · 2100", "2303"],
-    "g": "ebm-r2017-34",
-    "rep": [2017, 2018]
+    "v": "ok"
   },
   {
     "id": "ebm-2017-35",
     "y": 2017,
     "n": 35,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2017-35.webp"],
-    "v": "ok",
-    "s": "El perímetro de un rectángulo es P = (2+ 8b + 2c) cm y uno de sus lados mide (b + 3c) cm. ¿Cuánto mide el otro lado?",
-    "o": ["(+ 3b + 4c) cm", "(+ 3b −2c) cm", "(2+ 6b + 8c) cm", "(2+ 6b −4c) cm"],
-    "g": "ebm-r2017-35",
-    "rep": [2017, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2017-36",
@@ -589,19 +565,10 @@
     "y": 2017,
     "n": 42,
     "a": "datos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2017-42.webp"],
-    "v": "ok",
-    "s": "Se define la función afín ƒ() = p+ q, con p y q números reales distintos de cero. En relación con las intersecciones del gráfico de ƒ con los ejes coordenados, ¿cuál de las siguientes afirmaciones es siempre verdadera?",
-    "o": [
-      "(p, 0) es el punto de intersección entre el gráfico de ƒ y el eje .",
-      "(q, 0) es el punto de intersección entre el gráfico de ƒ y el eje .",
-      "(0, p) es el punto de intersección entre el gráfico de ƒ y el eje y.",
-      "(0, q) es el punto de intersección entre el gráfico de ƒ y el eje y."
-    ],
-    "g": "ebm-r2017-42",
-    "rep": [2017, 2018, 2019]
+    "v": "ok"
   },
   {
     "id": "ebm-2017-43",
@@ -719,19 +686,10 @@
     "y": 2017,
     "n": 50,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2017-50.webp"],
-    "v": "ok",
-    "s": "Un estudiante de 8° Básico, al calcular la hipotenusa c de un triángulo rectángulo de catetos 5 y 7, escribe:\nc = Æ52 + 72 c = 5 + 7 c = 12\n¿Cuál de las siguientes actividades le permite al estudiante identificar el error cometido y corregirlo?",
-    "o": [
-      "Construir con regla y compás el triángulo de lados 5, 7 y 12.",
-      "Evaluar la expresión 2 + b2 para distintos valores de y b, comparar con (+ b)2 y luego aplicar la raíz.",
-      "Identificar claramente catetos e hipotenusa en la relación pitagórica 2 + b2 = c2 a través de varios ejemplos.",
-      "Usando tríos pitagóricos, mostrar el orden correcto de las operaciones y utilizar calculadora para verificar los resultados."
-    ],
-    "g": "ebm-r2017-50",
-    "rep": [2017, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2017-51",
@@ -829,17 +787,10 @@
     "y": 2017,
     "n": 56,
     "a": "algebra",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2017-56.webp"],
-    "v": "ok",
-    "s": "El objetivo de aprendizaje de una clase de Matemática en un 7° Básico es resolver ecuaciones de primer grado con soluciones enteras.\n¿Cuál es el indicador de evaluación que más se ajusta a dicho objetivo?",
-    "o": [
-      "Resuelven ecuaciones del tipo + b = c con b y c enteros.",
-      "Identifican ecuaciones de primer grado con solución entera.",
-      "Resuelven ecuaciones del tipo + b = c con , b y c enteros.",
-      "Resuelven problemas cotidianos aplicando ecuaciones de primer grado."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2017-57",
@@ -865,17 +816,10 @@
     "y": 2017,
     "n": 58,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2017-58.webp"],
-    "v": "ok",
-    "s": "Uno de los objetivos de aprendizaje de 5° Básico es determinar el decimal que corresponde a fracciones con denominador 2, 4, 5 y 10.\n¿Cuál de las siguientes actividades de evaluación es la más adecuada para verificar el logro del objetivo anterior?",
-    "o": [
-      "Explicar con sus palabras qué significa 0,4. 1 1 2",
-      "Representar en un diagrama cuadriculado de 10 por 10 las fracciones , y . 2 4 5",
-      "Unir con una línea cada fracción de la primera columna con el decimal equivalente de la segunda columna. 1 3 2 3",
-      "En la primera fila de rectángulos representar las fracciones , , , y . En la segunda fila de 2 4 5 10 rectángulos representar los decimales 0,5, 0,75, 0,4 y 0,3."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2018-01",
@@ -917,14 +861,10 @@
     "y": 2018,
     "n": 3,
     "a": "datos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2018-03.webp"],
-    "v": "ok",
-    "s": "Una tómbola contiene 5 bolitas azules y 15 bolitas rojas, todas de igual peso y tamaño.\n¿Cuál de los siguientes conjuntos de bolitas azules (A) y rojas (R) deben agregarse a la tómbola para 2 que la probabilidad de extraer de ella, al azar, una bolita azul sea ? 3",
-    "o": ["5A.", "15A y 5R.", "15A y 15R.", "35A y 5R."],
-    "g": "ebm-r2017-03",
-    "rep": [2017, 2018, 2019]
+    "v": "ok"
   },
   {
     "id": "ebm-2018-04",
@@ -985,14 +925,10 @@
     "y": 2018,
     "n": 8,
     "a": "datos",
-    "m": "h",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2018-08.webp", "/ecep/eb-matematica/q/2018-08-b.webp"],
-    "v": "ok",
-    "s": "8 Una persona confecciona un dado de 6 caras y realiza 200 lanzamientos, obteniendo los siguientes\nresultados:\nNúmero 1 2 3 4 5 6\nFrecuencia 25 44 29 35 35 32\nSegún la información anterior, ¿cuál es, aproximadamente, la probabilidad de que en el próximo\nlanzamiento de ese dado salga 2?\n1 B 3\n3 C 8\n3 D 5",
-    "o": ["0,11", "0,22", "0,35", "0,44"],
-    "ie": ["/ecep/eb-matematica/f/2018-08.webp"],
-    "pre": "1"
+    "v": "ok"
   },
   {
     "id": "ebm-2018-09",
@@ -1020,41 +956,28 @@
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2018-10.webp"],
     "v": "ok",
-    "s": "Se realiza el siguiente experimento: Se lanzan dos dados convencionales, se suman los puntajes y se anota el valor de la suma. Se definen los siguientes conjuntos:",
-    "o": [
-      "= {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}",
-      "= {2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}",
-      "= {1, 2, 3, 4, 5, 6}",
-      "= {4, 6, 8} ¿Qué opción presenta de manera correcta el espacio muestral y un evento de él, respectivamente? A A y B B A y D C B y C D B y D"
-    ]
+    "s": "Se realiza el siguiente experimento: Se lanzan dos dados convencionales, se suman los puntajes y se anota el valor de la suma. Se definen los siguientes conjuntos:\nA = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}\nB = {2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}\nC = {1, 2, 3, 4, 5, 6}\nD = {4, 6, 8}\n¿Qué opción presenta de manera correcta el espacio muestral y un evento de él, respectivamente?",
+    "o": ["A y B", "A y D", "B y C", "B y D"]
   },
   {
     "id": "ebm-2018-11",
     "y": 2018,
     "n": 11,
     "a": "datos",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2018-11.webp"],
-    "v": "ok",
-    "s": "De acuerdo con la imagen anterior, ¿cuál es la medida de la barra 2 considerando como unidad de medida la barra 1? 1",
-    "o": ["4 2", "3 3", "4 4", "3"],
-    "ie": ["/ecep/eb-matematica/f/2018-11.webp"],
-    "pre": "La siguiente imagen muestra dos bloques de igual medida, formados por barras de distinto tamaño:"
+    "v": "ok"
   },
   {
     "id": "ebm-2018-12",
     "y": 2018,
     "n": 12,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2018-12.webp"],
-    "v": "ok",
-    "s": " Dada la fracción , con ̸ = y, ¿qué número debe sumarse al numerador y al denominador para y y obtener ? ",
-    "o": ["−(+ y)", "−(−y) 2 −y2", "y y2 −2", "y"],
-    "g": "ebm-r2017-11",
-    "rep": [2017, 2018]
+    "v": "ok"
   },
   {
     "id": "ebm-2018-13",
@@ -1075,26 +998,20 @@
     "y": 2018,
     "n": 14,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2018-14.webp"],
-    "v": "ok",
-    "s": "Un recipiente contiene L litros de un líquido que se evapora de tal manera que cada día se reduce a 5 sus partes. 6 ¿Qué expresión indica la cantidad de líquido L que queda en el recipiente al cabo de 2 días?\n5 1",
-    "o": ["· ·L 6 2", "\u00121 \u00132 ·L 6", "\u00125 \u00132 ·L 6 5", "\u00125 \u0013 ·L 6 + 6"]
+    "v": "ok"
   },
   {
     "id": "ebm-2018-15",
     "y": 2018,
     "n": 15,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2018-15.webp"],
-    "v": "ok",
-    "s": "Observe la siguiente expresión: \u00121 \u00135 \u00121 \u00134 2 · 2\n\u00121 \u00139\n4\n¿Cuál de las siguientes opciones es equivalente a la expresión anterior?",
-    "o": ["1", "29 1", "8 1", "29"],
-    "g": "ebm-r2018-15",
-    "rep": [2018, 2019]
+    "v": "ok"
   },
   {
     "id": "ebm-2018-16",
@@ -1327,14 +1244,10 @@
     "y": 2018,
     "n": 32,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2018-32.webp"],
-    "v": "ok",
-    "s": "Dada la expresión 2+ 2+1 + 2+2, ¿cuál es su valor si = 100?",
-    "o": ["3 · 2100 + 5", "6 · 2100", "7 · 2100", "2303"],
-    "g": "ebm-r2017-34",
-    "rep": [2017, 2018]
+    "v": "ok"
   },
   {
     "id": "ebm-2018-33",
@@ -1389,79 +1302,60 @@
     "y": 2018,
     "n": 37,
     "a": "algebra",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2018-37.webp"],
-    "v": "ok",
-    "s": "Camila y Ricardo tienen $33 000 entre ambos, pero Ricardo tiene el triple de dinero que Camila. Si  representa el dinero que tiene Ricardo, ¿cuál de las siguientes ecuaciones permite determinar cuánto dinero tiene él?",
-    "o": ["4= 33 000", "4= 99 000", "+ 3 = 33 000", "+ 11 000 = 33 000"]
+    "v": "ok"
   },
   {
     "id": "ebm-2018-38",
     "y": 2018,
     "n": 38,
     "a": "algebra",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2018-38.webp"],
-    "v": "ok",
-    "s": " + 7 ¿Cuál es el valor de en la siguiente ecuación: − = 2? 2 3",
-    "o": ["−12", "−2", "16", "26"]
+    "v": "ok"
   },
   {
     "id": "ebm-2018-39",
     "y": 2018,
     "n": 39,
     "a": "algebra",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2018-39.webp"],
-    "v": "ok",
-    "s": "¿Cuál de las siguientes ecuaciones permite resolver este problema? Encontrar un número natural tal que su cuadrado excede en 22 al doble de su sucesor.",
-    "o": ["2 + 22 = 2(+ 1)", "2 −22 = 2(+ 1)", "2 −22 = 2+ 1", "2 + 2(+ 1) = 22"]
+    "v": "ok"
   },
   {
     "id": "ebm-2018-40",
     "y": 2018,
     "n": 40,
     "a": "algebra",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2018-40.webp"],
-    "v": "ok",
-    "s": "¿Cuál es el intervalo solución de la siguiente inecuación? 3−5 < 5−11",
-    "o": ["]3, ∞[", "]8, ∞[", "]−∞, 3[", "]−∞, −3["]
+    "v": "ok"
   },
   {
     "id": "ebm-2018-41",
     "y": 2018,
     "n": 41,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2018-41.webp"],
-    "v": "ok",
-    "s": "Al despejar en la expresión y = 4−3, ¿qué resultado se obtiene? y −3",
-    "o": ["−4 y −3", "4 y −4", "3 y + 3", "4"]
+    "v": "ok"
   },
   {
     "id": "ebm-2018-42",
     "y": 2018,
     "n": 42,
     "a": "datos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2018-42.webp"],
-    "v": "ok",
-    "s": "Se define la función afín ƒ() = p+ q, con p y q números reales distintos de cero. En relación con las intersecciones del gráfico de ƒ con los ejes coordenados, ¿cuál de las siguientes afirmaciones es siempre verdadera?",
-    "o": [
-      "(p, 0) es el punto de intersección entre el gráfico de ƒ y el eje .",
-      "(q, 0) es el punto de intersección entre el gráfico de ƒ y el eje .",
-      "(0, p) es el punto de intersección entre el gráfico de ƒ y el eje y.",
-      "(0, q) es el punto de intersección entre el gráfico de ƒ y el eje y."
-    ],
-    "g": "ebm-r2017-42",
-    "rep": [2017, 2018, 2019]
+    "v": "ok"
   },
   {
     "id": "ebm-2018-43",
@@ -1478,17 +1372,10 @@
     "y": 2018,
     "n": 44,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2018-44.webp"],
-    "v": "ok",
-    "s": "Una profesora de 8°Básico presenta la siguiente operación a sus estudiantes:\n3 1 2 : 4 2\nLuego, para dar sentido a las operaciones y favorecer una mejor comprensión de ellas, les solicita\nque escriban un problema que pueda ser resuelto con la operación presentada.\n¿Cuál de los siguientes problemas puede ser resuelto con esa operación?\n3",
-    "o": [
-      "¿Qué número multiplicado por 2 da como resultado 2 ? 4 3 1",
-      "¿Qué número multiplicado por 2 da como resultado ? 4 2 3 1",
-      "Una parcela tiene un perímetro de 2 km y se requiere poner postes cada km. ¿Cuántos 4 2 postes se necesitarán? 3",
-      "Una receta indica ocupar 2 tazas de harina para una docena de galletas. ¿Cuánta harina se 4 necesita para media docena?"
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2018-45",
@@ -1550,17 +1437,10 @@
     "y": 2018,
     "n": 48,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2018-48.webp"],
-    "v": "ok",
-    "s": "En una clase un profesor está enseñando las ecuaciones de primer grado. Al resolver la ecuación 2+ 5 = −11, muchos estudiantes cometen el siguiente error:\n2+ 5 = −11 / + (-5) 2 = −11 + (−5) 2= −6 / :2 = −3\n¿Cuál de las siguientes actividades debe realizar el profesor para abordar el error y mejorar los aprendizajes?",
-    "o": [
-      "Enfatizar la metáfora de una ecuación como una balanza.",
-      "Reforzar el cálculo de adiciones y sustracciones de números enteros.",
-      "Revisar las propiedades de la igualdad aplicadas a la solución de ecuaciones lineales.",
-      "Continuar con la resolución de ecuaciones de primer grado poniendo énfasis en la operatoria con números enteros."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2018-49",
@@ -1639,17 +1519,10 @@
     "y": 2018,
     "n": 53,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2018-53.webp"],
-    "v": "ok",
-    "s": "Una profesora que se encuentra trabajando con sus estudiantes las operaciones de adición y\nsustracción de números enteros, les presenta la siguiente figura, indicándoles que y b son dos\nnúmeros enteros negativos:\n| | |  b 0\nLuego, les pide que ubiquen en la recta numérica el resultado de sumar y b.\n¿Cuál de las siguientes ideas previas erróneas relacionadas con la adición de números enteros es más\nfactible detectar a través de la actividad realizada por la profesora?",
-    "o": [
-      "La suma de dos enteros es mayor que cada uno de ellos.",
-      "Para representar la suma de enteros en la recta se debe retroceder hacia la izquierda.",
-      "Para sumar números enteros se deben considerar solo los valores absolutos de los números.",
-      "El signo del resultado de la suma de enteros depende del signo del número de mayor módulo."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2018-54",
@@ -1771,28 +1644,20 @@
     "y": 2019,
     "n": 3,
     "a": "datos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2019-03.webp"],
-    "v": "ok",
-    "s": "Una tómbola contiene 5 bolitas azules y 15 bolitas rojas, todas de igual peso y tamaño.\n¿Cuál de los siguientes conjuntos de bolitas azules (A) y rojas (R) debe agregarse a la tómbola para 2 que la probabilidad de extraer de ella, al azar, una bolita azul sea ? 3",
-    "o": ["5A", "15A y 5R", "15A y 15R", "35A y 5R"],
-    "g": "ebm-r2017-03",
-    "rep": [2017, 2018, 2019]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-04",
     "y": 2019,
     "n": 4,
     "a": "datos",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2019-04.webp"],
-    "v": "ok",
-    "s": "¿Cuál es la probabilidad de que un matrimonio con cuatro hijos tenga exactamente dos niños? Suponga que es igualmente probable dar a luz un niño que una niña y que el género de cualquier hijo no influye en el género del otro. 3",
-    "o": ["8 3", "4 1", "2 1", "4"],
-    "g": "ebm-r2019-04",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-05",
@@ -1880,14 +1745,10 @@
     "y": 2019,
     "n": 10,
     "a": "datos",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-10.webp"],
-    "v": "ok",
-    "s": "De acuerdo con la imagen anterior, ¿cuál es la medida de la barra 2, considerando como unidad de medida la barra 1? 1",
-    "o": ["4 2", "3 3", "4 4", "3"],
-    "ie": ["/ecep/eb-matematica/f/2019-10.webp"],
-    "pre": "En la siguiente imagen se muestran dos bloques de igual medida, formados por barras de distinto tamaño:"
+    "v": "ok"
   },
   {
     "id": "ebm-2019-11",
@@ -1948,30 +1809,20 @@
     "y": 2019,
     "n": 14,
     "a": "datos",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2019-14.webp"],
-    "v": "ok",
-    "s": "Si h = 1 metro, ¿qué expresión permite determinar la altura, en metros, que alcanza Mónica con su saltarina en el rebote enésimo?\nn",
-    "o": ["3 2n", "3", "\u00121 \u0013n 3", "\u00122 \u0013n 3"],
-    "ie": ["/ecep/eb-matematica/f/2019-14.webp"],
-    "pre": "Mónica está jugando con su saltarina. Se da una sola vez impulso de altura h y luego comienza a rebotar, hasta parar. Cada rebote que realiza alcanza una altura dos tercios de la altura alcanzada en el rebote anterior, tal como se muestra en la siguiente imagen:",
-    "g": "ebm-r2019-14",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-15",
     "y": 2019,
     "n": 15,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2019-15.webp"],
-    "v": "ok",
-    "s": "Observe la siguiente expresión: \u00121 \u00135 · \u00121 \u00134\n2 2 \u00121 \u00139\n4\n¿Cuál de las siguientes opciones es equivalente a la expresión anterior?",
-    "o": ["1", "29 1", "8 1", "29"],
-    "g": "ebm-r2018-15",
-    "rep": [2018, 2019]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-16",
@@ -1992,14 +1843,10 @@
     "y": 2019,
     "n": 17,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-17.webp"],
-    "v": "ok",
-    "s": "Si el 30% de A equivale al 20% de B, ¿en qué razón están A y B? 2",
-    "o": ["5 1", "2 2", "3 3", "2"],
-    "g": "ebm-r2019-17",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-18",
@@ -2046,32 +1893,20 @@
     "y": 2019,
     "n": 20,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-20.webp"],
-    "v": "ok",
-    "s": "c ¿Cuál de las siguientes expresiones corresponde a h? 2 + b2",
-    "o": ["4 2 + b2", "c2 v2 −  c", "u 2 t 2 v c −b2", "u 2 t 2"],
-    "ie": ["/ecep/eb-matematica/f/2019-20.webp"],
-    "pre": "Observe el siguiente triángulo isósceles, el cual es rectángulo en C y cuya altura corresponde a h: C",
-    "g": "ebm-r2019-20",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-21",
     "y": 2019,
     "n": 21,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-21.webp"],
-    "v": "ok",
-    "s": "Considerando los arcos de circunferencia que delimitan los sectores grises, ¿cuál es la razón entre los arcos DC y BA?\n14",
-    "o": ["27 27", "14 45", "58 58", "45"],
-    "ie": ["/ecep/eb-matematica/f/2019-21.webp"],
-    "pre": "Observe las siguientes circunferencias, ambas de igual radio: Circunferencia 1 Circunferencia 2",
-    "g": "ebm-r2019-21",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-22",
@@ -2094,14 +1929,10 @@
     "y": 2019,
     "n": 23,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2019-23.webp"],
-    "v": "ok",
-    "s": "¿Cuál de las siguientes opciones podría corresponder a la razón en que se encuentran los ángulos interiores de un triángulo rectángulo?",
-    "o": ["3 : 4 : 5", "3 : 4 : 7", "1 : 2 : 4", "2 : 4 : 5"],
-    "g": "ebm-r2019-23",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-24",
@@ -2127,14 +1958,10 @@
     "y": 2019,
     "n": 25,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-25.webp"],
-    "v": "ok",
-    "s": "Se desea construir un prisma rectangular de base cuadrada y altura h, de modo que el área total de sus caras sea 2.\n¿Cuál es la ecuación que representa la situación anterior?",
-    "o": ["2 + 4h = 2", "22 + 2h = 2", "22 + 4h = 2", "42 + 4h = 2"],
-    "g": "ebm-r2019-25",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-26",
@@ -2175,16 +2002,10 @@
     "y": 2019,
     "n": 29,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2019-29.webp"],
-    "v": "ok",
-    "s": "¿Cuál es el vector traslación que transforma el triángulo T1 en el triángulo T3 ?",
-    "o": ["(−3, 1)", "(−1, 3)", "(1, −3)", "(3, −1)"],
-    "ie": ["/ecep/eb-matematica/f/2019-29.webp"],
-    "pre": "Un triángulo T1 se trasladó según el vector −→= (2, 1), obteniendo el triángulo T2. Luego se aplicó una traslación al triángulo T2 para obtener el triángulo T3. Observe esta última traslación:",
-    "g": "ebm-r2019-29",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-30",
@@ -2231,14 +2052,10 @@
     "y": 2019,
     "n": 32,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2019-32.webp"],
-    "v": "ok",
-    "s": "Los gastos G de una casa se pueden expresar como G = 3p + , donde p es una constante y varía 2 5 entre p y p. ¿Entre qué valores varía el gasto G de la casa? 3 2\n11 11",
-    "o": ["p y p 3 2 2 5", "p y p 3 2 5 8", "p y p 3 2 5", "2p y p 2"],
-    "g": "ebm-r2019-32",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-33",
@@ -2273,66 +2090,40 @@
     "y": 2019,
     "n": 35,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-35.webp"],
-    "v": "ok",
-    "s": "¿Cuál de las siguientes preguntas es posible responder al resolver la ecuación 3+ (2−5) = 25?",
-    "o": [
-      "Si al triple de un número se le suma la diferencia entre 5 y el doble del número, se obtiene 25. ¿Cuál es el número?",
-      "En un canasto hay 25 paltas, algunas de cáscara verde y otras de cáscara negra. ¿Cuántas paltas de cáscara verde hay, si al sacar 5 de ellas, las paltas quedan a una razón de 3 : 2?",
-      "En un entrenamiento de fútbol, Pedro convirtió el doble de goles que Martín, y Vicente convirtió 5 goles menos que Pedro. Si entre los tres hicieron 25 goles, ¿cuántos goles realizó Martín?",
-      "Si el quíntuple de un número es 20, ¿cuál es el número?"
-    ],
-    "g": "ebm-r2019-35",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-36",
     "y": 2019,
     "n": 36,
     "a": "algebra",
-    "m": "h",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2019-36.webp"],
-    "v": "ok",
-    "s": "De acuerdo con la información anterior, ¿en cuál de las siguientes ecuaciones la incógnita representa la diferencia entre la suma de las edades de los padres y la suma de las edades de los hijos?",
-    "o": [
-      "(50 −48) + (12 −5) = ",
-      "50 + 48 = 12 + 5 + ",
-      "(50 −48) −(12 −5) = ",
-      "50 + 48 = + 12 −5"
-    ],
-    "ie": ["/ecep/eb-matematica/f/2019-36.webp"],
-    "pre": "En la siguiente imagen se muestran las edades de los integrantes de una familia:",
-    "g": "ebm-r2019-36",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-37",
     "y": 2019,
     "n": 37,
     "a": "algebra",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2019-37.webp"],
-    "v": "ok",
-    "s": " + 7 ¿Cuál es el valor de en la siguiente ecuación: − = 2? 2 3",
-    "o": ["−12", "−02", "−16", "−26"]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-38",
     "y": 2019,
     "n": 38,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2019-38.webp"],
-    "v": "ok",
-    "s": "Un profesor calcula la calificación de sus estudiantes en una prueba, según el puntaje obtenido ():\n Con puntajes entre 0 y 18 puntos, la calificación se determina según la función ƒ() = 6 + 1\n 1 Con puntajes entre 18 y 30 puntos, la calificación se determina según la función g() = − 4 2\nSi un estudiante obtiene 9 puntos en la prueba, y otro 27, ¿cuántos puntos de calificación tienen de\ndiferencia estos alumnos?",
-    "o": ["3,00", "3,75", "4,00", "4,50"],
-    "g": "ebm-r2019-38",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-39",
@@ -2358,38 +2149,20 @@
     "y": 2019,
     "n": 40,
     "a": "datos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2019-40.webp"],
-    "v": "ok",
-    "s": "Se define la función afín ƒ() = p+ q, con p y q números reales distintos de cero. En relación con las intersecciones del gráfico de ƒ con los ejes coordenados, ¿cuál de las siguientes afirmaciones es siempre verdadera?",
-    "o": [
-      "(p, 0) es el punto de intersección entre el gráfico de ƒ y el eje .",
-      "(q, 0) es el punto de intersección entre el gráfico de ƒ y el eje .",
-      "(0, p) es el punto de intersección entre el gráfico de ƒ y el eje y.",
-      "(0, q) es el punto de intersección entre el gráfico de ƒ y el eje y."
-    ],
-    "g": "ebm-r2017-42",
-    "rep": [2017, 2018, 2019]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-41",
     "y": 2019,
     "n": 41,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-41.webp"],
-    "v": "ok",
-    "s": "Un profesor de 8°Básico está trabajando con sus estudiantes la multiplicación y la división de números racionales. Durante el transcurso de la clase, una estudiante señala lo siguiente: “Cuando multiplico dos enteros positivos, siempre obtengo un resultado mayor a esos números. ¿Pasa lo mismo cuando multiplico dos racionales positivos?”. ¿Cuál de las siguientes explicaciones del docente responde de manera precisa a la estudiante y, a su vez, facilita la comprensión del contenido abordado en la clase?",
-    "o": [
-      "El conjunto de los números racionales es una extensión del conjunto de los naturales; por lo tanto, el producto entre racionales positivos mantiene sus propiedades. Desarrollemos como ejemplo el producto entre 73 · 5 2",
-      "Por definición, el resultado de multiplicar números positivos siempre es positivo; por lo tanto, el producto entre racionales positivos también cumple con esta propiedad. Desarrollemos como ejemplo el producto entre 72 · 5 3",
-      "El producto entre racionales positivos es mayor a sus factores solo si ambos son mayores a 1; por lo tanto, basta con que un factor sea menor a 1 para que esto ya no se cumpla. Desarrollemos como ejemplo el producto entre 34 · 5 2",
-      "La representación pictórica del producto de dos racionales positivos corresponde a la intersección gráfica de cada uno de los factores; por lo tanto, el resultado debiese ser menor a estos. Desarrollemos como ejemplo el producto entre 34 · 2 5"
-    ],
-    "g": "ebm-r2019-41",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-42",
@@ -2425,21 +2198,10 @@
     "y": 2019,
     "n": 44,
     "a": "ensenanza",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2019-44.webp"],
-    "v": "ok",
-    "s": "Aunque la mayoría de los estudiantes están familiarizados con el cálculo del promedio, hay algunos que no comprenden el desarrollo anterior. ¿Cuál de las siguientes maneras de abordar el ejercicio facilita la comprensión del procedimiento que permite determinar la media aritmética? 1 + 2 + 3 + ... + n",
-    "o": [
-      "Entregando la fórmula de media de los datos de la forma = y definiendo n como cada dato y n como la cantidad de datos.",
-      "Desarrollando la operación a través de una adición de frecuencias relativas representadas como 2 2 3 5 fracciones de igual denominador: = 4 + 4 + 4 + 4",
-      "Utilizando calculadora para determinar promedios, con el fin de evitar que errores de cálculo obstaculicen la aplicación de esta medida de tendencia central.",
-      "Representando el promedio como una repartición equitativa: “Se tienen cuatro bolsas con distinta cantidad de fichas: 2, 2, 3 y 5. ¿Cuántas fichas habría que repartir en cada bolsa para que tengan igual cantidad de fichas?”."
-    ],
-    "ie": ["/ecep/eb-matematica/f/2019-44.webp"],
-    "pre": "Un docente de 7°Básico está trabajando con sus estudiantes el concepto de media aritmética y su cálculo. Durante la clase, desarrolla el siguiente ejercicio a modo de ejemplo:",
-    "g": "ebm-r2019-44",
-    "rep": [2019, 2020, 2021]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-45",
@@ -2651,21 +2413,10 @@
     "y": 2019,
     "n": 57,
     "a": "ensenanza",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-57.webp"],
-    "v": "ok",
-    "s": "¿Cuál de las siguientes retroalimentaciones del profesor entregaría al estudiante información útil para mejorar su desempeño en este aprendizaje?",
-    "o": [
-      "Revisa tu ejercicio, pues uno de los dos resultados es correcto y el otro no. Te sugiero utilizar la fórmula del cuadrado del binomio para corregirlo.",
-      "Si bien determinaste el perímetro correctamente, cometiste un error al calcular el área, pues la fórmula del cuadrado del binomio es (+ b)2 = 2 + 2b + b2.",
-      "Si bien determinaste el perímetro correctamente, cometiste un error al calcular el área. Desarrolla (+ 2)2 como (+ 2) · (+ 2) para obtener el área nuevamente.",
-      "Revisa tu ejercicio, pues uno de los dos resultados es correcto y el otro no. Léelo nuevamente y respóndelo, esta vez poniendo más atención en cada uno de los términos algebraicos."
-    ],
-    "ie": ["/ecep/eb-matematica/f/2019-57.webp"],
-    "pre": "Un profesor de 8°Básico está trabajando con sus estudiantes la factorización de expresiones algebraicas, a través de la representación de áreas con lenguaje algebraico. Para recoger evidencia del proceso de aprendizaje de los alumnos, realizó una evaluación formativa de este contenido. Observe la respuesta de uno de ellos a un ejercicio de la evaluación:",
-    "g": "ebm-r2019-57",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2019-58",
@@ -2739,14 +2490,10 @@
     "y": 2020,
     "n": 4,
     "a": "datos",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2020-04.webp"],
-    "v": "ok",
-    "s": "¿Cuál es la probabilidad de que un matrimonio con cuatro hijos tenga exactamente dos niños? Suponga que es igualmente probable dar a luz un niño que una niña y que el género de cualquier hijo no influye en el género del otro. 3",
-    "o": ["8 3", "4 1", "2 1", "4"],
-    "g": "ebm-r2019-04",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-05",
@@ -2898,30 +2645,20 @@
     "y": 2020,
     "n": 14,
     "a": "datos",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2020-14.webp"],
-    "v": "ok",
-    "s": "Si h = 1 metro, ¿qué expresión permite determinar la altura, en metros, que alcanza Mónica con su saltarina en el rebote enésimo?\nn",
-    "o": ["3 2n", "3", "\u00121 \u0013n 3", "\u00122 \u0013n 3"],
-    "ie": ["/ecep/eb-matematica/f/2020-14.webp"],
-    "pre": "Mónica está jugando con su saltarina. Se da una sola vez impulso de altura h y luego comienza a rebotar, hasta parar. Cada rebote que realiza alcanza una altura dos tercios de la altura alcanzada en el rebote anterior, tal como se muestra en la siguiente imagen:",
-    "g": "ebm-r2019-14",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-15",
     "y": 2020,
     "n": 15,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2020-15.webp"],
-    "v": "ok",
-    "s": "¿Cuál es el doble de 22+3?",
-    "o": ["22+4", "24+6", "42+3", "44+6"],
-    "g": "ebm-r2017-15",
-    "rep": [2017, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-16",
@@ -2942,14 +2679,10 @@
     "y": 2020,
     "n": 17,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2020-17.webp"],
-    "v": "ok",
-    "s": "Si el 30% de A equivale al 20% de B, ¿en qué razón están A y B? 2",
-    "o": ["5 1", "2 2", "3 3", "2"],
-    "g": "ebm-r2019-17",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-18",
@@ -2987,32 +2720,20 @@
     "y": 2020,
     "n": 20,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2020-20.webp"],
-    "v": "ok",
-    "s": "c ¿Cuál de las siguientes expresiones corresponde a h? 2 + b2",
-    "o": ["2c 2 + b2", "c2 v2 −  c", "u 2 t 2 v c", "u 2 −b2 t 2"],
-    "ie": ["/ecep/eb-matematica/f/2020-20.webp"],
-    "pre": "Observe el siguiente triángulo isósceles, el cual es rectángulo en C y cuya altura corresponde a h: C",
-    "g": "ebm-r2019-20",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-21",
     "y": 2020,
     "n": 21,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2020-21.webp"],
-    "v": "ok",
-    "s": "Considerando los arcos de circunferencia que delimitan los sectores grises, ¿cuál es la razón entre los arcos DC y BA?\n14",
-    "o": ["27 27", "14 45", "58 58", "45"],
-    "ie": ["/ecep/eb-matematica/f/2020-21.webp"],
-    "pre": "Observe las siguientes circunferencias, ambas de igual radio: Circunferencia 1 Circunferencia 2",
-    "g": "ebm-r2019-21",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-22",
@@ -3035,14 +2756,10 @@
     "y": 2020,
     "n": 23,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2020-23.webp"],
-    "v": "ok",
-    "s": "¿Cuál de las siguientes opciones podría corresponder a la razón en que se encuentran los ángulos interiores de un triángulo rectángulo?",
-    "o": ["3 : 4 : 5", "3 : 4 : 7", "1 : 2 : 4", "2 : 4 : 5"],
-    "g": "ebm-r2019-23",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-24",
@@ -3068,14 +2785,10 @@
     "y": 2020,
     "n": 25,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2020-25.webp"],
-    "v": "ok",
-    "s": "Se desea construir un prisma rectangular de base cuadrada y altura h, de modo que el área total de sus caras sea 2. ¿Cuál es la ecuación que representa la situación anterior?",
-    "o": ["2 + 4h = 2", "22 + 2h = 2", "22 + 4h = 2", "42 + 4h = 2"],
-    "g": "ebm-r2019-25",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-26",
@@ -3120,16 +2833,10 @@
     "y": 2020,
     "n": 29,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2020-29.webp"],
-    "v": "ok",
-    "s": "¿Cuál es el vector traslación que transforma el triángulo T1 en el triángulo T3 ?",
-    "o": ["(−3, 1)", "(−1, 3)", "(1, −3)", "(3, −1)"],
-    "ie": ["/ecep/eb-matematica/f/2020-29.webp"],
-    "pre": "Un triángulo T1 se trasladó según el vector −→= (2, 1), obteniendo el triángulo T2. Luego se aplicó una traslación al triángulo T2 para obtener el triángulo T3. Observe esta última traslación:",
-    "g": "ebm-r2019-29",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-30",
@@ -3171,14 +2878,10 @@
     "y": 2020,
     "n": 32,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2020-32.webp"],
-    "v": "ok",
-    "s": "Los gastos G de una casa se pueden expresar como G = 3p + , donde p es una constante y varía 2 5 entre p y p. ¿Entre qué valores varía el gasto G de la casa? 3 2\n11 11",
-    "o": ["p y p 3 2 2 5", "p y p 3 2 5 8", "p y p 3 2 5", "2p y p 2"],
-    "g": "ebm-r2019-32",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-33",
@@ -3201,54 +2904,30 @@
     "y": 2020,
     "n": 34,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2020-34.webp"],
-    "v": "ok",
-    "s": "El perímetro de un rectángulo es P = (2+ 8b + 2c) cm y uno de sus lados mide (b + 3c) cm. ¿Cuánto mide el otro lado?",
-    "o": ["(+ 3b + 4c) cm", "(+ 3b −2c) cm", "(2+ 6b + 8c) cm", "(2+ 6b −4c) cm"],
-    "g": "ebm-r2017-35",
-    "rep": [2017, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-35",
     "y": 2020,
     "n": 35,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2020-35.webp"],
-    "v": "ok",
-    "s": "¿Cuál de las siguientes preguntas es posible responder al resolver la ecuación 3+ (2−5) = 25?",
-    "o": [
-      "Si al triple de un número se le suma la diferencia entre 5 y el doble del número, se obtiene 25. ¿Cuál es el número?",
-      "En un canasto hay 25 paltas, algunas de cáscara verde y otras de cáscara negra. ¿Cuántas paltas de cáscara verde hay, si al sacar 5 de ellas, las paltas quedan a una razón de 3 : 2?",
-      "En un entrenamiento de fútbol, Pedro convirtió el doble de goles que Martín, y Vicente convirtió 5 goles menos que Pedro. Si entre los tres hicieron 25 goles, ¿cuántos goles realizó Martín?",
-      "Si el quíntuple de un número es 20, ¿cuál es el número?"
-    ],
-    "g": "ebm-r2019-35",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-36",
     "y": 2020,
     "n": 36,
     "a": "algebra",
-    "m": "h",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2020-36.webp"],
-    "v": "ok",
-    "s": "De acuerdo con la información anterior, ¿en cuál de las siguientes ecuaciones la incógnita representa la diferencia entre la suma de las edades de los padres y la suma de las edades de los hijos?",
-    "o": [
-      "(50 −48) + (12 −5) = ",
-      "50 + 48 = 12 + 5 + ",
-      "(50 −48) −(12 −5) = ",
-      "50 + 48 = + 12 −5"
-    ],
-    "ie": ["/ecep/eb-matematica/f/2020-36.webp"],
-    "pre": "En la siguiente imagen se muestran las edades de los integrantes de una familia:",
-    "g": "ebm-r2019-36",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-37",
@@ -3269,14 +2948,10 @@
     "y": 2020,
     "n": 38,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2020-38.webp"],
-    "v": "ok",
-    "s": "Un profesor calcula la calificación de sus estudiantes en una prueba, según el puntaje obtenido ():\n Con puntajes entre 0 y 18 puntos, la calificación se determina según la función ƒ() = 6 + 1\n 1 Con puntajes entre 18 y 30 puntos, la calificación se determina según la función g() = − 4 2\nSi un estudiante obtiene 9 puntos en la prueba, y otro 27, ¿cuántos puntos de calificación tienen de\ndiferencia estos alumnos?",
-    "o": ["3,00", "3,75", "4,00", "4,50"],
-    "g": "ebm-r2019-38",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-39",
@@ -3321,19 +2996,10 @@
     "y": 2020,
     "n": 41,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2020-41.webp"],
-    "v": "ok",
-    "s": "Un profesor de 8°Básico está trabajando con sus estudiantes la multiplicación y la división de números racionales. Durante el transcurso de la clase, una estudiante señala lo siguiente: “Cuando multiplico dos enteros positivos, siempre obtengo un resultado mayor a esos números. ¿Pasa lo mismo cuando multiplico dos racionales positivos?”. ¿Cuál de las siguientes explicaciones del docente responde de manera precisa a la estudiante y, a su vez, facilita la comprensión del contenido abordado en la clase?",
-    "o": [
-      "El conjunto de los números racionales es una extensión del conjunto de los naturales; por lo tanto, el producto entre racionales positivos mantiene sus propiedades. Desarrollemos como ejemplo el producto entre 73 · 5 2",
-      "Por definición, el resultado de multiplicar números positivos siempre es positivo; por lo tanto, el producto entre racionales positivos también cumple con esta propiedad. Desarrollemos como ejemplo el producto entre 72 · 5 3",
-      "El producto entre racionales positivos es mayor a sus factores solo si ambos son mayores a 1; por lo tanto, basta con que un factor sea menor a 1 para que esto ya no se cumpla. Desarrollemos como ejemplo el producto entre 34 · 5 2",
-      "La representación pictórica del producto de dos racionales positivos corresponde a la intersección gráfica de cada uno de los factores; por lo tanto, el resultado debiese ser menor a estos. Desarrollemos como ejemplo el producto entre 34 · 2 5"
-    ],
-    "g": "ebm-r2019-41",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-42",
@@ -3369,21 +3035,10 @@
     "y": 2020,
     "n": 44,
     "a": "ensenanza",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2020-44.webp"],
-    "v": "ok",
-    "s": "Aunque la mayoría de los estudiantes están familiarizados con el cálculo del promedio, hay algunos que no comprenden el desarrollo anterior. ¿Cuál de las siguientes maneras de abordar el ejercicio facilita la comprensión del procedimiento que permite determinar la media aritmética? 1 + 2 + 3 + ... + n",
-    "o": [
-      "Entregando la fórmula de media de los datos de la forma = y definiendo n como cada dato y n como la cantidad de datos.",
-      "Desarrollando la operación a través de una adición de frecuencias relativas representadas como 2 2 3 5 fracciones de igual denominador: = 4 + 4 + 4 + 4",
-      "Utilizando calculadora para determinar promedios, con el fin de evitar que errores de cálculo obstaculicen la aplicación de esta medida de tendencia central.",
-      "Representando el promedio como una repartición equitativa: “Se tienen cuatro bolsas con distinta cantidad de fichas: 2, 2, 3 y 5. ¿Cuántas fichas habría que repartir en cada bolsa para que tengan igual cantidad de fichas?”."
-    ],
-    "ie": ["/ecep/eb-matematica/f/2020-44.webp"],
-    "pre": "Un docente de 7°Básico está trabajando con sus estudiantes el concepto de media aritmética y su cálculo. Durante la clase, desarrolla el siguiente ejercicio a modo de ejemplo:",
-    "g": "ebm-r2019-44",
-    "rep": [2019, 2020, 2021]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-45",
@@ -3468,19 +3123,10 @@
     "y": 2020,
     "n": 49,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2020-49.webp"],
-    "v": "ok",
-    "s": "Un estudiante de 8°Básico, al calcular la hipotenusa c de un triángulo rectángulo de catetos 5 y 7,\nescribe:\nÆ c = 52 + 72\nc = 5 + 7\nc = 12\n¿Cuál de las siguientes actividades le permite al estudiante identificar el error cometido y corregirlo?",
-    "o": [
-      "Construir con regla y compás el triángulo de lados 5, 7 y 12.",
-      "Evaluar la expresión 2 + b2 para distintos valores de y b, comparar con (+ b)2 y luego aplicar la raíz.",
-      "Identificar claramente catetos e hipotenusa en la relación pitagórica 2 + b2 = c2 a través de varios ejemplos.",
-      "Usando tríos pitagóricos, mostrar el orden correcto de las operaciones y utilizar calculadora para verificar los resultados."
-    ],
-    "g": "ebm-r2017-50",
-    "rep": [2017, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-50",
@@ -3591,21 +3237,10 @@
     "y": 2020,
     "n": 57,
     "a": "ensenanza",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2020-57.webp"],
-    "v": "ok",
-    "s": "¿Cuál de las siguientes retroalimentaciones del profesor entregaría al estudiante información útil para mejorar su desempeño en este aprendizaje?",
-    "o": [
-      "Revisa tu ejercicio, pues uno de los dos resultados es correcto y el otro no. Te sugiero utilizar la fórmula del cuadrado del binomio para corregirlo.",
-      "Si bien determinaste el perímetro correctamente, cometiste un error al calcular el área, pues la fórmula del cuadrado del binomio es (+ b)2 = 2 + 2b + b2.",
-      "Si bien determinaste el perímetro correctamente, cometiste un error al calcular el área. Desarrolla (+ 2)2 como (+ 2) · (+ 2) para obtener el área nuevamente.",
-      "Revisa tu ejercicio, pues uno de los dos resultados es correcto y el otro no. Léelo nuevamente y respóndelo, esta vez poniendo más atención en cada uno de los términos algebraicos."
-    ],
-    "ie": ["/ecep/eb-matematica/f/2020-57.webp"],
-    "pre": "Un profesor de 8°Básico está trabajando con sus estudiantes la factorización de expresiones algebraicas, a través de la representación de áreas con lenguaje algebraico. Para recoger evidencia del proceso de aprendizaje de los alumnos, realizó una evaluación formativa de este contenido. Observe la respuesta de uno de ellos a un ejercicio de la evaluación:",
-    "g": "ebm-r2019-57",
-    "rep": [2019, 2020]
+    "v": "ok"
   },
   {
     "id": "ebm-2020-58",
@@ -3976,14 +3611,10 @@
     "y": 2021,
     "n": 31,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2021-31.webp"],
-    "v": "ok",
-    "s": "Si se construyera el mismo elemento correspondiente a los tres lados del triángulo, ¿cuál sería el punto de intersección de estos tres elementos?",
-    "o": ["In centro.", "Baricentro.", "Ortocentro.", "Circuncentro."],
-    "ie": ["/ecep/eb-matematica/f/2021-31.webp"],
-    "pre": "La siguiente serie de pasos corresponde a la construcción de un elemento secundario de un triángulo,\nm(AB) considerando una distancia entre la punta fija del compás y la móvil mayor a 2"
+    "v": "ok"
   },
   {
     "id": "ebm-2021-32",
@@ -4890,17 +4521,10 @@
     "y": 2024,
     "n": 13,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2024-13.webp"],
-    "v": "ok",
-    "s": "¿Cuál de los siguientes problemas es pertinente presentar a estudiantes de cuarto básico para comenzar a trabajar el objetivo “Resolver sustracciones de fracciones con igual denominador”?",
-    "o": [
-      "Alicia recibió un pastel para su cumpleaños y lo partió en cuatro partes iguales para dárselas a sus cuatro mejores amigas. ¿Qué fracción representa la cantidad de pastel que recibió cada amiga? Laura y José pintaron una pieza de su casa. Si Laura pintó de la superficie y José , 2 3",
-      "8 8 ¿qué fracción de la superficie de la pared quedó sin pintar? 4 3",
-      "Un estanque tiene de su capacidad de agua. Julio extrae de lo que hay y luego 10 10 Inés lo rellena con . ¿Qué fracción de su capacidad quedó con agua?2 10",
-      "Juan tiene una barra de chocolate dividida en 10 partes iguales y regalará 4 de ellas a sus compañeros. ¿Qué fracción representa la cantidad de trozos de chocolate que le quedan a Juan?"
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2024-14",
@@ -5018,12 +4642,10 @@
     "y": 2024,
     "n": 21,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2024-21.webp"],
-    "v": "ok",
-    "s": "medio kilogramo de naranjas y 34 kilogramo de plátanos. Si se quiere el mismo postre para Para hacer un postre para 4 personas, se requiere 1 kilogramo y medio de manzanas,\n10 personas, ¿cuántos kilogramos de fruta se requiere, en total?\n3",
-    "o": ["2 4 3", "4 8 1", "5 2 7", "6 8"]
+    "v": "ok"
   },
   {
     "id": "ebm-2024-22",
@@ -5558,28 +5180,20 @@
     "y": 2024,
     "n": 58,
     "a": "datos",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2024-58.webp"],
-    "v": "ok",
-    "s": "Al elegir un o una estudiante al azar, ¿cuál es la probabilidad de que haya tenido una nota 5,0 en la prueba? 7",
-    "o": ["8 23", "32", "1 8 19", "32"],
-    "ie": ["/ecep/eb-matematica/f/2024-58.webp"],
-    "pre": "En una prueba de Matemática, realizada a un octavo básico, se obtuvo la siguiente información con respecto a las notas de las y los estudiantes."
+    "v": "ok"
   },
   {
     "id": "ebm-2024-59",
     "y": 2024,
     "n": 59,
     "a": "datos",
-    "m": "h",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2024-59.webp"],
-    "v": "ok",
-    "s": "¿Cuál es la probabilidad de que el destino que elijan corresponda a un alojamiento de algún pariente de la familia?",
-    "o": ["1 2 1", "3 2", "5 3", "7"],
-    "ie": ["/ecep/eb-matematica/f/2024-59.webp"],
-    "pre": "Una familia de 6 integrantes escoge su destino vacacional escribiendo en un papel el lugar al que cada uno quiere ir, con opciones delimitadas, y poniendo cada papel dentro de una bolsa negra para elegir uno al azar. El siguiente pictograma muestra cuántos integrantes de la familia escogieron cada uno de los destinos posibles:"
+    "v": "ok"
   },
   {
     "id": "ebm-2024-60",

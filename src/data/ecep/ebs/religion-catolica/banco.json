@@ -189,14 +189,10 @@
     "y": 2017,
     "n": 12,
     "a": "fe",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-religion-catolica/q/2017-12.webp"],
-    "v": "ok",
-    "s": "¿Cuál de las siguientes cartas paulinas profundiza en el tema de la gracia?",
-    "o": ["1Corintios.", "2Tesalonicenses.", "Colosenses.", "Romanos."],
-    "g": "ebk-r2017-12",
-    "rep": [2017, 2018]
+    "v": "ok"
   },
   {
     "id": "ebk-2017-13",
@@ -1017,14 +1013,10 @@
     "y": 2018,
     "n": 2,
     "a": "fe",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-religion-catolica/q/2018-02.webp"],
-    "v": "ok",
-    "s": "¿Cuál de las siguientes cartas paulinas profundiza en el tema de la gracia?",
-    "o": ["1Corintios.", "2Tesalonicenses.", "Colosenses.", "Romanos."],
-    "g": "ebk-r2017-12",
-    "rep": [2017, 2018]
+    "v": "ok"
   },
   {
     "id": "ebk-2018-03",

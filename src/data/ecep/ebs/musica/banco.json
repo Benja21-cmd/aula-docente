@@ -306,17 +306,10 @@
     "y": 2017,
     "n": 19,
     "a": "practica",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-musica/q/2017-19.webp"],
-    "v": "ok",
-    "s": "¿Qué instrumento(s) musical(es) y/o voz ejecuta(n) motivos melódicos en la audición correspondiente al track 4? (Escuche el track 4 en el reproductor MP3)",
-    "o": [
-      "Solo la voz.",
-      "La voz y la 1guitarra.",
-      "La voz, la 1guitarra y el bajo.",
-      "La voz, la 1guitarra, la 2guitarra y el bajo."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebu-2017-20",
@@ -1497,20 +1490,10 @@
     "y": 2018,
     "n": 41,
     "a": "practica",
-    "m": "h",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-musica/q/2018-41.webp"],
-    "v": "ok",
-    "s": "¿Qué registros vocales resultan más adecuados para la 3y 4voz, respectivamente, en la siguiente partitura?",
-    "o": [
-      "Contralto y tenor.",
-      "Soprano III y tenor.",
-      "Soprano III y contralto.",
-      "Mezzosoprano y contralto."
-    ],
-    "ie": ["/ecep/eb-musica/f/2018-41.webp"],
-    "g": "ebu-r2018-41",
-    "rep": [2018, 2019]
+    "v": "ok"
   },
   {
     "id": "ebu-2018-42",
@@ -2369,20 +2352,10 @@
     "y": 2019,
     "n": 38,
     "a": "practica",
-    "m": "h",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-musica/q/2019-38.webp"],
-    "v": "ok",
-    "s": "¿Qué registros vocales resultan más adecuados para la 3y 4voz, respectivamente, en la siguiente partitura?",
-    "o": [
-      "Contralto y tenor.",
-      "Soprano III y tenor.",
-      "Soprano III y contralto.",
-      "Mezzosoprano y contralto."
-    ],
-    "ie": ["/ecep/eb-musica/f/2019-38.webp"],
-    "g": "ebu-r2018-41",
-    "rep": [2018, 2019]
+    "v": "ok"
   },
   {
     "id": "ebu-2019-39",
