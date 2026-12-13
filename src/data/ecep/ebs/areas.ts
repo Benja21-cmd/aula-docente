@@ -427,4 +427,200 @@ export const AREAS_EBS: Record<string, Area[]> = {
       icono: "flask",
     },
   ],
+  "biologia-media": [
+    {
+      id: "celula",
+      nombre: "Célula, metabolismo y genética",
+      corto: "Célula y genética",
+      descripcion: "Estructura celular, metabolismo, ciclo celular, ADN, herencia y biotecnología.",
+      hue: 145,
+      icono: "flask",
+    },
+    {
+      id: "estructura",
+      nombre: "Organismos: estructura y regulación",
+      corto: "Organismos",
+      descripcion:
+        "Sistemas del cuerpo humano, homeostasis, hormonas, sistema nervioso, inmunidad y reproducción.",
+      hue: 350,
+      icono: "compass",
+    },
+    {
+      id: "ecologia",
+      nombre: "Ecología y ambiente",
+      corto: "Ecología",
+      descripcion:
+        "Ecosistemas, poblaciones, flujo de energía, ciclos de la materia y biodiversidad.",
+      hue: 120,
+      icono: "landmark",
+    },
+    {
+      id: "evolucion",
+      nombre: "Evolución y biodiversidad",
+      corto: "Evolución",
+      descripcion:
+        "Selección natural, especiación, evidencias evolutivas y clasificación de los seres vivos.",
+      hue: 30,
+      icono: "book",
+    },
+    {
+      id: "razonamiento",
+      nombre: "Razonamiento científico",
+      corto: "Razonamiento",
+      descripcion: "Análisis de datos, gráficos y diseños experimentales.",
+      hue: 215,
+      icono: "chart",
+    },
+    ENSENANZA("Biología"),
+  ],
+  "ciencia-ciudadania-media": [
+    {
+      id: "ambiente",
+      nombre: "Ambiente y sostenibilidad",
+      corto: "Ambiente",
+      descripcion:
+        "Cambio climático, consumo sostenible, recursos naturales y Objetivos de Desarrollo Sostenible.",
+      hue: 120,
+      icono: "landmark",
+    },
+    {
+      id: "salud",
+      nombre: "Bienestar y salud",
+      corto: "Salud",
+      descripcion:
+        "Nutrición, estilo de vida saludable, agentes infecciosos, vacunas y organismos transgénicos.",
+      hue: 350,
+      icono: "compass",
+    },
+    {
+      id: "seguridad",
+      nombre: "Seguridad, prevención y autocuidado",
+      corto: "Seguridad",
+      descripcion:
+        "Riesgos socionaturales y sustancias químicas de uso cotidiano: usos, etiquetas y pictogramas.",
+      hue: 30,
+      icono: "shield",
+    },
+    {
+      id: "tecnologia",
+      nombre: "Tecnología y sociedad",
+      corto: "Tecnología",
+      descripcion:
+        "Innovaciones tecnológicas, su impacto en la vida humana y sus implicancias éticas y sociales.",
+      hue: 215,
+      icono: "flask",
+    },
+    ENSENANZA("Ciencias para la Ciudadanía"),
+  ],
+  "filosofia-media": [
+    {
+      id: "intro",
+      nombre: "Introducción a la filosofía y lógica",
+      corto: "Introducción",
+      descripcion:
+        "Problemas filosóficos, argumentación, lógica, falacias y métodos de la filosofía.",
+      hue: 215,
+      icono: "book",
+    },
+    {
+      id: "ontologia",
+      nombre: "Metafísica y ontología",
+      corto: "Metafísica",
+      descripcion: "El ser, la realidad, la mente, la libertad y la persona en distintos autores.",
+      hue: 260,
+      icono: "compass",
+    },
+    {
+      id: "epistemologia",
+      nombre: "Teoría del conocimiento",
+      corto: "Conocimiento",
+      descripcion: "Verdad, razón y experiencia, método científico y filosofía de la ciencia.",
+      hue: 145,
+      icono: "flask",
+    },
+    {
+      id: "etica",
+      nombre: "Ética y filosofía política",
+      corto: "Ética y política",
+      descripcion: "Teorías morales, justicia, derechos, poder y vida en sociedad.",
+      hue: 20,
+      icono: "users",
+    },
+    {
+      id: "estetica",
+      nombre: "Estética",
+      corto: "Estética",
+      descripcion: "Belleza, arte y experiencia estética.",
+      hue: 330,
+      icono: "pen",
+    },
+    ENSENANZA("Filosofía"),
+  ],
+  "fisica-media": [
+    {
+      id: "universo",
+      nombre: "Universo y Tierra",
+      corto: "Universo",
+      descripcion: "Sistema solar, astronomía, tectónica de placas y fenómenos del planeta.",
+      hue: 260,
+      icono: "compass",
+    },
+    {
+      id: "mecanica",
+      nombre: "Mecánica, fluidos y ondas",
+      corto: "Mecánica",
+      descripcion: "Movimiento, fuerzas, energía, presión, ondas, sonido, luz y calor.",
+      hue: 215,
+      icono: "triangle",
+    },
+    {
+      id: "electro",
+      nombre: "Electricidad y magnetismo",
+      corto: "Electricidad",
+      descripcion: "Carga eléctrica, circuitos, campos magnéticos e inducción.",
+      hue: 45,
+      icono: "flask",
+    },
+    {
+      id: "nucleo",
+      nombre: "Física moderna y nuclear",
+      corto: "Física nuclear",
+      descripcion: "Átomo, radiactividad y modelos de la física moderna.",
+      hue: 340,
+      icono: "sigma",
+    },
+    ENSENANZA("Física"),
+  ],
+  "historia-media": [
+    {
+      id: "geografia",
+      nombre: "Geografía y territorio",
+      corto: "Geografía",
+      descripcion:
+        "Espacio geográfico, territorio, recursos, población, globalización y desarrollo.",
+      hue: 145,
+      icono: "compass",
+    },
+    {
+      id: "historia",
+      nombre: "Historia universal y de Chile",
+      corto: "Historia",
+      descripcion:
+        "Procesos históricos desde la antigüedad hasta el siglo XX, en el mundo y en Chile.",
+      hue: 40,
+      icono: "landmark",
+    },
+    {
+      id: "ciudadania",
+      nombre: "Formación ciudadana y economía",
+      corto: "Ciudadanía",
+      descripcion: "Democracia, derechos, Estado, instituciones, economía y participación.",
+      hue: 215,
+      icono: "users",
+    },
+    ENSENANZA("Historia, Geografía y Ciencias Sociales"),
+  ],
 };
+AREAS_EBS["artes-visuales-media"] = AREAS_EBS["artes"] ?? [];
+AREAS_EBS["ingles-media"] = AREAS_EBS["ingles"] ?? [];
+AREAS_EBS["frances-media"] = AREAS_EBS["frances"] ?? [];

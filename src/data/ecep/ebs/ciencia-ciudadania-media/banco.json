@@ -1,0 +1,981 @@
+[
+  {
+    "id": "mcc-2024-01",
+    "y": 2024,
+    "n": 1,
+    "a": "ambiente",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-01.webp"],
+    "v": "ok",
+    "s": "A partir de la gráfica, ¿qué opción presenta el factor directamente responsable de provocar este cambio climático en el Amazonas hasta llegar a su “punto de inflexión”?",
+    "o": [
+      "La tala de bosques para la agricultura, que reduce la capacidad de los bosques para absorber CO₂.",
+      "La sobreexpansión de la urbanización en la zona, sin considerar la conservación de áreas verdes y la infraestructura sostenible.",
+      "El incremento de las emisiones de gases de efecto invernadero, debido a las actividades humanas como la quema de combustibles fósiles en la zona.",
+      "El sobreconsumo de agua, debido a la extracción insostenible de aguas subterráneas y a la contaminación de cuerpos de agua superficiales con desechos industriales y domésticos."
+    ],
+    "ie": ["/ecep/eb-ciencia-ciudadania-media/f/2024-01.webp"],
+    "pre": "Lea la siguiente información:\nEl cambio climático no es algo lineal. Existen puntos de inflexión que, si se superan, pueden provocar cambios incontrolables. La siguiente gráfica muestra una hipótesis de las condiciones climáticas del Amazonas antes y después del “punto de inflexión”."
+  },
+  {
+    "id": "mcc-2024-02",
+    "y": 2024,
+    "n": 2,
+    "a": "ambiente",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-02.webp"],
+    "v": "ok",
+    "s": "Fuente: UCM (2022).\nA partir del gráfico, ¿qué relación se puede establecer entre el cambio climático y la ocurrencia de incendios forestales en Chile?",
+    "o": [
+      "El incremento de los patrones de precipitación ha provocado una reducción en la sequedad del suelo.",
+      "El incremento de la temperatura promedio de la Tierra ha provocado una reducción de los bosques nativos en Chile.",
+      "El incremento de eventos de temperatura extrema ha provocado una mayor disponibilidad de carga combustible vegetal.",
+      "El incremento de gases de efecto invernadero ha provocado una disminución de la retención de agua en el suelo de los bosques de producción forestal."
+    ],
+    "ie": ["/ecep/eb-ciencia-ciudadania-media/f/2024-02.webp"],
+    "pre": "Lea la siguiente información: El siguiente gráfico muestra la cantidad de incendios forestales registrados en Chile en los últimos años."
+  },
+  {
+    "id": "mcc-2024-03",
+    "y": 2024,
+    "n": 3,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-03.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes acciones es una medida de mitigación del cambio climático que permite mejorar la calidad del aire, especialmente en los niveles de NO₂?",
+    "o": [
+      "Instalación de techos verdes en edificios.",
+      "Promoción del uso de vehículos eléctricos.",
+      "Establecimiento de programas de reforestación.",
+      "Implementación de sistemas de calefacción solar."
+    ]
+  },
+  {
+    "id": "mcc-2024-04",
+    "y": 2024,
+    "n": 4,
+    "a": "salud",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-04.webp"],
+    "v": "ok",
+    "s": "Una mujer de 35 años ingresa a una consulta médica señalando que hace tres días tiene secreción nasal que obstruye la vía respiratoria, picazón en los ojos y garganta, aumento de la temperatura corporal desde 36°C a 37, 1°C.\n¿Qué debe recetar el médico tratante?",
+    "o": [
+      "Antibióticos para disminuir el cuadro febril.",
+      "Antiviral para aliviar el dolor de garganta.",
+      "Antihistamínico, pero sin descartar infección viral.",
+      "Antifúngico para eliminar la secreción nasal y picazón en los ojos."
+    ]
+  },
+  {
+    "id": "mcc-2024-05",
+    "y": 2024,
+    "n": 5,
+    "a": "ambiente",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-05.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso:\nUn grupo de estudiantes busca evaluar la efectividad del proyecto de compostaje que implementó en su comunidad escolar.\nEn base a lo anterior, ¿cuál de las siguientes experiencias les permite cumplir su propósito?",
+    "o": [
+      "Medir la cantidad de residuos orgánicos desechados al inicio y al final del programa.",
+      "Evaluar el color de los residuos orgánicos presentes en los contenedores de compostaje al inicio y al final del programa.",
+      "Verificar la cantidad de residuos orgánicos presente en los contenedores de compostaje al inicio y al final del programa.",
+      "Identificar los gases emitidos por los residuos orgánicos presentes en los contenedores de compostaje al inicio y al final del programa."
+    ]
+  },
+  {
+    "id": "mcc-2024-06",
+    "y": 2024,
+    "n": 6,
+    "a": "tecnologia",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-06.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente información:\nUn gobierno ha definido las siguientes medidas como parte de su agenda 2025 - 2030 para el logro del ODS 7 (Energía asequible y no contaminante):\n• Disminución en un 50% de la producción de energía eléctrica en base a carbón.\n• Creación de incentivos para la producción de hidrógeno verde.\n• Instalación de plantas eólicas en zonas rurales del país.\n¿Cuál es el impacto que se espera que tengan estas medidas en el ámbito económico?",
+    "o": [
+      "Estímulo a la inversión en tecnologías limpias.",
+      "Mejora en las tarifas de energía eléctrica en sectores rurales.",
+      "Aumento en los costos de producción energética a largo plazo.",
+      "Incremento en la demanda de alternativas de generación doméstica."
+    ]
+  },
+  {
+    "id": "mcc-2024-07",
+    "y": 2024,
+    "n": 7,
+    "a": "salud",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-07.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nUna persona se realiza dos exámenes de sangre con una semana de diferencia entre ellas y siempre por las mañanas y en ayunas. Su médico, luego de revisar los resultados de ambos exámenes, entrega las siguientes recomendaciones:\n• Hacer ejercicio regularmente.\n• Tener sueños reparadores.\n• Llevar una alimentación saludable, equilibrada y variada.\n• Realizar prácticas de relajación como la meditación y el yoga.\n• Mantener unas relaciones sociales saludables.\n• Priorizar tareas y gestionar el tiempo.\nConsiderando lo anterior, ¿cuál de las siguientes condiciones fisiológicas se observan en ambas muestras de sangre?",
+    "o": [
+      "Altos niveles de cortisol.",
+      "Altos niveles de insulina.",
+      "Altos niveles de vitamina D.",
+      "Altos niveles de melatonina en vigilia."
+    ]
+  },
+  {
+    "id": "mcc-2024-08",
+    "y": 2024,
+    "n": 8,
+    "a": "tecnologia",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-08.webp"],
+    "v": "ok",
+    "s": "El profesor de Ciencias para la Ciudadanía inicia la nueva unidad: Tecnología y sociedad, debiendo, en primera instancia, definir el concepto de tecnología a sus estudiantes.\n¿Cuál de las siguientes alternativas define el concepto de tecnología?",
+    "o": [
+      "Es el conocimiento y dominio de diferentes reglas y prácticas de una actividad en específico.",
+      "Es el trabajo experimental que se realiza para adquirir nuevos conocimientos sobre diversos fenómenos.",
+      "Es la aplicación práctica de las posibilidades científicas o técnicas para lograr avances en productos y procesos.",
+      "Es el proceso de renovación y actualización de un proceso o producto, con el fin de crear una nueva valoración de estos."
+    ]
+  },
+  {
+    "id": "mcc-2024-09",
+    "y": 2024,
+    "n": 9,
+    "a": "salud",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-09.webp"],
+    "v": "ok",
+    "s": "Según datos del Ministerio de Salud (Minsal) 2023, cerca de un 25 % de la población objetivo no se vacuna contra la influenza, debido a los efectos secundarios que puede desarrollar: dolor e inflamación en el sitio de punción, fiebre, malestar general, dolor de cabeza y mialgias.\n¿Qué argumento puede utilizar para explicar a las personas acerca de la importancia de vacunarse contra esta patología?",
+    "o": [
+      "La inoculación activará la inmunidad específica humoral.",
+      "Vacunarse potenciará la segunda barrera de defensa.",
+      "La inoculación afectará la tasa de macrófagos presentadores en el organismo.",
+      "Vacunarse aumentará la sensibilidad de reconocimiento de anticuerpos con el virus."
+    ]
+  },
+  {
+    "id": "mcc-2024-10",
+    "y": 2024,
+    "n": 10,
+    "a": "salud",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-10.webp"],
+    "v": "ok",
+    "s": "En relación con los beneficios para la salud humana, ¿cuál de las siguientes opciones señala el elemento que diferencia a la Medicina Complementaria o Alternativa (MCA) de la Medicina Convencional o Alopática?",
+    "o": [
+      "La MCA integra conocimientos científicos y tradicionales para la elaboración de terapias eficaces y seguras.",
+      "La MCA aplica tratamientos previamente regulados y estandarizados para garantizar calidad y seguridad en todo su proceso.",
+      "La MCA ofrece tratamientos que suelen estar más disponibles y pueden estar cubiertos por seguros de salud, aunque los costos pueden variar.",
+      "La MCA personaliza el tratamiento según las necesidades individuales del paciente, considerando factores como el estilo de vida, la dieta y el bienestar emocional."
+    ]
+  },
+  {
+    "id": "mcc-2024-11",
+    "y": 2024,
+    "n": 11,
+    "a": "tecnologia",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-11.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente información:\nUn equipo de investigadores del Consejo Superior de Investigaciones Científicas (CSIC) y la Universitat Politècnica de València (UPV) han desarrollado, a nivel de laboratorio, plantas modificadas genéticamente capaces de producir y liberar feromonas sexuales de insectos para hacer frente a las plagas que afectan a las plantas herbáceas y similares, reduciendo así el uso de plaguicidas. La liberación de estas feromonas al ambiente circundante de las plantas genera confusión en los machos de insectos plaga, dificultando el encuentro con hembras de su especie y posterior apareamiento.\nFuente: Mateos-Fernández et al., 2021\nA partir de lo anterior, ¿qué afirmación presenta una relación correcta entre los efectos del uso de esta planta productora de feromonas versus el uso de plaguicidas en los procesos agrícolas tradicionales?",
+    "o": [
+      "Los cultivos de plantas productoras de feromonas no podrán reemplazar el uso de plaguicidas, ya que estas feromonas podrían atraer a otras plagas no identificadas.",
+      "Las feromonas producidas por las plantas transgénicas no alcanzarán las concentraciones suficientes para lograr atraer a la plaga y ser un reemplazo de plaguicidas.",
+      "El uso de las plantas productoras de feromonas permitirá una reducción paulatina de la población de insectos plaga y, por lo tanto, en un mayor control de la plaga sin uso de plaguicidas.",
+      "La modificación genética que lleva a las plantas a producir feromonas podría implicar un daño al metabolismo propio de la planta como efecto adverso por lo que, a largo plazo, no sería viable su uso para reemplazar a los plaguicidas."
+    ]
+  },
+  {
+    "id": "mcc-2024-12",
+    "y": 2024,
+    "n": 12,
+    "a": "salud",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-12.webp"],
+    "v": "ok",
+    "s": "Fuente: Gráfico adaptación de Willoughby et al., 2018\nA partir del gráfico, ¿qué dieta debe realizar un individuo que desea incrementar la masa y definición de sus músculos?",
+    "o": [
+      "Una dieta alta en proteínas, ya que induce la síntesis de proteínas y contribuye con el aumento de la saciedad.",
+      "Una dieta muy baja en calorías, ya que permite una pérdida de peso rápida, degradando la reserva energética presente en el tejido graso.",
+      "Una dieta baja en carbohidratos, ya que induce la lipólisis del músculo esquelético y la posterior liberación de ácidos grasos en la circulación.",
+      "Una dieta alta en fibra, ya que disminuye la absorción calórica al unirse con la grasa y promueve la pérdida de peso a través de una mayor saciedad."
+    ],
+    "ie": ["/ecep/eb-ciencia-ciudadania-media/f/2024-12.webp"],
+    "pre": "Observe el siguiente gráfico:\nA continuación, se presentan los efectos en pérdida de peso y composición corporal de diferentes dietas, en personas que realizan ejercicio físico:"
+  },
+  {
+    "id": "mcc-2024-13",
+    "y": 2024,
+    "n": 13,
+    "a": "ambiente",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-13.webp"],
+    "v": "ok",
+    "s": "Fuente: Facco et al. (2007). A partir de lo presentado, ¿cuál de las siguientes afirmaciones es correcta en relación con los resultados del estudio?",
+    "o": [
+      "El grupo RMA evidencia la efectividad en el tratamiento de MTC por sobre la MC.",
+      "El uso de manera simultánea de ambas terapias, MC y MTC, proporcionan una mejora constante.",
+      "Se evidencia la invalidez de MTC gracias al uso de placebos tanto en el estándar como el ritualizado.",
+      "La MC por sí sola es más efectiva que la MTC, disminuyendo el grado de discapacidad de los pacientes con migraña."
+    ],
+    "ie": ["/ecep/eb-ciencia-ciudadania-media/f/2024-13.webp"],
+    "pre": "Lea la siguiente situación:\nUn estudio italiano comparó la eficacia de la acupuntura -aplicada según los criterios de la medicina tradicional china (MTC)- con el efecto del Rizatriptán -un medicamento propio de la medicina convencional (MC)- para el tratamiento de la migraña. La investigación comparó el efecto de ambas terapias en 160 pacientes que padecían migraña, quienes fueron evaluados previamente con la escala MIDAS (MI), que permite valorar el grado de discapacidad de los pacientes con migraña, estando inicialmente todos en el mismo nivel. Se administró el Cuestionario MIDAS antes del tratamiento (T0), a los 3 (T1) y 6 meses (T2) desde el inicio del tratamiento y se calculó el Índice MIDAS (MI).\nSe dividió a los pacientes en 4 grupos:\nGRUPO TA: tratado con acupuntura verdadera (según MTC) más rizatriptán.\nGRUPO RMA: tratado con acupuntura simulada ritualizada (reproduce el ritual de la acupuntura sin alguna estimulación táctil, efecto placebo) más rizatriptán.\nGRUPO SMA: tratado con acupuntura simulada estándar (placebo) más rizatriptán.\nGRUPO R: sin tratamiento MTC, con terapia de alivio únicamente (rizatriptán).\nLos resultados obtenidos se muestran en el siguiente gráfico:"
+  },
+  {
+    "id": "mcc-2024-14",
+    "y": 2024,
+    "n": 14,
+    "a": "tecnologia",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-14.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones señala riesgos potenciales que pueden surgir debido al progreso y el desarrollo de la Inteligencia Artificial (IA)?",
+    "o": [
+      "Manipulación de la sociedad, divergencia en los objetivos de las máquinas IA, automatización de procesos.",
+      "Mejorar la precisión, potenciar la creatividad, invasión a la privacidad de las personas.",
+      "Aumento de la productividad, disponibilidad de datos privados, falta de profesionalismo en las máquinas.",
+      "Manipulación de datos, invasión a la privacidad, ejercer dominio sobre la sociedad."
+    ]
+  },
+  {
+    "id": "mcc-2024-15",
+    "y": 2024,
+    "n": 15,
+    "a": "salud",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-15.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes características, adquiridas por una planta transgénica destinada a alimentación, permite resolver problemáticas de salud humana?",
+    "o": [
+      "Productividad elevada ante poca disponibilidad hídrica.",
+      "Incremento en la producción de sustancias nutricionales.",
+      "Mejora en la resistencia al ataque de plagas de insectos durante el cultivo.",
+      "Prolongación del tiempo en que el alimento se mantiene apto para consumo."
+    ]
+  },
+  {
+    "id": "mcc-2024-16",
+    "y": 2024,
+    "n": 16,
+    "a": "salud",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-16.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nUna científica recibe un cultivo tomado de un paciente que cursa un cuadro infeccioso reiterado. Entre los resultados, obtiene datos que le permitirían afirmar que este paciente fue infectado por un virus.\nA partir de lo anterior, ¿cuál de los siguientes datos observados en el cultivo permite identificar que se trata de ese patógeno?",
+    "o": [
+      "Presenta solo ARN.",
+      "Tiene un tamaño de 10 μm.",
+      "Posee una cubierta membranosa.",
+      "Presenta compartimentalización interna."
+    ]
+  },
+  {
+    "id": "mcc-2024-17",
+    "y": 2024,
+    "n": 17,
+    "a": "salud",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-17.webp"],
+    "v": "ok",
+    "s": "A partir de lo anterior, ¿cuál de los siguientes hechos explica el rebrote de la poliomielitis en Pakistán y Afganistán?",
+    "o": [
+      "Mutaciones en el virus de la poliomielitis.",
+      "Interrupción de la vacunación contra el virus de la poliomielitis.",
+      "Propagación del virus de la poliomielitis por saneamiento deficiente.",
+      "Ineficacia de los antivirales frente a la infección del virus de la poliomielitis."
+    ],
+    "ie": ["/ecep/eb-ciencia-ciudadania-media/f/2024-17.webp"],
+    "pre": "Lea la siguiente situación:\nEn 1988, la Asamblea Mundial de la Salud creó la Iniciativa de Erradicación Mundial de la Poliomielitis (IEMP), consistente en la inmunización mediante vacunas a la población y la vigilancia de los casos. Desde entonces, la incidencia de la poliomielitis a nivel mundial se ha reducido en un 99 %, solo persistiendo la transmisión activa de este virus (polio salvaje) en áreas muy limitadas del sureste de Afganistán y noroeste de Pakistán. El siguiente gráfico muestra la cantidad de casos mundiales de polio salvaje, entre los años 2018 a 2023, los cuales experimentaron un brusco rebrote en los años 2019 y 2020, coincidentes con la pandemia de SARS-Covid 19."
+  },
+  {
+    "id": "mcc-2024-18",
+    "y": 2024,
+    "n": 18,
+    "a": "salud",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-18.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente información:\n“Existe un alarmante aumento de casos de personas contagiadas por infecciones de transmisión\nsexual (ITS) en Chile. Según los datos más recientes, la gonorrea, la sífilis y la sífilis congénita superaron los niveles previos a la pandemia en 2021. En los casos notificados, se observa un\npredominio de sífilis con un 46,7 % de los casos; seguido por VIH, con un 30 %, y gonorrea con cerca de un 15 %.\nLa mitad de los notificados son adolescentes y adultos jóvenes, de 15 a 24 años, identificando la\nbaja percepción de riesgo y la falta de educación sexual como algunas de las causas estructurales”.\nFuente: Pérez (2023) Médicos advierten de peligroso aumento de enfermedades de transmisión sexual entre jóvenes chilenos. La Tercera.\nA partir de lo anterior, ¿cuál de las siguientes medidas de prevención de ITS permite contener el\ncontagio de sífilis en este rango etario?",
+    "o": [
+      "Inocular contra la enfermedad a la población de mayor riesgo.",
+      "Emplear anticonceptivos farmacológicos antes de tener sexo.",
+      "Evitar el sexo con coito vaginal y anal con parejas esporádicas.",
+      "Utilizar preservativos externos o internos durante el sexo oral, vaginal y/o anal."
+    ]
+  },
+  {
+    "id": "mcc-2024-19",
+    "y": 2024,
+    "n": 19,
+    "a": "salud",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-19.webp"],
+    "v": "ok",
+    "s": "Fuente: BBC News Mundo.\nA partir de lo presentado, ¿cuál de las siguientes respuestas inmunitarias se presenta al final de este caso?",
+    "o": [
+      "Respuesta inmune pasiva.",
+      "Respuesta inmunitaria innata.",
+      "Respuesta inmune inespecífica.",
+      "Respuesta inmunitaria humoral."
+    ],
+    "ie": ["/ecep/eb-ciencia-ciudadania-media/f/2024-19.webp"],
+    "pre": "Lea el siguiente texto:\nEn 1775, Jenner empezó un minucioso estudio sobre la relación entre la viruela bovina y la de humanos. Después de experimentar con animales descubrió que, si tomaba un extracto de una llaga de viruela bovina y se la inyectaba a un ser humano, esa persona quedaba protegida contra la viruela, tal como muestra la imagen."
+  },
+  {
+    "id": "mcc-2024-20",
+    "y": 2024,
+    "n": 20,
+    "a": "salud",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-20.webp"],
+    "v": "ok",
+    "s": "¿Qué medida de salud permite evitar el contagio del VPH (virus del papiloma humano)?",
+    "o": [
+      "Inmunizar mediante vacunación.",
+      "Utilizar el diafragma como anticonceptivo de barrera.",
+      "Administrar métodos anticonceptivos farmacológicos.",
+      "Realizar pruebas de tamizaje en mujeres (PAP y test de VPH)."
+    ]
+  },
+  {
+    "id": "mcc-2024-21",
+    "y": 2024,
+    "n": 21,
+    "a": "salud",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-21.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente información:\nLa inmunidad activa adquirida artificialmente suele ser inducida en las personas a través de las vacunas, que contienen antígenos capaces de estimular una respuesta inmunológica primaria, con producción de anticuerpos específicos. Además, algunas de las células del sistema inmune generan memoria inmunológica, proporcionando una respuesta rápida y robusta contra un segundo y posteriores encuentros con el mismo antígeno.\nFuente: WHO, ¿Cómo actúan las vacunas?\nA partir de lo anterior, ¿qué tipos de células del sistema inmunológico permiten generar la inmunidad activa adquirida mediante vacunación?",
+    "o": ["Linfocitos.", "Neutrófilos.", "Mastocitos.", "Macrófagos."]
+  },
+  {
+    "id": "mcc-2024-22",
+    "y": 2024,
+    "n": 22,
+    "a": "seguridad",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-22.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "mcc-2024-23",
+    "y": 2024,
+    "n": 23,
+    "a": "seguridad",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-23.webp"],
+    "v": "ok",
+    "s": "Según la normativa vigente en Chile, ¿cuál de las siguientes opciones es una medida preventiva para minimizar el impacto de un sismo en el país?",
+    "o": [
+      "Infraestructura resistente a movimientos telúricos.",
+      "Regulación restrictiva respecto de la construcción en diversas zonas.",
+      "Construcción ecosustentable más resistente en espacios vulnerables.",
+      "Delimitación de sitios riesgosos prohibiendo la construcción en estos lugares."
+    ]
+  },
+  {
+    "id": "mcc-2024-24",
+    "y": 2024,
+    "n": 24,
+    "a": "ambiente",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-24.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones señala uno de los riesgos antropogénicos asociados a la minería en la Región de Antofagasta?",
+    "o": [
+      "Destrucción de los ecosistemas debido a la expansión de complejos industriales mineros.",
+      "Contaminación del aire por gases tóxicos liberados durante el procesamiento de minerales.",
+      "Alteraciones en la actividad sísmica por cambios en el subsuelo, producto de la extracción intensiva de recursos mineros.",
+      "Escape al ambiente de partículas de concentrados minerales, con concentraciones elevadas de metales pesados como arsénico y cobre."
+    ]
+  },
+  {
+    "id": "mcc-2024-25",
+    "y": 2024,
+    "n": 25,
+    "a": "ambiente",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-25.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes medidas es eficaz para mitigar los efectos de la contaminación del aire en la ciudad de Temuco?",
+    "o": [
+      "Reforestación de áreas urbanas.",
+      "Instalación de filtros en las chimeneas.",
+      "Implementación de zonas de bajas emisiones.",
+      "Implementación de un sistema de transporte público eléctrico."
+    ]
+  },
+  {
+    "id": "mcc-2024-26",
+    "y": 2024,
+    "n": 26,
+    "a": "ensenanza",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-26.webp"],
+    "v": "ok",
+    "s": "Fuente: Atlas de amenazas y desastres en Chile (2020).\nA partir de los datos presentados, ¿qué conclusión se puede establecer acerca de la relación entre la ubicación geográfica y la actividad sísmica en Chile?",
+    "o": [
+      "La Región de Antofagasta tiene la mayor frecuencia de sismos de alta magnitud.",
+      "La Región del Maule tiene una baja frecuencia de sismos con una magnitud promedio.",
+      "La Región de Coquimbo presenta la mayor frecuencia de sismos y la mayor magnitud promedio.",
+      "La Región del Biobío registra la mayor cantidad de sismos de alta magnitud en comparación con el resto de las regiones."
+    ],
+    "ie": ["/ecep/eb-ciencia-ciudadania-media/f/2024-26.webp"],
+    "pre": "El siguiente gráfico muestra la frecuencia sísmica en diferentes regiones y la magnitud de estos eventos:"
+  },
+  {
+    "id": "mcc-2024-27",
+    "y": 2024,
+    "n": 27,
+    "a": "ambiente",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-27.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes riesgos tiene un impacto significativo en la salud pública chilena?",
+    "o": [
+      "Contaminación del aire.",
+      "Presencia de plagas agrícolas.",
+      "Sequías prolongadas en el norte del país.",
+      "Deslizamientos de tierra en zonas montañosas."
+    ]
+  },
+  {
+    "id": "mcc-2024-28",
+    "y": 2024,
+    "n": 28,
+    "a": "seguridad",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-28.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones corresponde a una mezcla homogénea?",
+    "o": ["Vinagre.", "Mayonesa.", "Crema batida.", "Jugo de naranjas."]
+  },
+  {
+    "id": "mcc-2024-29",
+    "y": 2024,
+    "n": 29,
+    "a": "seguridad",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-29.webp"],
+    "v": "ok",
+    "s": "¿Qué opción presenta la relación correcta entre una sustancia química usada en el hogar y su riesgo potencial para la salud?",
+    "o": [
+      "Quita esmalte - cancerígeno.",
+      "Insecticida en aerosol - tóxico.",
+      "Detergente líquido – neumoconiótico.",
+      "Blanqueador (cloro casero) - mutagénico."
+    ]
+  },
+  {
+    "id": "mcc-2024-30",
+    "y": 2024,
+    "n": 30,
+    "a": "ensenanza",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-30.webp"],
+    "v": "ok",
+    "s": "Fuente: Elaboración propia, 2023 Considerando la tabla anterior, ¿qué tipo de dieta sigue el paciente?",
+    "o": ["Vegana.", "Vegetariana.", "Tradicional.", "Mediterránea."],
+    "ie": ["/ecep/eb-ciencia-ciudadania-media/f/2024-30.webp"],
+    "pre": "Un grupo de estudiantes de la carrera de nutrición analiza el siguiente listado de alimentos consumidos por un paciente:"
+  },
+  {
+    "id": "mcc-2024-31",
+    "y": 2024,
+    "n": 31,
+    "a": "seguridad",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-31.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes sustancias químicas es uno de los principios activos presente en los productos para limpiar vidrios y superficies?",
+    "o": ["Acetona.", "Piretroides.", "Isopropanol.", "Ácido acético."]
+  },
+  {
+    "id": "mcc-2024-32",
+    "y": 2024,
+    "n": 32,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-32.webp"],
+    "v": "ok",
+    "s": "¿Qué interacción química, presente en productos de limpieza, es correcta?",
+    "o": [
+      "Reacción entre ácido y base que neutralizan el pH.",
+      "Formación de complejos que eliminan coloraciones.",
+      "Hidrólisis de grasas que disuelven incrustaciones de calcio.",
+      "Oxidación de compuestos orgánicos que producen espuma."
+    ]
+  },
+  {
+    "id": "mcc-2024-33",
+    "y": 2024,
+    "n": 33,
+    "a": "seguridad",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-33.webp"],
+    "v": "ok",
+    "s": "Algunos anticongelantes en base de etilenglicol (C2H6O2), pueden presentar concentraciones entre 10 % a 50 % de dicha sustancia y otros aditivos solubles en agua identificándose solo una fase.\n¿En cuál de las categorías se clasificaría un anticongelante en base a etilenglicol?",
+    "o": ["Elemento.", "Compuesto.", "Mezcla homogénea.", "Mezcla heterogénea."]
+  },
+  {
+    "id": "mcc-2024-34",
+    "y": 2024,
+    "n": 34,
+    "a": "seguridad",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-34.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes situaciones es de origen antropogénico?",
+    "o": [
+      "Tsunamis a causa de terremotos.",
+      "Deforestación de bosque nativo con fines agrícolas.",
+      "Inundaciones por crecidas de ríos a raíz de precipitaciones.",
+      "Dispersión piroclástica de una erupción volcánica."
+    ]
+  },
+  {
+    "id": "mcc-2024-35",
+    "y": 2024,
+    "n": 35,
+    "a": "seguridad",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-35.webp"],
+    "v": "ok",
+    "s": "Fuente: adaptado de SERNAC.\nA partir de lo anterior, ¿cuál detergente es más eficiente en el proceso de limpieza, si se considera que para un lavado se utilizará el mismo volumen?",
+    "o": ["Detergente G.", "Detergente K.", "Detergente P.", "Detergente T."],
+    "ie": ["/ecep/eb-ciencia-ciudadania-media/f/2024-35.webp"],
+    "pre": "Lea la siguiente información:\nLos tensoactivos aniónicos, presentes en los detergentes, tienen como función eliminar manchas y proteger las superficies donde se aplican.\nSegún un estudio realizado a distintos tipos de detergentes, es posible obtener los siguientes resultados:"
+  },
+  {
+    "id": "mcc-2024-36",
+    "y": 2024,
+    "n": 36,
+    "a": "seguridad",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-36.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "mcc-2024-37",
+    "y": 2024,
+    "n": 37,
+    "a": "seguridad",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-37.webp"],
+    "v": "ok",
+    "s": "Fuente: Pictogramas CLP - ECHA. (s. f.-b). ¿Cuál es la advertencia de peligrosidad que indica la figura para el reactivo desconocido?",
+    "o": ["Tóxico.", "Explosivo.", "Inflamable.", "Comburente."],
+    "ie": ["/ecep/eb-ciencia-ciudadania-media/f/2024-37.webp"],
+    "pre": "Lea la siguiente información:\nUn asistente de laboratorio se encuentra realizando el inventario de reactivos. Durante el proceso, encuentra una botella desconocida, sin más información que el siguiente pictograma:"
+  },
+  {
+    "id": "mcc-2024-38",
+    "y": 2024,
+    "n": 38,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-38.webp"],
+    "v": "ok",
+    "s": "¿Cuál opción refleja una estrategia del Objetivo de Desarrollo Sostenible N°12 “Producción y Consumo Responsable”?",
+    "o": [
+      "Mejorar la conservación y el uso sostenible de los océanos y sus recursos, aplicando el derecho internacional.",
+      "Redoblar los esfuerzos para proteger y salvaguardar el patrimonio cultural y natural del mundo.",
+      "Reducir considerablemente la generación de desechos mediante actividades de reducción, reciclado y reutilización.",
+      "Aumentar significativamente la proporción de energía renovable en el conjunto de fuentes energéticas."
+    ]
+  },
+  {
+    "id": "mcc-2024-39",
+    "y": 2024,
+    "n": 39,
+    "a": "tecnologia",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-39.webp"],
+    "v": "ok",
+    "s": "Considerando esta información, ¿cuál de las siguientes opciones es correcta?",
+    "o": ["1Y – 2X - 3Z", "1X – 2Z - 3Y", "1Z – 2X – 3Y", "1Y – 2Z – 3X"],
+    "ie": ["/ecep/eb-ciencia-ciudadania-media/f/2024-39.webp"],
+    "pre": "Lea la siguiente información:\nUn estudiante debe relacionar la composición química de un producto doméstico con su función específica, de acuerdo con lo expuesto en la siguiente tabla:"
+  },
+  {
+    "id": "mcc-2024-40",
+    "y": 2024,
+    "n": 40,
+    "a": "ambiente",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-40.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes requisitos puede omitirse en el etiquetado de un limpiavidrios?",
+    "o": [
+      "Ingredientes activos.",
+      "Símbolos de reciclaje.",
+      "Condiciones de almacenamiento.",
+      "Instrucciones de primeros auxilios."
+    ]
+  },
+  {
+    "id": "mcc-2024-41",
+    "y": 2024,
+    "n": 41,
+    "a": "salud",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-41.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente información:\nEl CRISPR es una región del ADN de algunas bacterias que actúa como un mecanismo inmunitario frente a los virus, es decir, las bacterias que sobreviven al ataque guardan la información de este agresor. Esto ha sido aprovechado por la biotecnología con la finalidad de editar la información genética de una o varias células de interés.\nA partir de lo anterior, ¿qué opción señala un riesgo importante para la salud asociado al uso de la tecnología CRISPR?",
+    "o": [
+      "Generar enfermedades autoinmunes en seres humanos.",
+      "Concebir nuevas cepas de bacterias patógenas resistentes a antibióticos.",
+      "Crear organismos genéticamente modificados que puedan afectar a los ecosistemas.",
+      "Efectuar ediciones genéticas no intencionadas que puedan causar efectos adversos imprevistos."
+    ]
+  },
+  {
+    "id": "mcc-2024-42",
+    "y": 2024,
+    "n": 42,
+    "a": "ambiente",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-42.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes avances tecnológicos ha sido clave para conocer con mayor precisión la predicción del tiempo atmosférico?",
+    "o": ["Satélites.", "Pluviómetro.", "Termómetro.", "Anemómetro."]
+  },
+  {
+    "id": "mcc-2024-43",
+    "y": 2024,
+    "n": 43,
+    "a": "ambiente",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-43.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "mcc-2024-44",
+    "y": 2024,
+    "n": 44,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-44.webp"],
+    "v": "ok",
+    "s": "Un docente de Ciencias para la Ciudadanía desea que sus estudiantes logren relacionar variables e identificar tendencias y patrones que expliquen su comportamiento en cierto proceso científico.\n¿Qué actividad pedagógica le sirve al docente para que sus estudiantes logren el objetivo planteado?",
+    "o": [
+      "Creación de analogías.",
+      "Elaboración de un resumen.",
+      "Interpretación de gráficos.",
+      "Realizar un cuadro comparativo."
+    ]
+  },
+  {
+    "id": "mcc-2024-45",
+    "y": 2024,
+    "n": 45,
+    "a": "ambiente",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-45.webp"],
+    "v": "ok",
+    "s": "La enseñanza actual de la asignatura de Ciencias para la Ciudadanía ha puesto de relieve tareas que deben resolverse de manera colaborativa y, muchas veces, a distancia. La colaboración permite la resolución de eventos complejos que no pueden ser dilucidados por una sola persona e involucra capacidades como la mediación, la resolución de conflictos, la toma de decisiones, la distribución de tareas, el saber escuchar a otros y la integración de las ideas en un todo coherente.\n¿Qué tipo de metodología favorece el desarrollo dinámico e integral de un estudiante?",
+    "o": [
+      "El aprendizaje basado en reforzamiento.",
+      "El aprendizaje basado en indagaciones.",
+      "El aprendizaje basado en reflexiones.",
+      "El aprendizaje basado en problemas."
+    ]
+  },
+  {
+    "id": "mcc-2024-46",
+    "y": 2024,
+    "n": 46,
+    "a": "ambiente",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-46.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes innovaciones tecnológicas fue desarrollada durante la primera Revolución Industrial?",
+    "o": ["El teléfono.", "La radiofonía.", "El motor de vapor.", "La producción en serie."]
+  },
+  {
+    "id": "mcc-2024-47",
+    "y": 2024,
+    "n": 47,
+    "a": "tecnologia",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-47.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente información:\nLos dispositivos de sustitución sensorial utilizan tecnologías que reemplazan una modalidad del organismo que suele encontrarse disfuncional (como en personas con discapacidades sensoriales), estimulando a otra que funciona normalmente en la percepción y transducción de información sensorial.\nA partir de lo anterior, ¿cuál de las siguientes opciones constituye una mejora significativa en la calidad de vida de personas con déficit visual grave, mediante el uso de dispositivos de sustitución sensorial?",
+    "o": [
+      "Eliminar el uso de lentes ópticos, entregando mayor libertad de movimiento.",
+      "Mejorar la capacidad de percibir imágenes, entregando mayor precisión en la identificación de objetos y rostros.",
+      "Permitir a las personas ciegas percibir el entorno de manera más completa, mejorando su movilidad y autonomía.",
+      "Suprimir la necesidad de cirugías oculares, evitando los riesgos y costos monetarios asociados a una intervención."
+    ]
+  },
+  {
+    "id": "mcc-2024-48",
+    "y": 2024,
+    "n": 48,
+    "a": "tecnologia",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-48.webp"],
+    "v": "ok",
+    "s": "Fuente: https://www.epdata.es/datos/cambio-climatico-datos-graficos/447 ¿Qué análisis se puede realizar a partir de esta información?",
+    "o": [
+      "Entre los años 1995 y 2005 hubo un aumento del nivel del mar por sobre los 4 centímetros.",
+      "Actualmente el nivel del mar se encuentra casi 10 centímetros por encima de su extensión en 1993.",
+      "Si bien la altura del mar aumentó entre 1993 y el 2015, se observan fluctuaciones considerables en algunos de los años en estudio.",
+      "El aumento del mar se debe a la expansión del agua del mar a medida que se calienta."
+    ],
+    "ie": ["/ecep/eb-ciencia-ciudadania-media/f/2024-48.webp"],
+    "pre": "En el siguiente gráfico, se puede apreciar uno de los efectos del cambio climático a nivel global."
+  },
+  {
+    "id": "mcc-2024-49",
+    "y": 2024,
+    "n": 49,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-49.webp"],
+    "v": "ok",
+    "s": "Durante el proceso de enseñanza aprendizaje el docente usa diversas estrategias.\n¿Cuál de las siguientes actividades de aprendizaje tiende a fortalecer la creatividad y el trabajo colaborativo de los estudiantes?",
+    "o": [
+      "El uso de actividades y materiales que permitan a los estudiantes explorar y experimentar con conceptos científicos.",
+      "El uso de preguntas abiertas y desafiantes que promuevan el pensamiento crítico y la resolución de problemas en equipo.",
+      "El trabajo en equipo y la colaboración entre estudiantes que promuevan la coevaluación.",
+      "La reflexión y la autoevaluación por parte de los estudiantes fortalecen la autovaloración."
+    ]
+  },
+  {
+    "id": "mcc-2024-50",
+    "y": 2024,
+    "n": 50,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-50.webp"],
+    "v": "ok",
+    "s": "Un docente de Ciencias para la Ciudadanía solicita a sus estudiantes desarrollar un proyecto sobre la contaminación en su comuna, entregándoles las condiciones de trabajo y pautas de: planificación, presentación, avance, entre otras.\n¿Cuál sería el instrumento de evaluación apropiado para evaluar el proyecto de contaminación terminado?",
+    "o": [
+      "Lista de cotejo.",
+      "Escala de apreciación.",
+      "Pauta de observación.",
+      "Rúbrica de evaluación."
+    ]
+  },
+  {
+    "id": "mcc-2024-51",
+    "y": 2024,
+    "n": 51,
+    "a": "ambiente",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-51.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones es una implicancia ambiental importante de la adopción de la tecnología de impresión 3D?",
+    "o": [
+      "Disminución en la emisión de gases CFC.",
+      "Disminución en el consumo de electricidad.",
+      "Disminución en uso de energías no renovables.",
+      "Disminución en la cantidad de residuos de fabricación."
+    ]
+  },
+  {
+    "id": "mcc-2024-52",
+    "y": 2024,
+    "n": 52,
+    "a": "salud",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-52.webp"],
+    "v": "ok",
+    "s": "¿Qué opción señala una forma que explica la función de una vacuna por medio de una analogía?",
+    "o": [
+      "Una vacuna es como una semilla que crece en el sistema inmunológico, desarrollando resistencia natural con el tiempo.",
+      "Una vacuna es como un suero que colabora con el sistema inmunológico en la detección y destrucción de agentes infecciosos.",
+      "Una vacuna es como un antídoto que facilita el funcionamiento del sistema inmunológico, neutralizando a los agentes infecciosos.",
+      "Una vacuna es como un profesor que enseña a las y los estudiantes a identificar y resolver problemas antes de que se enfrenten a ellos en una prueba real."
+    ]
+  },
+  {
+    "id": "mcc-2024-53",
+    "y": 2024,
+    "n": 53,
+    "a": "ensenanza",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-53.webp"],
+    "v": "ok",
+    "s": "Fuente: Portal Educativo - Efecto de las drogas en el sistema nervioso.\nA partir de lo anterior, ¿qué conocimiento previo deben manejar las y los estudiantes para lograr su propósito?",
+    "o": [
+      "Los efectos del GABA en la sinapsis neuronal.",
+      "Los efectos de los neurotransmisores cannabinoides en la sinapsis.",
+      "Los efectos de la dopamina en el circuito de recompensa neuronal.",
+      "Los efectos de los receptores cannabinoides en la neurona presináptica."
+    ],
+    "ie": ["/ecep/eb-ciencia-ciudadania-media/f/2024-53.webp"],
+    "pre": "Lea la siguiente situación:\nUna docente detectó que sus estudiantes de tercero medio no comprendieron por qué se desarrollan las adicciones. Para revertir esta situación, preparó una actividad con el propósito de que las y los estudiantes comprendan los efectos que tiene el consumo de marihuana en la comunicación neuronal y la susceptibilidad de generar adicción, a partir de la acción de su principio activo, el THC. Para ello, les presentó el siguiente modelo:"
+  },
+  {
+    "id": "mcc-2024-54",
+    "y": 2024,
+    "n": 54,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-54.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nUn profesor de Ciencias para la Ciudadanía está enseñando sobre la seguridad en el uso de sustancias químicas en el hogar.\nEn ese contexto, ¿cuál de las siguientes analogías permite explicar a las y los estudiantes la importancia de almacenar correctamente los productos químicos domésticos?",
+    "o": [
+      "Describir el almacenamiento de químicos como un buffet de restaurante, donde todos los alimentos están disponibles y al alcance para que cada uno elija lo que necesita.",
+      "Relacionar el almacenamiento de productos químicos con la organización de un estante de ropa, donde las tenidas más delicadas se guardan al fondo y las de uso diario, al frente.",
+      "Comentar que almacenar productos químicos es similar a organizar una despensa, disponiendo estanterías para las sustancias de uso más frecuente, y otras para uso más esporádico.",
+      "Comparar el almacenamiento de productos químicos con el orden de una cocina, donde los cuchillos u otros utensilios peligrosos se guardan en lugares seguros y separados de los alimentos."
+    ]
+  },
+  {
+    "id": "mcc-2024-55",
+    "y": 2024,
+    "n": 55,
+    "a": "ensenanza",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-55.webp"],
+    "v": "ok",
+    "s": "¿Qué conclusión propondría usted para esta actividad?",
+    "o": [
+      "El nivel del mar aumenta debido a las fluctuaciones de la temperatura que producen el derretimiento de las masas de hielo del planeta.",
+      "El nivel del mar aumenta debido a la dilatación térmica que genera que los océanos ocupen más espacio.",
+      "El deshielo de las placas es influido por la filtración de agua dulce de la superficie que las derrite, debilita y desliza hacia el mar.",
+      "Las estructuras de hielo se derriten sin volver luego a su forma habitual, debido a que los inviernos se retrasan y las primaveras se adelantan."
+    ],
+    "ie": ["/ecep/eb-ciencia-ciudadania-media/f/2024-55.webp"],
+    "pre": "En la clase de Ciencias para la Ciudadanía, los y las estudiantes realizan un diseño experimental para"
+  },
+  {
+    "id": "mcc-2024-56",
+    "y": 2024,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-56.webp"],
+    "v": "ok",
+    "s": "En la clase de Ciencias para la Ciudadanía, el docente plantea a sus estudiantes un problema donde tienen que calcular unas variables con base a otra dos.\n¿Cuál es el indicador de logro que el docente busca que alcancen sus estudiantes?",
+    "o": [
+      "Definen variables.",
+      "Analizan variables.",
+      "Relacionan variables.",
+      "Determinan variables."
+    ]
+  },
+  {
+    "id": "mcc-2024-57",
+    "y": 2024,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-57.webp"],
+    "v": "ok",
+    "s": "Fuente: Elaboración propia, 2023. ¿Qué conclusiones obtuvieron las y los estudiantes?",
+    "o": [
+      "Estreptomicina y neomicina son los antibióticos con menor inhibición del crecimiento bacteriano.",
+      "Los antibióticos con mayor capacidad de afectar a la bacteria son la penicilina y la tetraciclina.",
+      "Si repitiera el estudio para otro tipo de bacteria se obtendrían los mismos resultados.",
+      "La capacidad antimicrobiana se relaciona con el poder del antibiótico contra una bacteria."
+    ],
+    "ie": ["/ecep/eb-ciencia-ciudadania-media/f/2024-57.webp"],
+    "pre": "Un grupo de estudiantes realiza un estudio para evaluar la capacidad de un antibiótico para afectar a una bacteria, cuyos resultados se muestran en el gráfico."
+  },
+  {
+    "id": "mcc-2024-58",
+    "y": 2024,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-58.webp"],
+    "v": "ok",
+    "s": "Un docente inicia la temática de la importancia del agua en el diario vivir. Para detectar las ideas previas y preconceptos, usa la técnica de lluvia de ideas sobre el tema. Una de las respuestas más frecuentes y que llamó la atención del profesor, fue: “El agua (H₂O) es un elemento vital para la vida de los seres vivos”.\n¿Qué preconcepto del estudiante debe modificar el docente a través de su experiencia?",
+    "o": [
+      "La fórmula del agua.",
+      "El nombre del agua.",
+      "El concepto de mezcla.",
+      "El concepto de elemento."
+    ]
+  },
+  {
+    "id": "mcc-2024-59",
+    "y": 2024,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-59.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nUna docente necesita desarrollar la primera sesión de la unidad denominada “Amenazas y riesgos cerca de nosotros”. Para ello, dispone de 7 pictogramas, los cuales pretende utilizar como material de apoyo en un curso que se caracteriza por ser respetuoso hacia el docente, pero es numeroso y evidencia falencias en sus relaciones interpersonales.\nDe acuerdo con lo descrito anteriormente, ¿cuál de las siguientes estrategias se adecúa al grupo curso para desarrollar la sesión de forma interactiva entre pares?",
+    "o": [
+      "La docente expone los 7 pictogramas frente al grupo curso. Posterior a ello, les explica cada uno de ellos con la finalidad de que dibujen y registren las descripciones acerca de lo observado, considerando los aspectos centrales.",
+      "La docente distribuye 7 grupos de trabajo por afinidad, a quienes luego entrega un pictograma que debe ser interpretado entre ellos, para finalmente realizar un plenario en conjunto con el grupo curso, que deberá llevar registro por escrito y con dibujo.",
+      "La docente escoge a 7 estudiantes del grupo curso, entregando un pictograma a cada uno de ellos con la finalidad de que expliquen a sus compañeros qué lograron evidenciar en la imagen entregada, los cuales deben dibujar y registrar las observaciones.",
+      "La docente organiza grupos de 7 estudiantes, siguiendo el orden de lista. A cada uno le entrega un pictograma distinto, para que investiguen su significado y situaciones importantes de conocerlo. Luego, cada uno comparte sus resultados con los compañeros de grupo, quienes deben registrar por escrito la información."
+    ]
+  },
+  {
+    "id": "mcc-2024-60",
+    "y": 2024,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-60.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nUna docente de Ciencias para la Ciudadanía, al organizar una clase sobre las amenazas de accidentes eléctricos y cómo asegurar que los circuitos funcionen correctamente, nota que los estudiantes presentan dificultades para conectar los conceptos teóricos de la ley de Ohm y con sus aplicaciones prácticas en la vida cotidiana.\nConsiderando esta dificultad específica, ¿cuál de las siguientes estrategias de aprendizaje es adecuada para ayudar a los y las estudiantes a superar la dificultad mencionada?",
+    "o": [
+      "Realizar un taller práctico en que los estudiantes midan voltaje, corriente y resistencia en dispositivos eléctricos domésticos.",
+      "Utilizar una simulación interactiva que permita a los estudiantes dibujar planos de circuitos eléctricos en el hogar y sus componentes.",
+      "Proporcionar una guía de estudio en que los estudiantes resuelvan problemas cotidianos de sobrecarga eléctrica aplicando la ley de Ohm.",
+      "Organizar una clase expositiva sobre los usos de la ley de Ohm para que los estudiantes eviten sobrecalentamientos en electrodomésticos comunes."
+    ]
+  }
+]

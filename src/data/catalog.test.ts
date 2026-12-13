@@ -29,10 +29,14 @@ describe("Specialty content", () => {
       expect(getStudyContent(id).cargando).toBe(true);
       const c = await cargarContenido(id);
       expect(c.cargando).toBe(false);
-      expect(c.specialty?.nivel).toBe(id === "parvularia" ? "parvularia" : "basica");
+      expect(c.specialty?.nivel).toBe(
+        id === "parvularia" ? "parvularia" : id.endsWith("-media") ? "media" : "basica",
+      );
       expect(c.specialty?.active).toBe(true);
       expect(c.hayExplicaciones).toBe(explicaciones);
-      expect(c.anios[0]).toBe(prefijo === "ebf" ? 2024 : 2017);
+      expect(c.anios[0]).toBe(
+        prefijo === "ebf" || prefijo === "mfr" || prefijo === "mcc" ? 2024 : 2017,
+      );
       expect(c.anios.at(-1)).toBe(2024);
       expect(c.specialty?.resumen).toEqual({
         preguntas: c.puntuables.length,

@@ -1,0 +1,994 @@
+[
+  {
+    "id": "mfr-2024-01",
+    "y": 2024,
+    "n": 1,
+    "a": "auditiva",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances-media/q/2024-01.webp"],
+    "v": "ok",
+    "s": "Quelle conclusion peut-on extraire par rapport au travail des Compagnons du Devoir?",
+    "o": [
+      "Même les apprentis mettent les mains à la pâte.",
+      "Les Compagnons du Devoir doivent prendre au moins une dizaine de cours de formation.",
+      "Le travail des Compagnons du Devoir se base sur des grands chantiers de restauration privée.",
+      "L’importance de la transmission des techniques traditionnelles pour qu’elles perdurent dans le temps."
+    ],
+    "au": ["/ecep/eb-frances-media/a/track1.mp3"]
+  },
+  {
+    "id": "mfr-2024-02",
+    "y": 2024,
+    "n": 2,
+    "a": "auditiva",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances-media/q/2024-02.webp"],
+    "v": "ok",
+    "s": "Que veut exprimer le journaliste avec l’expression une leçon de choses grandeur nature?",
+    "o": [
+      "Que l’apprentissage des choses se fait de façon naturelle.",
+      "Que les apprentis participent autant que les professionnels.",
+      "Que la formation se fait au sein d’expériences authentiques.",
+      "Qu’il est important de valoriser la dimension de ces vrais projets."
+    ],
+    "au": ["/ecep/eb-frances-media/a/track1.mp3"]
+  },
+  {
+    "id": "mfr-2024-03",
+    "y": 2024,
+    "n": 3,
+    "a": "auditiva",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances-media/q/2024-03.webp"],
+    "v": "ok",
+    "s": "Lequel des participants de cet audio critique les matériaux modernes de construction?",
+    "o": ["L’apprenti.", "Le viticulteur.", "Le journaliste.", "Le responsable de l’équipe."],
+    "au": ["/ecep/eb-frances-media/a/track1.mp3"]
+  },
+  {
+    "id": "mfr-2024-04",
+    "y": 2024,
+    "n": 4,
+    "a": "auditiva",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances-media/q/2024-04.webp"],
+    "v": "ok",
+    "s": "Après avoir écouté cet entretien, quelle attitude identifiez-vous chez l’interviewé, envers son collègue philosophe?",
+    "o": ["Le souci.", "L’empathie.", "Le reproche.", "La bienveillance."],
+    "au": ["/ecep/eb-frances-media/a/track2.mp3"]
+  },
+  {
+    "id": "mfr-2024-05",
+    "y": 2024,
+    "n": 5,
+    "a": "auditiva",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances-media/q/2024-05.webp", "/ecep/eb-frances-media/q/2024-05-b.webp"],
+    "v": "ok",
+    "s": "Selon le philosophe interviewé, pourquoi la philosophie est un sport de combat?",
+    "o": [
+      "Parce qu’il faut exiger le maximum.",
+      "Parce qu’il faut être un philosophe engagé.",
+      "Parce qu’il faut gagner le droit de s’exprimer.",
+      "Parce ce qu’il faut mériter ce que les grands ont mérité."
+    ],
+    "au": ["/ecep/eb-frances-media/a/track2.mp3"]
+  },
+  {
+    "id": "mfr-2024-06",
+    "y": 2024,
+    "n": 6,
+    "a": "auditiva",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances-media/q/2024-06.webp"],
+    "v": "ok",
+    "s": "Quelle est l’idée principale transmise dans ce document?",
+    "o": [
+      "Un grand nombre de pays d’Afrique et d’Asie est touché par un danger climatique.",
+      "Les causes, les conséquences et les solutions d’une baisse de la qualité des produits alimentaires.",
+      "L’action de la FAO et son rôle dans cette guerre contre une véritable menace écologique et alimentaire.",
+      "Les conditions climatiques actuelles transforment un insecte migrateur en une menace pour la sécurité alimentaire."
+    ],
+    "au": ["/ecep/eb-frances-media/a/track3.mp3"]
+  },
+  {
+    "id": "mfr-2024-07",
+    "y": 2024,
+    "n": 7,
+    "a": "auditiva",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances-media/q/2024-07.webp"],
+    "v": "ok",
+    "s": "Quel est le principal registre de langue de ce document?",
+    "o": ["Soutenu", "Familier", "Standard", "Vulgaire"],
+    "au": ["/ecep/eb-frances-media/a/track3.mp3"]
+  },
+  {
+    "id": "mfr-2024-08",
+    "y": 2024,
+    "n": 8,
+    "a": "auditiva",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances-media/q/2024-08.webp"],
+    "v": "ok",
+    "s": "En relation aux insectes, laquelle des options suivantes correspond-elle à une information spécifique indiquée dans le document?",
+    "o": [
+      "Le criquet a de façon naturelle, un comportement menaçant.",
+      "Les grillons, les sauterelles et les criquets sont des acridiens.",
+      "Les dégâts causés par ces insectes se reproduisent tous les ans.",
+      "Les criquets peuvent se retrouver en groupe de 192 millions d’individus."
+    ],
+    "au": ["/ecep/eb-frances-media/a/track3.mp3"]
+  },
+  {
+    "id": "mfr-2024-09",
+    "y": 2024,
+    "n": 9,
+    "a": "auditiva",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-frances-media/q/2024-09.webp"],
+    "v": "ok",
+    "s": "De quoi parle principalement cette émission?",
+    "o": [
+      "D’une grande épicerie anti-gaspillage.",
+      "D’une initiative dans les marchés bio.",
+      "De la vente de produits de qualité moyenne.",
+      "De la production de fruits et de légumes à Rennes."
+    ],
+    "au": ["/ecep/eb-frances-media/a/track4.mp3"]
+  },
+  {
+    "id": "mfr-2024-10",
+    "y": 2024,
+    "n": 10,
+    "a": "auditiva",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances-media/q/2024-10.webp"],
+    "v": "ok",
+    "s": "Quelle est la motivation principale de ce projet?",
+    "o": [
+      "De vendre des produits moins chers.",
+      "De favoriser la vente de produits frais et secs.",
+      "D’empêcher des tonnes de nourriture d’être jetées à la poubelle.",
+      "De donner l’opportunité aux petits producteurs de vendre leurs produits."
+    ],
+    "au": ["/ecep/eb-frances-media/a/track4.mp3"]
+  },
+  {
+    "id": "mfr-2024-11",
+    "y": 2024,
+    "n": 11,
+    "a": "auditiva",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances-media/q/2024-11.webp"],
+    "v": "ok",
+    "s": "Quel est le pourcentage d’aliments écartés de la distribution traditionnelle?",
+    "o": ["5 à 6%", "5 à 10%", "12%", "20%"],
+    "au": ["/ecep/eb-frances-media/a/track4.mp3"]
+  },
+  {
+    "id": "mfr-2024-12",
+    "y": 2024,
+    "n": 12,
+    "a": "auditiva",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances-media/q/2024-12.webp"],
+    "v": "ok",
+    "s": "Quelle est l’intention du locuteur?",
+    "o": [
+      "Informer le résultat de l’élection.",
+      "Décourager le suffrage blanc lors les élections.",
+      "Décrire les caractéristiques des lieux de suffrage.",
+      "Donner des informations aux électeurs sur le processus de suffrage."
+    ],
+    "au": ["/ecep/eb-frances-media/a/track5.mp3"]
+  },
+  {
+    "id": "mfr-2024-13",
+    "y": 2024,
+    "n": 13,
+    "a": "auditiva",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances-media/q/2024-13.webp"],
+    "v": "ok",
+    "s": "Qu est-ce qui est indispensable pour pouvoir voter?",
+    "o": [
+      "Il faut avoir plus de 18 ans.",
+      "Il faut prouver son identité.",
+      "Il faut habiter en métropole.",
+      "Il faut avoir la carte d’électeur."
+    ],
+    "au": ["/ecep/eb-frances-media/a/track5.mp3"]
+  },
+  {
+    "id": "mfr-2024-14",
+    "y": 2024,
+    "n": 14,
+    "a": "auditiva",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances-media/q/2024-14.webp"],
+    "v": "ok",
+    "s": "Quelle est la caractéristique différente de processus de suffrage dans les grandes villes?",
+    "o": [
+      "On ne vote que sur internet.",
+      "On peut voter jusqu’à 20:00 heures.",
+      "On commence à voter à 8:00 heures.",
+      "On peut voter avec la carte d’électeur."
+    ],
+    "au": ["/ecep/eb-frances-media/a/track5.mp3"]
+  },
+  {
+    "id": "mfr-2024-15",
+    "y": 2024,
+    "n": 15,
+    "a": "auditiva",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances-media/q/2024-15.webp"],
+    "v": "ok",
+    "s": "D’après les conseils donnés dans l’audio que vous venez d’écouter, lequel des goûters suivants vous choisiriez-vous pour une bonne alimentation?",
+    "o": [
+      "Des céréales avec du lait et un sandwich avec du pâté.",
+      "Un sandwich avec du jambon, du café avec du lait et une banane.",
+      "Des petits morceaux de jambon et de fromage et un verre de lait.",
+      "Un sandwich avec de la tomate et de la laitue, de l’eau et une pomme."
+    ],
+    "au": ["/ecep/eb-frances-media/a/track6.mp3"]
+  },
+  {
+    "id": "mfr-2024-16",
+    "y": 2024,
+    "n": 16,
+    "a": "auditiva",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances-media/q/2024-16.webp"],
+    "v": "ok",
+    "s": "En dehors d une alimentation équilibrée, quel conseil donne le nutritionniste pour limiter l’apparition de cancers?",
+    "o": [
+      "Consommer beaucoup plus d’eau par jour.",
+      "Faire des activités physiques entre 3 à 5 fois par semaine.",
+      "Ajouter des vitamines C et D à mon régime hebdomadaire.",
+      "Éviter la consommation de viande pendant toute la semaine."
+    ],
+    "au": ["/ecep/eb-frances-media/a/track6.mp3"]
+  },
+  {
+    "id": "mfr-2024-17",
+    "y": 2024,
+    "n": 17,
+    "a": "lectora",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-frances-media/q/2024-17.webp"],
+    "v": "ok",
+    "s": "Quels sont les mots clés correspondants au sujet général de ce document?",
+    "o": [
+      "Grêle / Vignoble",
+      "Vignes / Bordeaux",
+      "Orages / Viticulteur",
+      "Vignoble / Destruction"
+    ],
+    "ie": ["/ecep/eb-frances-media/f/pas1-1.webp"]
+  },
+  {
+    "id": "mfr-2024-18",
+    "y": 2024,
+    "n": 18,
+    "a": "lectora",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-frances-media/q/2024-18.webp"],
+    "v": "ok",
+    "s": "Quelle expression indique une exception dans le contexte des faits informés?",
+    "o": [
+      "A été épargné.",
+      "Ont été sauvés.",
+      "A déploré à son tour.",
+      "A été très durement frappée."
+    ],
+    "ie": ["/ecep/eb-frances-media/f/pas1-1.webp"]
+  },
+  {
+    "id": "mfr-2024-19",
+    "y": 2024,
+    "n": 19,
+    "a": "lectora",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-frances-media/q/2024-19.webp"],
+    "v": "ok",
+    "s": "Dans quel domaine, les OGM sont-ils utilisés?",
+    "o": [
+      "Dans le domaine médical.",
+      "Dans le domaine technologique.",
+      "Dans le domaine environnemental.",
+      "Dans le domaine agro-alimentaire."
+    ],
+    "ie": ["/ecep/eb-frances-media/f/pas2-1.webp"]
+  },
+  {
+    "id": "mfr-2024-20",
+    "y": 2024,
+    "n": 20,
+    "a": "lectora",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-frances-media/q/2024-20.webp"],
+    "v": "ok",
+    "s": "Qu’est-ce qu’on peut affirmer devant la consommation des produits OGM?",
+    "o": [
+      "Cela est très avantageux pour le bétail.",
+      "C’est difficile de parler des risques à long terme.",
+      "Cela ne provoque aucun dommage à l’organisme.",
+      "Cela provoque plus de risques de toxicité que les cultures améliorées par croisements classiques."
+    ],
+    "ie": ["/ecep/eb-frances-media/f/pas2-1.webp"]
+  },
+  {
+    "id": "mfr-2024-21",
+    "y": 2024,
+    "n": 21,
+    "a": "lectora",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-frances-media/q/2024-21.webp"],
+    "v": "ok",
+    "s": "Quelle est la fonction de ce texte?",
+    "o": [
+      "Défendre une opinion.",
+      "Relater un événement.",
+      "Exprimer des sentiments.",
+      "Mettre en évidence une situation."
+    ],
+    "ie": ["/ecep/eb-frances-media/f/pas3-1.webp"]
+  },
+  {
+    "id": "mfr-2024-22",
+    "y": 2024,
+    "n": 22,
+    "a": "lectora",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-frances-media/q/2024-22.webp"],
+    "v": "ok",
+    "s": "Selon l’information présentée dans le texte, quelle serait une possible conséquence négative de l’utilisation de ces caméras dans la salle de classe?",
+    "o": [
+      "La difficulté à se concentrer en classe.",
+      "La surcharge de travail des professeurs.",
+      "Le manque de participation dans le cours.",
+      "Des problèmes de relations entres les élèves."
+    ],
+    "ie": ["/ecep/eb-frances-media/f/pas3-1.webp"]
+  },
+  {
+    "id": "mfr-2024-23",
+    "y": 2024,
+    "n": 23,
+    "a": "lectora",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-frances-media/q/2024-23.webp"],
+    "v": "ok",
+    "s": "D’après le texte, quelles sont les réactions générales face à l’installation des caméras?",
+    "o": [
+      "Des réactions positives, qui voudraient la massification de cette mesure, surtout en secondaire.",
+      "Des réactions positives, qui appuient la surveillance pour réduire les distractions chez les étudiants.",
+      "Des réactions négatives, contre l’introduction de surveillance et machines artificielles dans la salle de classe.",
+      "Des réactions diverses, quelques-unes contre l’utilisation de technologie et surveillance, les autres, pour l’amélioration des résultats des cours."
+    ],
+    "ie": ["/ecep/eb-frances-media/f/pas3-1.webp"]
+  },
+  {
+    "id": "mfr-2024-24",
+    "y": 2024,
+    "n": 24,
+    "a": "lectora",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-frances-media/q/2024-24.webp"],
+    "v": "ok",
+    "s": "D’après le texte, qu’est-ce que les enseignants peuvent obtenir des caméras?",
+    "o": [
+      "La performance en cours des lycéens.",
+      "Le niveau d’attention chez les étudiants.",
+      "L’amélioration de la discipline dans la salle.",
+      "Le registre des activités, pour une analyse postérieur."
+    ],
+    "ie": ["/ecep/eb-frances-media/f/pas3-1.webp"]
+  },
+  {
+    "id": "mfr-2024-25",
+    "y": 2024,
+    "n": 25,
+    "a": "lectora",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-frances-media/q/2024-25.webp"],
+    "v": "ok",
+    "s": "Quel est le but communicatif de ce texte?",
+    "o": [
+      "Informer sur les dangers de différents régimes pour perdre du poids.",
+      "Donner un point de vue sur les croyances par rapport à l’alimentation.",
+      "Argumenter sur l’importance de perdre du poids en s’assurant du bien-être durable.",
+      "Décrire les sensations qui se produisent lorsque l’on stimule l’ensemble de nos sens à partir d’un aliment qui nous plaît."
+    ],
+    "ie": ["/ecep/eb-frances-media/f/pas4-1.webp"]
+  },
+  {
+    "id": "mfr-2024-26",
+    "y": 2024,
+    "n": 26,
+    "a": "lectora",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-frances-media/q/2024-26.webp"],
+    "v": "ok",
+    "s": "Parmi les propositions suivantes, quelle est celle qui permet d’exprimer l’idée centrale de l’article?",
+    "o": [
+      "Pour réguler son poids, il faut manger en pleine conscience.",
+      "Pour maigrir, il faut avoir une bonne relation avec la nourriture.",
+      "Pour perdre des kilos il faut faire un régime suivi par un spécialiste.",
+      "Pour perdre les kilos en trop il faut contrôler la consommation de calories."
+    ],
+    "ie": ["/ecep/eb-frances-media/f/pas4-1.webp"]
+  },
+  {
+    "id": "mfr-2024-27",
+    "y": 2024,
+    "n": 27,
+    "a": "lectora",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-frances-media/q/2024-27.webp"],
+    "v": "ok",
+    "s": "Quel est le sens principal de ce texte?",
+    "o": [
+      "Informer sur le concept de manger en pleine conscience.",
+      "Indiquer le point de vue que choisit le magazine “Psychologies”.",
+      "Analyser la différence et la portée réelle des mots “maigrir” et “mincir”.",
+      "Illustrer les options possibles pour décrire les mots “maigrir” et “mincir”."
+    ],
+    "ie": ["/ecep/eb-frances-media/f/pas4-1.webp"]
+  },
+  {
+    "id": "mfr-2024-28",
+    "y": 2024,
+    "n": 28,
+    "a": "lectora",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-frances-media/q/2024-28.webp"],
+    "v": "ok",
+    "s": "Que faut-il faire pour mincir et assurer un bien-être physique et psychique durable?",
+    "o": [
+      "Déguster en faisant appel à nos cinq sens.",
+      "Se délester de kilos indésirables en mangeant distraitement.",
+      "Travailler sur l’imaginaire pour ne pas séparer le corps de la pensée.",
+      "Se contraindre à perdre son superflu en vue d’atteindre un objectif représentant un idéal."
+    ],
+    "ie": ["/ecep/eb-frances-media/f/pas4-1.webp"]
+  },
+  {
+    "id": "mfr-2024-29",
+    "y": 2024,
+    "n": 29,
+    "a": "lectora",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-frances-media/q/2024-29.webp"],
+    "v": "ok",
+    "s": "Quel est l’objet principal de ce document?",
+    "o": [
+      "Analyser une problématique.",
+      "Dénoncer une problématique.",
+      "Informer sur une problématique.",
+      "Se manifester contre une problématique."
+    ],
+    "ie": ["/ecep/eb-frances-media/f/pas5-1.webp"]
+  },
+  {
+    "id": "mfr-2024-30",
+    "y": 2024,
+    "n": 30,
+    "a": "lectora",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-frances-media/q/2024-30.webp"],
+    "v": "ok",
+    "s": "D’après le dernier paragraphe du document, quelles sont les actions entreprises par les étudiantes?",
+    "o": [
+      "Occuper - réclamer - crier",
+      "Dénoncer - rejeter- réclamer",
+      "Considérer - exiger - renvoyer",
+      "Rejoindre - dénoncer - justifier"
+    ],
+    "ie": ["/ecep/eb-frances-media/f/pas5-1.webp"]
+  },
+  {
+    "id": "mfr-2024-31",
+    "y": 2024,
+    "n": 31,
+    "a": "lectora",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-frances-media/q/2024-31.webp"],
+    "v": "ok",
+    "s": "Quel est le type de registre de langue de ce texte?",
+    "o": ["Familier", "Soutenu", "Courant", "Populaire"],
+    "ie": ["/ecep/eb-frances-media/f/pas5-1.webp"]
+  },
+  {
+    "id": "mfr-2024-32",
+    "y": 2024,
+    "n": 32,
+    "a": "lectora",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-frances-media/q/2024-32.webp"],
+    "v": "ok",
+    "s": "Dans le texte, À quoi fait allusion l’expression: le manque criant?",
+    "o": [
+      "À un traitement juste pour les femmes.",
+      "A une lutte effective contre la féminisation des enseignements.",
+      "À une procédure juste contre les accusés de harcèlement sexuel.",
+      "À une carence évidente de femmes dans les postes à responsabilités."
+    ],
+    "ie": ["/ecep/eb-frances-media/f/pas5-1.webp"]
+  },
+  {
+    "id": "mfr-2024-33",
+    "y": 2024,
+    "n": 33,
+    "a": "lengua",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances-media/q/2024-33.webp"],
+    "v": "ok",
+    "s": "Lisez la phrase suivante:\nLes gens étaient rentrés chez eux lorsqu’il a commencé à pleuvoir. Quel temps permet d’indiquer une action qui se réalise avant une autre, dans le passé?",
+    "o": ["L’imparfait.", "Le passé récent.", "Le passé composé.", "Le plus-que parfait."]
+  },
+  {
+    "id": "mfr-2024-34",
+    "y": 2024,
+    "n": 34,
+    "a": "lengua",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances-media/q/2024-34.webp"],
+    "v": "ok",
+    "s": "Quelle est la phrase, parmi les suivantes, qui respecte l’accord en genre et en nombre?",
+    "o": [
+      "Elles doivent être pris en charge par le réseau des municipalités.",
+      "Les chattes noires que nous avons installées sur nos genoux se sentent adoptées.",
+      "Évidemment, nous continuons à veiller à ce que les contact fait soit respecté d’avance.",
+      "Des parents se sont organisés en comités de ronde pour raccompagner chez elles des adolescents qui traînent dans la rue."
+    ]
+  },
+  {
+    "id": "mfr-2024-35",
+    "y": 2024,
+    "n": 35,
+    "a": "lengua",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances-media/q/2024-35.webp"],
+    "v": "ok",
+    "s": "Quelle phrase présente une utilisation correcte des prépositions?",
+    "o": [
+      "Elle offre des gâteaux à l’invités.",
+      "Elle offre des gâteaux aux invités.",
+      "Elle offre des gâteaux à les invités.",
+      "Elle offre des gâteaux par les invités."
+    ]
+  },
+  {
+    "id": "mfr-2024-36",
+    "y": 2024,
+    "n": 36,
+    "a": "lengua",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-frances-media/q/2024-36.webp"],
+    "v": "ok",
+    "s": "Lisez le texte suivant:\nMais l’heure tourne. Il se remet à son travail. A quelques copies de là, les mots commencent à sautiller. Les arguments ont tendance à se répéter. L’énervement le gagne. C’est un bréviaire que lui récitent ses élèves: il faut lire, il faut lire! Comme un roman, Daniel Pennac.\nDans ce contexte, quel est le sens du mot copies?",
+    "o": ["Devoirs", "Doubles", "Plagiats", "Obligations"]
+  },
+  {
+    "id": "mfr-2024-37",
+    "y": 2024,
+    "n": 37,
+    "a": "lengua",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-frances-media/q/2024-37.webp"],
+    "v": "ok",
+    "s": "Laquelle des options suivantes complète le mieux la phrase suivante?\nOn vient d’annoncer la fermeture de l’autoroute une collision entre deux camions.",
+    "o": ["à la suite d'", "en prévision d'", "préalablement à", "en même temps que"]
+  },
+  {
+    "id": "mfr-2024-38",
+    "y": 2024,
+    "n": 38,
+    "a": "lengua",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances-media/q/2024-38.webp"],
+    "v": "ok",
+    "s": "Laquelle des phrases suivantes s’accorde en genre et en nombre?",
+    "o": [
+      "Elle a rêvée d’une mer bleue et vaste.",
+      "Elles se sont lavée les mains et les cheveux.",
+      "Les pâtes ont été mangées par les enfants affamés.",
+      "Elle aimait tant ces chaussures blancs qu’elle les a achetés."
+    ]
+  },
+  {
+    "id": "mfr-2024-39",
+    "y": 2024,
+    "n": 39,
+    "a": "lengua",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances-media/q/2024-39.webp"],
+    "v": "ok",
+    "s": "Lisez le texte suivant:\nLes paroles s’espacent. Plus besoin de tous ces mots qui coulent sans arrêt. Le meilleur à présent ce sont\nces plages douces, entre les mots. Aucune gêne. La première gorgée de bière, Philippe Delerm\nSelon le contexte, quels sont le synonyme et l’antonyme du mot gêne?",
+    "o": ["Malaise/ fortune", "Distance/ conflit", "Difficulté/ richesse", "Embarras/ bien-être"]
+  },
+  {
+    "id": "mfr-2024-40",
+    "y": 2024,
+    "n": 40,
+    "a": "lengua",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances-media/q/2024-40.webp"],
+    "v": "ok",
+    "s": "Quelle est la forme correcte pour compléter cette phrase? Depuis qu’elle fait du sport elle va beaucoup...",
+    "o": ["bien", "mieux", "meilleur", "meilleure"]
+  },
+  {
+    "id": "mfr-2024-41",
+    "y": 2024,
+    "n": 41,
+    "a": "lengua",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances-media/q/2024-41.webp"],
+    "v": "ok",
+    "s": "Lisez la phrase suivante:\nIls pensent à ______ enfant qui entre dans ______ serre et leur vole ______ légumes, sans que jamais ils l’en empêchent. ______ énigme.\nLaquelle des options suivantes complète correctement la phrase précédente?",
+    "o": [
+      "un / une / vos / L’",
+      "ce / leur / les / L’",
+      "l’ / leur / leurs / Une",
+      "leur / le / ses / Quelle"
+    ]
+  },
+  {
+    "id": "mfr-2024-42",
+    "y": 2024,
+    "n": 42,
+    "a": "lengua",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-frances-media/q/2024-42.webp"],
+    "v": "ok",
+    "s": "Lisez le texte suivant:\n“Le film n’est pas commencé; une lumière d’aquarium tamise les conversations feutrées. Tout est bombé, velouté, assourdi”. La première gorgée de bière, Philippe Delerm\nQuel est le sens du mot feutrées dans le texte?",
+    "o": ["Étouffées", "Délicates", "Hypocrites", "Silencieuses"]
+  },
+  {
+    "id": "mfr-2024-43",
+    "y": 2024,
+    "n": 43,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances-media/q/2024-43.webp"],
+    "v": "ok",
+    "s": "Une classe de 1 Medio est en train de travailler la compétence de compréhension orale à partir d’un enregistrement d’un entretien à une chanteuse qui parle de ses goûts et préférences. L’objectif est: “Comprendre le sens global du texte”. Quelle activité, correspondante à l’étape d’écoute de l’enregistrement sonore, représente une stratégie qui facilite la compréhension globale de l’audio?",
+    "o": [
+      "Faire des hypothèses par rapport à la vie de cette célébrité, et les exposer à l’oral avec des arguments.",
+      "Écouter l’entretien en lisant la transcription, pour déterminer les mots-clés et marquer le lexique inconnu.",
+      "Rédiger en groupe, un petit article de la vie de la célébrité, à partir de l’information obtenu des questions posées par le journaliste.",
+      "Répondre à trois questions à choix multiple, chacune correspondant à une partie de l’audio, qui a été divisé en trois par le professeur."
+    ]
+  },
+  {
+    "id": "mfr-2024-44",
+    "y": 2024,
+    "n": 44,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances-media/q/2024-44.webp"],
+    "v": "ok",
+    "s": "Un professeur de 2 Medio est en train de travailler l’objectif: “Comprendre des textes écrits simples”.\nDans sa classe il liste des éléments qui lui permettrons mieux travailler cet objectif. Lesquelles des éléments suivants servent à interroger un texte afin de le comprendre?",
+    "o": [
+      "Le titre et l’auteur.",
+      "L’auteur et l’intention.",
+      "Le type de texte et le sujet.",
+      "Le sujet et les idées du texte."
+    ]
+  },
+  {
+    "id": "mfr-2024-45",
+    "y": 2024,
+    "n": 45,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances-media/q/2024-45.webp"],
+    "v": "ok",
+    "s": "Quel est le support méthodologique indiqué pour travailler la prononciation des étudiants?",
+    "o": [
+      "QCM sur un document sonore.",
+      "Texte à trous sur une chanson écoutée.",
+      "Enregistrement individuel d’une courte production orale.",
+      "Évaluation formative collective d’une sortie pédagogique."
+    ]
+  },
+  {
+    "id": "mfr-2024-46",
+    "y": 2024,
+    "n": 46,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances-media/q/2024-46.webp"],
+    "v": "ok",
+    "s": "À quel niveau de performance du Cadre Européen Commun de Référence pour les langues correspond le suivant?\nJe peux utiliser des expressions et des phrases simples pour décrire mon lieu d’habitation et des gens que je connais.",
+    "o": ["C1", "A1", "B1", "B2"]
+  },
+  {
+    "id": "mfr-2024-47",
+    "y": 2024,
+    "n": 47,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances-media/q/2024-47.webp"],
+    "v": "ok",
+    "s": "La compétence visée est l’expression écrite. Quelle est la progression qui va du niveau A1 au niveau B2 pour l’expression écrite?",
+    "o": [
+      "Production d’une carte postale/ d’une lettre personnelle simple de remerciement/ Compréhension de nombreuses émissions de radio/ de nombreux films en langue standard.",
+      "Production d’une invitation/ d’une lettre personnelle simple de remerciement/ d’une description d’expériences et d’impressions/ Compréhension d’une lettre, ou d’un rapport avec des sujets complexes.",
+      "Production d’une carte postale/ d’une lettre personnelle simple de remerciement/ d’une description écrite d’expériences et d’impressions/ d’une lettre, d’un essai ou d’un rapport avec des sujets complexes.",
+      "Compréhension de mots familiers et d’expressions courantes/ de messages simples sur l’environnement et activités personnelles/ d’émissions lentes sur des sujets d’actualités/ de conférences avec différentes argumentations."
+    ]
+  },
+  {
+    "id": "mfr-2024-48",
+    "y": 2024,
+    "n": 48,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances-media/q/2024-48.webp"],
+    "v": "ok",
+    "s": "Les apprenants d’un 2 Medio se trouvent à la fin du module sur l’environnement.\nSelon la méthode actionnelle, quelle tâche permet de réinvestir les connaissances lexicales et morphosyntaxiques d’un niveau B1 à l’oral?",
+    "o": [
+      "Faire un calendrier mural, pour afficher toutes les informations à ce sujet.",
+      "Produire des affiches pour faire prendre conscience des conséquences de nos actions.",
+      "Produire une vidéo qui explique les causes, les conséquences et les solutions de la pollution.",
+      "Regarder une vidéo sur Greenpeace et participer à son blog pour faire connaître et soutenir ses actions."
+    ]
+  },
+  {
+    "id": "mfr-2024-49",
+    "y": 2024,
+    "n": 49,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-frances-media/q/2024-49.webp"],
+    "v": "ok",
+    "s": "Une classe de 2 Medio d’un lycée public à Santiago, travaille la compétence compréhension oral. Le professeur leur présente un audio d’une recette de crêpes. L’objectif est: “Reconnaître les différentes étapes d’une recette pour préparer des crêpes”.\nLaquelle de ces stratégies de compréhension orale, est pertinente pour atteindre cet objectif?",
+    "o": [
+      "-Activer des connaissances antérieures et motiver le sujet. -Écouter le document auditif une première fois. -Travailler la compréhension du texte dans une deuxième écoute. -Exécuter les étapes proposés dans la recette.",
+      "-Écouter le document auditif en repérant les verbes de la cuisine. -Écouter une deuxième fois pour répondre à des questions. -Écouter encore le document auditif et vérifier les réponses. -Exécuter les étapes proposés dans la recette.",
+      "-Lire des questions avant d’écouter le document auditif. -Motiver les élèves avec la préparation des crêpes. -Écouter la recette et répondre aux questions. -Réécouter le document auditif et vérifier les réponses.",
+      "-Écouter le document auditif en trois étapes. -Répondre aux questions et vérifier les réponses. -Faire une post-écoute de la recette. -Faire le bilan de l’activité en commun."
+    ]
+  },
+  {
+    "id": "mfr-2024-50",
+    "y": 2024,
+    "n": 50,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances-media/q/2024-50.webp"],
+    "v": "ok",
+    "s": "Dans une classe de 2 Medio le professeur travail l’objectif communicatif: “Produire des messages oraux”. Les élèves se présentent devant leurs camarades, le professeur se rend compte que les élèves ont des difficultés pour différencier le j’ai (conjugaison de la première personne du singulier du verbe avoir) et le je ( pronom personnel).\nQuelle est la stratégie correcte pour aborder cette difficulté chez les élèves?",
+    "o": [
+      "-Réaliser une dictée de plusieurs phrases comportant le je et le j’ai. -Après la correction du professeur, lire les phrases devant la classe. -Les élèves sont évalués par leurs pairs.",
+      "-Regarder une vidéo de deux jeunes qui font connaissance. -Préparer avec un camarade un dialogue questions/réponses selon le modèle de la vidéo et le présenter. -Faire les adéquations pertinentes selon le feed-back reçu.",
+      "-Écouter un audio d’un dialogue. -Préparer avec un camarade un dialogue questions/réponses selon le modèle de l’audio. -Présenter le dialogue à la classe.",
+      "-Le professeur se présente devant les élèves. -Le professeur écrit les phrases qu’il a dites au tableau. -Les élèves répètent les phrases du tableau."
+    ]
+  },
+  {
+    "id": "mfr-2024-51",
+    "y": 2024,
+    "n": 51,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances-media/q/2024-51.webp"],
+    "v": "ok",
+    "s": "Un professeur d’un cours de Secondaire se trouve avec ces différentes phrases construites par ses étudiants en cours de FLE, au Chili.\nParmi les phrases suivantes, quel est l’exemple qui représente la phase d interlangue d’un étudiant FLE chilien, niveau secondaire, en expression écrite?",
+    "o": [
+      "Elle est né à Paris.",
+      "Les petit chevaux sont prêt.",
+      "Un beau homme est venu hier.",
+      "Le voiture de Caroline est blanc."
+    ]
+  },
+  {
+    "id": "mfr-2024-52",
+    "y": 2024,
+    "n": 52,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances-media/q/2024-52.webp"],
+    "v": "ok",
+    "s": "Les élèves de 4 Medio ont des difficultés à utiliser et conjuguer les verbes au subjonctif présent. Quelle de ces activités orales ou écrites, favorise la remédiation à cette difficulté?",
+    "o": [
+      "Exprimer des obligations avec “Il doit... ”.",
+      "Indiquer des souhaits avec “Il espère que... ”.",
+      "Répondre avec conviction à un doute, à l’aide de “Il sait que... ”.",
+      "Donner des solutions à différentes problématiques avec “Il faut que... ”"
+    ]
+  },
+  {
+    "id": "mfr-2024-53",
+    "y": 2024,
+    "n": 53,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances-media/q/2024-53.webp"],
+    "v": "ok",
+    "s": "Un professeur de Secondaire, veut évaluer la compétence d’expression orale, avec l’objectif de raconter un fait passé.\nParmi les évaluations proposées ci-dessous, quelle est celle qui considère les techniques et support appropriés?",
+    "o": [
+      "Jouer un rôle dans une pièce de théâtre classique, avec des évaluations dans des différents moments du développement de l’activité, avec des notes en groupe et individuelles.",
+      "Travailler toutes les activités d’expression orale proposées par la méthode, pour finalement passer un examen type certification internationale, qui démontre la réelle acquisition de la compétence.",
+      "Assister à un concert et créer un petit reportage-vidéo, en connaissance d’une grille qui considère aspects tels que la créativité, le respect du format, aspect linguistique et communicationnel.",
+      "Lire un livre classique pour exposer un chapitre en groupe, en racontant les actions passées, basées sur une grille inconnue par la classe, qui considère des aspects phonétiques, linguistiques et communicationnels."
+    ]
+  },
+  {
+    "id": "mfr-2024-54",
+    "y": 2024,
+    "n": 54,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-frances-media/q/2024-54.webp"],
+    "v": "ok",
+    "s": "Des élèves d’une classe de 1 Medio qui ont des cours de francais depuis un an, sont en train de passer le premier DELF junior et scolaire (A1). Vous êtes à la fin de juin, l’objectif de l’unité est: “Raconter un événement passé à l’écrit”. L’activité de cette classe sera la création d’un conte afin de raconter une petite histoire d’un événement passé personnel en utilisant des temps verbaux au passé. Quel serait le moment idéal d’évaluation si l’on veut tenir compte du procès?",
+    "o": [
+      "Au début de la séance.",
+      "À la fermeture de la séance.",
+      "Au début de la séance suivante.",
+      "Pendant le développement de la séance."
+    ]
+  },
+  {
+    "id": "mfr-2024-55",
+    "y": 2024,
+    "n": 55,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances-media/q/2024-55.webp"],
+    "v": "ok",
+    "s": "Dans une classe de 3 Medio, les étudiants doivent s’abonner à une revue scientifique virtuellement. L’objectif du cours est: “Demander et donner des informations avec le conditionnel de politesse”. Le professeur veut réaliser une activité dans le cadre de la perspective actionnelle.\nLaquelle des activités suivantes, le professeur devra-t-il choisir pour s’insérer dans la perspective mentionnée?",
+    "o": [
+      "S’abonner sur la page internet de la revue.",
+      "Interagir via whatsapp avec la revue scientifique.",
+      "Expédier une lettre avec les informations personnelles des futurs clients de la revue.",
+      "Envoyer un message téléphonique pour fixer un rendez-vous avec un représentant de la revue."
+    ]
+  },
+  {
+    "id": "mfr-2024-56",
+    "y": 2024,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-frances-media/q/2024-56.webp"],
+    "v": "ok",
+    "s": "Pour une classe de secondaire 2 Medio, qui travaille la compréhension écrite, pour écrire une opinion courte. Quelle activité permet d’évaluer cet objectif?",
+    "o": [
+      "Visiter un forum d’opinion d’étudiants FLE et exprimer un point de vue sur le sujet principal.",
+      "Discriminer dans une liste de phrases, celles qui correspondent à l’expression de l’accord et désaccord.",
+      "Comprendre une vidéo d’un débat sur le sujet vu en cours, pour extraire des expressions outils pour ce genre de discussion.",
+      "Comprendre un texte écrit qui représente l’opinion de différents personnages, à travers un questionnaire de questions fermées."
+    ]
+  },
+  {
+    "id": "mfr-2024-57",
+    "y": 2024,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances-media/q/2024-57.webp"],
+    "v": "ok",
+    "s": "Pour un groupe de secondaire (2 Medio), un professeur travaille la compétence de compréhension écrite, avec l’objectif de comprendre un programme touristique francais. Quelle activité correspond à une stratégie de pré-lecture qui sert à déclencher la compréhension écrite d’un texte?",
+    "o": [
+      "Présenter en groupe un programme touristique d’une région chilienne.",
+      "Répondre un questionnaire Vrai ou Faux sur un programme touristique en France.",
+      "Décrire brièvement les photos de différentes activités du programme touristique.",
+      "Compléter un tableau avec les points positifs et négatifs du programme touristique."
+    ]
+  },
+  {
+    "id": "mfr-2024-58",
+    "y": 2024,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-frances-media/q/2024-58.webp"],
+    "v": "ok",
+    "s": "Une classe de 2 Medio est en train de travailler l’objectif: “Exprimer ses avis sur des sujets concernant ses goûts, préférences et sentiments”. Le professeur se rend compte que les élèves confondent les pronoms personnels et les pronoms toniques de la troisième personne du singulier.\nQuelle activité permettra-t-elle, de corriger l’erreur de confusion des pronoms?",
+    "o": [
+      "Réaliser un jeu de rôles en utilisant des verbes avec des compléments indirects.",
+      "Regarder une vidéo dados exprimant leurs opinions, ensuite faire un exposé sur les points essentiels de la vidéo.",
+      "Jouer à “Qui est le coupable?” où les élèves doivent créer des hypothèses sur un coupable et résoudre les assassinats.",
+      "Participer à un mini-débat où les étudiants seront obligés de donner leurs opinions sur le sujet principal, avec des phrases complètes."
+    ]
+  },
+  {
+    "id": "mfr-2024-59",
+    "y": 2024,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances-media/q/2024-59.webp"],
+    "v": "ok",
+    "s": "Une classe de 3 Medio, travaille l’expression orale. L’objectif est: “Exprimer leurs avis sur le sujet concernant la vie de notre planète”. À l’aide d’une image du sujet, les étudiants organisés en équipe de cinq vont créer des phrases, Ils maîtrisent déjà les connecteurs d’addition et d’opposition.\nLaquelle des phrases suivantes, produite par les élèves, met en évidence qu’ils sont dans une phase d’interlangue?",
+    "o": [
+      "La planète est malade donc la vie va disparaître.",
+      "L’homme est malade pourtant la terre va disparaître.",
+      "La planète est malade c’est pourquoi l’homme essaie de la sauver.",
+      "La vie de la planète va disparaître c’est pourquoi l’homme en cherche une autre pour y habiter."
+    ]
+  },
+  {
+    "id": "mfr-2024-60",
+    "y": 2024,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-frances-media/q/2024-60.webp", "/ecep/eb-frances-media/q/2024-60-b.webp"],
+    "v": "ok",
+    "s": "Les élèves d’une classe de 3 Medio doivent passer le DELF B1. L’objectif de l’unité est: “Développer en situations de communication des messages écrits simples et cohérents pour un récepteur/interlocuteur”.\nAfin de prévoir une erreur récurrente concernant la fossilisation des phonèmes dans la production écrite des apprenants, quelle stratégie vous utiliseriez?",
+    "o": [
+      "Surveiller la production écrite pendant que les apprenants sont en train d’écrire.",
+      "Avant la production, il faut diagnostiquer l’erreur avec des exercices phonétiques.",
+      "Après la production, il faut changer la production avec d’autre apprenant afin de co-corriger.",
+      "Détecter des erreurs sur le modèle binaire d’après une liste de vocabulaire, avant la production écrite."
+    ]
+  }
+]
