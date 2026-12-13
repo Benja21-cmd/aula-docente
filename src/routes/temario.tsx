@@ -2,7 +2,6 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Cargando, ContentEmpty } from "@/components/ContentEmpty";
 import { Button } from "@/components/ui/button";
 import { specialtySearch } from "@/data/catalog";
-import { areaAccent } from "@/data/ecep/areas";
 import { useContenido } from "@/lib/especialidad";
 
 export const Route = createFileRoute("/temario")({
@@ -36,6 +35,10 @@ function TemarioPage() {
   const conteo = (area: string, anio: number) =>
     PUNTUABLES.filter((q) => q.a === area && q.y === anio).length;
   const maximo = Math.max(...areas.flatMap((a) => ANIOS.map((y) => conteo(a.id, y))), 1);
+  const totales = areas.map((a) => PUNTUABLES.filter((q) => q.a === a.id).length);
+  const mayor = totales.indexOf(Math.max(...totales));
+  const todas = PUNTUABLES.length || 1;
+  const oficial = areas.some((a) => a.temario);
 
   return (
     <div className="space-y-8">
@@ -46,63 +49,111 @@ function TemarioPage() {
         ← Estudiar
       </Link>
 
-      <header className="space-y-2">
-        <h1 className="text-4xl sm:text-5xl">Mapa de la prueba de {specialty?.name}</h1>
-        <p className="text-muted-foreground">
-          Cada barra muestra cuántas preguntas de ese eje salieron en cada año, para que sepas dónde
-          conviene invertir más tiempo.
-        </p>
-        <p className="max-w-[60ch] border-l-[3px] border-highlight pl-4 text-sm leading-6">
-          {areas.some((a) => a.temario)
+      <header className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] lg:items-end lg:gap-10">
+        <div className="space-y-3">
+          <h1 className="text-4xl leading-[1.05] sm:text-5xl">
+            Mapa de la prueba de {specialty?.name}
+          </h1>
+          <p className="max-w-[60ch] text-muted-foreground">
+            Cuántas preguntas de cada eje salieron en cada año. Mientras más oscura la casilla, más
+            pesó ese eje: ahí conviene invertir tiempo.
+          </p>
+        </div>
+        <p className="flex gap-3 rounded-2xl rounded-bl-sm bg-highlight-soft p-4 text-sm leading-6">
+          <span aria-hidden="true" className="mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full bg-ambar" />
+          {oficial
             ? "Los ejes siguen los dominios del temario oficial 2026 del CPEIP. Despliega cada eje para leer lo que el Ministerio dice que se evalúa."
             : "Los ejes los armó DeProfe! agrupando las preguntas por contenido: no son una clasificación oficial del Ministerio."}
         </p>
       </header>
 
-      <ul className="divide-y divide-border border-y border-border">
-        {areas.map((a) => {
-          const total = PUNTUABLES.filter((q) => q.a === a.id).length;
-          return (
-            <li key={a.id} className="space-y-4 py-6">
-              <div className="flex flex-wrap items-start justify-between gap-3">
-                <div className="min-w-0 space-y-1">
-                  <h2 className="text-lg font-bold leading-snug">{a.nombre}</h2>
-                  <p className="text-sm text-muted-foreground">{a.descripcion}</p>
-                </div>
-                <span className="text-sm font-bold tabular-nums">{total} preguntas</span>
-              </div>
+      <section aria-labelledby="matriz-titulo" className="space-y-3">
+        <h2 id="matriz-titulo" className="sr-only">
+          Preguntas por eje y año
+        </h2>
+        <div className="overflow-x-auto rounded-2xl border border-border bg-card">
+          <table className="w-full border-collapse text-sm">
+            <thead>
+              <tr className="text-xs font-bold text-muted-foreground">
+                <th scope="col" className="px-4 py-3 text-left font-bold">
+                  Eje
+                </th>
+                {ANIOS.map((y) => (
+                  <th key={y} scope="col" className="px-1 py-3 text-center font-bold tabular-nums">
+                    <span className="sm:hidden">{String(y).slice(2)}</span>
+                    <span className="hidden sm:inline">{y}</span>
+                  </th>
+                ))}
+                <th scope="col" className="px-4 py-3 text-right font-bold">
+                  Total
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {areas.map((a, i) => (
+                <tr key={a.id} className="border-t border-border">
+                  <th scope="row" className="px-4 py-2 text-left font-semibold leading-snug">
+                    <span className="flex items-center gap-2">
+                      {i === mayor && (
+                        <span
+                          aria-label="Eje con más preguntas"
+                          title="Eje con más preguntas"
+                          className="h-2.5 w-2.5 shrink-0 rounded-full bg-ambar"
+                        />
+                      )}
+                      <span className="sm:hidden">{a.corto}</span>
+                      <span className="hidden sm:inline">{a.nombre}</span>
+                    </span>
+                  </th>
+                  {ANIOS.map((y) => {
+                    const n = conteo(a.id, y);
+                    const fuerza = Math.round((n / maximo) * 100);
+                    return (
+                      <td key={y} className="p-1">
+                        <span
+                          className={`mx-auto flex h-10 min-w-8 items-center justify-center rounded-lg text-sm font-bold tabular-nums ${
+                            fuerza > 55 ? "text-white" : "text-foreground"
+                          }`}
+                          style={{
+                            background:
+                              n === 0
+                                ? "transparent"
+                                : `color-mix(in oklch, var(--highlight) ${Math.max(fuerza, 10)}%, white)`,
+                          }}
+                        >
+                          {n}
+                        </span>
+                      </td>
+                    );
+                  })}
+                  <td className="px-4 py-2 text-right font-bold tabular-nums">{totales[i]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-              <div
-                className="flex h-24 items-end gap-2 sm:gap-3"
-                role="img"
-                aria-label={`Preguntas por año en ${a.corto}: ${ANIOS.map((y) => `${y}: ${conteo(a.id, y)}`).join(", ")}`}
-              >
-                {ANIOS.map((y) => {
-                  const n = conteo(a.id, y);
-                  return (
-                    <div
-                      key={y}
-                      className="flex h-full flex-1 flex-col items-center justify-end gap-1"
-                    >
-                      <span className="text-[11px] font-bold tabular-nums">{n}</span>
-                      <div
-                        className="w-full rounded-t-sm"
-                        style={{
-                          height: `${Math.max((n / maximo) * 100, 4)}%`,
-                          background: areaAccent(a.hue),
-                          opacity: n === 0 ? 0.25 : 1,
-                        }}
-                      />
-                      <span className="text-[10px] font-semibold text-muted-foreground">
-                        {String(y).slice(2)}
-                      </span>
-                    </div>
-                  );
-                })}
+      <ul className="grid gap-4 lg:grid-cols-2">
+        {areas.map((a, i) => {
+          const peso = Math.round((totales[i]! / todas) * 100);
+          return (
+            <li
+              key={a.id}
+              className="flex flex-col gap-4 rounded-2xl border border-border bg-card p-5"
+            >
+              <div className="space-y-1">
+                <div className="flex items-baseline justify-between gap-3">
+                  <h2 className="text-xl leading-snug">{a.nombre}</h2>
+                  <span className="shrink-0 text-sm font-bold tabular-nums text-highlight">
+                    {peso}% de la prueba
+                  </span>
+                </div>
+                <p className="text-sm leading-6 text-muted-foreground">{a.descripcion}</p>
               </div>
 
               {a.temario && (
-                <details className="group rounded-md border border-border">
+                <details className="group rounded-xl border border-border">
                   <summary className="flex min-h-11 cursor-pointer items-center justify-between gap-3 px-4 text-sm font-semibold">
                     Temario oficial 2026
                     <span
@@ -127,7 +178,7 @@ function TemarioPage() {
                 </details>
               )}
 
-              <div className="flex flex-wrap gap-2">
+              <div className="mt-auto flex flex-wrap gap-2">
                 {hayFichas && (
                   <Button asChild variant="outline" className="h-10 flex-1 sm:flex-none">
                     <Link to="/biblioteca" search={{ eje: a.id }}>
@@ -135,9 +186,9 @@ function TemarioPage() {
                     </Link>
                   </Button>
                 )}
-                <Button asChild className="h-10 flex-1 sm:flex-none">
+                <Button asChild variant="highlight" className="h-10 flex-1 sm:flex-none">
                   <Link to="/practicar" search={{ eje: a.id }}>
-                    Practicar
+                    Practicar este eje
                   </Link>
                 </Button>
               </div>

@@ -11,12 +11,10 @@ import {
 } from "lucide-react";
 import type { ReactNode } from "react";
 import { InvitacionRegistro } from "@/components/Registro";
-import { Dato } from "@/components/Dato";
 import { useEffect, useState } from "react";
 import { HojaRespuestas, type MarcaHoja } from "@/components/ecep/HojaRespuestas";
 import { Cargando } from "@/components/ContentEmpty";
 import { Button } from "@/components/ui/button";
-import { areaAccent } from "@/data/ecep/areas";
 import type { Contenido } from "@/data/catalog";
 import { useContenido, useSinEleccion } from "@/lib/especialidad";
 import { calcularPreparacion, ETIQUETAS, type NivelPrep } from "@/lib/preparacion";
@@ -109,9 +107,9 @@ function Pasos({ pasos }: { pasos: PasoRuta[] }) {
             <span
               className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-bold ${
                 hecho
-                  ? "bg-foreground text-background"
+                  ? "bg-highlight text-highlight-foreground"
                   : actual
-                    ? "bg-highlight text-highlight-foreground"
+                    ? "bg-ambar text-marino"
                     : "border border-input bg-card text-muted-foreground"
               }`}
             >
@@ -134,38 +132,75 @@ function Pasos({ pasos }: { pasos: PasoRuta[] }) {
 function Modo({
   to,
   search,
-  tono,
   icono,
   titulo,
   detalle,
+  marca,
 }: {
   to: "/ensayo" | "/practicar" | "/biblioteca";
   search?: Record<string, string>;
-  tono: string;
   icono: ReactNode;
   titulo: string;
   detalle: string;
+  marca?: string;
 }) {
   return (
     <Link
       to={to}
       search={search as never}
-      className={`group flex h-full flex-col gap-4 rounded-2xl p-5 transition-colors ${tono}`}
+      className="group flex items-start gap-4 bg-card p-5 transition-colors hover:bg-highlight-soft/60"
     >
-      <span className="flex items-start justify-between">
-        <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-card/70">
-          {icono}
+      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-highlight-soft text-highlight">
+        {icono}
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+          <span className="font-serif text-xl font-medium leading-snug">{titulo}</span>
+          {marca && (
+            <span className="rounded-full bg-ambar-soft px-2 py-0.5 text-xs font-bold text-ambar-ink">
+              {marca}
+            </span>
+          )}
         </span>
-        <ArrowRight
-          className="h-5 w-5 -translate-x-1 opacity-0 transition-all group-hover:translate-x-0 group-hover:opacity-100"
-          aria-hidden="true"
-        />
+        <span className="mt-1 block text-sm leading-6 text-muted-foreground">{detalle}</span>
       </span>
-      <span>
-        <span className="block font-serif text-xl font-medium leading-snug">{titulo}</span>
-        <span className="mt-1 block text-sm leading-6 text-foreground/70">{detalle}</span>
-      </span>
+      <ArrowRight
+        className="mt-3 h-5 w-5 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-1 group-hover:text-highlight"
+        aria-hidden="true"
+      />
     </Link>
+  );
+}
+
+/** Burbujas como las de la hoja de respuestas: azul si la dominas, ámbar si ya la practicaste. */
+const BURBUJAS = 20;
+function Burbujas({
+  dominadas,
+  vistas,
+  total,
+}: {
+  dominadas: number;
+  vistas: number;
+  total: number;
+}) {
+  const k = (n: number) => (total ? Math.min(BURBUJAS, Math.round((n / total) * BURBUJAS)) : 0);
+  const dom = Math.max(k(dominadas), dominadas > 0 ? 1 : 0);
+  const vis = Math.max(k(vistas), dom + (vistas > dominadas ? 1 : 0));
+  return (
+    <span aria-hidden="true" className="flex w-full max-w-md gap-[3px] sm:gap-1">
+      {Array.from({ length: BURBUJAS }, (_, i) => (
+        <span
+          key={i}
+          className={`aspect-square min-w-0 flex-1 rounded-full border-[1.5px] ${
+            i < dom
+              ? "border-highlight bg-highlight"
+              : i < vis
+                ? "border-ambar bg-ambar"
+                : "border-input bg-card"
+          }`}
+        />
+      ))}
+    </span>
   );
 }
 
@@ -201,6 +236,7 @@ function Index() {
         <div>
           <h1 className="text-4xl leading-[1.05] sm:text-5xl">Tu preparación</h1>
           <p className="mt-3 max-w-[52ch] text-base leading-7 text-muted-foreground">
+            {c.specialty?.name ? `${c.specialty.name}: ` : ""}
             {c.puntuables.length} preguntas de las pruebas {c.anios[0]} a{" "}
             {c.anios[c.anios.length - 1]}
             {c.hayExplicaciones
@@ -220,46 +256,73 @@ function Index() {
         </div>
       </header>
 
-      <section aria-label="Resumen" className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-        <Dato
-          oscuro
-          icono={<Check className="h-4 w-4" aria-hidden="true" />}
-          tono=""
-          etiqueta="Dominadas"
-          valor={listo ? dom.dominadas : 0}
-          nota={`de ${dom.total} preguntas`}
-        />
-        <Dato
-          icono={<ListChecks className="h-4 w-4" />}
-          tono="bg-sky text-sky-ink"
-          etiqueta="Último ensayo"
-          valor={ultimoPct !== null ? `${ultimoPct}%` : "—"}
-          nota={ultimo ? `${ultimo.correctas} de ${ultimo.total} correctas` : "Aún no rindes uno"}
-        />
-        <Dato
-          icono={<TrendingUp className="h-4 w-4" />}
-          tono="bg-mint text-mint-ink"
-          etiqueta="Preparación"
-          valor={prep.pct !== null ? `${prep.pct}%` : "—"}
-          nota={ETIQUETAS[prep.nivel]}
-        />
-        <Dato
-          icono={<Flame className="h-4 w-4" />}
-          tono="bg-sun text-sun-ink"
-          etiqueta="Racha"
-          valor={listo ? racha : 0}
-          nota={racha === 1 ? "día seguido" : "días seguidos"}
-        />
+      <section
+        aria-label="Resumen"
+        className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-border bg-border lg:grid-cols-4"
+      >
+        {[
+          {
+            icono: <Check className="h-4 w-4" aria-hidden="true" />,
+            etiqueta: "Dominadas",
+            valor: listo ? dom.dominadas : 0,
+            nota: `de ${dom.total} preguntas`,
+            barra: dom.total ? Math.round(((listo ? dom.dominadas : 0) / dom.total) * 100) : 0,
+          },
+          {
+            icono: <ListChecks className="h-4 w-4" aria-hidden="true" />,
+            etiqueta: "Último ensayo",
+            valor: ultimoPct !== null ? `${ultimoPct}%` : "—",
+            nota: ultimo ? `${ultimo.correctas} de ${ultimo.total} correctas` : "Aún no rindes uno",
+          },
+          {
+            icono: <TrendingUp className="h-4 w-4" aria-hidden="true" />,
+            etiqueta: "Preparación",
+            valor: prep.pct !== null ? `${prep.pct}%` : "—",
+            nota: ETIQUETAS[prep.nivel],
+          },
+          {
+            icono: <Flame className="h-4 w-4" aria-hidden="true" />,
+            etiqueta: "Racha",
+            valor: listo ? racha : 0,
+            nota: racha === 1 ? "día seguido" : "días seguidos",
+          },
+        ].map((d) => (
+          <div key={d.etiqueta} className="flex flex-col gap-1 bg-card p-5">
+            <p className="flex items-center gap-2 text-sm font-semibold text-muted-foreground">
+              <span className="text-highlight">{d.icono}</span>
+              {d.etiqueta}
+            </p>
+            <p className="font-serif text-4xl font-medium leading-none tabular-nums text-foreground sm:text-5xl">
+              {d.valor}
+            </p>
+            <p className="text-sm text-muted-foreground">{d.nota}</p>
+            {d.barra !== undefined && (
+              <span className="mt-2 block h-1 overflow-hidden rounded-full bg-highlight-soft">
+                <span
+                  className="block h-full rounded-full bg-highlight transition-[width] duration-700"
+                  style={{ width: `${Math.max(d.barra, d.barra ? 3 : 0)}%` }}
+                />
+              </span>
+            )}
+          </div>
+        ))}
       </section>
 
       <section
         aria-labelledby="siguiente-titulo"
-        className="grid gap-6 rounded-2xl bg-sky p-5 sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,20rem)] lg:items-center lg:gap-10"
+        className="relative mb-7 grid gap-6 rounded-2xl rounded-bl-sm bg-highlight-soft p-5 sm:p-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,20rem)] lg:items-center lg:gap-10"
       >
+        <span
+          aria-hidden="true"
+          className="absolute -bottom-3.5 left-7 h-4 w-7 bg-highlight-soft [clip-path:polygon(0_0,100%_0,0_100%)]"
+        />
         <div className="flex flex-col gap-5">
           <div>
-            <p className="text-sm font-semibold text-sky-ink">Tu siguiente paso</p>
-            <h2 id="siguiente-titulo" className="mt-1 text-3xl leading-tight sm:text-4xl">
+            <p className="flex items-center gap-2 text-sm font-bold text-highlight">
+              <span aria-hidden="true" className="h-2.5 w-2.5 rounded-full bg-ambar" />
+              Tu siguiente paso
+            </p>
+            <h2 id="siguiente-titulo" className="mt-2 text-3xl leading-tight sm:text-4xl">
               {ruta.actual.titulo}
             </h2>
             <p className="mt-2 max-w-[48ch] text-base leading-7 text-foreground/75">
@@ -271,7 +334,7 @@ function Index() {
               {destinoPaso(ruta.actual, ruta.ejeDebil?.id, c.hayFichas)}
             </Button>
           </div>
-          <div className="border-t border-foreground/10 pt-5">
+          <div className="border-t border-highlight/15 pt-5">
             <Pasos pasos={ruta.pasos} />
           </div>
         </div>
@@ -286,9 +349,9 @@ function Index() {
                 : "Hoja de respuestas de 60 preguntas"
             }
             grande
-            className="gap-2 [&_li>*]:bg-card/60"
+            className="gap-2 [&_li>*]:bg-card/70"
           />
-          <figcaption className="mt-3 text-sm leading-6 text-sky-ink">
+          <figcaption className="mt-3 text-sm leading-6 text-foreground/70">
             {ultimo
               ? `Tu último ensayo: ${ultimo.correctas} de ${ultimo.total}. Las tachadas vuelven en el próximo.`
               : "60 preguntas en 2 h 30 min, como la prueba."}
@@ -302,27 +365,25 @@ function Index() {
         <h2 id="modos-titulo" className="text-2xl sm:text-3xl">
           Cómo quieres practicar
         </h2>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-px overflow-hidden rounded-2xl border border-border bg-border md:grid-cols-2">
           <Modo
             to="/ensayo"
-            tono="bg-sun hover:bg-sun/70"
-            icono={<Timer className="h-5 w-5 text-sun-ink" />}
+            marca="2 h 30 min"
+            icono={<Timer className="h-5 w-5" />}
             titulo="Ensayo con reloj"
-            detalle="60 preguntas en 2 h 30 min, sin ayudas, como la prueba."
+            detalle="60 preguntas, sin ayudas, como la prueba."
           />
           <Modo
             to="/practicar"
             search={{ modo: "rapida" }}
-            tono="bg-mint hover:bg-mint/70"
-            icono={<Target className="h-5 w-5 text-mint-ink" />}
+            icono={<Target className="h-5 w-5" />}
             titulo="Práctica sin reloj"
             detalle="Una pregunta a la vez. Ves al instante si acertaste y por qué."
           />
           <Modo
             to="/practicar"
             search={{ modo: "errores" }}
-            tono="bg-rose hover:bg-rose/70"
-            icono={<RotateCcw className="h-5 w-5 text-rose-ink" />}
+            icono={<RotateCcw className="h-5 w-5" />}
             titulo="Repasar errores"
             detalle={
               prep.falladas > 0
@@ -332,8 +393,7 @@ function Index() {
           />
           <Modo
             to={c.hayFichas ? "/biblioteca" : "/practicar"}
-            tono="bg-lilac hover:bg-lilac/70"
-            icono={<ListChecks className="h-5 w-5 text-lilac-ink" />}
+            icono={<ListChecks className="h-5 w-5" />}
             titulo={c.hayFichas ? "Estudiar por eje" : "Practicar por eje"}
             detalle={
               c.hayFichas
@@ -345,10 +405,29 @@ function Index() {
       </section>
 
       <section aria-labelledby="ejes-titulo" className="space-y-4">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <h2 id="ejes-titulo" className="text-2xl sm:text-3xl">
-            Tus ejes
-          </h2>
+        <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
+          <div>
+            <h2 id="ejes-titulo" className="text-2xl sm:text-3xl">
+              Tus ejes
+            </h2>
+            <p className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted-foreground">
+              <span className="flex items-center gap-1.5">
+                <span aria-hidden="true" className="h-3 w-3 rounded-full bg-highlight" />
+                Dominada
+              </span>
+              <span className="flex items-center gap-1.5">
+                <span aria-hidden="true" className="h-3 w-3 rounded-full bg-ambar" />
+                En práctica
+              </span>
+              <span className="flex items-center gap-1.5">
+                <span
+                  aria-hidden="true"
+                  className="h-3 w-3 rounded-full border-[1.5px] border-input bg-card"
+                />
+                Sin ver
+              </span>
+            </p>
+          </div>
           <div className="space-y-1.5" role="img" aria-label={`Preparación: ${prep.etiqueta}`}>
             <div className="flex w-40 gap-1">
               {NIVELES.map((n, i) => (
@@ -365,42 +444,30 @@ function Index() {
             </p>
           </div>
         </div>
-        <ul
-          className={`grid gap-3 sm:grid-cols-2 ${c.areas.length % 3 === 0 ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}
-        >
+        <ul className="divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card">
           {c.areas.map((a) => {
             const delEje = c.puntuables.filter((q) => q.a === a.id).map((q) => q.id);
             const d = dominio(progreso, delEje);
-            const w = d.total ? Math.round((d.dominadas / d.total) * 100) : 0;
             return (
               <li key={a.id}>
                 <Link
                   to="/practicar"
                   search={{ eje: a.id }}
-                  className="group flex h-full flex-col justify-between gap-5 rounded-2xl bg-card p-4 transition-colors hover:bg-accent"
+                  className="group grid items-center gap-x-8 gap-y-3 p-4 transition-colors hover:bg-highlight-soft/60 sm:p-5 lg:grid-cols-[minmax(0,18rem)_minmax(0,1fr)_auto]"
                 >
-                  <span className="flex items-start gap-3">
-                    <span
-                      aria-hidden="true"
-                      className="mt-1.5 h-3 w-3 shrink-0 rounded-full"
-                      style={{ background: areaAccent(a.hue) }}
-                    />
-                    <span className="font-semibold leading-snug">{a.nombre}</span>
+                  <span className="block min-w-0">
+                    <span className="block font-semibold leading-snug">{a.nombre}</span>
+                    <span className="mt-0.5 block text-sm tabular-nums text-muted-foreground">
+                      {d.dominadas} dominadas de {d.total}
+                    </span>
                   </span>
-                  <span className="block space-y-2">
-                    <span className="block h-1.5 overflow-hidden rounded-full bg-border">
-                      <span
-                        className="block h-full rounded-full transition-[width] duration-700"
-                        style={{
-                          width: `${Math.max(w, d.dominadas ? 4 : 0)}%`,
-                          background: areaAccent(a.hue),
-                        }}
-                      />
-                    </span>
-                    <span className="flex justify-between text-xs tabular-nums text-muted-foreground">
-                      <span>{d.dominadas} dominadas</span>
-                      <span>{d.total} preguntas</span>
-                    </span>
+                  <Burbujas dominadas={d.dominadas} vistas={d.respondidas} total={d.total} />
+                  <span className="hidden items-center gap-1.5 text-sm font-bold text-highlight lg:flex">
+                    Practicar
+                    <ArrowRight
+                      className="h-4 w-4 transition-transform group-hover:translate-x-1"
+                      aria-hidden="true"
+                    />
                   </span>
                 </Link>
               </li>
