@@ -196,21 +196,15 @@ function BotonRecordatorio() {
       type="button"
       onClick={() => (sinEleccion ? avisarEleccion() : abrirRegistro("barra"))}
       aria-label={registro ? `Tu recordatorio: ${texto}` : "Avísame de mi prueba por WhatsApp"}
-      className={`relative flex h-9 items-center gap-2 whitespace-nowrap rounded-lg border text-sm font-semibold transition-colors ${
+      title={registro ? texto : "Avísame de mi prueba"}
+      className={`relative flex h-9 items-center justify-center gap-2 whitespace-nowrap rounded-lg border text-sm font-semibold transition-colors ${
         registro
-          ? "border-transparent bg-sun text-sun-ink hover:bg-sun/70"
-          : "border-border bg-card text-foreground hover:border-foreground/40"
-      } px-3`}
+          ? "border-transparent bg-sun px-3 text-sun-ink hover:bg-sun/70"
+          : "w-9 border-border bg-card text-foreground hover:border-highlight hover:bg-highlight-soft"
+      }`}
     >
       <Icono className={`h-4 w-4 ${registro ? "" : "campana"}`} aria-hidden="true" />
-      {registro ? (
-        <span>{texto}</span>
-      ) : (
-        <>
-          <span className="2xl:hidden">Avísame</span>
-          <span className="hidden 2xl:inline">{texto}</span>
-        </>
-      )}
+      {registro && <span>{texto}</span>}
       {!registro && (
         <span
           aria-hidden="true"
@@ -272,6 +266,11 @@ function MenuMas() {
         <DropdownMenuItem asChild className="rounded-lg py-2 font-semibold">
           <Link to="/especialidades" search={{}}>
             {actual ? "Cambiar de especialidad" : "Elegir especialidad"}
+          </Link>
+        </DropdownMenuItem>
+        <DropdownMenuItem asChild className="rounded-lg py-2 font-semibold">
+          <Link to="/ensayo" onClick={guardia}>
+            Hacer un ensayo
           </Link>
         </DropdownMenuItem>
         <DropdownMenuItem asChild className="rounded-lg py-2 font-semibold">
@@ -455,14 +454,6 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
           <div className="hidden items-center gap-2.5 xl:flex">
             <BotonRecordatorio />
             <Pildoras />
-            <Link
-              to="/ensayo"
-              onClick={guardia}
-              className="flex h-9 items-center gap-2 whitespace-nowrap rounded-lg border border-border bg-card px-3.5 text-sm font-semibold transition-colors hover:border-foreground/40"
-            >
-              <Timer className="h-4 w-4 text-muted-foreground" aria-hidden="true" />
-              Hacer un ensayo
-            </Link>
             <Link
               to="/practicar"
               onClick={guardia}
