@@ -647,7 +647,8 @@
     "s": "Lea la siguiente situación:\nUna educadora invita a los niños y niñas de NT2 a hacer un experimento. En una botella, vierte agua, aceite y glicerina. Luego, agita la botella y muestra cómo el aceite y la glicerina suben, mientras que el agua queda abajo.\n¿Qué propiedad de la materia está demostrando la educadora en la experiencia descrita?",
     "o": ["Densidad.", "Solubilidad.", "Flotabilidad.", "Divisibilidad."],
     "g": "epp-r2017-40",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018],
+    "obs": "El enunciado dice que la glicerina sube sobre el agua, pero la glicerina es más densa que el agua y queda abajo. La pregunta se mantiene como salió en la prueba; la clave oficial es A (densidad)."
   },
   {
     "id": "epp-2017-41",
@@ -910,7 +911,8 @@
       "Bernardo de Vera y Pintado, abogado y político chileno-argentino.",
       "Andrés Bello, político, poeta y educador venezolano-chileno.",
       "Eusebio Lillo, periodista, poeta y político chileno."
-    ]
+    ],
+    "obs": "El himno nacional tiene dos letras: la de 1819, de Bernardo de Vera y Pintado, y la de 1847, de Eusebio Lillo. La clave oficial es D, que corresponde al autor de la letra de 1847."
   },
   {
     "id": "epp-2017-58",
@@ -7393,7 +7395,8 @@
       "El delfín posee una reproducción ovovivípara.",
       "La tortuga de mar posee una reproducción vivípara.",
       "La mantarraya posee una reproducción ovovivípara."
-    ]
+    ],
+    "obs": "La alternativa A nombra al pingüino, que no está entre los animales del enunciado (mantarraya, delfín, tiburón y tortuga de mar). La pregunta es así en la prueba original; la clave oficial es D."
   },
   {
     "id": "epp-2024-46",
