@@ -8,7 +8,7 @@ import {
   Scripts,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
-import type { ReactNode } from "react";
+import { useEffect, type ReactNode } from "react";
 import { SCRIPT_REINICIO } from "../lib/reinicioDatos";
 
 import appCss from "../styles.css?url";
@@ -138,7 +138,7 @@ function RootShell({ children }: { children: ReactNode }) {
           dangerouslySetInnerHTML={{
             __html:
               SCRIPT_REINICIO +
-              'try{var e=new URLSearchParams(location.search).get("especialidad")||localStorage.getItem("deprofe.especialidad.v1");if(e)document.documentElement.dataset.esp=e;if(localStorage.getItem("deprofe.lateral.v1")==="min")document.documentElement.dataset.lat="min"}catch(_){}',
+              'try{var e=new URLSearchParams(location.search).get("especialidad")||localStorage.getItem("deprofe.especialidad.v1");if(e)document.documentElement.dataset.esp=e;if(location.search||e)document.documentElement.dataset.ocultar="1";if(localStorage.getItem("deprofe.lateral.v1")==="min")document.documentElement.dataset.lat="min"}catch(_){}',
           }}
         />
         <HeadContent />
@@ -152,6 +152,21 @@ function RootShell({ children }: { children: ReactNode }) {
 }
 
 function RootComponent() {
+  // El HTML estático no sabe qué enlace o especialidad trae la persona; el contenido se mantiene
+  // oculto hasta que la página hidrata y pinta lo correcto, para que al recargar no se vea un
+  // salto por una pantalla genérica. Dos cuadros de espera dejan terminar el cambio posterior.
+  useEffect(() => {
+    let b = 0;
+    const a = requestAnimationFrame(() => {
+      b = requestAnimationFrame(() => {
+        document.documentElement.dataset["listo"] = "1";
+      });
+    });
+    return () => {
+      cancelAnimationFrame(a);
+      cancelAnimationFrame(b);
+    };
+  }, []);
   return (
     <AppShell>
       <Outlet />

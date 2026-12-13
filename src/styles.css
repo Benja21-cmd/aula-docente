@@ -509,6 +509,12 @@ html[data-esp]:not([data-hid]) [data-selector-esp] {
   }
 }
 
+/* Al recargar, el contenido espera a la hidratación (ver RootComponent); salida de emergencia a los 2,5 s. */
+html[data-ocultar]:not([data-listo]) main {
+  visibility: hidden;
+  animation: deprofe-mostrar 0s 2.5s forwards;
+}
+
 html[data-lat="min"] {
   --lateral: 4.75rem;
 }
