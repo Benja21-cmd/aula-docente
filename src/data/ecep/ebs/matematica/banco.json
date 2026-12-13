@@ -3670,19 +3670,10 @@
     "y": 2021,
     "n": 2,
     "a": "ensenanza",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2021-02.webp"],
-    "v": "ok",
-    "s": "Luego, con el fin de facilitar la comprensión del contenido, mostrará la representación pictórica de este producto, de manera que los estudiantes verifiquen el resultado obtenido simbólicamente. Considerando este propósito pedagógico, ¿qué estrategia es la más adecuada para representar esta operación?",
-    "o": [
-      "Representar el producto de los denominadores de ambas fracciones en una retícula con 15 unidades. Luego, representar el producto de los numeradores coloreando 2 de estas unidades, las que, respecto de la retícula completa, corresponden al producto.",
-      "Representar cada fracción en dos circunferencias dibujadas en papel translúcido, usando diferentes diámetros para distinguirlas. Al superponerlas se obtienen 15 segmentos circulares, representando el producto como el área de la intersección de los colores respecto del área del entero.",
-      "Representar la primera fracción considerando como entero una hoja de papel, dividirla en 5 partes iguales y recortar solo 1. Luego, representar la segunda fracción, dividiendo este trozo en 3 partes iguales y recortando 2, las que, respecto de la hoja original, corresponden al producto.",
-      "Representar cada fracción con distinto color en dos cuadrados translúcidos de igual tamaño, usando barras horizontales en uno y verticales en otro. Al superponerlos se obtienen 15 partes iguales, representando el producto como la intersección de ambos colores respecto del entero."
-    ],
-    "ie": ["/ecep/eb-matematica/f/2021-02.webp"],
-    "pre": "Una profesora se encuentra planificando una clase de 7° Básico para abordar la multiplicación de fracciones propias positivas. Durante la clase presentará el siguiente ejemplo numérico:"
+    "v": "ok"
   },
   {
     "id": "ebm-2021-03",
@@ -3699,19 +3690,10 @@
     "y": 2021,
     "n": 4,
     "a": "ensenanza",
-    "m": "h",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-04.webp"],
     "v": "ok",
-    "s": "Considerando la situación anterior, ¿cuál de las siguientes estrategias permitiría que los estudiantes comprendan y apliquen correctamente un método simbólico de suma de fracciones con distinto denominador?",
-    "o": [
-      "Ubicar ambos números en la recta numérica para determinar su distancia al cero y, a partir de la suma de esas distancias, obtener la ubicación del resultado en la recta. Luego, identificar la fracción correspondiente y resolver el ejercicio.",
-      "Relacionar la operación con un ejemplo concreto para evidenciar el error. Luego, trabajar su desarrollo simbólico amplificando cada uno de los sumandos del ejercicio para vincularlo al concepto de fracción equivalente y resolverlo con un denominador común.",
-      "Explicar nuevamente el método de suma de fracciones de distinto denominador, utilizando ejemplos con otros valores, para que los estudiantes comprendan mediante la práctica el procedimiento. Luego, solicitarles que retomen el ejercicio.",
-      "Plantear un problema contextualizado en el que se utilicen los sumandos presentes en el ejercicio, de manera que los estudiantes comprendan la adición desde la composición aditiva en situaciones concretas. Luego, solicitar que expresen el resultado numéricamente."
-    ],
-    "ie": ["/ecep/eb-matematica/f/2021-04.webp"],
-    "pre": "Un profesor de 5° Básico está trabajando con sus estudiantes ejercicios con sumas de fracciones con distinto denominador y observa que varios alumnos cometen el siguiente error:",
     "g": "ebm-r2019-48",
     "rep": [2019, 2020, 2021]
   },
@@ -3720,36 +3702,20 @@
     "y": 2021,
     "n": 5,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2021-05.webp"],
-    "v": "ok",
-    "s": "En una clase de Matemática de un 5° Básico, los estudiantes están trabajando una guía de multiplicación y división de números naturales. Durante la clase, un estudiante pregunta: “Profesora, ¿se puede dividir un número por 07”. ¿De qué manera podría la docente explicar por qué la división por cero no es posible, considerando que su respuesta debe ser precisa y, a la vez, comprensible para estudiantes de 5° Básico?",
-    "o": [
-      "Señalando a los estudiantes que la división por cero no se puede definir ni determinar, porque el resultado que obtendrían al resolver esa operación sería un número tan grande, que no podrían representario con cifras.",
-      "Señalando a los estudiantes que no se puede dividir por cero, porque la división representa una repartición y esta solo puede realizarse en cantidades mayores o iguales a 1. Luego, ejemplificar lo anterior a través de una situación contextualizada.",
-      "Solicitando a los estudiantes que utilicen sus calculadoras para hacer distintas divisiones por cero, por ejemplo, 1: 0, 2: 0, 17 : 0, etc. Luego, preguntarles qué es lo que aparece en la pantalla de la calculadora, elaborando hipótesis al respecto.",
-      "Solicitando a los estudiantes que supongan que sí pueden dividir por cero; por ejemplo, que supongan que 7 : O da como resultado un valor. Luego, pedirles que verifiquen esta división con una multiplicación por O y que evalúen si existe un valor que cumpla con ello."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2021-06",
     "y": 2021,
     "n": 6,
     "a": "ensenanza",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2021-06.webp"],
     "v": "ok",
-    "s": "Aunque la mayoría de los estudiantes están familiarizados con el cálculo del promedio, hay algunos que no comprenden el desarrollo anterior. ¿Cuál de las siguientes maneras de abordar el ejercicio facilita la comprensión del procedimiento que permite determinar la media aritmética? _ X1+X2+X3+...+X",
-    "o": [
-      "Entregando la fórmula de media de los datos de la forma Xx = 17% = 2 y definiendo x como cada dato y n como la cantidad de datos.",
-      "B_ Desarrollando la operación a través de una adición de frecuencias relativas representadas como . . : _ 2.2.3 05 fracciones de igual denominador: x = tata +4",
-      "Utilizando calculadora para determinar promedios, con el fin de evitar que errores de cálculo obstaculicen la aplicación de esta medida de tendencia central.",
-      "Representando el promedio como una repartición equitativa: “Se tienen cuatro bolsas con distinta cantidad de fichas: 2, 2, 3 y 5. ¿Cuántas fichas habría que repartir en cada bolsa para que tengan igual cantidad de fichas?”."
-    ],
-    "ie": ["/ecep/eb-matematica/f/2021-06.webp"],
-    "pre": "Un docente de 7° Básico está trabajando con sus estudiantes el concepto de media aritmética y su cálculo. Durante la clase, desarrolla el siguiente ejercicio a modo de ejemplo:",
     "g": "ebm-r2019-44",
     "rep": [2019, 2020, 2021]
   },
@@ -3758,38 +3724,20 @@
     "y": 2021,
     "n": 7,
     "a": "ensenanza",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2021-07.webp"],
-    "v": "ok",
-    "s": "Si bien esta representación es correcta, varios estudiantes la interpretan como z de día, Luego, dividen 24 horas en 6 y responden que el gato dedica 4 horas a jugar. ¿Cuál de los siguientes comentarios de la docente es el más adecuado para guiar a los estudiantes en una correcta interpretación de la representación pictórica de la fracción de una fracción?",
-    "o": [
-      "¿Cuántas horas representa cada tercio de la figura? Entonces, ¿cuántas horas representa el cuarto de ese tercio?",
-      "Usando un entero de igual tamaño, representen la fracción 5 ¿Esa representación es equivalente a la que obtuvieron en su respuesta anterior?",
-      "¿Son todos los recuadros de igual tamaño? Si dividen el entero en partes iguales, ¿qué fracción representa la parte más oscura respecto del total?",
-      "Si cada tercio se dividiera en 4 partes iguales, ¿cuántos recuadros habría en total? Realicen este procedimiento y vuelvan a identificar la fracción representada."
-    ],
-    "ie": ["/ecep/eb-matematica/f/2021-07.webp"],
-    "pre": "Una profesora de 7° Básico está trabajando con sus estudiantes la resolución de problemas que involucran multiplicación de fracciones, de manera concreta, pictórica y simbólica. Durante la clase, la docente plantea el siguiente problema:"
+    "v": "ok"
   },
   {
     "id": "ebm-2021-08",
     "y": 2021,
     "n": 8,
     "a": "ensenanza",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2021-08.webp"],
-    "v": "ok",
-    "s": "La primera y segunda parte de la actividad funcionó bien. Sin embargo, en la tercera parte varios grupos llegaron a la conclusión de que para transformar una medida de centímetros a metros, es necesario multiplicar por 100, pues un metro tiene 100 centímetros. Tomando en cuenta la conclusión de los estudiantes, ¿cuál de las siguientes intervenciones del docente sería la más adecuada para orientarlos en su aprendizaje?",
-    "o": [
-      "Pedirles que formulen nuevamente una regla para transformar de centímetros a metros, revisando los registros de sus mediciones y realizando con mayor cuidado sus procedimientos.",
-      "Señalarles que la regla encontrada transforma una medida de metros a centímetros y no al revés. Luego, solicitar que corrijan su respuesta escribiendo la operación inversa a la hallada anteriormente.",
-      "Pedirles que usen la regla formulada para transformar los centímetros de longitud de los objetos medidos a metros y que comparen este resultado con su registro anterior, ajustando la regla según lo observado.",
-      "Señalarles que su conclusión es incorrecta, pues para transformar de centímetros a metros una medida, esta debe dividirse por 100. Luego, mostrarles que esto se cumple aplicándolo en las mediciones antes realizadas."
-    ],
-    "ie": ["/ecep/eb-matematica/f/2021-08.webp"],
-    "pre": "Un docente está trabajando con un 5° Básico una clase cuyo objetivo es el siguiente: “Medir longitudes con unidades estandarizadas y determinar reglas de transformación entre estas unidades de medida”. Para esto, ordenó a los estudiantes en grupos y les indicó realizar la siguiente actividad:"
+    "v": "ok"
   },
   {
     "id": "ebm-2021-09",
@@ -3816,34 +3764,20 @@
     "y": 2021,
     "n": 11,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2021-11.webp"],
-    "v": "ok",
-    "s": "En 5° Básico la profesora está desarrollando el siguiente objetivo de aprendizaje: “Descubrir una regla que explique una sucesión dada y que permita hacer predicciones.” ¿Cuál de los siguientes indicadores de evaluación permitirá verificar si el objetivo anterior está logrado?",
-    "o": [
-      "Formulan predicciones a partir de un patrón dado.",
-      "B_ Describen los términos de una sucesión para encontrar una regularidad entre ellos.",
-      "Construyen una sucesión a partir de un patrón dado y verifican la validez de la construcción.",
-      "Extienden una sucesión y explican cómo se obtiene un término a partir del anterior."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2021-12",
     "y": 2021,
     "n": 12,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2021-12.webp"],
-    "v": "ok",
-    "s": "Una profesora de 8° Básico ha trabajado en clases con sus estudiantes el objetivo “Comprender el concepto de variación porcentual”. ¿Cuál de los siguientes indicadores le permite a la docente obtener información acerca del logro del objetivo?",
-    "o": [
-      "Identificar aumentos o reducciones porcentuales en situaciones contextualizadas y registrarlos simbólicamente.",
-      "B_ Resolver problemas que involucran calcular aumentos o reducciones porcentuales en situaciones reales.",
-      "Comparar aumentos o reducciones porcentuales en situaciones contextualizadas para orientar la toma de decisiones.",
-      "Reconocer los datos que permiten resolver problemas que involucran calcular aumentos o reducciones porcentuales."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2021-13",
@@ -3860,31 +3794,20 @@
     "y": 2021,
     "n": 14,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-14.webp"],
-    "v": "ok",
-    "s": "Se tiene una división de dos números naturales cuyo cociente no es exacto. Si el dividendo se disminuye en una unidad y el divisor se mantiene, ¿cuál de las siguientes afirmaciones es siempre verdadera?",
-    "o": [
-      "El cociente disminuye en una unidad y el resto se mantiene.",
-      "El resto disminuye en una unidad y el cociente se mantiene.",
-      "Tanto el resto como el cociente aumentan en una unidad.",
-      "Tanto el resto como el cociente disminuyen en una unidad."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2021-15",
     "y": 2021,
     "n": 15,
     "a": "numeros",
-    "m": "h",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2021-15.webp"],
     "v": "ok",
-    "s": "¿En cuál de las siguientes opciones los números están ordenados de menor a mayor?",
-    "o": ["33,23<33,30<33,3", "33,3<33,23<33,30", "33,23<33,3<33,30", "33,3<33,30< 33,23"],
-    "ie": ["/ecep/eb-matematica/f/2021-15.webp"],
-    "pre": "Observe los siguientes números:",
     "g": "ebm-r2021-15",
     "rep": [2021, 2022]
   },
@@ -3893,17 +3816,10 @@
     "y": 2021,
     "n": 16,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-16.webp"],
     "v": "ok",
-    "s": "¿Cuál de las siguientes situaciones describe a dos variables que siempre son directamente proporcionales?",
-    "o": [
-      "La cantidad de tomates y el volumen del cajón que los contiene.",
-      "El perímetro de un cuadrado y la longitud de uno de sus lados.",
-      "El área de un cuadrado y la longitud de uno de sus lados.",
-      "Las horas de estudio y el rendimiento de un alumno."
-    ],
     "g": "ebm-r2021-16",
     "rep": [2021, 2022]
   },
@@ -3912,48 +3828,40 @@
     "y": 2021,
     "n": 17,
     "a": "algebra",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2021-17.webp"],
-    "v": "ok",
-    "s": "En un centro de información turística, a cada persona se le entrega un mapa con los lugares turísticos de la zona que está visitando. El mapa utiliza una escala que tiene una relación tal que 6 cm corresponden a 600 m de la realidad. Si x es la distancia entre dos puntos del mapa e y es la distancia real entre estos dos lugares, con ambas magnitudes medidas en centímetros, ¿cuál de las siguientes expresiones algebraicas representa la relación entre estas dos variables? Aa %-100",
-    "o": ["xXx y 1", "x 100 ec %-10000", "xXx po %-1000", "Xx"]
+    "v": "ok"
   },
   {
     "id": "ebm-2021-18",
     "y": 2021,
     "n": 18,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-18.webp"],
-    "v": "ok",
-    "s": "100 g de naranja aportan cerca de 87 g de agua al cuerpo. Si n es la cantidad de gramos de naranja consumidos en una semana, ¿cuánta agua aporta al cuerpo el consumo semanal de naranja? 87-100",
-    "o": ["Tn B n:87", "100 - 71n-87", "100 87-100", "n"]
+    "v": "ok"
   },
   {
     "id": "ebm-2021-19",
     "y": 2021,
     "n": 19,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-19.webp"],
-    "v": "ok",
-    "s": "En tres cines A, B y C de un multicine se exhibe una película durante una semana, registrando una asistencia de público en la razón 3 : 4: 6, respectivamente. Si en la sala A hubo 2 100 espectadores, ¿cuántas personas asistieron, en total, a los cines B y C?",
-    "o": ["4200", "7000", "Cc 7200", "9100"]
+    "v": "ok"
   },
   {
     "id": "ebm-2021-20",
     "y": 2021,
     "n": 20,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2021-20.webp"],
     "v": "ok",
-    "s": "¿Cuántos centímetros mide la arista de un cubo cuyo volumen es 27 + 1036 cm3?",
-    "o": ["3-10?", "3-103", "c 9-10?", "9-1036"],
     "g": "ebm-r2021-20",
     "rep": [2021, 2022]
   },
@@ -3962,14 +3870,10 @@
     "y": 2021,
     "n": 21,
     "a": "datos",
-    "m": "h",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2021-21.webp"],
     "v": "ok",
-    "s": "¿Cuál de las siguientes opciones, expresadas en notación científica, representa aproximadamente cuántos kilómetros más hay de distancia entre Urano y el Sol con respecto a Venus y el Sol?",
-    "o": ["2,76* 10?", "2,97-10?", "Cc 2,76: 10%", "1,79- 109"],
-    "ie": ["/ecep/eb-matematica/f/2021-21.webp"],
-    "pre": "La distancia entre los planetas del sistema solar y el Sol varía de acuerdo a las órbitas de los planetas. En la siguiente tabla se muestran estas distancias:",
     "g": "ebm-r2019-13",
     "rep": [2019, 2020, 2021]
   },
@@ -3978,17 +3882,10 @@
     "y": 2021,
     "n": 22,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-22.webp"],
     "v": "ok",
-    "s": "Si p=23. 3? y t=2*.33.5, ¿cuál de las siguientes afirmaciones es verdadera respecto de los números p yt?",
-    "o": [
-      "El máximo común divisor entre ellos es 5.",
-      "El mínimo común múltiplo entre ellos es t.",
-      "El máximo común divisor entre ellos es (t:: p).",
-      "El mínimo común múltiplo entre ellos es (p-t)."
-    ],
     "g": "ebm-r2017-16",
     "rep": [2017, 2021]
   },
@@ -3997,81 +3894,60 @@
     "y": 2021,
     "n": 23,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-23.webp"],
-    "v": "ok",
-    "s": "Six=8€e y =2, ¿cuál es el valor de la expresión 24 xy??",
-    "o": ["8", "16", "Cc 64", "128"]
+    "v": "ok"
   },
   {
     "id": "ebm-2021-24",
     "y": 2021,
     "n": 24,
     "a": "algebra",
-    "m": "h",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-24.webp"],
-    "v": "ok",
-    "s": "lim 1lm 1lm 1m ¿Cuántos metros ha corrido en total cuando está en la partida recogiendo el banderín (n+ 1)?",
-    "o": ["2n+2", "nin", "Cc 2n", "n?+3n+3"],
-    "ie": ["/ecep/eb-matematica/f/2021-24.webp"],
-    "pre": "Un establecimiento está celebrando su aniversario y se organizan diversas competencias. Una de ellas consiste en lo siguiente: = Un alumno recoge un banderín de su alianza en la partida, corre 1 metro y lo pone en el suelo. = Luego, vuelve a la partida, recoge otro banderín, corre 2 metros y lo pone en el suelo. = Repite lo anterior sucesivamente, tal como se muestra en el siguiente diagrama:"
+    "v": "ok"
   },
   {
     "id": "ebm-2021-25",
     "y": 2021,
     "n": 25,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2021-25.webp"],
-    "v": "ok",
-    "s": "Considerando que en todo triángulo la medida de cada ángulo exterior es igual a la suma de los ángulos interiores no adyacentes, ¿cuál de las siguientes opciones expresa algebraicamente esta propiedad en el triángulo anterior?",
-    "o": ["a+b=n", "arn=m", "c+b=n", "c4a=m"],
-    "ie": ["/ecep/eb-matematica/f/2021-25.webp"],
-    "pre": "La siguiente figura corresponde a un triángulo en el que se destacan algunos de sus ángulos:"
+    "v": "ok"
   },
   {
     "id": "ebm-2021-26",
     "y": 2021,
     "n": 26,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2021-26.webp"],
-    "v": "ok",
-    "s": "¿Cuál de los siguientes problemas se puede resolver al desarrollar la ecuación 40 + x = 3(6 + x)?",
-    "o": [
-      "Un padre tiene 40 años y su hijo 6. ¿En cuántos años más el padre tendrá el triple de la edad de su hijo?",
-      "B_ La suma de un número y 40 es equivalente a la suma entre el triple de 6 y el mismo número. ¿Cuál es el número?",
-      "Agregar 40 unidades a un número es equivalente a agregar al triple de ese mismo número, 6 unidades. ¿Cuál es el número?",
-      "Juan tiene el triple de autitos que Felipe. Si se agregan 6 autitos a los que tiene Juan, tendrá 40 más que Felipe. ¿Cuántos autitos tiene Felipe?"
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2021-27",
     "y": 2021,
     "n": 27,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-27.webp"],
-    "v": "ok",
-    "s": "La edad de una madre es el triple de la edad de su hija. Si hoy la hija tiene 12 años, ¿en cuántos años más ella tendrá la mitad de la edad de su madre?",
-    "o": ["6", "12", "Cc 24", "36"]
+    "v": "ok"
   },
   {
     "id": "ebm-2021-28",
     "y": 2021,
     "n": 28,
     "a": "algebra",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-28.webp"],
     "v": "ok",
-    "s": "José puso sobre la balanza de su cocina un frasco vacío de 1 L de capacidad, y la balanza marcó 500 q. Él fue llenando el frasco con un líquido, observando que cada 100 mL de líquido, la balanza aumentaba 200 q. Si x corresponde a los mL de líquido que hay en el frasco y f(x) a los gramos que marca la balanza para esa cantidad de líquido, ¿cuál es el dominio de esta función?",
-    "o": ["' Domf=|1, 1,5]", "” Domf=|0, 1000]", "Domf=|[0, 2500)", "Domf=|[500, 2500]"],
     "g": "ebm-r2021-28",
     "rep": [2021, 2022]
   },
@@ -4090,12 +3966,10 @@
     "y": 2021,
     "n": 30,
     "a": "algebra",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-30.webp"],
-    "v": "ok",
-    "s": "La cantidad de dinero que Sara ha ahorrado durante un año, se modela con la siguiente función:\nf(x) =20000*x+7000 Si en la función anterior, x corresponde a la cantidad de meses que han transcurrido desde que Sara comenzó a ahorrar y f(x) al monto de dinero al finalizar dicho mes, ¿en cuánto aumentará el monto de dinero ahorrado cuando hayan transcurrido 3 meses?",
-    "o": ["En$40000", "En$60000", "En$67000", "En$81000"]
+    "v": "ok"
   },
   {
     "id": "ebm-2021-31",
@@ -4116,66 +3990,50 @@
     "y": 2021,
     "n": 32,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-32.webp"],
-    "v": "ok",
-    "s": "En un triángulo ABC, los ángulos asociados a los vértices A y B se denominan Za y Zf, respectivamente. Si m(Za) > m(ZB), ¿qué desigualdad se cumple siempre en relación con la medida de los lados del triángulo?",
-    "o": ["m(AC) > m(BC)", "B_ m(BC)>m(AC)", "m(AB)+m(BC) < m(AC)", "m(AB)-m(AC) > m(BC)"]
+    "v": "ok"
   },
   {
     "id": "ebm-2021-33",
     "y": 2021,
     "n": 33,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2021-33.webp"],
-    "v": "ok",
-    "s": "¿Cuánto mide el ángulo x en el cuadrado anterior?",
-    "o": ["150”", "120”", "Cc 105”", "75”"],
-    "ie": ["/ecep/eb-matematica/f/2021-33.webp"],
-    "pre": "Observe el siguiente cuadrado ABCD: D C"
+    "v": "ok"
   },
   {
     "id": "ebm-2021-34",
     "y": 2021,
     "n": 34,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-34.webp"],
-    "v": "ok",
-    "s": "Si sobre los catetos de un triángulo rectángulo se construyen dos cuadrados de áreas 1 cm? y 2 cm?, respectivamente, ¿cuánto mide la hipotenusa de dicho triángulo?",
-    "o": ["YIcm", "/3cm", "Cc vYicm", "y45cm"]
+    "v": "ok"
   },
   {
     "id": "ebm-2021-35",
     "y": 2021,
     "n": 35,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-35.webp"],
-    "v": "ok",
-    "s": "¿Cuál de las siguientes expresiones representa el área gris en la figura anterior?",
-    "o": ["36(n—4) m?", "B_ 36(4—m) m?", "CC 144(n-4) m?", "144(4—n) m?"],
-    "ie": ["/ecep/eb-matematica/f/2021-35.webp"],
-    "pre": "Observe la siguiente figura de un cuadrado circunscrito a una circunferencia:"
+    "v": "ok"
   },
   {
     "id": "ebm-2021-36",
     "y": 2021,
     "n": 36,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2021-36.webp"],
     "v": "ok",
-    "s": "Si la Figura 2, cuyo perímetro es 20 cm, corresponde a la cara frontal de la Figura 1, ¿cuál es el área total de la superficie de la Figura 1?",
-    "o": ["16 cm?", "32cm?", "72 cm?", "96 cm?"],
-    "ie": ["/ecep/eb-matematica/f/2021-36.webp"],
-    "pre": "Observe la siguiente imagen, donde la Figura 1 está compuesta de cubos y la Figura 2, de cuadrados: Figura 1 Figura 2",
     "g": "ebm-r2021-36",
     "rep": [2021, 2022]
   },
@@ -4184,31 +4042,20 @@
     "y": 2021,
     "n": 37,
     "a": "numeros",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2021-37.webp"],
-    "v": "ok",
-    "s": "Para esto, miran precios en dos fábricas: = Fábrica 1: $ 2 550 el metro cuadrado, cortado a la medida. = Fábrica 2: $ 9 750 el metro lineal, con un ancho de 3,5 metros.\n¿Cuánto ahorran al optar por la oferta más económica, aproximando la diferencia a la unidad de mil más cercana?",
-    "o": ["55000", "57000", "Cc 5$8000", "$11000"],
-    "ie": ["/ecep/eb-matematica/f/2021-37.webp"],
-    "pre": "Una pareja desea alfombrar el living y el dormitorio de su casa. Las medidas de las habitaciones son las siguientes:"
+    "v": "ok"
   },
   {
     "id": "ebm-2021-38",
     "y": 2021,
     "n": 38,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2021-38.webp"],
-    "v": "ok",
-    "s": "Un líquido se encuentra en un recipiente cuya forma es un prisma recto rectangular de base 4 cm por 3 cm. Al vaciarse a otro recipiente que tiene la misma forma y cuya base es 1 cm menos por lado, ¿cuál será la altura del líquido en el segundo recipiente?",
-    "o": [
-      "El doble de la altura en el primer recipiente.",
-      "B_ 6 cm más que la altura en el primer recipiente.",
-      "9 cm más que la altura en el primer recipiente.",
-      "La mitad de la altura en el primer recipiente."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2021-39",
@@ -4225,36 +4072,20 @@
     "y": 2021,
     "n": 40,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2021-40.webp"],
-    "v": "ok",
-    "s": "Si a una figura plana se le aplica una composición de dos transformaciones isométricas idénticas, ¿cuál de los siguientes movimientos permite que la figura original siempre vuelva a la misma posición?",
-    "o": [
-      "Una rotación respecto del centro de simetría.",
-      "Una reflexión respecto de dos rectas paralelas.",
-      "Una reflexión respecto del mismo eje de simetría.",
-      "Una rotación respecto del mismo centro y ángulo de giro."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2021-41",
     "y": 2021,
     "n": 41,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2021-41.webp"],
     "v": "ok",
-    "s": "En sus motivos se pueden distinguir cuatro animales: un ave, un murciélago, una mosca y una mariposa. Estas se repiten siguiendo un patrón que calza perfectamente. ¿Cuál de las siguientes transformaciones isométricas se aplicó a las figuras ennegrecidas, tal que una es imagen de la otra?",
-    "o": [
-      "Simetría axial.",
-      "Rotación negativa en 90*",
-      "Rotación positiva en 90”",
-      "Simetría puntual."
-    ],
-    "ie": ["/ecep/eb-matematica/f/2021-41.webp"],
-    "pre": "Observe la siguiente teselación:",
     "g": "ebm-r2021-41",
     "rep": [2021, 2022]
   },
@@ -4263,31 +4094,20 @@
     "y": 2021,
     "n": 42,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2021-42.webp"],
-    "v": "ok",
-    "s": "¿Cuál es el vector traslación que transforma el triángulo Ty en el triángulo 73?",
-    "o": ["(3,1)", "(-1,3)", "(1,-3)", "(3,-1)"],
-    "ie": ["/ecep/eb-matematica/f/2021-42.webp"],
-    "pre": "Un triángulo T1 se trasladó según el vector Y = (2,1), obteniendo el triángulo Tz. Luego se aplicó una traslación al triángulo T2 para obtener el triángulo T3. Observe esta última traslación:"
+    "v": "ok"
   },
   {
     "id": "ebm-2021-43",
     "y": 2021,
     "n": 43,
     "a": "datos",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-43.webp"],
-    "v": "ok",
-    "s": "¿Qué significa que en una localidad el promedio de hijos por familia sea 2,2?",
-    "o": [
-      "Que la mayoría de las familias tiene entre 2 y 3 hijos.",
-      "Que por cada 1 000 familias hay aproximadamente 2 200 hijos.",
-      "Que hay más familias con 2 hijos que con 3 hijos.",
-      "Que si se selecciona al azar 220 familias, hay aproximadamente 100 hijos."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2021-44",
@@ -4310,55 +4130,30 @@
     "y": 2021,
     "n": 45,
     "a": "datos",
-    "m": "h",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-45.webp"],
-    "v": "ok",
-    "s": "Con la información anterior, ¿qué procedimiento estadístico permite identificar qué programa es el que tiene mayor audiencia semanal?",
-    "o": [
-      "Determinar el programa que durante más semanas haya sido la moda.",
-      "B_ Determinar el programa cuya cantidad promedio de espectadores por emisión sea la más alta.",
-      "Comparar la audiencia de las 20 emisiones, determinando el programa cuya emisión sea la moda.",
-      "Comparar la audiencia por emisión de cada programa, determinando el programa cuyo rango sea el más alto."
-    ],
-    "ie": ["/ecep/eb-matematica/f/2021-45.webp"],
-    "pre": "Un canal de televisión comenzó a transmitir cinco de sus programas en su señal online. Estos programas se transmiten una vez a la semana y, al cabo de un mes, ya hay cuatro emisiones de cada uno de ellos. Para analizar la audiencia en este medio se está registrando la cantidad de espectadores que sintoniza cada emisión, en una tabla como la que se muestra a continuación:"
+    "v": "ok"
   },
   {
     "id": "ebm-2021-46",
     "y": 2021,
     "n": 46,
     "a": "datos",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2021-46.webp"],
-    "v": "ok",
-    "s": "¿Cuál de las siguientes afirmaciones es verdadera con respecto a los grupos de estudiantes definidos?",
-    "o": [
-      "El grupo les población y el grupo Il es muestra.",
-      "El grupo les población y el grupo Ill es muestra.",
-      "El grupo Il es población y el grupo Ill es muestra.",
-      "Tanto el grupo | como el grupo Il son poblaciones."
-    ],
-    "ie": ["/ecep/eb-matematica/f/2021-46.webp"],
-    "pre": "En un liceo, los profesores quieren conocer la cantidad de horas que los estudiantes de 4 Medio dedican al descanso. Para ello, elaboran una encuesta y seleccionan algunos de los estudiantes para contestarla. En la siguiente tabla se definen algunos grupos de estudiantes:"
+    "v": "ok"
   },
   {
     "id": "ebm-2021-47",
     "y": 2021,
     "n": 47,
     "a": "datos",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2021-47.webp"],
-    "v": "ok",
-    "s": "En una empresa hay 800 trabajadores, donde la razón entre hombres y mujeres es 3 : 5. Del total de empleados, el 70% pertenece al departamento A y el resto, al departamento B. Para decidir si realizar un convenio con un instituto de idiomas, se diseñó un cuestionario para conocer el nivel de inglés que manejan los trabajadores.\nEl cuestionario se aplicó a 112 trabajadores del departamento A y a 48 del departamento B, quienes se ofrecieron voluntariamente, habiendo una distribución similar entre hombres y mujeres.\n¿Cuál es la principal limitación del muestreo realizado respecto de su representatividad de la población?",
-    "o": [
-      "Escoge la muestra a través de voluntarios, pudiendo haber sesgo de autoselección.",
-      "Define un tamaño muestral que corresponde solo al 20% del tamaño de la población.",
-      "Omite la distribución de género de la población para mantener esa misma proporción en la muestra.",
-      "Considera una cantidad distinta de trabajadores de cada departamento, representándolos de manera desigual."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2021-48",
@@ -4375,14 +4170,10 @@
     "y": 2021,
     "n": 49,
     "a": "datos",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2021-49.webp"],
     "v": "ok",
-    "s": "Si se gira 100 veces más esta ruleta, ¿cuál de los siguientes valores es el que más se aproxima a la probabilidad de obtener el color rojo?",
-    "o": ["0,3100", "0,3270", "0,3362", "0,3490"],
-    "ie": ["/ecep/eb-matematica/f/2021-49.webp"],
-    "pre": "En la siguiente tabla se muestra la frecuencia relativa del color rojo, obtenida al girar una ruleta con distintos colores:",
     "g": "ebm-r2021-49",
     "rep": [2021, 2022]
   },
@@ -4391,63 +4182,40 @@
     "y": 2021,
     "n": 50,
     "a": "datos",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2021-50.webp"],
-    "v": "ok",
-    "s": "En una reserva de protección de roedores chilenos hay solo vizcachas, chinchillas y degús. Se sabe que por cada degú hay 4 vizcachas y que el 40% de los roedores de la reserva son chinchillas. Si se elige alguno de estos tres roedores al azar, ¿cuál es la probabilidad de que sea un degú?",
-    "o": ["0,12", "0,15", "Cc 0,20", "0,25"]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-01",
     "y": 2022,
     "n": 1,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2022-01.webp"],
-    "v": "ok",
-    "s": "Una profesora está trabajando el siguiente objetivo: “Comprender el principio combinatorio multiplicativo”, y diseñará una actividad para comenzar su clase.\n¿Cuál de las siguientes tareas de inicio puede realizar la docente para favorecer que los estudiantes deduzcan este principio?",
-    "o": [
-      "Determinar las combinaciones totales en el lanzamiento de dos monedas.",
-      "Determinar la probabilidad de un evento que involucre el lanzamiento de una moneda y un dado.",
-      "Determinar el espacio muestral que se obtiene al lanzar dos monedas, utilizando pares ordenados.",
-      "Determinar el espacio muestral que se obtiene al lanzar una moneda y un dado, utilizando un diagrama de árbol."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-02",
     "y": 2022,
     "n": 2,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2022-02.webp"],
-    "v": "ok",
-    "s": "Un profesor está planificando las clases en las que abordará el siguiente objetivo: “Comprender y aplicar características y propiedades asociadas al círculo”. Dado que los estudiantes están en una etapa inicial del aprendizaje de este objetivo, el docente decide comenzar con una clase en la que estimen de manera intuitiva el valor de r.\n¿Cuál de las siguientes actividades a realizar por los estudiantes permite abordar el objetivo, considerando el propósito pedagógico descrito?",
-    "o": [
-      "Buscan información sobre el número r y su relación con círculos y circunferencias.",
-      "B_ Resuelven problemas introductorios que involucran el cálculo de perímetro y área de un círculo.",
-      "Calculan perímetro y área de círculos de diferentes radios, utilizando valores aproximados del número r.",
-      "Miden el perímetro de círculos de diferente radio y determinan la relación entre perímetro y radio correspondientes."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-03",
     "y": 2022,
     "n": 3,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2022-03.webp"],
-    "v": "ok",
-    "s": "Un profesor de 6° Básico está planificando una clase en la cual trabajará el siguiente objetivo de aprendizaje: “Conjeturar acerca de la tendencia de resultados obtenidos en repeticiones de un mismo experimento con dados, monedas u otros, de manera manual y/o usando un software educativo”. Para esto, dividirá al curso en grupos de 3 integrantes y los hará realizar una actividad utilizando dados.\nConsiderando que los alumnos se encuentran en la etapa inicial del aprendizaje de este contenido, ¿cuál de las siguientes actividades permite abordar el objetivo propuesto?",
-    "o": [
-      "Cada grupo debe lanzar 12 veces un dado y anotar los puntos obtenidos en cada lanzamiento. Luego, los estudiantes deben extraer conclusiones en relación con la tendencia de estos resultados y compartirlas con el resto del curso.",
-      "B_ Cada grupo debe lanzar 120 veces un dado y anotar los puntos obtenidos en cada lanzamiento. Luego, los estudiantes deben extraer conclusiones en relación con la tendencia de estos resultados y compartirlas con el resto del curso.",
-      "Cada grupo debe lanzar simultáneamente dos dados y anotar la suma de los puntos obtenidos, realizando este experimento 24 veces. Luego, los estudiantes deben extraer conclusiones en relación con la tendencia de estos resultados y compartirlas con el resto del curso.",
-      "Cada grupo debe lanzar simultáneamente dos dados y anotar la suma de los puntos obtenidos, realizando este experimento 120 veces. Luego, los estudiantes deben extraer conclusiones en relación con la tendencia de estos resultados y compartirlas con el resto del curso."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-04",
@@ -4464,53 +4232,30 @@
     "y": 2022,
     "n": 5,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2022-05.webp"],
-    "v": "ok",
-    "s": "Una profesora de 6° Básico está resolviendo junto con los estudiantes una guía de ejercicios sobre razones. En clases anteriores trabajó con ellos diferentes formas de representarlas. Durante la clase, observa que si bien la mayoría de los estudiantes aplican correctamente el concepto de razón en ejercicios numéricos, no comprenden la diferencia entre a: b y b: a (o entre 1 : 2 y 2 : 1, por ejemplo).\n¿De qué manera podría la docente explicar la distinción entre ambas razones, de modo que los estudiantes puedan aclarar su confusión y replicar lo aprendido en futuros ejercicios?",
-    "o": [
-      "Expresando ambas razones como fracciones.",
-      "B_ Representando ambas razones a través de cuadrículas.",
-      "Ubicando en la recta numérica el valor de la razón de ambas razones.",
-      "Ejemplificando a través de una situación real la aplicación de ambas razones."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-06",
     "y": 2022,
     "n": 6,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2022-06.webp"],
-    "v": "ok",
-    "s": "Una profesora está trabajando con los estudiantes la multiplicación de racionales positivos.\nPara esto, planifica una clase en la que se abordará el producto entre un número natural y una\nfracción positiva. Según su experiencia, uno de los errores más frecuentes de los alumnos\nrespecto de este contenido es confundir el producto de un número natural por una fracción con la 3 l Debido a amplificación de esta. Por ejemplo, un ejercicio como 10- 4 lo resolverían como 0.4\nesto, la docente decide iniciar la clase abordando esta confusión.\n¿Cuál de las siguientes acciones a realizar por la docente permite que los estudiantes comprendan la\ndiferencia entre ambos procedimientos?\n3 30",
-    "o": [
-      "Representar pictóricamente 10 veces la fracción 4 y luego la fracción 20' comparando estas representaciones para determinar si son o no equivalentes. 10-3",
-      "B_ Modelar un problema sencillo planteado por la docente a través de la operación 10.4 y otro a 3 través de la operación 10- 7 desarrollando ambas y comparando sus resultados.",
-      "Explicar por qué la amplificación de fracciones no es equivalente a la multiplicación entre naturales y fracciones, planteando distintos ejemplos que den cuenta de esta diferencia.",
-      "Transformar el producto de un natural por una fracción en una fracción en que este multiplica solo al numerador, para distinguirlo de la amplificación de fracciones en ejercicios dados."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-07",
     "y": 2022,
     "n": 7,
     "a": "ensenanza",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2022-07.webp"],
-    "v": "ok",
-    "s": "La docente observa que hay un grupo de alumnos que presenta dificultades en el desarrollo de operaciones algebraicas, resolviendo (a+ b)-(c+d) como a-.c+b- d, por lo que decide demostrar esta propiedad a través de su representación pictórica.\n¿Cuál de las siguientes intervenciones de la docente permite complementar su explicación, favoreciendo de manera directa la comprensión de la propiedad distributiva en estos estudiantes?",
-    "o": [
-      "Utilizar un rectángulo cuyo largo esté compuesto de dos segmentos: a y b, y cuyo ancho corresponda a C. Luego, mediante el cálculo de áreas de este rectángulo, comprobar la propiedad distributiva.",
-      "Utilizar un rectángulo cuyo largo esté compuesto de dos segmentos: 3 y 4, y cuyo ancho esté compuesto de otros dos segmentos: 1 y 2. Luego, calcular las áreas de los rectángulos determinados por dichos segmentos.",
-      "Utilizar un rectángulo cuyo largo esté compuesto de dos segmentos: a y b, y cuyo ancho esté compuesto de otros dos segmentos: c y d. Luego, mediante el cálculo de áreas de este rectángulo, comprobar la propiedad distributiva.",
-      "Utilizar un rectángulo de área 21, cuyo largo y ancho están compuestos de dos segmentos: 3 y 4, y x y 2, respectivamente. Luego, mediante el cálculo de áreas de este rectángulo, determinar el valor de x y comprobar la propiedad distributiva."
-    ],
-    "ie": ["/ecep/eb-matematica/f/2022-07.webp"],
-    "pre": "Una profesora, al inicio de la unidad de Álgebra, durante una clase cuyo objetivo es: “Interpretar la propiedad distributiva de la multiplicación”, define esta propiedad y luego explica que cada término del primer paréntesis debe multiplicar a los dos del segundo paréntesis, por medio de la siguiente expresión:"
+    "v": "ok"
   },
   {
     "id": "ebm-2022-08",
@@ -4527,36 +4272,20 @@
     "y": 2022,
     "n": 9,
     "a": "ensenanza",
-    "m": "h",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2022-09.webp"],
-    "v": "ok",
-    "s": "A partir de la respuesta de la estudiante, ¿qué se puede inferir con respecto a la dificultad que ocasionó su error?",
-    "o": [
-      "Extendió la simplificación de fracciones de la multiplicación a la división.",
-      "Omitió la jerarquía de las operaciones al resolver ejercicios de operatoria combinada.",
-      "Omitió la noción de equivalencia asociada a la simplificación, realizando de manera incompleta este proceso.",
-      "Confundió la división con la multiplicación de fracciones, resolviendo ambas operaciones como si fuesen un producto."
-    ],
-    "ie": ["/ecep/eb-matematica/f/2022-09.webp"],
-    "pre": "Un profesor está trabajando con los estudiantes la operatoria de números racionales, específicamente la multiplicación y división de fracciones, mediante la resolución de una colección de ejercicios. Al monitorear su trabajo observó que una alumna realizó el siguiente desarrollo:"
+    "v": "ok"
   },
   {
     "id": "ebm-2022-10",
     "y": 2022,
     "n": 10,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2022-10.webp"],
-    "v": "ok",
-    "s": "Una profesora ha trabajado en clases con los estudiantes el objetivo: “Comprender el concepto de variación porcentual”. ¿Cuál de los siguientes indicadores debe considerar la docente al evaluar el aprendizaje trabajado, en tanto revela que se está logrando el objetivo?",
-    "o": [
-      "Identificar aumentos o reducciones porcentuales en situaciones contextualizadas y registrarlos simbólicamente.",
-      "Resolver problemas que involucran calcular aumentos o reducciones porcentuales en situaciones reales.",
-      "Comparar aumentos o reducciones porcentuales en situaciones contextualizadas para orientar la toma de decisiones.",
-      "Reconocer los datos que permiten resolver problemas que involucran calcular aumentos o reducciones porcentuales."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-11",
@@ -4583,14 +4312,10 @@
     "y": 2022,
     "n": 13,
     "a": "numeros",
-    "m": "h",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2022-13.webp"],
     "v": "ok",
-    "s": "¿En cuál de las siguientes opciones los números están ordenados de menor a mayor?",
-    "o": ["33,23<33,30< 33,3", "33,3<33,23<33,30", "33,23<33,3<33,30", "33,3<33,30<33,23"],
-    "ie": ["/ecep/eb-matematica/f/2022-13.webp"],
-    "pre": "Observe los siguientes números:",
     "g": "ebm-r2021-15",
     "rep": [2021, 2022]
   },
@@ -4599,34 +4324,20 @@
     "y": 2022,
     "n": 14,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2022-14.webp"],
-    "v": "ok",
-    "s": "Para evaluar la relevancia de edificar en altura en una comuna, se requiere conocer su densidad poblacional. Según las estadísticas de la zona, en esta comuna hay 97 625 habitantes y tiene 9,7 km? de superficie.\n¿Cuál es la mejor estimación de la densidad poblacional (habitantes/km?) de la comuna, minimizando la diferencia entre el valor exacto y aproximado?",
-    "o": [
-      "Es un poco menor que 1 000.",
-      "Es un poco mayor que 1 000.",
-      "Es un poco menor que 10 000.",
-      "Es un poco mayor que 10 000."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-15",
     "y": 2022,
     "n": 15,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2022-15.webp"],
     "v": "ok",
-    "s": "¿En cuál de las siguientes opciones se presentan dos variables que siempre son directamente proporcionales?",
-    "o": [
-      "La cantidad de tomates y el volumen del cajón que los contiene.",
-      "B_ El perímetro de un cuadrado y la longitud de uno de sus lados.",
-      "El área de un cuadrado y la longitud de uno de sus lados.",
-      "Las horas de estudio y el rendimiento de un alumno."
-    ],
     "g": "ebm-r2021-16",
     "rep": [2021, 2022]
   },
@@ -4645,24 +4356,20 @@
     "y": 2022,
     "n": 17,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2022-17.webp"],
-    "v": "ok",
-    "s": "En un bidón hay 16 litros de una mezcla de agua y cloro.\nSi 7 litros son de cloro, ¿cuántos litros de agua deben agregarse a la mezcla para que la cantidad de cloro y el total de la mezcla estén en la razón 1 : 3?",
-    "o": ["5", "7 11", "Cc 18", "ÓN 21"]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-18",
     "y": 2022,
     "n": 18,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2022-18.webp"],
     "v": "ok",
-    "s": "¿Cuántos centímetros mide la arista de un cubo cuyo volumen es 27 + 1036 cm?3?",
-    "o": ["3-10?", "3-103", "c 9-10?", "9-1036"],
     "g": "ebm-r2021-20",
     "rep": [2021, 2022]
   },
@@ -4671,29 +4378,20 @@
     "y": 2022,
     "n": 19,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2022-19.webp"],
-    "v": "ok",
-    "s": "Si el peso de un átomo de carbono es de aproximadamente 2-107?3 g, ¿cómo se puede interpretar el 1025 valor de ?",
-    "o": [
-      "El peso total en gramos de 10 átomos de carbono.",
-      "El peso total en gramos de 100 átomos de carbono.",
-      "El número total de átomos de carbono que hay en 10 g de carbono.",
-      "El número total de átomos de carbono que hay en 100 g de carbono."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-20",
     "y": 2022,
     "n": 20,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2022-20.webp"],
-    "v": "ok",
-    "s": "(E) 0er\n¿Cuál de las siguientes potencias es equivalente a ? (E\nA (5)",
-    "o": ["5)", "aa)", "29 15 (+)", "——"]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-21",
@@ -4710,50 +4408,40 @@
     "y": 2022,
     "n": 22,
     "a": "algebra",
-    "m": "h",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2022-22.webp"],
-    "v": "ok",
-    "s": "11m 1lm 1lm 1m ¿Cuántos metros ha corrido en total cuando está en la partida recogiendo el banderín (n + 1)?",
-    "o": ["2n+2", "nn", "2n", "n?+3n+3"],
-    "ie": ["/ecep/eb-matematica/f/2022-22.webp"],
-    "pre": "Un establecimiento está celebrando su aniversario y se organizan diversas competencias. Una de ellas consiste en lo siguiente:\n= Un alumno recoge un banderín de su alianza en la partida, corre 1 metro y lo pone en el suelo. = Luego, vuelve a la partida, recoge otro banderín, corre 2 metros y lo pone en el suelo. = Repite lo anterior sucesivamente, tal como se muestra en el siguiente diagrama:"
+    "v": "ok"
   },
   {
     "id": "ebm-2022-23",
     "y": 2022,
     "n": 23,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2022-23.webp"],
-    "v": "ok",
-    "s": "Una fábrica de bolsos obtiene una ganancia de $ 5 000 por cada mochila vendida.\nSi x representa a cada mochila vendida, ¿cuál de las siguientes expresiones permite determinar cuántas se deben vender para obtener una ganancia mínima de $ 400 0007?",
-    "o": ["5000x > 400 000", "B_ 5000x < 400 000", "5000x > 400 000", "5000x < 400 000"]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-24",
     "y": 2022,
     "n": 24,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2022-24.webp"],
-    "v": "ok",
-    "s": "Se tienen dos cajas con dinero, una pequeña y una grande, de tal manera que en la caja grande hay $ 200 menos que en la pequeña.\nSi se sabe que en total hay a lo sumo $ 800, ¿cuál es la máxima cantidad de dinero que puede haber en la caja grande?",
-    "o": ["$299", "$300", "$499", "$500"]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-25",
     "y": 2022,
     "n": 25,
     "a": "algebra",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2022-25.webp"],
     "v": "ok",
-    "s": "José puso sobre la balanza de su cocina un frasco vacío de 1 L de capacidad, y la balanza marcó 500 g. Él fue llenando el frasco con un líquido, observando que cada 100 mL de líquido, la balanza aumentaba 200 g.\nSi x corresponde a los mL de líquido que hay en el frasco y f(x) a los gramos que marca la balanza para esa cantidad de líquido, ¿cuál es el dominio de esta función?",
-    "o": ["Domf=[1, 1,5]", "Domf=[0, 1000]", "Domf=|[0, 2500]", "Domf=|[500, 2 500]"],
     "g": "ebm-r2021-28",
     "rep": [2021, 2022]
   },
@@ -4762,19 +4450,10 @@
     "y": 2022,
     "n": 26,
     "a": "algebra",
-    "m": "h",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2022-26.webp"],
-    "v": "ok",
-    "s": "Paulina fue a esta florería y compró un ramo con dos claveles, tres rosas y una envoltura de papel, pagando $ 3 900; mientras que Federico solo compró un ramo con dos claveles y una rosa, pagando $ 1000.\n¿Cuál de las siguientes opciones corresponde a la variable independiente en la situación anterior?",
-    "o": [
-      "El precio a pagar.",
-      "La cantidad de rosas.",
-      "El precio de cada rosa.",
-      "La cantidad total de flores."
-    ],
-    "ie": ["/ecep/eb-matematica/f/2022-26.webp"],
-    "pre": "En una florería tienen la siguiente promoción:"
+    "v": "ok"
   },
   {
     "id": "ebm-2022-27",
@@ -4791,95 +4470,70 @@
     "y": 2022,
     "n": 28,
     "a": "algebra",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2022-28.webp"],
-    "v": "ok",
-    "s": "Un estudiante se dirige al colegio desde su casa. Demora 24 minutos en recorrer 10 km, y recorre 15 km en 36 minutos.\nSuponiendo que la distancia que recorre este alumno varía linealmente con el tiempo, ¿cuál es la función f que representa la distancia recorrida en relación al tiempo x?\n5",
-    "o": ["fx) = 3% 12", "Fx) = x 5", "fa) =-3* 5", "fix) =-20 ES"]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-29",
     "y": 2022,
     "n": 29,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2022-29.webp"],
-    "v": "ok",
-    "s": "¿Cuál es el número total de ejes de simetría que se puede trazar en un hexágono regular?",
-    "o": ["3", "6", "NN 9", "12"]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-30",
     "y": 2022,
     "n": 30,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2022-30.webp"],
-    "v": "ok",
-    "s": "¿En cuál de las siguientes opciones se describen las medidas de un rectángulo?",
-    "o": [
-      "Ancho 4 cm, alto 8 cm y diagonal 10 cm.",
-      "B_ Ancho 5 cm, alto 6 cm y diagonal 10 cm.",
-      "Ancho 15 cm, alto 8 cm y diagonal 17 cm.",
-      "Ancho 13 cm, alto 8 cm y diagonal 15 cm."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-31",
     "y": 2022,
     "n": 31,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2022-31.webp"],
-    "v": "ok",
-    "s": "En un triángulo ABC, los ángulos asociados a los vértices A y B se denominan Za y ZÉ, respectivamente.\nSi m(Za) > míZf8), ¿qué desigualdad se cumple siempre en relación con la medida de los lados del triángulo?",
-    "o": ["m(AC)>m(BC)", "B_ mí(BC) > míAC)", "m(AB)+m(BC) < míAC)", "míAB)-míAC) > míBC)"]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-32",
     "y": 2022,
     "n": 32,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2022-32.webp"],
-    "v": "ok",
-    "s": "¿Cuánto mide el ángulo x en el cuadrado anterior?",
-    "o": ["150*", "120”", "105”", "75”"],
-    "ie": ["/ecep/eb-matematica/f/2022-32.webp"],
-    "pre": "Observe el siguiente cuadrado ABCD:"
+    "v": "ok"
   },
   {
     "id": "ebm-2022-33",
     "y": 2022,
     "n": 33,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2022-33.webp"],
-    "v": "ok",
-    "s": "¿Cuál es la razón entre el volumen del primer cilindro y el volumen del segundo cilindro?",
-    "o": ["1:2", "1:4", "Cc 1:8", "4:1"],
-    "ie": ["/ecep/eb-matematica/f/2022-33.webp"],
-    "pre": "Observe las medidas de los siguientes cilindros:"
+    "v": "ok"
   },
   {
     "id": "ebm-2022-34",
     "y": 2022,
     "n": 34,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2022-34.webp"],
     "v": "ok",
-    "s": "Si la Figura 2, cuyo perímetro es 20 cm, corresponde a la cara frontal de la Figura 1, ¿cuál es el área total de la superficie de la Figura 1?",
-    "o": ["16 cm?", "32 cm?", "72 cm?", "96 cm?"],
-    "ie": ["/ecep/eb-matematica/f/2022-34.webp"],
-    "pre": "Observe la siguiente imagen, donde la Figura 1 está compuesta de cubos y la Figura 2, de cuadrados: Figura 1 Figura 2",
     "g": "ebm-r2021-36",
     "rep": [2021, 2022]
   },
@@ -4898,48 +4552,30 @@
     "y": 2022,
     "n": 36,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2022-36.webp"],
-    "v": "ok",
-    "s": "Se tienen los siguientes polígonos regulares: triángulo, cuadrado, pentágono y octógono.\nSi se consideran solo los ejes de simetría que pasan por alguno de sus vértices, ¿qué pares de figuras, ordenadas de mayor a menor, tienen más ejes de este tipo?",
-    "o": [
-      "Octógono - cuadrado.",
-      "Pentágono - triángulo.",
-      "Pentágono - octógono.",
-      "Octógono - pentágono."
-    ]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-37",
     "y": 2022,
     "n": 37,
     "a": "geometria",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2022-37.webp"],
-    "v": "ok",
-    "s": "Si se aplica una simetría puntual con centro en (2,2) a un cuadrilátero, ¿cuál es la razón entre los lados homólogos de la figura original y los de su imagen?",
-    "o": ["1:1", "2:1", "Cc 1:2", "1:4"]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-38",
     "y": 2022,
     "n": 38,
     "a": "geometria",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2022-38.webp"],
     "v": "ok",
-    "s": "En sus motivos se pueden distinguir cuatro animales: un ave, un murciélago, una mosca y una mariposa. Estas se repiten siguiendo un patrón que calza perfectamente.\n¿Cuál de las siguientes transformaciones isométricas se aplicó a las figuras ennegrecidas, tal que una es imagen de la otra?",
-    "o": [
-      "Simetría axial.",
-      "Rotación negativa en 90”",
-      "Rotación positiva en 90*",
-      "Simetría puntual."
-    ],
-    "ie": ["/ecep/eb-matematica/f/2022-38.webp"],
-    "pre": "Observe la siguiente teselación:",
     "g": "ebm-r2021-41",
     "rep": [2021, 2022]
   },
@@ -4948,31 +4584,20 @@
     "y": 2022,
     "n": 39,
     "a": "algebra",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2022-39.webp"],
-    "v": "ok",
-    "s": "Si se aplica una rotación a uno de los vértices de un pentágono regular, respecto de su centro, ¿cuál debería ser el ángulo de rotación para que la imagen obtenida sea el vértice sucesivo?",
-    "o": ["36\"", "54”", "Cc 72*", "108”"]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-40",
     "y": 2022,
     "n": 40,
     "a": "datos",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2022-40.webp"],
-    "v": "ok",
-    "s": "Enero Febrero Marzo Abril Mayo\nSi se comparan las ventas mensuales del Modelo A y el Modelo B, ¿cuál de las siguientes afirmaciones es verdadera?",
-    "o": [
-      "La venta del Modelo A en abril representa el 45 % respecto al Modelo B en mayo.",
-      "B_ La venta del Modelo B en mayo representa el 50% respecto al Modelo A en abril.",
-      "La venta del Modelo A en enero representa el 75 % respecto al Modelo B en febrero.",
-      "La venta del Modelo B en marzo representa el 54 % respecto al Modelo A en febrero."
-    ],
-    "ie": ["/ecep/eb-matematica/f/2022-40.webp"],
-    "pre": "El siguiente gráfico muestra la cantidad de vehículos por modelo que se vendieron en una automotora: Cantidad de vehículos vendidos por modelo desde enero a mayo 450 ;"
+    "v": "ok"
   },
   {
     "id": "ebm-2022-41",
@@ -4995,12 +4620,10 @@
     "y": 2022,
     "n": 42,
     "a": "datos",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2022-42.webp"],
-    "v": "ok",
-    "s": "En un estudio se prueba el aceite para motor en tres marcas de automóviles y se registran los siguientes resultados: = En 80 automóviles de la marca A, este aceite rinde, en promedio, 12 000 kilómetros por litro. = En 120 automóviles de la marca B, este aceite rinde, en promedio, 6 000 kilómetros por litro. = En 40 automóviles de la marca C, este aceite rinde, en promedio, 15 000 kilómetros por litro.\nConsiderando el registro anterior de las tres marcas de automóviles, ¿cuál es la duración media del aceite para motor?",
-    "o": ["9000 km/l", "9500 km/l", "10500 km/l", "11000 km/l"]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-43",
@@ -5017,38 +4640,30 @@
     "y": 2022,
     "n": 44,
     "a": "datos",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2022-44.webp"],
-    "v": "ok",
-    "s": "En el sitio web de un teatro se transmitirán diferentes espectáculos artísticos. Por esta razón, se\ndecidió estudiar las preferencias de 9 000 personas que han asistido los últimos meses a sus funciones\nen vivo, a través de una encuesta online. La encuesta fue enviada solo a 7 000 personas, quienes\nhabían registrado su correo electrónico al ingresar al teatro, respondiendo 5 de ellas. A partir de\n4 los resultados de la encuesta, se decidió transmitir más funciones de ballet, pues obtuvo 7 de las\npreferencias, superando a los demás espectáculos.\nDe acuerdo con la información anterior, ¿cuántos individuos conformaron la muestra de estudio?",
-    "o": ["1600", "2800", "Cc 7000", "9000"]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-45",
     "y": 2022,
     "n": 45,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2022-45.webp"],
-    "v": "ok",
-    "s": "En una bolsa hay bolitas numeradas del 2 al 11, todas iguales en tamaño y color.\nSi se saca una bolita sin mirar, ¿cuál de los siguientes conjuntos corresponde a todos los posibles resultados del suceso: “Sacar una bolita marcada con un número primo”?",
-    "o": ["15)", "(4,6,8,9,10)", "(2,3,5,7,11)", "(2,3,4,5,6,7,8,9,10,11)"]
+    "v": "ok"
   },
   {
     "id": "ebm-2022-46",
     "y": 2022,
     "n": 46,
     "a": "datos",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2022-46.webp"],
     "v": "ok",
-    "s": "Si se gira 100 veces más esta ruleta, ¿cuál de los siguientes valores es el que más se aproxima a la probabilidad de obtener el color rojo?",
-    "o": ["0,3100", "0,3270", "0,3362", "0,3490"],
-    "ie": ["/ecep/eb-matematica/f/2022-46.webp"],
-    "pre": "En la siguiente tabla se muestra la frecuencia relativa del color rojo, obtenida al girar una ruleta con distintos colores:",
     "g": "ebm-r2021-49",
     "rep": [2021, 2022]
   },
@@ -5057,26 +4672,20 @@
     "y": 2022,
     "n": 47,
     "a": "datos",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2022-47.webp"],
-    "v": "ok",
-    "s": "Si para esta promoción la cantidad de modelos disponibles de cajas con lápices de colores es el doble que la de cuadernos, ¿de cuántas formas distintas se podrán combinar los útiles escolares dentro de las bolsas?",
-    "o": ["2n?4+2m", "6mn", "4mn?", "3n+2m"],
-    "ie": ["/ecep/eb-matematica/f/2022-47.webp"],
-    "pre": "Una tienda de artículos escolares realiza una promoción, ofreciendo bolsas de útiles compuestas por 1 cuaderno, 1 estuche y 1 caja con lápices de colores. En la siguiente tabla se muestra la cantidad de modelos disponibles para esta promoción, de cuadernos y estuches:"
+    "v": "ok"
   },
   {
     "id": "ebm-2022-48",
     "y": 2022,
     "n": 48,
     "a": "numeros",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2022-48.webp"],
-    "v": "ok",
-    "s": "En un local de comida, los clientes arman su propio sándwich con los siguientes ingredientes a elección:\n= Carne: Pollo, churrasco, carne mechada, plateada o lomito de cerdo. = Queso: Cheddar, parmesano o chanco. = Vegetales: Tomate, lechuga, pepinillos o palta. = Aderezos: Mayonesa, salsa de ajo, kétchup o mostaza.\nLa promoción más pedida en este local consiste en armar un sándwich con 1 tipo de carne, 1 tipo de queso, 2 raciones de vegetales, iguales o distintos, y 2 porciones de aderezo, iguales o distintos.\n¿Qué operación permite determinar cuántas posibilidades de sándwiches tienen los clientes que compran esta promoción?",
-    "o": ["5-3-4-4", "5-3-8:8", "5:3-.12-12", "5-3-16-16"]
+    "v": "ok"
   },
   {
     "id": "ebm-2024-01",

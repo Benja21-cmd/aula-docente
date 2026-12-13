@@ -4222,7 +4222,7 @@
     "s": "Una profesora de 8° Básico se encuentra explicando la función y presencia de organelos y estructuras celulares en distintos tipos celulares. Durante la clase, una estudiante pregunta: “¿Cómo se fabrican y liberan desde las células del páncreas las enzimas que llegan al conducto pancreático?”.\n¿Cuál de las siguientes explicaciones de la profesora permitiría responder con precisión conceptual la inquietud de la estudiante?",
     "o": [
       "Son sintetizadas en el aparato de Golgi. Posteriormente, transportadas en vesículas al RER, donde son modificadas y empaquetadas en vacuolas que se fusionan con la membrana plasmática y son liberadas por exocitosis.",
-      "B_ Son sintetizadas en el REL. Posteriormente, transportadas en vesículas al aparato de Golgi, donde son modificadas y empaquetadas en vesículas de secreción que se fusionan con la membrana plasmática y son liberadas por exocitosis.",
+      "Son sintetizadas en el REL. Posteriormente, transportadas en vesículas al aparato de Golgi, donde son modificadas y empaquetadas en vesículas de secreción que se fusionan con la membrana plasmática y son liberadas por exocitosis.",
       "Son sintetizadas por ribosomas libres en el citosol, Posteriormente, entran al aparato de Golgi, donde son modificadas y empaquetadas en vesículas de secreción que se fusionan con la membrana plasmática, liberando las enzimas por exocitosis.",
       "Son sintetizadas en el RER. Posteriormente, transportadas en vesículas al aparato de Golgi, donde son modificadas y empaquetadas en vesículas de secreción que se fusionan con la membrana plasmática, liberando las enzimas por exocitosis."
     ]
@@ -4273,7 +4273,7 @@
     "s": "Al escuchar las respuestas de los estudiantes, el profesor detecta que corresponden a lecturas de resultados o a inferencias.\n¿Cuál de las siguientes preguntas puede formular el profesor a sus estudiantes para promover el logro del objetivo planteado?",
     "o": [
       "¿Qué gas tiene el menor porcentaje en el aire espirado?",
-      "B_ ¿Qué gas inspirado difunde hacia los capilares alveolares?",
+      "¿Qué gas inspirado difunde hacia los capilares alveolares?",
       "¿Por qué el porcentaje de nitrógeno inspirado y espirado es el mismo?",
       "¿Qué gas posee menor porcentaje en el aire espirado que en el inspirado?"
     ],
@@ -4306,7 +4306,7 @@
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2021-09.webp"],
     "v": "ok",
-    "s": "se 012345567 8 9101112 13 14 15 16 17 18 19 20 Tiempo (semanas)\nAl momento de la corrección, revisa la siguiente pregunta: “¿Por qué se ve un alza de los anticuerpos en la segunda exposición?”, se encuentra con la siguiente respuesta: “Porque entraron más virus al cuerpo y el sistema inmune ataca inmediatamente más fuerte que antes”.\n¿Qué dificultad en el análisis del mecanismo de acción de las vacunas presenta el estudiante, a juzgar por su respuesta?",
+    "s": "Al momento de la corrección, revisa la siguiente pregunta: “¿Por qué se ve un alza de los anticuerpos en la segunda exposición?”, se encuentra con la siguiente respuesta: “Porque entraron más virus al cuerpo y el sistema inmune ataca inmediatamente más fuerte que antes”.\n¿Qué dificultad en el análisis del mecanismo de acción de las vacunas presenta el estudiante, a juzgar por su respuesta?",
     "o": [
       "Relaciona el incremento de los anticuerpos con una respuesta inmune innata.",
       "Relaciona el incremento de los anticuerpos con la acción de los linfocitos T y B.",
@@ -4314,7 +4314,7 @@
       "Relaciona el incremento de los anticuerpos con la acción de las células de memoria."
     ],
     "ie": ["/ecep/eb-ciencias/f/2021-09.webp"],
-    "pre": "Un profesor de 7° Básico, en la unidad de Inmunología, se encuentra trabajando con sus estudiantes el siguiente objetivo: “Analizar el mecanismo de acción de las vacunas”. A modo de conclusión, les pide responder en sus cuadernos algunas preguntas, a partir del análisis del siguiente gráfico:\na 5"
+    "pre": "Un profesor de 7° Básico, en la unidad de Inmunología, se encuentra trabajando con sus estudiantes el siguiente objetivo: “Analizar el mecanismo de acción de las vacunas”. A modo de conclusión, les pide responder en sus cuadernos algunas preguntas, a partir del análisis del siguiente gráfico:"
   },
   {
     "id": "ebc-2021-10",
@@ -4328,7 +4328,7 @@
     "s": "En una evaluación sumativa, una profesora de 8° Básico ha planificado el siguiente objetivo de evaluación: “Explicar los postulados de la teoría atómica de Dalton”.\n¿Cuál de los siguientes indicadores de evaluación daría cuenta del logro del objetivo por parte de los estudiantes?",
     "o": [
       "Forman diferentes compuestos químicos a partir de la elección de dos o más elementos.",
-      "B_ Determinan la cantidad total de átomos que participan en una reacción química.",
+      "Determinan la cantidad total de átomos que participan en una reacción química.",
       "Relacionan la masa de los elementos en un compuesto con la masa total de este,",
       "Determinan la masa de un elemento presente en tres compuestos distintos de igual masa."
     ],
@@ -4385,7 +4385,7 @@
     "s": "Un profesor de 6° Básico, al finalizar la clase sobre cadenas alimentarias, se propone verificar si los estudiantes han comprendido la función de los organismos productores.\n¿Cuál de las siguientes tareas a realizar por los estudiantes permitiría evaluar de manera formativa su aprendizaje?",
     "o": [
       "Completar un esquema de una planta indicando las sustancias que necesita y produce durante la fotosíntesis.",
-      "B_ Dar ejemplos de organismos productores.",
+      "Dar ejemplos de organismos productores.",
       "Explicar las consecuencias en el ecosistema si desaparecieran las plantas.",
       "Establecer relaciones entre los organismos que conforman una trama trófica."
     ]
@@ -4412,7 +4412,7 @@
     "s": "¿Qué diseño experimental respondería al problema de investigación planteado por el grupo de científicos?",
     "o": [
       "Incubar micelios de Trichoderma spp y del hongo fitopatógeno en una cápsula de Petri durante 20 días seguidos a una temperatura de 25 *C. Finalmente, determinar el efecto de Trichoderma spp al crecimiento del hongo fitopatógeno.",
-      "B_ Colocar diferentes cepas de Trichoderma spp en diferentes cápsulas de Petri y permitir su crecimiento a 25 *C; luego, agregar a una de las cápsulas el hongo fitopatógeno. Finalmente, determinar el crecimiento de Trichoderma spp y del hongo fitopatógeno.",
+      "Colocar diferentes cepas de Trichoderma spp en diferentes cápsulas de Petri y permitir su crecimiento a 25 *C; luego, agregar a una de las cápsulas el hongo fitopatógeno. Finalmente, determinar el crecimiento de Trichoderma spp y del hongo fitopatógeno.",
       "Incubar una cepa de Trichoderma spp en una cápsula de Petri y permitir su crecimiento hasta cubrir la superficie completa de la cápsula; luego, agregar el hongo fitopatógeno y exponerlo a una temperatura de 25 *C. Finalmente, determinar el crecimiento del hongo fitopatógeno.",
       "Colocar en diferentes cápsulas de Petri micelios del hongo fitopatógeno e incubarlos a 25 *C, hasta que cubran totalmente la superficie de la cápsula; luego, agregar a cada cápsula una cepa diferente de Trichoderma spp. Finalmente, determinar el crecimiento del hongo fitopatógeno."
     ],
@@ -4431,7 +4431,7 @@
     "s": "Una profesora desea hacer una actividad de indagación estructurada para validar o rechazar la siguiente hipótesis:\nAl exponer un tejido vegetal a un medio hipertónico, este disminuirá su masa, ya que perderá agua. Para ello propone el siguiente diseño experimental:\n1. Agregar disoluciones con diferentes concentraciones de sal a dos tubos de ensayo. 2. Depositar en cada tubo la misma cantidad de papa picada en trozos iguales. 3. Incubar durante quince minutos a temperatura ambiente las dos muestras.\n¿Qué modificación se debe realizar al diseño experimental para que los estudiantes puedan validar o rechazar la hipótesis?",
     "o": [
       "Masar la papa antes y después de ser incubada.",
-      "B_ Medir la cantidad de agua que gana o pierde la papa.",
+      "Medir la cantidad de agua que gana o pierde la papa.",
       "Medir el tiempo que demoran las papas en disminuir su masa.",
       "Incorporar un tercer tubo de ensayo con una disolución de sal más concentrada que las usadas con la misma cantidad de papas."
     ]
@@ -4448,7 +4448,7 @@
     "s": "Un grupo de científicas llevó a cabo una investigación cuyo propósito es determinar los efectos protectores del ácido fólico sobre el timo de ratas con síndrome alcohólico fetal experimental. El procedimiento realizado fue el siguiente:\nSe utilizaron 24 ratas Wistar juveniles y gestantes, divididas en tres grupos, formados por ocho ratas cada uno:\n= Grupo A: se les suministró etanol al 40% a razón de 5 g/kg de peso corporal y ácido fólico 400 Hg/kg de peso corporal por día.\n= Grupo B: se les suministró ácido fólico diluido en agua a razón de 400 ug/kg de peso corporal por día.\n= Grupo C: se les suministró agua mediante el mismo procedimiento que al resto de los grupos.\nEl tratamiento se extendió durante toda la gestación hasta el parto. Se tomaron dos crías por cada madre y se les practicó la eutanasia a los 35 días de vida posnatal. Se les extrajo el timo y se obtuvieron cortes de 4 micrómetros, los cuales se colorearon. Utilizando un programa digital para morfometría, midieron las áreas de la corteza y médula del timo, así como la relación entre ambas variables. Finalmente, se compararon las muestras recogidas de los individuos de todos los grupos.\n¿Qué modificación se podría efectuar en el diseño experimental realizado por las científicas, para obtener resultados más concluyentes?",
     "o": [
       "Eliminar el grupo experimental tratado con ácido fólico.",
-      "B_ Establecer un cuarto grupo experimental tratado solo con etanol.",
+      "Establecer un cuarto grupo experimental tratado solo con etanol.",
       "Aumentar el número de ratas de los grupos experimentales A y B.",
       "Administrar una mayor cantidad de ácido fólico al grupo A que al grupo B."
     ],
@@ -4467,7 +4467,7 @@
     "s": "¿En qué tipo de células se encuentra la cápsula, los centriolos y los plasmodesmos, respectivamente?",
     "o": [
       "Célula eucarionte vegetal, célula procarionte y célula eucarionte animal.",
-      "B_ Célula procarionte, célula eucarionte vegetal y célula eucarionte animal.",
+      "Célula procarionte, célula eucarionte vegetal y célula eucarionte animal.",
       "Célula procarionte, célula eucarionte animal y célula eucarionte vegetal.",
       "Célula eucarionte vegetal, célula eucarionte animal y célula procarionte."
     ]
@@ -4484,7 +4484,7 @@
     "s": "Según las observaciones de Lynn Margulis, ¿cuál de las siguientes descripciones corresponde a la teoría endosimbiótica sobre el origen de las células eucariontes?",
     "o": [
       "Las mitocondrias y los cloroplastos de las algas eucariontes aparecieron en el mismo periodo que las bacterias fotosintéticas y aerobias actuales.",
-      "B_ Las mitocondrias y los cloroplastos de las algas eucariontes tienen las mismas funciones que las mitocondrias y los cloroplastos de las bacterias actuales.",
+      "Las mitocondrias y los cloroplastos de las algas eucariontes tienen las mismas funciones que las mitocondrias y los cloroplastos de las bacterias actuales.",
       "Las mitocondrias de las algas eucariontes son idénticas a las bacterias aerobias, mientras que los cloroplastos de dichas algas son idénticos a las bacterias fotosintéticas.",
       "Las mitocondrias de las algas eucariontes se originaron a partir de bacterias aerobias, mientras que los cloroplastos de estas algas, a partir de bacterias fotosintéticas."
     ]
@@ -4498,10 +4498,10 @@
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2021-20.webp"],
     "v": "ok",
-    "s": "BIO\nSi, hipotéticamente, en este mismo experimento se introdujera solo una planta en una tercera campana cerrada herméticamente, pero expuesta a la luz, durante dos semanas, ¿qué le ocurriría a la planta bajo esta condición?",
+    "s": "Si, hipotéticamente, en este mismo experimento se introdujera solo una planta en una tercera campana cerrada herméticamente, pero expuesta a la luz, durante dos semanas, ¿qué le ocurriría a la planta bajo esta condición?",
     "o": [
       "La planta moriría al igual que el ratón, pues el ambiente carecería de oxígeno.",
-      "B_ La planta sobreviviría, pues liberaría dióxido de carbono y oxígeno por sí misma.",
+      "La planta sobreviviría, pues liberaría dióxido de carbono y oxígeno por sí misma.",
       "La planta sobreviviría, pues habría mayor cantidad de oxígeno disponible al estar sola.",
       "La planta moriría, pues carecería del dióxido de carbono que eliminan los animales del proceso de respiración."
     ],
@@ -4520,7 +4520,7 @@
     "s": "¿Qué rol cumplen los neutrófilos en la respuesta inmune innata?",
     "o": [
       "Participar en la presentación de antígenos de la célula invasora.",
-      "B_ Migrar hasta la zona de infección, fagocitar y destruir al agente patógeno.",
+      "Migrar hasta la zona de infección, fagocitar y destruir al agente patógeno.",
       "Fagocitar al agente patógeno y generar la proliferación de células de memoria.",
       "Producir anticuerpos que se unen al antígeno del agente patógeno fagocitándolo."
     ]
@@ -4537,7 +4537,7 @@
     "s": "¿En cuál de las siguientes opciones describe cómo se produce la activación celular al exponerse a un alérgeno?",
     "o": [
       "Se activan mastocitos, basófilos y eosinófilos, que liberan histaminas que producen los síntomas de la alergia.",
-      "B_ Se activan los linfocitos T, que exponen al alérgeno a las otras células del sistema inmune, generando los síntomas de la alergia.",
+      "Se activan los linfocitos T, que exponen al alérgeno a las otras células del sistema inmune, generando los síntomas de la alergia.",
       "Se activan los neutrófilos y macrófagos, que se encargan de fagocitar al alérgeno, produciendo una reacción exagerada del sistema inmune.",
       "Se activan los linfocitos B, para reconocer al alérgeno, atacarlo y producir anticuerpos, lo que genera una nueva respuesta frente a la exposición al alérgeno."
     ]
@@ -4552,7 +4552,7 @@
     "img": ["/ecep/eb-ciencias/q/2021-23.webp"],
     "v": "ok",
     "s": "¿En cuál de las siguientes opciones se ordenan correctamente estas etapas del ciclo de infección de un virus?",
-    "o": ["2-1-3", "2-3-1", "Cc 3-1-2", "3-2-1"],
+    "o": ["2-1-3", "2-3-1", "3-1-2", "3-2-1"],
     "ie": ["/ecep/eb-ciencias/f/2021-23.webp"],
     "pre": "Observe la siguiente tabla, que muestra diferentes etapas del ciclo de infección de un virus a una célula, después que ha ingresado el ADN del virus a ella:"
   },
@@ -4616,7 +4616,7 @@
     "s": "¿Qué efecto provoca la energía lumínica en el proceso de fotosíntesis?",
     "o": [
       "Liberación del oxígeno presente en el dióxido de carbono.",
-      "B_ Ruptura de la molécula de agua con liberación de oxígeno.",
+      "Ruptura de la molécula de agua con liberación de oxígeno.",
       "Unión del dióxido de carbono con el agua para formar glucosa y oxígeno.",
       "Ruptura de la molécula de NADPH con obtención de energía."
     ],
@@ -4634,10 +4634,10 @@
     "v": "ok",
     "s": "Fuente: NOAA, 2016,\nConsiderando la tabla anterior, ¿cuál de las siguientes afirmaciones describe mejor el efecto que tiene la actividad humana en las concentraciones de GEl?",
     "o": [
-      "El mayor incremento porcentual de GEl se debe principalmente al uso de combustibles fósiles, el cual se acrecentó con el inicio de la Revolución Industrial.",
-      "B_ El mayor incremento porcentual de GEl se debe al aumento de la población mundial que ha modificado los patrones de consumo, acrecentando la actividad ganadera.",
-      "El mayor incremento porcentual de GEl se debe al aumento de la actividad forestal, la cual ha propiciado la desaparición de extensas áreas de bosque en todo el planeta.",
-      "El mayor incremento porcentual de GEl se debe principalmente a la transformación de grandes extensiones de bosque para asentamientos humanos, en forma de ciudades y pueblos."
+      "El mayor incremento porcentual de GEI se debe principalmente al uso de combustibles fósiles, el cual se acrecentó con el inicio de la Revolución Industrial.",
+      "El mayor incremento porcentual de GEI se debe al aumento de la población mundial que ha modificado los patrones de consumo, acrecentando la actividad ganadera.",
+      "El mayor incremento porcentual de GEI se debe al aumento de la actividad forestal, la cual ha propiciado la desaparición de extensas áreas de bosque en todo el planeta.",
+      "El mayor incremento porcentual de GEI se debe principalmente a la transformación de grandes extensiones de bosque para asentamientos humanos, en forma de ciudades y pueblos."
     ],
     "ie": ["/ecep/eb-ciencias/f/2021-28.webp"],
     "pre": "Observe la siguiente tabla que muestra la evolución de la concentración de gases de efecto invernadero (GE!) en el tiempo:\nConcentración de gases de efecto invernadero (GEI) en la atmósfera"
@@ -4652,7 +4652,7 @@
     "img": ["/ecep/eb-ciencias/q/2021-29.webp"],
     "v": "ok",
     "s": "Lea la siguiente descripción:\nEn el parque nacional Torres del Paine, es posible encontrar alrededor de 25 especies de mamíferos, entre los que se encuentran el puma, el chingue, el zorro colorado, además de distintas clases de reptiles, anfibios y peces. En cuanto a flora, hay 274 especies de plantas las cuales se agrupan en: estepa patagónica, matorral preandino, bosque magallánico (predomina la lenga) y desierto andino.\n¿Con qué concepto ecológico se relaciona la descripción anterior?",
-    "o": ["Población.", "B_ Ecosistema.", "Biocenosis.", "Biotopo."],
+    "o": ["Población.", "Ecosistema.", "Biocenosis.", "Biotopo."],
     "g": "ebc-r2021-29",
     "rep": [2021, 2022]
   },
@@ -4689,7 +4689,7 @@
       "Porque el aumento de la presión al interior de la pelota provocó un aumento del volumen del gas."
     ],
     "ie": ["/ecep/eb-ciencias/f/2021-31.webp"],
-    "pre": "Observe la siguiente imagen, que muestra una pelota de ping-pong aplastada dentro de un vaso con agua muy caliente. Luego de un tiempo, la pelota toma su forma original:\ny",
+    "pre": "Observe la siguiente imagen, que muestra una pelota de ping-pong aplastada dentro de un vaso con agua muy caliente. Luego de un tiempo, la pelota toma su forma original:",
     "g": "ebc-r2019-30",
     "rep": [2019, 2020, 2021]
   },
@@ -4705,7 +4705,7 @@
     "s": "¿Cuál de los siguientes criterios permite diferenciar una sustancia pura de una mezcla?",
     "o": [
       "Tipo de método químico para su separación.",
-      "B_ Tipo de método físico para su separación.",
+      "Tipo de método físico para su separación.",
       "Número de elementos que la componen.",
       "Número de fases que se observan."
     ]
@@ -4768,7 +4768,7 @@
     "s": "De acuerdo con la liberación y absorción de energía durante los cambios de estado, ¿con qué procesos se relacionan los cambios indicados con los números 1 y 2?",
     "o": [
       "En 1, el proceso es endotérmico, es decir, el agua en estado sólido absorbe calor, En 2, el proceso es exotérmico, es decir, el agua gaseosa libera calor.",
-      "B_ Ambos son procesos exótermicos, ya que para que ocurran necesitan liberar calor.",
+      "Ambos son procesos exótermicos, ya que para que ocurran necesitan liberar calor.",
       "Ambos son procesos endotérmicos, ya que para que ocurran necesitan absorber calor.",
       "Ambos son procesos exótermicos, ya que para que ocurran necesitan absorber calor."
     ],
@@ -4789,7 +4789,7 @@
     "s": "De acuerdo con el esquema anterior, ¿qué función cumple la estructura indicada con la letra “y”?",
     "o": [
       "Su ministra energía eléctrica al circuito.",
-      "B_ Permite o interrumpe el flujo de corriente eléctrica.",
+      "Permite o interrumpe el flujo de corriente eléctrica.",
       "Transforma la energía eléctrica en otro tipo de energía, por ejemplo, lumínica.",
       "Conecta los distintos elementos del circuito, permitiendo el flujo de corriente eléctrica."
     ],
@@ -4971,10 +4971,10 @@
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2022-06.webp"],
     "v": "ok",
-    "s": "994 O O AN 0 4 8 12 15 20 24 28 32 36 . Temperatura del agua (*C)\nWww Íao.org\nAl escuchar las respuestas de los estudiantes, la profesora detecta que responden a partir de una lectura directa de los resultados o estableciendo conclusiones.\n¿Cuál de las siguientes preguntas formulada por la profesora a los estudiantes permite promover la elaboración de inferencias a partir del análisis del gráfico anterior?",
+    "s": "Www Íao.org\nAl escuchar las respuestas de los estudiantes, la profesora detecta que responden a partir de una lectura directa de los resultados o estableciendo conclusiones.\n¿Cuál de las siguientes preguntas formulada por la profesora a los estudiantes permite promover la elaboración de inferencias a partir del análisis del gráfico anterior?",
     "o": [
       "¿Por qué el hielo flota sobre el agua en estado líquido?",
-      "B_ ¿Cómo cambia la densidad del agua a medida que va aumentando la temperatura?",
+      "¿Cómo cambia la densidad del agua a medida que va aumentando la temperatura?",
       "¿Qué relación existe entre la temperatura del agua y su densidad?",
       "¿Qué ocurre con la densidad del agua sobre los 4 *C, al aumentar la temperatura?"
     ],
@@ -4993,7 +4993,7 @@
     "s": "Al escuchar las respuestas de los estudiantes, el profesor detecta que corresponden a lecturas de resultados o a inferencias.\nPara promover el análisis de los datos planteados en la tabla, ¿cuál de las siguientes preguntas puede formular el profesor a los estudiantes?",
     "o": [
       "¿Qué gas tiene el menor porcentaje en el aire espirado?",
-      "B_ ¿Qué gas inspirado difunde hacia los capilares alveolares?",
+      "¿Qué gas inspirado difunde hacia los capilares alveolares?",
       "¿Por qué el porcentaje de nitrógeno inspirado y espirado es el mismo?",
       "¿Qué gas posee menor porcentaje en el aire espirado que en el inspirado?"
     ],
@@ -5022,7 +5022,7 @@
     "s": "Un profesor que se encuentra abordando con un 8° Básico la función de los principales organelos celulares, utilizará una analogía, de procedimientos realizados al interior de una fábrica, para explicar la función del aparato de Golgi. ¿Cuál de las siguientes analogías permite ilustrar dicha función?",
     "o": [
       "El centro de control que maneja lo que se produce en la fábrica y el destino de estos productos.",
-      "B_ La maquinaria que procesa y empaqueta los productos de la fábrica para ser transportados a otros sitios.",
+      "La maquinaria que procesa y empaqueta los productos de la fábrica para ser transportados a otros sitios.",
       "La muralla que rodea la fábrica, la que cuenta con puertas que permiten la entrada y salida de los productos.",
       "La maquinaria responsable de elaborar los productos que se exportarán, a partir de la información proveniente del centro de control."
     ]
@@ -5070,7 +5070,7 @@
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2022-12.webp"],
     "v": "ok",
-    "s": "Y 0.1 2345678 91011 12 13 14 15 16 17 18 19 20 Tiempo (semanas)\nAl revisar las respuestas a la siguiente pregunta: “¿Por qué se ve un alza de los anticuerpos en la segunda exposición?”, detecta que un estudiante ha contestado lo siguiente: “Porque entraron más virus al cuerpo y el sistema inmune ataca inmediatamente más fuerte que antes”.\nA juzgar por la respuesta, ¿qué dificultad en el análisis del mecanismo de acción de las vacunas presenta el estudiante?",
+    "s": "Al revisar las respuestas a la siguiente pregunta: “¿Por qué se ve un alza de los anticuerpos en la segunda exposición?”, detecta que un estudiante ha contestado lo siguiente: “Porque entraron más virus al cuerpo y el sistema inmune ataca inmediatamente más fuerte que antes”.\nA juzgar por la respuesta, ¿qué dificultad en el análisis del mecanismo de acción de las vacunas presenta el estudiante?",
     "o": [
       "Relaciona el incremento de los anticuerpos con una respuesta inmune innata.",
       "Relaciona el incremento de los anticuerpos con la acción de los linfocitos T y B.",
@@ -5111,7 +5111,7 @@
     "s": "En una evaluación sumativa, una profesora de 8° Básico ha planificado el siguiente objetivo de evaluación: “Explicar los postulados de la teoría atómica de Dalton”.\n¿Cuál de los siguientes indicadores de evaluación da cuenta del logro del objetivo por parte de los estudiantes?",
     "o": [
       "Forman diferentes compuestos químicos a partir de la elección de dos o más elementos.",
-      "B_ Determinan la cantidad total de átomos que participan en una reacción química.",
+      "Determinan la cantidad total de átomos que participan en una reacción química.",
       "Relacionan la masa de los elementos en un compuesto con la masa total de este.",
       "Determinan la masa de un elemento presente en tres compuestos distintos de igual masa."
     ],
@@ -5242,7 +5242,7 @@
     "s": "¿Cuál de las siguientes conclusiones sobre la estructura de los átomos se puede obtener a partir de esta experiencia?",
     "o": [
       "En los átomos existen partículas sin carga eléctrica.",
-      "B_ Los átomos son partículas muy pequeñas que conforman la materia.",
+      "Los átomos son partículas muy pequeñas que conforman la materia.",
       "Los átomos tienen un núcleo compuesto de partículas positivas y neutras.",
       "Los átomos tienen un núcleo positivo muy pequeño en comparación con el tamaño total del átomo."
     ],
@@ -5323,7 +5323,7 @@
     "s": "¿Cómo se conduce el bolo alimenticio en la primera parte del tubo digestivo, luego de la fase oral de la deglución?",
     "o": [
       "A'través de varias acciones voluntarias: el bolo es deglutido y la epiglotis tapona la faringe y el bolo es impulsado por el movimiento de las paredes de la laringe.",
-      "B_ A través de varias acciones reflejas: se cierra el velo del paladar, la epiglotis tapona la laringe y el bolo es impulsado por el movimiento de las paredes del esófago.",
+      "A través de varias acciones reflejas: se cierra el velo del paladar, la epiglotis tapona la laringe y el bolo es impulsado por el movimiento de las paredes del esófago.",
       "A través de varias acciones reflejas: se cierra el velo del paladar, la epiglotis tapona la faringe y el bolo es impulsado por el movimiento de las paredes del esófago.",
       "A través de varias acciones voluntarias: el bolo es deglutido y la epiglotis tapona la laringe que al mismo tiempo impulsa el bolo a lo largo de las paredes de la faringe."
     ]
@@ -5340,7 +5340,7 @@
     "s": "¿En cuál de estas etapas son indispensables las proteínas de adhesión presentes en la cubierta o envoltura viral?",
     "o": ["1", "2", "3", "4"],
     "ie": ["/ecep/eb-ciencias/f/2022-28.webp"],
-    "pre": "En la siguiente figura se muestran las etapas de la infección viral en su ciclo reproductivo:\n1 4 1) N"
+    "pre": "En la siguiente figura se muestran las etapas de la infección viral en su ciclo reproductivo:"
   },
   {
     "id": "ebc-2022-29",
@@ -5419,10 +5419,10 @@
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2022-33.webp"],
     "v": "ok",
-    "s": "25 25 25 25 X =Estrógeno Y = Progesterona Y ox Y Y Y\nDe acuerdo con el análisis de los gráficos anteriores, ¿a qué eventos del ciclo menstrual corresponden\nlos gráficos 1, 2, 3 y 4, respectivamente?",
+    "s": "De acuerdo con el análisis de los gráficos anteriores, ¿a qué eventos del ciclo menstrual corresponden\nlos gráficos 1, 2, 3 y 4, respectivamente?",
     "o": [
       "Desarrollo folicular - ovulación - menstruación - desarrollo del cuerpo lúteo.",
-      "B_ Desarrollo folicular - menstruación - desarrollo del cuerpo lúteo - ovulación.",
+      "Desarrollo folicular - menstruación - desarrollo del cuerpo lúteo - ovulación.",
       "Menstruación - desarrollo folicular - desarrollo del cuerpo lúteo - ovulación.",
       "Menstruación - desarrollo folicular - ovulación - desarrollo del cuerpo lúteo."
     ],
@@ -5527,7 +5527,7 @@
     "s": "¿A qué se debe la disminución del radio atómico de los elementos químicos de un mismo período al avanzar hacia la derecha de la tabla periódica?",
     "o": [
       "Al aumento de la carga nuclear efectiva de los átomos.",
-      "B_ Al aumento del efecto pantalla generado por los electrones del último nivel.",
+      "Al aumento del efecto pantalla generado por los electrones del último nivel.",
       "Al aumento de la distancia entre el núcleo del átomo y los electrones del último nivel.",
       "Ala disminución de la disposición de los átomos a aceptar electrones en su último nivel."
     ]
@@ -5626,7 +5626,7 @@
     "s": "Paredes de material conductor térmico.\nA partir de la información presentada en la figura, ¿cuál de las siguientes afirmaciones referidas al intercambio energético es correcta?",
     "o": [
       "Siel sistema está en equilibrio térmico, A, B y C tendrán el mismo calor.",
-      "B_ SiC presenta mayor calor que A y B, entonces C le transfiere calor a A y B.",
+      "SiC presenta mayor calor que A y B, entonces C le transfiere calor a A y B.",
       "SiA y B tienen inicialmente mayor temperatura que C, entonces A y B le transfieren calor a C.",
       "Si el sistema llega al equilibrio térmico, A y B tendrán diferentes temperaturas debido al aislamiento térmico."
     ],
@@ -5645,7 +5645,7 @@
     "s": "Una persona se prepara una taza de té con agua de un hervidor que tiene un termómetro incorporado, el cual marca una temperatura de 96 *C. Antes de intentar beber el té, deja una cuchara metálica en el interior de la taza y espera unos minutos a que el agua se enfríe. Durante este tiempo, observa que sale vapor de la superficie del líquido y, cuando intenta revolver el té, percibe que la cuchara se calentó. A partir de la situación descrita, ¿cómo se explica en términos físicos el enfriamiento del agua en la situación descrita?",
     "o": [
       "Se produjo una transferencia de energía térmica desde la cuchara y el aire hacia el agua, debido a que tienen diferentes temperaturas, lo que provocó que el agua disminuyera su temperatura.",
-      "B_ Se produjo el flujo de una determinada cantidad de calor desde el agua recién vertida en la taza de té hacia la cuchara y el aire, lo que provocó que la energía térmica del agua disminuyera y que la de la cuchara junto con la del aire aumentaran.",
+      "Se produjo el flujo de una determinada cantidad de calor desde el agua recién vertida en la taza de té hacia la cuchara y el aire, lo que provocó que la energía térmica del agua disminuyera y que la de la cuchara junto con la del aire aumentaran.",
       "Se produjo un flujo de energía térmica desde el aire hacia la masa de agua contenida en la taza, pues las partículas del aire que están en contacto directo con la superficie del agua, recién vertida en la taza de té, tienen mayor energía interna.",
       "Se produjo un flujo de energía entre el agua y la cuchara hasta alcanzar el equilibrio térmico, debido a que las partículas de la cuchara que presentan una mayor energía cinética ceden parte de esta a las partículas de agua que tienen menor energía."
     ]
@@ -5750,7 +5750,7 @@
     "s": "¿Cuál de las siguientes prácticas agrícolas provoca la pérdida de fertilidad del suelo?",
     "o": [
       "La rotación de cultivos.",
-      "B_ El uso de abonos sintéticos.",
+      "El uso de abonos sintéticos.",
       "La asociación de distintas especies vegetales en campos agrícolas.",
       "La siembra de una misma especie de cultivo."
     ]

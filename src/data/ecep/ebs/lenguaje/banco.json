@@ -4,7 +4,7 @@
     "y": 2017,
     "n": 1,
     "a": "lectura",
-    "m": "t",
+    "m": "h",
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2017-01.webp"],
     "v": "ok",
@@ -14,19 +14,21 @@
       "Dar cuenta de las dificultades que presenta el estudio de la fealdad.",
       "Relatar la historia de la fealdad a través del tiempo.",
       "Comentar distintas perspectivas sobre el concepto de belleza."
-    ]
+    ],
+    "ie": ["/ecep/eb-lenguaje/f/pas2017-1-1.webp"]
   },
   {
     "id": "ebl-2017-02",
     "y": 2017,
     "n": 2,
     "a": "escritura",
-    "m": "t",
+    "m": "h",
     "c": 3,
     "img": ["/ecep/eb-lenguaje/q/2017-02.webp"],
     "v": "ok",
     "s": "¿Qué tipo de relación establece el conector subrayado en el fragmento anterior?",
-    "o": ["Adición.", "Contraste.", "Finalidad.", "Consecuencia."]
+    "o": ["Adición.", "Contraste.", "Finalidad.", "Consecuencia."],
+    "ie": ["/ecep/eb-lenguaje/f/pas2017-1-1.webp"]
   },
   {
     "id": "ebl-2017-03",
@@ -406,24 +408,26 @@
     "y": 2017,
     "n": 28,
     "a": "lectura",
-    "m": "t",
+    "m": "h",
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2017-28.webp"],
     "v": "ok",
     "s": "¿A qué parte de la estructura del texto argumentativo corresponde el segmento destacado?",
-    "o": ["Tesis.", "Respaldo.", "Argumento.", "Garantía."]
+    "o": ["Tesis.", "Respaldo.", "Argumento.", "Garantía."],
+    "ie": ["/ecep/eb-lenguaje/f/pas2017-2-1.webp"]
   },
   {
     "id": "ebl-2017-29",
     "y": 2017,
     "n": 29,
     "a": "lectura",
-    "m": "t",
+    "m": "h",
     "c": 3,
     "img": ["/ecep/eb-lenguaje/q/2017-29.webp"],
     "v": "ok",
     "s": "¿Qué tipo de texto periodístico es el anterior?",
-    "o": ["Editorial.", "Crónica.", "Reportaje.", "Columna de opinión."]
+    "o": ["Editorial.", "Crónica.", "Reportaje.", "Columna de opinión."],
+    "ie": ["/ecep/eb-lenguaje/f/pas2017-2-1.webp"]
   },
   {
     "id": "ebl-2017-30",
@@ -516,24 +520,26 @@
     "y": 2017,
     "n": 36,
     "a": "lectura",
-    "m": "t",
+    "m": "h",
     "c": 0,
     "img": ["/ecep/eb-lenguaje/q/2017-36.webp"],
     "v": "ok",
     "s": "¿Qué tipo de narrador presenta el fragmento anterior?",
-    "o": ["Omnisciente.", "De conocimiento relativo.", "Personaje.", "Testigo."]
+    "o": ["Omnisciente.", "De conocimiento relativo.", "Personaje.", "Testigo."],
+    "ie": ["/ecep/eb-lenguaje/f/pas2017-3-1.webp"]
   },
   {
     "id": "ebl-2017-37",
     "y": 2017,
     "n": 37,
     "a": "lectura",
-    "m": "t",
+    "m": "h",
     "c": 3,
     "img": ["/ecep/eb-lenguaje/q/2017-37.webp"],
     "v": "ok",
     "s": "¿A qué forma narrativa corresponde el fragmento anterior?",
-    "o": ["Leyenda.", "Cantar de gesta.", "Relato épico.", "Mito."]
+    "o": ["Leyenda.", "Cantar de gesta.", "Relato épico.", "Mito."],
+    "ie": ["/ecep/eb-lenguaje/f/pas2017-3-1.webp"]
   },
   {
     "id": "ebl-2017-38",
@@ -557,7 +563,7 @@
     "y": 2017,
     "n": 39,
     "a": "escritura",
-    "m": "t",
+    "m": "h",
     "c": 0,
     "img": ["/ecep/eb-lenguaje/q/2017-39.webp"],
     "v": "ok",
@@ -567,14 +573,15 @@
       "Se describe una situación próxima.",
       "Se produce un salto breve hacia el futuro. presente.",
       "Se alternan hechos del pasado y del"
-    ]
+    ],
+    "ie": ["/ecep/eb-lenguaje/f/pas2017-4-1.webp"]
   },
   {
     "id": "ebl-2017-40",
     "y": 2017,
     "n": 40,
     "a": "lectura",
-    "m": "t",
+    "m": "h",
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2017-40.webp"],
     "v": "ok",
@@ -585,6 +592,7 @@
       "La reacción del tío José Pedro al ver el pájaro verde.",
       "Las circunstancias en que el pájaro llega al narrador."
     ],
+    "ie": ["/ecep/eb-lenguaje/f/pas2017-4-1.webp"],
     "g": "ebl-r2017-40",
     "rep": [2017, 2018]
   },
@@ -1224,7 +1232,7 @@
     "y": 2018,
     "n": 24,
     "a": "escritura",
-    "m": "t",
+    "m": "h",
     "c": 0,
     "img": ["/ecep/eb-lenguaje/q/2018-24.webp"],
     "v": "ok",
@@ -1234,14 +1242,15 @@
       "Se describe una situación próxima.",
       "Se produce un salto breve hacia el futuro.",
       "Se alternan hechos del pasado y del presente."
-    ]
+    ],
+    "ie": ["/ecep/eb-lenguaje/f/pas2018-1-1.webp"]
   },
   {
     "id": "ebl-2018-25",
     "y": 2018,
     "n": 25,
     "a": "lectura",
-    "m": "t",
+    "m": "h",
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2018-25.webp"],
     "v": "ok",
@@ -1252,6 +1261,7 @@
       "La reacción del tío José Pedro al ver el pájaro verde.",
       "Las circunstancias en que el pájaro llega al narrador."
     ],
+    "ie": ["/ecep/eb-lenguaje/f/pas2018-1-1.webp"],
     "g": "ebl-r2017-40",
     "rep": [2017, 2018]
   },
@@ -1836,7 +1846,7 @@
     "y": 2019,
     "n": 2,
     "a": "escritura",
-    "m": "t",
+    "m": "h",
     "c": 3,
     "img": ["/ecep/eb-lenguaje/q/2019-02.webp"],
     "v": "ok",
@@ -1847,6 +1857,7 @@
       "La relación que existe entre la educación y el mercado laboral chileno.",
       "El conflicto que plantea la formación actual entre lo personal y lo social."
     ],
+    "ie": ["/ecep/eb-lenguaje/f/pas2019-1-1.webp"],
     "g": "ebl-r2019-02",
     "rep": [2019, 2020]
   },
@@ -1855,12 +1866,13 @@
     "y": 2019,
     "n": 3,
     "a": "lectura",
-    "m": "t",
+    "m": "h",
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2019-03.webp"],
     "v": "ok",
     "s": "¿Qué tipo de argumento se utiliza para defender la idea de que la sana competencia no existe?",
     "o": ["Por valores.", "Por analogía.", "Por generalizaciones.", "Por relaciones causales."],
+    "ie": ["/ecep/eb-lenguaje/f/pas2019-1-1.webp"],
     "g": "ebl-r2019-03",
     "rep": [2019, 2020]
   },
@@ -2025,12 +2037,13 @@
     "y": 2019,
     "n": 13,
     "a": "lectura",
-    "m": "t",
+    "m": "h",
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2019-13.webp"],
     "v": "ok",
     "s": "¿Qué indica el modo verbal empleado en los términos subrayados: disturba y perturba, del fragmento narrativo anterior?",
     "o": ["Mandato.", "Realidad.", "Condición.", "Posibilidad."],
+    "ie": ["/ecep/eb-lenguaje/f/pas2019-2-1.webp"],
     "g": "ebl-r2019-13",
     "rep": [2019, 2020]
   },
@@ -2039,12 +2052,13 @@
     "y": 2019,
     "n": 14,
     "a": "escritura",
-    "m": "t",
+    "m": "h",
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2019-14.webp"],
     "v": "ok",
     "s": "¿Qué tipo de oración coordinada es: que irritan y debilitan continuamente, subrayada en el fragmento narrativo anterior?",
     "o": ["Causal.", "Copulativa.", "Disyuntiva.", "Adversativa."],
+    "ie": ["/ecep/eb-lenguaje/f/pas2019-2-1.webp"],
     "g": "ebl-r2019-14",
     "rep": [2019, 2020]
   },
@@ -2053,12 +2067,13 @@
     "y": 2019,
     "n": 15,
     "a": "lectura",
-    "m": "t",
+    "m": "h",
     "c": 0,
     "img": ["/ecep/eb-lenguaje/q/2019-15.webp"],
     "v": "ok",
     "s": "Considerando que el relato refiere al periodo de entreguerras, ¿qué visión de mundo presenta el fragmento narrativo anterior?",
     "o": ["Fatalista.", "Pesimista.", "Nostálgica.", "Devastadora."],
+    "ie": ["/ecep/eb-lenguaje/f/pas2019-2-1.webp"],
     "g": "ebl-r2019-15",
     "rep": [2019, 2020]
   },
@@ -2814,7 +2829,7 @@
     "y": 2020,
     "n": 2,
     "a": "escritura",
-    "m": "t",
+    "m": "h",
     "c": 3,
     "img": ["/ecep/eb-lenguaje/q/2020-02.webp"],
     "v": "ok",
@@ -2825,6 +2840,7 @@
       "La relación que existe entre la educación y el mercado laboral chileno.",
       "El conflicto que plantea la formación actual entre lo personal y lo social."
     ],
+    "ie": ["/ecep/eb-lenguaje/f/pas2020-1-1.webp"],
     "g": "ebl-r2019-02",
     "rep": [2019, 2020]
   },
@@ -2833,12 +2849,13 @@
     "y": 2020,
     "n": 3,
     "a": "lectura",
-    "m": "t",
+    "m": "h",
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2020-03.webp"],
     "v": "ok",
     "s": "¿Qué tipo de argumento se utiliza para defender la idea de que la sana competencia no existe?",
     "o": ["Por valores.", "Por analogía.", "Por generalizaciones.", "Por relaciones causales."],
+    "ie": ["/ecep/eb-lenguaje/f/pas2020-1-1.webp"],
     "g": "ebl-r2019-03",
     "rep": [2019, 2020]
   },
@@ -2998,12 +3015,13 @@
     "y": 2020,
     "n": 13,
     "a": "lectura",
-    "m": "t",
+    "m": "h",
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2020-13.webp"],
     "v": "ok",
     "s": "¿Qué indica el modo verbal empleado en los términos subrayados: disturba y perturba, del fragmento narrativo anterior?",
     "o": ["Mandato.", "Realidad.", "Condición.", "Posibilidad."],
+    "ie": ["/ecep/eb-lenguaje/f/pas2020-2-1.webp"],
     "g": "ebl-r2019-13",
     "rep": [2019, 2020]
   },
@@ -3012,12 +3030,13 @@
     "y": 2020,
     "n": 14,
     "a": "escritura",
-    "m": "t",
+    "m": "h",
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2020-14.webp"],
     "v": "ok",
     "s": "¿Qué tipo de oración coordinada es: que irritan y debilitan continuamente, subrayada en el fragmento narrativo anterior?",
     "o": ["Causal.", "Copulativa.", "Disyuntiva.", "Adversativa."],
+    "ie": ["/ecep/eb-lenguaje/f/pas2020-2-1.webp"],
     "g": "ebl-r2019-14",
     "rep": [2019, 2020]
   },
@@ -3026,12 +3045,13 @@
     "y": 2020,
     "n": 15,
     "a": "lectura",
-    "m": "t",
+    "m": "h",
     "c": 0,
     "img": ["/ecep/eb-lenguaje/q/2020-15.webp"],
     "v": "ok",
     "s": "Considerando que el relato refiere al periodo de entreguerras, ¿qué visión de mundo presenta el fragmento narrativo anterior?",
     "o": ["Fatalista.", "Pesimista.", "Nostálgica.", "Devastadora."],
+    "ie": ["/ecep/eb-lenguaje/f/pas2020-2-1.webp"],
     "g": "ebl-r2019-15",
     "rep": [2019, 2020]
   },
@@ -3780,7 +3800,7 @@
     "s": "Una docente en un 6° Básico, se encuentra ejercitando la comprensión lectora con los estudiantes. Dentro de las actividades les da a leer el siguiente poema con el objetivo de que puedan interpretarlo:\nMariposa del aire, qué hermosa eres, mariposa del aire dorada y verde. Luz de candil, mariposa del aire ¡quédate ahí, ahí, ahi!... ¡Quédate ahí! Mariposa, ¿estás ahí?\nMariposa, Federico García Lorca\n¿Qué estrategia de comprensión lectora sería pertinente aplicar después de la lectura, para alcanzar el objetivo propuesto?",
     "o": [
       "Responder a la pregunta: ¿cuál es el motivo lírico del poema?",
-      "B_ Responder a la pregunta: ¿adónde crees que se fue la mariposa?",
+      "Responder a la pregunta: ¿adónde crees que se fue la mariposa?",
       "Compartir con los compañeros lo que saben sobre las mariposas.",
       "Marcar los términos que hablan de la mariposa y relacionarlos con el poema."
     ]
@@ -3831,7 +3851,7 @@
     "s": "Un docente, en la unidad sobre género lírico en un 8° Básico, trabajará el reconocimiento de los tópicos literarios. Uno de los objetivos de la clase es que los estudiantes reconozcan en fragmentos de poemas distintos tópicos literarios, como el Collige, virgo, rosas.\n¿Cuál de los siguientes fragmentos de poemas es un buen ejemplo del tópico mencionado, que podría utilizar el docente con estudiantes que se están iniciando en este contenido?",
     "o": [
       "Tengo miedo a perder la maravilla de tus ojos de estatua, y el acento que de noche me pone en la mejilla la solitaria rosa de tu aliento.",
-      "B_ ¡No me admiró tu olvido! Aunque de un día, me admiró tu cariño mucho más; porque lo que hay en mí que vale algo, eso... ni lo pudiste sospechar.",
+      "¡No me admiró tu olvido! Aunque de un día, me admiró tu cariño mucho más; porque lo que hay en mí que vale algo, eso... ni lo pudiste sospechar.",
       "Alma a quien todo un dios prisión ha sido, venas que humor a tanto fuego han dado, médulas que han gloriosamente ardido: su cuerpo dejará no su cuidado; serán ceniza, mas tendrá sentido; polvo será, mas polvo enamorado.",
       "¡Tómame ahora que aún es temprano y que tengo rica de nardos la mano! Hoy, y no más tarde. Antes que anochezca y se vuelva mustia la corola fresca. Hoy, y no mañana. Oh amante, ¿no ves que la enredadera crecerá ciprés?"
     ]
@@ -3882,7 +3902,7 @@
     "s": "Durante la unidad de poesía en un 8° Básico, una docente da a leer el siguiente fragmento de un poema a los estudiantes, para que reconozcan la relación entre los aspectos formales y el contenido del poema.\nAlamedas\nRema la rama de álamo arriba rema la rama, vamos remando bajo las hojas, vamos volando sube la savia, mástil subida. Reman las hojas por el torrente de la alameda. Vente, pues, siente cómo bucean entre los cielos los brazos verdes por el poniente. Rafael Rubio\n¿Cuál de las siguientes preguntas posibilitaría que los estudiantes relacionen la figura predominante con el sentido del poema?",
     "o": [
       "¿Qué figuras retóricas son utilizadas en el poema?",
-      "B_ ¿Cómo se relaciona el estilo de versificación con el título del poema?",
+      "¿Cómo se relaciona el estilo de versificación con el título del poema?",
       "¿Existe alguna relación entre los sonidos y lo que sucede en el poema?",
       "¿Qué función cumple la métrica en la distribución y comprensión del poema?"
     ]
@@ -3952,7 +3972,7 @@
     "s": "Un docente, en un 8° Básico, al finalizar la unidad del Género dramático, solicita a los estudiantes que creen un breve texto. Al revisarlos, se encuentra con la siguiente creación de un estudiante:\nUna casa como cualquier otra. A la derecha, el hijo en la pieza jugando en el computador, y a la izquierda, el papá sirviendo la once. PAPÁ: Hijo, ven a tomar once. Es la décima vez que te lo digo. HIJO: Ya voy, dame unos minutos. PAPÁ: (Enojadísimo)¡Ven inmediatamente! HIJO: Si, ya voy, es que estoy terminando una partida de Free Fire. Pero el papá ya no aguanta más y va muy enojado a hablar con su hijo, para decirle que cómo es posible que esté tan obsesionado que ya no comparta con su padre. HIJO: Pero papá, es para mi futuro. ¡Seré un influencer gamer! —el papá se queda en la pieza mirando a su hijo pensativamente—. PAPÁ: Solo quería compartir contigo el único rato que podemos estar juntos. HIJO: ¡Oh, lo siento! Dame solo 5 minutos y voy. Y así es como termina otro día en una familia común y corriente.\n¿Qué dificultad en el proceso de aprendizaje de producción de textos dramáticos se advierte en la creación del estudiante?",
     "o": [
       "Mezcla el lenguaje acotacional con el aparte.",
-      "B_ Confunde el aparte con el diálogo de los personajes.",
+      "Confunde el aparte con el diálogo de los personajes.",
       "Confunde la voz de los personajes con la voz del narrador.",
       "Desconoce la función de las acotaciones en una obra dramática."
     ],
@@ -4056,7 +4076,7 @@
     "s": "Lea el siguiente microcuento:\nUn hombre sueña que ama a una mujer. La mujer huye. El hombre envía en su persecución los perros de su deseo. La mujer cruza un puente sobre un río, atraviesa un muro, se eleva sobre una montaña. Los perros atraviesan el río a nado, saltan el muro y al pie de la montaña se detienen jadeando. El hombre sabe, en su sueño, que jamás en su sueño podrá alcanzarla. Cuando despierta, la mujer está a su lado y el hombre descubre, decepcionado, que ya es suya.\nLa mujer, Ana María Shuah\n¿Qué efecto produce el uso de narrador omnisciente en el microcuento anterior?",
     "o": [
       "Conocer, mediante el sueño del protagonista, cómo es la relación de este con su mujer.",
-      "B_ Comprender el amor que siente el hombre por la mujer.",
+      "Comprender el amor que siente el hombre por la mujer.",
       "Entender el sueño del protagonista como una realidad paralela dentro de la narración.",
       "Comprender el sentimiento que experimenta el protagonista al despertar y ver a su mujer."
     ]
@@ -4130,7 +4150,7 @@
     "s": "Lea el siguiente poema:\nHechizo el de tu piel anaranjada, Que ha incendiado los cobres de mi pelo. Líbrame del cristal de su señuelo, las señales que tejen tu mirada. Miénteme con tus dedos, irisada Me embriagas la cordura y el anhelo. Versos tuyos son luces y cae el velo: Tu razón la moneda más versada. No juegues con los sueños de mi boca al mezclar en mi azúcar tu veneno, esquivo el roce ambiguo que me toca parece dulce curva, y es tu seno. No pruebes mi entereza porque es poca no enredes piel y entrega con el cieno. Señales, Idoia Arbillaga\n¿Qué características estructurales y de sentido propias del soneto posee el poema anterior?",
     "o": [
       "Catorce versos heptasílabos divididos en cuatro estrofas. La primera estrofa apela al receptor.",
-      "B_ Dos cuartetos y dos tercetos con rima asonante. El segundo cuarteto presenta el motivo del soneto.",
+      "Dos cuartetos y dos tercetos con rima asonante. El segundo cuarteto presenta el motivo del soneto.",
       "Dos cuartetos y dos tercetos con rima consonante. El último terceto entrega la conclusión del soneto.",
       "Catorce versos endecasílabos divididos en cuatro estrofas. La tercera estrofa desarrolla el motivo del poema."
     ]
@@ -4145,7 +4165,7 @@
     "img": ["/ecep/eb-lenguaje/q/2021-23.webp"],
     "v": "ok",
     "s": "Lea el siguiente poema:\nYa descuajeringándome, ya hipando hasta las cachas de cansado ya, inmensos montes todo el día alzando de acá para acullá de bofes voy, fuera cien mil palmos con mi lengua, cayéndome a pedazos tal mis padres, aunque en verdad yo por mi seso raso, y aun por lonjas y levas y mandones, que a la zaga me van dejando estable ya a más hasta el gollete no poder, al pie de mis hijuelas avergonzado, cual un pobre amanuense del Perú.\nCarlos Germán Belli\n¿Qué figura literaria predomina en los versos subrayados del poema anterior?",
-    "o": ["Anáfora.", "B_ Oxímoron.", "Hipérbaton.", "Comparación."]
+    "o": ["Anáfora.", "Oxímoron.", "Hipérbaton.", "Comparación."]
   },
   {
     "id": "ebl-2021-24",
@@ -4171,7 +4191,7 @@
     "s": "Lea el siguiente fragmento dramático:\nPOLICHINELA: ¡Oh amor, amor, amor...! ¿Qué diablo de fantasías se te han metido en la cabeza, desdichado Polichinela? Descuidas tu negocio y dejas tus asuntos abandonados. No comes, apenas si bebes, pasas las noches en claro, y todo esto ¿por qué? Por una dragona, una verdadera dragona; una diablesa, que te rechaza y que se burla de cuanto le digas. Pero es inútil razonar sobre este punto, pues eres tú, Amor, quien lo ordena, y es necesario enloquecer, como le ha sucedido a tantos otros. Verdaderamente, no es esto lo que mejor le cuadra a un hombre de mis años; pero... ¿qué le vamos a hacer? La discreción no depende de nuestra voluntad, y un viejo puede perder la cabeza de igual modo que un mozalbete... Voy a ver si logro amansar un tanto a mi tigresa, dándole serenata. En ocasiones no hay nada tan conmovedor como un amante que se llega a la puerta de la adorada y les canta sus dolencias a los goznes y los cerrojos.\nEl enfermo imaginario, Moliére\nA partir del fragmento anterior, ¿cuál es la característica de Polichinela?",
     "o": [
       "Un viejo enamorado.",
-      "B_ Un hombre discreto.",
+      "Un hombre discreto.",
       "Un adulto fantasioso.",
       "Un joven amante."
     ],
@@ -4257,7 +4277,7 @@
     "img": ["/ecep/eb-lenguaje/q/2021-31.webp"],
     "v": "ok",
     "s": "¿Qué propósito predomina en el texto anterior?",
-    "o": ["Opinar.", "B_ Formar opinión.", "Informar.", "Entretener."],
+    "o": ["Opinar.", "Formar opinión.", "Informar.", "Entretener."],
     "ie": ["/ecep/eb-lenguaje/f/2021-31.webp"],
     "pre": "Lea el siguiente texto:"
   },
@@ -4271,7 +4291,7 @@
     "img": ["/ecep/eb-lenguaje/q/2021-32.webp"],
     "v": "ok",
     "s": "Lea el siguiente fragmento:\nLo que no sabemos del clima nos está matando 13 de enero de 2020 Por Mark Buchanan Durante más de 30 años, los científicos han tratado de informar a los gobiernos y al público sobre la urgente amenaza del calentamiento global, trabajando arduamente —como exigen las normas científicas — por reconocer honestamente los límites de lo que saben. No ha funcionado. Como señala un informe reciente del Programa de Naciones Unidas para el Medio Ambiente, las emisiones de dióxido de carbono han aumentado, no disminuido, incluso en los pocos años después del prometedor Acuerdo de París. Las propias proyecciones de los países para su uso de combustibles fósiles sugieren que las emisiones seguirán creciendo por lo menos hasta el 2030, lo que empeorará el problema climático.\nelmostrador.cl\n¿En qué tipo de argumento se basa el fragmento anterior?",
-    "o": ["De hechos.", "B_ De autoridad.", "De causalidad.", "De generalización."],
+    "o": ["De hechos.", "De autoridad.", "De causalidad.", "De generalización."],
     "g": "ebl-r2021-32",
     "rep": [2021, 2022]
   },
@@ -4342,7 +4362,7 @@
     "s": "Según la infografía anterior, ¿qué ingrediente solo es evitado en Europa?",
     "o": [
       "GMO,",
-      "B_ Conservantes artificiales.",
+      "Conservantes artificiales.",
       "Alimentos en envases con BPA.",
       "Antibióticos u hormonas usados en productos de origen animal."
     ],
@@ -4361,7 +4381,7 @@
     "s": "Lea el siguiente fragmento de entrevista:\n¿Cuál pudo ser entonces el motivo de que ese fruto de la Nueva Era, según su modo de ver, esté aún pendiente? Una de las críticas a la Nueva Era es su gran narcisismo. El ataque a esa gente que se está mirando el ombligo. El preocuparse de sí mismo era visto como un gran descuido a las responsabilidades. Yo formé parte de ese movimiento y comprobé la vitalidad que tenía la gente. Eran casi heroicos. Se podría decir que seguían, en cierta manera, los preceptos del Cristo cuando dice: “deja tu familia y sígueme”. Que la gente dejara atrás todas las convenciones y marchara a la aventura fue interpretado negativamente. Se les acusó de gente irresponsable que dejaba sus ocupaciones, como si no fuera un proceso natural en el que primero has de ser larva para luego ser crisálida, antes de llegar a mariposa. Hay personas que tienen que ser menos útiles a la sociedad de lo que puedan ser otras, porque se están buscando el alma. Entrevista a Claudio Naranjo\n¿Cuál de los siguientes enunciados corresponde a una opinión en el fragmento de la entrevista anterior?",
     "o": [
       "Que la gente dejara atrás todas las convenciones y marchara a la aventura fue interpretado negativamente.",
-      "B_ Una de las críticas a la Nueva Era es su gran narcisismo. El ataque a esa gente que se está mirando el ombligo.",
+      "Una de las críticas a la Nueva Era es su gran narcisismo. El ataque a esa gente que se está mirando el ombligo.",
       "Hay personas que tienen que ser menos útiles a la sociedad de lo que puedan ser otras, porque se están buscando el alma.",
       "El preocuparse de sí mismo era visto como un gran descuido a las responsabilidades. Yo formé parte de ese movimiento y comprobé la vitalidad que tenía la gente."
     ]
@@ -4378,9 +4398,9 @@
     "s": "Lea la siguiente situación comunicativa:\n—(¿Qué hay para mañana, entonces? —Pues, para mañana se estima una máxima de nueve grados. —¿ Y llueve al fin? —Mañana no, pero sí está anunciado un poco de lluvia para este fin de semana. —Pero eso lo estamos escuchando hace rato, ¿qué pasa con los pronósticos? Llevamos dos semanas paseando paraguas y de lluvia... nada... —Bueno, paciencia. Recuerde que estas son solo probabilidades. El clima es lo más inestable que tenemos en nuestro planeta. —Entonces, parece que lluvia. ¿El sábado? —Desde el viernes en la noche podríamos tener nuestras primeras gotas. —Ojalá, mire que harta falta nos hace.\n¿Qué enunciado del texto anterior corresponde a un hecho?",
     "o": [
       "Pues, para mañana se estima una máxima de nueve grados.",
-      "B_ ¿Qué pasa con los pronósticos?",
+      "¿Qué pasa con los pronósticos?",
       "Está anunciado un poco de lluvia para este fin de semana.",
-      "En lla noche podríamos tener nuestras primeras gotas."
+      "En la noche podríamos tener nuestras primeras gotas."
     ]
   },
   {
@@ -4442,7 +4462,7 @@
     "c": 2,
     "img": ["/ecep/eb-lenguaje/q/2021-43.webp"],
     "v": "ok",
-    "s": "Lea el siguiente texto:\nEspaña no es un buen lugar para morirse. Lo atestigua un informe internacional (de The Economist Intelligence Unit) sobre la situación y el número de unidades contra el dolor, los cuidados paliativos, la disposición de medicamentos para afrontar el final de la vida, etc. Sobre 40 países estudiados, España se sitúa en el puesto 26. Reino Unido —con una nota de 7,9 sobre 10- es el mejor lugar en atención al final de la vida; en cambio, India (con un 1,9), el peor. España suspende con un 4,2. La lucha por la salud da valor al enfermo mientras es posible sanar. Después, la batalla contra la muerte puede convertirse en un martirio. Por eso, la mayoría de la sociedad espera la despenalización de la eutanasia, y para pronto. “La muerte bella, es decir, buena, rápida, leve, sin sufrimientos”, escribió en 1977 Hans Kúing, director de la Fundación Ética Mundial. “¿Dónde está escrito en la Biblia que la persona no pueda decidir responsablemente sobre la fase última de su vida? No quiero imponer a nadie mi opinión sobre la eutanasia, pero tampoco deseo que nadie me prive de mi libertad para devolver la vida a las manos del Creador”, sostiene el teólogo suizo, uno de los grandes pensadores cristianos contemporáneos. Lo que mata es la enfermedad, no la retirada de un soporte que prolongue artificialmente una agonía. Los expertos aseguran que en la práctica médica dejar morir a un enfermo es muy frecuente, incluso más de lo que se piensa. Por lo menos el 80% de las personas que mueren es porque están en una situación tal que el médico considera que ya no hay nada más que hacer y, mediante un pacto con la familia, se deja de administrar el tratamiento. La bioética lo expresa de esta sutil manera: nunca es lícito hacer el mal, pero a veces no es lícito hacer el bien.\nDiario El País, Juan Bedoya\n¿Cuál de las siguientes oraciones presenta una coordinación adversativa en el texto anterior?",
+    "s": "Lea el siguiente texto:\nEspaña no es un buen lugar para morirse. Lo atestigua un informe internacional (de The Economist Intelligence Unit) sobre la situación y el número de unidades contra el dolor, los cuidados paliativos, la disposición de medicamentos para afrontar el final de la vida, etc. Sobre 40 países estudiados, España se sitúa en el puesto 26. Reino Unido —con una nota de 7,9 sobre 10- es el mejor lugar en atención al final de la vida; en cambio, India (con un 1,9), el peor. España suspende con un 4,2. La lucha por la salud da valor al enfermo mientras es posible sanar. Después, la batalla contra la muerte puede convertirse en un martirio. Por eso, la mayoría de la sociedad espera la despenalización de la eutanasia, y para pronto. “La muerte bella, es decir, buena, rápida, leve, sin sufrimientos”, escribió en 1977 Hans Küng, director de la Fundación Ética Mundial. “¿Dónde está escrito en la Biblia que la persona no pueda decidir responsablemente sobre la fase última de su vida? No quiero imponer a nadie mi opinión sobre la eutanasia, pero tampoco deseo que nadie me prive de mi libertad para devolver la vida a las manos del Creador”, sostiene el teólogo suizo, uno de los grandes pensadores cristianos contemporáneos. Lo que mata es la enfermedad, no la retirada de un soporte que prolongue artificialmente una agonía. Los expertos aseguran que en la práctica médica dejar morir a un enfermo es muy frecuente, incluso más de lo que se piensa. Por lo menos el 80% de las personas que mueren es porque están en una situación tal que el médico considera que ya no hay nada más que hacer y, mediante un pacto con la familia, se deja de administrar el tratamiento. La bioética lo expresa de esta sutil manera: nunca es lícito hacer el mal, pero a veces no es lícito hacer el bien.\nDiario El País, Juan Bedoya\n¿Cuál de las siguientes oraciones presenta una coordinación adversativa en el texto anterior?",
     "o": [
       "La bioética lo expresa de esta sutil manera: nunca es lícito hacer el mal.",
       "Los expertos aseguran que en la práctica médica dejar morir a un enfermo es muy frecuente, incluso más de lo que se piensa.",
@@ -4459,7 +4479,7 @@
     "c": 2,
     "img": ["/ecep/eb-lenguaje/q/2021-44.webp"],
     "v": "ok",
-    "s": "Lea el siguiente fragmento:\nAcodada en el muro que rodca la terracita, mira hacia el monte lejano, metido como en un espejismo. Es el fuego otra vez. Otro incendio. Ahora un poco más cerca de la estancia. Bajo el sol del mediodía las llamas no se distinguen, pero hay algo que sube, como un vapor, desde el corazón mismo del monte. Y el olor del humo que llega, intermitente, según las vueltas que pegue el aire, casi quieto. La semana pasada hubo otro, pero duró poco porque llegaron las lluvias. Ahora, el día luminoso, de postal turística, no promete esa chance.\nEl incendio, Selva Almada\n¿Cuál es el propósito comunicativo en la oración coordinada subrayada del fragmento anterior?",
+    "s": "Lea el siguiente fragmento:\nAcodada en el muro que rodea la terracita, mira hacia el monte lejano, metido como en un espejismo. Es el fuego otra vez. Otro incendio. Ahora un poco más cerca de la estancia. Bajo el sol del mediodía las llamas no se distinguen, pero hay algo que sube, como un vapor, desde el corazón mismo del monte. Y el olor del humo que llega, intermitente, según las vueltas que pegue el aire, casi quieto. La semana pasada hubo otro, pero duró poco porque llegaron las lluvias. Ahora, el día luminoso, de postal turística, no promete esa chance.\nEl incendio, Selva Almada\n¿Cuál es el propósito comunicativo en la oración coordinada subrayada del fragmento anterior?",
     "o": [
       "Distinguir entre el incendio que sube y el monte.",
       "Aludir a otro incendio que no se había mencionado anteriormente.",
@@ -4615,7 +4635,7 @@
     "s": "En un 6° Básico, una docente está trabajando con los estudiantes la comprensión de los estados de ánimo que transmiten los poemas. Para ello, en conjunto con el curso, realiza la siguiente lectura:\nAcaso podemos sentarnos a la sombra y contemplar el jardín? Crecen hierbas tristes. Los árboles nos encierran y en sus gargantas largas llora el silencio. (Nuestra sangre también llora, río Oscuro que comienza y termina en nosotros). Más allá nos detienen pesadas montañas y la luna se alza como un ojo. El ciclo del agua, Alicia Morel\n¿Qué estrategia puede proponer la docente a los estudiantes para favorecer la comprensión del estado de ánimo que se transmite en el poema leído?",
     "o": [
       "Identificar las figuras retóricas presentes en el poema.",
-      "B_ Responder la pregunta: ¿qué otro título le pondrías al poema?",
+      "Responder la pregunta: ¿qué otro título le pondrías al poema?",
       "Relacionar las características del jardín con lo expresado por el hablante.",
       "Nombrar características de jardines conocidos por los estudiantes y los sentimientos que les generan."
     ]
@@ -4632,7 +4652,7 @@
     "s": "Un docente abordará con los alumnos de un 8° Básico el reconocimiento de los tópicos literarios, en la unidad sobre género lírico. Uno de los objetivos de la clase es que los estudiantes reconozcan en fragmentos de poemas distintos tópicos literarios, como el Collige, virgo, rosas.\n¿Cuál de los siguientes fragmentos de poemas es un buen ejemplo del tópico mencionado, que podría utilizar el docente con estudiantes que se están iniciando en este contenido?",
     "o": [
       "Tengo miedo a perder la maravilla de tus ojos de estatua, y el acento que de noche me pone en la mejilla la solitaria rosa de tu aliento. Soneto de la dulce queja, Federico García Lorca",
-      "B_ ¡No me admiró tu olvido! Aunque de un día, me admiró tu cariño mucho más; porque lo que hay en mí que vale algo, eso... ni lo pudiste sospechar. Rima XXXV: No me admiró tu olvido..., Gustavo Adolfo Bécquer",
+      "¡No me admiró tu olvido! Aunque de un día, me admiró tu cariño mucho más; porque lo que hay en mí que vale algo, eso... ni lo pudiste sospechar. Rima XXXV: No me admiró tu olvido..., Gustavo Adolfo Bécquer",
       "Alma a quien todo un dios prisión ha sido, venas que humor a tanto fuego han dado, médulas que han gloriosamente ardido, su cuerpo dejará no su cuidado; serán ceniza, mas tendrá sentido; polvo será, mas polvo enamorado. Amor constante más allá de la muerte, Francisco de Quevedo",
       "¡Tómame ahora que aún es temprano y que tengo rica de nardos la mano! Hoy, y no más tarde. Antes que anochezca y se vuelva mustia la corola fresca. Hoy, y no mañana. Oh amante, ¿no ves que la enredadera crecerá ciprés? La Hora, Juana de Ibarbourou"
     ]
@@ -4683,7 +4703,7 @@
     "s": "En un 8° Básico, una docente solicita a los estudiantes que lean el siguiente microcuento Parábola de Wislawa Szymborska y que luego formulen preguntas que orienten la interpretación del texto.\nCiertos pescadores sacaron del fondo una botella. Había en la botella un papel, y en el papel estas palabras: “¡Socorro!, estoy aquí. El océano me arrojó a una isla desierta. Estoy en la orilla y espero ayuda. ¡Dense prisa. Estoy aquí!”. —No tiene fecha. Seguramente es ya demasiado tarde. La botella pudo haber flotado mucho tiempo —dijo el pescador primero. —Y el lugar no está indicado. Ni siquiera se sabe en qué océano —dijo el pescador segundo. —Ni demasiado tarde ni demasiado lejos. La isla “Aquí” está en todos lados —dijo el pescador tercero. El ambiente se volvió incómodo, cayó el silencio. Las verdades generales tienen ese problema.\n¿Cuál de las siguientes preguntas formuladas por los estudiantes conduce a una interpretación del relato leído?",
     "o": [
       "¿Cuál es el sentido de la frase La ¡isla “Aquí” está en todos lados?",
-      "B_ ¿Cómo habría sido el final del relato si el mensaje hubiese sido más preciso?",
+      "¿Cómo habría sido el final del relato si el mensaje hubiese sido más preciso?",
       "¿Por qué los pescadores se sienten incómodos con la respuesta del tercer hombre?",
       "Si tú hubieses encontrado una botella con ese mensaje, ¿qué habrías hecho y por qué?"
     ]
@@ -4697,7 +4717,7 @@
     "c": 0,
     "img": ["/ecep/eb-lenguaje/q/2022-08.webp"],
     "v": "ok",
-    "s": "Un docente está trabajando la producción de artículos informativos con los estudiantes de un 5* Básico, siguiendo un plan de escritura.\n¿Qué actividad es adecuada para que los estudiantes revisen la coherencia global de sus textos?",
+    "s": "Un docente está trabajando la producción de artículos informativos con los estudiantes de un 5° Básico, siguiendo un plan de escritura.\n¿Qué actividad es adecuada para que los estudiantes revisen la coherencia global de sus textos?",
     "o": [
       "Leer el borrador y armar un mapa conceptual. Luego, revisar la jerarquización temática resultante y, si es necesario, reorganizar la información del borrador.",
       "Leer el borrador y elaborar una lista de las ideas presentes en el texto. Luego, revisar si se necesita profundizar en alguna información para dar mayor fundamento al texto.",
@@ -4789,7 +4809,7 @@
     "s": "Uno de los estudiantes responde lo siguiente: “El propósito de Ignacia es poder jugar con arena cuando va a la playa, porque eso quiere hacer según lo que escribe en la carta”. La profesora le dice: “¡Sí!, tienes razón, según lo que escribe, Ignacia desea poder jugar en la playa con arena que no tenga colillas”,\n¿Cuál de las siguientes preguntas complementa el comentario de la docente para que el estudiante mejore su desempeño en relación con el objetivo de evaluación?",
     "o": [
       "Pero ¿a quién dirige realmente su carta?",
-      "B_ Pero ¿qué cambio quiere generar con su carta?",
+      "Pero ¿qué cambio quiere generar con su carta?",
       "Pero ¿en qué consiste la molestia que explica en su carta?",
       "Pero ¿por qué el asunto que plantea en su carta es importante para todos?"
     ],
@@ -4827,7 +4847,7 @@
     "s": "Lea el siguiente fragmento:\nUna tarde de lluvias primaverales, cuando viajaba sola hacia Barcelona conduciendo un automóvil alquilado, María de la Luz Cervantes sufrió una avería en el desierto de los Montenegros. Era una mexicana de veintisiete años, bonita y seria, que años antes había tenido un cierto nombre como actriz de variedades. Estaba casada con un prestidigitador de salón, con quien iba a reunirse aquel día después de visitar a unos parientes en Zaragoza. Al cabo de una hora de señas desesperadas a los automóviles y camiones de carga que pasaban raudos en la tormenta, el conductor de un autobús destartalado se compadeció de ella. Le advirtió, eso sí, que no iba muy lejos.\nSolo vine a hablar por teléfono, Gabriel García Márquez\nSegún el grado de conocimiento de los hechos, ¿qué caracteriza al narrador del fragmento anterior?",
     "o": [
       "Observa las acciones que realiza María en el relato.",
-      "B_ Accede al pasado de María y a lo que siente el conductor del autobús al verla.",
+      "Accede al pasado de María y a lo que siente el conductor del autobús al verla.",
       "Con templa los rasgos externos de los personajes que participan de la narración.",
       "Participa de la narración compadeciéndose de la mujer que ve en la carretera en medio de la tormenta."
     ]
@@ -4904,7 +4924,7 @@
     "s": "Lea el siguiente fragmento de un poema:\n¿Escucháis madurar los duraznos a la hora del estío, a la venida del sol, mientras un príncipe danza en vísperas de su coronación? Yo pienso en el gusano. ¿Oís podrirse los duraznos en el granero, al atardecer, mientras las fechas del reino caen de los tronos y el viento las amontona, las dispersa y olvida? Yo pienso en el gusano. Si veis montar el agua de la noria, con un niño fijamente asomado al brocal frente a frente al abuelo y se siente el beso de los amantes como una hoja seca que al pie del tiempo aplasta crepitando: ¿los amantes están muertos? No preguntéis con torpeza. Pensad en el gusano.\nVenus en el Pudridero, Eduardo Anguita\n¿Qué sentido tiene la figura del gusano en el poema anterior?",
     "o": [
       "La figura del gusano se relaciona con las distintas etapas de la vida: el gusano se centra en la infancia y el verano.",
-      "B_ El gusano personifica todo lo grotesco de la vida cotidiana: es el símbolo de la pobreza espiritual y decadencia de la vida.",
+      "El gusano personifica todo lo grotesco de la vida cotidiana: es el símbolo de la pobreza espiritual y decadencia de la vida.",
       "El gusano se menciona porque se relaciona con la podredumbre de los duraznos y de las hojas secas: el gusano contribuye a la descomposición de la materia orgánica.",
       "El gusano encarna el tópico literario del memento mori: es el ejecutor de la descomposición y constituye una metáfora de la fugacidad de la vida, y la muerte como única certeza."
     ]
@@ -4945,7 +4965,7 @@
     "s": "Lea el siguiente fragmento dramático:\nPOLICHINELA: ¡Oh amor, amor, amor...! ¿Qué diablo de fantasías se te han metido en la cabeza, desdichado Polichinela? Descuidas tu negocio y dejas tus asuntos abandonados. No comes, apenas si bebes, pasas las noches en claro, y todo esto ¿por qué? Por una dragona, una verdadera dragona; una diablesa, que te rechaza y que se burla de cuanto le digas. Pero es inútil razonar sobre este punto, pues eres tú, Amor, quien lo ordena, y es necesario enloquecer, como le ha sucedido a tantos otros. Verdaderamente, no es esto lo que mejor le cuadra a un hombre de mis años; pero... ¿qué le vamos a hacer? La discreción no depende de nuestra voluntad, y un viejo puede perder la cabeza de igual modo que un mozalbete... Voy a ver si logro amansar un tanto a mi tigresa, dándole serenata. En ocasiones no hay nada tan conmovedor como un amante que se llega a la puerta de la adorada y les canta sus dolencias a los goznes y los cerrojos.\nEl enfermo imaginario, Moliére\nA partir del fragmento anterior, ¿cuál es la característica de Polichinela?",
     "o": [
       "Un viejo enamorado.",
-      "B_ Un hombre discreto.",
+      "Un hombre discreto.",
       "Un adulto fantasioso.",
       "Un joven amante."
     ],
@@ -5044,7 +5064,7 @@
     "img": ["/ecep/eb-lenguaje/q/2022-29.webp"],
     "v": "ok",
     "s": "Lea el siguiente fragmento:\nLo que no sabemos del clima nos está matando\n13 de enero de 2020 Por Mark Buchanan Durante más de 30 años, los científicos han tratado de informar a los gobiernos y al público sobre la urgente amenaza del calentamiento global, trabajando arduamente —como exigen las normas científicas — por reconocer honestamente los límites de lo que saben. No ha funcionado. Como señala un informe reciente del Programa de Naciones Unidas para el Medio Ambiente, las emisiones de dióxido de carbono han aumentado, no disminuido, incluso en los pocos años después del prometedor Acuerdo de París. Las propias proyecciones de los países para su uso de combustibles fósiles sugieren que las emisiones seguirán creciendo por lo menos hasta el 2030, lo que empeorará el problema climático.\nwww.elmostrador.cl\n¿En qué tipo de argumento se basa el fragmento anterior?",
-    "o": ["De hechos.", "B_ De autoridad.", "De causalidad.", "De generalización."],
+    "o": ["De hechos.", "De autoridad.", "De causalidad.", "De generalización."],
     "g": "ebl-r2021-32",
     "rep": [2021, 2022]
   },
@@ -5161,7 +5181,7 @@
     "s": "¿Qué función común cumplen las palabras destacadas en el texto anterior? www.pictoline.com",
     "o": [
       "Enfatizar el aporte de la poesía a la historia.",
-      "B_ Mostrar los cambios de la poesía en el tiempo.",
+      "Mostrar los cambios de la poesía en el tiempo.",
       "Sintetizar lo que pretende lograr un buen poema.",
       "Indicar cómo se debe escribir un buen poema."
     ],
@@ -5173,17 +5193,18 @@
     "y": 2022,
     "n": 37,
     "a": "lectura",
-    "m": "t",
+    "m": "h",
     "c": 0,
     "img": ["/ecep/eb-lenguaje/q/2022-37.webp"],
     "v": "ok",
     "s": "Según los elementos verbales y gráficos, ¿qué se quiere representar en la imagen final de la secuencia?",
     "o": [
       "La poesía tiene la capacidad de traspasar generaciones.",
-      "B_ La poesía hace comprensible la historia de la humanidad.",
+      "La poesía hace comprensible la historia de la humanidad.",
       "La poesía intenta conquistar a los jóvenes en la actualidad.",
       "La poesía puede sacar a la juventud actual de su ensimismamiento."
-    ]
+    ],
+    "ie": ["/ecep/eb-lenguaje/f/2022-36.webp"]
   },
   {
     "id": "ebl-2022-38",
@@ -5197,7 +5218,7 @@
     "s": "Lea el siguiente fragmento:\nEn este texto no hay jerarquías entre mujeres. Elena Caffarena convive con Celia Cruz y Rosario Castellanos con Lucía Aymar, o Juana Azurdy con Anita Lizana, siendo el hilado que las une lo público como conquista y reconocimiento de sus identidades más allá del cuerpo y de su destino social.\nMujeres bacanas latinas, si ellas pudieron, nosotras también, LPlant, C. Qui S, García-Huidobro, F, Claro\n¿Cuál es el propósito comunicativo de utilizar el modo indicativo en la oración subrayada del fragmento anterior?",
     "o": [
       "Expresar las posibles vinculaciones entre distintos rostros femeninos,",
-      "B_ Declarar la lucha de las mujeres por su autonomía dentro de la sociedad.",
+      "Declarar la lucha de las mujeres por su autonomía dentro de la sociedad.",
       "Decir que existe simetría en la importancia que tienen las mujeres que menciona.",
       "Mostrar el anhelo de que las mujeres sean reconocidas por la fama que poseen."
     ]
@@ -5214,7 +5235,7 @@
     "s": "Lea el siguiente fragmento:\nAlberto Blest Gana publicó la novela más lograda de ese período, Martín Rivas, el que concluyó con la aparición como folletín de El ideal de un calavera. Debido a la importancia de su obra, algunos de los principales críticos contemporáneos le han dedicado diversas notas en la prensa nacional.\nFundador de la novela chilena, Alberto Blest Gana, memoriachilena.gob.cl\n¿Cuál es el propósito comunicativo de la oración subordinada subrayada en el fragmento anterior?",
     "o": [
       "Señalar el origen del reconocimiento de las obras de Blest Gana entre los críticos.",
-      "B_ Destacar el valor literario de la obra de Blest Gana según la opinión de los críticos.",
+      "Destacar el valor literario de la obra de Blest Gana según la opinión de los críticos.",
       "Explicar por qué dos de las obras de Blest Gana llaman la atención de los críticos.",
       "Establecer la razón por la cual la obra de Blest Gana es analizada por los críticos."
     ],
@@ -5233,7 +5254,7 @@
     "s": "Lea el siguiente fragmento:\nIba a añadir que el asesino debía conocer los movimientos de la señora Clutton, quien normalmente asistía a una clase los viernes por la tarde, pero no estoy segura de que aquello sea relevante.\nLa sala del crimen, Adam Dalgliesh\n¿Por qué la palabra subrayada posee acento prosódico?",
     "o": [
       "Porque es monosílaba.",
-      "B_ Porque posee un solo significado.",
+      "Porque posee un solo significado.",
       "Porque cumple la función de pronombre interrogativo.",
       "Porque cumple la función de pronombre relativo."
     ],
@@ -5262,17 +5283,18 @@
     "y": 2022,
     "n": 42,
     "a": "escritura",
-    "m": "t",
+    "m": "h",
     "c": 2,
     "img": ["/ecep/eb-lenguaje/q/2022-42.webp"],
     "v": "ok",
     "s": "Considerando el contexto, ¿por qué lleva tilde el término subrayado en el texto anterior?",
     "o": [
       "Porque equivale a “incluso”, con valor intensivo.",
-      "B_ Porque equivale a “también”, con sentido inclusivo.",
+      "Porque equivale a “también”, con sentido inclusivo.",
       "Porque equivale a “todavía”, con valor ponderativo.",
       "Porque equivale a “aunque”, con sentido adversativo."
-    ]
+    ],
+    "ie": ["/ecep/eb-lenguaje/f/pas2022-41.webp"]
   },
   {
     "id": "ebl-2022-43",
@@ -5302,8 +5324,8 @@
     "c": 0,
     "img": ["/ecep/eb-lenguaje/q/2022-44.webp"],
     "v": "ok",
-    "s": "Lea el siguiente fragmento de una entrevista a Gastón Soublette: — ¿En qué está trabajando? —Estoy escribiendo mis memorias, pero no en el sentido cronológico. Son episodios sueltos de mi vida que han sido significativos para mí, nada más. Por ejemplo, mi participación en la Revolución de Mayo del año 68 en París, cuando era agregado cultural en Francia. Todo ese capítulo es muy interesante, porque aporta una información muy pintoresca, además de que tuvo muchos aspectos parecidos al estallido social de Chile de octubre de 2019. Solo los nombres y los lugares cambiaban; [...]. — ¿Ha trabajado en más episodios? —Sí, ahora estoy muy entretenido con otro capítulo, que es sobre mi experiencia con Violeta Parra, desde que la conocí hasta que nos despedimos en el aeropuerto de París y no la vi nunca más. —¿Adquirió un nueyo significado esa experiencia ahora que la repensó? —No. Yo creo que ya tengo bien pensado lo que ella significó en mi vida. Yo era director de programas de Radio Chilena CB 66, y ella entró a mi oficina sin anunciarse, en una actitud muy invasiva, y eso es muy significativo, porque yo pensé: “Es el pueblo de Chile que entra en mi vida”. Fue mi primer contacto con la cultura popular de mi país, eso lo tengo claro. www.latercera.com\n¿Qué forma discursiva emplea el entrevistado para comunicar sus ideas?",
-    "o": ["Narración.", "B_ Explicación.", "Descripción.", "Argumentación."]
+    "s": "Lea el siguiente fragmento de una entrevista a Gastón Soublette: — ¿En qué está trabajando? —Estoy escribiendo mis memorias, pero no en el sentido cronológico. Son episodios sueltos de mi vida que han sido significativos para mí, nada más. Por ejemplo, mi participación en la Revolución de Mayo del año 68 en París, cuando era agregado cultural en Francia. Todo ese capítulo es muy interesante, porque aporta una información muy pintoresca, además de que tuvo muchos aspectos parecidos al estallido social de Chile de octubre de 2019. Solo los nombres y los lugares cambiaban; [...]. — ¿Ha trabajado en más episodios? —Sí, ahora estoy muy entretenido con otro capítulo, que es sobre mi experiencia con Violeta Parra, desde que la conocí hasta que nos despedimos en el aeropuerto de París y no la vi nunca más. —¿Adquirió un nuevo significado esa experiencia ahora que la repensó? —No. Yo creo que ya tengo bien pensado lo que ella significó en mi vida. Yo era director de programas de Radio Chilena CB 66, y ella entró a mi oficina sin anunciarse, en una actitud muy invasiva, y eso es muy significativo, porque yo pensé: “Es el pueblo de Chile que entra en mi vida”. Fue mi primer contacto con la cultura popular de mi país, eso lo tengo claro. www.latercera.com\n¿Qué forma discursiva emplea el entrevistado para comunicar sus ideas?",
+    "o": ["Narración.", "Explicación.", "Descripción.", "Argumentación."]
   },
   {
     "id": "ebl-2022-45",
@@ -5317,7 +5339,7 @@
     "s": "A5.-\n¿Cuál de las siguientes estrategias del discurso permite reformular las propias ideas en un diálogo académico?",
     "o": [
       "Realizar un resumen de las ideas presentadas.",
-      "B_ Revisar las ideas presentadas mediante la paráfrasis.",
+      "Revisar las ideas presentadas mediante la paráfrasis.",
       "Organizar las ideas presentadas mediante la enumeración.",
       "Establecer conexiones jerárquicas entre las ideas presentadas."
     ]
@@ -5977,7 +5999,7 @@
     "y": 2024,
     "n": 41,
     "a": "lectura",
-    "m": "t",
+    "m": "h",
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2024-41.webp"],
     "v": "ok",
@@ -5987,14 +6009,15 @@
       "La ciudadanía debe ser consciente de los beneficios de la bicicleta para impulsar su uso.",
       "El gobierno debe ser cauteloso de los planes del transporte público para regular su costo.",
       "La bicicleta pasó a ser el transporte preferido para personas de ingresos económicos altos."
-    ]
+    ],
+    "ie": ["/ecep/eb-lenguaje/f/pas2024-1-1.webp"]
   },
   {
     "id": "ebl-2024-42",
     "y": 2024,
     "n": 42,
     "a": "lectura",
-    "m": "t",
+    "m": "h",
     "c": 2,
     "img": ["/ecep/eb-lenguaje/q/2024-42.webp"],
     "v": "ok",
@@ -6004,14 +6027,15 @@
       "“…Todos los meses desembarcan en Chile barcos llenos de autos. Así, algunas familias juntan tres, cuatro o más autos, mientras que otras toman extenuantes créditos para comprar uno”.",
       "“... Andar en bicicleta es un deporte. Si todas las personas se movilizaran en bicicletas, habría menos problemas de salud asociados con el sedentarismo”.",
       "“… Esta publicidad de la época muestra cómo el automóvil ha sido sinónimo de estatus social y la primera alternativa de transporte urbano”."
-    ]
+    ],
+    "ie": ["/ecep/eb-lenguaje/f/pas2024-1-1.webp"]
   },
   {
     "id": "ebl-2024-43",
     "y": 2024,
     "n": 43,
     "a": "lectura",
-    "m": "t",
+    "m": "h",
     "c": 2,
     "img": ["/ecep/eb-lenguaje/q/2024-43.webp"],
     "v": "ok",
@@ -6021,7 +6045,8 @@
       "Uno basado en la opinión de especialistas.",
       "Uno basado en las causas objetivas.",
       "Uno basado en la experiencia de la mayoría."
-    ]
+    ],
+    "ie": ["/ecep/eb-lenguaje/f/pas2024-1-1.webp"]
   },
   {
     "id": "ebl-2024-44",
