@@ -97,7 +97,6 @@ export const PROXIMAMENTE: Record<NivelId, string[]> = {
   parvularia: [],
   basica: [],
   media: [
-    "Lengua y Literatura",
     "Educación Ciudadana",
     "Educación Física y Salud",
     "Música",
