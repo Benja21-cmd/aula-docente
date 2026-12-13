@@ -33,6 +33,8 @@ export interface Pregunta {
   obs?: string;
   /** Excluida del puntaje. */
   x?: 1;
+  /** Comprensión auditiva sin el audio oficial: no se ofrece en práctica ni ensayos. */
+  sa?: 1;
   /** Grupo de preguntas idénticas que se repiten entre años. */
   g?: string;
   rep?: number[];

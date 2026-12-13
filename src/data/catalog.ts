@@ -42,7 +42,7 @@ function construir(
   hayExplicaciones = false,
 ): Contenido {
   const conFichas: AreaConFichas[] = areas.map((a) => ({ ...a, fichas: fichas[a.id] ?? [] }));
-  const puntuables = banco.filter((q) => !q.x);
+  const puntuables = banco.filter((q) => !q.x && !q.sa);
   return {
     id,
     cargando,

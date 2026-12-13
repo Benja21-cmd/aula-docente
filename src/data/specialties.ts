@@ -122,7 +122,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Enseñanza Básica",
     nivel: "basica",
     active: true,
-    resumen: { preguntas: 354, desde: 2017, hasta: 2024, ejes: 4 },
+    resumen: { preguntas: 333, desde: 2017, hasta: 2024, ejes: 4 },
   },
   {
     id: "musica-basica",

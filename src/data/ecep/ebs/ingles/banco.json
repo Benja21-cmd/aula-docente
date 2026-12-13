@@ -21,7 +21,8 @@
     "img": ["/ecep/eb-ingles/q/2017-02.webp"],
     "v": "ok",
     "s": "In relation to the audio text, which alternative can replace the expression “slam dunk”?",
-    "o": ["Option", "Amount", "Success", "Balance"]
+    "o": ["Option", "Amount", "Success", "Balance"],
+    "sa": 1
   },
   {
     "id": "ebi-2017-03",
@@ -47,7 +48,8 @@
     "s": "According to the audio, what is the man’s attitude when he states: “well I know the Americans’ opinions of British dental practice”?",
     "o": ["He is ironic.", "He is serious.", "He is doubtful.", "He is confused."],
     "g": "ebi-r2017-04",
-    "rep": [2017, 2020]
+    "rep": [2017, 2020],
+    "sa": 1
   },
   {
     "id": "ebi-2017-05",
@@ -74,7 +76,8 @@
       "Because snare drums were too heavy for him to carry.",
       "Because his condition only allowed him to play auxiliary instruments.",
       "Because his disease prevented him from marching along with the band."
-    ]
+    ],
+    "sa": 1
   },
   {
     "id": "ebi-2017-07",
@@ -110,7 +113,8 @@
       "Because the sculptor designed it using a special combination of dark metals and bronze."
     ],
     "g": "ebi-r2017-08",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018],
+    "sa": 1
   },
   {
     "id": "ebi-2017-09",
@@ -148,7 +152,8 @@
       "To instruct about a sculpture and invite people to go to the park."
     ],
     "g": "ebi-r2017-10",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018],
+    "sa": 1
   },
   {
     "id": "ebi-2017-11",
@@ -167,7 +172,8 @@
       "Because they thought Kathy’s hugs were typical children’s misbehaviour in a car."
     ],
     "g": "ebi-r2017-11",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018],
+    "sa": 1
   },
   {
     "id": "ebi-2017-12",
@@ -186,7 +192,8 @@
       "She wants to highlight the amount of positive qualities that she remembers of her older sister as a child."
     ],
     "g": "ebi-r2017-12",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018],
+    "sa": 1
   },
   {
     "id": "ebi-2017-13",
@@ -203,7 +210,8 @@
       "To highlight the impact of the cotton industry in the global economy.",
       "To persuade people to change their lifestyle to more sustainable practices.",
       "To describe the process of how to transform a piece of cotton into a T-shirt."
-    ]
+    ],
+    "sa": 1
   },
   {
     "id": "ebi-2017-14",
@@ -232,7 +240,8 @@
     "img": ["/ecep/eb-ingles/q/2017-15.webp"],
     "v": "ok",
     "s": "in relation to the audio text, which of the following options orders the next events in Hemingway’s life?\n1. He was part of a selective artistic group in Europe. 2. He became an international reporter. 3. He was wounded in the war. 4. He was nominated for a Pulitzer Prize.",
-    "o": ["2 - 1 - 4 - 3", "3 - 1 - 2 - 4", "2 - 1 - 3 - 4", "3 - 2 - 1 - 4"]
+    "o": ["2 - 1 - 4 - 3", "3 - 1 - 2 - 4", "2 - 1 - 3 - 4", "3 - 2 - 1 - 4"],
+    "sa": 1
   },
   {
     "id": "ebi-2017-16",
@@ -954,7 +963,8 @@
       "Frustrated with the idea that he has to smile all the time.",
       "Responsible, since people expect him to be happy all the time.",
       "Tired with the fact that being the happiest man is a responsibility."
-    ]
+    ],
+    "sa": 1
   },
   {
     "id": "ebi-2018-03",
@@ -971,7 +981,8 @@
       "People learn that joking is inappropriate in multicultural backgrounds.",
       "People are brought up to avoid joking and laughing about ethnic backgrounds.",
       "People get along very well though they laugh and joke with and about other ethnic groups."
-    ]
+    ],
+    "sa": 1
   },
   {
     "id": "ebi-2018-04",
@@ -988,7 +999,8 @@
       "They get consolation and guidance from happiness.",
       "They do not have grounded lives as happiness guides them.",
       "They believe in a higher being that comforts and guides them."
-    ]
+    ],
+    "sa": 1
   },
   {
     "id": "ebi-2018-05",
@@ -1065,7 +1077,8 @@
       "Because the sculptor designed it using a special combination of dark metals and bronze."
     ],
     "g": "ebi-r2017-08",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018],
+    "sa": 1
   },
   {
     "id": "ebi-2018-10",
@@ -1103,7 +1116,8 @@
       "To instruct about a sculpture and invite people to go to the park."
     ],
     "g": "ebi-r2017-10",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018],
+    "sa": 1
   },
   {
     "id": "ebi-2018-12",
@@ -1198,7 +1212,8 @@
       "Because they thought Kathy’s hugs were a typical children’s misbehaviour in a car."
     ],
     "g": "ebi-r2017-11",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018],
+    "sa": 1
   },
   {
     "id": "ebi-2018-17",
@@ -1217,7 +1232,8 @@
       "She wants to highlight the amount of positive qualities that she remembers of her older sister as a child."
     ],
     "g": "ebi-r2017-12",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018],
+    "sa": 1
   },
   {
     "id": "ebi-2018-18",
@@ -1931,7 +1947,8 @@
       "To bring rapidly."
     ],
     "g": "ebi-r2019-04",
-    "rep": [2019, 2020]
+    "rep": [2019, 2020],
+    "sa": 1
   },
   {
     "id": "ebi-2019-05",
@@ -1981,7 +1998,8 @@
       "To explain how the universe expands through dark matter."
     ],
     "g": "ebi-r2019-07",
-    "rep": [2019, 2020]
+    "rep": [2019, 2020],
+    "sa": 1
   },
   {
     "id": "ebi-2019-08",
@@ -2000,7 +2018,8 @@
       "Dark energy is what prevents galaxies from drifting away."
     ],
     "g": "ebi-r2019-08",
-    "rep": [2019, 2020]
+    "rep": [2019, 2020],
+    "sa": 1
   },
   {
     "id": "ebi-2019-09",
@@ -2017,7 +2036,8 @@
       "To explain readers about the composition of dark matter.",
       "To inform about the role dark universe plays in the cosmos.",
       "To invite readers to do further research about dark matter."
-    ]
+    ],
+    "sa": 1
   },
   {
     "id": "ebi-2019-10",
@@ -2141,7 +2161,8 @@
       "To explain the origins of Parkour.",
       "To describe what Parkour is about.",
       "To say why Parkour may be useful."
-    ]
+    ],
+    "sa": 1
   },
   {
     "id": "ebi-2019-17",
