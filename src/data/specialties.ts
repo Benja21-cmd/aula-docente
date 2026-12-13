@@ -358,4 +358,13 @@ export const SPECIALTIES: Specialty[] = [
     active: true,
     resumen: { preguntas: 120, desde: 2020, hasta: 2024, ejes: 5 },
   },
+  {
+    id: "tel-especial",
+    name: "Trastornos Específicos del Lenguaje",
+    short: "TEL",
+    level: "Educación Especial",
+    nivel: "especial",
+    active: true,
+    resumen: { preguntas: 398, desde: 2017, hasta: 2024, ejes: 5 },
+  },
 ];

@@ -750,6 +750,7 @@ const EJES_ESPECIAL: Area[] = [
   },
 ];
 for (const id of [
+  "tel-especial",
   "dea-especial",
   "discapacidad-intelectual",
   "discapacidad-auditiva",
