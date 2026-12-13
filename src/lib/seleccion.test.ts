@@ -45,6 +45,17 @@ describe("armarSesion", () => {
     expect(s).toHaveLength(PUNTUABLES.filter((q) => q.y === 2024).length);
   });
 
+  it("con un año las preguntas salen en el orden de la prueba, desde la primera sin responder", () => {
+    const e = base();
+    const orden = PUNTUABLES.filter((q) => q.y === 2024).sort((a, b) => a.n - b.n);
+    const s = armarSesion({ modo: "rapida", anio: 2024 }, e, 5);
+    expect(s.map((q) => q.n)).toEqual(orden.slice(0, 5).map((q) => q.n));
+    e.respuestas[orden[0]!.id] = intento(true, 1);
+    e.respuestas[orden[1]!.id] = intento(false);
+    const t = armarSesion({ modo: "rapida", anio: 2024 }, e, 3);
+    expect(t.map((q) => q.n)).toEqual(orden.slice(2, 5).map((q) => q.n));
+  });
+
   it("nunca incluye preguntas excluidas del puntaje", () => {
     const s = candidatas({ modo: "rapida" }, base());
     expect(s.some((q) => q.x)).toBe(false);

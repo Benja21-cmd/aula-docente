@@ -46,6 +46,13 @@ export function armarSesion(
 ): Pregunta[] {
   const pool = candidatas(f, e, base);
   if (f.modo === "errores" || f.modo === "marcadas") return barajar(pool, azar).slice(0, n);
+  // Con una prueba elegida, las preguntas salen en el orden de esa prueba (1, 2, 3…), desde la
+  // primera que aún no se ha respondido; si ya respondió todas, desde el principio.
+  if (f.anio) {
+    const enOrden = [...pool].sort((a, b) => a.n - b.n);
+    const desde = enOrden.findIndex((q) => estadoDe(q, e) === "nueva");
+    return enOrden.slice(Math.max(desde, 0), Math.max(desde, 0) + n);
+  }
   const grupos: Pregunta[][] = [[], [], [], []];
   for (const q of pool) grupos[prioridad(q, e)]!.push(q);
   return grupos

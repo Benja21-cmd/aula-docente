@@ -191,7 +191,11 @@ function Practica({
         >
           {textoBoton}
         </Button>
-        <p className="text-sm text-muted-foreground">{DESCRIPCION[modoActual]}</p>
+        <p className="text-sm text-muted-foreground">
+          {anio && modoActual === "rapida"
+            ? `Prueba ${anio} en su orden original, desde la primera pregunta que aún no respondes.`
+            : DESCRIPCION[modoActual]}
+        </p>
         {filtros && (
           <p className="text-sm">
             <span className="font-semibold">Solo: {filtros}.</span>{" "}
