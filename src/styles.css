@@ -248,6 +248,24 @@
   --tono: oklch(0.68 0.21 25);
 }
 
+/* Cambio de modo claro/oscuro: fundido suave en vez de un salto. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 380ms;
+  animation-timing-function: ease;
+}
+html.tema-anim *,
+html.tema-anim *::before,
+html.tema-anim *::after {
+  transition:
+    background-color 350ms ease,
+    color 350ms ease,
+    border-color 350ms ease,
+    fill 350ms ease,
+    stroke 350ms ease,
+    box-shadow 350ms ease !important;
+}
+
 @layer base {
   * {
     border-color: var(--color-border);
