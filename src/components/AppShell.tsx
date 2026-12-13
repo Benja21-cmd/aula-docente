@@ -9,7 +9,9 @@ import {
   PanelLeftClose,
   PanelLeftOpen,
   Menu,
+  Moon,
   Settings2,
+  Sun,
   UserRound,
   Target,
   Timer,
@@ -46,6 +48,7 @@ import { avisarEleccion } from "@/lib/avisoEleccion";
 import { useEspecialidadElegida, useSinEleccion } from "@/lib/especialidad";
 import { useEnExamen } from "@/lib/modoExamen";
 import { nivelDe, rachaDias, useProgreso } from "@/lib/progress";
+import { useTema } from "@/lib/tema";
 import { abrirRegistro, diasHasta, useRegistro, useRegistroActivo } from "@/lib/registro";
 
 const PRINCIPALES = [
@@ -243,6 +246,7 @@ function Pildoras() {
 }
 
 function MenuMas() {
+  const { oscuro, alternar } = useTema();
   const actual = useActual();
   const activo = useRegistroActivo();
   const guardia = useGuardia();
@@ -288,6 +292,15 @@ function MenuMas() {
             Mis datos
           </Link>
         </DropdownMenuItem>
+        <DropdownMenuItem
+          className="rounded-lg py-2 font-semibold"
+          onSelect={(e) => {
+            e.preventDefault();
+            alternar();
+          }}
+        >
+          {oscuro ? "Cambiar a modo claro" : "Cambiar a modo oscuro"}
+        </DropdownMenuItem>
         {activo && (
           <>
             <DropdownMenuSeparator />
@@ -306,6 +319,7 @@ function MenuMas() {
 
 /** Menú de pantallas chicas: especialidad, logros y accesos que no caben en la barra inferior. */
 function MenuMovil() {
+  const { oscuro, alternar } = useTema();
   const actual = useActual();
   const activo = useRegistroActivo();
   const guardia = useGuardia();
@@ -382,6 +396,20 @@ function MenuMovil() {
               Mis datos
             </Link>
           </SheetClose>
+          <button
+            type="button"
+            onClick={alternar}
+            className={`${enlace} justify-between text-left`}
+          >
+            <span className="flex items-center gap-2.5">
+              {oscuro ? (
+                <Sun className="h-4 w-4" aria-hidden="true" />
+              ) : (
+                <Moon className="h-4 w-4" aria-hidden="true" />
+              )}
+              {oscuro ? "Modo claro" : "Modo oscuro"}
+            </span>
+          </button>
           {activo && (
             <SheetClose asChild>
               <button
@@ -474,6 +502,7 @@ const CLAVE_LATERAL = "deprofe.lateral.v1";
 
 function BarraLateral({ pathname }: { pathname: string }) {
   const guardia = useGuardia();
+  const { oscuro, alternar: alternarTema } = useTema();
   // El script del <head> ya dejó puesto data-lat antes de pintar; aquí solo se lee y se alterna.
   const [min, setMin] = useState(false);
   useEffect(() => setMin(document.documentElement.getAttribute("data-lat") === "min"), []);
@@ -558,6 +587,20 @@ function BarraLateral({ pathname }: { pathname: string }) {
               );
             })}
           </nav>
+
+          <button
+            type="button"
+            onClick={alternarTema}
+            title={min ? (oscuro ? "Modo claro" : "Modo oscuro") : undefined}
+            className="flex items-center whitespace-nowrap rounded-lg px-3 py-3 text-base font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+          >
+            {oscuro ? (
+              <Sun className="h-5 w-5 shrink-0" aria-hidden="true" />
+            ) : (
+              <Moon className="h-5 w-5 shrink-0" aria-hidden="true" />
+            )}
+            <span className="lat-txt">{oscuro ? "Modo claro" : "Modo oscuro"}</span>
+          </button>
 
           <button
             type="button"

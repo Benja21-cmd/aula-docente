@@ -1,3 +1,4 @@
+import { SCRIPT_TEMA } from "@/lib/tema";
 import { conBase } from "@/lib/base";
 import {
   Outlet,
@@ -138,6 +139,7 @@ function RootShell({ children }: { children: ReactNode }) {
           dangerouslySetInnerHTML={{
             __html:
               SCRIPT_REINICIO +
+              SCRIPT_TEMA +
               'try{var e=new URLSearchParams(location.search).get("especialidad")||localStorage.getItem("deprofe.especialidad.v1");if(e)document.documentElement.dataset.esp=e;if(location.search||e)document.documentElement.dataset.ocultar="1";if(localStorage.getItem("deprofe.lateral.v1")==="min")document.documentElement.dataset.lat="min"}catch(_){}',
           }}
         />

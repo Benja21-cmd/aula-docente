@@ -25,18 +25,18 @@ function Visor({ src, alt, onCerrar }: { src: string; alt: string; onCerrar: () 
   }, [onCerrar]);
   return (
     <div
-      className="fixed inset-0 z-[60] flex flex-col bg-foreground/90"
+      className="fixed inset-0 z-[60] flex flex-col bg-[#0a1226]/95"
       role="dialog"
       aria-modal="true"
       aria-label="Imagen ampliada"
     >
-      <div className="flex items-center justify-between px-4 py-3 text-background">
+      <div className="flex items-center justify-between px-4 py-3 text-white">
         <span className="text-sm font-semibold">Desliza para recorrer la imagen</span>
         <button
           type="button"
           onClick={onCerrar}
           aria-label="Cerrar imagen"
-          className="flex h-11 w-11 items-center justify-center rounded-full bg-background/15 hover:bg-background/25"
+          className="flex h-11 w-11 items-center justify-center rounded-full bg-white/15 hover:bg-white/25"
         >
           <X className="h-6 w-6" />
         </button>

@@ -112,13 +112,13 @@ function TemarioPage() {
                       <td key={y} className="p-1">
                         <span
                           className={`mx-auto flex h-10 min-w-8 items-center justify-center rounded-lg text-sm font-bold tabular-nums ${
-                            fuerza > 55 ? "text-white" : "text-foreground"
+                            fuerza > 55 ? "text-highlight-foreground" : "text-foreground"
                           }`}
                           style={{
                             background:
                               n === 0
                                 ? "transparent"
-                                : `color-mix(in oklch, var(--highlight) ${Math.max(fuerza, 10)}%, white)`,
+                                : `color-mix(in oklch, var(--highlight) ${Math.max(fuerza, 10)}%, var(--card))`,
                           }}
                         >
                           {n}

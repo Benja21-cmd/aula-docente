@@ -57,7 +57,7 @@ export function AvisoEleccion() {
         aria-label="Cerrar aviso"
         tabIndex={-1}
         onClick={cerrarAviso}
-        className="absolute inset-0 cursor-default bg-foreground/25 backdrop-blur-[2px]"
+        className="absolute inset-0 cursor-default bg-black/40 backdrop-blur-[2px]"
       />
       <div
         role="alertdialog"
