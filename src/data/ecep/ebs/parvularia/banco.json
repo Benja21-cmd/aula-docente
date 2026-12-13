@@ -3015,7 +3015,7 @@
       "“La relación con nuestros hijos está delimitada por normas, cada integrante en esta familia tiene tareas y obligaciones que debe respetar, el incumplimiento o falta a la norma tiene consecuencias”."
     ],
     "g": "epp-r2020-11",
-    "rep": [2020, 2021, 2022]
+    "rep": [2020, 2021, 2022, 2023]
   },
   {
     "id": "epp-2020-12",
@@ -3990,7 +3990,7 @@
       "“La relación con nuestros hijos está delimitada por normas, cada integrante en esta familia tiene tareas y obligaciones que debe respetar, el incumplimiento o falta a la norma tiene consecuencias”."
     ],
     "g": "epp-r2020-11",
-    "rep": [2020, 2021, 2022]
+    "rep": [2020, 2021, 2022, 2023]
   },
   {
     "id": "epp-2021-09",
@@ -4764,7 +4764,7 @@
       "La relación con nuestros hijos está delimitada por normas, cada integrante en esta familia tiene tareas y obligaciones que debe respetar, el incumplimiento o falta a la norma tiene consecuencias."
     ],
     "g": "epp-r2020-11",
-    "rep": [2020, 2021, 2022]
+    "rep": [2020, 2021, 2022, 2023]
   },
   {
     "id": "epp-2022-12",
@@ -5790,9 +5790,9 @@
     "n": 11,
     "a": "personal",
     "m": "t",
-    "c": 0,
+    "c": 1,
     "img": ["/ecep/eb-parvularia/q/2022-11.webp"],
-    "v": "discrepa",
+    "v": "corregida",
     "s": "En una reunión de apoderados, la educadora solicita a las familias comentar el tipo de crianza que están llevando a cabo con sus hijos e hijas. Para ello, registra las respuestas de algunas familias.\n¿En cuál de las siguientes respuestas de los padres se puede inferir un estilo de crianza democrático?",
     "o": [
       "En nuestra relación respetamos su autonomía, rara vez los castigamos y nos gusta que solitos descubran sus errores. Además, tienen claro que las tareas del colegio son su responsabilidad.",
@@ -5800,8 +5800,9 @@
       "Con mis hijos tenemos una relación de cooperación, cada uno es libre de organizar sus actividades, no estamos atados a rutinas. Tenemos una relación basada en afectos y mucha comunicación.",
       "La relación con nuestros hijos está delimitada por normas, cada integrante en esta familia tiene tareas y obligaciones que debe respetar, el incumplimiento o falta a la norma tiene consecuencias."
     ],
-    "obs": "Esta misma pregunta tuvo clave B en la prueba 2022; la planilla oficial de 2023 la marca A. Se excluye del puntaje hasta confirmar cuál es la correcta.",
-    "x": 1
+    "obs": "La planilla oficial de 2023 marca A, pero esta es la misma pregunta de 2022 (clave B). Aquí se usa B, que es la que describe el estilo de crianza democrático: razonar, poner normas y mantener el afecto.",
+    "g": "epp-r2020-11",
+    "rep": [2020, 2021, 2022, 2023]
   },
   {
     "id": "epp-2023-12",

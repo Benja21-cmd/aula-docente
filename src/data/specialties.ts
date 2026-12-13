@@ -176,7 +176,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Educación Parvularia",
     nivel: "parvularia",
     active: true,
-    resumen: { preguntas: 451, desde: 2017, hasta: 2024, ejes: 5 },
+    resumen: { preguntas: 452, desde: 2017, hasta: 2024, ejes: 5 },
   },
   {
     id: "artes-visuales-media",
