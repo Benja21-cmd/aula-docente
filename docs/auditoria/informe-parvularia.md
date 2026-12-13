@@ -260,6 +260,13 @@ Búsqueda del mismo error en todo el banco (con la imagen a la vista):
 
 `epp-2024-12` también tiene la pregunta final pegada al párrafo, pero así viene en la imagen original; se dejó igual.
 
+### Reportes adicionales de Victoria
+
+| Reporte                                                             | Resultado                                                                                                                                                                                                                        |
+| ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `epp-2021-31`: «Mezcla 1» y «Mezcla 2» en una sola línea            | Corregido: van en líneas separadas en las cuatro alternativas, igual que la imagen. Se corrigió también `epp-2020-48`, que es la misma pregunta (grupo `epp-r2020-48`). Ninguna otra alternativa del banco tiene esa estructura. |
+| `epp-2021-29`, `2021-37`, `2021-38` y `2020-07`: falta el subrayado | Ciertos; ya estaban en la lista de subrayados de abajo. Requieren el cambio de interfaz.                                                                                                                                         |
+
 ### Duda de clave adicional
 
 | id                                                                       | Clave en el banco | La mía | Razonamiento                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
