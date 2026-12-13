@@ -71,6 +71,8 @@ export const NIVELES: Nivel[] = [
     detalle: "Educación de personas jóvenes y adultas (EPJA).",
     tono: "bg-rose",
     tinta: "text-rose-ink",
+    foto: "/img/nivel-epja.webp",
+    fotoEnfoque: "20% 70%",
   },
   {
     id: "indigena",
@@ -78,6 +80,8 @@ export const NIVELES: Nivel[] = [
     detalle: "Docentes de lengua y cultura de los pueblos originarios.",
     tono: "bg-mint",
     tinta: "text-mint-ink",
+    foto: "/img/nivel-indigena.webp",
+    fotoEnfoque: "55% 60%",
   },
 ];
 
