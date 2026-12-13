@@ -208,8 +208,15 @@ function Portada({
     return m;
   }, [progreso.ensayos]);
 
-  const opcion = (valor: "guiado" | number, titulo: string, detalle: string, clave: string) => {
+  const opcion = (
+    valor: "guiado" | number,
+    titulo: string,
+    detalle: string,
+    clave: string,
+    tono: "azul" | "ambar" = "azul",
+  ) => {
     const activa = sel === valor;
+    const ambar = tono === "ambar";
     const mejor = mejores.get(clave);
     return (
       <button
@@ -218,19 +225,33 @@ function Portada({
         role="radio"
         aria-checked={activa}
         onClick={() => setSel(valor)}
-        className={`flex w-full items-center gap-4 rounded-2xl border-2 p-4 text-left transition-colors ${
-          activa
-            ? "border-highlight bg-highlight-soft"
-            : "border-transparent bg-card hover:border-border"
+        className={`group/op flex w-full cursor-pointer items-center gap-4 rounded-2xl border-2 p-4 text-left transition-colors ${
+          ambar
+            ? activa
+              ? "border-ambar bg-ambar/25 hover:bg-ambar/35"
+              : "border-transparent bg-card hover:border-ambar hover:bg-ambar-soft"
+            : activa
+              ? "border-highlight bg-highlight-soft hover:bg-highlight/15"
+              : "border-border bg-card hover:border-highlight hover:bg-highlight-soft"
         }`}
       >
         <span
           aria-hidden="true"
           className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border-[1.5px] transition-colors ${
-            activa ? "border-highlight bg-highlight" : "border-foreground/40"
+            activa
+              ? ambar
+                ? "border-ambar bg-ambar"
+                : "border-highlight bg-highlight"
+              : ambar
+                ? "border-foreground/40 group-hover/op:border-ambar"
+                : "border-foreground/40 group-hover/op:border-highlight"
           }`}
         >
-          {activa && <span className="anim-llenar h-2 w-2 rounded-full bg-highlight-foreground" />}
+          {activa && (
+            <span
+              className={`anim-llenar h-2 w-2 rounded-full ${ambar ? "bg-marino" : "bg-highlight-foreground"}`}
+            />
+          )}
         </span>
         <span className="min-w-0 flex-1">
           <span className="block text-lg font-bold leading-snug">{titulo}</span>
@@ -261,25 +282,49 @@ function Portada({
       <div role="radiogroup" aria-label="Qué ensayo rendir" className="space-y-3">
         {opcion(
           "guiado",
-          diagnostico ? "Tu primer ensayo de 60" : "Tu próximo ensayo de 60",
           diagnostico
-            ? "Preguntas de todos los años, repartidas por eje como en la prueba"
+            ? "Tu primer ensayo de 60 preguntas de distintos años"
+            : "Tu próximo ensayo de 60 preguntas de distintos años",
+          diagnostico
+            ? "Mezcla de todos los años, repartida por eje como en la prueba"
             : `${previa.falladas} falladas con otro orden, ${previa.nuevas} nuevas${
                 previa.repaso ? ` y ${previa.repaso} de repaso` : ""
               }`,
           "mixto",
         )}
-        <details className="group rounded-2xl bg-card" open={sel !== "guiado"}>
-          <summary className="flex cursor-pointer list-none items-center justify-between p-4 font-semibold">
-            Rendir una prueba oficial completa de un año
+        <details
+          className={`group rounded-2xl border-2 transition-colors ${
+            sel !== "guiado"
+              ? "border-ambar bg-ambar-soft"
+              : "border-ambar/40 bg-ambar-soft/60 hover:border-ambar hover:bg-ambar-soft"
+          }`}
+          open={sel !== "guiado"}
+        >
+          <summary className="flex cursor-pointer list-none items-center gap-4 p-4">
             <span
               aria-hidden="true"
-              className="text-xl leading-none text-muted-foreground transition-transform group-open:rotate-45"
+              className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border-[1.5px] transition-colors ${
+                sel !== "guiado" ? "border-ambar bg-ambar" : "border-ambar"
+              }`}
+            >
+              {sel !== "guiado" && <span className="h-2 w-2 rounded-full bg-marino" />}
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-lg font-bold leading-snug">
+                Rendir una prueba oficial completa de un año
+              </span>
+              <span className="block text-sm text-muted-foreground">
+                Elige un año entre {c.anios[0]} y {c.anios[c.anios.length - 1]}, tal como salió
+              </span>
+            </span>
+            <span
+              aria-hidden="true"
+              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-ambar/30 text-xl leading-none text-marino transition-transform group-open:rotate-45"
             >
               +
             </span>
           </summary>
-          <div className="space-y-2 border-t border-border p-3">
+          <div className="space-y-2 border-t border-ambar/40 p-3">
             {c.anios
               .slice()
               .reverse()
@@ -289,6 +334,7 @@ function Portada({
                   `Prueba ${y}`,
                   `${c.puntuables.filter((q) => q.y === y).length} preguntas oficiales`,
                   String(y),
+                  "ambar",
                 ),
               )}
           </div>
