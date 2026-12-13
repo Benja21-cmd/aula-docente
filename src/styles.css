@@ -23,9 +23,9 @@
 /*
  * Design system.
  *
- * Papel casi blanco con un velo frío, tarjetas blancas, tinta azul petróleo (nunca negro) y un solo
- * color de acción: el verde azulado (--highlight), con texto blanco. No depende del logo: cambiar la marca no
- * obliga a repintar nada. Los pasteles (celeste, sol, menta, rosa, lila) son bloques planos y
+ * Papel casi blanco con un velo frío, tarjetas blancas, tinta azul marino (nunca negro) y un solo
+ * color de acción: el azul del logo (--highlight), con texto blanco. El ámbar del logo (--ambar)
+ * se usa de acento y --marino es el fondo de los banners. Los pasteles (celeste, sol, menta, rosa, lila) son bloques planos y
  * siempre significan lo mismo: celeste estudiar, sol pendiente o en curso, menta dominado, rosa
  * errores, lila repaso. La llama de la racha usa --flame (el único cálido). Sin sombras ni
  * degradados. Los títulos van en Source Serif 4, como un cuadernillo de prueba; Archivo lleva la
@@ -72,6 +72,10 @@
   --color-rose-ink: var(--rose-ink);
   --color-lilac: var(--lilac);
   --color-lilac-ink: var(--lilac-ink);
+  --color-marino: var(--marino);
+  --color-ambar: var(--ambar);
+  --color-ambar-soft: var(--ambar-soft);
+  --color-ambar-ink: var(--ambar-ink);
   --color-highlight: var(--highlight);
   --color-highlight-foreground: var(--highlight-foreground);
   --color-highlight-soft: var(--highlight-soft);
@@ -103,22 +107,22 @@
 :root {
   --lateral: 17rem;
   --radius: 0.75rem;
-  --background: oklch(0.978 0.004 200);
-  --surface: oklch(0.953 0.008 200);
-  --foreground: oklch(0.25 0.03 225);
+  --background: oklch(0.978 0.005 250);
+  --surface: oklch(0.953 0.009 250);
+  --foreground: oklch(0.27 0.06 262);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.25 0.03 225);
+  --card-foreground: oklch(0.27 0.06 262);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.25 0.03 225);
-  --primary: oklch(0.33 0.06 215);
+  --popover-foreground: oklch(0.27 0.06 262);
+  --primary: oklch(0.27 0.06 262);
   --primary-foreground: oklch(0.99 0.003 200);
-  --primary-soft: oklch(0.945 0.02 200);
-  --secondary: oklch(0.953 0.008 200);
-  --secondary-foreground: oklch(0.25 0.03 225);
-  --muted: oklch(0.955 0.007 200);
-  --muted-foreground: oklch(0.48 0.02 220);
-  --accent: oklch(0.945 0.012 200);
-  --accent-foreground: oklch(0.25 0.03 225);
+  --primary-soft: oklch(0.945 0.025 262);
+  --secondary: oklch(0.953 0.009 250);
+  --secondary-foreground: oklch(0.27 0.06 262);
+  --muted: oklch(0.955 0.008 250);
+  --muted-foreground: oklch(0.48 0.03 255);
+  --accent: oklch(0.945 0.015 255);
+  --accent-foreground: oklch(0.27 0.06 262);
   --sky: oklch(0.947 0.025 235);
   --sky-ink: oklch(0.42 0.08 240);
   --sun: oklch(0.955 0.055 92);
@@ -129,32 +133,36 @@
   --rose-ink: oklch(0.46 0.12 20);
   --lilac: oklch(0.945 0.028 290);
   --lilac-ink: oklch(0.44 0.09 290);
-  --highlight: oklch(0.5 0.105 195);
+  --highlight: oklch(0.39 0.19 263);
+  --marino: oklch(0.27 0.06 262);
+  --ambar: oklch(0.77 0.16 80);
+  --ambar-soft: oklch(0.96 0.055 90);
+  --ambar-ink: oklch(0.42 0.09 70);
   --highlight-foreground: oklch(0.995 0 0);
   --flame: oklch(0.6 0.17 50);
-  --highlight-soft: oklch(0.945 0.032 195);
+  --highlight-soft: oklch(0.94 0.035 265);
   --destructive: oklch(0.55 0.2 27);
   --destructive-foreground: oklch(0.99 0.005 27);
   --success: oklch(0.5 0.12 155);
   --success-foreground: oklch(0.99 0.005 149);
   --warning: oklch(0.7686 0.1647 70.08);
   --warning-foreground: oklch(0.28 0.06 60);
-  --border: oklch(0.915 0.01 205);
-  --input: oklch(0.84 0.014 210);
-  --ring: oklch(0.5 0.105 195);
-  --chart-1: oklch(0.33 0.06 215);
-  --chart-2: oklch(0.5 0.105 195);
+  --border: oklch(0.915 0.012 255);
+  --input: oklch(0.84 0.018 255);
+  --ring: oklch(0.39 0.19 263);
+  --chart-1: oklch(0.27 0.06 262);
+  --chart-2: oklch(0.39 0.19 263);
   --chart-3: oklch(0.5 0.12 155);
   --chart-4: oklch(0.55 0.2 27);
   --chart-5: oklch(0.48 0.02 220);
   --sidebar: oklch(1 0 0);
-  --sidebar-foreground: oklch(0.25 0.03 225);
-  --sidebar-primary: oklch(0.33 0.06 215);
+  --sidebar-foreground: oklch(0.27 0.06 262);
+  --sidebar-primary: oklch(0.27 0.06 262);
   --sidebar-primary-foreground: oklch(0.99 0.003 200);
-  --sidebar-accent: oklch(0.945 0.012 200);
-  --sidebar-accent-foreground: oklch(0.25 0.03 225);
-  --sidebar-border: oklch(0.915 0.01 205);
-  --sidebar-ring: oklch(0.5 0.105 195);
+  --sidebar-accent: oklch(0.945 0.015 255);
+  --sidebar-accent-foreground: oklch(0.27 0.06 262);
+  --sidebar-border: oklch(0.915 0.012 255);
+  --sidebar-ring: oklch(0.39 0.19 263);
 }
 
 .dark {
@@ -185,10 +193,14 @@
   --rose-ink: oklch(0.82 0.09 20);
   --lilac: oklch(0.3 0.045 290);
   --lilac-ink: oklch(0.82 0.08 290);
-  --highlight: oklch(0.76 0.115 192);
+  --highlight: oklch(0.72 0.14 262);
+  --marino: oklch(0.3 0.07 262);
+  --ambar: oklch(0.82 0.15 82);
+  --ambar-soft: oklch(0.32 0.05 85);
+  --ambar-ink: oklch(0.86 0.11 85);
   --highlight-foreground: oklch(0.18 0.03 215);
   --flame: oklch(0.78 0.15 60);
-  --highlight-soft: oklch(0.32 0.055 200);
+  --highlight-soft: oklch(0.32 0.07 262);
   --destructive: oklch(0.7 0.17 25);
   --destructive-foreground: oklch(0.98 0.008 25);
   --success: oklch(0.72 0.14 152);
@@ -197,9 +209,9 @@
   --warning-foreground: oklch(0.2 0.05 70);
   --border: oklch(0.98 0.003 260 / 14%);
   --input: oklch(0.98 0.003 260 / 22%);
-  --ring: oklch(0.76 0.115 192);
+  --ring: oklch(0.72 0.14 262);
   --chart-1: oklch(0.93 0.02 200);
-  --chart-2: oklch(0.76 0.115 192);
+  --chart-2: oklch(0.72 0.14 262);
   --chart-3: oklch(0.72 0.14 152);
   --chart-4: oklch(0.7 0.17 25);
   --chart-5: oklch(0.72 0.02 215);
@@ -210,7 +222,7 @@
   --sidebar-accent: oklch(0.28 0.02 215);
   --sidebar-accent-foreground: oklch(0.96 0.005 215);
   --sidebar-border: oklch(0.98 0.003 260 / 14%);
-  --sidebar-ring: oklch(0.76 0.115 192);
+  --sidebar-ring: oklch(0.72 0.14 262);
 }
 
 @layer base {

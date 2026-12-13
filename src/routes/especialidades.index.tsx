@@ -1,12 +1,20 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, Check, Search } from "lucide-react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  BookOpen,
+  Check,
+  GraduationCap,
+  ListChecks,
+  Search,
+  Timer,
+} from "lucide-react";
 import { useState } from "react";
 import { NivelArte } from "@/components/NivelArte";
 import { Bienvenida } from "@/components/Bienvenida";
 import { PORTADA } from "@/data/portada";
 import { conBase } from "@/lib/base";
 import { Button } from "@/components/ui/button";
-import { getStudyContent } from "@/data/catalog";
 import { useHidratado } from "@/hooks/use-hidratado";
 import { NIVELES, nivelPorId, PROXIMAMENTE, type Nivel, type NivelId } from "@/data/niveles";
 import { SPECIALTIES } from "@/data/specialties";
@@ -70,11 +78,12 @@ function Portada() {
   return (
     <section
       aria-label="Bienvenida"
-      className="overflow-hidden rounded-2xl bg-[#0d2448] text-white md:grid md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]"
+      className="overflow-hidden rounded-2xl bg-marino text-white md:grid md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]"
     >
       <div className="flex flex-col justify-center p-6 sm:p-8 xl:p-12">
         {/* El titular se ajusta al ancho de su columna para no partirse en tres líneas. */}
         <div className="flex flex-col gap-4 xl:gap-5" style={{ containerType: "inline-size" }}>
+          <span aria-hidden="true" className="h-1.5 w-14 rounded-full bg-ambar" />
           <p
             className="font-serif font-medium leading-[1.04] tracking-[-0.025em]"
             style={{ fontSize: "clamp(2.5rem, 14.5cqi, 4.5rem)" }}
@@ -98,24 +107,87 @@ function Portada() {
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-b from-[#0d2448] via-[#0d2448]/20 to-transparent md:bg-[linear-gradient(to_right,#0d2448_0%,rgba(13,36,72,0)_30%)]"
+          className="absolute inset-0 bg-gradient-to-b from-marino via-marino/20 to-transparent md:hidden"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 hidden md:block"
+          style={{ background: "linear-gradient(to right, var(--marino) 0%, transparent 35%)" }}
         />
       </div>
     </section>
   );
 }
 
+/** Cifras de la plataforma: niveles, especialidades con banco listo y preguntas oficiales. */
+function cifras() {
+  const activas = SPECIALTIES.filter((s) => s.active);
+  const preguntas = activas.reduce((t, s) => t + (s.resumen?.preguntas ?? 0), 0);
+  return { activas: activas.length, preguntas };
+}
+
+const fmt = (n: number) => n.toLocaleString("es-CL");
+
+/** Tarjeta de cierre de la cuadrícula: lleva a la especialidad que ya se estudia o invita a elegir. */
+function TarjetaTuEspecialidad() {
+  const hidratado = useHidratado();
+  const actual = useEspecialidadElegida();
+  const esp = hidratado && actual ? SPECIALTIES.find((s) => s.id === actual) : undefined;
+  return (
+    <li>
+      <div className="flex h-full min-h-60 flex-col justify-between gap-6 rounded-2xl bg-marino p-5 text-white xl:p-7">
+        <div className="space-y-3">
+          <span aria-hidden="true" className="block h-1.5 w-12 rounded-full bg-ambar" />
+          <p className="font-serif text-2xl font-medium leading-snug xl:text-3xl">
+            {esp ? "Sigues con" : "Tu especialidad"}
+          </p>
+          <p className="text-base leading-7 text-white/85">
+            {esp
+              ? esp.name
+              : "Elige un nivel, busca tu asignatura y empieza a practicar con preguntas reales de la ECEP."}
+          </p>
+        </div>
+        {esp ? (
+          <Link
+            to="/"
+            className="inline-flex h-11 items-center justify-center gap-2 self-start rounded-xl bg-white px-5 text-sm font-bold text-marino transition-colors hover:bg-white/90"
+          >
+            Seguir estudiando <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
+        ) : (
+          <p className="text-sm font-semibold text-ambar">Elige uno de los niveles</p>
+        )}
+      </div>
+    </li>
+  );
+}
+
 function Niveles() {
+  const { activas, preguntas } = cifras();
   return (
     <div className="animate-in space-y-8 duration-300 fade-in">
       <Bienvenida />
       <Portada />
-      <header className="space-y-2">
-        <h1 className="text-4xl sm:text-5xl xl:text-6xl">Elige qué vas a estudiar</h1>
-        <p className="max-w-[64ch] text-muted-foreground xl:text-lg">
-          Primero el nivel donde enseñas o quieres enseñar; después, tu especialidad. Cada una tiene
-          sus propias preguntas, ensayos y progreso: lo que avances en una no se mezcla con la otra.
-        </p>
+      <header className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between lg:gap-10">
+        <div className="space-y-2">
+          <h1 className="text-3xl sm:text-4xl xl:text-5xl">Elige qué vas a estudiar</h1>
+          <p className="max-w-[64ch] text-muted-foreground xl:text-lg">
+            Primero el nivel donde enseñas o quieres enseñar; después, tu especialidad. Cada una
+            tiene sus propias preguntas, ensayos y progreso.
+          </p>
+        </div>
+        <dl className="flex shrink-0 gap-3 text-sm">
+          {[
+            { v: String(NIVELES.length), t: "niveles" },
+            { v: String(activas), t: "especialidades" },
+            { v: fmt(preguntas), t: "preguntas" },
+          ].map((c) => (
+            <div key={c.t} className="min-w-24 rounded-xl border border-border bg-card px-4 py-2.5">
+              <dd className="font-serif text-2xl font-medium leading-none text-highlight">{c.v}</dd>
+              <dt className="mt-1 text-xs font-semibold text-muted-foreground">{c.t}</dt>
+            </div>
+          ))}
+        </dl>
       </header>
 
       <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 xl:gap-6">
@@ -126,9 +198,9 @@ function Niveles() {
               <Link
                 to="/especialidades"
                 search={{ nivel: n.id }}
-                className="group flex h-full flex-col overflow-hidden rounded-2xl bg-card transition-shadow focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-highlight"
+                className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card transition-colors hover:border-highlight focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-highlight"
               >
-                <span className={`block h-40 overflow-hidden xl:h-52 2xl:h-60 ${n.tono}`}>
+                <span className={`block h-40 overflow-hidden xl:h-48 2xl:h-56 ${n.tono}`}>
                   {n.foto ? (
                     <img
                       src={conBase(n.foto)}
@@ -145,7 +217,7 @@ function Niveles() {
                     />
                   )}
                 </span>
-                <span className="flex flex-1 flex-col gap-3 p-4 xl:p-6">
+                <span className="flex flex-1 flex-col gap-4 p-4 xl:p-5">
                   <span className="block">
                     <span className="block font-serif text-xl font-medium leading-snug xl:text-2xl">
                       {n.nombre}
@@ -156,29 +228,47 @@ function Niveles() {
                   </span>
                   <span className="mt-auto flex items-center justify-between gap-2 text-sm font-semibold">
                     {disponibles.length > 0 ? (
-                      <span className="rounded-full bg-mint px-2.5 py-1 text-xs text-mint-ink">
+                      <span className="rounded-full bg-highlight-soft px-2.5 py-1 text-xs text-highlight">
                         {disponibles.length}{" "}
                         {disponibles.length === 1 ? "disponible" : "disponibles"}
                       </span>
                     ) : (
-                      <span className="rounded-full bg-surface px-2.5 py-1 text-xs text-muted-foreground">
+                      <span className="rounded-full bg-ambar-soft px-2.5 py-1 text-xs text-ambar-ink">
                         {proximas.length} próximamente
                       </span>
                     )}
-                    <ArrowRight
-                      className="h-5 w-5 text-muted-foreground transition-transform group-hover:translate-x-1 group-hover:text-foreground"
-                      aria-hidden="true"
-                    />
+                    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-highlight text-highlight-foreground transition-transform group-hover:translate-x-0.5">
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </span>
                   </span>
                 </span>
               </Link>
             </li>
           );
         })}
+        <TarjetaTuEspecialidad />
       </ul>
     </div>
   );
 }
+
+const INCLUYE = [
+  {
+    icon: BookOpen,
+    titulo: "Mapa de la prueba",
+    texto: "Los ejes del temario oficial y cuántas preguntas salieron de cada uno.",
+  },
+  {
+    icon: ListChecks,
+    titulo: "Práctica por eje",
+    texto: "Rondas de 10 preguntas reales, con la explicación de cada respuesta.",
+  },
+  {
+    icon: Timer,
+    titulo: "Ensayos con reloj",
+    texto: "Una prueba completa con tiempo, para llegar sabiendo cómo te va.",
+  },
+];
 
 function VistaNivel({ nivel }: { nivel: Nivel }) {
   const actual = useEspecialidadElegida();
@@ -192,6 +282,10 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
   const LIMITE = 18;
   const recorta = !q && !todas && verProx.length > LIMITE;
   const conBuscador = proximas.length > 12;
+  const total = disponibles.reduce((t, s) => t + (s.resumen?.preguntas ?? 0), 0);
+  const unica = disponibles.length === 1;
+  // Con pocas especialidades el panel "Qué incluye" va debajo en una fila; con muchas, a un lado.
+  const lateral = disponibles.length > 4;
 
   const estudiar = (id: string) => {
     elegirEspecialidad(id);
@@ -199,33 +293,37 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
   };
 
   return (
-    <div className="mx-auto max-w-5xl animate-in space-y-8 duration-300 fade-in slide-in-from-right-4">
-      <div className="space-y-4">
-        <Link
-          to="/especialidades"
-          search={{}}
-          className="inline-flex items-center gap-1.5 text-sm font-semibold text-muted-foreground hover:text-foreground"
-        >
-          <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Todos los niveles
-        </Link>
+    <div className="animate-in space-y-6 duration-300 fade-in slide-in-from-right-4">
+      <Link
+        to="/especialidades"
+        search={{}}
+        className="inline-flex items-center gap-1.5 text-sm font-semibold text-muted-foreground hover:text-foreground"
+      >
+        <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Todos los niveles
+      </Link>
 
-        <header
-          className={`flex items-center justify-between gap-6 overflow-hidden rounded-2xl px-5 py-4 sm:px-7 ${nivel.tono}`}
-        >
-          <div className="space-y-2.5 py-1">
-            <h1 className="text-3xl leading-tight sm:text-4xl">{nivel.nombre}</h1>
-            <p className="max-w-[46ch] text-sm leading-6 text-foreground/75">{nivel.detalle}</p>
-            <p className="flex flex-wrap gap-2 text-xs font-semibold">
-              <span className="rounded-full bg-card px-2.5 py-1 text-mint-ink">
-                {disponibles.length} {disponibles.length === 1 ? "disponible" : "disponibles"}
+      <header className="overflow-hidden rounded-2xl bg-marino text-white md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] xl:grid-cols-[minmax(0,1fr)_minmax(0,34rem)]">
+        <div className="flex flex-col justify-center gap-4 p-6 sm:p-8 xl:p-10">
+          <span aria-hidden="true" className="h-1.5 w-12 rounded-full bg-ambar" />
+          <h1 className="text-4xl leading-tight sm:text-5xl">{nivel.nombre}</h1>
+          <p className="max-w-[48ch] text-base leading-7 text-white/85 xl:text-lg">
+            {nivel.detalle}
+          </p>
+          <p className="flex flex-wrap gap-2 text-sm font-semibold">
+            <span className="rounded-full bg-white px-3 py-1 text-marino">
+              {disponibles.length} {disponibles.length === 1 ? "disponible" : "disponibles"}
+            </span>
+            {total > 0 && (
+              <span className="rounded-full bg-white/15 px-3 py-1">{fmt(total)} preguntas</span>
+            )}
+            {proximas.length > 0 && (
+              <span className="rounded-full bg-ambar px-3 py-1 text-marino">
+                {proximas.length} próximamente
               </span>
-              {proximas.length > 0 && (
-                <span className="rounded-full bg-card/70 px-2.5 py-1 text-muted-foreground">
-                  {proximas.length} próximamente
-                </span>
-              )}
-            </p>
-          </div>
+            )}
+          </p>
+        </div>
+        <div className="relative hidden min-h-48 md:block">
           {nivel.foto ? (
             <img
               src={conBase(nivel.foto)}
@@ -233,64 +331,114 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
               loading="lazy"
               decoding="async"
               style={nivel.fotoEnfoque ? { objectPosition: nivel.fotoEnfoque } : undefined}
-              className="hidden h-28 w-44 rounded-xl object-cover md:block"
+              className="absolute inset-0 h-full w-full object-cover"
             />
           ) : (
-            <NivelArte id={nivel.id} className="hidden h-28 w-44 shrink-0 md:block" />
+            <NivelArte id={nivel.id} className="absolute inset-0 h-full w-full" />
           )}
-        </header>
+          <div
+            aria-hidden="true"
+            className="absolute inset-0"
+            style={{ background: "linear-gradient(to right, var(--marino) 0%, transparent 40%)" }}
+          />
+        </div>
+      </header>
+
+      <div
+        className={`grid items-start gap-8 ${lateral ? "xl:grid-cols-[minmax(0,1fr)_21rem]" : ""}`}
+      >
+        <section aria-labelledby="disp-titulo" className="space-y-4">
+          <h2 id="disp-titulo" className="text-2xl">
+            Disponibles ahora
+          </h2>
+          {disponibles.length === 0 ? (
+            <p className="rounded-2xl border border-border bg-card p-5 text-sm leading-6 text-muted-foreground">
+              Este nivel todavía no tiene banco de preguntas. Las asignaturas de más abajo llegan
+              pronto.
+            </p>
+          ) : (
+            <ul className={`grid gap-4 ${unica ? "" : "md:grid-cols-2"}`}>
+              {disponibles.map((s) => {
+                const esActual = s.id === actual;
+                const n = s.resumen?.preguntas ?? 0;
+                const ejes = s.resumen?.ejes ?? 0;
+                const rango =
+                  s.resumen && s.resumen.desde !== s.resumen.hasta
+                    ? `${s.resumen.desde}–${s.resumen.hasta}`
+                    : String(s.resumen?.hasta ?? "");
+                return (
+                  <li
+                    key={s.id}
+                    className={`flex flex-col gap-4 rounded-2xl border bg-card p-5 ${
+                      unica ? "sm:flex-row sm:items-center sm:justify-between sm:gap-8" : ""
+                    } ${esActual ? "border-highlight" : "border-border"}`}
+                  >
+                    <div className="flex min-w-0 items-start gap-4">
+                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-highlight-soft text-highlight">
+                        <GraduationCap className="h-5 w-5" aria-hidden="true" />
+                      </span>
+                      <div className="min-w-0">
+                        <h3 className="text-xl leading-snug">{s.name}</h3>
+                        <p className="mt-1 flex flex-wrap gap-x-3 gap-y-0.5 text-sm text-muted-foreground">
+                          <span>{fmt(n)} preguntas</span>
+                          <span>{ejes} ejes</span>
+                          {rango && <span>ECEP {rango}</span>}
+                        </p>
+                      </div>
+                    </div>
+                    <div
+                      className={`flex items-center gap-3 ${unica ? "shrink-0 justify-between sm:justify-end" : "mt-auto"}`}
+                    >
+                      {esActual && (
+                        <span className="inline-flex items-center gap-1 text-sm font-semibold text-highlight">
+                          <Check className="h-4 w-4" aria-hidden="true" /> Estudiando
+                        </span>
+                      )}
+                      <Button
+                        variant={esActual ? "outline" : "highlight"}
+                        className={`h-10 rounded-xl px-5 ${unica ? "" : "flex-1"}`}
+                        onClick={() => estudiar(s.id)}
+                      >
+                        {esActual ? "Seguir" : "Estudiar"} <ArrowRight />
+                      </Button>
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </section>
+
+        <aside
+          aria-labelledby="incluye-titulo"
+          className={`space-y-4 rounded-2xl border border-border bg-card p-5 ${lateral ? "xl:sticky xl:top-24" : ""}`}
+        >
+          <h2 id="incluye-titulo" className="text-xl">
+            Qué incluye cada especialidad
+          </h2>
+          <ul className={`grid gap-4 sm:grid-cols-3 ${lateral ? "xl:grid-cols-1" : ""}`}>
+            {INCLUYE.map(({ icon: Icon, titulo, texto }) => (
+              <li key={titulo} className="flex items-start gap-3">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-ambar-soft text-ambar-ink">
+                  <Icon className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <span className="block">
+                  <span className="block font-semibold leading-snug">{titulo}</span>
+                  <span className="mt-0.5 block text-sm leading-6 text-muted-foreground">
+                    {texto}
+                  </span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </aside>
       </div>
 
-      <section aria-labelledby="disp-titulo" className="space-y-4">
-        <h2 id="disp-titulo" className="text-2xl">
-          Disponibles ahora
-        </h2>
-        {disponibles.length === 0 ? (
-          <p className="rounded-2xl bg-card p-5 text-sm leading-6 text-muted-foreground">
-            Este nivel todavía no tiene banco de preguntas. Las asignaturas de más abajo llegan
-            pronto.
-          </p>
-        ) : (
-          <ul className="divide-y divide-border overflow-hidden rounded-2xl bg-card">
-            {disponibles.map((s) => {
-              const c = getStudyContent(s.id);
-              const esActual = s.id === actual;
-              const n = s.resumen?.preguntas ?? c.puntuables.length;
-              const ejes = s.resumen?.ejes ?? c.areas.length;
-              return (
-                <li
-                  key={s.id}
-                  className="flex flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:gap-6 sm:px-5"
-                >
-                  <div className="min-w-0">
-                    <h3 className="text-xl leading-snug">{s.name}</h3>
-                    <p className="mt-0.5 text-sm text-muted-foreground">
-                      {s.level} · {n} preguntas · {ejes} ejes
-                    </p>
-                  </div>
-                  <div className="flex shrink-0 items-center gap-3">
-                    {esActual && (
-                      <span className="inline-flex items-center gap-1 text-sm font-semibold text-highlight">
-                        <Check className="h-4 w-4" aria-hidden="true" /> Estudiando
-                      </span>
-                    )}
-                    <Button
-                      variant={esActual ? "outline" : "highlight"}
-                      className="h-10 rounded-xl px-4"
-                      onClick={() => estudiar(s.id)}
-                    >
-                      {esActual ? "Seguir" : "Estudiar"} <ArrowRight />
-                    </Button>
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-      </section>
-
       {proximas.length > 0 && (
-        <section aria-labelledby="prox-titulo" className="space-y-4">
+        <section
+          aria-labelledby="prox-titulo"
+          className="space-y-4 rounded-2xl border border-border bg-card p-5 sm:p-6"
+        >
           <div className="flex flex-wrap items-center justify-between gap-3">
             <h2 id="prox-titulo" className="text-2xl">
               Próximamente
@@ -307,7 +455,7 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
                   value={busca}
                   onChange={(e) => setBusca(e.target.value)}
                   placeholder="Buscar"
-                  className="h-10 w-full rounded-xl border border-border bg-card pl-10 pr-3 text-sm outline-none focus-visible:border-highlight focus-visible:ring-2 focus-visible:ring-highlight/30"
+                  className="h-10 w-full rounded-xl border border-border bg-background pl-10 pr-3 text-sm outline-none focus-visible:border-highlight focus-visible:ring-2 focus-visible:ring-highlight/30"
                 />
               </label>
             )}
@@ -319,8 +467,9 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
               {(recorta ? verProx.slice(0, LIMITE) : verProx).map((t) => (
                 <li
                   key={t}
-                  className="rounded-full border border-border bg-card px-3.5 py-1.5 text-sm text-muted-foreground"
+                  className="flex items-center gap-2 rounded-full border border-border bg-background px-3.5 py-1.5 text-sm text-muted-foreground"
                 >
+                  <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-ambar" />
                   {t}
                 </li>
               ))}
@@ -329,7 +478,7 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
                   <button
                     type="button"
                     onClick={() => setTodas(true)}
-                    className="px-1 py-1.5 text-sm font-semibold underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+                    className="px-1 py-1.5 text-sm font-semibold text-highlight underline underline-offset-4 hover:decoration-2"
                   >
                     Ver las {verProx.length - LIMITE} restantes
                   </button>
