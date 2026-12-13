@@ -248,22 +248,351 @@
   --tono: oklch(0.68 0.21 25);
 }
 
-/* Cambio de modo claro/oscuro: fundido suave en vez de un salto. */
-::view-transition-old(root),
-::view-transition-new(root) {
-  animation-duration: 380ms;
-  animation-timing-function: ease;
+/* Cambio de modo claro/oscuro: los colores del sistema se registran como colores animables y
+   se mueven todos a la vez (la página entera se funde, sin que cada pieza cambie por su cuenta). */
+@property --background {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.978 0.005 250);
 }
-html.tema-anim *,
-html.tema-anim *::before,
-html.tema-anim *::after {
+@property --surface {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.953 0.009 250);
+}
+@property --foreground {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.27 0.06 262);
+}
+@property --card {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(1 0 0);
+}
+@property --card-foreground {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.27 0.06 262);
+}
+@property --popover {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(1 0 0);
+}
+@property --popover-foreground {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.27 0.06 262);
+}
+@property --primary {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.27 0.06 262);
+}
+@property --primary-foreground {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.99 0.003 200);
+}
+@property --primary-soft {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.945 0.025 262);
+}
+@property --secondary {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.953 0.009 250);
+}
+@property --secondary-foreground {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.27 0.06 262);
+}
+@property --muted {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.955 0.008 250);
+}
+@property --muted-foreground {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.48 0.03 255);
+}
+@property --accent {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.945 0.015 255);
+}
+@property --accent-foreground {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.27 0.06 262);
+}
+@property --sky {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.947 0.025 235);
+}
+@property --sky-ink {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.42 0.08 240);
+}
+@property --sun {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.955 0.055 92);
+}
+@property --sun-ink {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.42 0.07 75);
+}
+@property --mint {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.947 0.04 160);
+}
+@property --mint-ink {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.4 0.08 160);
+}
+@property --rose {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.947 0.03 20);
+}
+@property --rose-ink {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.46 0.12 20);
+}
+@property --lilac {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.945 0.028 290);
+}
+@property --lilac-ink {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.44 0.09 290);
+}
+@property --highlight {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.39 0.19 263);
+}
+@property --marino {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.27 0.06 262);
+}
+@property --ambar {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.77 0.16 80);
+}
+@property --ambar-soft {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.96 0.055 90);
+}
+@property --ambar-ink {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.42 0.09 70);
+}
+@property --highlight-foreground {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.995 0 0);
+}
+@property --flame {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.6 0.17 50);
+}
+@property --highlight-soft {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.94 0.035 265);
+}
+@property --destructive {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.55 0.2 27);
+}
+@property --destructive-foreground {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.99 0.005 27);
+}
+@property --success {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.5 0.12 155);
+}
+@property --success-foreground {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.99 0.005 149);
+}
+@property --warning {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.7686 0.1647 70.08);
+}
+@property --warning-foreground {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.28 0.06 60);
+}
+@property --border {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.915 0.012 255);
+}
+@property --input {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.84 0.018 255);
+}
+@property --ring {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.39 0.19 263);
+}
+@property --chart-1 {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.27 0.06 262);
+}
+@property --chart-2 {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.39 0.19 263);
+}
+@property --chart-3 {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.5 0.12 155);
+}
+@property --chart-4 {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.55 0.2 27);
+}
+@property --chart-5 {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.48 0.02 220);
+}
+@property --sidebar {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(1 0 0);
+}
+@property --sidebar-foreground {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.27 0.06 262);
+}
+@property --sidebar-primary {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.27 0.06 262);
+}
+@property --sidebar-primary-foreground {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.99 0.003 200);
+}
+@property --sidebar-accent {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.945 0.015 255);
+}
+@property --sidebar-accent-foreground {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.27 0.06 262);
+}
+@property --sidebar-border {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.915 0.012 255);
+}
+@property --sidebar-ring {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: oklch(0.39 0.19 263);
+}
+html.tema-anim {
   transition:
-    background-color 350ms ease,
-    color 350ms ease,
-    border-color 350ms ease,
-    fill 350ms ease,
-    stroke 350ms ease,
-    box-shadow 350ms ease !important;
+    --background 400ms ease,
+    --surface 400ms ease,
+    --foreground 400ms ease,
+    --card 400ms ease,
+    --card-foreground 400ms ease,
+    --popover 400ms ease,
+    --popover-foreground 400ms ease,
+    --primary 400ms ease,
+    --primary-foreground 400ms ease,
+    --primary-soft 400ms ease,
+    --secondary 400ms ease,
+    --secondary-foreground 400ms ease,
+    --muted 400ms ease,
+    --muted-foreground 400ms ease,
+    --accent 400ms ease,
+    --accent-foreground 400ms ease,
+    --sky 400ms ease,
+    --sky-ink 400ms ease,
+    --sun 400ms ease,
+    --sun-ink 400ms ease,
+    --mint 400ms ease,
+    --mint-ink 400ms ease,
+    --rose 400ms ease,
+    --rose-ink 400ms ease,
+    --lilac 400ms ease,
+    --lilac-ink 400ms ease,
+    --highlight 400ms ease,
+    --marino 400ms ease,
+    --ambar 400ms ease,
+    --ambar-soft 400ms ease,
+    --ambar-ink 400ms ease,
+    --highlight-foreground 400ms ease,
+    --flame 400ms ease,
+    --highlight-soft 400ms ease,
+    --destructive 400ms ease,
+    --destructive-foreground 400ms ease,
+    --success 400ms ease,
+    --success-foreground 400ms ease,
+    --warning 400ms ease,
+    --warning-foreground 400ms ease,
+    --border 400ms ease,
+    --input 400ms ease,
+    --ring 400ms ease,
+    --chart-1 400ms ease,
+    --chart-2 400ms ease,
+    --chart-3 400ms ease,
+    --chart-4 400ms ease,
+    --chart-5 400ms ease,
+    --sidebar 400ms ease,
+    --sidebar-foreground 400ms ease,
+    --sidebar-primary 400ms ease,
+    --sidebar-primary-foreground 400ms ease,
+    --sidebar-accent 400ms ease,
+    --sidebar-accent-foreground 400ms ease,
+    --sidebar-border 400ms ease,
+    --sidebar-ring 400ms ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  html.tema-anim {
+    transition: none;
+  }
 }
 
 @layer base {

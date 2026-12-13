@@ -7,6 +7,8 @@ export const CLAVE_TEMA = "deprofe.tema.v1";
 export const SCRIPT_TEMA =
   'try{if(localStorage.getItem("deprofe.tema.v1")==="oscuro")document.documentElement.classList.add("dark")}catch(_){}';
 
+let temporizador = 0;
+
 export function useTema() {
   // Parte en claro (igual que el HTML estático) y se corrige al hidratar, sin desajustes.
   const [oscuro, setOscuro] = useState(false);
@@ -16,22 +18,11 @@ export function useTema() {
   const alternar = () => {
     const raiz = document.documentElement;
     const siguiente = !raiz.classList.contains("dark");
-    const aplicar = () => raiz.classList.toggle("dark", siguiente);
-    const sinMovimiento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const conTransicion = (
-      document as Document & { startViewTransition?: (cb: () => void) => unknown }
-    ).startViewTransition;
-    if (sinMovimiento) {
-      aplicar();
-    } else if (conTransicion) {
-      // La página entera se funde de un modo al otro (incluido el logo).
-      conTransicion.call(document, aplicar);
-    } else {
-      // Sin esa función, los colores se suavizan un instante.
-      raiz.classList.add("tema-anim");
-      aplicar();
-      window.setTimeout(() => raiz.classList.remove("tema-anim"), 450);
-    }
+    // Durante un instante los colores del sistema se animan juntos (ver «tema-anim» en styles.css).
+    raiz.classList.add("tema-anim");
+    raiz.classList.toggle("dark", siguiente);
+    window.clearTimeout(temporizador);
+    temporizador = window.setTimeout(() => raiz.classList.remove("tema-anim"), 600);
     setOscuro(siguiente);
     try {
       localStorage.setItem(CLAVE_TEMA, siguiente ? "oscuro" : "claro");
