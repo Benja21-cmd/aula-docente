@@ -95,6 +95,18 @@ function Portada() {
             Practica con preguntas de ediciones anteriores de la ECEP, rinde ensayos con reloj y lee
             la explicación de cada respuesta.
           </p>
+          <ul className="flex flex-wrap gap-x-5 gap-y-2 pt-1 text-sm font-semibold text-white/90">
+            {[
+              { icon: BookOpen, t: "Preguntas reales 2017–2024" },
+              { icon: Timer, t: "Ensayos con reloj" },
+              { icon: ListChecks, t: "Explicación paso a paso" },
+            ].map(({ icon: Icon, t }) => (
+              <li key={t} className="flex items-center gap-2">
+                <Icon className="h-4 w-4 text-ambar" aria-hidden="true" />
+                {t}
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
       <div className="relative h-44 sm:h-56 md:h-auto md:min-h-[16rem] xl:min-h-[19rem]">
@@ -193,14 +205,17 @@ function Niveles() {
       <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 xl:gap-6">
         {NIVELES.map((n) => {
           const { disponibles, proximas } = delNivel(n.id);
+          const hay = disponibles.length > 0;
           return (
             <li key={n.id}>
               <Link
                 to="/especialidades"
                 search={{ nivel: n.id }}
-                className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card transition-colors hover:border-highlight focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-highlight"
+                className="group flex h-full overflow-hidden rounded-2xl border border-border bg-card transition-colors hover:border-highlight focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-highlight sm:flex-col"
               >
-                <span className={`block h-40 overflow-hidden xl:h-48 2xl:h-56 ${n.tono}`}>
+                <span
+                  className={`relative block w-32 shrink-0 overflow-hidden sm:h-48 sm:w-auto xl:h-52 2xl:h-60 ${n.tono}`}
+                >
                   {n.foto ? (
                     <img
                       src={conBase(n.foto)}
@@ -216,27 +231,36 @@ function Niveles() {
                       className="h-full w-full transition-transform duration-500 group-hover:scale-105"
                     />
                   )}
+                  <span
+                    className={`absolute left-3 top-3 hidden rounded-full px-2.5 py-1 text-xs font-bold sm:block ${
+                      hay ? "bg-white text-marino" : "bg-ambar text-marino"
+                    }`}
+                  >
+                    {hay
+                      ? `${disponibles.length} ${disponibles.length === 1 ? "disponible" : "disponibles"}`
+                      : `${proximas.length} próximamente`}
+                  </span>
                 </span>
-                <span className="flex flex-1 flex-col gap-4 p-4 xl:p-5">
+                <span className="flex min-w-0 flex-1 flex-col gap-3 p-4 xl:p-5">
                   <span className="block">
-                    <span className="block font-serif text-xl font-medium leading-snug xl:text-2xl">
+                    <span className="block font-serif text-xl font-medium leading-snug transition-colors group-hover:text-highlight xl:text-2xl">
                       {n.nombre}
                     </span>
                     <span className="mt-1 block text-sm leading-6 text-muted-foreground xl:text-base xl:leading-7">
                       {n.detalle}
                     </span>
                   </span>
-                  <span className="mt-auto flex items-center justify-between gap-2 text-sm font-semibold">
-                    {disponibles.length > 0 ? (
-                      <span className="rounded-full bg-highlight-soft px-2.5 py-1 text-xs text-highlight">
-                        {disponibles.length}{" "}
-                        {disponibles.length === 1 ? "disponible" : "disponibles"}
-                      </span>
-                    ) : (
-                      <span className="rounded-full bg-ambar-soft px-2.5 py-1 text-xs text-ambar-ink">
-                        {proximas.length} próximamente
-                      </span>
-                    )}
+                  <span className="mt-auto flex items-center justify-between gap-2 text-sm font-bold">
+                    <span
+                      className={`rounded-full px-2.5 py-1 text-xs sm:hidden ${
+                        hay ? "bg-highlight-soft text-highlight" : "bg-ambar-soft text-ambar-ink"
+                      }`}
+                    >
+                      {hay ? `${disponibles.length} disp.` : `${proximas.length} pronto`}
+                    </span>
+                    <span className="hidden text-highlight sm:inline">
+                      {hay ? "Ver especialidades" : "Ver qué llega"}
+                    </span>
                     <span className="flex h-9 w-9 items-center justify-center rounded-full bg-highlight text-highlight-foreground transition-transform group-hover:translate-x-0.5">
                       <ArrowRight className="h-4 w-4" aria-hidden="true" />
                     </span>
@@ -369,26 +393,36 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
                 return (
                   <li
                     key={s.id}
-                    className={`flex flex-col gap-4 rounded-2xl border bg-card p-5 ${
-                      unica ? "sm:flex-row sm:items-center sm:justify-between sm:gap-8" : ""
-                    } ${esActual ? "border-highlight" : "border-border"}`}
+                    className={`flex flex-col gap-5 rounded-2xl border bg-card p-5 ${
+                      unica ? "lg:flex-row lg:items-center lg:justify-between lg:gap-8" : ""
+                    } ${esActual ? "border-highlight ring-1 ring-highlight" : "border-border"}`}
                   >
-                    <div className="flex min-w-0 items-start gap-4">
-                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-highlight-soft text-highlight">
-                        <GraduationCap className="h-5 w-5" aria-hidden="true" />
-                      </span>
-                      <div className="min-w-0">
-                        <h3 className="text-xl leading-snug">{s.name}</h3>
-                        <p className="mt-1 flex flex-wrap gap-x-3 gap-y-0.5 text-sm text-muted-foreground">
-                          <span>{fmt(n)} preguntas</span>
-                          <span>{ejes} ejes</span>
-                          {rango && <span>ECEP {rango}</span>}
-                        </p>
+                    <div className="min-w-0 space-y-4">
+                      <div className="flex items-start gap-3">
+                        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-highlight-soft text-highlight">
+                          <GraduationCap className="h-5 w-5" aria-hidden="true" />
+                        </span>
+                        <div className="min-w-0">
+                          <h3 className="text-xl leading-snug">{s.name}</h3>
+                          <p className="text-sm text-muted-foreground">{s.level}</p>
+                        </div>
                       </div>
+                      <dl className="grid grid-cols-3 divide-x divide-border rounded-xl bg-background py-2.5 text-center">
+                        {[
+                          { v: fmt(n), t: "preguntas" },
+                          { v: String(ejes), t: "ejes" },
+                          { v: rango, t: "años ECEP" },
+                        ].map((c) => (
+                          <div key={c.t} className="px-2">
+                            <dd className="font-serif text-lg font-medium leading-tight text-highlight">
+                              {c.v}
+                            </dd>
+                            <dt className="text-xs text-muted-foreground">{c.t}</dt>
+                          </div>
+                        ))}
+                      </dl>
                     </div>
-                    <div
-                      className={`flex items-center gap-3 ${unica ? "shrink-0 justify-between sm:justify-end" : "mt-auto"}`}
-                    >
+                    <div className={`flex items-center gap-3 ${unica ? "lg:shrink-0" : "mt-auto"}`}>
                       {esActual && (
                         <span className="inline-flex items-center gap-1 text-sm font-semibold text-highlight">
                           <Check className="h-4 w-4" aria-hidden="true" /> Estudiando
@@ -396,7 +430,7 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
                       )}
                       <Button
                         variant={esActual ? "outline" : "highlight"}
-                        className={`h-10 rounded-xl px-5 ${unica ? "" : "flex-1"}`}
+                        className={`h-11 rounded-xl px-5 ${unica ? "flex-1 lg:flex-none" : "flex-1"}`}
                         onClick={() => estudiar(s.id)}
                       >
                         {esActual ? "Seguir" : "Estudiar"} <ArrowRight />

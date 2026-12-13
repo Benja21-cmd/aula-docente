@@ -1,34 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useHidratado } from "@/hooks/use-hidratado";
-import {
-  ArrowRight,
-  BookOpen,
-  Boxes,
-  Briefcase,
-  Calculator,
-  Check,
-  ChevronDown,
-  ClipboardList,
-  Coins,
-  Compass,
-  FileSignature,
-  GraduationCap,
-  Landmark,
-  Lightbulb,
-  Newspaper,
-  PenLine,
-  Sigma,
-  Triangle,
-  ChartColumn,
-  FlaskConical,
-  QrCode,
-  ShieldAlert,
-  Truck,
-  UserMinus,
-  Users,
-  Warehouse,
-} from "lucide-react";
-import { useEffect, useRef, useState, type ComponentType } from "react";
+import { ArrowRight, Check, ChevronDown } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import { ICONOS } from "@/components/ecep/iconosEje";
 import { texto } from "@/lib/busqueda";
 import { useContenido } from "@/lib/especialidad";
 import { Cargando, ContentEmpty } from "@/components/ContentEmpty";
@@ -71,31 +45,6 @@ export const Route = createFileRoute("/biblioteca")({
   }),
   component: BibliotecaPage,
 });
-
-const ICONOS: Record<Area["icono"], ComponentType<{ className?: string }>> = {
-  warehouse: Warehouse,
-  boxes: Boxes,
-  clipboard: ClipboardList,
-  truck: Truck,
-  barcode: QrCode,
-  shield: ShieldAlert,
-  briefcase: Briefcase,
-  graduation: GraduationCap,
-  compass: Compass,
-  landmark: Landmark,
-  contract: FileSignature,
-  calculator: Calculator,
-  userMinus: UserMinus,
-  users: Users,
-  coins: Coins,
-  book: BookOpen,
-  newspaper: Newspaper,
-  pen: PenLine,
-  sigma: Sigma,
-  triangle: Triangle,
-  chart: ChartColumn,
-  flask: FlaskConical,
-};
 
 function BibliotecaPage() {
   const buscado = Route.useSearch();
