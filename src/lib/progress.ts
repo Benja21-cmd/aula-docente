@@ -32,6 +32,10 @@ export interface EnsayoGuardado {
   segundos: number;
   /** Segundos que se pasó en cada pregunta (id de la pregunta), si se midieron. */
   tiempos?: Record<string, number>;
+  /** Alternativa elegida en cada pregunta (las que quedaron en blanco no aparecen), para volver a ver el ensayo. */
+  resp?: Record<string, number>;
+  /** Orden en que se mostraron las alternativas de las preguntas que volvieron por haberse fallado. */
+  ordenes?: Record<string, number[]>;
   porArea: Partial<Record<AreaId, [number, number]>>;
 }
 

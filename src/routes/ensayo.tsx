@@ -6,6 +6,7 @@ import {
   ArrowRight,
   Check,
   ChevronDown,
+  ClipboardList,
   Flag,
   Grid3x3,
   Minus,
@@ -33,7 +34,13 @@ import { compartir } from "@/lib/compartir";
 import { armarEnsayoGuiado, vistaPrevia, type PlanEnsayo } from "@/lib/ensayoGuiado";
 import { estimarPuntaje, TRAMOS } from "@/lib/puntaje";
 import { textoPlano } from "@/lib/matematica";
-import { delEspecialidad, guardarEnsayo, registrarRespuesta, useProgreso } from "@/lib/progress";
+import {
+  delEspecialidad,
+  guardarEnsayo,
+  registrarRespuesta,
+  useProgreso,
+  type EnsayoGuardado,
+} from "@/lib/progress";
 
 export const Route = createFileRoute("/ensayo")({
   validateSearch: (search: {
@@ -120,10 +127,41 @@ function Ensayo({ c, anioInicial }: { c: Contenido; anioInicial: number | undefi
         respuestas: Record<string, number>;
         segundos: number;
         tiempos: Record<string, number>;
+        vista?: { fecha: number; anterior: EnsayoGuardado | undefined };
       })
     | null
   >(null);
   const [activo, setActivo] = useState<Sesion | null>(null);
+  const ultimo = ultimoVisible(progreso.ensayos, c);
+
+  /** Vuelve a abrir el último ensayo con lo que se respondió, sin guardarlo de nuevo. */
+  const verUltimo = () => {
+    const e = progreso.ensayos[0];
+    if (!e || !ultimo) return;
+    setActivo(null);
+    setRendido({
+      origen:
+        e.tipo === "anio" && typeof e.anio === "number"
+          ? { tipo: "anio", anio: e.anio }
+          : {
+              tipo: "guiado",
+              plan: {
+                preguntas: ultimo,
+                ordenes: e.ordenes ?? {},
+                falladas: e.plan?.falladas ?? 0,
+                nuevas: e.plan?.nuevas ?? 0,
+                repaso: e.plan?.repaso ?? 0,
+                etapa: e.tipo === "diagnostico" ? "diagnostico" : "guiado",
+              },
+            },
+      preguntas: ultimo,
+      ordenes: e.ordenes ?? {},
+      respuestas: e.resp ?? {},
+      segundos: e.segundos,
+      tiempos: e.tiempos ?? {},
+      vista: { fecha: e.fecha, anterior: progreso.ensayos[1] },
+    });
+  };
 
   const empezarGuiado = () => {
     const plan = armarEnsayoGuiado(progreso, c);
@@ -164,6 +202,8 @@ function Ensayo({ c, anioInicial }: { c: Contenido; anioInicial: number | undefi
       c={c}
       anioInicial={anioInicial}
       alEmpezarGuiado={empezarGuiado}
+      ultimo={progreso.ensayos[0]}
+      alVerUltimo={ultimo ? verUltimo : undefined}
       alEmpezarAnio={(anio) =>
         setActivo({
           origen: { tipo: "anio", anio },
@@ -173,6 +213,20 @@ function Ensayo({ c, anioInicial }: { c: Contenido; anioInicial: number | undefi
       }
     />
   );
+}
+
+/** Las preguntas del último ensayo, si se guardó lo respondido y todas siguen en el banco. */
+function ultimoVisible(ensayos: EnsayoGuardado[], c: Contenido): Pregunta[] | null {
+  const e = ensayos[0];
+  if (!e?.resp || !e.ids?.length) return null;
+  const porId = new Map(c.questions.map((q) => [q.id, q]));
+  const preguntas: Pregunta[] = [];
+  for (const id of e.ids) {
+    const q = porId.get(id);
+    if (!q) return null;
+    preguntas.push(q);
+  }
+  return preguntas;
 }
 
 function nombreOrigen(o: Origen) {
@@ -185,11 +239,15 @@ function Portada({
   anioInicial,
   alEmpezarGuiado,
   alEmpezarAnio,
+  ultimo,
+  alVerUltimo,
 }: {
   c: Contenido;
   anioInicial: number | undefined;
   alEmpezarGuiado: () => void;
   alEmpezarAnio: (anio: number) => void;
+  ultimo: EnsayoGuardado | undefined;
+  alVerUltimo: (() => void) | undefined;
 }) {
   const progreso = delEspecialidad(useProgreso(), c.id);
   const [sel, setSel] = useState<"guiado" | number>(
@@ -364,6 +422,37 @@ function Portada({
           <Play /> Comenzar ensayo
         </Button>
       </section>
+
+      {ultimo && alVerUltimo && (
+        <button
+          type="button"
+          onClick={alVerUltimo}
+          className="group/ult flex w-full cursor-pointer items-center gap-4 rounded-2xl border-2 border-border bg-card p-4 text-left transition-colors hover:border-highlight hover:bg-highlight-soft"
+        >
+          <span
+            aria-hidden="true"
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-highlight-soft text-highlight transition-colors group-hover/ult:bg-highlight group-hover/ult:text-highlight-foreground"
+          >
+            <ClipboardList className="h-5 w-5" />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block text-lg font-bold leading-snug">Ver mi último ensayo</span>
+            <span className="block text-sm text-muted-foreground">
+              {ultimo.correctas} de {ultimo.total} correctas ·{" "}
+              {new Date(ultimo.fecha).toLocaleDateString("es-CL", {
+                day: "2-digit",
+                month: "2-digit",
+                year: "numeric",
+              })}{" "}
+              · hoja de respuestas y revisión pregunta por pregunta
+            </span>
+          </span>
+          <ArrowRight
+            className="h-5 w-5 shrink-0 text-muted-foreground transition-transform group-hover/ult:translate-x-0.5 group-hover/ult:text-highlight"
+            aria-hidden="true"
+          />
+        </button>
+      )}
     </div>
   );
 }
@@ -612,6 +701,7 @@ function Resultados({
   respuestas,
   segundos,
   tiempos,
+  vista,
   alSiguiente,
   alReiniciar,
 }: Sesion & {
@@ -619,6 +709,8 @@ function Resultados({
   respuestas: Record<string, number>;
   segundos: number;
   tiempos: Record<string, number>;
+  /** Si se está volviendo a ver un ensayo ya guardado: no se guarda otra vez. */
+  vista?: { fecha: number; anterior: EnsayoGuardado | undefined };
   alSiguiente: () => void;
   alReiniciar: () => void;
 }) {
@@ -630,7 +722,7 @@ function Resultados({
   const [soloErrores, setSoloErrores] = useState(false);
   const [aviso, setAviso] = useState<string | null>(null);
   // El ensayo anterior se lee antes de guardar este.
-  const previo = useRef(progreso.ensayos[0]);
+  const previo = useRef(vista ? vista.anterior : progreso.ensayos[0]);
 
   const correctas = preguntas.filter((q) => respuestas[q.id] === q.c).length;
   const cuenta = useCuenta(correctas);
@@ -655,6 +747,10 @@ function Resultados({
   useEffect(() => {
     if (guardado.current) return;
     guardado.current = true;
+    if (vista) {
+      setListo(true);
+      return;
+    }
     // Las respondidas alimentan «Mis errores» y el dominio, sin sumar XP dos veces.
     for (const q of preguntas) {
       const r = respuestas[q.id];
@@ -685,11 +781,13 @@ function Resultados({
         correctas,
         segundos,
         tiempos,
+        resp: respuestas,
+        ...(Object.keys(ordenes).length ? { ordenes } : {}),
         porArea,
       }),
     );
     setListo(true);
-  }, [preguntas, respuestas, origen, correctas, segundos, tiempos, porArea, c.id]);
+  }, [preguntas, respuestas, origen, correctas, segundos, tiempos, porArea, c.id, vista, ordenes]);
 
   useEffect(() => {
     window.scrollTo({ top: 0 });
@@ -727,7 +825,7 @@ function Resultados({
   const [filaAbierta, setFilaAbierta] = useState<string | null>(null);
   const [intento] = useState(() => progreso.ensayos.length + 1);
   const [fechaTexto] = useState(() =>
-    new Date().toLocaleString("es-CL", {
+    new Date(vista?.fecha ?? Date.now()).toLocaleString("es-CL", {
       day: "2-digit",
       month: "2-digit",
       year: "numeric",
