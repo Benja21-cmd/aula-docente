@@ -1,0 +1,6823 @@
+[
+ {
+  "id": "mqu-2017-01",
+  "y": 2017,
+  "n": 1,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-01.webp"
+  ],
+  "v": "ok",
+  "s": "En 2° Medio, un profesor utilizará el enfoque de Ciencia, Tecnología y Sociedad (CTS) en su clase de Química Orgánica.\n¿Cuál de las siguientes actividades propicia el enfoque CTS en dicha clase?",
+  "o": [
+   "Experimentos con materiales orgánicos cotidianos para probar sus propiedades físicas.",
+   "Un listado de aplicaciones tecnológicas de Química Orgánica en un contexto cotidiano.",
+   "Una búsqueda de investigaciones actuales en las que se utilice la Química Orgánica en aplicaciones cotidianas.",
+   "Una demostración de materias primas orgánicas que se emplean para sintetizar compuestos químicos de uso cotidiano."
+  ]
+ },
+ {
+  "id": "mqu-2017-02",
+  "y": 2017,
+  "n": 2,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-02.webp"
+  ],
+  "v": "ok",
+  "s": "Un docente está trabajando con sus estudiantes de 3° Medio el concepto de calor específico, en el contexto de la unidad Calor y temperatura.\n¿Cuál de los siguientes ejemplos cotidianos permite introducir este concepto?",
+  "o": [
+   "Al sacar una lata de bebida que ha estado dentro del refrigerador por largo tiempo, se forman gotas de agua sobre su superficie.",
+   "Por más fuerte que sea la llama aplicada, la temperatura de una olla con agua hirviendo no aumentará mientras quede agua en la olla.",
+   "Después de un rato de servir una cazuela, la papa está aún muy caliente para comerla, mientras que la carne se puede comer sin problemas.",
+   "Al dejar al sol una botella pintada de negro y otra similar pintada de blanco, ambas con agua en su interior, la de color negro alcanza una temperatura mayor que la de color blanco."
+  ]
+ },
+ {
+  "id": "mqu-2017-03",
+  "y": 2017,
+  "n": 3,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-03.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuáles de las experiencias deben seleccionar los estudiantes para identificar la influencia del o los factores que modifican la velocidad de reacción?",
+  "o": [
+   "I, II y III",
+   "I, III y IV",
+   "III, IV y V",
+   "IV, V y VI"
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2017-03.webp"
+  ],
+  "pre": "Un profesor, dentro de la unidad de Cinética química, debe proponer a sus estudiantes una situación práctica que les permita deducir la influencia de ciertos factores en la velocidad de una reacción. Para ello, utiliza como ejemplo la reacción entre el agua, el vinagre y las pastillas antiácidas efervescentes en seis experiencias distintas según lo descrito en la siguiente tabla:",
+  "g": "mqu-r2017-03",
+  "rep": [
+   2017,
+   2018
+  ]
+ },
+ {
+  "id": "mqu-2017-04",
+  "y": 2017,
+  "n": 4,
+  "a": "reacciones",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-04.webp"
+  ],
+  "v": "ok",
+  "s": "En el contexto de la enseñanza de la química de polímeros en 4° Medio, ¿cuál de las siguientes opciones sería una secuencia que va desde lo general a lo más particular?",
+  "o": [
+   "Mostrar ejemplos de monómeros, explicar cómo se forman los polímeros por medio de las reacciones químicas correspondientes y luego ejemplificar con polímeros naturales y artificiales que se utilicen en la vida cotidiana.",
+   "Comenzar con ejemplos de polímeros que se emplean en la vida cotidiana (naturales y artificiales), luego explicar la formación de polímeros por medio de las reacciones químicas correspondientes y finalmente explicar qué son los monómeros.",
+   "Ejemplificar con polímeros naturales y artificiales que se utilizan cotidianamente y a partir de ellos identificar las unidades monoméricas; luego explicar la formación de estos polímeros por medio de las reacciones químicas correspondientes.",
+   "Ejemplificar las reacciones químicas que forman los polímeros de uso cotidiano y sus monómeros y luego solicitar que por analogía con los ejemplos encuentren otros polímeros de uso cotidiano y desarrollen sus reacciones químicas."
+  ]
+ },
+ {
+  "id": "mqu-2017-05",
+  "y": 2017,
+  "n": 5,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-05.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué aprendizaje previo es necesario desarrollar en los estudiantes para que aprendan el concepto de serie radiactiva?",
+  "o": [
+   "La estructura del núcleo atómico.",
+   "La constitución atómica de la materia.",
+   "La estructura electrónica de los átomos.",
+   "La composición isotópica de un elemento."
+  ]
+ },
+ {
+  "id": "mqu-2017-06",
+  "y": 2017,
+  "n": 6,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-06.webp"
+  ],
+  "v": "ok",
+  "s": "Durante una clase sobre radiactividad, los estudiantes realizan una investigación para explicar la presencia de hierro en las estrellas más antiguas.\n¿Cuál de los siguientes aprendizajes previos requieren los estudiantes para realizar la actividad?",
+  "o": [
+   "Relación de equivalencia entre masa y energía.",
+   "Transmutación nuclear.",
+   "Fusión nuclear.",
+   "Fisión nuclear."
+  ],
+  "g": "mqu-r2017-06",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2017-07",
+  "y": 2017,
+  "n": 7,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-07.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué aprendizaje previo es necesario para que los alumnos trabajen la teoría RPECV en diversas moléculas?",
+  "o": [
+   "Momento dipolar resultante en las diferentes moléculas.",
+   "Regla del dueto y del octeto para la formación de moléculas.",
+   "Representación de enlaces químicos presentes en las moléculas.",
+   "Modelo de repulsión de los pares de electrones de la capa de valencia aplicado a distintas moléculas."
+  ]
+ },
+ {
+  "id": "mqu-2017-08",
+  "y": 2017,
+  "n": 8,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-08.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-09",
+  "y": 2017,
+  "n": 9,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-09.webp"
+  ],
+  "v": "ok",
+  "s": "Una profesora, para introducir los contenidos de calor y temperatura, motiva a sus estudiantes a participar de una lluvia de ideas respecto de lo que saben del calor.\n¿Cuál de las siguientes ideas de los estudiantes es correcta respecto del calor?",
+  "o": [
+   "El calor está contenido en los sistemas.",
+   "El frío es lo contrario al calor o la ausencia de este.",
+   "El calor implica la presencia de dos o más sistemas.",
+   "El calor tiene como magnitud física de referencia la temperatura."
+  ],
+  "g": "mqu-r2017-09",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2017-10",
+  "y": 2017,
+  "n": 10,
+  "a": "reacciones",
+  "m": "h",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-10.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué preconcepto erróneo aparece representado en el esquema?",
+  "o": [
+   "Ánodo.",
+   "Reducción.",
+   "Agente reductor.",
+   "Movimiento de aniones."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2017-10.webp"
+  ],
+  "pre": "Un estudiante realizó el siguiente esquema para representar una celda galvánica:",
+  "g": "mqu-r2017-10",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2017-11",
+  "y": 2017,
+  "n": 11,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-11.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-12",
+  "y": 2017,
+  "n": 12,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-12.webp"
+  ],
+  "v": "ok",
+  "s": "Un docente plantea el siguiente objetivo de aprendizaje: Caracterizar el ánodo y el cátodo en relación con el flujo de electrones en una celda electrolítica.\n¿Cuál de los siguientes indicadores de evaluación permite medir directamente el objetivo planteado?",
+  "o": [
+   "Describe los electrodos y su composición según el flujo de electrones en la celda electrolítica.",
+   "Analiza la dirección del flujo de electrones que se genera en la celda electrolítica.",
+   "Identifica los procesos químicos que evidencia el flujo de electrones de la celda electrolítica.",
+   "Reconoce los componentes principales que evidencian el flujo de electrones de la celda electrolítica."
+  ]
+ },
+ {
+  "id": "mqu-2017-13",
+  "y": 2017,
+  "n": 13,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-13.webp"
+  ],
+  "v": "ok",
+  "s": "En una clase de Química el profesor se ha propuesto que los estudiantes describan y representen la formación de los enlaces iónicos y covalentes. ¿Qué actividad de cierre permitirá al profesor verificar el logro de su objetivo?",
+  "o": [
+   "Les muestra la representación de Lewis de una molécula que presenta ambos tipos de enlace y les pide que cuenten los electrones de valencia.",
+   "Les dicta un listado de elementos y les solicita que determinen si cumplirán con la regla del dueto o del octeto.",
+   "Les da los símbolos y números atómicos de tres elementos y les pide que formen dos moléculas, cada una con al menos uno de los dos tipos de enlace.",
+   "Les presenta una tabla con el punto de ebullición y fusión de tres elementos químicos, y les solicita que determinen el tipo de enlace que formarán."
+  ],
+  "g": "mqu-r2017-13",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2017-14",
+  "y": 2017,
+  "n": 14,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-14.webp"
+  ],
+  "v": "ok",
+  "s": "Una profesora se encuentra trabajando con sus estudiantes de 2° Medio. Dentro de su planificación tiene considerado evaluar el logro del indicador “Aplicar el concepto de concentración de una disolución”.\n¿Cuál de las siguientes actividades aborda directamente el indicador?",
+  "o": [
+   "Disuelven distintos solutos en agua y describen el tipo de disolución que se forma según el estado físico del soluto y del disolvente.",
+   "Disuelven diferentes cantidades de soluto en un volumen fijo de agua y ordenan de manera creciente en proporción soluto-disolvente cada disolución.",
+   "Disuelven diferentes cantidades de soluto en un volumen fijo de agua bajo distintas temperaturas y describen el comportamiento del soluto.",
+   "Disuelven distintos solutos en varios disolventes y describen el comportamiento de cada soluto según el disolvente estudiado."
+  ],
+  "g": "mqu-r2017-14",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2017-15",
+  "y": 2017,
+  "n": 15,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-15.webp"
+  ],
+  "v": "ok",
+  "s": "Considerando las propuestas señaladas, ¿cuál de las siguientes relaciones es posible inferir?",
+  "o": [
+   "Los planteamientos de Kossel permiten describir el proceso de formación de los compuestos covalentes.",
+   "Los planteamientos de Langmuir describen el proceso de formación de los compuestos iónicos.",
+   "Los planteamientos propuestos por Langmuir y Lewis son válidos para describir la formación de cualquier tipo de enlace interatómico.",
+   "Los planteamientos propuestos por Lewis y Langmuir son válidos para describir la formación de los enlaces covalentes."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2017-15.webp"
+  ],
+  "pre": "Un profesor se encuentra planificando una estrategia metodológica que permita a sus estudiantes reconocer las contribuciones realizadas por varios científicos a la construcción de la teoría del enlace químico.\nLa siguiente tabla resume algunas de las principales ideas que explican la formación del enlace químico propuestas de forma independiente por tres destacados científicos:"
+ },
+ {
+  "id": "mqu-2017-16",
+  "y": 2017,
+  "n": 16,
+  "a": "organica",
+  "m": "h",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-16.webp"
+  ],
+  "v": "ok",
+  "s": "Mecanocuántico Bohr\nSegún esta información, ¿qué limitaciones puede presentar la utilización de la figura del modelo mecanocuántico de átomo respecto del modelo atómico de Bohr para comprender el comportamiento de los electrones?",
+  "o": [
+   "Limita la comprensión de la longitud y frecuencia de onda del electrón.",
+   "Limita la comprensión del movimiento del electrón alrededor del núcleo en una órbita circular de energía constante.",
+   "Limita la comprensión de cómo los espectros atómicos se forman a partir de la transición de los electrones entre las órbitas.",
+   "Limita la comprensión de la caracterización de los electrones mediante una ecuación de onda en la que se determina el concepto de orbital."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2017-16.webp"
+  ],
+  "pre": "Observe la siguiente imagen en la que se muestran los modelos atómicos mecanocuántico y de Bohr:",
+  "g": "mqu-r2017-16",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2017-17",
+  "y": 2017,
+  "n": 17,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-17.webp"
+  ],
+  "v": "ok",
+  "s": "Un docente muestra a sus estudiantes cuatro posibles configuraciones electrónicas para un elemento X. ¿Cuál de ellas permitiría realizar un análisis crítico a la confiabilidad del principio de Aufbau?",
+  "o": [
+   "1s2 2s2 2p6 3s2 3p6 4s1 3d5",
+   "1s2 2s2 2p6 3s2 3p6 4s2 3d4",
+   "1s2 2s2 2p6 3s2 3p6 3d5 4s1",
+   "1s2 2s2 2p6 3s2 3p6 3d4 4s2"
+  ],
+  "g": "mqu-r2017-17",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2017-18",
+  "y": 2017,
+  "n": 18,
+  "a": "reacciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-18.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-19",
+  "y": 2017,
+  "n": 19,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-19.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-20",
+  "y": 2017,
+  "n": 20,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-20.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-21",
+  "y": 2017,
+  "n": 21,
+  "a": "reacciones",
+  "m": "h",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-21.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de las siguientes opciones describe correctamente el enlace producido según los principios de esta teoría?",
+  "o": [
+   "Se produce un enlace pi debido al solapamiento lateral de los orbitales atómicos 1s del hidrógeno y 3p del cloro.",
+   "Se produce un enlace pi debido al solapamiento lateral de los dos orbitales atómicos 3p del cloro.",
+   "Se produce un enlace sigma s-s debido al solapamiento frontal de los orbitales atómicos 1s del hidrógeno y 3s del cloro.",
+   "Se produce un enlace sigma s-p debido al solapamiento frontal de los orbitales atómicos 1s del hidrógeno y 3p del cloro."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2017-21.webp"
+  ],
+  "pre": "En el siguiente modelo se describe la formación del enlace entre los átomos de hidrógeno y cloro en la molécula de ácido clorhídrico (HCl) de acuerdo con la teoría de enlace de electrones de valencia:"
+ },
+ {
+  "id": "mqu-2017-22",
+  "y": 2017,
+  "n": 22,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-22.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-23",
+  "y": 2017,
+  "n": 23,
+  "a": "reacciones",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-23.webp"
+  ],
+  "v": "ok",
+  "s": "Según la teoría de repulsión de pares electrónicos de la capa de valencia (RPECV), ¿cuál de los siguientes compuestos presenta una geometría molecular trigonal plana?",
+  "o": [
+   "AlCl3",
+   "PH3",
+   "BCl3",
+   "NF3"
+  ]
+ },
+ {
+  "id": "mqu-2017-24",
+  "y": 2017,
+  "n": 24,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-24.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-25",
+  "y": 2017,
+  "n": 25,
+  "a": "organica",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-25.webp"
+  ],
+  "v": "ok",
+  "s": "Mediante un calentamiento moderado, se elimina totalmente el agua de cristalización contenida en 0,01 mol de cristales de sulfato cúprico (CuSO4 · 5H2O). ¿Qué masa de sustancia se pierde en este procedimiento?\n(Masas atómicas: Cu = 63,5 ; S = 32 ; O =16 ; H = 1).",
+  "o": [
+   "0,05 g",
+   "0,18 g",
+   "0,90 g",
+   "90,00 g"
+  ],
+  "g": "mqu-r2017-25",
+  "rep": [
+   2017,
+   2018
+  ]
+ },
+ {
+  "id": "mqu-2017-26",
+  "y": 2017,
+  "n": 26,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-26.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-27",
+  "y": 2017,
+  "n": 27,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-27.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-28",
+  "y": 2017,
+  "n": 28,
+  "a": "disoluciones",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-28.webp"
+  ],
+  "v": "ok",
+  "s": "Si se tiene a temperatura constante una disolución buffer, ¿cuál de las siguientes opciones corresponde al comportamiento de dicha disolución cuando se le agrega un ácido o una base en cantidades limitadas?",
+  "o": [
+   "Mantiene la concentración de iones hidrógeno.",
+   "Mantiene la concentración de los iones reaccionantes.",
+   "Cambia la constante de disociación del sistema en equilibrio.",
+   "Cambia levemente la concentración de los iones hidrógeno en disolución."
+  ]
+ },
+ {
+  "id": "mqu-2017-29",
+  "y": 2017,
+  "n": 29,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-29.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-30",
+  "y": 2017,
+  "n": 30,
+  "a": "reacciones",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-30.webp"
+  ],
+  "v": "ok",
+  "s": "En el proceso de refinación electrolítica del cobre, ¿en qué lugar se obtiene el cobre de alta pureza?",
+  "o": [
+   "En el proceso de flotación del cobre.",
+   "En el ánodo de la celda electrolítica.",
+   "En el contenedor de lixiviación del mineral.",
+   "En el cátodo de la celda electrolítica."
+  ]
+ },
+ {
+  "id": "mqu-2017-31",
+  "y": 2017,
+  "n": 31,
+  "a": "reacciones",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-31.webp"
+  ],
+  "v": "ok",
+  "s": "Durante una clase acerca de las principales aplicaciones de las celdas electroquímicas en la industria, el profesor hace referencia a una celda electroquímica comercial llamada celda de Downs, la cual permite obtener sodio metálico por medio de la electrólisis del cloruro de sodio (NaCl) fundido.\n¿Cuál de los siguientes sucesos es posible observar durante el funcionamiento de la celda de Downs?",
+  "o": [
+   "El sodio metálico se deposita en el ánodo por la reducción de los iones sodio.",
+   "El gas cloro se desprende en el cátodo por la oxidación de los iones cloruro.",
+   "Los iones cloruro se desplazan hacia el ánodo para su oxidación.",
+   "Los átomos de sodio se desplazan hacia el cátodo para su reducción."
+  ]
+ },
+ {
+  "id": "mqu-2017-32",
+  "y": 2017,
+  "n": 32,
+  "a": "organica",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-32.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-33",
+  "y": 2017,
+  "n": 33,
+  "a": "organica",
+  "m": "h",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-33.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de los siguientes grupos funcionales se reconocen en el oseltamivir?",
+  "o": [
+   "Amida, amina primaria, cetona, éter.",
+   "Amida, amina primaria, cetona, éster.",
+   "Amida, amina primaria, éter, éster.",
+   "Amida, amina secundaria, éter, éster."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2017-33.webp"
+  ],
+  "pre": "La siguiente molécula corresponde al oseltamivir, un profármaco antiviral selectivo contra el virus de la influenza y su derivado AH1N1:"
+ },
+ {
+  "id": "mqu-2017-34",
+  "y": 2017,
+  "n": 34,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-34.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-35",
+  "y": 2017,
+  "n": 35,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-35.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-36",
+  "y": 2017,
+  "n": 36,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-36.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-37",
+  "y": 2017,
+  "n": 37,
+  "a": "reacciones",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-37.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de las siguientes opciones corresponde a la formación de un enlace peptídico?",
+  "o": [
+   "Se forma por la unión de dos aminoácidos con absorción de una molécula de agua.",
+   "Se forma por la unión de dos aminoácidos con liberación de una molécula de agua.",
+   "Se forma mediante el enlace de una amina primaria y el grupo ácido de un aminoácido.",
+   "Se forma mediante el enlace de un ácido carboxílico y el grupo amino de un aminoácido."
+  ]
+ },
+ {
+  "id": "mqu-2017-38",
+  "y": 2017,
+  "n": 38,
+  "a": "reacciones",
+  "m": "h",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-38.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué estructura resulta de la unión covalente de las siguientes moléculas?",
+  "o": [
+   "Nucleótido de ARN.",
+   "Nucleósido de ADN.",
+   "Nucleótido de ADN.",
+   "Nucleósido de ARN y ADN."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2017-38.webp"
+  ],
+  "g": "mqu-r2017-38",
+  "rep": [
+   2017,
+   2018
+  ]
+ },
+ {
+  "id": "mqu-2017-39",
+  "y": 2017,
+  "n": 39,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-39.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-40",
+  "y": 2017,
+  "n": 40,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-40.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-41",
+  "y": 2017,
+  "n": 41,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-41.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-42",
+  "y": 2017,
+  "n": 42,
+  "a": "reacciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-42.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-43",
+  "y": 2017,
+  "n": 43,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-43.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-44",
+  "y": 2017,
+  "n": 44,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-44.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-45",
+  "y": 2017,
+  "n": 45,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-45.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-46",
+  "y": 2017,
+  "n": 46,
+  "a": "reactividad",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-46.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué ocurre cuando un núcleo radiactivo emite una partícula beta?",
+  "o": [
+   "Origina un nuevo elemento químico.",
+   "Disminuye la carga nuclear.",
+   "Mantiene la carga del núcleo.",
+   "Genera un isótopo a partir del elemento inicial."
+  ],
+  "g": "mqu-r2017-46",
+  "rep": [
+   2017,
+   2018
+  ]
+ },
+ {
+  "id": "mqu-2017-47",
+  "y": 2017,
+  "n": 47,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-47.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2017-48",
+  "y": 2017,
+  "n": 48,
+  "a": "reacciones",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-48.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de los siguientes efectos se produce en los sistemas biológicos al ser expuestos a radiaciones de carácter ionizante?",
+  "o": [
+   "Se generan radicales libres.",
+   "Se producen cambios térmicos.",
+   "Se producen vibraciones moleculares.",
+   "Se generan efectos electromagnéticos."
+  ]
+ },
+ {
+  "id": "mqu-2017-49",
+  "y": 2017,
+  "n": 49,
+  "a": "reactividad",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-49.webp"
+  ],
+  "v": "ok",
+  "s": "La serie del torio es originada por el isótopo 23290 Th. Si emite en total seis partículas alfa y cuatro partículas beta, ¿cuál es el isótopo estable de plomo que se forma?",
+  "o": [
+   "21082 Pb",
+   "21282 Pb",
+   "20882 Pb",
+   "20982 Pb"
+  ],
+  "g": "mqu-r2017-49",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2017-50",
+  "y": 2017,
+  "n": 50,
+  "a": "reactividad",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-50.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de las siguientes emisiones radiactivas se utilizan principalmente en tratamientos médicos?",
+  "o": [
+   "β; α",
+   "α; γ",
+   "γ; β",
+   "β+;α"
+  ]
+ },
+ {
+  "id": "mqu-2017-51",
+  "y": 2017,
+  "n": 51,
+  "a": "reactividad",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-51.webp"
+  ],
+  "v": "ok",
+  "s": "En medicina se utiliza el Tc-99 para obtener imágenes de órganos como el corazón, hígado y pulmones. Este isótopo es una valiosa herramienta de diagnóstico debido a que su vida media es de seis horas y se desintegra por radiación. Si a un paciente se le administra una dosis de 0,2 mg de Tc-99, ¿cuántas horas deben transcurrir para que la dosis se reduzca a 0,0125 mg?",
+  "o": [
+   "6",
+   "18",
+   "24",
+   "30"
+  ]
+ },
+ {
+  "id": "mqu-2017-52",
+  "y": 2017,
+  "n": 52,
+  "a": "reactividad",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-52.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de los siguientes radioisótopos se utiliza como agente terapéutico en el tratamiento contra el cáncer?",
+  "o": [
+   "Co-60",
+   "Br-82",
+   "Fe-59",
+   "Sr-90"
+  ]
+ },
+ {
+  "id": "mqu-2017-53",
+  "y": 2017,
+  "n": 53,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-53.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuáles son las variables independiente, dependiente y controlada en este proceso de desintegración radiactiva?",
+  "o": [
+   "Independiente: masa del isótopo. Dependiente: radiación. Controlada: vida media.",
+   "Independiente: masa del isótopo. Dependiente: vida media. Controlada: radiación.",
+   "Independiente: radiación. Dependiente: vida media. Controlada: masa del isótopo.",
+   "Independiente: radiación. Dependiente: masa del isótopo. Controlada: vida media."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2017-53.webp"
+  ],
+  "pre": "Una profesora que se encuentra trabajando el objetivo de aprendizaje “Comprender el fenómeno de la radiactividad y sus aplicaciones”, solicita a sus estudiantes que clasifiquen las variables que intervienen en el proceso de decaimiento radiactivo del isótopo 131Y utilizando la siguiente tabla:",
+  "g": "mqu-r2017-53",
+  "rep": [
+   2017,
+   2018
+  ]
+ },
+ {
+  "id": "mqu-2017-54",
+  "y": 2017,
+  "n": 54,
+  "a": "organica",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-54.webp"
+  ],
+  "v": "ok",
+  "s": "En el contexto de estudio de las moléculas orgánicas polifuncionales una profesora está tratando los edulcorantes naturales y artificiales. Para esto genera un debate informado entre los estudiantes acerca de la relación entre algunos edulcorantes y el cáncer. De los siguientes argumentos, ¿cuál se puede considerar un argumento científico válido con respecto a la relación entre edulcorantes y la salud humana?",
+  "o": [
+   "La sacarina produce cáncer de vejiga, ya que hay estudios en ratones que lo demuestran.",
+   "Los edulcorantes artificiales tienen átomos que son peligrosos para la salud humana, como el cloro, que puede provocar cáncer.",
+   "En un análisis de las estadísticas del NCI se mostró que la incidencia general de cánceres de cerebro comenzó a aumentar en 1973, ocho años después de la comercialización del aspartamo.",
+   "Organizaciones sociales de protección de la salud en Estados Unidos han afirmado que el uso de edulcorantes ha provocado cáncer de útero en algunas mujeres norteamericanas."
+  ],
+  "g": "mqu-r2017-54",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2017-55",
+  "y": 2017,
+  "n": 55,
+  "a": "reacciones",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-55.webp"
+  ],
+  "v": "ok",
+  "s": "Una enóloga desea investigar por qué el pH del vino que queda expuesto al ambiente disminuye, haciendo que este adquiera un sabor agrio. Para ello se plantea una investigación con la siguiente hipótesis: El alcohol presente en el vino experimenta una reacción de oxidación, transformándose en un compuesto de características ácidas.\n¿Qué diseño experimental debiese realizar el enólogo para comprobar su hipótesis?",
+  "o": [
+   "Hacer reaccionar etanol con trihidruro de litio y aluminio, y medir el pH al comienzo y al final de la reacción.",
+   "Hacer reaccionar etanol con ácido bromhídrico y medir el pH al comienzo y al final de la reacción.",
+   "Hacer reaccionar etanol con ácido sulfúrico y medir el pH al comienzo y al final de la reacción.",
+   "Hacer reaccionar etanol con dicromato de potasio y medir el pH al comienzo y al final de la reacción."
+  ],
+  "g": "mqu-r2017-55",
+  "rep": [
+   2017,
+   2018,
+   2019
+  ]
+ },
+ {
+  "id": "mqu-2017-56",
+  "y": 2017,
+  "n": 56,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-56.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de las siguientes conclusiones es correcta con respecto a la tensión superficial de los líquidos presentados en la tabla?",
+  "o": [
+   "Los líquidos con fuerzas intermoleculares intensas poseen mayor tensión superficial que los líquidos con fuerzas intermoleculares débiles.",
+   "Los líquidos constituidos por moléculas de gran tamaño presentan una tensión superficial proporcionalmente mayor.",
+   "Los líquidos con fuerzas intermoleculares débiles poseen mayor tensión superficial que los líquidos con fuerzas intermoleculares fuertes.",
+   "Los líquidos apolares de elevada masa molar poseen una menor tensión superficial en comparación con los líquidos apolares de menor masa molar."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2017-56.webp"
+  ],
+  "pre": "Un profesor que se encuentra trabajando en clases las interacciones intermoleculares comenta a sus estudiantes que estas influyen en las propiedades de la materia, tales como el punto de ebullición, el punto de fusión, la viscosidad, la tensión superficial, entre otras. Para complementar la información expuesta, el profesor comparte la siguiente tabla de datos, en la que se muestran los valores para la tensión superficial de ciertos líquidos a 20°C:",
+  "g": "mqu-r2017-56",
+  "rep": [
+   2017,
+   2018,
+   2019
+  ]
+ },
+ {
+  "id": "mqu-2017-57",
+  "y": 2017,
+  "n": 57,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-57.webp"
+  ],
+  "v": "ok",
+  "s": "Un grupo de estudiantes necesita identificar experimentalmente la presencia de grupos funcionales en los compuestos orgánicos. Para ello, utilizan dos compuestos carbonílicos, como el formaldehído y la acetona, y para su reconocimiento, el reactivo de Tollens y el ácido crómico, y realizan el siguiente procedimiento: 1. Depositan en un tubo de ensayo 2 mL de formaldehído y en otro 2 mL de acetona. 2. Añaden 2 mL del reactivo de Tollens a cada tubo de ensayo. 3. Calientan a baño maría el o los tubos en los que no se observen cambios. 4. Repiten el paso 1 y agregan 2 mL de ácido crómico a cada tubo de ensayo.\nDe acuerdo con los resultados esperados en la experiencia, ¿a cuál de las siguientes conclusiones deberían llegar los estudiantes?",
+  "o": [
+   "El ácido crómico permite solo el reconocimiento de cetonas.",
+   "El reactivo de Tollens permite solo el reconocimiento de aldehídos.",
+   "El ácido crómico permite el reconocimiento de cualquier compuesto carbonílico.",
+   "El reactivo de Tollens permite el reconocimiento de cualquier compuesto carbonílico."
+  ],
+  "g": "mqu-r2017-57",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2017-58",
+  "y": 2017,
+  "n": 58,
+  "a": "organica",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2017-58.webp"
+  ],
+  "v": "ok",
+  "s": "Las investigaciones de un científico señalaron que los aromas frutales se obtienen por reacción entre un ácido carboxílico y un alcohol en presencia de un ácido inorgánico como catalizador.\n¿A qué concepto corresponde la descripción anterior?",
+  "o": [
+   "Observación.",
+   "Resultados.",
+   "Conclusión.",
+   "Inferencia."
+  ],
+  "g": "mqu-r2017-58",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2018-01",
+  "y": 2018,
+  "n": 1,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-01.webp"
+  ],
+  "v": "ok",
+  "s": "Una profesora, en la clase de Química orgánica, plantea el siguiente problema a sus alumnos: Entre los años 1958 y 1963 se comercializó un fármaco llamado Talidomida, que se recetaba para tratar las náuseas en el período del embarazo. Con el tiempo se relacionó directamente este medicamento con la malformación de miles de recién nacidos. Al realizar investigaciones, los científicos descubrieron que había dos moléculas que tenían la misma fórmula molecular de la Talidomida con propiedades totalmente distintas: una atacaba el síntoma por el cual se recetaba y la otra provocaba las malformaciones.\nA partir de esto, la profesora les plantea la siguiente pregunta: ¿qué explica que dos compuestos con igual fórmula molecular provoquen efectos tan distintos?\n¿Cuál de las siguientes estrategias les permitiría a los estudiantes responder a la pregunta planteada por la profesora?",
+  "o": [
+   "Realizar un resumen con información sobre isomería óptica.",
+   "Realizar una revisión bibliográfica sobre isomería conformacional.",
+   "Analizar en parejas un artículo científico sobre isomería constitucional.",
+   "Realizar un resumen de un artículo científico sobre isomería geométrica."
+  ]
+ },
+ {
+  "id": "mqu-2018-02",
+  "y": 2018,
+  "n": 2,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-02.webp"
+  ],
+  "v": "ok",
+  "s": "Un profesor está comenzando la unidad de enlace químico y quiere mostrar a sus estudiantes que el conocimiento en química es una construcción progresiva, dinámica y llena de controversias.\nPara lograr esto, ¿cuál de las siguientes actividades sería pertinente?",
+  "o": [
+   "Debatir acerca de los modelos atómicos.",
+   "Solicitar un informe de investigación sobre la teoría RPECV.",
+   "Debatir acerca de la demostración de las leyes de los gases.",
+   "Solicitar una investigación bibliográfica sobre la historia del concepto de enlace."
+  ]
+ },
+ {
+  "id": "mqu-2018-03",
+  "y": 2018,
+  "n": 3,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-03.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuáles de las experiencias deben seleccionar los estudiantes para identificar la influencia del o los factores que modifican la velocidad de reacción?",
+  "o": [
+   "I, II y III",
+   "I, III y IV",
+   "III, IV y V",
+   "IV, V y VI"
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2018-03.webp"
+  ],
+  "pre": "Un profesor, dentro de la unidad de Cinética química, debe proponer a sus estudiantes una situación práctica que les permita deducir la influencia de ciertos factores en la velocidad de una reacción. Para ello, utiliza como ejemplo la reacción entre el agua, el vinagre y las pastillas antiácidas efervescentes en seis experiencias distintas según lo descrito en la siguiente tabla:",
+  "g": "mqu-r2017-03",
+  "rep": [
+   2017,
+   2018
+  ]
+ },
+ {
+  "id": "mqu-2018-04",
+  "y": 2018,
+  "n": 4,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-04.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué dificultad encontrarán los estudiantes, al intentar realizar la actividad?",
+  "o": [
+   "No podrán aplicar el modelo RPECV para determinar la polaridad de la molécula.",
+   "No podrán aplicar el modelo RPECV para determinar el tipo de polaridad de enlaces.",
+   "No podrán aplicar el modelo RPECV para determinar el tipo de enlace intramolecular.",
+   "No podrán aplicar el modelo RPECV para determinar la cantidad de electrones de valencia."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2018-04.webp"
+  ],
+  "pre": "Un profesor, durante la clase de interacciones intermoleculares, les pide a sus estudiantes que determinen el tipo de interacción intermolecular que podría generar la molécula X. Para ello les entrega los siguientes datos:"
+ },
+ {
+  "id": "mqu-2018-05",
+  "y": 2018,
+  "n": 5,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-05.webp"
+  ],
+  "v": "ok",
+  "s": "A un grupo de estudiantes se les entregan dos polímeros para que fabriquen pañales desechables. Ellos deben decidir cuál de los polímeros utilizarán para la parte externa y cuál para la cubierta interna del pañal.\nSegún el desafío anterior, ¿cuál de las siguientes propiedades adsorbentes deberían analizar los estudiantes para decidir?",
+  "o": [
+   "La polaridad de estos polímeros.",
+   "Las propiedades mecánicas que presentan estos polímeros.",
+   "Las propiedades estructurales que presentan estos polímeros.",
+   "La reactividad que estos polímeros presentan con moléculas inorgánicas."
+  ],
+  "g": "mqu-r2018-05",
+  "rep": [
+   2018,
+   2019
+  ]
+ },
+ {
+  "id": "mqu-2018-06",
+  "y": 2018,
+  "n": 6,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-06.webp"
+  ],
+  "v": "ok",
+  "s": "Una profesora se encuentra planificando una actividad que permita a los estudiantes conocer, discutir e investigar sobre los avances científicos vinculados al estudio de nuevos materiales bidimensionales. Estos materiales emergen tras el descubrimiento de un nuevo alótropo del carbono, conocido bajo el nombre de Grafeno, el cual es considerado el primer material bidimensional de la historia de la Química.\n¿Cuál de las siguientes actividades permitirá a la profesora cumplir con su objetivo?",
+  "o": [
+   "Debate grupal sobre la estructura atómica, las propiedades y aplicaciones de los alótropos del carbono en la industria.",
+   "Indagación guiada sobre los usos de los materiales bidimensionales y su relación con la estructura atómica del Grafeno.",
+   "Elaboración un ensayo sobre el desarrollo de los materiales bidimensionales que compiten con las cualidades y aplicaciones del Grafeno.",
+   "Investigación bibliográfica sobre el descubrimiento, las propiedades fisicoquímicas y aplicaciones del Grafeno en la industria electrónica."
+  ]
+ },
+ {
+  "id": "mqu-2018-07",
+  "y": 2018,
+  "n": 7,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-07.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-08",
+  "y": 2018,
+  "n": 8,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-08.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-09",
+  "y": 2018,
+  "n": 9,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-09.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-10",
+  "y": 2018,
+  "n": 10,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-10.webp"
+  ],
+  "v": "ok",
+  "s": "Un docente explica que la energía nuclear en la actualidad tiene un papel fundamental en la generación de electricidad; esto ocurre en las centrales nucleares que son las encargadas de utilizar la fisión nuclear para generar esta energía. Según esta información, ¿qué contenidos el estudiante debe manejar para comprender que este proceso radiactivo genera energía?",
+  "o": [
+   "Átomo - ecuaciones nucleares - decaimiento radiactivo - vida media - emisiones radiactivas - fisión nuclear.",
+   "Átomo - partículas subatómicas - desintegración radiactiva - emisiones radiactivas - vida media - fisión nuclear.",
+   "Átomo - ecuaciones nucleares - estabilidad nuclear - emisiones radiactivas - energía de enlace nuclear - fisión nuclear.",
+   "Átomo - partículas subatómicas - configuración electrónica - enlace químicos - emisiones radiactivas - fisión nuclear."
+  ],
+  "g": "mqu-r2018-10",
+  "rep": [
+   2018,
+   2019
+  ]
+ },
+ {
+  "id": "mqu-2018-11",
+  "y": 2018,
+  "n": 11,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-11.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-12",
+  "y": 2018,
+  "n": 12,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-12.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de las siguientes afirmaciones es un preconcepto erróneo que tienen los estudiantes en relación con la espontaneidad en procesos termodinámicos?",
+  "o": [
+   "Los alumnos creen que el aumento de entropía favorece la espontaneidad.",
+   "Los alumnos sostienen que los procesos espontáneos pueden ser exotérmicos.",
+   "Los alumnos creen que los procesos espontáneos son cinéticamente rápidos.",
+   "Los alumnos asumen que los procesos espontáneos dependen del calor y de la dispersión de energía."
+  ]
+ },
+ {
+  "id": "mqu-2018-13",
+  "y": 2018,
+  "n": 13,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-13.webp"
+  ],
+  "v": "ok",
+  "s": "En la clase de biopolímeros, el profesor descubre que los estudiantes consideran que tanto las proteínas fibrosas como las globulares son solubles en agua.\n¿Cuál de las siguientes ideas dadas por los estudiantes respecto de la solubilidad de las proteínas en agua explica el error cometido?",
+  "o": [
+   "Que el plegamiento de las macromoléculas influye en la solubilidad.",
+   "Que la solubilidad depende de las estructuras terciarias de las macromoléculas.",
+   "Que la solubilidad depende de las interacciones no covalentes entre los radicales.",
+   "Que por ser macromoléculas que presentan grupos funcionales polares presentan solubilidad."
+  ]
+ },
+ {
+  "id": "mqu-2018-14",
+  "y": 2018,
+  "n": 14,
+  "a": "reacciones",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-14.webp"
+  ],
+  "v": "ok",
+  "s": "Una profesora se propone como objetivo para su clase que los estudiantes reconozcan el principio de máxima multiplicidad de Hund.\n¿Cuál de las siguientes tareas evaluativas le permitiría verificar con mayor precisión el logro de su objetivo?",
+  "o": [
+   "Que escriban configuraciones electrónicas globales de distintos átomos en estado fundamental.",
+   "Que escriban configuraciones electrónicas abreviadas de átomos diferentes en estado fundamental.",
+   "Que comparen la distribución de electrones en diagramas de orbitales de la capa de valencia de distintos átomos.",
+   "Que comparen configuraciones electrónicas externas de distintos átomos en estado fundamental y excitado."
+  ]
+ },
+ {
+  "id": "mqu-2018-15",
+  "y": 2018,
+  "n": 15,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-15.webp"
+  ],
+  "v": "ok",
+  "s": "Una profesora de I Medio diseña la siguiente actividad para sus estudiantes: Tomen cinco vasos con 50 mL de agua destilada y disuelvan en ellos: 5 g de sal (NaCl) 5 g de azúcar 5 g de bicarbonato 5 mL de aceite 5 mL de alcohol\nLuego, la profesora les pide que expliquen por qué algunas de las sustancias agregadas se disuelven totalmente, otras parcialmente y otras sustancias no se disuelven.\n¿Cuál de los siguientes objetivos es coherente con esta actividad?",
+  "o": [
+   "Comparar la solubilidad de sustancias polares y apolares en diferentes solventes.",
+   "Explicar el comportamiento de distintas sustancias cuando se disuelven en un solvente apolar.",
+   "Relacionar las interacciones intermoleculares con la solubilidad de distintas sustancias en agua.",
+   "Clasificar las interacciones intermoleculares de las sustancias de acuerdo a su solubilidad en agua."
+  ]
+ },
+ {
+  "id": "mqu-2018-16",
+  "y": 2018,
+  "n": 16,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-16.webp"
+  ],
+  "v": "ok",
+  "s": "En una clase sobre enlaces químicos, el profesor se propone como objetivo que los estudiantes identifiquen distintos tipos de interacciones intermoleculares y desarrollen habilidades científicas.\n¿Cuál de las siguientes actividades permitiría al profesor verificar el logro del objetivo?",
+  "o": [
+   "Solicitar a sus estudiantes que clasifiquen distintas moléculas a partir de sus interacciones intramoleculares.",
+   "Pedir a los estudiantes que construyan un mapa conceptual, a partir de la lectura de la unidad de interacciones intermoleculares, del texto guía.",
+   "Pedir a los estudiantes que analicen la presencia de interacciones intramoleculares en sustancias naturales.",
+   "Solicitar a los estudiantes que diseñen un procedimiento experimental para identificar la presencia de distintos tipos de interacciones intermoleculares."
+  ]
+ },
+ {
+  "id": "mqu-2018-17",
+  "y": 2018,
+  "n": 17,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-17.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál es el objetivo de la actividad anterior?",
+  "o": [
+   "Analizar la diferencia en la velocidad de una reacción, con y sin enzimas, en diferentes tipos de células.",
+   "Observar la diferencia de velocidad de una reacción cuando la concentración de enzimas es diferente.",
+   "Comparar la velocidad de reacción de la descomposición del peróxido de hidrógeno en células vegetales y animales.",
+   "Observar la diferencia de la velocidad de una reacción cuando la concentración de sustrato es distinta, en células de animales y plantas."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2018-17.webp"
+  ],
+  "pre": "Un profesor en III Medio les plantea a sus estudiantes la siguiente actividad: En cuatro vasos, se agregan 20 mL de agua oxigenada en cada uno, luego en un vaso se agrega hígado de vacuno, en otro hígado de pollo, en el tercer vaso una rodaja de papa y el último se deja como vaso control. Se observa la diferencia de velocidad de reacción en cada uno de los vasos. Las observaciones de los estudiantes fueron las siguientes:"
+ },
+ {
+  "id": "mqu-2018-18",
+  "y": 2018,
+  "n": 18,
+  "a": "reactividad",
+  "m": "h",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-18.webp"
+  ],
+  "v": "ok",
+  "s": "Según la información dada ¿por qué la afinidad electrónica es negativa para el elemento berilio (Be)?",
+  "o": [
+   "Porque el berilio, cuando acepta un electrón, libera energía, debido a que forma aniones muy estables.",
+   "Porque el berilio, cuando acepta un electrón, se ubica en una subcapa diferente de mayor energía, por lo tanto absorbe energía.",
+   "Porque el berilio, cuando acepta un electrón aumenta su carga nuclear efectiva, por lo tanto libera energía.",
+   "Porque el berilio, cuando acepta un electrón, provoca una mayor repulsión entre sus electrones de la misma subcapa, por lo tanto absorbe energía."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2018-18.webp"
+  ],
+  "pre": "Observe la siguiente tabla que muestra valores de afinidad electrónica en diferentes elementos:"
+ },
+ {
+  "id": "mqu-2018-19",
+  "y": 2018,
+  "n": 19,
+  "a": "reacciones",
+  "m": "h",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-19.webp"
+  ],
+  "v": "ok",
+  "s": "Se muestra a continuación una tabla con elementos y sus respectivos valores de número atómico (Z), ¿cuál es el que presenta menor radio atómico?",
+  "o": [
+   "Na",
+   "S",
+   "Cl",
+   "P"
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2018-19.webp"
+  ]
+ },
+ {
+  "id": "mqu-2018-20",
+  "y": 2018,
+  "n": 20,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-20.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-21",
+  "y": 2018,
+  "n": 21,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-21.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-22",
+  "y": 2018,
+  "n": 22,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-22.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-23",
+  "y": 2018,
+  "n": 23,
+  "a": "organica",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-23.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-24",
+  "y": 2018,
+  "n": 24,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-24.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-25",
+  "y": 2018,
+  "n": 25,
+  "a": "organica",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-25.webp"
+  ],
+  "v": "ok",
+  "s": "Mediante un calentamiento moderado, se elimina totalmente el agua de cristalización contenida en 0,01 mol de cristales de sulfato cúprico (CuSO4 · 5H2O). ¿Qué masa de sustancia se pierde en este procedimiento?\n(Masas atómicas: Cu = 63,5 ; S = 32 ; O =16 ; H = 1).",
+  "o": [
+   "0,05 g",
+   "0,18 g",
+   "0,90 g",
+   "90,00 g"
+  ],
+  "g": "mqu-r2017-25",
+  "rep": [
+   2017,
+   2018
+  ]
+ },
+ {
+  "id": "mqu-2018-26",
+  "y": 2018,
+  "n": 26,
+  "a": "disoluciones",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-26.webp"
+  ],
+  "v": "ok",
+  "s": "Según la ley de Henry, ¿cuál de los siguientes factores influye en la solubilidad de los gases?",
+  "o": [
+   "La presión.",
+   "La temperatura.",
+   "La concentración.",
+   "Naturaleza del disolvente."
+  ]
+ },
+ {
+  "id": "mqu-2018-27",
+  "y": 2018,
+  "n": 27,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-27.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-28",
+  "y": 2018,
+  "n": 28,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-28.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-29",
+  "y": 2018,
+  "n": 29,
+  "a": "organica",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-29.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál es el pH que resulta al disolver 0,4 mg de NaOH en 100 mL de agua y luego diluir una alícuota de 0,1 mL de esta disolución, hasta un volumen final de 10 mL? Considere: Masa molar: Na=23 g/mol; O=16 g/mol; H=1 g/mol",
+  "o": [
+   "6",
+   "8",
+   "9",
+   "10"
+  ],
+  "g": "mqu-r2018-29",
+  "rep": [
+   2018,
+   2019
+  ]
+ },
+ {
+  "id": "mqu-2018-30",
+  "y": 2018,
+  "n": 30,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-30.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-31",
+  "y": 2018,
+  "n": 31,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-31.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-32",
+  "y": 2018,
+  "n": 32,
+  "a": "organica",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-32.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-33",
+  "y": 2018,
+  "n": 33,
+  "a": "reacciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-33.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-34",
+  "y": 2018,
+  "n": 34,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-34.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-35",
+  "y": 2018,
+  "n": 35,
+  "a": "reacciones",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-35.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué opción muestra el orden y el tipo de unión que existe entre los componentes de los nucleótidos del ADN, respectivamente?",
+  "o": [
+   "Pentosa - base nitrogenada - grupo fosfato (uniones covalente y covalente).",
+   "Pentosa - grupo fosfato - base nitrogenada (uniones covalente y covalente).",
+   "Hexosa - grupo fosfato - base nitrogenada (uniones puente de hidrógeno y covalente).",
+   "Hexosa - base nitrogenada - grupo fosfato (uniones covalente y covalente)."
+  ]
+ },
+ {
+  "id": "mqu-2018-36",
+  "y": 2018,
+  "n": 36,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-36.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué tipo de reacción se muestra en el proceso anterior?",
+  "o": [
+   "Adición nucleofílica del grupo metilo al S del grupo tiol.",
+   "Adición electrofílica del grupo S-Biomolécula al bromometano.",
+   "Sustitución electrofílica del bromo por el grupo S-Biomolécula.",
+   "Sustitución nucleofílica del bromo por el grupo S-Biomolécula."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2018-36.webp"
+  ],
+  "pre": "En la siguiente imagen se representa la reacción del bromometano con el grupo tiol (-SH) de una biomolécula:",
+  "g": "mqu-r2018-36",
+  "rep": [
+   2018,
+   2019
+  ]
+ },
+ {
+  "id": "mqu-2018-37",
+  "y": 2018,
+  "n": 37,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-37.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-38",
+  "y": 2018,
+  "n": 38,
+  "a": "reacciones",
+  "m": "h",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-38.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué estructura resulta de la unión covalente de las siguientes moléculas?",
+  "o": [
+   "Nucleótido de ARN.",
+   "Nucleósido de ADN.",
+   "Nucleótido de ADN.",
+   "Nucleósido de ARN y ADN."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2018-38.webp"
+  ],
+  "g": "mqu-r2017-38",
+  "rep": [
+   2017,
+   2018
+  ]
+ },
+ {
+  "id": "mqu-2018-39",
+  "y": 2018,
+  "n": 39,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-39.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-40",
+  "y": 2018,
+  "n": 40,
+  "a": "reactividad",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-40.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-41",
+  "y": 2018,
+  "n": 41,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-41.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-42",
+  "y": 2018,
+  "n": 42,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-42.webp"
+  ],
+  "v": "ok",
+  "s": "En relación con la teoría de las colisiones e independientemente del estado físico en que se presenten el o los reactivos, ¿cuál de las siguientes variaciones genera un aumento en la velocidad de reacción?",
+  "o": [
+   "La disminución de la temperatura del sistema.",
+   "La disminución de la presión del sistema.",
+   "La disminución del volumen del recipiente.",
+   "El aumento en la concentración de los reactivos."
+  ]
+ },
+ {
+  "id": "mqu-2018-43",
+  "y": 2018,
+  "n": 43,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-43.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-44",
+  "y": 2018,
+  "n": 44,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-44.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-45",
+  "y": 2018,
+  "n": 45,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-45.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-46",
+  "y": 2018,
+  "n": 46,
+  "a": "reactividad",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-46.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué ocurre cuando un núcleo radiactivo emite una partícula beta?",
+  "o": [
+   "Origina un nuevo elemento químico.",
+   "Disminuye la carga nuclear.",
+   "Mantiene la carga del núcleo.",
+   "Genera un isótopo a partir del elemento inicial."
+  ],
+  "g": "mqu-r2017-46",
+  "rep": [
+   2017,
+   2018
+  ]
+ },
+ {
+  "id": "mqu-2018-47",
+  "y": 2018,
+  "n": 47,
+  "a": "reactividad",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-47.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-48",
+  "y": 2018,
+  "n": 48,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-48.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-49",
+  "y": 2018,
+  "n": 49,
+  "a": "reactividad",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-49.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de las siguientes opciones corresponde a una ventaja que tiene el uso de la fusión nuclear sobre la fisión nuclear para obtener energía?",
+  "o": [
+   "Solo utiliza isótopos naturales.",
+   "Genera mayor cantidad de energía.",
+   "Utiliza gas helio, presente en la atmósfera.",
+   "Se realiza con menor costo energético inicial."
+  ],
+  "g": "mqu-r2018-49",
+  "rep": [
+   2018,
+   2019
+  ]
+ },
+ {
+  "id": "mqu-2018-50",
+  "y": 2018,
+  "n": 50,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-50.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2018-51",
+  "y": 2018,
+  "n": 51,
+  "a": "reactividad",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-51.webp"
+  ],
+  "v": "ok",
+  "s": "En un reactor nuclear, se produce una muestra radioactiva de 32 mg de Ni-57, el cual tiene una vida media o periodo de desintegración de 36 horas. ¿Cuál será la cantidad de Ni-57 que quedará después de 3 días?",
+  "o": [
+   "2 mg",
+   "4 mg",
+   "8 mg",
+   "16 mg"
+  ]
+ },
+ {
+  "id": "mqu-2018-52",
+  "y": 2018,
+  "n": 52,
+  "a": "reactividad",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-52.webp"
+  ],
+  "v": "ok",
+  "s": "Para curar ciertos tipos de cáncer se debe realizar irradiación con un determinado tipo de isótopo. ¿Qué tipo de irradiación y con qué isótopo se realizan los tratamientos a nuestro organismo?",
+  "o": [
+   "Rayos alfa de cobalto-60.",
+   "Rayos beta de cobalto-60.",
+   "Rayos gamma de cobalto-60.",
+   "Rayos X de cobalto-60."
+  ]
+ },
+ {
+  "id": "mqu-2018-53",
+  "y": 2018,
+  "n": 53,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-53.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuáles son las variables independiente, dependiente y controlada en este proceso de desintegración radiactiva?",
+  "o": [
+   "Independiente: masa del isótopo. Dependiente: radiación. Controlada: vida media.",
+   "Independiente: masa del isótopo. Dependiente: vida media. Controlada: radiación.",
+   "Independiente: radiación. Dependiente: vida media. Controlada: masa del isótopo.",
+   "Independiente: radiación. Dependiente: masa del isótopo. Controlada: vida media."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2018-53.webp"
+  ],
+  "pre": "Una profesora que se encuentra trabajando el objetivo de aprendizaje “Comprender el fenómeno de la radiactividad y sus aplicaciones”, solicita a sus estudiantes que clasifiquen las variables que intervienen en el proceso de decaimiento radiactivo del isótopo 131Y utilizando la siguiente tabla:",
+  "g": "mqu-r2017-53",
+  "rep": [
+   2017,
+   2018
+  ]
+ },
+ {
+  "id": "mqu-2018-54",
+  "y": 2018,
+  "n": 54,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-54.webp"
+  ],
+  "v": "ok",
+  "s": "Una estudiante desarrolla el siguiente procedimiento experimental para determinar la influencia de la temperatura en la solubilidad de disoluciones gas-líquido: 1. Registrar la masa de un vaso de precipitado de 250 mL. 2. Depositar 100 mL de una bebida gaseosa fría en el vaso previamente masado, medir y registrar la temperatura. 3. Registrar la masa de la bebida más el vaso de precipitado. 4. Con ayuda de una placa calefactora, calentar la mezcla hasta una temperatura de 15°C y registrar la masa del sistema completo a esta temperatura. 5. Repetir el paso anterior hasta llegar a temperaturas de 25°C, 35°C y 45°C.\nA partir de los datos obtenidos, concluye que al aumentar la temperatura de la solución, disminuye la solubilidad del gas.\n¿Qué modificación debería hacer el estudiante a su diseño experimental para que las conclusiones respondan al objetivo de investigación?",
+  "o": [
+   "Utilizar una solución gas-líquido de concentración conocida.",
+   "Utilizar tres soluciones gas-líquido con distinto soluto, de distintas concentraciones.",
+   "Utilizar volúmenes distintos de una solución gas-líquido de concentración conocida.",
+   "Utilizar tres soluciones gas-líquido con el mismo soluto y solvente, de distintas concentraciones."
+  ]
+ },
+ {
+  "id": "mqu-2018-55",
+  "y": 2018,
+  "n": 55,
+  "a": "reacciones",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-55.webp"
+  ],
+  "v": "ok",
+  "s": "Una enóloga desea investigar por qué el pH del vino que queda expuesto al ambiente disminuye, haciendo que este adquiera un sabor agrio. Para ello se plantea una investigación con la siguiente hipótesis: El alcohol presente en el vino experimenta una reacción de oxidación, transformándose en un compuesto de características ácidas.\n¿Qué diseño experimental debiese realizar la enóloga para comprobar su hipótesis?",
+  "o": [
+   "Hacer reaccionar etanol con trihidruro de litio y aluminio, y medir el pH al comienzo y al final de la reacción.",
+   "Hacer reaccionar etanol con ácido bromhídrico y medir el pH al comienzo y al final de la reacción.",
+   "Hacer reaccionar etanol con ácido sulfúrico y medir el pH al comienzo y al final de la reacción.",
+   "Hacer reaccionar etanol con dicromato de potasio y medir el pH al comienzo y al final de la reacción."
+  ],
+  "g": "mqu-r2017-55",
+  "rep": [
+   2017,
+   2018,
+   2019
+  ]
+ },
+ {
+  "id": "mqu-2018-56",
+  "y": 2018,
+  "n": 56,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-56.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de las siguientes conclusiones es correcta con respecto a la tensión superficial de los líquidos presentados en la tabla?",
+  "o": [
+   "Los líquidos con fuerzas intermoleculares intensas poseen mayor tensión superficial que los líquidos con fuerzas intermoleculares débiles.",
+   "Los líquidos constituidos por moléculas de gran tamaño presentan una tensión superficial proporcionalmente mayor.",
+   "Los líquidos con fuerzas intermoleculares débiles poseen mayor tensión superficial que los líquidos con fuerzas intermoleculares fuertes.",
+   "Los líquidos apolares de elevada masa molar poseen una menor tensión superficial en comparación con los líquidos apolares de menor masa molar."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2018-56.webp"
+  ],
+  "pre": "Un profesor que se encuentra trabajando en clases las interacciones intermoleculares comenta a sus estudiantes que estas influyen en las propiedades de la materia, tales como el punto de ebullición, el punto de fusión, la viscosidad, la tensión superficial, entre otras. Para complementar la información expuesta, el profesor comparte la siguiente tabla de datos, en la que se muestran los valores para la tensión superficial de ciertos líquidos a 20°C:",
+  "g": "mqu-r2017-56",
+  "rep": [
+   2017,
+   2018,
+   2019
+  ]
+ },
+ {
+  "id": "mqu-2018-57",
+  "y": 2018,
+  "n": 57,
+  "a": "disoluciones",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-57.webp"
+  ],
+  "v": "ok",
+  "s": "Analice los pasos del siguiente experimento:\n1. Se tienen 8 tubos de ensayos, 4 de ellos etiquetados con números del 1 al 4, y cada uno tiene 5 mL de tiosulfato de sodio 0,5 M. Los otros 4 etiquetados con números del 5 al 8, contienen 5 mL de ácido sulfúrico 3 M. 2. Se calientan todos los tubos hasta una temperatura de 60°C. 3. Se vacía el tubo 5 sobre el tubo 1, luego se mide y registra el tiempo transcurrido hasta la aparición de un precipitado. 4. Se continúa con calentamiento a baño María, hasta aumentar la temperatura 10°C más, y se vacía el tubo 6 sobre el tubo 2. Luego se mide y registra el tiempo transcurrido hasta la aparición de un precipitado. 5. Se repite el procedimiento para los tubos 3 y 7, luego para los tubos 4 y 8, aumentando la temperatura del baño María en 10°C, cada vez.\n¿Cuáles son las variables independiente, dependiente y controlada, en el experimento?",
+  "o": [
+   "Independiente: temperatura. Dependiente: tiempo. Controlada: concentración de los reactantes.",
+   "Independiente: tiempo. Dependiente: concentración de los reactantes. Controlada: temperatura.",
+   "Independiente: concentración de los reactantes. Dependiente: temperatura. Controlada: tiempo.",
+   "Independiente: tiempo. Dependiente: temperatura. Controlada: concentración de los reactantes."
+  ]
+ },
+ {
+  "id": "mqu-2018-58",
+  "y": 2018,
+  "n": 58,
+  "a": "reacciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2018-58.webp",
+   "/ecep/eb-quimica-media/q/2018-58-b.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-01",
+  "y": 2019,
+  "n": 1,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-01.webp"
+  ],
+  "v": "ok",
+  "s": "Un profesor de 4 Medio, en su planificación de clases, ha planteado como objetivo que los estudiantes relacionen las modificaciones que ocurren en el núcleo de los átomos radiactivos con su estabilidad.\n¿Cuál de las siguientes actividades permitiría al profesor abordar el objetivo propuesto para la clase?",
+  "o": [
+   "Pedir a los estudiantes que representen las emisiones de un núclido en una serie de decaimiento radiactivo.",
+   "Pedir a los estudiantes que, a partir de un gráfico de banda de estabilidad nuclear, determinen el tipo de emisión de algún elemento.",
+   "Pedir a los estudiantes que investiguen sobre las fuerzas de repulsión y atracción presentes en el núcleo atómico para lograr la estabilidad.",
+   "Pedir a los estudiantes que elaboren un cuadro resumen con los tipos de decaimiento radiactivo que experimenta el núcleo para alcanzar la estabilidad."
+  ],
+  "g": "mqu-r2019-01",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-02",
+  "y": 2019,
+  "n": 2,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-02.webp"
+  ],
+  "v": "ok",
+  "s": "Una profesora de 1 Medio se encuentra planificando una actividad que facilite a los estudiantes comprender el concepto de reactivo limitante.\n¿Cuál de las siguientes actividades permitiría a la profesora abordar el objetivo que se propuso para la clase?",
+  "o": [
+   "Solicitar a los estudiantes que en el laboratorio determinen la proporción mínima de concentración de reactantes sobre productos, en reacciones en equilibrio.",
+   "Solicitar a los estudiantes que en el laboratorio hagan reacciones de combustión con diferentes cantidades del combustible y anoten el periodo de duración de cada reacción.",
+   "Pedir a los estudiantes que en un simulador por computador determinen la masa de producto obtenida en reacciones de adición, en las cuales va cambiando la cantidad de moles de los reactantes.",
+   "Pedir a los estudiantes que desarrollen una guía de ejercicios en la que, a partir de diferentes masas de reactivos, determinen las masas de los productos de reacciones de descomposición."
+  ],
+  "g": "mqu-r2019-02",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-03",
+  "y": 2019,
+  "n": 3,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-03.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué experiencias debe seleccionar el profesor para posibilitar que los estudiantes identifiquen la influencia del o los factores que modifican la velocidad de reacción?",
+  "o": [
+   "I, II y III",
+   "I, III y IV",
+   "III, IV y V",
+   "IV, V y VI"
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2019-03.webp"
+  ],
+  "pre": "Un profesor, dentro de la unidad de Cinética química, propone a sus estudiantes una actividad práctica que les permita deducir la influencia de ciertos factores en la velocidad de una reacción. Para ello, utiliza como ejemplo la reacción entre el agua, el vinagre y las pastillas antiácidas efervescentes en seis experiencias distintas, según lo descrito en la siguiente tabla:"
+ },
+ {
+  "id": "mqu-2019-04",
+  "y": 2019,
+  "n": 4,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-04.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-05",
+  "y": 2019,
+  "n": 5,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-05.webp"
+  ],
+  "v": "ok",
+  "s": "Al preguntar a sus estudiantes por el concepto de constante de equilibro, se da cuenta de que la mayoría solo hace una lectura literal del gráfico.\n¿Qué pregunta podría formular la profesora para propiciar que los alumnos comprendan la variación de las concentraciones en una reacción química al interpretar el gráfico?",
+  "o": [
+   "¿Cuál es el punto de origen de reactantes y productos en el gráfico?",
+   "¿Qué concentración poseen los reactivos y productos al inicio de la reacción?",
+   "¿En qué tiempo dejan los reactivos de consumirse y los productos de formarse?",
+   "¿Existe un estancamiento en la formación y consumo de reactantes y productos?"
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2019-05.webp"
+  ],
+  "pre": "Una profesora se encuentra trabajando en un 3 Medio la unidad de Equilibrio químico, y el objetivo “Analizar la variación de la concentración de reactantes y productos en una reacción química”, a través del siguiente gráfico de concentración vs. tiempo.",
+  "g": "mqu-r2019-05",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-06",
+  "y": 2019,
+  "n": 6,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-06.webp"
+  ],
+  "v": "ok",
+  "s": "A un grupo de estudiantes de 4 Medio se les entregan dos polímeros para que fabriquen pañales desechables. Ellos deben decidir cuál de los polímeros utilizarán para la parte externa y cuál para la cubierta interna del pañal.\nSegún el desafío anterior, ¿cuál de las siguientes propiedades adsorbentes deberían analizar los estudiantes para decidir?",
+  "o": [
+   "La polaridad de estos polímeros.",
+   "Las propiedades mecánicas que presentan estos polímeros.",
+   "Las propiedades estructurales que presentan estos polímeros.",
+   "La reactividad que estos polímeros presentan con moléculas inorgánicas."
+  ],
+  "g": "mqu-r2018-05",
+  "rep": [
+   2018,
+   2019
+  ]
+ },
+ {
+  "id": "mqu-2019-07",
+  "y": 2019,
+  "n": 7,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-07.webp"
+  ],
+  "v": "ok",
+  "s": "Un docente ha planificado trabajar en su clase el objetivo de representar gráficamente la variación del pH en una neutralización controlada. Por ello, solicita a sus estudiantes de 4 Medio que construyan la curva de valoración de un ácido débil con una base fuerte, para lo cual les entrega las concentraciones y volúmenes de ambas sustancias. Al avanzar en el ejercicio, observa de que la mayoría de los estudiantes ha logrado construir la curva solo hasta el punto de equivalencia, debido a que obtienen valores negativos para el pH después de dicho punto.\n¿Cuál de las siguientes actividades remediales le permitiría al profesor reorientar a sus estudiantes, para terminar de construir la curva de valoración?",
+  "o": [
+   "Llevar a los estudiantes al laboratorio para que identifiquen experimentalmente el punto de equivalencia.",
+   "Explicarles, utilizando una escala de pH, que se construye a base de valores positivos de concentración de ácido o base.",
+   "Explicarles, con un ejemplo, cómo determinar el número de moles de exceso de cada sustancia en los distintos momentos de la titulación.",
+   "Utilizar un software en el que el estudiante ingresa los volúmenes de base agregada, y el sistema arroje los puntos para construir la curva."
+  ],
+  "g": "mqu-r2019-07",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-08",
+  "y": 2019,
+  "n": 8,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-08.webp"
+  ],
+  "v": "ok",
+  "s": "En una clase correspondiente a la unidad de Equilibrio químico, un profesor de 3 Medio está trabajando el objetivo de aprendizaje “Explicar el estado de equilibrio que alcanzan las reacciones químicas”. Durante la actividad, el profesor detecta la confusión de sus estudiantes en la siguiente pregunta que le formulan: “¿Los reactantes y los productos alcanzan el estado de equilibrio por separado?”.\n¿Cuál de las siguientes actividades le permitiría al profesor reorientar el proceso de enseñanza-aprendizaje de sus estudiantes?",
+  "o": [
+   "Modelar el desarrollo de una reacción hasta que se haya formado la mitad de los productos.",
+   "Modelar las características macroscópicas y microscópicas de un sistema químico hasta que haya alcanzado el estado de equilibrio.",
+   "Realizar un procedimiento experimental que evidencie la influencia de los factores que perturban el estado de equilibrio en sistemas químicos.",
+   "Realizar un procedimiento experimental que permita predecir las concentraciones en el estado de equilibrio de las especies participantes, a partir de sus concentraciones iniciales."
+  ],
+  "g": "mqu-r2019-08",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-09",
+  "y": 2019,
+  "n": 9,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-09.webp"
+  ],
+  "v": "ok",
+  "s": "La profesora presenta estos datos a los estudiantes y les solicita que, a partir de ellos, hagan una inferencia. Al escuchar las respuestas de sus estudiantes, se da cuenta de que la mayoría ha realizado una lectura directa de la tabla.\n¿Cuál de las siguientes preguntas podría formular la profesora a sus estudiantes para promover la comprensión inferencial a partir de los datos propuestos?",
+  "o": [
+   "¿Cuál es el solvente con mayor presión de vapor?",
+   "¿En qué orden alcanzarán la ebullición los solventes señalados?",
+   "¿Cuál es el solvente que a 40°C presenta mayor presión de vapor?",
+   "¿A qué temperatura hay una mayor diferencia de presión de vapor entre los solventes?"
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2019-09.webp"
+  ],
+  "pre": "Una profesora se encuentra desarrollando una clase de la unidad “Propiedades coligativas de las soluciones químicas”, en 2 Medio. Durante la clase, la docente ha explicado a sus estudiantes estas propiedades, utilizando como ejemplo la presión de vapor de distintos solventes a diferentes temperaturas, según lo propuesto en la siguiente tabla:",
+  "g": "mqu-r2019-09",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-10",
+  "y": 2019,
+  "n": 10,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-10.webp"
+  ],
+  "v": "ok",
+  "s": "Una profesora se encuentra trabajando en un 3 Medio la unidad de Termoquímica. Con el objetivo de que los estudiantes analicen el flujo de calor en un sistema químico, realiza una experiencia práctica utilizando un vaso con hielo y otro con agua hirviendo, durante un día de otoño en que la temperatura es de aproximadamente 20°C. Un grupo de estudiantes plantea como hipótesis que, a lo largo de la experiencia (60 minutos), el hielo no se derretirá y el agua hirviendo no se enfriará.\n¿Qué pregunta podría hacer la profesora para que los estudiantes replanteen su hipótesis de esta experiencia práctica?",
+  "o": [
+   "¿Cómo influye la temperatura en el sistema montado?",
+   "¿Cómo se relaciona el equilibrio térmico con el sistema montado?",
+   "¿Por qué, cotidianamente, hablamos de cosas frías y calientes, en este caso, de vaso frío y vaso caliente?",
+   "¿Cuál es la diferencia entre la temperatura ambiente y la temperatura de las sustancias en los vasos?"
+  ],
+  "g": "mqu-r2019-10",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-11",
+  "y": 2019,
+  "n": 11,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-11.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-12",
+  "y": 2019,
+  "n": 12,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-12.webp"
+  ],
+  "v": "ok",
+  "s": "Un docente explica que la energía nuclear en la actualidad tiene un papel fundamental en la generación de electricidad; esto ocurre en las centrales nucleares que son las encargadas de utilizar la fisión nuclear para generar esta energía. Según esta información, ¿qué contenidos deben manejar los estudiantes para comprender que este proceso radiactivo genera energía?",
+  "o": [
+   "Átomo - ecuaciones nucleares - decaimiento radiactivo - vida media - emisiones radiactivas - fisión nuclear.",
+   "Átomo - partículas subatómicas - desintegración radiactiva - emisiones radiactivas - vida media - fisión nuclear.",
+   "Átomo - ecuaciones nucleares - estabilidad nuclear - emisiones radiactivas - energía de enlace nuclear - fisión nuclear.",
+   "Átomo - partículas subatómicas - configuración electrónica - enlace químico - emisiones radiactivas - fisión nuclear."
+  ],
+  "g": "mqu-r2018-10",
+  "rep": [
+   2018,
+   2019
+  ]
+ },
+ {
+  "id": "mqu-2019-13",
+  "y": 2019,
+  "n": 13,
+  "a": "reactividad",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-13.webp"
+  ],
+  "v": "ok",
+  "s": "Un grupo de estudiantes de 3 Medio se encuentra elaborando un informe de laboratorio de la experiencia titulada “Factores que influyen en la velocidad de reacción”.\n¿Qué contenido previo requerirían haber aprendido para explicar los resultados obtenidos?",
+  "o": [
+   "Ley de velocidad.",
+   "Teoría de las colisiones.",
+   "Expresión de la constante de equilibrio.",
+   "Factores que afectan la velocidad de una reacción."
+  ],
+  "g": "mqu-r2019-13",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-14",
+  "y": 2019,
+  "n": 14,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-14.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-15",
+  "y": 2019,
+  "n": 15,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-15.webp"
+  ],
+  "v": "ok",
+  "s": "Una profesora de 1 Medio diseña la siguiente actividad para sus estudiantes: Tomen cinco vasos con 50 mL de agua destilada y disuelvan en ellos: 5 g de sal (NaCl) 5 g de azúcar 5 g de bicarbonato 5 mL de aceite 5 mL de alcohol\nLuego, la profesora les pide que expliquen por qué algunas de las sustancias agregadas se disuelven totalmente, otras parcialmente y otras no se disuelven.\n¿Qué aprendizaje se favorece con esta actividad?",
+  "o": [
+   "Comparar la solubilidad de sustancias polares y apolares en diferentes solventes.",
+   "Explicar el comportamiento de distintas sustancias cuando se disuelven en un solvente apolar.",
+   "Relacionar las interacciones intermoleculares con la solubilidad de distintas sustancias en agua.",
+   "Clasificar las interacciones intermoleculares de las sustancias de acuerdo a su solubilidad en agua."
+  ]
+ },
+ {
+  "id": "mqu-2019-16",
+  "y": 2019,
+  "n": 16,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-16.webp"
+  ],
+  "v": "ok",
+  "s": "Un profesor, durante el desarrollo de la unidad de Enlace químico, solicita a sus estudiantes desarrollar paso a paso la siguiente actividad:\nEscribir las configuraciones electrónicas completas de los átomos de las moléculas de agua y amoníaco. Dibujar las estructuras de Lewis correspondientes a cada molécula. Construir con plastilina y palos de fósforo los modelos de ambas moléculas según su geometría molecular. Establecer similitudes y diferencias entre las geometrías de ambas moléculas.\n¿Cuál de los siguientes aprendizajes se podría evaluar con la actividad descrita?",
+  "o": [
+   "Predecir los enlaces de una molécula a partir de las propiedades electrónicas de sus átomos.",
+   "Representar la distribución de los electrones al interior de las moléculas utilizando las estructuras de Lewis.",
+   "Analizar la distribución de los átomos presentes en las moléculas según la teoría de repulsión de los pares electrónicos de la capa de valencia.",
+   "Identificar los electrones enlazantes y antienlazantes en una molécula a partir de las configuraciones electrónicas de los átomos que las componen."
+  ],
+  "g": "mqu-r2019-16",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-17",
+  "y": 2019,
+  "n": 17,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-17.webp"
+  ],
+  "v": "ok",
+  "s": "Una profesora de 4 Medio tiene como objetivo que sus estudiantes establezcan las variables que intervienen en la determinación del tiempo de vida media de un elemento radiactivo.\n¿Qué actividad permitiría a los estudiantes lograr el objetivo que se ha planteado?",
+  "o": [
+   "Representar en una serie, la desintegración de un elemento radiactivo.",
+   "Plantear una hipótesis sobre la desintegración nuclear de un elemento radiactivo.",
+   "Sintetizar la información de una tabla de datos masa versus tiempo de una desintegración radiactiva.",
+   "Simular la desintegración de un elemento radiactivo y determinar la cantidad de núcleos desintegrados."
+  ],
+  "g": "mqu-r2019-17",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-18",
+  "y": 2019,
+  "n": 18,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-18.webp"
+  ],
+  "v": "ok",
+  "s": "Un profesor de 1 Medio, en la unidad de Estequiometría, necesita evaluar el nivel de comprensión de los estudiantes con respecto de las magnitudes estequiométricas de una ecuación química balanceada.\n¿Cuál de las siguientes actividades podría proponerles el profesor para constatar el aprendizaje adquirido?",
+  "o": [
+   "Calcular la relación numérica de moles entre reactivos y productos de la reacción.",
+   "Calcular la masa de los reactantes y productos y determinar la relación matemática entre ellos.",
+   "Construir una tabla de equivalencias, entre reactantes y productos, de su composición porcentual.",
+   "Construir una tabla de equivalencias entre moles, moléculas y átomos, a partir de las sustancias presentes en la reacción."
+  ],
+  "g": "mqu-r2019-18",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-19",
+  "y": 2019,
+  "n": 19,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-19.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-20",
+  "y": 2019,
+  "n": 20,
+  "a": "reactividad",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-20.webp"
+  ],
+  "v": "ok",
+  "s": "¿Por qué la electronegatividad aumenta al avanzar en un periodo de la tabla periódica?",
+  "o": [
+   "Por la mayor carga nuclear efectiva, debido al aumento de los electrones del último nivel.",
+   "Por la menor carga nuclear efectiva, debido a la disminución de los electrones del último nivel.",
+   "Por la menor carga nuclear efectiva, debido al aumento de los electrones del último nivel.",
+   "Por la menor carga nuclear efectiva, debido a que los últimos electrones están en el mismo nivel."
+  ],
+  "g": "mqu-r2019-20",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-21",
+  "y": 2019,
+  "n": 21,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-21.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-22",
+  "y": 2019,
+  "n": 22,
+  "a": "reacciones",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-22.webp"
+  ],
+  "v": "ok",
+  "s": "¿Por qué el espín electrónico adquiere los valores de + 12 y – 12?",
+  "o": [
+   "Porque no pueden existir otros valores de espín.",
+   "Porque el espín gira hacia arriba o hacia abajo, dependiendo del cupo del orbital.",
+   "Porque dada la simetría del electrón, solo pueden existir dos vectores de momento angular.",
+   "Porque en el experimento de Stern-Gerlach, las partículas de plata se ubicaron en los extremos del campo magnético."
+  ],
+  "g": "mqu-r2019-22",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-23",
+  "y": 2019,
+  "n": 23,
+  "a": "organica",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-23.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-24",
+  "y": 2019,
+  "n": 24,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-24.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-25",
+  "y": 2019,
+  "n": 25,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-25.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-26",
+  "y": 2019,
+  "n": 26,
+  "a": "disoluciones",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-26.webp"
+  ],
+  "v": "ok",
+  "s": "Si se tiene una disolución saturada de cloruro de plata y se le agrega nitrato de plata, ¿qué ocurre con la solubilidad del cloruro de plata y por qué?",
+  "o": [
+   "Disminuye por la polaridad.",
+   "Disminuye por efecto del ion común.",
+   "Aumenta por la naturaleza del soluto.",
+   "Se mantiene por efecto del ion común."
+  ],
+  "g": "mqu-r2019-26",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-27",
+  "y": 2019,
+  "n": 27,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-27.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-28",
+  "y": 2019,
+  "n": 28,
+  "a": "organica",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-28.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál es el pH que resulta al disolver 0,4 mg de NaOH en 100 mL de agua y luego diluir una alícuota de 0,1 mL de esta disolución, hasta un volumen final de 10 mL? Considere: Masa molar: Na=23 g/mol; O=16 g/mol; H=1 g/mol",
+  "o": [
+   "6",
+   "8",
+   "9",
+   "10"
+  ],
+  "g": "mqu-r2018-29",
+  "rep": [
+   2018,
+   2019
+  ]
+ },
+ {
+  "id": "mqu-2019-29",
+  "y": 2019,
+  "n": 29,
+  "a": "reacciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-29.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-30",
+  "y": 2019,
+  "n": 30,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-30.webp"
+  ],
+  "v": "ok",
+  "s": "En la siguiente ecuación, ¿cuál es la especie que se oxida y cuántos electrones se transfieren en la reacción total?",
+  "o": [
+   "S; 2 electrones.",
+   "C; 4 electrones.",
+   "C; 2 electrones.",
+   "Fe; 2 electrones."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2019-30.webp"
+  ],
+  "g": "mqu-r2019-30",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-31",
+  "y": 2019,
+  "n": 31,
+  "a": "reacciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-31.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-32",
+  "y": 2019,
+  "n": 32,
+  "a": "reacciones",
+  "m": "h",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-32.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál es la geometría molecular en torno al átomo de nitrógeno, para cada una de las siguientes figuras, respectivamente?",
+  "o": [
+   "Piramidal trigonal - lineal - tetraédrica.",
+   "Angular - piramidal trigonal - lineal.",
+   "Tetraédrica - trigonal plana - angular.",
+   "Angular - trigonal plana - lineal."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2019-32.webp"
+  ],
+  "g": "mqu-r2019-32",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-33",
+  "y": 2019,
+  "n": 33,
+  "a": "disoluciones",
+  "m": "h",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-33.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cómo será la solubilidad de estos compuestos, respectivamente, en un solvente altamente polar?",
+  "o": [
+   "Alta, nula y alta.",
+   "Alta, nula y nula.",
+   "Alta, nula e intermedia.",
+   "Intermedia, intermedia e intermedia."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2019-33.webp"
+  ],
+  "pre": "Observe los siguientes compuestos:"
+ },
+ {
+  "id": "mqu-2019-34",
+  "y": 2019,
+  "n": 34,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-34.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-35",
+  "y": 2019,
+  "n": 35,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-35.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-36",
+  "y": 2019,
+  "n": 36,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-36.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué tipo de reacción se muestra en el proceso anterior?",
+  "o": [
+   "Adición nucleofílica del grupo metilo al S del grupo tiol.",
+   "Adición electrofílica del grupo S-biomolécula al bromometano.",
+   "Sustitución electrofílica del bromo por el grupo S-biomolécula.",
+   "Sustitución nucleofílica del bromo por el grupo S-biomolécula."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2019-36.webp"
+  ],
+  "pre": "En la siguiente imagen se representa la reacción del bromometano con el grupo tiol (-SH) de una biomolécula:",
+  "g": "mqu-r2018-36",
+  "rep": [
+   2018,
+   2019
+  ]
+ },
+ {
+  "id": "mqu-2019-37",
+  "y": 2019,
+  "n": 37,
+  "a": "reacciones",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-37.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de las siguientes sustancias es la materia prima del acetato de polivinilo?",
+  "o": [
+   "CH2 = CH – CH3",
+   "CH2 = CH – CH2 – CH3",
+   "CH3 – CO2 – CH = CH2",
+   "CH3 – CO2 – CH3"
+  ],
+  "g": "mqu-r2019-37",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-38",
+  "y": 2019,
+  "n": 38,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-38.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-39",
+  "y": 2019,
+  "n": 39,
+  "a": "reactividad",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-39.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-40",
+  "y": 2019,
+  "n": 40,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-40.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-41",
+  "y": 2019,
+  "n": 41,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-41.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-42",
+  "y": 2019,
+  "n": 42,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-42.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-43",
+  "y": 2019,
+  "n": 43,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-43.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-44",
+  "y": 2019,
+  "n": 44,
+  "a": "organica",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-44.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-45",
+  "y": 2019,
+  "n": 45,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-45.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-46",
+  "y": 2019,
+  "n": 46,
+  "a": "reacciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-46.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-47",
+  "y": 2019,
+  "n": 47,
+  "a": "reactividad",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-47.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de las siguientes descripciones corresponde al concepto de serie radiactiva?",
+  "o": [
+   "Proceso para la obtención de un núclido fisionable a partir de una cadena de desintegraciones de un núclido estable.",
+   "Proceso para la obtención de un núclido artificial a partir de una cadena de desintegraciones de un núclido estable.",
+   "Proceso encabezado por un núcleo inestable que experimenta una cadena de desintegraciones hasta la obtención de un núclido estable.",
+   "Proceso encabezado por un núcleo artificial inestable que experimenta una cadena de desintegraciones hasta la obtención de un núclido radiactivo."
+  ],
+  "g": "mqu-r2019-47",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-48",
+  "y": 2019,
+  "n": 48,
+  "a": "reactividad",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-48.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-49",
+  "y": 2019,
+  "n": 49,
+  "a": "reactividad",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-49.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de las siguientes opciones corresponde a una ventaja que tiene el uso de la fusión nuclear sobre la fisión nuclear para obtener energía?",
+  "o": [
+   "Solo utiliza isótopos naturales.",
+   "Genera mayor cantidad de energía.",
+   "Utiliza gas helio, presente en la atmósfera.",
+   "Se realiza con menor costo energético inicial."
+  ],
+  "g": "mqu-r2018-49",
+  "rep": [
+   2018,
+   2019
+  ]
+ },
+ {
+  "id": "mqu-2019-50",
+  "y": 2019,
+  "n": 50,
+  "a": "reactividad",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-50.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de las siguientes afirmaciones corresponde a una semejanza entre la fusión y la fisión nuclear?",
+  "o": [
+   "Liberan neutrones.",
+   "Producen la misma cantidad de energía.",
+   "Generan núcleos más pequeños.",
+   "Generan residuos de rápida desintegración."
+  ],
+  "g": "mqu-r2019-50",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-51",
+  "y": 2019,
+  "n": 51,
+  "a": "reactividad",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-51.webp"
+  ],
+  "v": "ok",
+  "s": "Si inicialmente se cuenta con 560 g de una sustancia radiactiva que presenta una vida media de 14,2 meses, ¿qué cantidad en gramos de esta sustancia quedará después de transcurridos 71 meses?",
+  "o": [
+   "2,18 g",
+   "4,37 g",
+   "8,75 g",
+   "17,5 g"
+  ],
+  "g": "mqu-r2019-51",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-52",
+  "y": 2019,
+  "n": 52,
+  "a": "reactividad",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-52.webp"
+  ],
+  "v": "ok",
+  "s": "Si la vida media de un isótopo radiactivo X es de 200 años, ¿qué le sucederá a este isótopo radiactivo transcurridos 200 años?",
+  "o": [
+   "Dejará de ser radiactivo.",
+   "El núcleo se habrá transmutado completamente.",
+   "La mitad de la masa se transformará en otro elemento.",
+   "Se desintegrará la totalidad de sus partículas radiactivas."
+  ],
+  "g": "mqu-r2019-52",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-53",
+  "y": 2019,
+  "n": 53,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-53.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-54",
+  "y": 2019,
+  "n": 54,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-54.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2019-55",
+  "y": 2019,
+  "n": 55,
+  "a": "reacciones",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-55.webp"
+  ],
+  "v": "ok",
+  "s": "Una enóloga desea investigar por qué el pH del vino que queda expuesto al ambiente disminuye, haciendo que este adquiera un sabor agrio. Para ello, se plantea una investigación con la siguiente hipótesis: el alcohol presente en el vino experimenta una reacción de oxidación, transformándose en un compuesto de características ácidas.\n¿Qué diseño experimental debiese realizar la enóloga para comprobar su hipótesis?",
+  "o": [
+   "Hacer reaccionar etanol con trihidruro de litio y aluminio y medir el pH al comienzo y al final de la reacción.",
+   "Hacer reaccionar etanol con ácido bromhídrico y medir el pH al comienzo y al final de la reacción.",
+   "Hacer reaccionar etanol con ácido sulfúrico y medir el pH al comienzo y al final de la reacción.",
+   "Hacer reaccionar etanol con dicromato de potasio y medir el pH al comienzo y al final de la reacción."
+  ],
+  "g": "mqu-r2017-55",
+  "rep": [
+   2017,
+   2018,
+   2019
+  ]
+ },
+ {
+  "id": "mqu-2019-56",
+  "y": 2019,
+  "n": 56,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-56.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de las siguientes conclusiones es correcta con respecto a la tensión superficial de los líquidos presentados en la tabla?",
+  "o": [
+   "Los líquidos con fuerzas intermoleculares intensas poseen mayor tensión superficial que los líquidos con fuerzas intermoleculares débiles.",
+   "Los líquidos constituidos por moléculas de gran tamaño presentan una tensión superficial proporcionalmente mayor.",
+   "Los líquidos con fuerzas intermoleculares débiles poseen mayor tensión superficial que los líquidos con fuerzas intermoleculares fuertes.",
+   "Los líquidos apolares de elevada masa molar poseen una menor tensión superficial en comparación con los líquidos apolares de menor masa molar."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2019-56.webp"
+  ],
+  "pre": "Un profesor que se encuentra trabajando en clases las interacciones intermoleculares comenta a sus estudiantes que estas influyen en las propiedades de la materia, tales como el punto de ebullición, el punto de fusión, la viscosidad, la tensión superficial, entre otras. Para complementar la información expuesta, el profesor comparte la siguiente tabla de datos, en la que se muestran los valores para la tensión superficial de ciertos líquidos a 20°C:",
+  "g": "mqu-r2017-56",
+  "rep": [
+   2017,
+   2018,
+   2019
+  ]
+ },
+ {
+  "id": "mqu-2019-57",
+  "y": 2019,
+  "n": 57,
+  "a": "reacciones",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-57.webp"
+  ],
+  "v": "ok",
+  "s": "El estero de Limache es un curso de agua situado en la Región de Valparaíso de suma importancia ecológica y productiva para la comunidad. Un grupo de investigadores de la región realizó un estudio para el análisis de la conductividad eléctrica (CE) de las aguas provenientes de este estero, seleccionando cuatro puntos de muestreo. Las muestras de agua fueron extraídas simultáneamente de un caudal constante y se midieron parámetros fisicoquímicos como temperatura (T), potencial de hidrógeno (pH) y sólidos totales disueltos (TDS).\nEn la investigación descrita, ¿cuáles son las variables dependiente, independiente y controlada?",
+  "o": [
+   "Dependiente: TDS Independiente: CE Controlada: caudal",
+   "Dependiente: CE Independiente: T Controlada: pH",
+   "Dependiente: pH Independiente: T Controlada: CE",
+   "Dependiente: CE Independiente: TDS Controlada: caudal"
+  ],
+  "g": "mqu-r2019-57",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2019-58",
+  "y": 2019,
+  "n": 58,
+  "a": "reacciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2019-58.webp",
+   "/ecep/eb-quimica-media/q/2019-58-b.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-01",
+  "y": 2020,
+  "n": 1,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-01.webp"
+  ],
+  "v": "ok",
+  "s": "Un profesor de 4 Medio, en su planificación de clases, ha planteado como objetivo que los estudiantes relacionen las modificaciones que ocurren en el núcleo de los átomos radiactivos con su estabilidad.\n¿Cuál de las siguientes actividades permitiría al profesor abordar el objetivo propuesto para la clase?",
+  "o": [
+   "Pedir a los estudiantes que representen las emisiones de un núclido en una serie de decaimiento radiactivo.",
+   "Pedir a los estudiantes que, a partir de un gráfico de banda de estabilidad nuclear, determinen el tipo de emisión de algún elemento.",
+   "Pedir a los estudiantes que investiguen sobre las fuerzas de repulsión y atracción presentes en el núcleo atómico para lograr la estabilidad.",
+   "Pedir a los estudiantes que elaboren un cuadro resumen con los tipos de decaimiento radiactivo que experimenta el núcleo para alcanzar la estabilidad."
+  ],
+  "g": "mqu-r2019-01",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-02",
+  "y": 2020,
+  "n": 2,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-02.webp"
+  ],
+  "v": "ok",
+  "s": "Una profesora de 1 Medio se encuentra planificando una actividad que facilite a los estudiantes comprender el concepto de reactivo limitante.\n¿Cuál de las siguientes actividades permitiría a la profesora abordar el objetivo que se propuso para la clase?",
+  "o": [
+   "Solicitar a los estudiantes que en el laboratorio determinen la proporción mínima de concentración de reactantes sobre productos, en reacciones en equilibrio.",
+   "Solicitar a los estudiantes que en el laboratorio hagan reacciones de combustión con diferentes cantidades del combustible y anoten el periodo de duración de cada reacción.",
+   "Pedir a los estudiantes que en un simulador por computador determinen la masa de producto obtenida en reacciones de adición, en las cuales va cambiando la cantidad de moles de los reactantes.",
+   "Pedir a los estudiantes que desarrollen una guía de ejercicios en la que, a partir de diferentes masas de reactivos, determinen las masas de los productos de reacciones de descomposición."
+  ],
+  "g": "mqu-r2019-02",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-03",
+  "y": 2020,
+  "n": 3,
+  "a": "organica",
+  "m": "h",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-03.webp"
+  ],
+  "v": "ok",
+  "s": "Mecanocuántico Bohr\nSegún esta información, ¿qué limitaciones puede presentar la utilización de la figura del modelo mecanocuántico de átomo respecto del modelo atómico de Bohr para comprender el comportamiento de los electrones?",
+  "o": [
+   "Limita la comprensión de la longitud y frecuencia de onda del electrón.",
+   "Limita la comprensión del movimiento del electrón alrededor del núcleo en una órbita circular de energía constante.",
+   "Limita la comprensión de cómo los espectros atómicos se forman a partir de la transición de los electrones entre las órbitas.",
+   "Limita la comprensión de la caracterización de los electrones mediante una ecuación de onda en la que se determina el concepto de orbital."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2020-03.webp"
+  ],
+  "pre": "Observe la siguiente imagen en la que se muestran los modelos atómicos mecanocuántico y de Bohr:",
+  "g": "mqu-r2017-16",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-04",
+  "y": 2020,
+  "n": 4,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-04.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-05",
+  "y": 2020,
+  "n": 5,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-05.webp"
+  ],
+  "v": "ok",
+  "s": "Al preguntar a sus estudiantes por el concepto de constante de equilibro, se da cuenta de que la mayoría solo hace una lectura literal del gráfico.\n¿Qué pregunta podría formular la profesora para propiciar que los alumnos comprendan la variación de las concentraciones en una reacción química al interpretar el gráfico?",
+  "o": [
+   "¿Cuál es el punto de origen de reactantes y productos en el gráfico?",
+   "¿Qué concentración poseen los reactivos y productos al inicio de la reacción?",
+   "¿En qué tiempo dejan los reactivos de consumirse y los productos de formarse?",
+   "¿Existe un estancamiento en la formación y consumo de reactantes y productos?"
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2020-05.webp"
+  ],
+  "pre": "Una profesora se encuentra trabajando en un 3 Medio la unidad de Equilibrio químico, y el objetivo “Analizar la variación de la concentración de reactantes y productos en una reacción química”, a través del siguiente gráfico de concentración vs. tiempo.",
+  "g": "mqu-r2019-05",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-06",
+  "y": 2020,
+  "n": 6,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-06.webp"
+  ],
+  "v": "ok",
+  "s": "Un docente muestra a sus estudiantes cuatro posibles configuraciones electrónicas para un elemento X. ¿Cuál de ellas permitiría realizar un análisis crítico a la confiabilidad del principio de Aufbau?",
+  "o": [
+   "1s2 2s2 2p6 3s2 3p6 4s1 3d5",
+   "1s2 2s2 2p6 3s2 3p6 4s2 3d4",
+   "1s2 2s2 2p6 3s2 3p6 3d5 4s1",
+   "1s2 2s2 2p6 3s2 3p6 3d4 4s2"
+  ],
+  "g": "mqu-r2017-17",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-07",
+  "y": 2020,
+  "n": 7,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-07.webp"
+  ],
+  "v": "ok",
+  "s": "Un docente ha planificado trabajar en su clase el objetivo de representar gráficamente la variación del pH en una neutralización controlada. Por ello, solicita a sus estudiantes de 4 Medio que construyan la curva de valoración de un ácido débil con una base fuerte, para lo cual les entrega las concentraciones y volúmenes de ambas sustancias. Al avanzar en el ejercicio, observa de que la mayoría de los estudiantes ha logrado construir la curva solo hasta el punto de equivalencia, debido a que obtienen valores negativos para el pH después de dicho punto.\n¿Cuál de las siguientes actividades remediales le permitiría al profesor reorientar a sus estudiantes, para terminar de construir la curva de valoración?",
+  "o": [
+   "Llevar a los estudiantes al laboratorio para que identifiquen experimentalmente el punto de equivalencia.",
+   "Explicarles, utilizando una escala de pH, que se construye a base de valores positivos de concentración de ácido o base.",
+   "Explicarles, con un ejemplo, cómo determinar el número de moles de exceso de cada sustancia en los distintos momentos de la titulación.",
+   "Utilizar un software en el que el estudiante ingresa los volúmenes de base agregada, y el sistema arroje los puntos para construir la curva."
+  ],
+  "g": "mqu-r2019-07",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-08",
+  "y": 2020,
+  "n": 8,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-08.webp"
+  ],
+  "v": "ok",
+  "s": "En una clase correspondiente a la unidad de Equilibrio químico, un profesor de 3 Medio está trabajando el objetivo de aprendizaje “Explicar el estado de equilibrio que alcanzan las reacciones químicas”. Durante la actividad, el profesor detecta la confusión de sus estudiantes en la siguiente pregunta que le formulan: “¿Los reactantes y los productos alcanzan el estado de equilibrio por separado?”.\n¿Cuál de las siguientes actividades le permitiría al profesor reorientar el proceso de enseñanza-aprendizaje de sus estudiantes?",
+  "o": [
+   "Modelar el desarrollo de una reacción hasta que se haya formado la mitad de los productos.",
+   "Modelar las características macroscópicas y microscópicas de un sistema químico hasta que haya alcanzado el estado de equilibrio.",
+   "Realizar un procedimiento experimental que evidencie la influencia de los factores que perturban el estado de equilibrio en sistemas químicos.",
+   "Realizar un procedimiento experimental que permita predecir las concentraciones en el estado de equilibrio de las especies participantes, a partir de sus concentraciones iniciales."
+  ],
+  "g": "mqu-r2019-08",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-09",
+  "y": 2020,
+  "n": 9,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-09.webp"
+  ],
+  "v": "ok",
+  "s": "La profesora presenta estos datos a los estudiantes y les solicita que, a partir de ellos, hagan una inferencia. Al escuchar las respuestas de sus estudiantes, se da cuenta de que la mayoría ha realizado una lectura directa de la tabla.\n¿Cuál de las siguientes preguntas podría formular la profesora a sus estudiantes para promover la comprensión inferencial a partir de los datos propuestos?",
+  "o": [
+   "¿Cuál es el solvente con mayor presión de vapor?",
+   "¿En qué orden alcanzarán la ebullición los solventes señalados?",
+   "¿Cuál es el solvente que a 40°C presenta mayor presión de vapor?",
+   "¿A qué temperatura hay una mayor diferencia de presión de vapor entre los solventes?"
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2020-09.webp"
+  ],
+  "pre": "Una profesora se encuentra desarrollando una clase de la unidad “Propiedades coligativas de las soluciones químicas”, en 2 Medio. Durante la clase, la docente ha explicado a sus estudiantes estas propiedades, utilizando como ejemplo la presión de vapor de distintos solventes a diferentes temperaturas, según lo propuesto en la siguiente tabla:",
+  "g": "mqu-r2019-09",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-10",
+  "y": 2020,
+  "n": 10,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-10.webp"
+  ],
+  "v": "ok",
+  "s": "Una profesora se encuentra trabajando en un 3 Medio la unidad de Termoquímica. Con el objetivo de que los estudiantes analicen el flujo de calor en un sistema químico, realiza una experiencia práctica utilizando un vaso con hielo y otro con agua hirviendo, durante un día de otoño en que la temperatura es de aproximadamente 20°C. Un grupo de estudiantes plantea como hipótesis que, a lo largo de la experiencia (60 minutos), el hielo no se derretirá y el agua hirviendo no se enfriará.\n¿Qué pregunta podría hacer la profesora para que los estudiantes replanteen su hipótesis de esta experiencia práctica?",
+  "o": [
+   "¿Cómo influye la temperatura en el sistema montado?",
+   "¿Cómo se relaciona el equilibrio térmico con el sistema montado?",
+   "¿Por qué, cotidianamente, hablamos de cosas frías y calientes, en este caso, de vaso frío y vaso caliente?",
+   "¿Cuál es la diferencia entre la temperatura ambiente y la temperatura de las sustancias en los vasos?"
+  ],
+  "g": "mqu-r2019-10",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-11",
+  "y": 2020,
+  "n": 11,
+  "a": "reacciones",
+  "m": "h",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-11.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué preconcepto erróneo aparece representado en el esquema?",
+  "o": [
+   "Ánodo.",
+   "Reducción.",
+   "Agente reductor.",
+   "Movimiento de aniones."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2020-11.webp"
+  ],
+  "pre": "Un estudiante realizó el siguiente esquema para representar una celda galvánica:",
+  "g": "mqu-r2017-10",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-12",
+  "y": 2020,
+  "n": 12,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-12.webp"
+  ],
+  "v": "ok",
+  "s": "Durante una clase sobre radiactividad, los estudiantes realizan una investigación para explicar la presencia de hierro en las estrellas más antiguas.\n¿Cuál de los siguientes aprendizajes previos requieren los estudiantes para realizar la actividad?",
+  "o": [
+   "Relación de equivalencia entre masa y energía.",
+   "Transmutación nuclear.",
+   "Fusión nuclear.",
+   "Fisión nuclear."
+  ],
+  "g": "mqu-r2017-06",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-13",
+  "y": 2020,
+  "n": 13,
+  "a": "reactividad",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-13.webp"
+  ],
+  "v": "ok",
+  "s": "Un grupo de estudiantes de 3 Medio se encuentra elaborando un informe de laboratorio de la experiencia titulada “Factores que influyen en la velocidad de reacción”.\n¿Qué contenido previo requerirían haber aprendido para explicar los resultados obtenidos?",
+  "o": [
+   "Ley de velocidad.",
+   "Teoría de las colisiones.",
+   "Expresión de la constante de equilibrio.",
+   "Factores que afectan la velocidad de una reacción."
+  ],
+  "g": "mqu-r2019-13",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-14",
+  "y": 2020,
+  "n": 14,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-14.webp"
+  ],
+  "v": "ok",
+  "s": "En una clase de Química el profesor se ha propuesto que los estudiantes describan y representen la formación de los enlaces iónicos y covalentes. ¿Qué actividad de cierre permitirá al profesor verificar el logro de su objetivo?",
+  "o": [
+   "Les muestra la representación de Lewis de una molécula que presenta ambos tipos de enlace y les pide que cuenten los electrones de valencia.",
+   "Les dicta un listado de elementos y les solicita que determinen si cumplirán con la regla del dueto o del octeto.",
+   "Les da los símbolos y números atómicos de tres elementos y les pide que formen dos moléculas, cada una con al menos uno de los dos tipos de enlace.",
+   "Les presenta una tabla con el punto de ebullición y fusión de tres elementos químicos, y les solicita que determinen el tipo de enlace que formarán."
+  ],
+  "g": "mqu-r2017-13",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-15",
+  "y": 2020,
+  "n": 15,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-15.webp"
+  ],
+  "v": "ok",
+  "s": "Una profesora se encuentra trabajando con sus estudiantes de 2 Medio. Dentro de su planificación tiene considerado evaluar el logro del indicador “Aplicar el concepto de concentración de una disolución”.\n¿Cuál de las siguientes actividades aborda directamente el indicador?",
+  "o": [
+   "Disuelven distintos solutos en agua y describen el tipo de disolución que se forma según el estado físico del soluto y del disolvente.",
+   "Disuelven diferentes cantidades de soluto en un volumen fijo de agua y ordenan de manera creciente en proporción soluto-disolvente cada disolución.",
+   "Disuelven diferentes cantidades de soluto en un volumen fijo de agua bajo distintas temperaturas y describen el comportamiento del soluto.",
+   "Disuelven distintos solutos en varios disolventes y describen el comportamiento de cada soluto según el disolvente estudiado."
+  ],
+  "g": "mqu-r2017-14",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-16",
+  "y": 2020,
+  "n": 16,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-16.webp"
+  ],
+  "v": "ok",
+  "s": "Un profesor, durante el desarrollo de la unidad de Enlace químico, solicita a sus estudiantes desarrollar paso a paso la siguiente actividad:\nEscribir las configuraciones electrónicas completas de los átomos de las moléculas de agua y amoníaco. Dibujar las estructuras de Lewis correspondientes a cada molécula. Construir con plastilina y palos de fósforo los modelos de ambas moléculas según su geometría molecular. Establecer similitudes y diferencias entre las geometrías de ambas moléculas.\n¿Cuál de los siguientes aprendizajes se podría evaluar con la actividad descrita?",
+  "o": [
+   "Predecir los enlaces de una molécula a partir de las propiedades electrónicas de sus átomos.",
+   "Representar la distribución de los electrones al interior de las moléculas utilizando las estructuras de Lewis.",
+   "Analizar la distribución de los átomos presentes en las moléculas según la teoría de repulsión de los pares electrónicos de la capa de valencia.",
+   "Identificar los electrones enlazantes y antienlazantes en una molécula a partir de las configuraciones electrónicas de los átomos que las componen."
+  ],
+  "g": "mqu-r2019-16",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-17",
+  "y": 2020,
+  "n": 17,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-17.webp"
+  ],
+  "v": "ok",
+  "s": "Una profesora de 4 Medio tiene como objetivo que sus estudiantes establezcan las variables que intervienen en la determinación del tiempo de vida media de un elemento radiactivo.\n¿Qué actividad permitiría a los estudiantes lograr el objetivo que se ha planteado?",
+  "o": [
+   "Representar en una serie, la desintegración de un elemento radiactivo.",
+   "Plantear una hipótesis sobre la desintegración nuclear de un elemento radiactivo.",
+   "Sintetizar la información de una tabla de datos masa versus tiempo de una desintegración radiactiva.",
+   "Simular la desintegración de un elemento radiactivo y determinar la cantidad de núcleos desintegrados."
+  ],
+  "g": "mqu-r2019-17",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-18",
+  "y": 2020,
+  "n": 18,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-18.webp"
+  ],
+  "v": "ok",
+  "s": "Un profesor de 1 Medio, en la unidad de Estequiometría, necesita evaluar el nivel de comprensión de los estudiantes con respecto de las magnitudes estequiométricas de una ecuación química balanceada.\n¿Cuál de las siguientes actividades podría proponerles el profesor para constatar el aprendizaje adquirido?",
+  "o": [
+   "Calcular la relación numérica de moles entre reactivos y productos de la reacción.",
+   "Calcular la masa de los reactantes y productos y determinar la relación matemática entre ellos.",
+   "Construir una tabla de equivalencias, entre reactantes y productos, de su composición porcentual.",
+   "Construir una tabla de equivalencias entre moles, moléculas y átomos, a partir de las sustancias presentes en la reacción."
+  ],
+  "g": "mqu-r2019-18",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-19",
+  "y": 2020,
+  "n": 19,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-19.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-20",
+  "y": 2020,
+  "n": 20,
+  "a": "reactividad",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-20.webp"
+  ],
+  "v": "ok",
+  "s": "¿Por qué la electronegatividad aumenta al avanzar en un periodo de la tabla periódica?",
+  "o": [
+   "Por la mayor carga nuclear efectiva, debido al aumento de los electrones del último nivel.",
+   "Por la menor carga nuclear efectiva, debido a la disminución de los electrones del último nivel.",
+   "Por la menor carga nuclear efectiva, debido al aumento de los electrones del último nivel.",
+   "Por la menor carga nuclear efectiva, debido a que los últimos electrones están en el mismo nivel."
+  ],
+  "g": "mqu-r2019-20",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-21",
+  "y": 2020,
+  "n": 21,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-21.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-22",
+  "y": 2020,
+  "n": 22,
+  "a": "reacciones",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-22.webp"
+  ],
+  "v": "ok",
+  "s": "¿Por qué el espín electrónico adquiere los valores de + 12 y – 12?",
+  "o": [
+   "Porque no pueden existir otros valores de espín.",
+   "Porque el espín gira hacia arriba o hacia abajo, dependiendo del cupo del orbital.",
+   "Porque dada la simetría del electrón, solo pueden existir dos vectores de momento angular.",
+   "Porque en el experimento de Stern-Gerlach, las partículas de plata se ubicaron en los extremos del campo magnético."
+  ],
+  "g": "mqu-r2019-22",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-23",
+  "y": 2020,
+  "n": 23,
+  "a": "organica",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-23.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-24",
+  "y": 2020,
+  "n": 24,
+  "a": "reactividad",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-24.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de las siguientes características físico-químicas presentan los compuestos que poseen enlaces iónicos?",
+  "o": [
+   "Los átomos constituyentes comparten sus electrones de valencia.",
+   "Un elevado punto de fusión.",
+   "Se presentan en general en estado sólido y líquido en condiciones estándar.",
+   "Una alta conductividad eléctrica en estado sólido."
+  ]
+ },
+ {
+  "id": "mqu-2020-25",
+  "y": 2020,
+  "n": 25,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-25.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-26",
+  "y": 2020,
+  "n": 26,
+  "a": "disoluciones",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-26.webp"
+  ],
+  "v": "ok",
+  "s": "Si se tiene una disolución saturada de cloruro de plata y se le agrega nitrato de plata, ¿qué ocurre con la solubilidad del cloruro de plata y por qué?",
+  "o": [
+   "Disminuye por la polaridad.",
+   "Disminuye por efecto del ion común.",
+   "Aumenta por la naturaleza del soluto.",
+   "Se mantiene por efecto del ion común."
+  ],
+  "g": "mqu-r2019-26",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-27",
+  "y": 2020,
+  "n": 27,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-27.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-28",
+  "y": 2020,
+  "n": 28,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-28.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-29",
+  "y": 2020,
+  "n": 29,
+  "a": "reacciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-29.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-30",
+  "y": 2020,
+  "n": 30,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-30.webp"
+  ],
+  "v": "ok",
+  "s": "En la siguiente ecuación, ¿cuál es la especie que se oxida y cuántos electrones se transfieren en la reacción total?",
+  "o": [
+   "S; 2 electrones.",
+   "C; 4 electrones.",
+   "C; 2 electrones.",
+   "Fe; 2 electrones."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2020-30.webp"
+  ],
+  "g": "mqu-r2019-30",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-31",
+  "y": 2020,
+  "n": 31,
+  "a": "reacciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-31.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-32",
+  "y": 2020,
+  "n": 32,
+  "a": "reacciones",
+  "m": "h",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-32.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál es la geometría molecular en torno al átomo de nitrógeno, para cada una de las siguientes figuras, respectivamente?",
+  "o": [
+   "Piramidal trigonal - lineal - tetraédrica.",
+   "Angular - piramidal trigonal - lineal.",
+   "Tetraédrica - trigonal plana - angular.",
+   "Angular - trigonal plana - lineal."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2020-32.webp"
+  ],
+  "g": "mqu-r2019-32",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-33",
+  "y": 2020,
+  "n": 33,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-33.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-34",
+  "y": 2020,
+  "n": 34,
+  "a": "reacciones",
+  "m": "h",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-34.webp"
+  ],
+  "v": "ok",
+  "s": "En la siguiente molécula, ¿cuáles son los ángulos de enlace de los átomos 1 y 2, respectivamente?",
+  "o": [
+   "109,5°y 180°",
+   "109,5°y 120°",
+   "120°y 109,5°",
+   "180°y 120°"
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2020-34.webp"
+  ]
+ },
+ {
+  "id": "mqu-2020-35",
+  "y": 2020,
+  "n": 35,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-35.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-36",
+  "y": 2020,
+  "n": 36,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-36.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál es el mecanismo mediante el cual transcurre la siguiente reacción?",
+  "o": [
+   "Sustitución nucleofílica unimolecular.",
+   "Sustitución nucleofílica bimolecular.",
+   "Sustitución electrofílica bimolecular.",
+   "Sustitución electrofílica unimolecular."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2020-36.webp"
+  ]
+ },
+ {
+  "id": "mqu-2020-37",
+  "y": 2020,
+  "n": 37,
+  "a": "reacciones",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-37.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de las siguientes sustancias es la materia prima del acetato de polivinilo?",
+  "o": [
+   "CH2 = CH – CH3",
+   "CH2 = CH – CH2 – CH3",
+   "CH3 – CO2 – CH = CH2",
+   "CH3 – CO2 – CH3"
+  ],
+  "g": "mqu-r2019-37",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-38",
+  "y": 2020,
+  "n": 38,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-38.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-39",
+  "y": 2020,
+  "n": 39,
+  "a": "reactividad",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-39.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-40",
+  "y": 2020,
+  "n": 40,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-40.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-41",
+  "y": 2020,
+  "n": 41,
+  "a": "reacciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-41.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-42",
+  "y": 2020,
+  "n": 42,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-42.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-43",
+  "y": 2020,
+  "n": 43,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-43.webp"
+  ],
+  "v": "ok",
+  "s": "De acuerdo con el gráfico, ¿cuál de las siguientes aseveraciones es correcta?",
+  "o": [
+   "La reacción en el disolvente 1 es exotérmica y su energía de activación es mayor que en el disolvente 2.",
+   "La reacción ocurre a mayor velocidad en el disolvente 2, porque tiene menor energía de activación.",
+   "El disolvente 2 actúa como catalizador de la reacción, porque disminuye su energía de activación.",
+   "La velocidad de reacción es mayor en el disolvente 1, porque tiene menor energía de activación."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2020-43.webp"
+  ],
+  "pre": "El siguiente gráfico muestra las curvas de energía para una reacción orgánica realizada en dos disolventes diferentes:"
+ },
+ {
+  "id": "mqu-2020-44",
+  "y": 2020,
+  "n": 44,
+  "a": "organica",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-44.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-45",
+  "y": 2020,
+  "n": 45,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-45.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-46",
+  "y": 2020,
+  "n": 46,
+  "a": "reacciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-46.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-47",
+  "y": 2020,
+  "n": 47,
+  "a": "reactividad",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-47.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de las siguientes descripciones corresponde al concepto de serie radiactiva?",
+  "o": [
+   "Proceso para la obtención de un núclido fisionable a partir de una cadena de desintegraciones de un núclido estable.",
+   "Proceso para la obtención de un núclido artificial a partir de una cadena de desintegraciones de un núclido estable.",
+   "Proceso encabezado por un núcleo inestable que experimenta una cadena de desintegraciones hasta la obtención de un núclido estable.",
+   "Proceso encabezado por un núcleo artificial inestable que experimenta una cadena de desintegraciones hasta la obtención de un núclido radiactivo."
+  ],
+  "g": "mqu-r2019-47",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-48",
+  "y": 2020,
+  "n": 48,
+  "a": "reactividad",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-48.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-49",
+  "y": 2020,
+  "n": 49,
+  "a": "reactividad",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-49.webp"
+  ],
+  "v": "ok",
+  "s": "La serie del torio es originada por el isótopo 23290 Th. Si emite en total seis partículas alfa y cuatro partículas beta, ¿cuál es el isótopo estable de plomo que se forma?",
+  "o": [
+   "21082 Pb",
+   "21282 Pb",
+   "20882 Pb",
+   "20982 Pb"
+  ],
+  "g": "mqu-r2017-49",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-50",
+  "y": 2020,
+  "n": 50,
+  "a": "reactividad",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-50.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de las siguientes afirmaciones corresponde a una semejanza entre la fusión y la fisión nuclear?",
+  "o": [
+   "Liberan neutrones.",
+   "Producen la misma cantidad de energía.",
+   "Generan núcleos más pequeños.",
+   "Generan residuos de rápida desintegración."
+  ],
+  "g": "mqu-r2019-50",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-51",
+  "y": 2020,
+  "n": 51,
+  "a": "reactividad",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-51.webp"
+  ],
+  "v": "ok",
+  "s": "Si inicialmente se cuenta con 560 g de una sustancia radiactiva que presenta una vida media de 14,2 meses, ¿qué cantidad en gramos de esta sustancia quedará después de transcurridos 71 meses?",
+  "o": [
+   "2,18 g",
+   "4,37 g",
+   "8,75 g",
+   "17,5 g"
+  ],
+  "g": "mqu-r2019-51",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-52",
+  "y": 2020,
+  "n": 52,
+  "a": "reactividad",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-52.webp"
+  ],
+  "v": "ok",
+  "s": "Si la vida media de un isótopo radiactivo X es de 200 años, ¿qué le sucederá a este isótopo radiactivo transcurridos 200 años?",
+  "o": [
+   "Dejará de ser radiactivo.",
+   "El núcleo se habrá transmutado completamente.",
+   "La mitad de la masa se transformará en otro elemento.",
+   "Se desintegrará la totalidad de sus partículas radiactivas."
+  ],
+  "g": "mqu-r2019-52",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-53",
+  "y": 2020,
+  "n": 53,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-53.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-54",
+  "y": 2020,
+  "n": 54,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-54.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2020-55",
+  "y": 2020,
+  "n": 55,
+  "a": "organica",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-55.webp"
+  ],
+  "v": "ok",
+  "s": "En el contexto de estudio de las moléculas orgánicas polifuncionales una profesora está tratando los edulcorantes naturales y artificiales. Para esto genera un debate informado entre los estudiantes acerca de la relación entre algunos edulcorantes y el cáncer. De los siguientes argumentos, ¿cuál se puede considerar un argumento científico válido con respecto a la relación entre edulcorantes y la salud humana?",
+  "o": [
+   "La sacarina produce cáncer de vejiga, ya que hay estudios en ratones que lo demuestran.",
+   "Los edulcorantes artificiales tienen átomos que son peligrosos para la salud humana, como el cloro, que puede provocar cáncer.",
+   "En un análisis de las estadísticas del NCI se mostró que la incidencia general de cánceres de cerebro comenzó a aumentar en 1973, ocho años después de la comercialización del aspartamo.",
+   "Organizaciones sociales de protección de la salud en Estados Unidos han afirmado que el uso de edulcorantes ha provocado cáncer de útero en algunas mujeres norteamericanas."
+  ],
+  "g": "mqu-r2017-54",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-56",
+  "y": 2020,
+  "n": 56,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-56.webp"
+  ],
+  "v": "ok",
+  "s": "Un grupo de estudiantes necesita identificar experimentalmente la presencia de grupos funcionales en los compuestos orgánicos. Para ello, utilizan dos compuestos carbonílicos, como el formaldehído y la acetona, y para su reconocimiento, el reactivo de Tollens y el ácido crómico, y realizan el siguiente procedimiento: 1. Depositan en un tubo de ensayo 2 mL de formaldehído y en otro 2 mL de acetona. 2. Añaden 2 mL del reactivo de Tollens a cada tubo de ensayo. 3. Calientan a baño maría el o los tubos en los que no se observen cambios. 4. Repiten el paso 1 y agregan 2 mL de ácido crómico a cada tubo de ensayo.\nDe acuerdo con los resultados esperados en la experiencia, ¿a cuál de las siguientes conclusiones deberían llegar los estudiantes?",
+  "o": [
+   "El ácido crómico permite solo el reconocimiento de cetonas.",
+   "El reactivo de Tollens permite solo el reconocimiento de aldehídos.",
+   "El ácido crómico permite el reconocimiento de cualquier compuesto carbonílico.",
+   "El reactivo de Tollens permite el reconocimiento de cualquier compuesto carbonílico."
+  ],
+  "g": "mqu-r2017-57",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-57",
+  "y": 2020,
+  "n": 57,
+  "a": "reacciones",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-57.webp"
+  ],
+  "v": "ok",
+  "s": "El estero de Limache es un curso de agua situado en la Región de Valparaíso de suma importancia ecológica y productiva para la comunidad. Un grupo de investigadores de la región realizó un estudio para el análisis de la conductividad eléctrica (CE) de las aguas provenientes de este estero, seleccionando cuatro puntos de muestreo. Las muestras de agua fueron extraídas simultáneamente de un caudal constante y se midieron parámetros fisicoquímicos como temperatura (T), potencial de hidrógeno (pH) y sólidos totales disueltos (TDS).\nEn la investigación descrita, ¿cuáles son las variables dependiente, independiente y controlada?",
+  "o": [
+   "Dependiente: TDS Independiente: CE Controlada: caudal",
+   "Dependiente: CE Independiente: T Controlada: pH",
+   "Dependiente: pH Independiente: T Controlada: CE",
+   "Dependiente: CE Independiente: TDS Controlada: caudal"
+  ],
+  "g": "mqu-r2019-57",
+  "rep": [
+   2019,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-58",
+  "y": 2020,
+  "n": 58,
+  "a": "organica",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-58.webp"
+  ],
+  "v": "ok",
+  "s": "Las investigaciones de un científico señalaron que los aromas frutales se obtienen por reacción entre un ácido carboxílico y un alcohol en presencia de un ácido inorgánico como catalizador.\n¿A qué concepto corresponde la descripción anterior?",
+  "o": [
+   "Observación.",
+   "Resultados.",
+   "Conclusión.",
+   "Inferencia."
+  ],
+  "g": "mqu-r2017-58",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-59",
+  "y": 2020,
+  "n": 59,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-59.webp"
+  ],
+  "v": "ok",
+  "s": "Una profesora, para introducir los contenidos de calor y temperatura, motiva a sus estudiantes a participar de una lluvia de ideas respecto de lo que saben del calor.\n¿Cuál de las siguientes ideas de los estudiantes es correcta respecto del calor?",
+  "o": [
+   "El calor está contenido en los sistemas.",
+   "El frío es lo contrario al calor o la ausencia de este.",
+   "El calor implica la presencia de dos o más sistemas.",
+   "El calor tiene como magnitud física de referencia la temperatura."
+  ],
+  "g": "mqu-r2017-09",
+  "rep": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": "mqu-2020-60",
+  "y": 2020,
+  "n": 60,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2020-60.webp",
+   "/ecep/eb-quimica-media/q/2020-60-b.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-01",
+  "y": 2021,
+  "n": 1,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-01.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-02",
+  "y": 2021,
+  "n": 2,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-02.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-03",
+  "y": 2021,
+  "n": 3,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-03.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-04",
+  "y": 2021,
+  "n": 4,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-04.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-05",
+  "y": 2021,
+  "n": 5,
+  "a": "organica",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-05.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-06",
+  "y": 2021,
+  "n": 6,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-06.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-07",
+  "y": 2021,
+  "n": 7,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-07.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-08",
+  "y": 2021,
+  "n": 8,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-08.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-09",
+  "y": 2021,
+  "n": 9,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-09.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-10",
+  "y": 2021,
+  "n": 10,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-10.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-11",
+  "y": 2021,
+  "n": 11,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-11.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-12",
+  "y": 2021,
+  "n": 12,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-12.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-13",
+  "y": 2021,
+  "n": 13,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-13.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-14",
+  "y": 2021,
+  "n": 14,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-14.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-15",
+  "y": 2021,
+  "n": 15,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-15.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-16",
+  "y": 2021,
+  "n": 16,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-16.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-17",
+  "y": 2021,
+  "n": 17,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-17.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-18",
+  "y": 2021,
+  "n": 18,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-18.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-19",
+  "y": 2021,
+  "n": 19,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-19.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-20",
+  "y": 2021,
+  "n": 20,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-20.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-21",
+  "y": 2021,
+  "n": 21,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-21.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-22",
+  "y": 2021,
+  "n": 22,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-22.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-23",
+  "y": 2021,
+  "n": 23,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-23.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-24",
+  "y": 2021,
+  "n": 24,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-24.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-25",
+  "y": 2021,
+  "n": 25,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-25.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-26",
+  "y": 2021,
+  "n": 26,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-26.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-27",
+  "y": 2021,
+  "n": 27,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-27.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-28",
+  "y": 2021,
+  "n": 28,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-28.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-29",
+  "y": 2021,
+  "n": 29,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-29.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-30",
+  "y": 2021,
+  "n": 30,
+  "a": "organica",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-30.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-31",
+  "y": 2021,
+  "n": 31,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-31.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-32",
+  "y": 2021,
+  "n": 32,
+  "a": "reacciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-32.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-33",
+  "y": 2021,
+  "n": 33,
+  "a": "organica",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-33.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-34",
+  "y": 2021,
+  "n": 34,
+  "a": "organica",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-34.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-35",
+  "y": 2021,
+  "n": 35,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-35.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-36",
+  "y": 2021,
+  "n": 36,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-36.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-37",
+  "y": 2021,
+  "n": 37,
+  "a": "reacciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-37.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-38",
+  "y": 2021,
+  "n": 38,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-38.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-39",
+  "y": 2021,
+  "n": 39,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-39.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-40",
+  "y": 2021,
+  "n": 40,
+  "a": "reacciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-40.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-41",
+  "y": 2021,
+  "n": 41,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-41.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-42",
+  "y": 2021,
+  "n": 42,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-42.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-43",
+  "y": 2021,
+  "n": 43,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-43.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-44",
+  "y": 2021,
+  "n": 44,
+  "a": "reacciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-44.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-45",
+  "y": 2021,
+  "n": 45,
+  "a": "reacciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-45.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-46",
+  "y": 2021,
+  "n": 46,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-46.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-47",
+  "y": 2021,
+  "n": 47,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-47.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-48",
+  "y": 2021,
+  "n": 48,
+  "a": "reactividad",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-48.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-49",
+  "y": 2021,
+  "n": 49,
+  "a": "reactividad",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-49.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-50",
+  "y": 2021,
+  "n": 50,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-50.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-51",
+  "y": 2021,
+  "n": 51,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-51.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-52",
+  "y": 2021,
+  "n": 52,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-52.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-53",
+  "y": 2021,
+  "n": 53,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-53.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-54",
+  "y": 2021,
+  "n": 54,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-54.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-55",
+  "y": 2021,
+  "n": 55,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-55.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-56",
+  "y": 2021,
+  "n": 56,
+  "a": "reactividad",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-56.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-57",
+  "y": 2021,
+  "n": 57,
+  "a": "reactividad",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-57.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-58",
+  "y": 2021,
+  "n": 58,
+  "a": "reactividad",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-58.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-59",
+  "y": 2021,
+  "n": 59,
+  "a": "reactividad",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-59.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2021-60",
+  "y": 2021,
+  "n": 60,
+  "a": "reactividad",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2021-60.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-01",
+  "y": 2023,
+  "n": 1,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-01.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-02",
+  "y": 2023,
+  "n": 2,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-02.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-03",
+  "y": 2023,
+  "n": 3,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-03.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-04",
+  "y": 2023,
+  "n": 4,
+  "a": "reacciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-04.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-05",
+  "y": 2023,
+  "n": 5,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-05.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-06",
+  "y": 2023,
+  "n": 6,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-06.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-07",
+  "y": 2023,
+  "n": 7,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-07.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-08",
+  "y": 2023,
+  "n": 8,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-08.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-09",
+  "y": 2023,
+  "n": 9,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-09.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-10",
+  "y": 2023,
+  "n": 10,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-10.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-11",
+  "y": 2023,
+  "n": 11,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-11.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-12",
+  "y": 2023,
+  "n": 12,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-12.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-13",
+  "y": 2023,
+  "n": 13,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-13.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-14",
+  "y": 2023,
+  "n": 14,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-14.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-15",
+  "y": 2023,
+  "n": 15,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-15.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-16",
+  "y": 2023,
+  "n": 16,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-16.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-17",
+  "y": 2023,
+  "n": 17,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-17.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-18",
+  "y": 2023,
+  "n": 18,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-18.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-19",
+  "y": 2023,
+  "n": 19,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-19.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-20",
+  "y": 2023,
+  "n": 20,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-20.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-21",
+  "y": 2023,
+  "n": 21,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-21.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-22",
+  "y": 2023,
+  "n": 22,
+  "a": "organica",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-22.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-23",
+  "y": 2023,
+  "n": 23,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-23.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-24",
+  "y": 2023,
+  "n": 24,
+  "a": "razonamiento",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-24.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-25",
+  "y": 2023,
+  "n": 25,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-25.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-26",
+  "y": 2023,
+  "n": 26,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-26.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-27",
+  "y": 2023,
+  "n": 27,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-27.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-28",
+  "y": 2023,
+  "n": 28,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-28.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-29",
+  "y": 2023,
+  "n": 29,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-29.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-30",
+  "y": 2023,
+  "n": 30,
+  "a": "organica",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-30.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-31",
+  "y": 2023,
+  "n": 31,
+  "a": "reacciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-31.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-32",
+  "y": 2023,
+  "n": 32,
+  "a": "reacciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-32.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-33",
+  "y": 2023,
+  "n": 33,
+  "a": "organica",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-33.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-34",
+  "y": 2023,
+  "n": 34,
+  "a": "organica",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-34.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-35",
+  "y": 2023,
+  "n": 35,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-35.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-36",
+  "y": 2023,
+  "n": 36,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-36.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-37",
+  "y": 2023,
+  "n": 37,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-37.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-38",
+  "y": 2023,
+  "n": 38,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-38.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-39",
+  "y": 2023,
+  "n": 39,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-39.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-40",
+  "y": 2023,
+  "n": 40,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-40.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-41",
+  "y": 2023,
+  "n": 41,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-41.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-42",
+  "y": 2023,
+  "n": 42,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-42.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-43",
+  "y": 2023,
+  "n": 43,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-43.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-44",
+  "y": 2023,
+  "n": 44,
+  "a": "reacciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-44.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-45",
+  "y": 2023,
+  "n": 45,
+  "a": "reacciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-45.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-46",
+  "y": 2023,
+  "n": 46,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-46.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-47",
+  "y": 2023,
+  "n": 47,
+  "a": "reactividad",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-47.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-48",
+  "y": 2023,
+  "n": 48,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-48.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-49",
+  "y": 2023,
+  "n": 49,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-49.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-50",
+  "y": 2023,
+  "n": 50,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-50.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-51",
+  "y": 2023,
+  "n": 51,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-51.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-52",
+  "y": 2023,
+  "n": 52,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-52.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-53",
+  "y": 2023,
+  "n": 53,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-53.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-54",
+  "y": 2023,
+  "n": 54,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-54.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-55",
+  "y": 2023,
+  "n": 55,
+  "a": "reacciones",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-55.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-56",
+  "y": 2023,
+  "n": 56,
+  "a": "reactividad",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-56.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-57",
+  "y": 2023,
+  "n": 57,
+  "a": "reactividad",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-57.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-58",
+  "y": 2023,
+  "n": 58,
+  "a": "reactividad",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-58.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-59",
+  "y": 2023,
+  "n": 59,
+  "a": "reactividad",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-59.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2023-60",
+  "y": 2023,
+  "n": 60,
+  "a": "reactividad",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2023-60.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-01",
+  "y": 2024,
+  "n": 1,
+  "a": "disoluciones",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-01.webp"
+  ],
+  "v": "ok",
+  "s": "Se tiene una disolución de concentración 40% v/v. Si el volumen del disolvente se duplica, ¿cuál sería la concentración de esta nueva disolución?",
+  "o": [
+   "40 % v/v.",
+   "25 % v/v.",
+   "20 % v/v.",
+   "80 % v/v."
+  ]
+ },
+ {
+  "id": "mqu-2024-02",
+  "y": 2024,
+  "n": 2,
+  "a": "organica",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-02.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-03",
+  "y": 2024,
+  "n": 3,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-03.webp"
+  ],
+  "v": "ok",
+  "s": "¿Por qué el gráfico anterior no es pertinente para mostrar la reacción en estudio?",
+  "o": [
+   "Porque el cambio de las masas y presiones de los reactivos y productos es coherente con el avance de la reacción.",
+   "Porque no se espera que la masa de CaO vaya disminuyendo en el tiempo con el transcurso de la reacción.",
+   "Porque la tasa de pérdida del CaCO3 no es proporcional a la tasa de producción del CO2.",
+   "Porque en la última hora los reactivos aumentan su masa, y el producto de la reacción disminuye su presión."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2024-03.webp"
+  ],
+  "pre": "Las y los estudiantes de un cuarto medio se encuentran analizando la siguiente reacción química:"
+ },
+ {
+  "id": "mqu-2024-04",
+  "y": 2024,
+  "n": 4,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-04.webp"
+  ],
+  "v": "ok",
+  "s": "En el contexto de un primero medio, las y los estudiantes realizan una actividad sobre la estructura de Lewis. Por su parte, la docente escribe retroalimentaciones de las estructuras que realizan a cada uno de ellos. Una de las tareas presentadas posee todas las estructuras de Lewis con el siguiente error “une los electrones libres de un átomo con electrones que están apareados de otro átomo”.\n¿Qué estrategia permite retroalimentar efectivamente el aprendizaje del estudiante?",
+  "o": [
+   "Una descripción acotada, que entregue las respuestas correctas de cada estructura.",
+   "Una descripción parcial, que demuestre la resolución del primer ejercicio.",
+   "Una descripción global, que indique los pasos para lograr la regla del dueto y del octeto.",
+   "Una descripción personalizada, que remita a un recurso que refuerce el contenido."
+  ]
+ },
+ {
+  "id": "mqu-2024-05",
+  "y": 2024,
+  "n": 5,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-05.webp"
+  ],
+  "v": "ok",
+  "s": "Un estudiante de tercero medio estudia la unidad de Equilibrio Químico y presenta dificultad para predecir la dirección del desplazamiento de una reacción química en equilibrio, al cambiar la concentración de un reactivo o de un producto.\n¿Cuál de las siguientes estrategias facilita que el estudiante comprenda cómo predecir correctamente el desplazamiento de la reacción?",
+  "o": [
+   "Indicar que observe videos sobre cómo se predice el desplazamiento de reacciones en equilibrio en YouTube ®.",
+   "Mostrar un ejercicio de ejemplo para ilustrar cómo se predice el desplazamiento de la reacción en equilibrio.",
+   "Enseñar una técnica nemotécnica para predecir la dirección del desplazamiento de la reacción en equilibrio.",
+   "Explicar lo que sucede a nivel molecular cuando se predice el desplazamiento de la reacción en equilibrio."
+  ]
+ },
+ {
+  "id": "mqu-2024-06",
+  "y": 2024,
+  "n": 6,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-06.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-07",
+  "y": 2024,
+  "n": 7,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-07.webp"
+  ],
+  "v": "ok",
+  "s": "El equipo de docentes del Departamento de Ciencias de un establecimiento educativo se propuso, como meta semestral, lograr que los y las estudiantes comprendan cómo se construye el conocimiento científico en los diferentes ejes de Ciencias Naturales de Enseñanza Media.\nPara la unidad de Química Orgánica, ¿cuál de las siguientes actividades contribuye al logro de este objetivo?",
+  "o": [
+   "Indagar sobre las propiedades del carbono para compartir los resultados en un plenario.",
+   "Construir una infografía con los aportes de la química para la solución de problemas cotidianos y del entorno.",
+   "Construir una línea de tiempo en la que se indiquen los aportes de diversos científicos para establecer la estructura del benceno.",
+   "Realizar un experimento en el que se logre evidenciar la presencia del carbono en diversas sustancias."
+  ]
+ },
+ {
+  "id": "mqu-2024-08",
+  "y": 2024,
+  "n": 8,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-08.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-09",
+  "y": 2024,
+  "n": 9,
+  "a": "organica",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-09.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-10",
+  "y": 2024,
+  "n": 10,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-10.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-11",
+  "y": 2024,
+  "n": 11,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-11.webp"
+  ],
+  "v": "ok",
+  "s": "Considerando el objetivo de clase para segundo medio: Desarrollar modelos que expliquen la isomería de compuestos orgánicos como la glucosa, identificando sus propiedades y su utilidad para los seres vivos.\n¿Cuál es un conocimiento previo fundamental para abordar este objetivo?",
+  "o": [
+   "Acidez de compuestos orgánicos.",
+   "Formas de representar una molécula orgánica.",
+   "Tipos de reacciones de química orgánica.",
+   "Propiedades ópticas de las moléculas."
+  ]
+ },
+ {
+  "id": "mqu-2024-12",
+  "y": 2024,
+  "n": 12,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-12.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-13",
+  "y": 2024,
+  "n": 13,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-13.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-14",
+  "y": 2024,
+  "n": 14,
+  "a": "reacciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-14.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-15",
+  "y": 2024,
+  "n": 15,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-15.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-16",
+  "y": 2024,
+  "n": 16,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-16.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué propiedad coligativa aprovecha cada ciclo de evaporación-condensación para separar los componentes más volátiles de los de menor volatilidad?",
+  "o": [
+   "Disminución de la temperatura de fusión.",
+   "Aumento de la temperatura de ebullición.",
+   "Aumento de la presión de vapor.",
+   "Presión osmótica."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2024-16.webp"
+  ],
+  "pre": "En la industria petroquímica se utiliza la destilación fraccionada con el fin de obtener derivados del petróleo. Este proceso se caracteriza por sucesivas evaporaciones y condensaciones de la mezcla en el interior de las columnas, como lo muestra el siguiente esquema:"
+ },
+ {
+  "id": "mqu-2024-17",
+  "y": 2024,
+  "n": 17,
+  "a": "reacciones",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-17.webp"
+  ],
+  "v": "ok",
+  "s": "Una de las dificultades que enfrentan los y las docentes en la enseñanza de la Química, son las preconcepciones que tienen las y los estudiantes sobre algunos contenidos que, generalmente, están incorrectos desde el punto de vista científico. Una forma de superar esta dificultad es valorar los saberes previos del estudiantado y planear conflictos cognitivos para provocar insatisfacción de estos, dando lugar a la construcción de nuevas teorías con mayor poder explicativo.\n¿Qué nombre recibe el modelo didáctico antes descrito?",
+  "o": [
+   "Cambio conceptual.",
+   "Indagación científica.",
+   "Por proyecto.",
+   "Por descubrimiento."
+  ]
+ },
+ {
+  "id": "mqu-2024-18",
+  "y": 2024,
+  "n": 18,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-18.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-19",
+  "y": 2024,
+  "n": 19,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-19.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-20",
+  "y": 2024,
+  "n": 20,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-20.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-21",
+  "y": 2024,
+  "n": 21,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-21.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué dificultad en el aprendizaje presenta el estudiante?",
+  "o": [
+   "Que se equivoca al relacionar la espontaneidad con la energía de una reacción.",
+   "Que presenta confusión acerca de la energía de activación y el cambio de entalpía.",
+   "Que afirma erróneamente que el catalizador participa de una reacción.",
+   "Que menciona desacertadamente que la reacción se vuelve más rápida."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2024-21.webp"
+  ],
+  "pre": "Una docente pregunta sobre cuál es el efecto de un catalizador en una reacción y un estudiante responde lo siguiente:\nUn catalizador es una sustancia que participa de la reacción, disminuyendo la energía de activación, haciendo que los productos queden al final con menor energía que sin catalizador. Esto hace que la reacción sea más rápida y libere más energía, ayudando a que el proceso sea espontáneo.\nY complementa su respuesta con el siguiente gráfico:"
+ },
+ {
+  "id": "mqu-2024-22",
+  "y": 2024,
+  "n": 22,
+  "a": "reactividad",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-22.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-23",
+  "y": 2024,
+  "n": 23,
+  "a": "reactividad",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-23.webp"
+  ],
+  "v": "ok",
+  "s": "Se encuentra una muestra de un isótopo radioactivo, ¿qué porcentaje de la masa inicial debe quedar luego de que hayan transcurrido 4 vidas medias?",
+  "o": [
+   "25,0 %",
+   "12,5 %",
+   "10,0 %",
+   "6,25 %"
+  ]
+ },
+ {
+  "id": "mqu-2024-24",
+  "y": 2024,
+  "n": 24,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-24.webp"
+  ],
+  "v": "ok",
+  "s": "Un docente se propone trabajar en clases el objetivo: crear utensilios de uso común, considerando las propiedades de los materiales.\n¿Qué actividad da cuenta del objetivo con énfasis en la alfabetización científica de las y los estudiantes?",
+  "o": [
+   "Diseñar un objeto tecnológico, considerando las propiedades del material, las posibilidades de fabricación, disponibilidad, impacto en el medio ambiente y los recursos económicos.",
+   "Observar un objeto tecnológico de uso común, describir las propiedades sensoriales, fisicoquímicas, mecánicas, tecnológicas y su impacto en el medio ambiente al desecharse.",
+   "Investigar sobre un objeto tecnológico de interés e identificar las propiedades del material con que está fabricado y sus costos de mantención, comunicándolo a sus pares.",
+   "Describir un objeto tecnológico asignado al azar, indicando el material de fabricación, sus propiedades fisicoquímicas, valor comercial y su aplicación en la vida cotidiana."
+  ]
+ },
+ {
+  "id": "mqu-2024-25",
+  "y": 2024,
+  "n": 25,
+  "a": "reacciones",
+  "m": "h",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-25.webp"
+  ],
+  "v": "ok",
+  "s": "¿A qué estructura, relacionada con macromoléculas, corresponde el siguiente compuesto?",
+  "o": [
+   "Monosacárido.",
+   "Ácido graso.",
+   "Glucógeno.",
+   "Aminoácido."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2024-25.webp"
+  ]
+ },
+ {
+  "id": "mqu-2024-26",
+  "y": 2024,
+  "n": 26,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-26.webp"
+  ],
+  "v": "ok",
+  "s": "Una docente se propone trabajar en clases el objetivo de crear modelos del carbono y explicar sus propiedades.\n¿Cuál de los siguientes recursos didácticos es pertinente de utilizar para abordar dicho objetivo?",
+  "o": [
+   "Representaciones tridimensionales que muestren la estructura de las moléculas.",
+   "Escribir fórmulas estructurales y moleculares de compuestos orgánicos de uso cotidiano.",
+   "Actividades prácticas de laboratorio sobre grupos funcionales de los compuestos orgánicos.",
+   "Dibujar moléculas orgánicas en un simulador para estudiar sus propiedades."
+  ]
+ },
+ {
+  "id": "mqu-2024-27",
+  "y": 2024,
+  "n": 27,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-27.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-28",
+  "y": 2024,
+  "n": 28,
+  "a": "reacciones",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-28.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-29",
+  "y": 2024,
+  "n": 29,
+  "a": "organica",
+  "m": "h",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-29.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué tipo de isomería presentan los siguientes compuestos?",
+  "o": [
+   "Isomería conformacional.",
+   "Isomería de función.",
+   "Isomería de posición.",
+   "Isomería de cadena."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2024-29.webp"
+  ]
+ },
+ {
+  "id": "mqu-2024-30",
+  "y": 2024,
+  "n": 30,
+  "a": "reactividad",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-30.webp"
+  ],
+  "v": "ok",
+  "s": "Para un radioisótopo hipotético “Y”, se conoce los siguientes datos:\n• Masa remanente al cabo de 20 días: 10 g • Tiempo de vida media: 5 días.\nTeniendo en cuenta lo anterior, ¿cuál es la masa inicial del radioisótopo “Y”?",
+  "o": [
+   "160 g",
+   "80,0 g",
+   "40,0 g",
+   "20,0 g"
+  ]
+ },
+ {
+  "id": "mqu-2024-31",
+  "y": 2024,
+  "n": 31,
+  "a": "reactividad",
+  "m": "h",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-31.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál es el tiempo de vida media de este radioisótopo?",
+  "o": [
+   "2.865 años.",
+   "5.730 años.",
+   "8.595 años.",
+   "17.190 años."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2024-31.webp"
+  ],
+  "pre": "En la siguiente tabla se indican los datos de masa y tiempo de desintegración para un radioisótopo."
+ },
+ {
+  "id": "mqu-2024-32",
+  "y": 2024,
+  "n": 32,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-32.webp"
+  ],
+  "v": "ok",
+  "s": "Un docente, en conjunto con un grupo de estudiantes, está trabajando en un proyecto de investigación científica. La pregunta de investigación que buscan responder es: ¿Cuál es el efecto del pH de la tierra en el crecimiento de la albahaca?\n¿Cuál de los siguientes procedimientos permite responder esta pregunta de investigación?",
+  "o": [
+   "Llevar una planta de albahaca a la casa y trasplantarla en el patio, medir el pH del suelo y registrar sus observaciones y mediciones del crecimiento por treinta días.",
+   "Tener cuatro maceteros con albahaca en diferentes tipos de tierra, medir su pH y registrar sus observaciones y mediciones del crecimiento por treinta días.",
+   "Agregar a la tierra de las albahacas cuatro sustancias con distinta acidez, ubicarlas en diferentes lugares del colegio e ir registrando el crecimiento por treinta días.",
+   "Tener cuatro maceteros con albahaca en tierras de distinta acidez y registrar sus observaciones y mediciones del crecimiento por treinta días."
+  ]
+ },
+ {
+  "id": "mqu-2024-33",
+  "y": 2024,
+  "n": 33,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-33.webp"
+  ],
+  "v": "ok",
+  "s": "En una clase sobre gases, una docente explica que la presión atmosférica disminuye con la altitud. Un estudiante dice que no comprende la afirmación.\n¿Qué estrategia le servirá para reformular y hacer comprensible esta característica del aire?",
+  "o": [
+   "Un análisis de gráfico que muestre la distribución de la presión atmosférica en diferentes altitudes y ubicaciones geográficas.",
+   "Una construcción de un barómetro casero para realizar mediciones en distintos lugares del establecimiento educacional.",
+   "Una lectura de un artículo científico sobre los efectos de la presión atmosférica sobre los seres vivos que viven en alturas.",
+   "Una analogía que explique la similitud con un concierto, entre más nos acercamos al escenario hay mayor presión por la cantidad de personas y viceversa."
+  ]
+ },
+ {
+  "id": "mqu-2024-34",
+  "y": 2024,
+  "n": 34,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-34.webp"
+  ],
+  "v": "ok",
+  "s": "A partir del siguiente objetivo de aprendizaje del eje de Química en segundo medio: Planificar y conducir una investigación experimental para proveer evidencias que expliquen las propiedades coligativas de las disoluciones y su importancia en procesos cotidianos e industriales.\n¿Qué indicador de evaluación da cuenta del logro de este objetivo de aprendizaje?",
+  "o": [
+   "Reconocen las características de las disoluciones químicas del entorno en diferentes estados físicos en cuanto a sus componentes y propiedades.",
+   "Relacionan las propiedades coligativas con fenómenos de nuestro entorno y con el funcionamiento del cuerpo humano y los seres vivos.",
+   "Conocen los principios básicos por los que se rigen las propiedades coligativas, especialmente las transformaciones que ocurren en el estado acuoso.",
+   "Demuestran experimentalmente el efecto de la altura en el punto de ebullición de diversos líquidos de uso cotidiano y sus efectos en los seres vivos."
+  ]
+ },
+ {
+  "id": "mqu-2024-35",
+  "y": 2024,
+  "n": 35,
+  "a": "ensenanza",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-35.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-36",
+  "y": 2024,
+  "n": 36,
+  "a": "organica",
+  "m": "i",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-36.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-37",
+  "y": 2024,
+  "n": 37,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-37.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué se infiere del mecanismo de la reacción?",
+  "o": [
+   "La Etapa 2 forma el producto de la reacción.",
+   "La Etapa 1 es la de menor rapidez de la reacción.",
+   "La Etapa 3 corresponde a la limitante de la velocidad.",
+   "La Etapa 1 y 2 tienen el mismo intermediario de reacción."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2024-37.webp"
+  ],
+  "pre": "Para la reacción de formación del HI(g) a partir de Iodo e hidrógeno molecular, se obtiene el siguiente gráfico de perfil energético:"
+ },
+ {
+  "id": "mqu-2024-38",
+  "y": 2024,
+  "n": 38,
+  "a": "reacciones",
+  "m": "h",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-38.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué se puede concluir a partir de su estructura?",
+  "o": [
+   "Es un polímero de adición como el PVC.",
+   "Se forma por monómeros iguales.",
+   "Presenta enlaces glucosídicos.",
+   "Corresponde a una poliamida."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2024-38.webp"
+  ],
+  "pre": "Considerando la siguiente estructura del monómero del ácido hialurónico:"
+ },
+ {
+  "id": "mqu-2024-39",
+  "y": 2024,
+  "n": 39,
+  "a": "reacciones",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-39.webp"
+  ],
+  "v": "ok",
+  "s": "En el estudio de los enlaces químicos, tema central en la teoría del cambio químico, una docente explica lo siguiente en su clase:\nLos electrones son como pelotitas que todos quieren tener. Imagina que vas a un cumpleaños, todos quieren dulces, ¿no? Se rompe la piñata con dulces y tú no alcanzas ninguno. Pero hay una niña, Javiera, que tiene dulces y tú le pides, pero no te da, jamás daría un dulce, te dice. En cambio, Fran tiene dulces, no da, pero sí quiere compartir, por lo que te dará un dulce si tú también le das uno. Luego miras bien, encuentras un dulce en el suelo y corres a recogerlo, pero cuando lo tienes en la mano, viene Denis y te lo arrebata, ya que es más fuerte. Pero todo no es tan malo, porque finalmente se acerca Juan quien rápidamente te regala dos dulces, porque no le alcanzan más en sus manos.\n¿Qué se puede concluir a partir de esta analogía?",
+  "o": [
+   "Fran representa un átomo de un elemento metálico, como el Calcio.",
+   "Denis representa un átomo de un elemento gas noble, como el Neón.",
+   "Javiera representa un átomo de un elemento no metálico, como el Flúor.",
+   "Juan representa un átomo de un elemento con elevada electronegatividad."
+  ]
+ },
+ {
+  "id": "mqu-2024-40",
+  "y": 2024,
+  "n": 40,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-40.webp"
+  ],
+  "v": "ok",
+  "s": "Un docente propone al curso realizar un debate sobre las teorías ácido-base, con el objetivo de contrastar los postulados de estas teorías y reconocer cuál de ellas es más general o se aplica al comportamiento de un mayor número de sustancias químicas.\n¿Cuál de los siguientes instrumentos permite evaluar el desempeño de las y los estudiantes durante el desarrollo de esta actividad?",
+  "o": [
+   "Lista de cotejo.",
+   "Escala de apreciación numérica.",
+   "Registro anecdótico.",
+   "Cuestionario de autoevaluación."
+  ]
+ },
+ {
+  "id": "mqu-2024-41",
+  "y": 2024,
+  "n": 41,
+  "a": "reactividad",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-41.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-42",
+  "y": 2024,
+  "n": 42,
+  "a": "reactividad",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-42.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-43",
+  "y": 2024,
+  "n": 43,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-43.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuáles son los números de oxidación de los elementos presentes en la molécula de este gas?",
+  "o": [
+   "S: +4 y O: -2.",
+   "S: -2 y O: +4.",
+   "S: +2 y O: -2.",
+   "S: -2 y O: +2."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2024-43.webp"
+  ],
+  "pre": "El dióxido de azufre es un gas incoloro, olor fuerte e irritante a los ojos y vías respiratorias, además de ser acidificante de la lluvia. La reacción de formación del SO2 se caracteriza por ser redox:"
+ },
+ {
+  "id": "mqu-2024-44",
+  "y": 2024,
+  "n": 44,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-44.webp"
+  ],
+  "v": "ok",
+  "s": "A partir de lo anterior, ¿qué fenómeno investigaba la estudiante?",
+  "o": [
+   "El efecto de la temperatura sobre la solubilidad del dióxido de carbono en agua.",
+   "La solubilidad del gas dióxido de carbono en un litro de agua.",
+   "El efecto de la temperatura (°C) en un litro de agua.",
+   "La solubilidad del dióxido de carbono en un litro de agua a temperatura constante."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2024-44.webp"
+  ],
+  "pre": "Bajo la orientación de su profesor, una estudiante de segundo medio realizó un experimento usando dióxido de carbono gaseoso y agua. El siguiente gráfico muestra los resultados del experimento:"
+ },
+ {
+  "id": "mqu-2024-45",
+  "y": 2024,
+  "n": 45,
+  "a": "reacciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-45.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-46",
+  "y": 2024,
+  "n": 46,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-46.webp"
+  ],
+  "v": "ok",
+  "s": "Una docente explica que los isómeros conformacionales difieren en su estructura tridimensional debido a la rotación alrededor de un enlace sigma. Un estudiante dice que no comprende.\n¿Qué estrategia le servirá para reformular y hacer comprensible este contenido?",
+  "o": [
+   "Una representación concreta de modelos moleculares (esferas y barras) para enseñar tridimensionalmente las conformaciones de la molécula.",
+   "Un gráfico de energía de la conformación isométrica de un alcano simple que permita observar la repulsión electrostática de átomos de hidrógeno.",
+   "Un dibujo de proyección de Newman para ilustrar las conformaciones escalonadas y eclipsadas de una molécula orgánica.",
+   "Una analogía que explique cómo cambian los isómeros conformacionales al rotar, lo que es similar a cuando gira una llave en una cerradura."
+  ]
+ },
+ {
+  "id": "mqu-2024-47",
+  "y": 2024,
+  "n": 47,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-47.webp"
+  ],
+  "v": "ok",
+  "s": "Una docente se encuentra planificando el objetivo de aprendizaje de primero medio: Establecer relaciones cuantitativas entre reactantes y productos en reacciones químicas y explicar la formación de compuestos útiles para los seres vivos, como la formación de la glucosa en la fotosíntesis.\n¿Qué indicador da cuenta del cumplimiento del objetivo de aprendizaje?",
+  "o": [
+   "Identifican características químicas de los elementos que permiten predecir sus posibles combinaciones.",
+   "Relacionan las propiedades de un compuesto químico con su composición y el tipo de enlace que mantiene unidos a los átomos.",
+   "Interpretan características de los compuestos binarios y ternarios mediante sus propiedades fisicoquímicas.",
+   "Analizan reacciones químicas conocidas en la industria y el ambiente desde las leyes ponderales y cálculos estequiométricos."
+  ]
+ },
+ {
+  "id": "mqu-2024-48",
+  "y": 2024,
+  "n": 48,
+  "a": "organica",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-48.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-49",
+  "y": 2024,
+  "n": 49,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-49.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de los siguientes indicadores de evaluación se encuentra directamente relacionado con la determinación de la estructura química del producto obtenido en la hidrobromación del propeno?",
+  "o": [
+   "Comprende las reglas básicas de la nomenclatura orgánica.",
+   "Aplica las reglas de regioselectividad en reacciones químicas orgánicas.",
+   "Establece la estereoisomería de configuración cis/trans y R/S de distintos compuestos.",
+   "Conoce el mecanismo de reacción de oxidación y reducción de distintos grupos funcionales."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2024-49.webp"
+  ]
+ },
+ {
+  "id": "mqu-2024-50",
+  "y": 2024,
+  "n": 50,
+  "a": "disoluciones",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-50.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué es posible afirmar respecto a los factores que influyen en la solubilidad de una sustancia?",
+  "o": [
+   "La temperatura afecta la solubilidad de todos los sólidos de la misma manera.",
+   "La presión tiene el mismo efecto sobre la solubilidad de líquidos y gases.",
+   "La reactividad que presente una sustancia en una disolución afecta a su solubilidad.",
+   "La solubilidad de un sólido siempre aumenta con el incremento de temperatura."
+  ]
+ },
+ {
+  "id": "mqu-2024-51",
+  "y": 2024,
+  "n": 51,
+  "a": "reacciones",
+  "m": "t",
+  "c": 3,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-51.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál es el efecto de un buffer en un sistema ácido-base?",
+  "o": [
+   "Evitar la disociación de ácidos fuertes en un sistema ácido-base.",
+   "Igualar la cantidad de iones H+ e iones OH- en un sistema ácido-base.",
+   "Aumentar la disociación de ácidos y bases débiles en un sistema ácido-base.",
+   "Neutralizar los iones H+ y los iones OH- cuando se agregan al sistema ácido-base."
+  ]
+ },
+ {
+  "id": "mqu-2024-52",
+  "y": 2024,
+  "n": 52,
+  "a": "ensenanza",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-52.webp"
+  ],
+  "v": "ok",
+  "s": "Una docente propone al estudiantado trabajar el objetivo de aprendizaje: Desarrollar un modelo que describa cómo el número total de átomos no varía en una reacción química y cómo la masa se conserva aplicando la ley de la conservación de la materia.\nDe acuerdo con lo anterior, ¿qué actividad da cuenta del objetivo planteado?",
+  "o": [
+   "Esquematiza el reordenamiento de los átomos en una ecuación química balanceada y calcula la masa de reactivos y productos de la reacción.",
+   "Redacta un ensayo sobre la importancia de la ley de conservación de la materia en la naturaleza y lo comunica a la comunidad escolar.",
+   "Predice los productos que se generan en diversas reacciones químicas y explica los conceptos de masa molecular, mol y masa molar.",
+   "Menciona los reactivos y productos que se utilizan en diversas reacciones químicas y aplica el concepto de masa molar."
+  ]
+ },
+ {
+  "id": "mqu-2024-53",
+  "y": 2024,
+  "n": 53,
+  "a": "reactividad",
+  "m": "t",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-53.webp"
+  ],
+  "v": "ok",
+  "s": "Un grupo de estudiantes disuelve una sal en agua desionizada a 15° C, registrando de forma cualitativa lo ocurrido. A partir de esto, una estudiante registró lo siguiente: “Luego, cuando toqué el recipiente, este no había cambiado mucho su temperatura, pero había quedado pegado a la mesa, lo que nos llamó mucho la atención. Entonces introduje el termómetro y mostró 14°C”.\nSegún el caso dado, ¿qué proceso experimentó la estudiante?",
+  "o": [
+   "Absorción de energía en forma de calor.",
+   "Variación en la entalpía reacción.",
+   "Cambio de entropía del sistema.",
+   "Trabajo termodinámico hacia el entorno."
+  ]
+ },
+ {
+  "id": "mqu-2024-54",
+  "y": 2024,
+  "n": 54,
+  "a": "disoluciones",
+  "m": "t",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-54.webp"
+  ],
+  "v": "ok",
+  "s": "En el laboratorio de un colegio, se comprueba que una muestra de agua de mar presenta un punto de ebullición mayor que una muestra de igual volumen de agua potable.\n¿Qué ocurriría al replicar este mismo experimento en una montaña de gran altura?",
+  "o": [
+   "La ebullición de ambas muestras ocurrirá a una misma temperatura.",
+   "La diferencia de temperatura será la misma que a baja altura.",
+   "La cantidad de soluto disuelto no afectará al punto de ebullición.",
+   "La temperatura de ebullición del agua de mar será menor que la de agua potable."
+  ]
+ },
+ {
+  "id": "mqu-2024-55",
+  "y": 2024,
+  "n": 55,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-55.webp"
+  ],
+  "v": "ok",
+  "s": "¿Qué ocurrirá si se disminuye la presión de este sistema?",
+  "o": [
+   "El equilibrio se desplaza hacia los reactivos.",
+   "La reacción aumenta su velocidad.",
+   "La concentración de reactivos y productos disminuirá.",
+   "Las sustancias cambian de fase."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2024-55.webp"
+  ],
+  "pre": "Para la siguiente reacción en equilibrio:"
+ },
+ {
+  "id": "mqu-2024-56",
+  "y": 2024,
+  "n": 56,
+  "a": "disoluciones",
+  "m": "i",
+  "c": 0,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-56.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-57",
+  "y": 2024,
+  "n": 57,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-57.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-58",
+  "y": 2024,
+  "n": 58,
+  "a": "reactividad",
+  "m": "t",
+  "c": 2,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-58.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál de las siguientes alternativas corresponde a una ventaja del uso de la energía nuclear?",
+  "o": [
+   "Se evita la producción de residuos en el aprovechamiento de esta energía.",
+   "La materia prima de este tipo de energía es prácticamente inagotable.",
+   "Se genera mucha energía a partir una baja cantidad de materia prima.",
+   "El costo de instalación es más barato en comparación a otras energías."
+  ]
+ },
+ {
+  "id": "mqu-2024-59",
+  "y": 2024,
+  "n": 59,
+  "a": "reacciones",
+  "m": "i",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-59.webp"
+  ],
+  "v": "ok"
+ },
+ {
+  "id": "mqu-2024-60",
+  "y": 2024,
+  "n": 60,
+  "a": "ensenanza",
+  "m": "h",
+  "c": 1,
+  "img": [
+   "/ecep/eb-quimica-media/q/2024-60.webp"
+  ],
+  "v": "ok",
+  "s": "¿Cuál es el efecto de la enzima en este sistema biológico?",
+  "o": [
+   "Aumenta la energía de reactivos y productos.",
+   "Disminuye la energía de activación de la reacción.",
+   "Retarda la formación del estado de transición.",
+   "Disminuye la energía liberada por la reacción."
+  ],
+  "ie": [
+   "/ecep/eb-quimica-media/f/2024-60.webp"
+  ],
+  "pre": "El siguiente gráfico corresponde al perfil de energía de una reacción bioquímica, donde la línea punteada corresponde a la reacción química catalizada por una enzima."
+ }
+]

@@ -34,10 +34,9 @@ describe("Specialty content", () => {
       );
       expect(c.specialty?.active).toBe(true);
       expect(c.hayExplicaciones).toBe(explicaciones);
-      expect(c.anios[0]).toBe(
-        prefijo === "ebf" || prefijo === "mfr" || prefijo === "mcc" ? 2024 : 2017,
-      );
-      expect(c.anios.at(-1)).toBe(2024);
+      expect(c.anios[0]).toBe(["ebf", "mfr", "mcc", "mec"].includes(prefijo) ? 2024 : 2017);
+      // Tecnología de Media se rindió por última vez en 2023.
+      expect(c.anios.at(-1)).toBe(prefijo === "mte" ? 2022 : 2024);
       expect(c.specialty?.resumen).toEqual({
         preguntas: c.puntuables.length,
         desde: c.anios[0],

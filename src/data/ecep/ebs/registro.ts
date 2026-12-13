@@ -55,6 +55,28 @@ export const EBS: EbsInfo[] = [
   { id: "frances-media", slug: "frances-media", prefijo: "mfr", explicaciones: false },
   { id: "historia-media", slug: "historia-media", prefijo: "mhi", explicaciones: false },
   { id: "ingles-media", slug: "ingles-media", prefijo: "min", explicaciones: false },
+  { id: "musica-media", slug: "musica-media", prefijo: "mmu", explicaciones: false },
+  { id: "quimica-media", slug: "quimica-media", prefijo: "mqu", explicaciones: false },
+  {
+    id: "religion-catolica-media",
+    slug: "religion-catolica-media",
+    prefijo: "mrc",
+    explicaciones: false,
+  },
+  {
+    id: "religion-evangelica-media",
+    slug: "religion-evangelica-media",
+    prefijo: "mre",
+    explicaciones: false,
+  },
+  { id: "tecnologia-media", slug: "tecnologia-media", prefijo: "mte", explicaciones: false },
+  { id: "edfisica-media", slug: "edfisica-media", prefijo: "mef", explicaciones: false },
+  {
+    id: "educacion-ciudadana-media",
+    slug: "educacion-ciudadana-media",
+    prefijo: "mec",
+    explicaciones: false,
+  },
 ];
 
 export const ebsPorId = (id: string): EbsInfo | undefined => EBS.find((e) => e.id === id);

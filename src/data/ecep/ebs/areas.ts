@@ -624,3 +624,76 @@ export const AREAS_EBS: Record<string, Area[]> = {
 AREAS_EBS["artes-visuales-media"] = AREAS_EBS["artes"] ?? [];
 AREAS_EBS["ingles-media"] = AREAS_EBS["ingles"] ?? [];
 AREAS_EBS["frances-media"] = AREAS_EBS["frances"] ?? [];
+
+AREAS_EBS["quimica-media"] = [
+  {
+    id: "disoluciones",
+    nombre: "Disoluciones",
+    corto: "Disoluciones",
+    descripcion:
+      "Concentración, solubilidad y propiedades coligativas de las disoluciones químicas.",
+    hue: 215,
+    icono: "flask",
+  },
+  {
+    id: "organica",
+    nombre: "Química orgánica",
+    corto: "Orgánica",
+    descripcion:
+      "Estructura y nomenclatura de compuestos orgánicos, hibridación, isomería y estequiometría.",
+    hue: 145,
+    icono: "triangle",
+  },
+  {
+    id: "reacciones",
+    nombre: "Reacciones químicas",
+    corto: "Reacciones",
+    descripcion: "Ácido-base y pH, reacciones redox, polímeros y biomacromoléculas.",
+    hue: 20,
+    icono: "flask",
+  },
+  {
+    id: "reactividad",
+    nombre: "Reactividad e isótopos",
+    corto: "Reactividad",
+    descripcion:
+      "Termodinámica, equilibrio químico, cinética y aplicaciones de los isótopos radiactivos.",
+    hue: 340,
+    icono: "sigma",
+  },
+  {
+    id: "razonamiento",
+    nombre: "Razonamiento científico",
+    corto: "Razonamiento",
+    descripcion: "Hipótesis, variables, diseño experimental e interpretación de datos y gráficos.",
+    hue: 260,
+    icono: "compass",
+  },
+  ENSENANZA("Química"),
+];
+AREAS_EBS["educacion-ciudadana-media"] = [
+  {
+    id: "democracia",
+    nombre: "Estado, democracia y derechos humanos",
+    corto: "Democracia",
+    descripcion:
+      "Instituciones democráticas, participación, justicia, derechos humanos y vida en sociedad.",
+    hue: 215,
+    icono: "users",
+  },
+  {
+    id: "territorio",
+    nombre: "Territorio, medioambiente y economía",
+    corto: "Territorio y economía",
+    descripcion:
+      "Territorio, medioambiente, desarrollo sostenible y conceptos básicos de economía.",
+    hue: 145,
+    icono: "compass",
+  },
+  ENSENANZA("Educación Ciudadana"),
+];
+AREAS_EBS["musica-media"] = AREAS_EBS["musica"] ?? [];
+AREAS_EBS["edfisica-media"] = AREAS_EBS["edfisica"] ?? [];
+AREAS_EBS["tecnologia-media"] = AREAS_EBS["tecnologia"] ?? [];
+AREAS_EBS["religion-catolica-media"] = AREAS_EBS["religion-catolica"] ?? [];
+AREAS_EBS["religion-evangelica-media"] = AREAS_EBS["religion-evangelica"] ?? [];
