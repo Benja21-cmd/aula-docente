@@ -349,11 +349,11 @@ function Index() {
                 : "Hoja de respuestas de 60 preguntas"
             }
             grande
-            className="gap-2 [&_li>*]:bg-card/70"
+            className="gap-2"
           />
           <figcaption className="mt-3 text-sm leading-6 text-foreground/70">
             {ultimo
-              ? `Tu último ensayo: ${ultimo.correctas} de ${ultimo.total}. Las tachadas vuelven en el próximo.`
+              ? `Tu último ensayo: ${ultimo.correctas} de ${ultimo.total}. Las rojas vuelven en el próximo.`
               : "60 preguntas en 2 h 30 min, como la prueba."}
           </figcaption>
         </figure>

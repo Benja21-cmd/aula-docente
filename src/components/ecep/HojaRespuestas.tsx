@@ -30,8 +30,8 @@ const TEXTO_BASE: Record<MarcaHoja, string> = {
 };
 
 /**
- * La hoja de respuestas de la prueba, con una burbuja por pregunta. Las marcas se distinguen por
- * forma y no solo por color: llena es correcta, tachada es incorrecta y punteada es en blanco.
+ * La hoja de respuestas de la prueba, con una burbuja por pregunta: verde es correcta, roja es
+ * incorrecta y punteada es en blanco. Cada una también se anuncia con texto para lectores de pantalla.
  */
 export function HojaRespuestas({
   marcas,
@@ -66,9 +66,9 @@ export function HojaRespuestas({
         const base = `relative flex aspect-square w-full items-center justify-center rounded-full ${tamano} font-bold tabular-nums leading-none transition-transform`;
         const forma =
           marca === "ok"
-            ? "bg-foreground text-background"
+            ? "burbuja-ok"
             : marca === "mal"
-              ? "border-2 border-highlight bg-highlight-soft text-foreground"
+              ? "burbuja-mal"
               : marca === "blanco"
                 ? "border-2 border-dashed border-input text-muted-foreground"
                 : "border border-input text-muted-foreground";
@@ -76,9 +76,7 @@ export function HojaRespuestas({
           actual === i ? "ring-2 ring-foreground ring-offset-2 ring-offset-background" : "";
         const cuerpo = (
           <>
-            <span className={marca === "mal" ? "line-through decoration-[1.5px]" : ""}>
-              {i + 1}
-            </span>
+            <span>{i + 1}</span>
             {destacadas?.has(i) ? (
               <span
                 aria-hidden="true"

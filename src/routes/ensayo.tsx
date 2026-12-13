@@ -228,8 +228,8 @@ function Portada({
         className={`group/op flex w-full cursor-pointer items-center gap-4 rounded-2xl border-2 p-4 text-left transition-colors ${
           ambar
             ? activa
-              ? "border-ambar bg-ambar/25 hover:bg-ambar/35"
-              : "border-transparent bg-card hover:border-ambar hover:bg-ambar-soft"
+              ? "border-ambar bg-ambar/25 hover:bg-ambar/35 dark:bg-ambar/12 dark:hover:bg-ambar/20"
+              : "border-transparent bg-card hover:border-ambar hover:bg-ambar-soft dark:bg-surface dark:hover:bg-ambar/15"
             : activa
               ? "border-highlight bg-highlight-soft hover:bg-highlight/15"
               : "border-border bg-card hover:border-highlight hover:bg-highlight-soft"
@@ -295,8 +295,8 @@ function Portada({
         <details
           className={`group rounded-2xl border-2 transition-colors ${
             sel !== "guiado"
-              ? "border-ambar bg-ambar-soft"
-              : "border-ambar/40 bg-ambar-soft/60 hover:border-ambar hover:bg-ambar-soft"
+              ? "border-ambar bg-ambar-soft dark:bg-card"
+              : "border-ambar/40 bg-ambar-soft/60 hover:border-ambar hover:bg-ambar-soft dark:border-ambar/50 dark:bg-card dark:hover:bg-ambar/10"
           }`}
           open={sel !== "guiado"}
         >
@@ -319,7 +319,7 @@ function Portada({
             </span>
             <span
               aria-hidden="true"
-              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-ambar/30 text-xl leading-none text-marino transition-transform group-open:rotate-45"
+              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-ambar/30 text-xl leading-none text-ambar-ink transition-transform group-open:rotate-45"
             >
               +
             </span>
@@ -879,14 +879,10 @@ function Resultados({
           />
           <p className="flex flex-wrap gap-x-5 gap-y-1.5 text-xs text-muted-foreground sm:text-sm">
             <span className="flex items-center gap-2">
-              <span className="h-3.5 w-3.5 rounded-full bg-foreground" aria-hidden="true" />{" "}
-              Correcta
+              <span className="burbuja-ok h-3.5 w-3.5 rounded-full" aria-hidden="true" /> Correcta
             </span>
             <span className="flex items-center gap-2">
-              <span
-                className="h-3.5 w-3.5 rounded-full border-2 border-highlight bg-highlight-soft"
-                aria-hidden="true"
-              />{" "}
+              <span className="burbuja-mal h-3.5 w-3.5 rounded-full" aria-hidden="true" />{" "}
               Incorrecta
             </span>
             <span className="flex items-center gap-2">
