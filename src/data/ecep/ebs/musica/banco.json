@@ -477,7 +477,7 @@
     "c": 3,
     "img": ["/ecep/eb-musica/q/2017-30.webp"],
     "v": "ok",
-    "s": "¿Qué tipo de canto se escucha en la audición correspondiente al track 9? (Escuche el track 9 en el reproductor MP3)\nA De faena.",
+    "s": "¿Qué tipo de canto se escucha en la audición correspondiente al track 9? (Escuche el track 9 en el reproductor MP3)",
     "o": ["De faena.", "A lo humano.", "De acción de gracias.", "De alférez."]
   },
   {
@@ -1547,7 +1547,7 @@
     "c": 3,
     "img": ["/ecep/eb-musica/q/2018-44.webp"],
     "v": "ok",
-    "s": "En un guitarrón chileno, ¿a qué se le llama los diablitos?\nA A las clavijas.",
+    "s": "En un guitarrón chileno, ¿a qué se le llama los diablitos?",
     "o": ["A las clavijas.", "Al diapasón.", "Al puente.", "A las cuerdas fuera del mástil."]
   },
   {
@@ -2608,7 +2608,7 @@
     "c": 1,
     "img": ["/ecep/eb-musica/q/2019-53.webp"],
     "v": "ok",
-    "s": "¿Cuál de las siguientes afirmaciones es correcta en relación con la sensibilidad acústica del ser humano?\nA El sonido que oímos y que recibe nuestro cerebro es transformado en ondas vibratorias desde la cóclea al oído medio.",
+    "s": "¿Cuál de las siguientes afirmaciones es correcta en relación con la sensibilidad acústica del ser humano?",
     "o": [
       "El sonido que oímos y que recibe nuestro cerebro es transformado en ondas vibratorias desde la cóclea al oído medio.",
       "A igual intensidad acústica, un sonido agudo es percibido más fuerte que un sonido grave.",
@@ -3575,7 +3575,7 @@
     "c": 1,
     "img": ["/ecep/eb-musica/q/2020-53.webp"],
     "v": "ok",
-    "s": "¿Cuál de las siguientes afirmaciones es correcta en relación con la sensibilidad acústica del ser humano?\nA El sonido que oímos y que recibe nuestro cerebro es transformado en ondas vibratorias desde la cóclea al oído medio.",
+    "s": "¿Cuál de las siguientes afirmaciones es correcta en relación con la sensibilidad acústica del ser humano?",
     "o": [
       "El sonido que oímos y que recibe nuestro cerebro es transformado en ondas vibratorias desde la cóclea al oído medio.",
       "A igual intensidad acústica, un sonido agudo es percibido más fuerte que un sonido grave.",

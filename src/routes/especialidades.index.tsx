@@ -215,9 +215,11 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
               <span className="rounded-full bg-card px-2.5 py-1 text-mint-ink">
                 {disponibles.length} {disponibles.length === 1 ? "disponible" : "disponibles"}
               </span>
-              <span className="rounded-full bg-card/70 px-2.5 py-1 text-muted-foreground">
-                {proximas.length} próximamente
-              </span>
+              {proximas.length > 0 && (
+                <span className="rounded-full bg-card/70 px-2.5 py-1 text-muted-foreground">
+                  {proximas.length} próximamente
+                </span>
+              )}
             </p>
           </div>
           {nivel.foto ? (

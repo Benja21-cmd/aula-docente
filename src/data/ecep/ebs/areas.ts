@@ -290,4 +290,94 @@ export const AREAS_EBS: Record<string, Area[]> = {
     },
     ENSENANZA("Francés"),
   ],
+  tecnologia: [
+    {
+      id: "proceso",
+      nombre: "Diseño y proceso tecnológico",
+      corto: "Proceso tecnológico",
+      descripcion:
+        "Necesidades, diseño, planificación, materiales, herramientas, construcción y evaluación de soluciones tecnológicas.",
+      hue: 215,
+      icono: "compass",
+    },
+    {
+      id: "tic",
+      nombre: "Tecnologías de la información y la comunicación",
+      corto: "TIC",
+      descripcion:
+        "Herramientas digitales, software, redes, búsqueda y tratamiento de información, y uso seguro y responsable de internet.",
+      hue: 190,
+      icono: "newspaper",
+    },
+    {
+      id: "sociedad",
+      nombre: "Tecnología, ambiente y sociedad",
+      corto: "Tecnología y sociedad",
+      descripcion:
+        "Innovación, impactos sociales y ambientales, sustentabilidad, historia de la tecnología y objetos de uso cotidiano.",
+      hue: 150,
+      icono: "landmark",
+    },
+    ENSENANZA("Tecnología"),
+  ],
+  "religion-catolica": [
+    {
+      id: "biblia",
+      nombre: "Sagrada Escritura e Historia de la Salvación",
+      corto: "Sagrada Escritura",
+      descripcion:
+        "Antiguo y Nuevo Testamento, textos y personajes bíblicos, y el plan de salvación de Dios en la historia.",
+      hue: 60,
+      icono: "book",
+    },
+    {
+      id: "fe",
+      nombre: "Fe, Iglesia y liturgia",
+      corto: "Fe e Iglesia",
+      descripcion:
+        "Dios, Jesucristo y el Espíritu Santo, la Iglesia, los sacramentos, el año litúrgico y la oración.",
+      hue: 300,
+      icono: "landmark",
+    },
+    {
+      id: "moral",
+      nombre: "Moral y vida cristiana",
+      corto: "Moral cristiana",
+      descripcion:
+        "Dignidad de la persona, conciencia moral, virtudes, doctrina social de la Iglesia y testimonio en la sociedad.",
+      hue: 20,
+      icono: "users",
+    },
+    ENSENANZA("Religión Católica"),
+  ],
+  "religion-evangelica": [
+    {
+      id: "biblia",
+      nombre: "Biblia: Antiguo y Nuevo Testamento",
+      corto: "Biblia",
+      descripcion:
+        "Libros, personajes, textos y enseñanzas del Antiguo y Nuevo Testamento, y su interpretación.",
+      hue: 60,
+      icono: "book",
+    },
+    {
+      id: "doctrina",
+      nombre: "Doctrina cristiana",
+      corto: "Doctrina",
+      descripcion:
+        "Dios, Jesucristo, el Espíritu Santo, la salvación, la Iglesia y las doctrinas fundamentales de la fe evangélica.",
+      hue: 300,
+      icono: "landmark",
+    },
+    {
+      id: "vida",
+      nombre: "Vida cristiana e historia de la Iglesia",
+      corto: "Vida cristiana",
+      descripcion:
+        "Ética cristiana, valores, servicio a los demás, historia de la Iglesia y su misión en la sociedad.",
+      hue: 20,
+      icono: "users",
+    },
+    ENSENANZA("Religión Evangélica"),
+  ],
 };

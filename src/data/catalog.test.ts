@@ -15,11 +15,14 @@ describe("Specialty content", () => {
     expect(content.questions).toHaveLength(BANCO.length);
     expect(content.areas.every((a) => a.fichas.length >= 4)).toBe(true);
   });
-  it.each(["tecnologia-basica"])("does not present logistics content as %s", (id) => {
-    const content = getStudyContent(id);
-    expect(content.areas).toEqual([]);
-    expect(content.questions).toEqual([]);
-  });
+  it.each(["parvularia-pendiente"])(
+    "does not present logistics content as the unknown specialty %s",
+    (id) => {
+      const content = getStudyContent(id);
+      expect(content.areas).toEqual([]);
+      expect(content.questions).toEqual([]);
+    },
+  );
   it.each(EBS.map((e) => [e.id, e.prefijo, e.explicaciones] as const))(
     "serves the segundo ciclo bank %s as its own specialty",
     async (id, prefijo, explicaciones) => {
