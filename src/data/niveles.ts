@@ -62,6 +62,8 @@ export const NIVELES: Nivel[] = [
     detalle: "Liceos técnico-profesionales, por especialidad y mención.",
     tono: "bg-highlight-soft",
     tinta: "text-highlight",
+    foto: "/img/nivel-tp.webp",
+    fotoEnfoque: "55% 45%",
   },
   {
     id: "epja",
