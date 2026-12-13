@@ -18,7 +18,7 @@ import {
 } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 import { Llama } from "@/components/Llama";
-import { Logo, LogoCompleto, LogoEslogan } from "@/components/Logo";
+import { Logo, LogoCompleto } from "@/components/Logo";
 import { InvitacionAutomatica, RegistroGlobal } from "@/components/Registro";
 import {
   Sheet,
@@ -336,8 +336,8 @@ function MenuMovil() {
         </button>
       </SheetTrigger>
       <SheetContent side="right" className="flex w-[22rem] max-w-[88vw] flex-col gap-6 p-6">
-        <div className="flex items-center gap-3">
-          <LogoEslogan ancho={216} className="shrink-0" />
+        <div className="flex items-center justify-center">
+          <LogoCompleto alto={46} className="shrink-0" />
           <SheetTitle className="sr-only">DeProfe!</SheetTitle>
         </div>
         <SheetDescription className="sr-only">Especialidad, progreso y accesos</SheetDescription>
@@ -427,7 +427,7 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
           className={`flex min-w-0 items-center ${enEnsayo ? "" : "xl:hidden"}`}
           aria-label="DeProfe!, inicio"
         >
-          <LogoCompleto alto={28} className="shrink-0" />
+          <LogoCompleto alto={32} className="shrink-0" />
         </Link>
 
         {!enEnsayo && (
@@ -502,10 +502,10 @@ function BarraLateral({ pathname }: { pathname: string }) {
     <aside className="sticky top-0 hidden h-screen flex-col overflow-y-auto overflow-x-hidden border-r border-border bg-card xl:flex">
       <Link
         to="/"
-        className="lat-cabecera relative flex h-[5.25rem] shrink-0 items-center border-b border-transparent px-5 lat-min:h-16 lat-min:border-border"
+        className="lat-cabecera relative flex h-[5.25rem] shrink-0 items-center justify-center border-b border-transparent px-5 lat-min:h-16 lat-min:border-border"
         aria-label="DeProfe!, inicio"
       >
-        <LogoEslogan ancho={208} className="lat-logo-completo shrink-0" />
+        <LogoCompleto alto={44} className="lat-logo-completo shrink-0" />
         <Logo
           size={36}
           className="lat-logo-simbolo absolute left-[1.3rem] top-1/2 -translate-y-1/2"
