@@ -23,7 +23,26 @@ export function tieneFormulas(texto: string | undefined): boolean {
 
 /** El mismo texto sin delimitadores, para lugares donde no se dibujan fórmulas (vistas previas). */
 export function textoPlano(texto: string): string {
-  return texto.replace(FORMULA, (_, a: string | undefined, b: string | undefined) => a ?? b ?? "");
+  return texto
+    .replace(FORMULA, (_, a: string | undefined, b: string | undefined) => a ?? b ?? "")
+    .replace(SUBRAYADO, "$1");
+}
+
+/** Palabras que la prueba original subraya se escriben entre «<u>» y «</u>». */
+export const SUBRAYADO = /<u>([^<]+)<\/u>/g;
+
+/** Parte un texto en tramos normales y tramos subrayados, en orden. */
+export function partesConSubrayado(texto: string): { subrayado: boolean; valor: string }[] {
+  const partes: { subrayado: boolean; valor: string }[] = [];
+  let ultimo = 0;
+  for (const m of texto.matchAll(SUBRAYADO)) {
+    const i = m.index ?? 0;
+    if (i > ultimo) partes.push({ subrayado: false, valor: texto.slice(ultimo, i) });
+    partes.push({ subrayado: true, valor: m[1] ?? "" });
+    ultimo = i + m[0].length;
+  }
+  if (ultimo < texto.length) partes.push({ subrayado: false, valor: texto.slice(ultimo) });
+  return partes;
 }
 
 /** Devuelve KaTeX cuando está disponible; si el texto no tiene fórmulas no lo pide. */

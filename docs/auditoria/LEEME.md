@@ -44,6 +44,11 @@ Stack: TanStack Start, React 19, TypeScript estricto, Vite, Tailwind 4, Vitest.
 Las transcripciones (`s`, `o`, `pre`) salieron de OCR y reparaciones automáticas, así que pueden tener
 errores. La imagen `img` es lo que de verdad salió en la prueba.
 
+**Formato dentro de `s`, `o` y `pre`:** un salto de línea (`\n`) se muestra como salto de línea. Las viñetas
+se escriben con `•`. Las palabras que la prueba original subraya (por ejemplo «más adecuada», «directamente»,
+«principalmente») se escriben entre `<u>` y `</u>`: `¿Qué estrategia sería <u>más adecuada</u>?`. La pantalla
+las dibuja subrayadas; no uses ninguna otra marca (ni `_`, ni `*`, ni HTML distinto de `<u>`).
+
 ## Reglas que no se negocian
 
 1. **Nunca inventar.** No se agregan datos, cifras, normas ni citas que no estén en la pregunta o en una
