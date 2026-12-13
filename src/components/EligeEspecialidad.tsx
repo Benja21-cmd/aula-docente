@@ -62,7 +62,7 @@ export function AvisoEleccion() {
       <div
         role="alertdialog"
         aria-labelledby="aviso-eleccion-titulo"
-        className="relative flex w-full max-w-sm flex-col items-center gap-5 rounded-3xl bg-card p-7 text-center shadow-2xl animate-in fade-in zoom-in-95 duration-200"
+        className="relative flex w-full max-w-sm flex-col sm:max-w-lg sm:p-9 items-center gap-5 rounded-3xl bg-card p-7 text-center shadow-2xl animate-in fade-in zoom-in-95 duration-200"
       >
         <button
           type="button"

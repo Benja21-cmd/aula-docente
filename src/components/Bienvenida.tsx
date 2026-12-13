@@ -41,15 +41,15 @@ export function Bienvenida() {
           (ev.currentTarget as HTMLElement).focus({ preventScroll: true });
         }}
         overlayClassName="bienvenida-fondo"
-        className={`${HOJA} bienvenida-hoja outline-none sm:max-w-md`}
+        className={`${HOJA} bienvenida-hoja outline-none sm:max-w-xl`}
       >
         <div className="space-y-6 p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] sm:p-8">
           <LogoCompleto alto={30} />
           <div className="space-y-2.5">
-            <DialogTitle className="font-serif text-3xl font-medium leading-[1.1] tracking-[-0.02em] sm:text-[2rem]">
+            <DialogTitle className="font-serif text-3xl font-medium leading-[1.1] tracking-[-0.02em] sm:text-4xl">
               Te damos la bienvenida
             </DialogTitle>
-            <DialogDescription className="text-base leading-relaxed text-foreground/80">
+            <DialogDescription className="text-base leading-relaxed text-foreground/80 sm:text-lg">
               Aquí practicas la ECEP con las preguntas que ya salieron, a tu ritmo.
             </DialogDescription>
           </div>
@@ -59,7 +59,9 @@ export function Bienvenida() {
                 <span className="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-highlight-soft text-highlight">
                   <Icono className="h-[1.125rem] w-[1.125rem]" aria-hidden="true" />
                 </span>
-                <span className="text-[0.9375rem] leading-6">{texto}</span>
+                <span className="text-[0.9375rem] leading-6 sm:text-base sm:leading-7">
+                  {texto}
+                </span>
               </li>
             ))}
           </ul>

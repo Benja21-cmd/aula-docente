@@ -540,7 +540,7 @@ function Modal({
       aria-modal="true"
       aria-label={titulo}
     >
-      <div className="max-h-[85vh] w-full max-w-lg overflow-y-auto rounded-t-lg bg-card p-5 sm:rounded-lg">
+      <div className="max-h-[88vh] w-full max-w-lg overflow-y-auto sm:max-w-2xl sm:p-7 rounded-t-lg bg-card p-5 sm:rounded-lg">
         <div className="mb-4 flex items-center justify-between">
           <h2 className="text-xl font-extrabold">{titulo}</h2>
           <button

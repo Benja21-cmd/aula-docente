@@ -268,6 +268,22 @@
   html {
     letter-spacing: 0;
   }
+  /* Pantallas más grandes, interfaz más grande: todo está en rem, así que crece por igual. */
+  @media (min-width: 640px) {
+    html {
+      font-size: 106.25%;
+    }
+  }
+  @media (min-width: 1024px) {
+    html {
+      font-size: 112.5%;
+    }
+  }
+  @media (min-width: 1600px) {
+    html {
+      font-size: 125%;
+    }
+  }
   .font-serif {
     font-optical-sizing: auto;
   }

@@ -335,7 +335,7 @@ function MenuMovil() {
           )}
         </button>
       </SheetTrigger>
-      <SheetContent side="right" className="flex w-[19rem] max-w-[85vw] flex-col gap-6 p-5">
+      <SheetContent side="right" className="flex w-[22rem] max-w-[88vw] flex-col gap-6 p-6">
         <div className="flex items-center gap-3">
           <LogoEslogan ancho={216} className="shrink-0" />
           <SheetTitle className="sr-only">DeProfe!</SheetTitle>

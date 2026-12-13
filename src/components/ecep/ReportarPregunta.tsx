@@ -33,7 +33,7 @@ export function ReportarPregunta({ pregunta, marco = "" }: Props) {
         Reportar
       </button>
       <Dialog open={abierto} onOpenChange={setAbierto}>
-        <DialogContent className="max-h-[92dvh] gap-0 overflow-y-auto border-0 bg-card p-0 shadow-none max-sm:bottom-0 max-sm:left-0 max-sm:top-auto max-sm:max-w-none max-sm:translate-x-0 max-sm:translate-y-0 max-sm:rounded-t-3xl sm:rounded-3xl">
+        <DialogContent className="max-h-[92dvh] gap-0 overflow-y-auto border-0 bg-card p-0 shadow-none max-sm:bottom-0 max-sm:left-0 max-sm:top-auto max-sm:max-w-none max-sm:translate-x-0 max-sm:translate-y-0 max-sm:rounded-t-3xl sm:max-w-2xl sm:rounded-3xl">
           {abierto && (
             <Formulario pregunta={pregunta} marco={marco} alCerrar={() => setAbierto(false)} />
           )}
