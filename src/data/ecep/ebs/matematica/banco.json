@@ -8,8 +8,10 @@
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2017-01.webp"],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nEl Consejo Nacional de Televisión quiere observar la influencia de los contenidos televisivos en niños chilenos. Para ello, diseña un estudio con el objetivo de medir si contenidos ecológicos en la televisión generan conductas de cuidado del medio ambiente en ellos. Para la aplicación del estudio seleccionan, en un colegio de una comuna, a 100 niños de seis años de edad, de características semejantes, y los asignan aleatoriamente a dos grupos: el primer grupo verá caricaturas con contenido ecológico y el segundo, caricaturas sin ese contenido. Después serán observados en el recreo y se medirán sus conductas de cuidado del medio ambiente.\n¿Qué característica describe de mejor manera la muestra del estudio?",
-    "o": ["Es sesgada.", "Es aleatoria.", "Es muy pequeña.", "Es representativa."]
+    "s": "Lea la siguiente situación:\nEl Consejo Nacional de Televisión quiere observar la influencia de los contenidos televisivos en niños chilenos. Para ello, diseña un estudio con el objetivo de medir si contenidos ecológicos en la televisión generan conductas de cuidado del medio ambiente en ellos. Para la aplicación del estudio seleccionan, en un colegio de una comuna, a 100 niños de seis años de edad, de características semejantes, y los asignan aleatoriamente a dos grupos: el primer grupo verá caricaturas con contenido ecológico y el segundo, caricaturas sin ese contenido. Después serán observados en el recreo y se medirán sus conductas de cuidado del medio ambiente.\n¿Qué característica describe de <u>mejor</u> manera la muestra del estudio?",
+    "o": ["Es sesgada.", "Es aleatoria.", "Es muy pequeña.", "Es representativa."],
+    "g": "ebm-r2018-01",
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "ebm-2017-02",
@@ -38,7 +40,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2017-03.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2017-03",
+    "rep": [2017, 2018]
   },
   {
     "id": "ebm-2017-04",
@@ -62,7 +66,9 @@
     "img": ["/ecep/eb-matematica/q/2017-05.webp"],
     "v": "ok",
     "s": "El profesor desea entregar una tarea de refuerzo al 50% del curso que obtuvo los puntajes más bajos en una prueba.\n¿Cuál de los siguientes datos permite seleccionar a estos alumnos?",
-    "o": ["La moda.", "La media.", "La mediana.", "La frecuencia."]
+    "o": ["La moda.", "La media.", "La mediana.", "La frecuencia."],
+    "g": "ebm-r2017-05",
+    "rep": [2017, 2018]
   },
   {
     "id": "ebm-2017-06",
@@ -150,7 +156,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2017-11.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2017-11",
+    "rep": [2017, 2018]
   },
   {
     "id": "ebm-2017-12",
@@ -196,7 +204,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2017-15.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2017-15",
+    "rep": [2017, 2020]
   },
   {
     "id": "ebm-2017-16",
@@ -207,7 +217,7 @@
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2017-16.webp"],
     "v": "ok",
-    "s": "Si p = 23· 32 y t = 24·33·5, ¿cuál de las siguientes afirmaciones es verdadera respecto de los números p y t?",
+    "s": "Si p = 2³ · 3² y t = 2⁴ · 3³ · 5, ¿cuál de las siguientes afirmaciones es verdadera respecto de los números p y t?",
     "o": [
       "El máximo común divisor entre ellos es 5.",
       "El mínimo común múltiplo entre ellos es t.",
@@ -226,8 +236,8 @@
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2017-17.webp"],
     "v": "ok",
-    "s": "La distancia media desde la Tierra al Sol es de 1, 5 × 108 km, mientras que desde la Tierra a Plutón la distancia media aproximada es de 5 750 000 000 km.\n¿Cuánto mayor es la distancia de la Tierra a Plutón que de la Tierra al Sol?",
-    "o": ["3, 8 · 108 km", "4, 25 · 109 km", "5, 6 · 108 km", "5, 6 · 109 km"],
+    "s": "La distancia media desde la Tierra al Sol es de 1,5 × 10⁸ km, mientras que desde la Tierra a Plutón la distancia media aproximada es de 5 750 000 000 km.\n¿Cuánto mayor es la distancia de la Tierra a Plutón que de la Tierra al Sol?",
+    "o": ["3,8 · 10⁸ km", "4,25 · 10⁹ km", "5,6 · 10⁸ km", "5,6 · 10⁹ km"],
     "g": "ebm-r2017-17",
     "rep": [2017, 2018]
   },
@@ -241,7 +251,7 @@
     "img": ["/ecep/eb-matematica/q/2017-18.webp"],
     "v": "ok",
     "s": "En una campaña solidaria, se recolectaron 8 set de útiles. Cada set contenía 12 cajas de lápices y cada caja contenía 12 lápices. ¿Cuántos lápices se recolectaron, en total?",
-    "o": ["69", "24 · 32", "27 · 32", "212 · 32"]
+    "o": ["6⁹", "2⁴ · 3²", "2⁷ · 3²", "2¹² · 3²"]
   },
   {
     "id": "ebm-2017-19",
@@ -251,7 +261,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2017-19.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2017-19",
+    "rep": [2017, 2020]
   },
   {
     "id": "ebm-2017-20",
@@ -355,7 +367,7 @@
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2017-26.webp"],
     "v": "ok",
-    "s": "Se tiene una circunferencia cuyo radio mide r y cuyo diámetro mide d. Dada una cuerda arbitraria de longitud c, ¿cuál de las siguientes afirmaciones es siempre verdadera, respecto de esta información?",
+    "s": "Se tiene una circunferencia cuyo radio mide r y cuyo diámetro mide d. Dada una cuerda arbitraria de longitud c, ¿cuál de las siguientes afirmaciones es <u>siempre</u> verdadera, respecto de esta información?",
     "o": ["d = 2c", "r = 2d", "c < r", "c ≤d"],
     "g": "ebm-r2017-26",
     "rep": [2017, 2018]
@@ -419,7 +431,7 @@
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2017-31.webp"],
     "v": "ok",
-    "s": "Si cada lado de un cuadrado se disminuye en 3 cm, su área es 81 cm2, ¿cuánto mide el perímetro del cuadrado original?",
+    "s": "Si cada lado de un cuadrado se disminuye en 3 cm, su área es 81 cm², ¿cuánto mide el perímetro del cuadrado original?",
     "o": ["24 cm", "36 cm", "48 cm", "144 cm"],
     "g": "ebm-r2017-31",
     "rep": [2017, 2020]
@@ -462,7 +474,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2017-34.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2017-34",
+    "rep": [2017, 2018]
   },
   {
     "id": "ebm-2017-35",
@@ -484,7 +498,9 @@
     "img": ["/ecep/eb-matematica/q/2017-36.webp"],
     "v": "ok",
     "s": "Si el área de un cuadrado es m, ¿cuál es su perímetro?",
-    "o": ["2m", "4m p", "4m", "4pm"]
+    "o": ["2m", "4m", "√(4m)", "4√m"],
+    "g": "ebm-r2017-36",
+    "rep": [2017, 2018]
   },
   {
     "id": "ebm-2017-37",
@@ -495,7 +511,7 @@
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2017-37.webp"],
     "v": "ok",
-    "s": "La variable p puede tomar cualquier valor entre 4 y 50, mientras que la variable q varía entre 5 y 20. p Si ninguna de ellas toma los valores extremos, ¿cuántos valores enteros puede tomar la expresión ? q",
+    "s": "La variable p puede tomar cualquier valor entre 4 y 50, mientras que la variable q varía entre 5 y 20.\nSi ninguna de ellas toma los valores extremos, ¿cuántos valores enteros puede tomar la expresión p/q?",
     "o": ["2", "4", "9", "11"],
     "g": "ebm-r2017-37",
     "rep": [2017, 2020]
@@ -568,7 +584,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2017-42.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2017-42",
+    "rep": [2017, 2018]
   },
   {
     "id": "ebm-2017-43",
@@ -615,7 +633,7 @@
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2017-45.webp"],
     "v": "ok",
-    "s": "Lea la siguiente actividad:\nSe divide al curso en grupos de tres estudiantes. Cada grupo debe construir un cono y un cilindro, ambos de igual radio y altura. Luego los deben llenar de arroz y después comparar las cantidades utilizadas en ambos cuerpos. Finalmente, se realiza un plenario en el que cada grupo muestra sus resultados y se extraen conclusiones.\n¿Cuál es el objetivo principal de la actividad descrita?",
+    "s": "Lea la siguiente actividad:\nSe divide al curso en grupos de tres estudiantes. Cada grupo debe construir un cono y un cilindro, ambos de igual radio y altura. Luego los deben llenar de arroz y después comparar las cantidades utilizadas en ambos cuerpos. Finalmente, se realiza un plenario en el que cada grupo muestra sus resultados y se extraen conclusiones.\n¿Cuál es el <u>objetivo principal</u> de la actividad descrita?",
     "o": [
       "Construir cuerpos de igual base y altura para comparar y estimar sus volúmenes.",
       "Identificar la relación entre los volúmenes de conos y cilindros con igual radio y altura.",
@@ -632,7 +650,7 @@
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2017-46.webp"],
     "v": "ok",
-    "s": "Una profesora de 6° Básico se encuentra abordando la unidad de triángulos y para ello diseña una actividad en que les pide a sus estudiantes construir cuatro triángulos cuyos lados miden:\nTriángulo 1: 12 cm, 5 cm y 11 cm.\nTriángulo 2: 12 cm, 5 cm y 9 cm.\nTriángulo 3: 12 cm, 5 cm y 7 cm.\nTriángulo 4: 12 cm, 5 cm y 5 cm.\nLuego, les pide observar sus construcciones y compararlas con las de sus compañeros para comprobar que todos observan lo mismo.\n¿Cuál es el principal objetivo de aprendizaje de la actividad descrita anteriormente?",
+    "s": "Una profesora de 6° Básico se encuentra abordando la unidad de triángulos y para ello diseña una actividad en que les pide a sus estudiantes construir cuatro triángulos cuyos lados miden:\nTriángulo 1: 12 cm, 5 cm y 11 cm.\nTriángulo 2: 12 cm, 5 cm y 9 cm.\nTriángulo 3: 12 cm, 5 cm y 7 cm.\nTriángulo 4: 12 cm, 5 cm y 5 cm.\nLuego, les pide observar sus construcciones y compararlas con las de sus compañeros para comprobar que todos observan lo mismo.\n¿Cuál es el <u>principal</u> objetivo de aprendizaje de la actividad descrita anteriormente?",
     "o": [
       "Comparar triángulos de acuerdo a la medida de sus lados y de sus ángulos.",
       "Establecer conjeturas sobre condiciones necesarias para la construcción de triángulos.",
@@ -679,7 +697,7 @@
     "ie": ["/ecep/eb-matematica/f/2017-49.webp"],
     "pre": "En un 8° Básico el profesor aplicó una evaluación respecto de la aplicación del teorema de Pitágoras. Al analizar los resultados de un ejercicio propuesto, observó que una gran cantidad de estudiantes presentó la siguiente solución errada:",
     "g": "ebm-r2017-49",
-    "rep": [2017, 2019]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "ebm-2017-50",
@@ -700,7 +718,7 @@
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2017-51.webp"],
     "v": "ok",
-    "s": "En 7° Básico los estudiantes trabajan la adición de números enteros. De acuerdo con las Bases Curriculares vigentes, ¿cuál es el principal objetivo de tratar este contenido?",
+    "s": "En 7° Básico los estudiantes trabajan la adición de números enteros. De acuerdo con las Bases Curriculares vigentes, ¿cuál es el <u>principal</u> objetivo de tratar este contenido?",
     "o": [
       "La comprensión de la adición de números enteros.",
       "La significación de los símbolos + y – según el contexto.",
@@ -719,13 +737,15 @@
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2017-52.webp"],
     "v": "ok",
-    "s": "En el marco de resolución de problemas de aplicación con funciones afines, ¿cuál es el preconcepto errado más frecuente que tienen los estudiantes?",
+    "s": "En el marco de resolución de problemas de aplicación con funciones afines, ¿cuál es el preconcepto errado <u>más frecuente</u> que tienen los estudiantes?",
     "o": [
       "Las variables se relacionan de forma directamente proporcional, al igual que en el caso de las funciones lineales.",
       "La pendiente de todas las funciones afines es positiva porque se grafican en el primer cuadrante del plano cartesiano.",
       "Las variables se relacionan de forma inversamente proporcional a diferencia de lo que pasa con las funciones lineales.",
       "El intercepto con el eje y de todas las funciones afines es positivo porque se grafican en el primer cuadrante del plano cartesiano."
-    ]
+    ],
+    "g": "ebm-r2017-52",
+    "rep": [2017, 2020]
   },
   {
     "id": "ebm-2017-53",
@@ -763,7 +783,7 @@
       "Multiplicación de decimales."
     ],
     "g": "ebm-r2017-54",
-    "rep": [2017, 2019]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "ebm-2017-55",
@@ -790,7 +810,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2017-56.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2017-56",
+    "rep": [2017, 2018]
   },
   {
     "id": "ebm-2017-57",
@@ -830,12 +852,12 @@
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2018-01.webp"],
     "v": "ok",
-    "s": "¿Cuál de las siguientes opciones describe de mejor manera la muestra del estudio?",
+    "s": "¿Cuál de las siguientes opciones describe <u>de mejor manera</u> la muestra del estudio?",
     "o": ["Es sesgada.", "Es aleatoria.", "Es muy pequeña.", "Es representativa."],
     "ie": ["/ecep/eb-matematica/f/2018-01.webp"],
     "pre": "Lea la siguiente situación:",
     "g": "ebm-r2018-01",
-    "rep": [2018, 2019]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "ebm-2018-02",
@@ -864,7 +886,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2018-03.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2017-03",
+    "rep": [2017, 2018]
   },
   {
     "id": "ebm-2018-04",
@@ -898,7 +922,9 @@
       "La media de los puntajes.",
       "La mediana de los puntajes.",
       "La frecuencia de los puntajes."
-    ]
+    ],
+    "g": "ebm-r2017-05",
+    "rep": [2017, 2018]
   },
   {
     "id": "ebm-2018-06",
@@ -977,7 +1003,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2018-12.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2017-11",
+    "rep": [2017, 2018]
   },
   {
     "id": "ebm-2018-13",
@@ -1011,7 +1039,9 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2018-15.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2018-15",
+    "rep": [2018, 2019]
   },
   {
     "id": "ebm-2018-16",
@@ -1106,9 +1136,9 @@
     "img": ["/ecep/eb-matematica/q/2018-22.webp"],
     "v": "ok",
     "s": "¿Cuánto mide el ángulo ACB?",
-    "o": ["α", "90°−α α", "90°− 2 α", "45°+ 2"],
+    "o": ["α", "90° – α", "90° – α/2", "45° + α/2"],
     "ie": ["/ecep/eb-matematica/f/2018-22.webp"],
-    "pre": "En la circunferencia de centro O , ∠OAB = α."
+    "pre": "En la circunferencia de centro O, ∠OAB = α."
   },
   {
     "id": "ebm-2018-23",
@@ -1159,12 +1189,12 @@
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2018-26.webp"],
     "v": "ok",
-    "s": "¿Cuál de los siguientes triángulos no tiene un área de 48 cm2?",
+    "s": "¿Cuál de los siguientes triángulos <u>no</u> tiene un área de 48 cm²?",
     "o": [
       "Triángulo isósceles de base 16 cm y lados iguales a 10 cm.",
-      "Triángulo rectángulo de catetos 8p2 cm y 6p2 cm.",
-      "Triángulo rectángulo de catetos 8p6 cm y 2p6 cm.",
-      "Triángulo rectángulo de catetos 8p3 cm y 2p3 cm."
+      "Triángulo rectángulo de catetos 8√2 cm y 6√2 cm.",
+      "Triángulo rectángulo de catetos 8√6 cm y 2√6 cm.",
+      "Triángulo rectángulo de catetos 8√3 cm y 2√3 cm."
     ]
   },
   {
@@ -1199,7 +1229,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2018-29.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2018-29",
+    "rep": [2018, 2019]
   },
   {
     "id": "ebm-2018-30",
@@ -1210,7 +1242,7 @@
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2018-30.webp"],
     "v": "ok",
-    "s": "Al rectángulo A se le aplica una transformación isométrica y se obtiene el rectángulo B. ¿Cuál de las siguientes afirmaciones es la más completa, respecto de las características comunes de ambos rectángulos?",
+    "s": "Al rectángulo A se le aplica una transformación isométrica y se obtiene el rectángulo B. ¿Cuál de las siguientes afirmaciones es la <u>más completa</u>, respecto de las características comunes de ambos rectángulos?",
     "o": [
       "Ambos rectángulos son semejantes.",
       "Ambos rectángulos son congruentes.",
@@ -1247,7 +1279,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2018-32.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2017-34",
+    "rep": [2017, 2018]
   },
   {
     "id": "ebm-2018-33",
@@ -1259,7 +1293,7 @@
     "img": ["/ecep/eb-matematica/q/2018-33.webp"],
     "v": "ok",
     "s": "Si el cubo de la diferencia entre el doble de n y m es igual a 4, ¿cuál de las siguientes opciones corresponde a la representación algebraica de dicha afirmación?",
-    "o": ["(2n −m)3 = 4", "2(n −m)3 = 4", "(2n)3 −m3 = 4", "(2(n −m))3 = 4"]
+    "o": ["(2n – m)³ = 4", "2(n – m)³ = 4", "(2n)³ – m³ = 4", "(2(n – m))³ = 4"]
   },
   {
     "id": "ebm-2018-34",
@@ -1271,7 +1305,9 @@
     "img": ["/ecep/eb-matematica/q/2018-34.webp"],
     "v": "ok",
     "s": "Si el área de un cuadrado es m, ¿cuál es su perímetro?",
-    "o": ["2m", "4m", "p4m", "4pm"]
+    "o": ["2m", "4m", "p4m", "4pm"],
+    "g": "ebm-r2017-36",
+    "rep": [2017, 2018]
   },
   {
     "id": "ebm-2018-35",
@@ -1282,8 +1318,10 @@
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2018-35.webp"],
     "v": "ok",
-    "s": "Sean m y n dos números enteros negativos tales que m es mayor que n.\n¿Cuál de los siguientes números es mayor que 1? m",
-    "o": ["n n", "m n", "− m m", "− n"]
+    "s": "Sean m y n dos números enteros negativos tales que m es mayor que n.\n¿Cuál de los siguientes números es mayor que 1?",
+    "o": ["m/n", "n/m", "–n/m", "–m/n"],
+    "g": "ebm-r2018-35",
+    "rep": [2018, 2019]
   },
   {
     "id": "ebm-2018-36",
@@ -1294,8 +1332,8 @@
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2018-36.webp"],
     "v": "ok",
-    "s": "Si m máquinas iguales imprimen un libro en n minutos, ¿cuál de las siguientes opciones corresponde al número de máquinas que se necesita para imprimir el libro en p minutos menos? m · n",
-    "o": ["n −p m · n", "p m · (n −p)", "p m · p", "n"]
+    "s": "Si m máquinas iguales imprimen un libro en n minutos, ¿cuál de las siguientes opciones corresponde al número de máquinas que se necesita para imprimir el libro en p minutos <u>menos</u>?",
+    "o": ["m · n / (n – p)", "m · n / p", "m · (n – p) / p", "m · p / n"]
   },
   {
     "id": "ebm-2018-37",
@@ -1315,7 +1353,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2018-38.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2018-38",
+    "rep": [2018, 2019]
   },
   {
     "id": "ebm-2018-39",
@@ -1355,7 +1395,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2018-42.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2017-42",
+    "rep": [2017, 2018]
   },
   {
     "id": "ebm-2018-43",
@@ -1459,7 +1501,9 @@
       "El problema radica en el planteamiento de ecuaciones a partir de una incorrecta lectura de los datos del problema. Es necesario profundizar en la identificación de la información relevante de un enunciado."
     ],
     "ie": ["/ecep/eb-matematica/f/2018-49.webp"],
-    "pre": "En un 8°Básico el profesor aplicó una evaluación respecto de la aplicación del teorema de Pitágoras. Al analizar los resultados de un ejercicio propuesto, observó que una gran cantidad de estudiantes presentó la siguiente solución errada:"
+    "pre": "En un 8°Básico el profesor aplicó una evaluación respecto de la aplicación del teorema de Pitágoras. Al analizar los resultados de un ejercicio propuesto, observó que una gran cantidad de estudiantes presentó la siguiente solución errada:",
+    "g": "ebm-r2017-49",
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "ebm-2018-50",
@@ -1470,13 +1514,15 @@
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2018-50.webp"],
     "v": "ok",
-    "s": "¿Con cuál de los siguientes contenidos se relaciona más directamente el concepto de porcentaje?",
+    "s": "¿Con cuál de los siguientes contenidos se relaciona <u>más directamente</u> el concepto de porcentaje?",
     "o": [
       "Múltiplos y factores.",
       "Razones y proporciones.",
       "Relaciones entre fracciones y decimales.",
       "Representaciones gráficas de números decimales."
-    ]
+    ],
+    "g": "ebm-r2018-50",
+    "rep": [2018, 2019]
   },
   {
     "id": "ebm-2018-51",
@@ -1539,7 +1585,9 @@
       "Proporcionalidad inversa.",
       "Resolución de ecuaciones.",
       "Multiplicación de decimales."
-    ]
+    ],
+    "g": "ebm-r2017-54",
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "ebm-2018-55",
@@ -1602,7 +1650,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2018-58.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2017-56",
+    "rep": [2017, 2018]
   },
   {
     "id": "ebm-2019-01",
@@ -1618,7 +1668,7 @@
     "ie": ["/ecep/eb-matematica/f/2019-01.webp"],
     "pre": "Lea la siguiente situación:",
     "g": "ebm-r2018-01",
-    "rep": [2018, 2019]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "ebm-2019-02",
@@ -1657,7 +1707,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2019-04.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-04",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-05",
@@ -1738,7 +1790,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2019-09.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-09",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-10",
@@ -1798,7 +1852,7 @@
     "img": ["/ecep/eb-matematica/q/2019-13.webp"],
     "v": "ok",
     "s": "¿Cuál de las siguientes opciones, expresadas en notación científica, representa aproximadamente cuántos kilómetros más hay de distancia entre Urano y el Sol con respecto a Venus y el Sol?",
-    "o": ["2,76 · 109", "2,97 · 109", "2,76 · 1010", "1,79 · 109"],
+    "o": ["2,76 · 10⁹", "2,97 · 10⁹", "2,76 · 10¹⁰", "1,79 · 10⁹"],
     "ie": ["/ecep/eb-matematica/f/2019-13.webp"],
     "pre": "La distancia entre los planetas del sistema solar y el Sol varía de acuerdo a las órbitas de los planetas. En la siguiente tabla se muestran estas distancias:",
     "g": "ebm-r2019-13",
@@ -1812,7 +1866,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2019-14.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-14",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-15",
@@ -1822,7 +1878,9 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2019-15.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2018-15",
+    "rep": [2018, 2019]
   },
   {
     "id": "ebm-2019-16",
@@ -1836,7 +1894,7 @@
     "s": "En tres cines A, B y C de un multicine se exhibe una película durante una semana, registrando una asistencia de público en la razón 3 : 4 : 6, respectivamente. Si en la sala A hubo 2 100 espectadores, ¿cuántas personas asistieron, en total, a los cines B y C?",
     "o": ["4 200", "7 000", "7 200", "9 100"],
     "g": "ebm-r2019-16",
-    "rep": [2019, 2020]
+    "rep": [2019, 2020, 2021]
   },
   {
     "id": "ebm-2019-17",
@@ -1846,7 +1904,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-17.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-17",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-18",
@@ -1861,7 +1921,7 @@
     "o": [
       "Existe proporcionalidad directa entre P y Q.",
       "Existe proporcionalidad inversa entre P y Q.",
-      "Existe proporcionalidad inversa entre P y Q2.",
+      "Existe proporcionalidad inversa entre P y Q².",
       "Existe una relación no proporcional entre P y Q."
     ],
     "ie": ["/ecep/eb-matematica/f/2019-18.webp"],
@@ -1896,7 +1956,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-20.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-20",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-21",
@@ -1906,7 +1968,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-21.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-21",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-22",
@@ -1932,7 +1996,9 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2019-23.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-23",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-24",
@@ -1945,10 +2011,10 @@
     "v": "ok",
     "s": "Se tiene una caja con forma de prisma rectangular, con 12 lápices de colores, ubicados uno al lado del otro. Los lápices son cilíndricos y miden 20 centímetros de largo y 6 milímetros de radio basal. ¿Cuál de las siguientes operaciones corresponde al volumen de esta caja?",
     "o": [
-      "0,6 · 12 · 20 cm3",
-      "1,2 · 12 · 1,2 · 20 cm3",
-      "3,14 · (0,6)2 · 12 · 20 cm3",
-      "3,14 · (1,2)2 · 12 · 20 cm3"
+      "0,6 · 12 · 20 cm³",
+      "1,2 · 12 · 1,2 · 20 cm³",
+      "3,14 · (0,6)² · 12 · 20 cm³",
+      "3,14 · (1,2)² · 12 · 20 cm³"
     ],
     "g": "ebm-r2019-24",
     "rep": [2019, 2020]
@@ -1961,7 +2027,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-25.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-25",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-26",
@@ -1971,7 +2039,9 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2019-26.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-26",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-27",
@@ -1995,7 +2065,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2019-28.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2018-29",
+    "rep": [2018, 2019]
   },
   {
     "id": "ebm-2019-29",
@@ -2005,7 +2077,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2019-29.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-29",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-30",
@@ -2055,7 +2129,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2019-32.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-32",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-33",
@@ -2083,7 +2159,9 @@
     "img": ["/ecep/eb-matematica/q/2019-34.webp"],
     "v": "ok",
     "s": "Sean m y n dos números enteros negativos tales que m es mayor que n. ¿Cuál de los siguientes números es mayor que 1? m",
-    "o": ["n n", "m n", "− m m", "− n"]
+    "o": ["n n", "m n", "− m m", "− n"],
+    "g": "ebm-r2018-35",
+    "rep": [2018, 2019]
   },
   {
     "id": "ebm-2019-35",
@@ -2093,7 +2171,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-35.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-35",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-36",
@@ -2103,7 +2183,9 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2019-36.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-36",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-37",
@@ -2113,7 +2195,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2019-37.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2018-38",
+    "rep": [2018, 2019]
   },
   {
     "id": "ebm-2019-38",
@@ -2123,7 +2207,9 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2019-38.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-38",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-39",
@@ -2136,10 +2222,10 @@
     "v": "ok",
     "s": "Sean P y Q dos conjuntos definidos por: P = {1, 2, 3} y Q = {1, 2, 3, 4} ¿Qué opción muestra una función definida de P en Q? \b",
     "o": [
-      "(1, 2), (2, 3)",
-      "(1, 1), (1, 2), (1, 3) \b \b",
-      "(1, 2), (2, 2), (3, 2)",
-      "(1, 2), (2, 3), (3, 4), (1, 4) \b"
+      "{(1, 2), (2, 3)}",
+      "{(1, 1), (1, 2), (1, 3)}",
+      "{(1, 2), (2, 2), (3, 2)}",
+      "{(1, 2), (2, 3), (3, 4), (1, 4)}"
     ],
     "g": "ebm-r2019-39",
     "rep": [2019, 2020]
@@ -2162,7 +2248,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-41.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-41",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-42",
@@ -2191,7 +2279,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2019-43.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-43",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-44",
@@ -2201,7 +2291,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2019-44.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-44",
+    "rep": [2019, 2020, 2021]
   },
   {
     "id": "ebm-2019-45",
@@ -2260,7 +2352,7 @@
       "Determinar el espacio muestral que se obtiene al lanzar una moneda y un dado, utilizando un diagrama de árbol."
     ],
     "g": "ebm-r2019-47",
-    "rep": [2019, 2020]
+    "rep": [2019, 2020, 2021, 2022]
   },
   {
     "id": "ebm-2019-48",
@@ -2302,7 +2394,7 @@
     "ie": ["/ecep/eb-matematica/f/2019-49.webp"],
     "pre": "En un 8°Básico, el profesor aplicó una evaluación respecto de la aplicación del teorema de Pitágoras. Al analizar los resultados de un ejercicio propuesto, observó que una gran cantidad de estudiantes presentó la siguiente solución errada:",
     "g": "ebm-r2017-49",
-    "rep": [2017, 2019]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "ebm-2019-50",
@@ -2319,7 +2411,9 @@
       "Razones y proporciones.",
       "Relaciones entre fracciones y decimales.",
       "Representaciones gráficas de números decimales."
-    ]
+    ],
+    "g": "ebm-r2018-50",
+    "rep": [2018, 2019]
   },
   {
     "id": "ebm-2019-51",
@@ -2329,7 +2423,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2019-51.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-51",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-52",
@@ -2367,7 +2463,7 @@
       "Multiplicación de decimales."
     ],
     "g": "ebm-r2017-54",
-    "rep": [2017, 2019]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "ebm-2019-54",
@@ -2386,7 +2482,9 @@
       "Aplica la distributividad evidenciando una comprensión equívoca de la propiedad, extendiendo un desarrollo aritmético incorrecto en el registro algebraico."
     ],
     "ie": ["/ecep/eb-matematica/f/2019-54.webp"],
-    "pre": "En una clase de 8°Básico, un profesor está trabajando la multiplicación de expresiones algebraicas e identificó que muchos de los estudiantes presentan algunas dificultades al multiplicar binomios. Por ejemplo, al revisar el cuaderno de Juan, observó la siguiente resolución en los ejercicios planteados:"
+    "pre": "En una clase de 8°Básico, un profesor está trabajando la multiplicación de expresiones algebraicas e identificó que muchos de los estudiantes presentan algunas dificultades al multiplicar binomios. Por ejemplo, al revisar el cuaderno de Juan, observó la siguiente resolución en los ejercicios planteados:",
+    "g": "ebm-r2019-54",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-55",
@@ -2396,7 +2494,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2019-55.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-55",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-56",
@@ -2406,7 +2506,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-56.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-56",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-57",
@@ -2416,7 +2518,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-57.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-57",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2019-58",
@@ -2493,7 +2597,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2020-04.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-04",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-05",
@@ -2574,7 +2680,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2020-09.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-09",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-10",
@@ -2648,7 +2756,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2020-14.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-14",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-15",
@@ -2658,7 +2768,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2020-15.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2017-15",
+    "rep": [2017, 2020]
   },
   {
     "id": "ebm-2020-16",
@@ -2672,7 +2784,7 @@
     "s": "En tres cines A, B y C de un multicine se exhibe una película durante una semana, registrando una asistencia de público en la razón 3 : 4 : 6, respectivamente. Si en la sala A hubo 2 100 espectadores, ¿cuántas personas asistieron, en total, a los cines B y C?",
     "o": ["4 200", "7 000", "7 200", "9 100"],
     "g": "ebm-r2019-16",
-    "rep": [2019, 2020]
+    "rep": [2019, 2020, 2021]
   },
   {
     "id": "ebm-2020-17",
@@ -2682,7 +2794,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2020-17.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-17",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-18",
@@ -2713,7 +2827,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2020-19.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2017-19",
+    "rep": [2017, 2020]
   },
   {
     "id": "ebm-2020-20",
@@ -2723,7 +2839,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2020-20.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-20",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-21",
@@ -2733,7 +2851,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2020-21.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-21",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-22",
@@ -2759,7 +2879,9 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2020-23.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-23",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-24",
@@ -2788,7 +2910,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2020-25.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-25",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-26",
@@ -2798,7 +2922,9 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2020-26.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-26",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-27",
@@ -2836,7 +2962,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2020-29.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-29",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-30",
@@ -2881,7 +3009,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2020-32.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-32",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-33",
@@ -2917,7 +3047,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2020-35.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-35",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-36",
@@ -2927,7 +3059,9 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2020-36.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-36",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-37",
@@ -2951,7 +3085,9 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2020-38.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-38",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-39",
@@ -2999,7 +3135,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2020-41.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-41",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-42",
@@ -3028,7 +3166,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2020-43.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-43",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-44",
@@ -3038,7 +3178,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2020-44.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-44",
+    "rep": [2019, 2020, 2021]
   },
   {
     "id": "ebm-2020-45",
@@ -3095,7 +3237,7 @@
       "Determinar el espacio muestral que se obtiene al lanzar una moneda y un dado, utilizando un diagrama de árbol."
     ],
     "g": "ebm-r2019-47",
-    "rep": [2019, 2020]
+    "rep": [2019, 2020, 2021, 2022]
   },
   {
     "id": "ebm-2020-48",
@@ -3153,7 +3295,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2020-51.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-51",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-52",
@@ -3210,7 +3354,9 @@
       "Aplica la distributividad evidenciando una comprensión equívoca de la propiedad, extendiendo un desarrollo aritmético incorrecto en el registro algebraico."
     ],
     "ie": ["/ecep/eb-matematica/f/2020-54.webp"],
-    "pre": "En una clase de 8°Básico, un profesor está trabajando la multiplicación de expresiones algebraicas e identificó que muchos de los estudiantes presentan algunas dificultades al multiplicar binomios. Por ejemplo, al revisar el cuaderno de Juan, observó la siguiente resolución en los ejercicios planteados:"
+    "pre": "En una clase de 8°Básico, un profesor está trabajando la multiplicación de expresiones algebraicas e identificó que muchos de los estudiantes presentan algunas dificultades al multiplicar binomios. Por ejemplo, al revisar el cuaderno de Juan, observó la siguiente resolución en los ejercicios planteados:",
+    "g": "ebm-r2019-54",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-55",
@@ -3220,7 +3366,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2020-55.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-55",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-56",
@@ -3230,7 +3378,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2020-56.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-56",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-57",
@@ -3240,7 +3390,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2020-57.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-57",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebm-2020-58",
@@ -3288,7 +3440,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2020-60.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2017-52",
+    "rep": [2017, 2020]
   },
   {
     "id": "ebm-2021-01",
@@ -3298,7 +3452,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2021-01.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-47",
+    "rep": [2019, 2020, 2021, 2022]
   },
   {
     "id": "ebm-2021-02",
@@ -3392,7 +3548,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2021-10.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2021-10",
+    "rep": [2021, 2022]
   },
   {
     "id": "ebm-2021-11",
@@ -3412,7 +3570,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2021-12.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2021-12",
+    "rep": [2021, 2022]
   },
   {
     "id": "ebm-2021-13",
@@ -3486,7 +3646,9 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-19.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-16",
+    "rep": [2019, 2020, 2021]
   },
   {
     "id": "ebm-2021-20",
@@ -3542,7 +3704,9 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-24.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2021-24",
+    "rep": [2021, 2022]
   },
   {
     "id": "ebm-2021-25",
@@ -3624,7 +3788,9 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2021-32.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2021-32",
+    "rep": [2021, 2022]
   },
   {
     "id": "ebm-2021-33",
@@ -3634,7 +3800,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2021-33.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2021-33",
+    "rep": [2021, 2022]
   },
   {
     "id": "ebm-2021-34",
@@ -3826,7 +3994,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2022-01.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2019-47",
+    "rep": [2019, 2020, 2021, 2022]
   },
   {
     "id": "ebm-2022-02",
@@ -3896,7 +4066,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2022-08.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2021-10",
+    "rep": [2021, 2022]
   },
   {
     "id": "ebm-2022-09",
@@ -3916,7 +4088,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2022-10.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2021-12",
+    "rep": [2021, 2022]
   },
   {
     "id": "ebm-2022-11",
@@ -4042,7 +4216,9 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2022-22.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2021-24",
+    "rep": [2021, 2022]
   },
   {
     "id": "ebm-2022-23",
@@ -4134,7 +4310,9 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2022-31.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2021-32",
+    "rep": [2021, 2022]
   },
   {
     "id": "ebm-2022-32",
@@ -4144,7 +4322,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2022-32.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2021-33",
+    "rep": [2021, 2022]
   },
   {
     "id": "ebm-2022-33",
@@ -4327,7 +4507,7 @@
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2024-01.webp"],
     "v": "ok",
-    "s": "Considerando el nivel que cursan las y los estudiantes, ¿qué aprendizaje se promueve, principalmente, con la actividad anterior?",
+    "s": "Considerando el nivel que cursan las y los estudiantes, ¿qué aprendizaje se promueve, <u>principalmente</u>, con la actividad anterior?",
     "o": [
       "Reconocer fracciones equivalentes.",
       "Identificar fracciones en situaciones cotidianas.",
@@ -4414,17 +4594,19 @@
     "y": 2024,
     "n": 6,
     "a": "ensenanza",
-    "m": "t",
+    "m": "h",
     "c": 0,
     "img": ["/ecep/eb-matematica/q/2024-06.webp"],
     "v": "ok",
-    "s": "Un estudiante le señala a la docente de Matemática que no comprende por qué se realiza el\nsiguiente procedimiento, al momento de transformar un número mixto a fracción:\nA c = A ∙ b + c\nb b\n¿Cuál de las siguientes estrategias es adecuada para resolver la duda del estudiante?",
+    "s": "¿Cuál de las siguientes estrategias es adecuada para resolver la duda del estudiante?",
     "o": [
       "Representar la fórmula de manera pictórica, descomponiendo el número mixto y construir figuras que representen los enteros y la fracción.",
       "Deducir la fórmula, descomponiendo el número mixto en suma de enteros y una fracción.",
       "Resolver ejercicios sobre la transformación de número mixto a fracción, para que de esa manera el estudiante comprenda la fórmula.",
       "Explicar la fórmula haciendo uso de material concreto para representar los enteros y la fracción."
-    ]
+    ],
+    "pre": "Un estudiante le señala a la docente de Matemática que no comprende por qué se realiza el siguiente procedimiento, al momento de transformar un número mixto a fracción:",
+    "ie": ["/ecep/eb-matematica/f/2024-06.webp"]
   },
   {
     "id": "ebm-2024-07",
@@ -4496,7 +4678,7 @@
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2024-11.webp"],
     "v": "ok",
-    "s": "En el marco de los aprendizajes relacionados con ecuaciones e inecuaciones lineales, propuestos para sexto básico, se presenta el siguiente listado de contenidos:\n1) Inecuaciones de primer grado. 2) Ecuaciones de primer grado sin soluciones. 3) Ecuaciones de primer grado con soluciones únicas. 4) Resolución de problemas con ecuaciones de primer grado. 5) Resolución de problemas aplicando inecuaciones de primer grado.\nSi para favorecer la comprensión de este aprendizaje, una docente decide planificar sus clases de manera que cada contenido trabajado considere los conocimientos previos necesarios para abordar el siguiente, ¿qué opción ordena los contenidos según este criterio?",
+    "s": "En el marco de los aprendizajes relacionados con ecuaciones e inecuaciones lineales, propuestos para sexto básico, se presenta el siguiente listado de contenidos:\n1) Inecuaciones de primer grado.\n2) Ecuaciones de primer grado sin soluciones.\n3) Ecuaciones de primer grado con soluciones únicas.\n4) Resolución de problemas con ecuaciones de primer grado.\n5) Resolución de problemas aplicando inecuaciones de primer grado.\nSi para favorecer la comprensión de este aprendizaje, una docente decide planificar sus clases de manera que cada contenido trabajado considere los conocimientos previos necesarios para abordar el siguiente, ¿qué opción ordena los contenidos según este criterio?",
     "o": ["4 – 2 – 3 – 5 – 1", "2 – 3 – 1 – 4 – 5", "3 – 2 – 4 – 1 – 5", "2 – 3 – 4 – 1 – 5"]
   },
   {
@@ -4554,7 +4736,7 @@
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2024-15.webp"],
     "v": "ok",
-    "s": "Considere los siguientes indicadores de evaluación:\n• Descubren el efecto que tienen los factores 10, 100 y 1000 en la multiplicación y la división de números decimales. • Utilizan diferentes metáforas para describir la división entre fracciones. • Resuelven problemas que involucran la división de números decimales o la multiplicación de fracciones, de manera concreta, pictórica y simbólica.\n¿Con qué Objetivo de Aprendizaje se relacionan los indicadores de evaluación anteriores?",
+    "s": "Considere los siguientes indicadores de evaluación:\n• Descubren el efecto que tienen los factores 10, 100 y 1000 en la multiplicación y la división de números decimales.\n• Utilizan diferentes metáforas para describir la división entre fracciones.\n• Resuelven problemas que involucran la división de números decimales o la multiplicación de fracciones, de manera concreta, pictórica y simbólica.\n¿Con qué Objetivo de Aprendizaje se relacionan los indicadores de evaluación anteriores?",
     "o": [
       "Explicar la multiplicación y la división de fracciones positivas en contextos conocidos para las y los estudiantes.",
       "Utilizar potencias de base 10 con exponente natural para resolver problemas.",
@@ -4713,7 +4895,7 @@
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2024-26.webp"],
     "v": "ok",
-    "s": "¿Cómo sería el número si el exponente de la notación científica 5,68 ∙ 108 fuese negativo?",
+    "s": "¿Cómo sería el número si el exponente de la notación científica 5,68 ∙ 10⁸ fuese negativo?",
     "o": [
       "Decimal entre 0 y –1.",
       "Decimal entre 0 y 1.",
@@ -4731,7 +4913,7 @@
     "c": 1,
     "img": ["/ecep/eb-matematica/q/2024-27.webp"],
     "v": "ok",
-    "s": "¿A qué tipo de número corresponde el valor de la potencia – 32?",
+    "s": "¿A qué tipo de número corresponde el valor de la potencia – 3²?",
     "o": ["Natural.", "Entero negativo.", "Decimal positivo.", "Fraccionario negativo."],
     "ie": ["/ecep/eb-matematica/f/2024-27.webp"]
   },
@@ -4816,7 +4998,7 @@
     "c": 3,
     "img": ["/ecep/eb-matematica/q/2024-34.webp"],
     "v": "ok",
-    "s": "¿Cuál es la solución de la siguiente ecuación ?",
+    "s": "¿Cuál es la solución de la siguiente ecuación (x – 1)/4 – (x – 3)/2 = –1?",
     "o": ["x = – 3", "x = – 2", "x = 6", "x = 9"]
   },
   {
@@ -4923,7 +5105,7 @@
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2024-41.webp"],
     "v": "ok",
-    "s": "En un paralelógramo cuya área es de 15 cm2, se tiene que la base mide (x + 4) cm y la altura (x – 4) cm, ¿cuál es la medida de la base?",
+    "s": "En un paralelógramo cuya área es de 15 cm², se tiene que la base mide (x + 4) cm y la altura (x – 4) cm, ¿cuál es la medida de la base?",
     "o": ["√31 cm.", "(√31 – 4) cm.", "(√31 + 4) cm.", "2(√31 + 4) cm."]
   },
   {
@@ -4981,7 +5163,7 @@
     "img": ["/ecep/eb-matematica/q/2024-45.webp"],
     "v": "ok",
     "s": "¿Cuál es el área de la región ennegrecida?",
-    "o": ["(100 – 12,5π) cm2.", "(100 – 5π) cm2.", "(100 – 10π) cm2.", "(100 – 50π) cm2."],
+    "o": ["(100 – 12,5π) cm².", "(100 – 5π) cm².", "(100 – 10π) cm².", "(100 – 50π) cm²."],
     "ie": ["/ecep/eb-matematica/f/2024-45.webp"],
     "pre": "En la figura se observa un cuadrado ABCD de lado 10 cm, el cual está dividido en cuatro cuadrados congruentes entre sí. Además, dentro de cada uno de ellos se encuentra inscrita una semicircunferencia."
   },
@@ -5044,10 +5226,10 @@
     "v": "ok",
     "s": "De acuerdo con lo anterior, ¿cuál de las siguientes afirmaciones es correcta?",
     "o": [
-      "La medida del arco es mayor que la medida del arco",
-      "Las medidas del arco es igual que la medida del arco .",
+      "La medida del arco AD es mayor que la medida del arco IG.",
+      "Las medidas del arco AF es igual que la medida del arco IH.",
       "El triángulo FDE es congruente con el triángulo GLH.",
-      "Las cuerdas y no son paralelas."
+      "Las cuerdas BC y KJ no son paralelas."
     ],
     "ie": ["/ecep/eb-matematica/f/2024-49.webp"],
     "pre": "En la siguiente figura se observa una rotación de 180° en sentido horario a la circunferencia y sus elementos que está al lado izquierdo, con respecto al punto O."
