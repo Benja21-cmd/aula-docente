@@ -5907,7 +5907,7 @@
     "n": 47,
     "a": "lectura",
     "m": "t",
-    "c": 2,
+    "c": 3,
     "img": ["/ecep/eb-lenguaje/q/2024-47.webp"],
     "v": "ok",
     "s": "Lea el siguiente fragmento:\n[…] Según la Unión Internacional de Telecomunicaciones, al menos unos 80 mil satélites serán enviados al espacio en los próximos 10 años. Solo la empresa Starlink -que realiza pruebas en Chile- planea lanzar 42 mil satélites, en su intento por llevar internet de alta velocidad a los lugares más recónditos de la Tierra, y lamentablemente muchas otras en todo el mundo tienen planes similares.\nLas constelaciones satelitales que se avecinan amenazan también a Chile, que tiene uno de los cielos más prístinos para la observación astronómica. Un estudio reciente del Observatorio Europeo Austral (ESO) indicó el impacto que las nuevas constelaciones satelitales tendrían para las observaciones astronómicas. El Observatorio Vera Rubin, actualmente en construcción en el Cerro Pachón, en Coquimbo, sería el más afectado, debido al gran campo de visión que tendrá: 3 de cada 10 imágenes que tome podrían estar severamente obstaculizadas.\n¿Debemos entonces frenar tecnologías como Starlink, que representan un bien para la humanidad? No. Pero sí es necesario informar al público y a quienes crean nuevas políticas, a fin de generar discusión, regulaciones y acuerdos sobre cómo mejorar los diseños de dichas tecnologías, para generar menos obstáculos al desarrollo de la ciencia […].\nChile tiene un valor estratégico para la astronomía que debe ser defendido. A medida que incorporamos nuevas tecnologías para mejorar las comunicaciones terrestres, es necesario también establecer regulaciones para proteger nuestros cielos.\nSaladino, M. I. (2021, agosto 30). Proteger nuestros cielos de la creciente y descontrolada basura espacial. El Mostrador. https://www.elmostrador.cl/noticias/opinion/columnas/2021/08/30/proteger-nuestros-cielos-de-la-creciente-y-descontrolada-basura-espacial/\n¿Qué propósito comunicativo predomina en el fragmento anterior?",
@@ -5916,7 +5916,8 @@
       "Argumentar sobre la necesidad de frenar el lanzamiento de satélites artificiales al espacio.",
       "Informar sobre las consecuencias que tiene el lanzamiento de satélites artificiales al espacio.",
       "Promover la reflexión sobre el aumento de satélites artificiales que orbitan el espacio terrestre."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: el texto es una columna de opinión que, tras exponer las consecuencias del aumento de satélites, concluye llamando a generar discusión y regulaciones (no a frenar el lanzamiento, que el propio texto descarta con un \"No\"), por lo que su propósito predominante es promover la reflexión sobre el tema, por lo que la alternativa correcta es D, no la C de la planilla oficial."
   },
   {
     "id": "ebl-2024-48",
@@ -6002,9 +6003,10 @@
     "n": 53,
     "a": "escritura",
     "m": "i",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-lenguaje/q/2024-53.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la oración subrayada es una subordinada condicional (\"si no aprendemos... se puede volver inútil\"), que plantea el requisito que debe cumplirse para que la capacidad de reflexión beneficie a las personas, y no propiamente una razón, por lo que la alternativa correcta es C, no la D de la planilla oficial."
   },
   {
     "id": "ebl-2024-54",

@@ -33,13 +33,13 @@ Varias filas del reporte agrupan el mismo problema en varias preguntas (por ejem
 - **Preguntas repetidas sin agrupar:** 29 grupos de preguntas idénticas entre años no estaban marcados, así que en la práctica general aparecían dos o tres veces. Se agruparon. En tres de esos pares el eje no coincidía; se igualó (detalle en el reporte).
 - **Ortografía:** «Goehte» (Goethe), «Esteé Lauder» (Estée), «Ramón Diaz» (Díaz), «Si, ya voy» (Sí), «caraterísticas», «es es», «el el», alternativas mal cortadas en `2017-39`, «8°Básico» sin espacio en 2020 y puntos suspensivos con espacios («[. . . ]»).
 
-## Dudas de clave (se mantiene la oficial)
+## Dudas de clave
 
-| id            | Clave oficial | Alternativa defendible | Por qué se mantiene la oficial                                                                                                                                                    |
-| ------------- | ------------- | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `ebl-2024-47` | C             | D                      | Es una columna de opinión, y «promover la reflexión» (D) es defendible, pero los dos primeros párrafos sí informan las consecuencias (estudio de ESO, Observatorio Vera Rubin).   |
-| `ebl-2024-53` | D             | C                      | La oración subrayada es condicional, así que la C («requisito») es defendible, pero la D (por qué hay que aprender desde la infancia) también se sostiene.                        |
-| `ebl-2024-56` | B             | C                      | La C también está bien tildada. En la B, «Donde quiera» debería ir junto («Dondequiera»), pero eso no es un problema de tilde, que es lo que pregunta el ítem: la B sigue válida. |
+| id            | Clave oficial | Clave en la plataforma | Resultado                                                                                                                                                                         |
+| ------------- | ------------- | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `ebl-2024-47` | C             | D (corregida)           | Es una columna de opinión: los datos están al servicio del cierre argumentativo («¿Debemos frenar...? No. Pero sí es necesario... regulaciones»). El propósito predominante es promover la reflexión. Nota `obs` agregada. |
+| `ebl-2024-53` | D             | C (corregida)           | La oración subrayada empieza con «si»: es condicional y marca un requisito, no una razón (que llevaría «porque»/«ya que»). Nota `obs` agregada.                                   |
+| `ebl-2024-56` | B             | B (se mantiene)         | La C tiene un error: «dónde se elabora el postre» es relativa/locativa, no interrogativa, y debería ir sin tilde. La B tilda correctamente sus dos usos.                           |
 
 ## Separación entre estrofas (segunda pasada)
 
@@ -58,7 +58,7 @@ En la misma pasada:
 
 Se redactaron las 389 explicaciones de Lenguaje segundo ciclo (2017–2024), con el formato de `docs/explicaciones.md`. La clave oficial manda en todas. Quedan marcadas para revisión, con nota dentro de la explicación:
 
-- ebl-2024-47: la D también es defendible; se mantiene la C.
-- ebl-2024-53: la C también es defendible; se mantiene la D.
-- ebl-2024-56: «Dondequiera» debería escribirse junto.
+- ebl-2024-47: revisión posterior — se corrigió la clave a D. Es una columna de opinión: los datos de los dos primeros párrafos están al servicio del cierre argumentativo («¿Debemos frenar...? No. Pero sí es necesario... generar discusión, regulaciones»), por lo que el propósito predominante es promover la reflexión, no solo informar. Nota `obs` agregada.
+- ebl-2024-53: revisión posterior — se corrigió la clave a C. La oración subrayada empieza con «si», lo que la marca gramaticalmente como condicional: plantea un requisito, no una razón (que llevaría «porque»/«ya que»). Nota `obs` agregada.
+- ebl-2024-56: revisado de nuevo; se mantiene la clave oficial B. La C tiene un error: «Consulté en el café dónde se elabora el postre» es una subordinada relativa/locativa (no interrogativa), por lo que debería ir sin tilde («donde»); la B tilda correctamente sus dos usos de «donde»/«dónde». «Dondequiera» debería escribirse junto, pero eso no afecta la tildación que pregunta el ítem.
 - ebl-2017-24 y su copia ebl-2018-13: con *gustar*, el sujeto es la subordinada «que nos cuenten cuentos», que no está entre las alternativas; se mantiene la B.
