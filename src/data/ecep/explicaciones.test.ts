@@ -22,6 +22,7 @@ import bancoEdFisica from "./ebs/edfisica-media/banco.json";
 import bancoReligionCatolica from "./ebs/religion-catolica-media/banco.json";
 import bancoReligionEvangelica from "./ebs/religion-evangelica-media/banco.json";
 import bancoIngles from "./ebs/ingles-media/banco.json";
+import bancoMusica from "./ebs/musica-media/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -113,6 +114,10 @@ const explicacionesIngles = import.meta.glob<Record<string, string>>(
   "./ebs/ingles-media/explicaciones/*.json",
   { eager: true, import: "default" },
 );
+const explicacionesMusica = import.meta.glob<Record<string, string>>(
+  "./ebs/musica-media/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 const explicacionesLogistica = import.meta.glob<Record<string, string>>("./explicaciones/*.json", {
   eager: true,
   import: "default",
@@ -177,6 +182,7 @@ revisar("Explicaciones Educación Ciudadana media", bancoCiudadana as Banco, exp
 revisar("Explicaciones Tecnología media", bancoTecnologia as Banco, explicacionesTecnologia);
 revisar("Explicaciones Educación Física media", bancoEdFisica as Banco, explicacionesEdFisica);
 revisar("Explicaciones Inglés media", bancoIngles as Banco, explicacionesIngles);
+revisar("Explicaciones Música media", bancoMusica as Banco, explicacionesMusica);
 revisar(
   "Explicaciones Religión Evangélica media",
   bancoReligionEvangelica as Banco,
@@ -369,6 +375,14 @@ describe("Explicaciones Inglés media: cobertura", () => {
   it("cada pregunta del banco tiene su explicación", () => {
     const con = new Set(Object.values(explicacionesIngles).flatMap((d) => Object.keys(d)));
     const sin = (bancoIngles as Banco).filter((q) => !con.has(q.id)).map((q) => q.id);
+    expect(sin).toEqual([]);
+  });
+});
+
+describe("Explicaciones Música media: cobertura", () => {
+  it("cada pregunta del banco tiene su explicación", () => {
+    const con = new Set(Object.values(explicacionesMusica).flatMap((d) => Object.keys(d)));
+    const sin = (bancoMusica as Banco).filter((q) => !con.has(q.id)).map((q) => q.id);
     expect(sin).toEqual([]);
   });
 });
