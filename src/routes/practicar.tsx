@@ -121,6 +121,7 @@ function Practica({
   const [vista, setVista] = useState<"eje" | "prueba">(anio ? "prueba" : "eje");
   // Lo que el usuario escribe en «Otra»: queda vacío mientras use uno de los tres botones.
   const [otra, setOtra] = useState("");
+  const [otraAbierta, setOtraAbierta] = useState(false);
   const modoActual: Modo = modo ?? "rapida";
   const actual: Sesion = { modo: modoActual, eje, anio };
 
@@ -213,33 +214,23 @@ function Practica({
   // De qué estará hecha la ronda: solo se puede anticipar en la mezcla (en el resto es una sola cosa).
   const mezcla = modoActual === "rapida" && !anio;
   const comp = mezcla ? composicion(actual, progreso, cuantas, c.puntuables) : null;
-  const segmentos: { tipo: "falladas" | "nuevas" | "repaso"; texto: string }[] = comp
-    ? [
-        ...Array.from({ length: comp.falladas }, () => ({
-          tipo: "falladas" as const,
-          texto: "fallaste",
-        })),
-        ...Array.from({ length: comp.nuevas }, () => ({
-          tipo: "nuevas" as const,
-          texto: "nueva",
-        })),
-        ...Array.from({ length: comp.repaso }, () => ({
-          tipo: "repaso" as const,
-          texto: "repaso",
-        })),
-      ]
-    : Array.from({ length: cuantas }, () => ({ tipo: "nuevas" as const, texto: "" }));
-  const leyenda = comp
-    ? [
-        { tipo: "falladas" as const, n: comp.falladas, texto: (n: number) => `${n} que fallaste` },
-        {
-          tipo: "nuevas" as const,
-          n: comp.nuevas,
-          texto: (n: number) => (n === 1 ? "1 que aún no ves" : `${n} que aún no ves`),
-        },
-        { tipo: "repaso" as const, n: comp.repaso, texto: (n: number) => `${n} de repaso` },
-      ].filter((l) => l.n > 0)
-    : [];
+  // Qué trae la ronda: las tres clases de pregunta en la mezcla, o solo cuántas en los demás modos.
+  const resumenRonda: { tipo: "falladas" | "nuevas" | "repaso"; n: number; etiqueta: string }[] =
+    comp
+      ? [
+          { tipo: "falladas" as const, n: comp.falladas, etiqueta: "que fallaste" },
+          { tipo: "nuevas" as const, n: comp.nuevas, etiqueta: "que aún no ves" },
+          { tipo: "repaso" as const, n: comp.repaso, etiqueta: "de repaso" },
+        ].filter((l) => l.n > 0)
+      : cuantas > 0
+        ? [
+            {
+              tipo: "nuevas" as const,
+              n: cuantas,
+              etiqueta: cuantas === 1 ? "pregunta" : "preguntas",
+            },
+          ]
+        : [];
 
   // Otras formas de practicar: solo se ofrecen las que tienen algo que mostrar.
   const otras: {
@@ -337,101 +328,92 @@ function Practica({
               </p>
             </div>
 
-            {segmentos.length > 0 && (
-              <div className="space-y-3">
-                <div
-                  className="flex h-3 gap-[3px]"
-                  role="img"
-                  aria-label={
-                    leyenda.length > 0
-                      ? `La ronda trae ${leyenda.map((l) => l.texto(l.n)).join(", ")}.`
-                      : `La ronda trae ${cuantas} preguntas.`
-                  }
-                >
-                  {segmentos.map((sg, i) => (
-                    <span
-                      key={i}
-                      className={`min-w-0 flex-1 rounded-[3px] ${
-                        sg.tipo === "falladas"
-                          ? "bg-ambar"
-                          : sg.tipo === "nuevas"
-                            ? "bg-highlight"
-                            : "bg-highlight/30"
-                      }`}
-                    />
-                  ))}
-                </div>
-                {leyenda.length > 0 && (
-                  <ul className="flex flex-wrap gap-x-5 gap-y-1 text-sm font-semibold">
-                    {leyenda.map((l) => (
-                      <li key={l.tipo} className="flex items-center gap-2">
-                        <span
-                          aria-hidden="true"
-                          className={`h-2.5 w-2.5 rounded-[3px] ${
-                            l.tipo === "falladas"
-                              ? "bg-ambar"
-                              : l.tipo === "nuevas"
-                                ? "bg-highlight"
-                                : "bg-highlight/30"
-                          }`}
-                        />
-                        {l.texto(l.n)}
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
+            {resumenRonda.length > 0 && (
+              <ul
+                aria-label={`La ronda trae ${resumenRonda.map((l) => `${l.n} ${l.etiqueta}`).join(", ")}.`}
+                className="grid auto-cols-fr grid-flow-col divide-x divide-border rounded-2xl bg-surface"
+              >
+                {resumenRonda.map((l) => (
+                  <li key={l.tipo} className="px-4 py-3.5">
+                    <span className="block font-serif text-3xl font-semibold leading-none tabular-nums">
+                      {l.n}
+                    </span>
+                    <span className="mt-1.5 flex items-center gap-1.5 text-xs leading-4 text-muted-foreground">
+                      <span
+                        aria-hidden="true"
+                        className={`h-2 w-2 shrink-0 rounded-full ${
+                          l.tipo === "falladas"
+                            ? "bg-ambar"
+                            : l.tipo === "nuevas"
+                              ? "bg-highlight"
+                              : "bg-highlight/35"
+                        }`}
+                      />
+                      {l.etiqueta}
+                    </span>
+                  </li>
+                ))}
+              </ul>
             )}
 
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <div className="space-y-2">
               <span id="cantidad" className="text-sm font-bold">
                 Preguntas por ronda
               </span>
-              <div className="flex items-center gap-3">
-                <div
-                  role="group"
-                  aria-labelledby="cantidad"
-                  className="inline-flex rounded-xl bg-muted p-1"
-                >
-                  {TAMANOS.map((t) => {
-                    const on = tam === t && otra === "";
-                    return (
-                      <button
-                        key={t}
-                        type="button"
-                        aria-pressed={on}
-                        onClick={() => {
-                          setTam(t);
-                          setOtra("");
-                        }}
-                        className={`h-9 min-w-12 rounded-lg px-3 text-sm font-bold tabular-nums transition-colors ${
-                          on
-                            ? "bg-highlight text-highlight-foreground"
-                            : "text-muted-foreground hover:text-foreground"
-                        }`}
-                      >
-                        {t}
-                      </button>
-                    );
-                  })}
-                </div>
-                <input
-                  type="text"
-                  inputMode="numeric"
-                  autoComplete="off"
-                  aria-label="Otra cantidad de preguntas (hasta 100)"
-                  placeholder="Otra"
-                  value={otra}
-                  onChange={(e) => {
-                    const digitos = e.target.value.replace(/\D/g, "").slice(0, 3);
-                    const n = Math.min(Number(digitos), MAX_RONDA);
-                    setOtra(n < 1 ? "" : String(n));
-                    setTam(n < 1 ? 10 : n);
-                  }}
-                  className={`h-11 w-20 rounded-xl border bg-background px-3 text-center text-sm font-bold tabular-nums outline-none transition-colors placeholder:font-semibold placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-highlight/30 ${
-                    otra !== "" ? "border-highlight" : "border-border hover:border-highlight/60"
-                  }`}
-                />
+              <div
+                role="group"
+                aria-labelledby="cantidad"
+                className="grid grid-cols-4 gap-1 rounded-xl bg-muted p-1"
+              >
+                {TAMANOS.map((t) => {
+                  const on = tam === t && !otraAbierta;
+                  return (
+                    <button
+                      key={t}
+                      type="button"
+                      aria-pressed={on}
+                      onClick={() => {
+                        setTam(t);
+                        setOtra("");
+                        setOtraAbierta(false);
+                      }}
+                      className={`h-10 rounded-lg text-sm font-bold tabular-nums transition-colors ${
+                        on
+                          ? "bg-highlight text-highlight-foreground"
+                          : "text-muted-foreground hover:text-foreground"
+                      }`}
+                    >
+                      {t}
+                    </button>
+                  );
+                })}
+                {otraAbierta ? (
+                  <input
+                    type="text"
+                    inputMode="numeric"
+                    autoComplete="off"
+                    autoFocus
+                    aria-label="Otra cantidad de preguntas (hasta 100)"
+                    placeholder="N.º"
+                    value={otra}
+                    onChange={(e) => {
+                      const digitos = e.target.value.replace(/\D/g, "").slice(0, 3);
+                      const n = Math.min(Number(digitos), MAX_RONDA);
+                      setOtra(n < 1 ? "" : String(n));
+                      setTam(n < 1 ? 10 : n);
+                    }}
+                    className="h-10 w-full min-w-0 rounded-lg bg-highlight px-2 text-center text-sm font-bold tabular-nums text-highlight-foreground outline-none placeholder:font-semibold placeholder:text-highlight-foreground/60"
+                  />
+                ) : (
+                  <button
+                    type="button"
+                    aria-pressed={false}
+                    onClick={() => setOtraAbierta(true)}
+                    className="h-10 rounded-lg text-sm font-bold text-muted-foreground transition-colors hover:text-foreground"
+                  >
+                    Otra
+                  </button>
+                )}
               </div>
             </div>
 
