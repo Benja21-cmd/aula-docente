@@ -43,7 +43,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "mav",
     explicaciones: false,
   },
-  { id: "biologia-media", slug: "biologia-media", prefijo: "mbi", explicaciones: false },
+  { id: "biologia-media", slug: "biologia-media", prefijo: "mbi", explicaciones: true },
   {
     id: "ciencia-ciudadania-media",
     slug: "ciencia-ciudadania-media",
