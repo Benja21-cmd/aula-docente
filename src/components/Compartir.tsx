@@ -1,5 +1,5 @@
 import { Check, Facebook, Instagram, Link2, Linkedin, Mail, Share2 } from "lucide-react";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type PointerEvent, type ReactNode } from "react";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -33,40 +33,40 @@ const opciones: {
   {
     id: "whatsapp",
     nombre: "WhatsApp",
-    icono: <IconoWhatsApp className="h-7 w-7" />,
+    icono: <IconoWhatsApp className="h-8 w-8" />,
     url: (e) => `https://wa.me/?text=${encodeURIComponent(`${TEXTO_SITIO} ${e}`)}`,
   },
   {
     id: "correo",
     nombre: "Correo",
-    icono: <Mail className="h-7 w-7" aria-hidden="true" />,
+    icono: <Mail className="h-8 w-8" aria-hidden="true" />,
     url: (e) =>
       `mailto:?subject=${encodeURIComponent("DeProfe!, preparación para la ECEP")}&body=${encodeURIComponent(`${TEXTO_SITIO}\n\n${e}`)}`,
   },
   {
     id: "facebook",
     nombre: "Facebook",
-    icono: <Facebook className="h-7 w-7" aria-hidden="true" />,
+    icono: <Facebook className="h-8 w-8" aria-hidden="true" />,
     url: (e) => `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(e)}`,
   },
   {
     id: "instagram",
     nombre: "Instagram (copia el enlace para pegarlo)",
-    icono: <Instagram className="h-7 w-7" aria-hidden="true" />,
+    icono: <Instagram className="h-8 w-8" aria-hidden="true" />,
     // Instagram no tiene enlace para compartir desde una web: se copia el enlace y se abre la app.
     url: () => "https://www.instagram.com/",
   },
   {
     id: "x",
     nombre: "X",
-    icono: <IconoX className="h-6 w-6" />,
+    icono: <IconoX className="h-7 w-7" />,
     url: (e) =>
       `https://twitter.com/intent/tweet?text=${encodeURIComponent(TEXTO_SITIO)}&url=${encodeURIComponent(e)}`,
   },
   {
     id: "linkedin",
     nombre: "LinkedIn",
-    icono: <Linkedin className="h-7 w-7" aria-hidden="true" />,
+    icono: <Linkedin className="h-8 w-8" aria-hidden="true" />,
     url: (e) => `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(e)}`,
   },
 ];
@@ -76,6 +76,23 @@ export function BotonCompartir() {
   const [copiado, setCopiado] = useState(false);
   const temporizador = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   useEffect(() => () => clearTimeout(temporizador.current), []);
+
+  // Con el mouse, el menú se abre al pasar por encima del botón y se cierra al salir del botón y del panel.
+  const [abierto, setAbierto] = useState(false);
+  const boton = useRef<HTMLButtonElement>(null);
+  const cierre = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  useEffect(() => () => clearTimeout(cierre.current), []);
+  const entrar = (e: PointerEvent) => {
+    if (e.pointerType !== "mouse") return;
+    clearTimeout(cierre.current);
+    setAbierto(true);
+  };
+  const salir = (e: PointerEvent) => {
+    if (e.pointerType !== "mouse") return;
+    clearTimeout(cierre.current);
+    // Un respiro para cruzar el espacio entre el botón y el panel sin que se cierre.
+    cierre.current = setTimeout(() => setAbierto(false), 220);
+  };
 
   const marcarCopiado = async () => {
     if (!(await copiar(enlaceDelSitio()))) return;
@@ -91,28 +108,38 @@ export function BotonCompartir() {
 
   return (
     // Sin bloqueo de scroll: abrir el menú no mueve ni hace vibrar la página.
-    <DropdownMenu modal={false}>
+    <DropdownMenu modal={false} open={abierto} onOpenChange={setAbierto}>
       <DropdownMenuTrigger asChild>
         <button
+          ref={boton}
           type="button"
           aria-label="Compartir DeProfe!"
-          className="group/tip relative flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-card text-foreground transition-colors hover:border-highlight hover:bg-highlight-soft data-[state=open]:border-highlight data-[state=open]:bg-highlight-soft"
+          onPointerEnter={entrar}
+          onPointerLeave={salir}
+          // Con el mouse, tocar el botón no lo cierra si ya se abrió al pasar por encima.
+          onPointerDown={(e) => {
+            if (e.pointerType === "mouse") {
+              e.preventDefault();
+              setAbierto(true);
+            }
+          }}
+          className="relative flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-card text-foreground transition-colors hover:border-highlight hover:bg-highlight-soft data-[state=open]:border-highlight data-[state=open]:bg-highlight-soft"
         >
           <Share2 className="h-5 w-5" aria-hidden="true" />
-          <span
-            role="tooltip"
-            className="pointer-events-none absolute right-0 top-full z-40 mt-2 whitespace-nowrap rounded-md bg-highlight px-2.5 py-1 text-xs font-semibold text-highlight-foreground opacity-0 transition-opacity group-hover/tip:opacity-100 group-data-[state=open]/tip:hidden"
-          >
-            Compartir
-          </span>
         </button>
       </DropdownMenuTrigger>
       <DropdownMenuContent
         align="end"
         aria-label="Compartir DeProfe!"
-        className="w-auto rounded-xl p-1.5 shadow-none"
+        onPointerEnter={entrar}
+        onPointerLeave={salir}
+        // Tocar el botón mientras el panel está abierto no lo cierra.
+        onInteractOutside={(e) => {
+          if (e.target instanceof Node && boton.current?.contains(e.target)) e.preventDefault();
+        }}
+        className="w-auto rounded-xl p-2 shadow-none"
       >
-        <div className="flex gap-1">
+        <div className="flex gap-1.5">
           {opciones.map((o) => (
             <DropdownMenuItem
               key={o.id}
@@ -126,7 +153,7 @@ export function BotonCompartir() {
                   void marcarCopiado();
                 }
               }}
-              className="h-[3.25rem] w-[3.25rem] justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
+              className="h-16 w-16 justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
             >
               {o.icono}
             </DropdownMenuItem>
@@ -138,12 +165,12 @@ export function BotonCompartir() {
               e.preventDefault();
               void marcarCopiado();
             }}
-            className="h-[3.25rem] w-[3.25rem] justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
+            className="h-16 w-16 justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
           >
             {copiado ? (
-              <Check className="h-7 w-7" aria-hidden="true" />
+              <Check className="h-8 w-8" aria-hidden="true" />
             ) : (
-              <Link2 className="h-7 w-7" aria-hidden="true" />
+              <Link2 className="h-8 w-8" aria-hidden="true" />
             )}
           </DropdownMenuItem>
         </div>
