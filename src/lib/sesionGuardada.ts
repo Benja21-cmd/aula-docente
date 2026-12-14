@@ -117,3 +117,49 @@ export function leerSesion(
 export function segundosRestantes(s: EnsayoEnCurso, ahora = Date.now()): number {
   return Math.max(0, Math.round((s.fin - ahora) / 1000));
 }
+
+/** La última ronda de práctica terminada, para volver a ver su resumen. Una por especialidad. */
+export interface UltimaRonda {
+  esp: string;
+  fecha: number;
+  sesion: RondaEnCurso["sesion"];
+  ids: string[];
+  ordenes: Record<string, number[]>;
+  resultados: { id: string; ok: boolean; xp: number }[];
+}
+
+const CLAVE_ULTIMA = "deprofe.ultimaRonda.v1";
+
+function leerUltimas(): Record<string, UltimaRonda> {
+  try {
+    const crudo = localStorage.getItem(CLAVE_ULTIMA);
+    const datos = crudo
+      ? (JSON.parse(crudo) as { v?: number; rondas?: Record<string, UltimaRonda> })
+      : null;
+    return datos?.v === 1 && datos.rondas && typeof datos.rondas === "object" ? datos.rondas : {};
+  } catch {
+    return {};
+  }
+}
+
+export function guardarUltimaRonda(r: UltimaRonda) {
+  try {
+    localStorage.setItem(
+      CLAVE_ULTIMA,
+      JSON.stringify({ v: 1, rondas: { ...leerUltimas(), [r.esp]: r } }),
+    );
+  } catch {
+    /* sin almacenamiento disponible: solo se pierde el acceso a la última ronda */
+  }
+}
+
+export function leerUltimaRonda(esp: string): UltimaRonda | null {
+  const r = leerUltimas()[esp];
+  return r &&
+    Array.isArray(r.ids) &&
+    r.ids.length > 0 &&
+    Array.isArray(r.resultados) &&
+    r.resultados.length > 0
+    ? r
+    : null;
+}

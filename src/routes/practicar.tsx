@@ -13,16 +13,18 @@ import { Button } from "@/components/ui/button";
 import { areaAccent, areaDe, specialtySearch, type Contenido } from "@/data/catalog";
 import { areaSoft, type AreaId } from "@/data/ecep/areas";
 import { type Pregunta } from "@/data/bank";
-import {
-  alternarMarca,
-  delEspecialidad,
-  dominio,
-  registrarRespuesta,
-  useProgreso,
-} from "@/lib/progress";
+import { alternarMarca, dominio, registrarRespuesta, useProgreso } from "@/lib/progress";
 import { ordenesPara } from "@/lib/ordenAlternativas";
 import { armarSesion, candidatas, composicion, type Modo } from "@/lib/seleccion";
-import { borrarSesion, guardarSesion, leerSesion, type RondaEnCurso } from "@/lib/sesionGuardada";
+import {
+  borrarSesion,
+  guardarSesion,
+  guardarUltimaRonda,
+  leerSesion,
+  leerUltimaRonda,
+  type RondaEnCurso,
+  type UltimaRonda,
+} from "@/lib/sesionGuardada";
 
 type PracticarBusqueda = {
   especialidad?: string | undefined;
@@ -117,6 +119,10 @@ function Practica({
   const [pendiente, setPendiente] = useState<RondaEnCurso | null>(() =>
     hidratado ? leerSesion("ronda", c.id) : null,
   );
+  const [ultimaRonda, setUltimaRonda] = useState<UltimaRonda | null>(() =>
+    hidratado ? leerUltimaRonda(c.id) : null,
+  );
+  const [viendoUltima, setViendoUltima] = useState(false);
   const [tam, setTam] = useState<number>(10);
   const [vista, setVista] = useState<"eje" | "prueba">(anio ? "prueba" : "eje");
   // Lo que el usuario escribe en «Otra»: queda vacío mientras use uno de los tres botones.
@@ -189,11 +195,36 @@ function Practica({
           setRonda(null);
           // Quedó una ronda a medias: se vuelve a ofrecer en esta misma pantalla.
           setPendiente(hidratado ? leerSesion("ronda", c.id) : null);
+          setUltimaRonda(hidratado ? leerUltimaRonda(c.id) : null);
         }}
         alRepetir={() => iniciar(ronda.sesion)}
         alRepasar={() => iniciar({ modo: "errores" })}
       />
     );
+  }
+
+  if (viendoUltima && ultimaRonda) {
+    const porId = new Map(c.questions.map((q) => [q.id, q]));
+    const resultados = ultimaRonda.resultados.flatMap((r) => {
+      const q = porId.get(r.id);
+      return q ? [{ q, ok: r.ok, xp: r.xp }] : [];
+    });
+    if (resultados.length > 0) {
+      return (
+        <Resumen
+          resultados={resultados}
+          alSalir={() => setViendoUltima(false)}
+          alRepetir={() => {
+            setViendoUltima(false);
+            iniciar(ultimaRonda.sesion);
+          }}
+          alRepasar={() => {
+            setViendoUltima(false);
+            iniciar({ modo: "errores" });
+          }}
+        />
+      );
+    }
   }
 
   const errores = c.puntuables.filter((q) => progreso.respuestas[q.id]?.ok === false).length;
@@ -264,7 +295,6 @@ function Practica({
       : []),
   ];
 
-  const ultimoEnsayo = delEspecialidad(progreso, c.id).ensayos[0];
   const global = dominio(
     progreso,
     c.puntuables.map((q) => q.id),
@@ -471,11 +501,11 @@ function Practica({
             ))}
           </section>
 
-          {ultimoEnsayo && (
-            <Link
-              to="/ensayo"
-              search={(prev) => ({ especialidad: prev.especialidad, ver: "ultimo" as const })}
-              className="group/ult flex items-center gap-4 rounded-2xl bg-card p-4 transition-colors hover:bg-highlight-soft"
+          {ultimaRonda && (
+            <button
+              type="button"
+              onClick={() => setViendoUltima(true)}
+              className="group/ult flex w-full items-center gap-4 rounded-2xl bg-card p-4 text-left transition-colors hover:bg-highlight-soft"
             >
               <span
                 aria-hidden="true"
@@ -484,10 +514,11 @@ function Practica({
                 <ClipboardList className="h-5 w-5" />
               </span>
               <span className="min-w-0 flex-1">
-                <span className="block font-bold leading-snug">Ver mi último ensayo</span>
+                <span className="block font-bold leading-snug">Ver mi última práctica</span>
                 <span className="block text-sm text-muted-foreground">
-                  {ultimoEnsayo.correctas} de {ultimoEnsayo.total} correctas ·{" "}
-                  {new Date(ultimoEnsayo.fecha).toLocaleDateString("es-CL", {
+                  {ultimaRonda.resultados.filter((r) => r.ok).length} de{" "}
+                  {ultimaRonda.resultados.length} correctas ·{" "}
+                  {new Date(ultimaRonda.fecha).toLocaleDateString("es-CL", {
                     day: "2-digit",
                     month: "2-digit",
                     year: "numeric",
@@ -498,7 +529,7 @@ function Practica({
                 className="h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover/ult:translate-x-0.5"
                 aria-hidden="true"
               />
-            </Link>
+            </button>
           )}
 
           {otras.length > 0 && (
@@ -713,6 +744,20 @@ function Ronda({
 
   const q = preguntas[i];
   const terminada = i >= preguntas.length;
+
+  // Al terminar se guarda el resumen para poder volver a verlo desde la pantalla de Practicar.
+  useEffect(() => {
+    if (!terminada || resultados.length === 0) return;
+    guardarUltimaRonda({
+      esp,
+      fecha: Date.now(),
+      sesion,
+      ids: preguntas.map((p) => p.id),
+      ordenes,
+      resultados: resultados.map((r) => ({ id: r.q.id, ok: r.ok, xp: r.xp })),
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [terminada]);
   // Hay algo que perder solo si ya respondió alguna y la ronda sigue abierta.
   const enCurso = resultados.length > 0 && !terminada;
 
