@@ -48,6 +48,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 402, desde: 2017, hasta: 2024, ejes: 6 },
   },
   {
+    id: "electronica-tp",
+    name: "Electrónica",
+    short: "Electrónica",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 402, desde: 2017, hasta: 2024, ejes: 4 },
+  },
+  {
     id: LL_ID,
     name: "Lengua y Literatura",
     level: "Enseñanza Media",
