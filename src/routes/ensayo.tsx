@@ -771,9 +771,9 @@ function Rindiendo({
       <button
         type="button"
         onClick={() => setConfirmar(true)}
-        className="mx-auto block text-sm font-semibold text-muted-foreground hover:text-foreground"
+        className="mx-auto flex h-11 w-full cursor-pointer items-center justify-center gap-2 rounded-xl border-2 border-border bg-card px-5 text-sm font-bold text-foreground transition-colors hover:border-highlight hover:bg-highlight-soft hover:text-highlight focus-visible:border-highlight focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-highlight/40 sm:w-auto sm:min-w-64"
       >
-        Terminar ensayo ahora
+        <Flag className="h-4 w-4" aria-hidden="true" /> Terminar ensayo ahora
       </button>
 
       {mapa && (
