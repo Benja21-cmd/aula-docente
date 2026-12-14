@@ -28,6 +28,7 @@ import bancoReligionEvangelica from "./ebs/religion-evangelica-media/banco.json"
 import bancoIngles from "./ebs/ingles-media/banco.json";
 import bancoMusica from "./ebs/musica-media/banco.json";
 import bancoElectricidad from "./ebs/electricidad-tp/banco.json";
+import bancoMecanicaAutomotiz from "./ebs/mecanica-automotiz-tp/banco.json";
 import bancoInstalacionesSanitarias from "./ebs/instalaciones-sanitarias-tp/banco.json";
 import bancoGrafica from "./ebs/grafica-tp/banco.json";
 import bancoGastronomia from "./ebs/gastronomia-tp/banco.json";
@@ -64,6 +65,10 @@ const explicacionesGrafica = import.meta.glob<Record<string, string>>(
 );
 const explicacionesInstalacionesSanitarias = import.meta.glob<Record<string, string>>(
   "./ebs/instalaciones-sanitarias-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesMecanicaAutomotiz = import.meta.glob<Record<string, string>>(
+  "./ebs/mecanica-automotiz-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
 const explicacionesElectricidad = import.meta.glob<Record<string, string>>(
@@ -216,6 +221,11 @@ function revisar(nombre: string, banco: Banco, archivos: Record<string, Record<s
 }
 
 revisar("Explicaciones Electricidad TP", bancoElectricidad as Banco, explicacionesElectricidad);
+revisar(
+  "Explicaciones Mecánica Automotriz TP",
+  bancoMecanicaAutomotiz as Banco,
+  explicacionesMecanicaAutomotiz,
+);
 revisar(
   "Explicaciones Instalaciones Sanitarias TP",
   bancoInstalacionesSanitarias as Banco,
@@ -665,6 +675,22 @@ describe("Cobertura Instalaciones Sanitarias TP", () => {
     s?: string;
     o?: string[];
   }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+describe("Cobertura Mecánica Automotriz TP", () => {
+  const ids = new Set(Object.values(explicacionesMecanicaAutomotiz).flatMap((m) => Object.keys(m)));
+  const preguntas = bancoMecanicaAutomotiz as { id: string; m: string; s?: string; o?: string[] }[];
 
   it("toda pregunta tiene su explicación pedagógica", () => {
     expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);

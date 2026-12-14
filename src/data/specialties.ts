@@ -111,6 +111,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 388, desde: 2017, hasta: 2024, ejes: 5 },
   },
   {
+    id: "mecanica-automotiz-tp",
+    name: "Mecánica Automotriz",
+    short: "Mecánica Automotriz",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 444, desde: 2017, hasta: 2024, ejes: 6 },
+  },
+  {
     id: LL_ID,
     name: "Lengua y Literatura",
     level: "Enseñanza Media",

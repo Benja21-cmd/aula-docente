@@ -34,6 +34,12 @@ export const EBS: EbsInfo[] = [
     prefijo: "tis",
     explicaciones: true,
   },
+  {
+    id: "mecanica-automotiz-tp",
+    slug: "mecanica-automotiz-tp",
+    prefijo: "mau",
+    explicaciones: true,
+  },
   { id: "lenguaje-basica", slug: "lenguaje", prefijo: "ebl", explicaciones: true },
   { id: "matematica-basica", slug: "matematica", prefijo: "ebm", explicaciones: true },
   { id: "ciencias-basica", slug: "ciencias", prefijo: "ebc", explicaciones: true },
