@@ -1125,11 +1125,12 @@
     "n": 13,
     "a": "personal",
     "m": "t",
-    "c": 1,
+    "c": 3,
     "img": ["/ecep/eb-parvularia/q/2018-13.webp"],
     "v": "ok",
     "s": "Lea la siguiente situación:\nUn grupo de NT1 está trabajando en zonas de aprendizaje. Dentro de la zona de construcción, un niño se viste con ropa de constructor y ordena un grupo de bloques en hilera, diciendo a sus compañeros: “Está listo el puente, pueden pasar los autos, pero respeten su turno”. Daniela toma un bloque y simulando que es un auto, pasa por el puente y le responde a su compañero: “¡Muchas gracias señor constructor, le quedó muy bonito el puente!”.\n¿Qué tipo de juego se observa en la situación descrita anteriormente?",
-    "o": ["Juego de reglas.", "Juego simbólico.", "Juego funcional.", "Juego sociodramático."]
+    "o": ["Juego de reglas.", "Juego simbólico.", "Juego funcional.", "Juego sociodramático."],
+    "obs": "DeProfe cambió esta respuesta: la escena muestra a dos niños con roles asignados e interactuando con diálogo recíproco (el \"constructor\" y Daniela haciendo de auto), que es la definición de juego sociodramático, por lo que la alternativa correcta es D, no la B de la planilla oficial."
   },
   {
     "id": "epp-2018-14",
@@ -1795,7 +1796,7 @@
     "n": 54,
     "a": "entorno",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-parvularia/q/2018-54.webp"],
     "v": "ok",
     "s": "Lea la siguiente situación:\nUn educador de NT1 se propone como objetivo trabajar las relaciones de orientación espacial con niños y niñas.\n¿Cuál de los siguientes recursos de aprendizaje es el <u>más adecuado</u> para lograr su propósito?",
@@ -1806,7 +1807,8 @@
       "Un set de láminas con imágenes para ordenar secuencia de acciones."
     ],
     "g": "epp-r2018-54",
-    "rep": [2018, 2019]
+    "rep": [2018, 2019],
+    "obs": "DeProfe cambió esta respuesta: las relaciones de orientación espacial incluyen la lateralidad (derecha/izquierda), que se trabaja directamente con las pulseras de colores; el tangrama apunta más bien a la composición de figuras, por lo que la alternativa correcta es C, no la A de la planilla oficial."
   },
   {
     "id": "epp-2018-55",
@@ -2746,7 +2748,7 @@
     "n": 53,
     "a": "entorno",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-parvularia/q/2019-53.webp"],
     "v": "ok",
     "s": "Un educador de NT1 se propone como objetivo trabajar las relaciones de orientación espacial con niños y niñas.\n¿Cuál de los siguientes recursos de aprendizaje es el <u>más adecuado</u> para lograr su propósito?",
@@ -2757,7 +2759,8 @@
       "Un set de láminas con imágenes para ordenar secuencias de acciones."
     ],
     "g": "epp-r2018-54",
-    "rep": [2018, 2019]
+    "rep": [2018, 2019],
+    "obs": "DeProfe cambió esta respuesta: las relaciones de orientación espacial incluyen la lateralidad (derecha/izquierda), que se trabaja directamente con las pulseras de colores; el tangrama apunta más bien a la composición de figuras, por lo que la alternativa correcta es C, no la A de la planilla oficial."
   },
   {
     "id": "epp-2019-54",
@@ -5230,7 +5233,8 @@
       "No articula correctamente la vibrante múltiple."
     ],
     "g": "epp-r2022-36",
-    "rep": [2022, 2023]
+    "rep": [2022, 2023],
+    "obs": "Pregunta discutible: B (no incorpora adverbios) es literalmente falsa porque el relato usa el adverbio \"no\" (\"no estaba\"); el problema real del relato está en la estructura de la última oración (no se entiende quién atrapa a quién), que ninguna alternativa describe con precisión. No se pudo determinar con confianza una alternativa mejor que la oficial; se mantiene la clave B, pendiente de la planilla o el PDF oficial."
   },
   {
     "id": "epp-2022-37",
@@ -6755,7 +6759,7 @@
     "n": 6,
     "a": "personal",
     "m": "t",
-    "c": 2,
+    "c": 3,
     "img": ["/ecep/eb-parvularia/q/2024-06.webp"],
     "v": "ok",
     "s": "Una educadora de nivel Medio Mayor ha trabajado en la promoción del siguiente objetivo de aprendizaje: “Iniciarse en la resolución pacífica de conflictos”.\n¿Qué desempeño da cuenta del logro del objetivo trabajado?",
@@ -6764,7 +6768,8 @@
       "Camilo se dirige al patio, mira a una compañera y le dice: “Rosita, debes ponerte a la fila”.",
       "Mateo manifiesta que no puede jugar más con Sofía, porque no comparte los bloques con él.",
       "Andrea le dice a un compañero: “Francisco, debes compartir los materiales que están en los rincones, porque son para todos”."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: Mateo solo expresa el conflicto sin resolverlo, mientras que Andrea interviene dialogando y explicando la razón (\"son para todos\"), lo que sí evidencia resolución pacífica de conflictos, por lo que la alternativa correcta es D, no la C de la planilla oficial."
   },
   {
     "id": "epp-2024-07",
