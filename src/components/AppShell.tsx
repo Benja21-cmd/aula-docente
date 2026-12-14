@@ -473,10 +473,20 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
           </p>
         )}
 
-        <div className={`flex min-w-0 items-center gap-2.5 ${enEnsayo ? "" : "xl:hidden"}`}>
+        <div
+          className={`flex min-w-0 items-center gap-2.5 ${enEnsayo ? "md:hidden" : "xl:hidden"}`}
+        >
           <Insignias />
           <MenuMovil />
         </div>
+
+        {/* En un ensayo, en computador, la barra conserva el formato de escritorio (sin el menú de celular). */}
+        {enEnsayo && (
+          <div className="hidden items-center gap-2.5 md:flex">
+            <Pildoras />
+            <MenuMas />
+          </div>
+        )}
 
         {!enEnsayo && (
           <div className="hidden items-center gap-2.5 xl:flex">

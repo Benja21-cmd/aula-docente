@@ -169,7 +169,7 @@ export function PreguntaCard({
             </span>
           )}
           <ChipEje q={q} />
-          <span className="text-xs text-muted-foreground">
+          <span className="text-base font-bold text-foreground underline decoration-highlight decoration-2 underline-offset-4">
             ECEP {q.y}, pregunta {q.n}
           </span>
           {q.x && (
