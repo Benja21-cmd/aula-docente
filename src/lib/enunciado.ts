@@ -13,23 +13,31 @@ export interface EnunciadoPartido {
 /**
  * Separa el enunciado en contexto, pregunta e indicaciones finales. La pregunta es la última
  * línea que trae signos de interrogación; si el enunciado es un solo párrafo, es la última oración
- * que los contiene.
+ * que los contiene. Las líneas en blanco del contexto se conservan (una sola) porque separan
+ * estrofas o párrafos; en la pregunta y las notas se descartan.
  */
 export function partirEnunciado(texto: string): EnunciadoPartido {
   const t = texto.trim();
-  const lineas = t.split("\n").filter((l) => l.trim() !== "");
+  const lineas = t.split("\n");
   let idx = -1;
   for (let i = lineas.length - 1; i >= 0; i--) {
-    if (/[¿?]/.test(lineas[i] as string)) {
+    if ((lineas[i] as string).trim() !== "" && /[¿?]/.test(lineas[i] as string)) {
       idx = i;
       break;
     }
   }
   if (idx === -1) return { contexto: "", pregunta: t, notas: "" };
 
-  let antes = lineas.slice(0, idx).join("\n");
+  let antes = lineas
+    .slice(0, idx)
+    .map((l) => (l.trim() === "" ? "" : l))
+    .join("\n")
+    .replace(/\n{3,}/g, "\n\n");
   let pregunta = lineas[idx] as string;
-  const notas = lineas.slice(idx + 1).join("\n");
+  const notas = lineas
+    .slice(idx + 1)
+    .filter((l) => l.trim() !== "")
+    .join("\n");
 
   // Párrafo único: separar la última oración que contiene la pregunta.
   const abre = pregunta.indexOf("¿");

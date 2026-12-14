@@ -614,7 +614,7 @@
     "c": 2,
     "img": ["/ecep/eb-lenguaje/q/2017-43.webp"],
     "v": "ok",
-    "s": "Lea el siguiente fragmento poético:\nHoy día se llora en Chile\npor una causa penosa:\nDios ha llamado a la Diosa\na su mansión tan sublime,\nde Sur a Norte se gime,\nse encienden todas las velas\npara alumbrarle a Gabriela\nla sombra que hoy es su mundo;\ncon sentimiento profundo\nyo le rezo en mi vihuela.\nPresidenta y bienhechora\nde la lengua castellana,\nla mujer americana\ninclina la vista y llora\npor la celestial señora\nque ha partido de este suelo,\nyo le ofrezco sin recelo\nen mi canto a lo divino,\nque un ave de dulce trino\nla acompañe al alto cielo.\n[...]\nHay una fiesta en la Gloria\ny un llorar aquí en la tierra,\ncomo si una grande guerra\nhaya manchado la historia;\njamás de nuestra memoria\nhas de borrarte, Gabriela;\nlos niños de las escuelas\nya no tienen su madrina:\nla Providencia Divina\nse llevó la flor más bella.\nVioleta Parra\n¿A qué forma lírica corresponde el fragmento poético anterior?",
+    "s": "Lea el siguiente fragmento poético:\nHoy día se llora en Chile\npor una causa penosa:\nDios ha llamado a la Diosa\na su mansión tan sublime,\nde Sur a Norte se gime,\nse encienden todas las velas\npara alumbrarle a Gabriela\nla sombra que hoy es su mundo;\ncon sentimiento profundo\nyo le rezo en mi vihuela.\n\nPresidenta y bienhechora\nde la lengua castellana,\nla mujer americana\ninclina la vista y llora\npor la celestial señora\nque ha partido de este suelo,\nyo le ofrezco sin recelo\nen mi canto a lo divino,\nque un ave de dulce trino\nla acompañe al alto cielo.\n\n[...]\n\nHay una fiesta en la Gloria\ny un llorar aquí en la tierra,\ncomo si una grande guerra\nhaya manchado la historia;\njamás de nuestra memoria\nhas de borrarte, Gabriela;\nlos niños de las escuelas\nya no tienen su madrina:\nla Providencia Divina\nse llevó la flor más bella.\nVioleta Parra\n¿A qué forma lírica corresponde el fragmento poético anterior?",
     "o": ["Oda.", "Paya.", "Décima.", "Elegía."]
   },
   {
@@ -754,7 +754,7 @@
     "c": 0,
     "img": ["/ecep/eb-lenguaje/q/2017-52.webp"],
     "v": "ok",
-    "s": "Lea el siguiente fragmento:\nGUERRERA: No en vano a mi ama la tildan de grande loca.\nPAULA: ¿Qué modo de hablar es ese, Lucía? Ahora es cuando siento ser de mi madre aborrecida, y de carecer en casa de la autoridad de hija, para echarte por la puerta o el balcón. Dime, atrevida; de mi madre, a quien venero, ¿hablas en presencia mía de ese modo? Su merced, que es cabeza de familia estando mi padre ausente, debe saber la doctrina cristiana. Si por acaso su obligación se la olvida o no la cumple, nosotras no debemos argüirla.\nGUERRERA: ¿Ahora sermón? Mire usted, mi señora doña Luisa; aunque usted quiera ser monja, que las monjas no predican.\nPAULA: Calla, y no acaso me obligues a que te tire una silla.\nGUERRERA: Así dicen, ¡vaya, vaya!, que he dicho una picardía muy grande. ¿Que mi ama es loca? ¿Hay alguien que no lo diga en Madrid?\nPACA: Una criada, ¿ha de tener osadía de hablar así?\nGUERRERA: ¿Por qué no? ¡Vaya, que es cosa inaudita el que una criada hable de su ama mil perrerías! Una cosa es que en cualquiera casa del lugar se estila.\nLAS DOS: Pues no ha de ser así en ésta; ¡infame!\nGUERRERA: ¡Qué tremolinatan a deshora! (Salen todas).\nLa bella madre, Ramón de la Cruz\n¿Qué opción caracteriza mejor a Guerrera en el fragmento anterior?",
+    "s": "Lea el siguiente fragmento:\nGUERRERA: No en vano a mi ama la tildan de grande loca.\nPAULA: ¿Qué modo de hablar es ese, Lucía? Ahora es cuando siento ser de mi madre aborrecida, y de carecer en casa de la autoridad de hija, para echarte por la puerta o el balcón. Dime, atrevida; de mi madre, a quien venero, ¿hablas en presencia mía de ese modo? Su merced, que es cabeza de familia estando mi padre ausente, debe saber la doctrina cristiana. Si por acaso su obligación se la olvida o no la cumple, nosotras no debemos argüirla.\nGUERRERA: ¿Ahora sermón? Mire usted, mi señora doña Luisa; aunque usted quiera ser monja, que las monjas no predican.\nPAULA: Calla, y no acaso me obligues a que te tire una silla.\nGUERRERA: Así dicen, ¡vaya, vaya!, que he dicho una picardía muy grande. ¿Que mi ama es loca? ¿Hay alguien que no lo diga en Madrid?\nPACA: Una criada, ¿ha de tener osadía de hablar así?\nGUERRERA: ¿Por qué no? ¡Vaya, que es cosa inaudita el que una criada hable de su ama mil perrerías! Una cosa es que en cualquiera casa del lugar se estila.\nLAS DOS: Pues no ha de ser así en ésta; ¡infame!\nGUERRERA: ¡Qué tremolina tan a deshora! (Salen todas).\nLa bella madre, Ramón de la Cruz\n¿Qué opción caracteriza mejor a Guerrera en el fragmento anterior?",
     "o": ["Descarada.", "Iracunda.", "Obstinada.", "Prepotente."],
     "g": "ebl-r2017-52",
     "rep": [2017, 2020]
@@ -1121,7 +1121,7 @@
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2018-19.webp"],
     "v": "ok",
-    "s": "Lea el siguiente fragmento poético:\nDespiértate del todo,\nque te veo dormido,\nun pedazo del pecho y otro de la cabeza:\nque aún no te has despertado como despierta un toro\ncuando se le acomete con traiciones lobunas.\nLevántate.\nResopla tu poder, despliega tu esqueleto,\nenarbola tu frente con las rotundas hachas,\ncon las dos herramientas de asustar a los astros,\nde amenazar al cielo con astas de tragedia.\nEsgrímete. [...]\nPartido en dos pedazos, este toro de siglos,\neste toro que dentro de nosotros habita:\npartido en dos mitades, con una mataría\ny con la otra mitad moriría luchando.\nMiguel Hernández\n¿Cuál es el contexto de producción al que alude el fragmento poético anterior?",
+    "s": "Lea el siguiente fragmento poético:\nDespiértate del todo,\nque te veo dormido,\nun pedazo del pecho y otro de la cabeza:\nque aún no te has despertado como despierta un toro\ncuando se le acomete con traiciones lobunas.\n\nLevántate.\n\nResopla tu poder, despliega tu esqueleto,\nenarbola tu frente con las rotundas hachas,\ncon las dos herramientas de asustar a los astros,\nde amenazar al cielo con astas de tragedia.\n\nEsgrímete. [...]\n\nPartido en dos pedazos, este toro de siglos,\neste toro que dentro de nosotros habita:\npartido en dos mitades, con una mataría\ny con la otra mitad moriría luchando.\nMiguel Hernández\n¿Cuál es el contexto de producción al que alude el fragmento poético anterior?",
     "o": [
       "La generación del ’98.",
       "La Guerra Civil española.",
@@ -1155,7 +1155,7 @@
     "c": 2,
     "img": ["/ecep/eb-lenguaje/q/2018-21.webp"],
     "v": "ok",
-    "s": "Lea el siguiente poema:\nA Dafne ya los brazos le crecían\ny en luengos ramos vueltos se mostraban;\nen verdes hojas vi que se tornaban\nlos cabellos qu’el oro escurecían;\nde áspera corteza se cubrían\nlos tiernos miembros que aún bullendo ’staban;\nlos blancos pies en tierra se hincaban\ny en torcidas raíces se volvían.\nAquel que fue la causa de tal daño,\na fuerza de llorar, crecer hacía\neste árbol, que con lágrimas regaba.\n¡Oh miserable estado, oh mal tamaño,\nque con llorarla crezca cada día\nla causa y la razón por que lloraba!\nGarcilaso de la Vega\n¿Qué rasgo característico de su contexto de producción se observa en el poema anterior?",
+    "s": "Lea el siguiente poema:\nA Dafne ya los brazos le crecían\ny en luengos ramos vueltos se mostraban;\nen verdes hojas vi que se tornaban\nlos cabellos qu’el oro escurecían;\n\nde áspera corteza se cubrían\nlos tiernos miembros que aún bullendo ’staban;\nlos blancos pies en tierra se hincaban\ny en torcidas raíces se volvían.\n\nAquel que fue la causa de tal daño,\na fuerza de llorar, crecer hacía\neste árbol, que con lágrimas regaba.\n\n¡Oh miserable estado, oh mal tamaño,\nque con llorarla crezca cada día\nla causa y la razón por que lloraba!\nGarcilaso de la Vega\n¿Qué rasgo característico de su contexto de producción se observa en el poema anterior?",
     "o": [
       "La idealización del amor.",
       "La visión de la mujer como mártir.",
@@ -1279,7 +1279,7 @@
     "c": 3,
     "img": ["/ecep/eb-lenguaje/q/2018-29.webp"],
     "v": "ok",
-    "s": "Lea el siguiente poema:\nHay una ciudad muy lejos\nallá los pobres se van,\nlas murallas son de pan\ny los pilares de queso.\nLlevada de su pretexto\nla ciudad tiene ese honor,\ny por este bello don\nque su poder le origina,\nlas tejas de “sopaipillas”\ny los ladrillos “alfajor”.\nLa ciudad de Cofralande\nes muy buena con los pobres,\nallí no se gasta un cobre\nlos comercios son de balde.\nEs cosa muy admirable\nlos vivientes bien lo dicen,\npor hambre nadie se aflige\nni aunque la quieran pasar;\npara el que quiera fumar\nhay cigarros de tabique.\nAntonio Suárez\n¿A qué forma poética corresponde el poema anterior?",
+    "s": "Lea el siguiente poema:\nHay una ciudad muy lejos\nallá los pobres se van,\nlas murallas son de pan\ny los pilares de queso.\nLlevada de su pretexto\nla ciudad tiene ese honor,\ny por este bello don\nque su poder le origina,\nlas tejas de “sopaipillas”\ny los ladrillos “alfajor”.\n\nLa ciudad de Cofralande\nes muy buena con los pobres,\nallí no se gasta un cobre\nlos comercios son de balde.\nEs cosa muy admirable\nlos vivientes bien lo dicen,\npor hambre nadie se aflige\nni aunque la quieran pasar;\npara el que quiera fumar\nhay cigarros de tabique.\nAntonio Suárez\n¿A qué forma poética corresponde el poema anterior?",
     "o": ["Copla.", "Romance.", "Soneto.", "Décima."]
   },
   {
@@ -1315,7 +1315,7 @@
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2018-32.webp"],
     "v": "ok",
-    "s": "Lea el siguiente poema:\nDijiste:\nIré hacia otra tierra, iré a otro mar.\nOtra ciudad ha de hallarse mejor que esta.\nAquí, una condena escrita es todo esfuerzo mío.\nY está mi corazón –como un cadáver– enterrado.\nHasta cuándo permanecerá mi mente en tal marasmo.\nDonde mis ojos vuelva y donde mire,\noscuras ruinas de mi vida veo allí\ndonde tantos años pasé, y destruí, y perdí...\nNuevas tierras no hallarás, no hallarás otro mar.\nLa ciudad te ha de seguir.\nDarás vueltas por las mismas calles.\nTe harás viejo en las mismas vecindades,\ny habrás de encanecer entre las mismas casas.\nSiempre llegarás a esta ciudad.\nPara “otro lugar” –no lo esperes–\nno hay barco para ti, no hay camino.\nPuesto que aquí, en este rincón pequeño, tu vida la arruinaste,\nen toda la tierra la has arruinado.\nLa ciudad, Constantino Kavafis\n¿Cuál es el motivo lírico del poema anterior?",
+    "s": "Lea el siguiente poema:\nDijiste:\n\nIré hacia otra tierra, iré a otro mar.\nOtra ciudad ha de hallarse mejor que esta.\nAquí, una condena escrita es todo esfuerzo mío.\nY está mi corazón –como un cadáver– enterrado.\nHasta cuándo permanecerá mi mente en tal marasmo.\nDonde mis ojos vuelva y donde mire,\noscuras ruinas de mi vida veo allí\ndonde tantos años pasé, y destruí, y perdí...\n\nNuevas tierras no hallarás, no hallarás otro mar.\nLa ciudad te ha de seguir.\nDarás vueltas por las mismas calles.\nTe harás viejo en las mismas vecindades,\ny habrás de encanecer entre las mismas casas.\nSiempre llegarás a esta ciudad.\nPara “otro lugar” –no lo esperes–\nno hay barco para ti, no hay camino.\nPuesto que aquí, en este rincón pequeño, tu vida la arruinaste,\nen toda la tierra la has arruinado.\nLa ciudad, Constantino Kavafis\n¿Cuál es el motivo lírico del poema anterior?",
     "o": [
       "El ineludible transcurso del tiempo.",
       "La imposibilidad de buscar nuevos rumbos.",
@@ -2167,7 +2167,7 @@
     "c": 2,
     "img": ["/ecep/eb-lenguaje/q/2019-25.webp"],
     "v": "ok",
-    "s": "Lea el siguiente poema:\nCrótalo.\nCrótalo.\nCrótalo.\nEscarabajo sonoro.\nEn la araña\nde la mano\nrizas el aire\ncálido\ny te ahogas en su ritmo\nde palo.\nCrótalo.\nCrótalo.\nCrótalo.\nEscarabajo sonoro.\nFederico García Lorca\n¿Qué figura literaria da sentido a las estrofas inicial y final del poema?",
+    "s": "Lea el siguiente poema:\nCrótalo.\nCrótalo.\nCrótalo.\nEscarabajo sonoro.\n\nEn la araña\nde la mano\nrizas el aire\ncálido\ny te ahogas en su ritmo\n\nde palo.\nCrótalo.\nCrótalo.\nCrótalo.\nEscarabajo sonoro.\nFederico García Lorca\n¿Qué figura literaria da sentido a las estrofas inicial y final del poema?",
     "o": ["Alegoría.", "Personificación.", "Onomatopeya.", "Aliteración."],
     "g": "ebl-r2019-25",
     "rep": [2019, 2020, 2021]
@@ -2181,7 +2181,7 @@
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2019-26.webp"],
     "v": "ok",
-    "s": "Lea el siguiente fragmento poético:\nLas bellas hamadríades que cría\ncerca del breve Dauro el bosque umbroso,\nen un florido y oloroso prado,\nen un tan triste día\ncuanto después famoso,\npor ser del pastor Pilas celebrado,\nhicieron que el ganado\ndeste pastor y de otros, que, abrevando,\nal mal seguro pie de la Nevada\nSierra hallaron, estuviesen quedos,\nlos versos y canciones escuchando,\nque en loor cantaron de una mal lograda ninfa,\ndespués que con mortales bledos,\ntomillos y cantuesos,\ncubrieron la preciosa carne y huesos.\nLuis Barahona de Soto\n¿A qué tipo de texto lírico corresponde el fragmento poético anterior?",
+    "s": "Lea el siguiente fragmento poético:\nLas bellas hamadríades que cría\ncerca del breve Dauro el bosque umbroso,\nen un florido y oloroso prado,\nen un tan triste día\ncuanto después famoso,\npor ser del pastor Pilas celebrado,\nhicieron que el ganado\ndeste pastor y de otros, que, abrevando,\nal mal seguro pie de la Nevada\nSierra hallaron, estuviesen quedos,\nlos versos y canciones escuchando,\nque en loor cantaron de una mal lograda ninfa,\ndespués que con mortales bledos, tomillos y cantuesos,\ncubrieron la preciosa carne y huesos.\nLuis Barahona de Soto\n¿A qué tipo de texto lírico corresponde el fragmento poético anterior?",
     "o": ["Oda.", "Égloga.", "Soneto.", "Romance."],
     "g": "ebl-r2019-26",
     "rep": [2019, 2020]
@@ -2233,7 +2233,7 @@
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2019-30.webp"],
     "v": "ok",
-    "s": "Lea el siguiente poema:\nDijiste:\nIré hacia otra tierra, iré a otro mar.\nOtra ciudad ha de hallarse mejor que esta.\nAquí, una condena escrita es todo esfuerzo mío.\nY está mi corazón –como un cadáver– enterrado.\nHasta cuándo permanecerá mi mente en tal marasmo.\nDonde mis ojos vuelva y donde mire,\noscuras ruinas de mi vida veo allí\ndonde tantos años pasé, y destruí, y perdí...\nNuevas tierras no hallarás, no hallarás otro mar.\nLa ciudad te ha de seguir.\nDarás vueltas por las mismas calles.\nTe harás viejo en las mismas vecindades,\ny habrás de encanecer entre las mismas casas.\nSiempre llegarás a esta ciudad.\nPara “otro lugar” –no lo esperes–\nno hay barco para ti, no hay camino.\nPuesto que aquí, en este rincón pequeño, tu vida la arruinaste,\nen toda la tierra la has arruinado.\nLa ciudad, Constantino Kavafis\n¿Cuál es el motivo lírico del poema anterior?",
+    "s": "Lea el siguiente poema:\nDijiste:\n\nIré hacia otra tierra, iré a otro mar.\nOtra ciudad ha de hallarse mejor que esta.\nAquí, una condena escrita es todo esfuerzo mío.\nY está mi corazón –como un cadáver– enterrado.\nHasta cuándo permanecerá mi mente en tal marasmo.\nDonde mis ojos vuelva y donde mire,\noscuras ruinas de mi vida veo allí\ndonde tantos años pasé, y destruí, y perdí...\n\nNuevas tierras no hallarás, no hallarás otro mar.\nLa ciudad te ha de seguir.\nDarás vueltas por las mismas calles.\nTe harás viejo en las mismas vecindades,\ny habrás de encanecer entre las mismas casas.\nSiempre llegarás a esta ciudad.\nPara “otro lugar” –no lo esperes–\nno hay barco para ti, no hay camino.\nPuesto que aquí, en este rincón pequeño, tu vida la arruinaste,\nen toda la tierra la has arruinado.\nLa ciudad, Constantino Kavafis\n¿Cuál es el motivo lírico del poema anterior?",
     "o": [
       "El ineludible transcurso del tiempo.",
       "La imposibilidad de buscar nuevos rumbos.",
@@ -3107,7 +3107,7 @@
     "c": 2,
     "img": ["/ecep/eb-lenguaje/q/2020-25.webp"],
     "v": "ok",
-    "s": "Lea el siguiente poema:\nCrótalo.\nCrótalo.\nCrótalo.\nEscarabajo sonoro.\nEn la araña\nde la mano\nrizas el aire\ncálido\ny te ahogas en su ritmo\nde palo.\nCrótalo.\nCrótalo.\nCrótalo.\nEscarabajo sonoro.\nFederico García Lorca\n¿Qué figura literaria da sentido a las estrofas inicial y final del poema?",
+    "s": "Lea el siguiente poema:\nCrótalo.\nCrótalo.\nCrótalo.\nEscarabajo sonoro.\n\nEn la araña\nde la mano\nrizas el aire\ncálido\ny te ahogas en su ritmo\n\nde palo.\nCrótalo.\nCrótalo.\nCrótalo.\nEscarabajo sonoro.\nFederico García Lorca\n¿Qué figura literaria da sentido a las estrofas inicial y final del poema?",
     "o": ["Alegoría.", "Personificación.", "Onomatopeya.", "Aliteración."],
     "g": "ebl-r2019-25",
     "rep": [2019, 2020, 2021]
@@ -3121,7 +3121,7 @@
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2020-26.webp"],
     "v": "ok",
-    "s": "Lea el siguiente fragmento poético:\nLas bellas hamadríades que cría\ncerca del breve Dauro el bosque umbroso,\nen un florido y oloroso prado,\nen un tan triste día\ncuanto después famoso,\npor ser del pastor Pilas celebrado,\nhicieron que el ganado\ndeste pastor y de otros, que, abrevando,\nal mal seguro pie de la Nevada\nSierra hallaron, estuviesen quedos,\nlos versos y canciones escuchando,\nque en loor cantaron de una mal lograda ninfa,\ndespués que con mortales bledos,\ntomillos y cantuesos,\ncubrieron la preciosa carne y huesos.\nLuis Barahona de Soto\n¿A qué tipo de texto lírico corresponde el fragmento poético anterior?",
+    "s": "Lea el siguiente fragmento poético:\nLas bellas hamadríades que cría\ncerca del breve Dauro el bosque umbroso,\nen un florido y oloroso prado,\nen un tan triste día\ncuanto después famoso,\npor ser del pastor Pilas celebrado,\nhicieron que el ganado\ndeste pastor y de otros, que, abrevando,\nal mal seguro pie de la Nevada\nSierra hallaron, estuviesen quedos,\nlos versos y canciones escuchando,\nque en loor cantaron de una mal lograda ninfa,\ndespués que con mortales bledos, tomillos y cantuesos,\ncubrieron la preciosa carne y huesos.\nLuis Barahona de Soto\n¿A qué tipo de texto lírico corresponde el fragmento poético anterior?",
     "o": ["Oda.", "Égloga.", "Soneto.", "Romance."],
     "g": "ebl-r2019-26",
     "rep": [2019, 2020]
@@ -3189,7 +3189,7 @@
     "c": 0,
     "img": ["/ecep/eb-lenguaje/q/2020-31.webp"],
     "v": "ok",
-    "s": "Lea el siguiente fragmento:\nGUERRERA: No en vano a mi ama la tildan de grande loca.\nPAULA: ¿Qué modo de hablar es ese, Lucía? Ahora es cuando siento ser de mi madre aborrecida, y de carecer en casa de la autoridad de hija, para echarte por la puerta o el balcón. Dime, atrevida; de mi madre, a quien venero, ¿hablas en presencia mía de ese modo? Su merced, que es cabeza de familia estando mi padre ausente, debe saber la doctrina cristiana. Si por acaso su obligación se la olvida o no la cumple, nosotras no debemos argüirla.\nGUERRERA: ¿Ahora sermón? Mire usted, mi señora doña Luisa; aunque usted quiera ser monja, que las monjas no predican.\nPAULA: Calla, y no acaso me obligues a que te tire una silla.\nGUERRERA: Así dicen, ¡vaya, vaya!, que he dicho una picardía muy grande. ¿Que mi ama es loca? ¿Hay alguien que no lo diga en Madrid?\nPACA: Una criada, ¿ha de tener osadía de hablar así?\nGUERRERA: ¿Por qué no? ¡Vaya, que es cosa inaudita el que una criada hable de su ama mil perrerías! Una cosa es que en cualquiera casa del lugar se estila.\nLAS DOS: Pues no ha de ser así en ésta; ¡infame!\nGUERRERA: ¡Qué tremolinatan a deshora! (Salen todas).\nLa bella madre, Ramón de la Cruz\n¿Qué opción caracteriza mejor a Guerrera en el fragmento anterior?",
+    "s": "Lea el siguiente fragmento:\nGUERRERA: No en vano a mi ama la tildan de grande loca.\nPAULA: ¿Qué modo de hablar es ese, Lucía? Ahora es cuando siento ser de mi madre aborrecida, y de carecer en casa de la autoridad de hija, para echarte por la puerta o el balcón. Dime, atrevida; de mi madre, a quien venero, ¿hablas en presencia mía de ese modo? Su merced, que es cabeza de familia estando mi padre ausente, debe saber la doctrina cristiana. Si por acaso su obligación se la olvida o no la cumple, nosotras no debemos argüirla.\nGUERRERA: ¿Ahora sermón? Mire usted, mi señora doña Luisa; aunque usted quiera ser monja, que las monjas no predican.\nPAULA: Calla, y no acaso me obligues a que te tire una silla.\nGUERRERA: Así dicen, ¡vaya, vaya!, que he dicho una picardía muy grande. ¿Que mi ama es loca? ¿Hay alguien que no lo diga en Madrid?\nPACA: Una criada, ¿ha de tener osadía de hablar así?\nGUERRERA: ¿Por qué no? ¡Vaya, que es cosa inaudita el que una criada hable de su ama mil perrerías! Una cosa es que en cualquiera casa del lugar se estila.\nLAS DOS: Pues no ha de ser así en ésta; ¡infame!\nGUERRERA: ¡Qué tremolina tan a deshora! (Salen todas).\nLa bella madre, Ramón de la Cruz\n¿Qué opción caracteriza mejor a Guerrera en el fragmento anterior?",
     "o": ["Descarada.", "Iracunda.", "Obstinada.", "Prepotente."],
     "g": "ebl-r2017-52",
     "rep": [2017, 2020]
@@ -3231,7 +3231,7 @@
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2020-34.webp"],
     "v": "ok",
-    "s": "Lea el siguiente fragmento:\nEscena IX, Castillo de Kenilworth. (Clamoreo de trompetas. Entran el Rey Enrique, la Reina Margarita y Somerset en la terraza del castillo).\nREY: ¿Hubo nunca un rey en posesión de un trono terrestre con tan poco mando sobre la felicidad como yo? Apenas salí de la cuna, fui rey a los nueve meses. Jamás hubo súbdito que aspirase a ser rey tan fervientemente como yo deseo ser súbdito. (Entran Buckingham y el viejo Clifford).\nBUC: ¡Salud y felices nuevas a Vuestra Majestad!\nREY: Bien, Buckingham, ¿ha sido apresado el traidor Cade, o se ha retirado para volver más fuerte? (Entran por debajo de la terraza cierto número de compañeros de Cade con cuerdas al cuello).\nCLIF: Se ha fugado, mi señor, y todas sus fuerzas ceden; y los que están aquí, en esta humilde actitud, con la cuerda al cuello, esperan de Vuestra Alteza la sentencia de vida o muerte.\nREY: Entonces, ¡cielo, abre tus puertas para recibir mis gratitudes y mis alabanzas! Soldados, hoy habéis rescatado vuestras vidas y mostrado cuánto amáis a vuestro príncipe y a vuestra patria. Perseverad en estos buenos sentimientos y estad seguros de que Enrique, aunque desgraciado, no será jamás ingrato; y ahora os restituyo a todos a vuestros condados respectivos con mis gracias y mi perdón.\nTODOS: ¡Dios salve al rey! ¡Dios salve al rey!\nEnrique IV, William Shakespeare\nDe acuerdo con las características del fragmento, ¿quién es el antagonista de la obra anterior?",
+    "s": "Lea el siguiente fragmento:\nEscena IX, Castillo de Kenilworth. (Clamoreo de trompetas. Entran el Rey Enrique, la Reina Margarita y Somerset en la terraza del castillo).\nREY: ¿Hubo nunca un rey en posesión de un trono terrestre con tan poco mando sobre la felicidad como yo? Apenas salí de la cuna, fui rey a los nueve meses. Jamás hubo súbdito que aspirase a ser rey tan fervientemente como yo deseo ser súbdito. (Entran Buckingham y el viejo Clifford).\nBUC: ¡Salud y felices nuevas a Vuestra Majestad!\nREY: Bien, Buckingham, ¿ha sido apresado el traidor Cade, o se ha retirado para volver más fuerte? (Entran por debajo de la terraza cierto número de compañeros de Cade con cuerdas al cuello).\nCLIF: Se ha fugado, mi señor, y todas sus fuerzas ceden; y los que están aquí, en esta humilde actitud, con la cuerda al cuello, esperan de Vuestra Alteza la sentencia de vida o muerte.\nREY: Entonces, ¡cielo, abre tus puertas para recibir mis gratitudes y mis alabanzas! Soldados, hoy habéis rescatado vuestras vidas y mostrado cuánto amáis a vuestro príncipe y a vuestra patria. Perseverad en estos buenos sentimientos y estad seguros de que Enrique, aunque desgraciado, no será jamás ingrato; y ahora os restituyo a todos a vuestros condados respectivos con mis gracias y mi perdón.\nTODOS: ¡Dios salve al rey! ¡Dios salve al rey!\nEnrique VI, William Shakespeare\nDe acuerdo con las características del fragmento, ¿quién es el antagonista de la obra anterior?",
     "o": ["El Rey.", "Cade.", "Clifford.", "Buckingham."],
     "g": "ebl-r2017-53",
     "rep": [2017, 2020, 2021]
@@ -4035,7 +4035,7 @@
     "c": 2,
     "img": ["/ecep/eb-lenguaje/q/2021-21.webp"],
     "v": "ok",
-    "s": "Lea el siguiente poema:\nCrótalo.\nCrótalo.\nCrótalo.\nEscarabajo sonoro.\nEn la araña\nde la mano\nrizas el aire\ncálido\ny te ahogas en su ritmo\nde palo.\nCrótalo.\nCrótalo.\nCrótalo.\nEscarabajo sonoro.\nFederico García Lorca\n¿Qué figura literaria da sentido a las estrofas inicial y final del poema?",
+    "s": "Lea el siguiente poema:\nCrótalo.\nCrótalo.\nCrótalo.\nEscarabajo sonoro.\n\nEn la araña\nde la mano\nrizas el aire\ncálido\ny te ahogas en su ritmo\n\nde palo.\nCrótalo.\nCrótalo.\nCrótalo.\nEscarabajo sonoro.\nFederico García Lorca\n¿Qué figura literaria da sentido a las estrofas inicial y final del poema?",
     "o": ["Alegoría.", "Personificación.", "Onomatopeya.", "Aliteración."],
     "g": "ebl-r2019-25",
     "rep": [2019, 2020, 2021]
@@ -4049,7 +4049,7 @@
     "c": 2,
     "img": ["/ecep/eb-lenguaje/q/2021-22.webp"],
     "v": "ok",
-    "s": "Lea el siguiente poema:\nHechizo el de tu piel anaranjada,\nQue ha incendiado los cobres de mi pelo.\nLíbrame del cristal de su señuelo,\nlas señales que tejen tu mirada.\nMiénteme con tus dedos, irisada\nMe embriagas la cordura y el anhelo.\nVersos tuyos son luces y cae el velo:\nTu razón la moneda más versada.\nNo juegues con los sueños de mi boca\nal mezclar en mi azúcar tu veneno,\nesquivo el roce ambiguo que me toca\nparece dulce curva, y es tu seno.\nNo pruebes mi entereza porque es poca\nno enredes piel y entrega con el cieno.\nSeñales, Idoia Arbillaga\n¿Qué características estructurales y de sentido propias del soneto posee el poema anterior?",
+    "s": "Lea el siguiente poema:\nHechizo el de tu piel anaranjada,\nQue ha incendiado los cobres de mi pelo.\nLíbrame del cristal de su señuelo,\nlas señales que tejen tu mirada.\n\nMiénteme con tus dedos, irisada\nMe embriagas la cordura y el anhelo.\nVersos tuyos son luces y cae el velo:\nTu razón la moneda más versada.\n\nNo juegues con los sueños de mi boca\nal mezclar en mi azúcar tu veneno,\nesquivo el roce ambiguo que me toca\n\nparece dulce curva, y es tu seno.\nNo pruebes mi entereza porque es poca\nno enredes piel y entrega con el cieno.\nSeñales, Idoia Arbillaga\n¿Qué características estructurales y de sentido propias del soneto posee el poema anterior?",
     "o": [
       "Catorce versos heptasílabos divididos en cuatro estrofas. La primera estrofa apela al receptor.",
       "Dos cuartetos y dos tercetos con rima asonante. El segundo cuarteto presenta el motivo del soneto.",
@@ -4076,7 +4076,7 @@
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2021-24.webp"],
     "v": "ok",
-    "s": "Lea el siguiente fragmento poético:\nAplica, pues, un rato los sentidos\nal bajo son de mi zampoña ruda,\nindigna de llegar a tus oídos,\npues d'ornamento y gracia va desnuda;\nmas a las veces son mejor oídos\nel puro ingenio y lengua casi muda,\ntestigos limpios d'ánimo inocente,\nque la curiosidad del elocuente.\nPor aquesta razón de ti escuchado,\naunque me falten otras, ser merezco;\nlo que puedo te doy, y lo que he dado,\ncon recebillo tú, yo m'enriquezco.\nGarcilaso de la Vega\n¿A qué tipo de poema corresponde el fragmento anterior?",
+    "s": "Lea el siguiente fragmento poético:\nAplica, pues, un rato los sentidos\nal bajo son de mi zampoña ruda,\nindigna de llegar a tus oídos,\npues d'ornamento y gracia va desnuda;\nmas a las veces son mejor oídos\nel puro ingenio y lengua casi muda,\ntestigos limpios d'ánimo inocente,\nque la curiosidad del elocuente.\n\nPor aquesta razón de ti escuchado,\naunque me falten otras, ser merezco;\nlo que puedo te doy, y lo que he dado,\ncon recebillo tú, yo m'enriquezco.\nGarcilaso de la Vega\n¿A qué tipo de poema corresponde el fragmento anterior?",
     "o": ["Oda.", "Égloga.", "Elegía.", "Soneto."]
   },
   {
@@ -4107,7 +4107,7 @@
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2021-26.webp"],
     "v": "ok",
-    "s": "Lea el siguiente fragmento:\nEscena IX, Castillo de Kenilworth. (Clamoreo de trompetas. Entran el Rey Enrique, la Reina Margarita y Somerset en la terraza del castillo).\nREY: ¿Hubo nunca un rey en posesión de un trono terrestre con tan poco mando sobre la felicidad como yo? Apenas salí de la cuna, fui rey a los nueve meses. Jamás hubo súbdito que aspirase a ser rey tan fervientemente como yo deseo ser súbdito. (Entran Buckingham y el viejo Clifford).\nBUC: ¡Salud y felices nuevas a Vuestra Majestad!\nREY: Bien, Buckingham, ¿ha sido apresado el traidor Cade, o se ha retirado para volver más fuerte? (Entran por debajo de la terraza cierto número de compañeros de Cade con cuerdas al cuello).\nCLIF: Se ha fugado, mi señor, y todas sus fuerzas ceden; y los que están aquí, en esta humilde actitud, con la cuerda al cuello, esperan de Vuestra Alteza la sentencia de vida o muerte.\nREY: Entonces, ¡cielo, abre tus puertas para recibir mis gratitudes y mis alabanzas! Soldados, hoy habéis rescatado vuestras vidas y mostrado cuánto amáis a vuestro príncipe y a vuestra patria. Perseverad en estos buenos sentimientos y estad seguros de que Enrique, aunque desgraciado, no será jamás ingrato; y ahora os restituyo a todos a vuestros condados respectivos con mis gracias y mi perdón.\nTODOS: ¡Dios salve al rey! ¡Dios salve al rey!\nEnrique IV, William Shakespeare\nDe acuerdo con las características del fragmento, ¿quién es el antagonista de la obra anterior?",
+    "s": "Lea el siguiente fragmento:\nEscena IX, Castillo de Kenilworth. (Clamoreo de trompetas. Entran el Rey Enrique, la Reina Margarita y Somerset en la terraza del castillo).\nREY: ¿Hubo nunca un rey en posesión de un trono terrestre con tan poco mando sobre la felicidad como yo? Apenas salí de la cuna, fui rey a los nueve meses. Jamás hubo súbdito que aspirase a ser rey tan fervientemente como yo deseo ser súbdito. (Entran Buckingham y el viejo Clifford).\nBUC: ¡Salud y felices nuevas a Vuestra Majestad!\nREY: Bien, Buckingham, ¿ha sido apresado el traidor Cade, o se ha retirado para volver más fuerte? (Entran por debajo de la terraza cierto número de compañeros de Cade con cuerdas al cuello).\nCLIF: Se ha fugado, mi señor, y todas sus fuerzas ceden; y los que están aquí, en esta humilde actitud, con la cuerda al cuello, esperan de Vuestra Alteza la sentencia de vida o muerte.\nREY: Entonces, ¡cielo, abre tus puertas para recibir mis gratitudes y mis alabanzas! Soldados, hoy habéis rescatado vuestras vidas y mostrado cuánto amáis a vuestro príncipe y a vuestra patria. Perseverad en estos buenos sentimientos y estad seguros de que Enrique, aunque desgraciado, no será jamás ingrato; y ahora os restituyo a todos a vuestros condados respectivos con mis gracias y mi perdón.\nTODOS: ¡Dios salve al rey! ¡Dios salve al rey!\nEnrique VI, William Shakespeare\nDe acuerdo con las características del fragmento, ¿quién es el antagonista de la obra anterior?",
     "o": ["El Rey.", "Cade.", "Clifford.", "Buckingham."],
     "g": "ebl-r2017-53",
     "rep": [2017, 2020, 2021]
@@ -4490,7 +4490,7 @@
     "c": 2,
     "img": ["/ecep/eb-lenguaje/q/2022-03.webp"],
     "v": "ok",
-    "s": "En un 6° Básico, una docente está trabajando con los estudiantes la comprensión de los estados de ánimo que transmiten los poemas. Para ello, en conjunto con el curso, realiza la siguiente lectura:\nAcaso podemos\nsentarnos a la sombra\ny contemplar el jardín?\nCrecen hierbas tristes.\nLos árboles nos encierran\ny en sus gargantas largas\nllora el silencio.\n(Nuestra sangre\ntambién llora,\nrío oscuro\nque comienza\ny termina\nen nosotros).\nMás allá nos detienen\npesadas montañas\ny la luna se alza\ncomo un ojo.\nEl ciclo del agua, Alicia Morel\n¿Qué estrategia puede proponer la docente a los estudiantes para favorecer la comprensión del estado de ánimo que se transmite en el poema leído?",
+    "s": "En un 6° Básico, una docente está trabajando con los estudiantes la comprensión de los estados de ánimo que transmiten los poemas. Para ello, en conjunto con el curso, realiza la siguiente lectura:\nAcaso podemos\nsentarnos a la sombra\ny contemplar el jardín?\n\nCrecen hierbas tristes.\nLos árboles nos encierran\ny en sus gargantas largas\nllora el silencio.\n\n(Nuestra sangre\ntambién llora,\nrío oscuro\nque comienza\ny termina\nen nosotros).\n\nMás allá nos detienen\npesadas montañas\ny la luna se alza\ncomo un ojo.\nEl ciclo del agua, Alicia Morel\n¿Qué estrategia puede proponer la docente a los estudiantes para favorecer la comprensión del estado de ánimo que se transmite en el poema leído?",
     "o": [
       "Identificar las figuras retóricas presentes en el poema.",
       "Responder la pregunta: ¿qué otro título le pondrías al poema?",
@@ -4769,7 +4769,7 @@
     "c": 2,
     "img": ["/ecep/eb-lenguaje/q/2022-19.webp"],
     "v": "ok",
-    "s": "Lea el siguiente fragmento poético:\nTú lloras debajo de tu llanto,\ntú abres el cofre de tus deseos\ny eres más rica que la noche.\n<u>Pero hace tanta soledad</u>\n<u>que las palabras se suicidan.</u>\nHija del viento, Alejandra Pizarnik\n¿Qué figura literaria da sentido a los versos destacados del fragmento poético anterior?",
+    "s": "Lea el siguiente fragmento poético:\nTú lloras debajo de tu llanto,\ntú abres el cofre de tus deseos\ny eres más rica que la noche.\n\n<u>Pero hace tanta soledad</u>\n<u>que las palabras se suicidan.</u>\nHija del viento, Alejandra Pizarnik\n¿Qué figura literaria da sentido a los versos destacados del fragmento poético anterior?",
     "o": ["Símil.", "Ironía.", "Hipérbole.", "Hipérbaton."]
   },
   {
@@ -4781,7 +4781,7 @@
     "c": 3,
     "img": ["/ecep/eb-lenguaje/q/2022-20.webp"],
     "v": "ok",
-    "s": "Lea el siguiente fragmento de un poema:\n¿Escucháis madurar los duraznos a la hora del estío,\na la venida del sol, mientras un príncipe danza\nen vísperas de su coronación?\nYo pienso en el gusano. ¿Oís podrirse los duraznos en el granero,\nal atardecer, mientras las fechas del reino\ncaen de los tronos\ny el viento las amontona, las dispersa y olvida?\nYo pienso en el gusano. Si veis montar el agua de la noria,\ncon un niño fijamente asomado al brocal\nfrente a frente al abuelo\ny se siente el beso de los amantes como una hoja seca\nque al pie del tiempo aplasta crepitando:\n¿los amantes están muertos? No preguntéis con torpeza.\nPensad en el gusano.\nVenus en el Pudridero, Eduardo Anguita\n¿Qué sentido tiene la figura del gusano en el poema anterior?",
+    "s": "Lea el siguiente fragmento de un poema:\n¿Escucháis madurar los duraznos a la hora del estío,\na la venida del sol, mientras un príncipe danza\nen vísperas de su coronación?\nYo pienso en el gusano.\n\n¿Oís podrirse los duraznos en el granero,\nal atardecer, mientras las fechas del reino\ncaen de los tronos\ny el viento las amontona, las dispersa y olvida?\nYo pienso en el gusano.\n\nSi veis montar el agua de la noria,\ncon un niño fijamente asomado al brocal\nfrente a frente al abuelo\ny se siente el beso de los amantes como una hoja seca\nque al pie del tiempo aplasta crepitando:\n¿los amantes están muertos? No preguntéis con torpeza.\nPensad en el gusano.\nVenus en el Pudridero, Eduardo Anguita\n¿Qué sentido tiene la figura del gusano en el poema anterior?",
     "o": [
       "La figura del gusano se relaciona con las distintas etapas de la vida: el gusano se centra en la infancia y el verano.",
       "El gusano personifica todo lo grotesco de la vida cotidiana: es el símbolo de la pobreza espiritual y decadencia de la vida.",
@@ -4810,7 +4810,7 @@
     "c": 1,
     "img": ["/ecep/eb-lenguaje/q/2022-22.webp"],
     "v": "ok",
-    "s": "Lea el siguiente fragmento poético:\nHoy recuerdo a los muertos de mi casa.\nAl primer muerto nunca lo olvidamos,\naunque muera de rayo, tan aprisa\nque no alcance la cama ni los óleos.\nOigo el bastón que duda en un peldaño,\nel cuerpo que se afianza en un suspiro,\nla puerta que se abre, el muerto que entra.\nDe una puerta a morir hay poco espacio\ny apenas queda tiempo de sentarse,\nalzar la cara, ver la hora\ny enterarse: las ocho y cuarto.\nHoy recuerdo a los muertos de mi casa.\nLa que murió noche tras noche\ny era una larga despedida,\nun tren que nunca parte, su agonía.\nCodicia de la boca\nal hilo de un suspiro suspendida,\nojos que no se cierran y hacen señas\ny vagan de la lámpara a mis ojos,\nfija mirada que se abraza a otra,\najena, que se asfixia en el abrazo\ny al fin se escapa y ve desde la orilla\ncómo se hunde y pierde cuerpo el alma\ny no encuentra unos ojos a que asirse...\n¿Y me invitó a morir esa mirada?\nQuizá morimos sólo porque nadie\nquiere morirse con nosotros, nadie\nquiere mirarnos a los ojos.\nOctavio Paz\n¿Qué tipo de texto poético es el fragmento anterior?",
+    "s": "Lea el siguiente fragmento poético:\nHoy recuerdo a los muertos de mi casa.\nAl primer muerto nunca lo olvidamos,\naunque muera de rayo, tan aprisa\nque no alcance la cama ni los óleos.\nOigo el bastón que duda en un peldaño,\nel cuerpo que se afianza en un suspiro,\nla puerta que se abre, el muerto que entra.\nDe una puerta a morir hay poco espacio\ny apenas queda tiempo de sentarse,\nalzar la cara, ver la hora\ny enterarse: las ocho y cuarto.\n\nHoy recuerdo a los muertos de mi casa.\nLa que murió noche tras noche\ny era una larga despedida,\nun tren que nunca parte, su agonía.\nCodicia de la boca\nal hilo de un suspiro suspendida,\nojos que no se cierran y hacen señas\ny vagan de la lámpara a mis ojos,\nfija mirada que se abraza a otra,\najena, que se asfixia en el abrazo\ny al fin se escapa y ve desde la orilla\ncómo se hunde y pierde cuerpo el alma\ny no encuentra unos ojos a que asirse...\n¿Y me invitó a morir esa mirada?\nQuizá morimos sólo porque nadie\nquiere morirse con nosotros, nadie\nquiere mirarnos a los ojos.\nOctavio Paz\n¿Qué tipo de texto poético es el fragmento anterior?",
     "o": ["Oda.", "Elegía.", "Soneto.", "Romance."]
   },
   {
@@ -5599,7 +5599,7 @@
     "c": 3,
     "img": ["/ecep/eb-lenguaje/q/2024-28.webp"],
     "v": "ok",
-    "s": "Lea el siguiente poema:\nEscucha mis palabras que el mar arrastra\nson puñados de sal que recoge cada gota\nson cristales que la noche sumerge en la potestad del agua.\nEscucha tu nombre rebotar contra las rocas\ncon eco vagabundo mi voz viene a llamarte\na los acantilados, al murmullo de la espuma\nal dominio de los náufragos en que intento poseerte\ncuando con cada ola apareces y desapareces.\nJiménez, V. (2015). Los Náufragos. En Nada tiene que ver el amor con el amor. Garceta Ediciones.\n¿Qué efecto produce el uso de la metáfora en el poema anterior?",
+    "s": "Lea el siguiente poema:\nEscucha mis palabras que el mar arrastra\nson puñados de sal que recoge cada gota\nson cristales que la noche sumerge en la potestad del agua.\nEscucha tu nombre rebotar contra las rocas\ncon eco vagabundo mi voz viene a llamarte\n\na los acantilados, al murmullo de la espuma\nal dominio de los náufragos en que intento poseerte\ncuando con cada ola apareces y desapareces.\nJiménez, V. (2015). Los Náufragos. En Nada tiene que ver el amor con el amor. Garceta Ediciones.\n¿Qué efecto produce el uso de la metáfora en el poema anterior?",
     "o": [
       "El sonido de las olas del mar evoca la voz del amado.",
       "La voz que habla en el poema se comunica a través del mar.",

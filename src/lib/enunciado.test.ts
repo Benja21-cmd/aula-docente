@@ -2,6 +2,15 @@ import { describe, expect, it } from "vitest";
 import { partirEnunciado } from "./enunciado";
 
 describe("partirEnunciado", () => {
+  it("conserva una línea en blanco entre estrofas del contexto", () => {
+    const r = partirEnunciado(
+      "Lea el poema:\nVerso uno,\nverso dos.\n\n\nVerso tres.\n\n¿Qué figura hay?\n\nNota.",
+    );
+    expect(r.contexto).toBe("Lea el poema:\nVerso uno,\nverso dos.\n\nVerso tres.");
+    expect(r.pregunta).toBe("¿Qué figura hay?");
+    expect(r.notas).toBe("Nota.");
+  });
+
   it("deja una pregunta sola como pregunta", () => {
     expect(partirEnunciado("¿Qué es un pallet?")).toEqual({
       contexto: "",

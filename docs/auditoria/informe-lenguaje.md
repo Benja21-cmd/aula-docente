@@ -12,10 +12,10 @@ El detalle, una fila por hallazgo, está en `reporte-lenguaje.tsv` (mismo format
 | -------------------------------------------------------------------- | ---------------------- |
 | Preguntas revisadas                                                  | 389                    |
 | Preguntas modificadas en el banco                                    | 244                    |
-| Hallazgos en el reporte                                              | 151 (en 144 preguntas) |
-| Formato (versos, párrafos, diálogos, títulos, fuentes, agrupaciones) | 93                     |
+| Hallazgos en el reporte                                              | 156 (en 149 preguntas) |
+| Formato (versos, párrafos, diálogos, títulos, fuentes, agrupaciones) | 96                     |
 | Subrayados que faltaban                                              | 24                     |
-| Ortografía (tildes, puntuación, palabras repetidas, cortes)          | 22                     |
+| Ortografía (tildes, puntuación, palabras repetidas, cortes)          | 24                     |
 | Imágenes                                                             | 9                      |
 | Dudas de clave (se mantiene la oficial)                              | 3                      |
 | Claves cambiadas                                                     | 0                      |
@@ -41,6 +41,15 @@ Varias filas del reporte agrupan el mismo problema en varias preguntas (por ejem
 | `ebl-2024-53` | D             | C                      | La oración subrayada es condicional, así que la C («requisito») es defendible, pero la D (por qué hay que aprender desde la infancia) también se sostiene.                        |
 | `ebl-2024-56` | B             | C                      | La C también está bien tildada. En la B, «Donde quiera» debería ir junto («Dondequiera»), pero eso no es un problema de tilde, que es lo que pregunta el ítem: la B sigue válida. |
 
-## Observación para la interfaz (no se tocó)
+## Separación entre estrofas (segunda pasada)
 
-La plataforma no muestra líneas en blanco, así que en los poemas no se ve la separación entre estrofas (los versos sí salen uno por línea). Afecta poco, salvo en `2021-21` («Crótalo»), que pregunta por las estrofas inicial y final.
+La plataforma descartaba las líneas en blanco, así que en los poemas no se veía dónde termina una estrofa. Se cambió `src/lib/enunciado.ts` para conservar una línea en blanco dentro del texto de lectura (la pregunta y las notas no cambian), con su prueba en `enunciado.test.ts`.
+
+Después se revisaron contra la prueba todos los poemas del banco (unos 45 textos, incluidas las alternativas que son poemas) y se marcaron las estrofas donde la prueba las separa: `2017-43`, `2018-19`, `2018-21`, `2018-29`, `2018-32`, `2019-30`, «Crótalo» (`2019-25`, `2020-25`, `2021-21`), `2021-22`, `2021-24`, `2022-03`, `2022-19`, `2022-20`, `2022-22` y `2024-28`. Los demás poemas van sin separación en la prueba y quedaron igual.
+
+En la misma pasada:
+
+- `2022-20` («Venus en el pudridero»): dos versos venían pegados («Yo pienso en el gusano. ¿Oís…» y «Yo pienso en el gusano. Si veis…»).
+- `2019-26` y `2020-26`: «después que con mortales bledos, tomillos y cantuesos,» es un solo verso; estaba partido en dos.
+- `2017-52` y `2020-31`: la prueba dice «¡Qué tremolinatan a deshora!»; el sainete de Ramón de la Cruz dice «¡Qué tremolina / tan a deshora!». Se corrigió a «¡Qué tremolina tan a deshora!».
+- `2020-34` y `2021-26`: la fuente decía «Enrique IV», pero la escena (Castillo de Kenilworth, la rebelión de Cade, acto IV, escena IX) es de «Enrique VI» (segunda parte). Se corrigió la fuente; la clave no cambia.
