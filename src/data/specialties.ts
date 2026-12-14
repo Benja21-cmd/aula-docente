@@ -75,6 +75,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 402, desde: 2017, hasta: 2024, ejes: 6 },
   },
   {
+    id: "forestal-tp",
+    name: "Forestal",
+    short: "Forestal",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 444, desde: 2017, hasta: 2024, ejes: 6 },
+  },
+  {
     id: LL_ID,
     name: "Lengua y Literatura",
     level: "Enseñanza Media",
