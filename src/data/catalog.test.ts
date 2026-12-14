@@ -14,6 +14,12 @@ describe("Specialty content", () => {
     expect(content.areas).toHaveLength(AREAS.length);
     expect(content.questions).toHaveLength(BANCO.length);
     expect(content.areas.every((a) => a.fichas.length >= 4)).toBe(true);
+    expect(content.specialty?.resumen).toEqual({
+      preguntas: content.puntuables.length,
+      desde: content.anios[0],
+      hasta: content.anios[content.anios.length - 1],
+      ejes: content.areas.length,
+    });
   });
   it.each(["parvularia-pendiente"])(
     "does not present logistics content as the unknown specialty %s",

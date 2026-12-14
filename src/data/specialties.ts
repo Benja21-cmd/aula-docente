@@ -26,6 +26,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
+    resumen: { preguntas: 401, desde: 2017, hasta: 2024, ejes: 8 },
   },
   {
     id: RRHH_ID,
