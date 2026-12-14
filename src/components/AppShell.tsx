@@ -9,6 +9,7 @@ import {
   PanelLeftClose,
   PanelLeftOpen,
   Menu,
+  Share2,
   Moon,
   Settings2,
   Sun,
@@ -19,6 +20,7 @@ import {
   Zap,
 } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
+import { BotonCompartir } from "@/components/Compartir";
 import { Llama } from "@/components/Llama";
 import { Logo, LogoCompleto } from "@/components/Logo";
 import { InvitacionAutomatica, RegistroGlobal } from "@/components/Registro";
@@ -45,6 +47,7 @@ import {
 } from "@/components/EligeEspecialidad";
 import { SPECIALTIES } from "@/data/specialties";
 import { avisarEleccion } from "@/lib/avisoEleccion";
+import { compartirDesdeCelular } from "@/lib/compartirSitio";
 import { useEspecialidadElegida, useSinEleccion } from "@/lib/especialidad";
 import { useEnExamen } from "@/lib/modoExamen";
 import { nivelDe, rachaDias, useProgreso } from "@/lib/progress";
@@ -200,13 +203,13 @@ function BotonRecordatorio() {
       onClick={() => (sinEleccion ? avisarEleccion() : abrirRegistro("barra"))}
       aria-label={registro ? `Tu recordatorio: ${texto}` : "Avísame de mi prueba por WhatsApp"}
       title={registro ? texto : "Avísame de mi prueba"}
-      className={`relative flex h-9 items-center justify-center gap-2 whitespace-nowrap rounded-lg border text-sm font-semibold transition-colors ${
+      className={`relative flex h-10 items-center justify-center gap-2 whitespace-nowrap rounded-lg border text-sm font-semibold transition-colors ${
         registro
           ? "border-transparent bg-sun px-3 text-sun-ink hover:bg-sun/70"
-          : "w-9 border-border bg-card text-foreground hover:border-highlight hover:bg-highlight-soft"
+          : "w-10 border-border bg-card text-foreground hover:border-highlight hover:bg-highlight-soft"
       }`}
     >
-      <Icono className={`h-4 w-4 ${registro ? "" : "aviso-prueba"}`} aria-hidden="true" />
+      <Icono className={registro ? "h-5 w-5" : "aviso-prueba h-6 w-6"} aria-hidden="true" />
       {registro && <span>{texto}</span>}
       {!registro && (
         <span aria-hidden="true" className="absolute -right-1 -top-1 flex h-3 w-3">
@@ -328,7 +331,13 @@ function MenuMovil() {
   const dias = registro ? diasHasta(registro.fechaPrueba) : null;
   const pathname = useRouterState({ select: (r) => r.location.pathname });
   const [abierto, setAbierto] = useState(false);
+  const [copiado, setCopiado] = useState(false);
   useEffect(() => setAbierto(false), [pathname]);
+  useEffect(() => {
+    if (!copiado) return;
+    const t = setTimeout(() => setCopiado(false), 2000);
+    return () => clearTimeout(t);
+  }, [copiado]);
   const enlace =
     "flex min-h-12 items-center rounded-xl px-3 text-base font-semibold text-foreground transition-colors hover:bg-accent";
   return (
@@ -408,6 +417,18 @@ function MenuMovil() {
                 <Moon className="h-4 w-4" aria-hidden="true" />
               )}
               {oscuro ? "Modo claro" : "Modo oscuro"}
+            </span>
+          </button>
+          <button
+            type="button"
+            onClick={() =>
+              void compartirDesdeCelular().then((r) => r === "copiado" && setCopiado(true))
+            }
+            className={`${enlace} justify-between text-left`}
+          >
+            <span className="flex items-center gap-2.5">
+              <Share2 className="h-4 w-4" aria-hidden="true" />
+              {copiado ? "¡Enlace copiado!" : "Compartir DeProfe!"}
             </span>
           </button>
           {activo && (
@@ -494,6 +515,7 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
         {!enEnsayo && (
           <div className="hidden items-center gap-2.5 xl:flex">
             <BotonRecordatorio />
+            <BotonCompartir />
             <Pildoras />
             <Link
               to="/practicar"

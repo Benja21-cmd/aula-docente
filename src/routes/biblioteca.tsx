@@ -165,10 +165,10 @@ function SinFichas({ c }: { c: Contenido }) {
                           ? "Aún no empiezas"
                           : `${d.respondidas} respondidas · ${Math.round((d.acertadas / d.respondidas) * 100)}% de aciertos`}
                       </span>
-                      <span className="inline-flex items-center gap-1 font-semibold text-highlight">
+                      <span className="inline-flex items-center gap-1.5 text-base font-bold text-highlight">
                         Practicar
                         <ArrowRight
-                          className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
+                          className="h-5 w-5 transition-transform group-hover:translate-x-0.5"
                           aria-hidden="true"
                         />
                       </span>
