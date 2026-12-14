@@ -1740,7 +1740,7 @@
     "n": 47,
     "a": "genericas",
     "m": "h",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-forestal-tp/q/2018-47.webp"],
     "v": "ok",
     "s": "¿Cuál es el tipo de desechos que deben ser identificados con el símbolo anterior?",
@@ -1750,7 +1750,8 @@
       "Residuos biológicos infecciosos.",
       "Residuos radiactivos de baja intensidad."
     ],
-    "ie": ["/ecep/eb-forestal-tp/f/2018-47.webp"]
+    "ie": ["/ecep/eb-forestal-tp/f/2018-47.webp"],
+    "obs": "DeProfe cambió esta respuesta: la imagen muestra el símbolo universal de riesgo biológico (tres aspas superpuestas), no el trébol de radiactividad, por lo que la alternativa correcta es \"Residuos biológicos infecciosos\", no \"Residuos radiactivos de baja intensidad\" de la planilla oficial."
   },
   {
     "id": "tfo-2018-48",
