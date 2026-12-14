@@ -133,7 +133,6 @@ function Niveles() {
                     <img
                       src={conBase(n.foto)}
                       alt=""
-                      loading="lazy"
                       decoding="async"
                       style={n.fotoEnfoque ? { objectPosition: n.fotoEnfoque } : undefined}
                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
