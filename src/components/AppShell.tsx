@@ -698,9 +698,9 @@ export function AppShell({ children }: { children: ReactNode }) {
       {!enEnsayo && (
         <nav
           aria-label="Navegación inferior"
-          className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-card pb-[env(safe-area-inset-bottom)] xl:hidden"
+          className="pointer-events-none fixed inset-x-0 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-40 flex justify-center px-4 xl:hidden"
         >
-          <ul className="mx-auto grid max-w-lg grid-cols-5">
+          <ul className="pointer-events-auto grid w-full max-w-md grid-cols-5 gap-1 rounded-full border border-border/70 bg-card/85 p-1.5 shadow-[0_10px_32px_-6px_rgb(15_30_80/0.28)] backdrop-blur-xl">
             {PRINCIPALES.map(({ to, label, icon: Icon }) => {
               const on = activa(pathname, to);
               return (
@@ -708,17 +708,13 @@ export function AppShell({ children }: { children: ReactNode }) {
                   <Link
                     to={to}
                     onClick={guardia}
-                    className={`relative flex flex-col items-center gap-0.5 px-1 pb-2 pt-3 text-[11px] font-semibold transition-colors ${
-                      on ? "text-foreground" : "text-muted-foreground"
+                    className={`flex flex-col items-center gap-0.5 rounded-full px-1 py-2 text-[11px] font-semibold transition-colors ${
+                      on
+                        ? "bg-highlight-soft text-highlight"
+                        : "text-muted-foreground hover:text-foreground"
                     }`}
                     aria-current={on ? "page" : undefined}
                   >
-                    <span
-                      aria-hidden="true"
-                      className={`absolute inset-x-5 top-0 h-[3px] origin-center rounded-b bg-highlight transition-transform duration-200 ${
-                        on ? "scale-x-100" : "scale-x-0"
-                      }`}
-                    />
                     <Icon className="h-5 w-5" aria-hidden="true" />
                     {label}
                   </Link>
