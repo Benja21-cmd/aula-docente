@@ -55,9 +55,15 @@ export const Route = createFileRoute("/ensayo")({
   validateSearch: (search: {
     especialidad?: string | undefined;
     anio?: number | undefined;
-  }): { especialidad?: string | undefined; anio?: number | undefined } => ({
+    ver?: "ultimo" | undefined;
+  }): {
+    especialidad?: string | undefined;
+    anio?: number | undefined;
+    ver?: "ultimo" | undefined;
+  } => ({
     ...specialtySearch(search),
     anio: entero(search.anio),
+    ver: search.ver === "ultimo" ? "ultimo" : undefined,
   }),
   head: () => ({
     meta: [
@@ -131,6 +137,7 @@ function EnsayoPage() {
       key={`${hidratado ? "enlace" : "html"}-${c.id}`}
       c={c}
       anioInicial={search.anio}
+      abrirUltimo={search.ver === "ultimo"}
       hidratado={hidratado}
     />
   );
@@ -139,10 +146,12 @@ function EnsayoPage() {
 function Ensayo({
   c,
   anioInicial,
+  abrirUltimo,
   hidratado,
 }: {
   c: Contenido;
   anioInicial: number | undefined;
+  abrirUltimo: boolean;
   hidratado: boolean;
 }) {
   const progreso = delEspecialidad(useProgreso(), c.id);
@@ -234,6 +243,15 @@ function Ensayo({
       vista: { fecha: e.fecha, anterior: progreso.ensayos[1], aproximado: !e.resp },
     });
   };
+
+  // «Ver mi último ensayo» desde Practicar: se abre solo, una vez, al llegar.
+  const yaAbierto = useRef(false);
+  useEffect(() => {
+    if (!abrirUltimo || !hidratado || !ultimo || yaAbierto.current) return;
+    yaAbierto.current = true;
+    verUltimo();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [abrirUltimo, hidratado, ultimo]);
 
   const empezarGuiado = () => {
     const plan = armarEnsayoGuiado(progreso, c);
@@ -607,7 +625,7 @@ function EnsayoPendiente({
   return (
     <section
       aria-label="Ensayo en curso"
-      className="space-y-3 rounded-2xl border-2 border-ambar bg-ambar-soft p-5 dark:bg-card"
+      className="space-y-3 rounded-2xl border-2 border-highlight/40 bg-sky p-5"
     >
       <p className="text-lg font-extrabold">Dejaste un ensayo sin terminar</p>
       <p className="text-sm leading-6">

@@ -1,6 +1,15 @@
 import { createFileRoute, Link, useBlocker } from "@tanstack/react-router";
 import { useHidratado } from "@/hooks/use-hidratado";
-import { Bookmark, Check, ChevronRight, RotateCcw, Shuffle, X, Zap } from "lucide-react";
+import {
+  Bookmark,
+  Check,
+  ChevronRight,
+  ClipboardList,
+  RotateCcw,
+  Shuffle,
+  X,
+  Zap,
+} from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { entero, enumerado, texto } from "@/lib/busqueda";
 import { useContenido } from "@/lib/especialidad";
@@ -13,7 +22,13 @@ import { Button } from "@/components/ui/button";
 import { areaAccent, areaDe, specialtySearch, type Contenido } from "@/data/catalog";
 import { areaSoft, type AreaId } from "@/data/ecep/areas";
 import { type Pregunta } from "@/data/bank";
-import { alternarMarca, dominio, registrarRespuesta, useProgreso } from "@/lib/progress";
+import {
+  alternarMarca,
+  delEspecialidad,
+  dominio,
+  registrarRespuesta,
+  useProgreso,
+} from "@/lib/progress";
 import { ordenesPara } from "@/lib/ordenAlternativas";
 import { armarSesion, candidatas, composicion, type Modo } from "@/lib/seleccion";
 import { borrarSesion, guardarSesion, leerSesion, type RondaEnCurso } from "@/lib/sesionGuardada";
@@ -267,6 +282,7 @@ function Practica({
       : []),
   ];
 
+  const ultimoEnsayo = delEspecialidad(progreso, c.id).ensayos[0];
   const global = dominio(
     progreso,
     c.puntuables.map((q) => q.id),
@@ -299,7 +315,7 @@ function Practica({
       {pendiente && (
         <section
           aria-label="Ronda en curso"
-          className="space-y-3 rounded-2xl border-2 border-ambar bg-ambar-soft p-5 dark:bg-card"
+          className="space-y-3 rounded-2xl border-2 border-highlight/40 bg-sky p-5"
         >
           <p className="text-lg font-extrabold">Dejaste una ronda sin terminar</p>
           <p className="text-sm leading-6">
@@ -482,6 +498,36 @@ function Practica({
             ))}
           </section>
 
+          {ultimoEnsayo && (
+            <Link
+              to="/ensayo"
+              search={(prev) => ({ especialidad: prev.especialidad, ver: "ultimo" as const })}
+              className="group/ult flex items-center gap-4 rounded-2xl bg-card p-4 transition-colors hover:bg-highlight-soft"
+            >
+              <span
+                aria-hidden="true"
+                className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-highlight-soft text-highlight transition-colors group-hover/ult:bg-highlight group-hover/ult:text-highlight-foreground"
+              >
+                <ClipboardList className="h-5 w-5" />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block font-bold leading-snug">Ver mi último ensayo</span>
+                <span className="block text-sm text-muted-foreground">
+                  {ultimoEnsayo.correctas} de {ultimoEnsayo.total} correctas ·{" "}
+                  {new Date(ultimoEnsayo.fecha).toLocaleDateString("es-CL", {
+                    day: "2-digit",
+                    month: "2-digit",
+                    year: "numeric",
+                  })}
+                </span>
+              </span>
+              <ChevronRight
+                className="h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover/ult:translate-x-0.5"
+                aria-hidden="true"
+              />
+            </Link>
+          )}
+
           {otras.length > 0 && (
             <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
               {otras.map((o) => (
@@ -493,11 +539,7 @@ function Practica({
                   >
                     <span
                       aria-hidden="true"
-                      className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${
-                        o.icono === "err"
-                          ? "bg-ambar-soft text-ambar-ink"
-                          : "bg-highlight-soft text-highlight"
-                      }`}
+                      className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-highlight-soft text-highlight"
                     >
                       {o.icono === "err" ? (
                         <RotateCcw className="h-5 w-5" />
@@ -999,7 +1041,7 @@ function Resumen({
               className={`flex h-9 w-9 items-center justify-center rounded-full text-sm font-bold tabular-nums ${
                 ok
                   ? "bg-highlight text-highlight-foreground"
-                  : "border-2 border-ambar bg-ambar-soft text-ambar-ink dark:bg-muted"
+                  : "border-2 border-ambar bg-card text-ambar-ink"
               }`}
             >
               {k + 1}
@@ -1041,7 +1083,7 @@ function Resumen({
               })}
             </ul>
             {reforzar && (
-              <p className="rounded-xl bg-ambar-soft px-4 py-3 text-sm leading-6 dark:bg-muted">
+              <p className="rounded-xl border-l-4 border-ambar bg-highlight-soft px-4 py-3 text-sm leading-6">
                 Refuerza primero <strong>{reforzar.nombre}</strong>: acertaste {reforzar.ok} de{" "}
                 {reforzar.total}.
               </p>
