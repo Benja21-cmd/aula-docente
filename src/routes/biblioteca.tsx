@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button";
 import { getStudyContent, specialtySearch, type Contenido } from "@/data/catalog";
 import { areaAccent, areaSoft, type Area, type AreaId } from "@/data/ecep/areas";
 import { conteoPorArea } from "@/data/bank";
-import { marcarFicha, useProgreso } from "@/lib/progress";
+import { dominio, marcarFicha, useProgreso } from "@/lib/progress";
 
 export const Route = createFileRoute("/biblioteca")({
   validateSearch: (search: {
@@ -60,46 +60,140 @@ function BibliotecaPage() {
 
 /** Especialidades que aún no tienen fichas: se aprende practicando con las pruebas oficiales. */
 function SinFichas({ c }: { c: Contenido }) {
+  const progreso = useProgreso();
   const preguntas = conteoPorArea(c.puntuables, c.areas);
+  const todas = c.puntuables.length || 1;
+  const ejes = c.areas.map((a) => {
+    const ids = c.puntuables.filter((q) => q.a === a.id).map((q) => q.id);
+    const d = dominio(progreso, ids);
+    return {
+      area: a,
+      d,
+      falladas: d.respondidas - d.acertadas,
+      peso: Math.round(((preguntas[a.id] ?? 0) / todas) * 100),
+    };
+  });
+  // Dónde conviene empezar: el eje con más preguntas falladas; si no hay, el de menor avance y mayor peso.
+  const recomendado = [...ejes].sort(
+    (x, y) =>
+      y.falladas - x.falladas ||
+      x.d.respondidas / (x.d.total || 1) - y.d.respondidas / (y.d.total || 1) ||
+      y.peso - x.peso,
+  )[0];
+  const empezando = ejes.every((e) => e.d.respondidas === 0);
+
   return (
-    <div className="space-y-8">
+    <div className="max-w-5xl space-y-8">
       <header className="space-y-2">
         <h1 className="text-4xl sm:text-5xl">Estudiar</h1>
-        <p className="max-w-[56ch] text-muted-foreground">
-          Las fichas de estudio de {c.specialty?.name ?? "esta especialidad"} se están preparando.
-          Mientras tanto, estudia practicando: cada pregunta oficial se corrige al instante y te
-          muestra la respuesta correcta.
-        </p>
-        <p className="text-sm">
-          <Link
-            to="/temario"
-            className="font-semibold underline decoration-2 underline-offset-4 hover:decoration-highlight"
-          >
-            Ver el mapa de la prueba
-          </Link>
-          <span className="text-muted-foreground"> para saber qué eje pesa más.</span>
+        <p className="max-w-[58ch] text-muted-foreground">
+          Aquí se estudia practicando: cada pregunta oficial se corrige al instante y te muestra la
+          respuesta correcta
+          {c.hayExplicaciones ? ", con su explicación paso a paso" : ""}. Elige un eje.
         </p>
       </header>
-      <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {c.areas.map((a) => (
-          <li key={a.id}>
-            <Link
-              to="/practicar"
-              search={{ eje: a.id }}
-              className="group flex h-full flex-col gap-2 py-5"
-            >
-              <span className="block font-serif text-xl font-medium leading-snug">{a.nombre}</span>
-              <span className="block text-sm leading-6 text-muted-foreground">{a.descripcion}</span>
-              <span className="mt-auto flex items-center justify-between pt-1 text-xs text-muted-foreground">
-                <span>{preguntas[a.id] ?? 0} preguntas</span>
-                <span className="inline-flex items-center gap-1 font-semibold text-foreground">
-                  Practicar <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                </span>
-              </span>
+
+      {recomendado && ejes.length > 1 && (
+        <section
+          aria-label="Por dónde empezar"
+          className="flex flex-col gap-4 rounded-2xl bg-sky p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6"
+        >
+          <div className="min-w-0">
+            <p className="text-sm font-semibold text-muted-foreground">Por dónde empezar</p>
+            <p className="mt-0.5 font-serif text-2xl font-medium leading-snug">
+              {recomendado.area.nombre}
+            </p>
+            <p className="mt-1 text-sm leading-6 text-muted-foreground">
+              {recomendado.falladas > 0
+                ? `Tienes ${recomendado.falladas} ${recomendado.falladas === 1 ? "pregunta fallada" : "preguntas falladas"} aquí: repásalas primero.`
+                : empezando
+                  ? `Es el eje que más pesa: ${recomendado.peso}% de las preguntas de la prueba.`
+                  : "Es el eje donde llevas menos avance."}
+            </p>
+          </div>
+          <Button asChild variant="highlight" className="h-12 w-full shrink-0 sm:w-auto">
+            <Link to="/practicar" search={{ eje: recomendado.area.id }}>
+              Practicar este eje
             </Link>
-          </li>
-        ))}
+          </Button>
+        </section>
+      )}
+
+      <ul className="space-y-3">
+        {ejes.map(({ area: a, d, peso }) => {
+          const Icono = ICONOS[a.icono];
+          const avance = d.total ? (d.respondidas / d.total) * 100 : 0;
+          return (
+            <li key={a.id}>
+              <Link
+                to="/practicar"
+                search={{ eje: a.id }}
+                className="group flex items-start gap-4 rounded-2xl border border-border bg-card p-4 transition-colors hover:bg-highlight-soft sm:items-center sm:p-5"
+              >
+                <span
+                  aria-hidden="true"
+                  className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl"
+                  style={{ background: areaSoft(a.hue), color: areaAccent(a.hue) }}
+                >
+                  <Icono className="h-6 w-6" />
+                </span>
+                <span className="grid min-w-0 flex-1 gap-x-8 gap-y-3 sm:grid-cols-[minmax(0,1fr)_14rem] sm:items-center">
+                  <span className="block min-w-0">
+                    <span className="block font-serif text-xl font-medium leading-snug">
+                      {a.nombre}
+                    </span>
+                    <span className="mt-1 block text-sm leading-6 text-muted-foreground">
+                      {a.descripcion}
+                    </span>
+                  </span>
+                  <span className="block space-y-1.5">
+                    <span className="flex items-center justify-between gap-3 text-xs text-muted-foreground">
+                      <span>
+                        {preguntas[a.id] ?? 0} preguntas · {peso}% de la prueba
+                      </span>
+                    </span>
+                    <span className="block h-1.5 overflow-hidden rounded-full bg-border">
+                      <span
+                        className="block h-full rounded-full transition-[width] duration-700"
+                        style={{ width: `${avance}%`, background: areaAccent(a.hue) }}
+                      />
+                    </span>
+                    <span className="flex items-center justify-between gap-3 text-xs">
+                      <span className="text-muted-foreground">
+                        {d.respondidas === 0
+                          ? "Aún no empiezas"
+                          : `${d.respondidas} respondidas · ${Math.round((d.acertadas / d.respondidas) * 100)}% de aciertos`}
+                      </span>
+                      <span className="inline-flex items-center gap-1 font-semibold text-highlight">
+                        Practicar
+                        <ArrowRight
+                          className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
+                          aria-hidden="true"
+                        />
+                      </span>
+                    </span>
+                  </span>
+                </span>
+              </Link>
+            </li>
+          );
+        })}
       </ul>
+
+      <Link
+        to="/temario"
+        className="flex items-center justify-between gap-4 rounded-2xl bg-highlight-soft px-5 py-4 transition-opacity hover:opacity-85"
+      >
+        <span className="text-sm leading-6">
+          <span className="block font-bold">¿Qué eje pesa más en la prueba?</span>
+          <span className="text-muted-foreground">
+            Mira cuántas preguntas salieron de cada eje, año por año.
+          </span>
+        </span>
+        <span className="inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-highlight">
+          Mapa de la prueba <ArrowRight className="h-4 w-4" aria-hidden="true" />
+        </span>
+      </Link>
     </div>
   );
 }
