@@ -160,7 +160,7 @@
     "c": 2,
     "img": ["/ecep/eb-frances/q/2024-10.webp", "/ecep/eb-frances/q/2024-10-b.webp"],
     "v": "ok",
-    "s": "À partir de l'information reçue dans cette conversation, que veut dire le psychiatre quand il parle des aires pensées?",
+    "s": "À partir de l'information reçue dans cette conversation, que veut dire le psychiatre quand il parle des <u>aires pensées</u>?",
     "o": [
       "Il prétend faire allusion aux aspects de la motricité fine.",
       "Il essaie de montrer sa préoccupation face au décrochage scolaire.",
@@ -564,12 +564,12 @@
     "c": 2,
     "img": ["/ecep/eb-frances/q/2024-33.webp"],
     "v": "ok",
-    "s": "Lisez le texte suivant:\nDepuis le début de l'épidémie, cette sexagénaire évite les coureurs sur son chemin, et s'engage dans des petites allées ou change de trottoir dès qu'elle les voit arriver.\nDans la phrase précédente, pourquoi maintient-on l’article au pluriel à: des petites allées?",
+    "s": "Lisez le texte suivant:\nDepuis le début de l'épidémie, cette sexagénaire évite les coureurs sur son chemin, et s'engage <u>dans des petites allées</u> ou change de trottoir dès qu'elle les voit arriver.\nDans la phrase précédente, pourquoi maintient-on l’article au pluriel à: des petites allées?",
     "o": [
       "Pour accorder l’article et l’adjectif.",
       "Parce que toute la phrase est au pluriel.",
       "Parce que nom et adjectif sont un concept.",
-      "Parce que la règle indique que l’article de devant l'adjectif petits-petites, devient des."
+      "Parce que la règle indique que l’article <u>de</u> devant l'adjectif petits-petites, devient <u>des</u>."
     ]
   },
   {
@@ -699,7 +699,7 @@
     "c": 0,
     "img": ["/ecep/eb-frances/q/2024-43.webp"],
     "v": "ok",
-    "s": "C'est la fin de 7° Básico. Les étudiants ont déjà acquis le niveau A1. À l'oral, ils peuvent donner des informations simples à l’aide de phrases courtes. Leurs idées s’enchaînent appuyées par les connecteurs et et alors. L'enseignant vise à obtenir des étudiants, des informations sur les activités quotidiennes. Ainsi leurs idées s’enchaînent, ils déclenchent le parcours pour le niveau A2.\nQuels connecteurs et verbes sont-ils stratégiques de travailler avec les élèves pour arriver à ce niveau plus avancé de l’expression orale?",
+    "s": "C'est la fin de 7° Básico. Les étudiants ont déjà acquis le niveau A1. À l'oral, ils peuvent donner des informations simples à l’aide de phrases courtes. Leurs idées s’enchaînent appuyées par les connecteurs <u>et</u> et <u>alors</u>. L'enseignant vise à obtenir des étudiants, des informations sur les activités quotidiennes. Ainsi leurs idées s’enchaînent, ils déclenchent le parcours pour le niveau A2.\nQuels connecteurs et verbes sont-ils stratégiques de travailler avec les élèves pour arriver à ce niveau plus avancé de l’expression orale?",
     "o": [
       "Les connecteurs de séquence: d'abord, ensuite et les verbes pronominaux.",
       "Les connecteurs de séquence: d’abord, ensuite et les verbes au passé composé.",

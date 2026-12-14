@@ -25,8 +25,12 @@ export function tieneFormulas(texto: string | undefined): boolean {
 export function textoPlano(texto: string): string {
   return texto
     .replace(FORMULA, (_, a: string | undefined, b: string | undefined) => a ?? b ?? "")
-    .replace(SUBRAYADO, "$1");
+    .replace(SUBRAYADO, "$1")
+    .replace(CURSIVA, "$1");
 }
+
+/** Palabras en cursiva dentro del enunciado se escriben entre «<i>» y «</i>». */
+export const CURSIVA = /<i>([^<]+)<\/i>/g;
 
 /** Palabras que la prueba original subraya se escriben entre «<u>» y «</u>». */
 export const SUBRAYADO = /<u>([^<]+)<\/u>/g;

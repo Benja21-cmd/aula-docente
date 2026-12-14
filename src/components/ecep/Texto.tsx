@@ -1,5 +1,28 @@
 import { Fragment } from "react";
-import { partesConFormulas, partesConSubrayado, tieneFormulas, useKatex } from "@/lib/matematica";
+import {
+  CURSIVA,
+  partesConFormulas,
+  partesConSubrayado,
+  tieneFormulas,
+  useKatex,
+} from "@/lib/matematica";
+
+/** Un tramo de texto con las palabras que la prueba original pone en cursiva, si las hay. */
+function ConCursiva({ texto }: { texto: string }) {
+  const partes: React.ReactNode[] = [];
+  let ultimo = 0;
+  for (const m of texto.matchAll(CURSIVA)) {
+    const i = m.index ?? 0;
+    if (i > ultimo) partes.push(texto.slice(ultimo, i));
+    partes.push(<em key={i}>{m[1]}</em>);
+    ultimo = i + m[0].length;
+  }
+  if (ultimo === 0) return <>{texto}</>;
+  if (ultimo < texto.length) partes.push(texto.slice(ultimo));
+  return (
+    <>{partes.map((x, k) => (typeof x === "string" ? <Fragment key={k}>{x}</Fragment> : x))}</>
+  );
+}
 
 /** Un tramo de texto con las palabras que la prueba original subraya, si las hay. */
 function ConSubrayado({ texto }: { texto: string }) {
@@ -11,7 +34,7 @@ function ConSubrayado({ texto }: { texto: string }) {
             {p.valor}
           </u>
         ) : (
-          <Fragment key={i}>{p.valor}</Fragment>
+          <ConCursiva key={i} texto={p.valor} />
         ),
       )}
     </>
