@@ -4,7 +4,6 @@ import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
-  DropdownMenuLabel,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { copiar, enlaceDelSitio, TEXTO_SITIO } from "@/lib/compartirSitio";
@@ -94,24 +93,26 @@ export function BotonCompartir() {
           </span>
         </button>
       </DropdownMenuTrigger>
-      <DropdownMenuContent align="end" className="w-auto rounded-xl p-2 shadow-none">
-        <DropdownMenuLabel className="px-2 pb-1 text-xs font-semibold text-muted-foreground">
-          Compartir DeProfe!
-        </DropdownMenuLabel>
+      <DropdownMenuContent
+        align="end"
+        aria-label="Compartir DeProfe!"
+        className="w-auto rounded-xl p-1.5 shadow-none"
+      >
         <div className="flex gap-1">
           {opciones.map((o) => (
             <DropdownMenuItem
               key={o.id}
+              aria-label={o.nombre}
+              title={o.nombre}
               onSelect={() => abrir(o.url(enlaceDelSitio()))}
-              className="w-[4.25rem] flex-col gap-1.5 rounded-lg px-1 py-2 text-xs font-semibold"
+              className="h-11 w-11 justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
             >
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-highlight-soft text-highlight">
-                {o.icono}
-              </span>
-              {o.nombre}
+              {o.icono}
             </DropdownMenuItem>
           ))}
           <DropdownMenuItem
+            aria-label={copiado ? "Enlace copiado" : "Copiar enlace"}
+            title={copiado ? "¡Enlace copiado!" : "Copiar enlace"}
             onSelect={async (e) => {
               e.preventDefault();
               if (await copiar(enlaceDelSitio())) {
@@ -120,16 +121,13 @@ export function BotonCompartir() {
                 temporizador.current = setTimeout(() => setCopiado(false), 2000);
               }
             }}
-            className="w-[4.25rem] flex-col gap-1.5 rounded-lg px-1 py-2 text-xs font-semibold"
+            className="h-11 w-11 justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
           >
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-highlight-soft text-highlight">
-              {copiado ? (
-                <Check className="h-5 w-5" aria-hidden="true" />
-              ) : (
-                <Link2 className="h-5 w-5" aria-hidden="true" />
-              )}
-            </span>
-            {copiado ? "¡Listo!" : "Copiar"}
+            {copiado ? (
+              <Check className="h-5 w-5" aria-hidden="true" />
+            ) : (
+              <Link2 className="h-5 w-5" aria-hidden="true" />
+            )}
           </DropdownMenuItem>
         </div>
       </DropdownMenuContent>
