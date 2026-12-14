@@ -754,7 +754,7 @@ function Rindiendo({
         </span>
         {nombreEsp && (
           <span
-            className="ml-auto hidden min-w-0 max-w-[40%] items-center gap-2.5 rounded-full bg-highlight-soft py-2 pr-5 pl-4 text-base font-bold text-highlight sm:inline-flex md:absolute md:left-1/2 md:ml-0 md:-translate-x-1/2"
+            className="ml-auto hidden min-w-0 max-w-[40%] items-center gap-2.5 rounded-full bg-highlight py-2 pr-5 pl-4 text-base font-bold text-highlight-foreground shadow-sm sm:inline-flex md:absolute md:left-1/2 md:ml-0 md:-translate-x-1/2"
             title={nombreEsp}
           >
             <GraduationCap className="h-5 w-5 shrink-0" aria-hidden="true" />
@@ -775,7 +775,7 @@ function Rindiendo({
 
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
         {nombreEsp && (
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-highlight-soft py-1 pr-3 pl-2.5 text-sm font-bold text-highlight sm:hidden">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-highlight py-1 pr-3 pl-2.5 text-sm font-bold text-highlight-foreground sm:hidden">
             <GraduationCap className="h-4 w-4 shrink-0" aria-hidden="true" />
             {nombreEsp}
           </span>
