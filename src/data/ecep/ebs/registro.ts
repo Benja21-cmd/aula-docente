@@ -50,7 +50,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "mcc",
     explicaciones: true,
   },
-  { id: "filosofia-media", slug: "filosofia-media", prefijo: "mfl", explicaciones: false },
+  { id: "filosofia-media", slug: "filosofia-media", prefijo: "mfl", explicaciones: true },
   { id: "fisica-media", slug: "fisica-media", prefijo: "mfs", explicaciones: false },
   { id: "frances-media", slug: "frances-media", prefijo: "mfr", explicaciones: true },
   { id: "historia-media", slug: "historia-media", prefijo: "mhi", explicaciones: false },

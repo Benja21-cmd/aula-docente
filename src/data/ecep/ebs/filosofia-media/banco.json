@@ -6494,16 +6494,17 @@
     "n": 29,
     "a": "intro",
     "m": "t",
-    "c": 2,
+    "c": 3,
     "img": ["/ecep/eb-filosofia-media/q/2024-29.webp"],
-    "v": "ok",
+    "v": "corregida",
     "s": "Lea el siguiente razonamiento:\nTodo animal respira. Todo ser humano es animal. Luego, todo ser humano respira.\n¿Qué tipo de inferencia es la presentada en el enunciado?",
     "o": [
       "Inferencia lógica.",
       "Inferencia hipotética.",
       "Inferencia inductiva.",
       "Inferencia deductiva."
-    ]
+    ],
+    "obs": "La clave publicada marca C (inductiva), pero un silogismo que va de premisas universales a una conclusión necesaria es un razonamiento deductivo. Aquí se usa D."
   },
   {
     "id": "mfl-2024-30",
@@ -6751,16 +6752,17 @@
     "n": 45,
     "a": "epistemologia",
     "m": "t",
-    "c": 2,
+    "c": 0,
     "img": ["/ecep/eb-filosofia-media/q/2024-45.webp"],
-    "v": "ok",
+    "v": "corregida",
     "s": "El filósofo Mario Bunge sostiene que, para entender el mundo, el ser humano establece un mundo artificial a través de la ciencia.\n¿Qué caracteriza esta idea del autor?",
     "o": [
       "Un conocimiento racional y verificable, por tanto, falible.",
       "Un conocimiento racional infalible, exacto.",
       "Un conocimiento racional pero no verificable, inexacto.",
       "Un conocimiento racional centrado en las preguntas y en la comprensión."
-    ]
+    ],
+    "obs": "La clave publicada marca C, pero Bunge caracteriza el conocimiento científico como racional, verificable y por eso falible. Aquí se usa A."
   },
   {
     "id": "mfl-2024-46",
@@ -6768,16 +6770,17 @@
     "n": 46,
     "a": "ontologia",
     "m": "t",
-    "c": 0,
+    "c": 1,
     "img": ["/ecep/eb-filosofia-media/q/2024-46.webp"],
-    "v": "ok",
+    "v": "corregida",
     "s": "En lo que respecta al cambio y movimiento, ¿qué diferencia existe entre los planteamientos de Heráclito y Parménides?",
     "o": [
       "Para Heráclito el mundo está en constantes transformaciones, mientras que para Parménides el Ser ha sufrido una única transformación.",
       "Para Heráclito no pueden fijarse los límites de una entidad dado que todo cambia, mientras que para Parménides el Ser es perfecto e inmutable a consecuencia de su propia esencia.",
       "Para Heráclito el río es un aforismo utilizado para explicar el cambio del Ser, mientras que para Parménides el cambio y el movimiento solo son engaños a los sentidos.",
       "Para Heráclito en algún momento vamos a envejecer para luego perecer, mientras que para Parménides ninguno de esos conceptos tan siquiera existe."
-    ]
+    ],
+    "obs": "La clave publicada marca A, pero esa alternativa dice que para Parménides el Ser sufre una transformación, lo que contradice su inmovilismo. Aquí se usa B."
   },
   {
     "id": "mfl-2024-47",
