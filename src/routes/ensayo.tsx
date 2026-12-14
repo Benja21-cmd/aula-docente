@@ -244,12 +244,22 @@ function Ensayo({
     });
   };
 
+  const empezarAnio = (anio: number) => {
+    setRendido(null);
+    setActivo({
+      origen: { tipo: "anio", anio },
+      preguntas: c.puntuables.filter((q) => q.y === anio).sort((a, b) => a.n - b.n),
+      ordenes: {},
+    });
+  };
+
   if (rendido) {
     return (
       <Resultados
         {...rendido}
         c={c}
         alSiguiente={empezarGuiado}
+        alAnio={empezarAnio}
         alReiniciar={() => {
           setRendido(null);
           setActivo(null);
@@ -279,13 +289,7 @@ function Ensayo({
       alEmpezarGuiado={empezarGuiado}
       ultimo={progreso.ensayos[0]}
       alVerUltimo={ultimo ? verUltimo : undefined}
-      alEmpezarAnio={(anio) =>
-        setActivo({
-          origen: { tipo: "anio", anio },
-          preguntas: c.puntuables.filter((q) => q.y === anio).sort((a, b) => a.n - b.n),
-          ordenes: {},
-        })
-      }
+      alEmpezarAnio={empezarAnio}
     />
   );
 }
@@ -885,6 +889,7 @@ function Resultados({
   tiempos,
   vista,
   alSiguiente,
+  alAnio,
   alReiniciar,
 }: Sesion & {
   c: Contenido;
@@ -894,6 +899,7 @@ function Resultados({
   /** Si se está volviendo a ver un ensayo ya guardado: no se guarda otra vez. */
   vista?: { fecha: number; anterior: EnsayoGuardado | undefined; aproximado?: boolean };
   alSiguiente: () => void;
+  alAnio: (anio: number) => void;
   alReiniciar: () => void;
 }) {
   const progreso = delEspecialidad(useProgreso(), c.id);
@@ -1201,6 +1207,28 @@ function Resultados({
               Trae {previa.falladas} que fallaste y {previa.nuevas} nuevas
               {previa.repaso ? `, más ${previa.repaso} de repaso` : ""}.
             </p>
+          )}
+          {c.anios.length > 0 && (
+            <div className="space-y-2 pt-1">
+              <p className="text-sm font-semibold">
+                ¿Prefieres una prueba oficial completa de un año?
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {c.anios
+                  .slice()
+                  .reverse()
+                  .map((y) => (
+                    <Button
+                      key={y}
+                      variant="outline"
+                      className="h-10 px-4 text-sm font-semibold"
+                      onClick={() => alAnio(y)}
+                    >
+                      Prueba {y}
+                    </Button>
+                  ))}
+              </div>
+            </div>
           )}
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-semibold">
             <button
