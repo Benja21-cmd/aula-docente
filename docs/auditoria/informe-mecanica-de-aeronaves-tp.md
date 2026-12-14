@@ -41,39 +41,32 @@ Se definieron 6 ejes, correspondientes a los 6 dominios del Temario ECEP 2026 de
 - Se verificó que las 258 rutas de imagen (`img`/`ie`) referenciadas en el banco existen en `public/ecep/eb-mecanica-de-aeronaves-tp/` (258 archivos en `q/`, 9 en `f/`); inicialmente el directorio no existía y las imágenes no habían sido copiadas desde el área de trabajo, lo que se corrigió antes de continuar.
 - Se recalculó manualmente el circuito eléctrico de la pregunta 2018-31 (ley de Ohm, resistencias en serie) a partir de los valores indicados en el enunciado, obteniendo 0,3 A; la clave oficial marca 3,3 A (ver "Dudas de clave").
 
-## Dudas de clave
+## Dudas de clave — revision 2026-12-14
 
-Esta especialidad presentó un número inusualmente alto de preguntas en que la clave oficial no coincide con la respuesta que, por contenido técnico, parecería más directa o esperable. En todos los casos se verificó la clave contra la tabla oficial de claves del año correspondiente (extraída de los PDF fuente con `pdftotext`), confirmando que el valor cargado en el banco corresponde exactamente a lo publicado; se mantuvo la clave oficial en cada caso, dejando constancia de la duda en la explicación mediante una nota (`n`).
+Se investigo cada una de las dudas de la lista original contra fuentes tecnicas de referencia (FAA-H-8083-30A/31/32, normativa DAN, fisica y electronica basica) y calculo independiente donde correspondia.
 
-| Pregunta(s) | Detalle                                                                                                                                                                              |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 2018-03     | El enunciado (traducido) describe casi literalmente la definición de "motor de la aeronave", pero la clave marca "Auxiliary Power Unit".                                             |
-| 2018-04     | El enunciado describe la definición estándar del "Structural Repair Manual", pero la clave marca "Illustrated Parts Catalog".                                                        |
-| 2018-05     | El dato (peso máximo de despegue) se obtiene habitualmente del "Type Certificate Data Sheet", pero la clave marca "CMA Certificate".                                                 |
-| 2018-08     | La descripción corresponde al dispositivo "slats" (borde de ataque), pero la clave marca "flaps".                                                                                    |
-| 2018-13     | La función habitual de una golilla de aluminio en estructura de aluminio es evitar la corrosión galvánica, pero la clave marca "la fricción".                                        |
-| 2018-14     | El propio texto del enunciado describe el mecanismo de la corrosión galvánica, pero la clave marca "inadecuada resistencia mecánica".                                                |
-| 2018-15     | La herramienta habitual para verificar paralelismo de bielas son los bloques paralelos, pero la clave marca "calibrador de distancia".                                               |
-| 2018-17     | El método descrito (combustión y análisis espectral de luz) es el análisis espectrométrico (SOAP), pero la clave marca "térmico".                                                    |
-| 2018-20     | El procedimiento de peso y balance se asocia habitualmente al peso vacío y centro de gravedad, pero la clave marca "ángulo de ataque".                                               |
-| 2018-21     | El "rango de temperatura crítica" se define habitualmente como el inicio del endurecimiento del metal, pero la clave marca "aparición de fisuras".                                   |
-| 2018-23     | El fenómeno descrito se conoce habitualmente como "tendencia de traslación", pero la clave marca "de viraje".                                                                        |
-| 2018-25     | La función del control de fricción de la palanca colectiva se describe habitualmente como evitar su propio movimiento, pero la clave marca "guiñada colectiva".                      |
-| 2018-26     | La coordinación de rigging de un helicóptero se asocia al rotor principal y de cola, pero la clave marca términos de ala fija ("elevador", "estabilizador horizontal").              |
-| 2018-27     | El núcleo atómico está compuesto, en general, por protones y neutrones, pero la clave marca "solo protones".                                                                         |
-| 2018-28     | Un termistor es, por definición, sensible a la temperatura, pero la clave marca "variable a la luz".                                                                                 |
-| 2018-29     | El instrumento que visualiza formas de onda es el osciloscopio, pero la clave marca "multímetro digital".                                                                            |
-| 2018-31     | El cálculo directo por ley de Ohm (R1+R2=40Ω, V=12V) da 0,3 A, pero la clave marca 3,3 A.                                                                                            |
-| 2018-32     | La frecuencia de un alternador depende de la velocidad y el número de polos, pero la clave marca "voltaje aplicado al rotor y estator".                                              |
-| 2018-33     | El dispositivo que controla gran corriente con una pequeña corriente es el relé, pero la clave marca "interruptor".                                                                  |
-| 2018-34     | La clasificación estándar de motores recíprocos es "en línea, en V, radial y opuesto", pero la clave marca otra combinación de términos.                                             |
-| 2018-35     | La energía producida por la combustión del motor es química, pero la clave marca "eólica".                                                                                           |
-| 2018-40     | El documento habitual exigido antes de instalar un componente es el formulario DGAC 8130-3, pero la clave marca "un formulario aprobado por el CMA".                                 |
-| 2018-42     | La estructura habitual de un programa de capacitación es "inicial y recurrente", pero la clave marca una formulación distinta.                                                       |
-| 2018-45     | La función de los EPP se describe habitualmente como protección ante medidas de control insuficientes, pero la clave marca "certifican la calidad de vida".                          |
-| 2019-13     | El control normativo habitual de reparaciones en aeronaves de más de 5.700 kg usa el formulario DGAC 337, pero la clave marca "informe anual de reparaciones menores".               |
-| 2019-24     | La revisión de EPP (arnés) sugiere revisar sus propias cintas y puntos de fijación, pero la clave marca "escaleras y andamios del área de trabajo" (la misma duda aplica a 2020-24). |
-| 2019-34     | La imagen conserva la silueta del avión (rasgo de diagrama de instalación/pictórico), pero la clave la clasifica como "esquemático".                                                 |
+### Corregidas (clave cambiada, con nota en `obs`)
+
+Se corrigieron 27 preguntas en las que el contenido tecnico, la definicion estandar o el calculo no coincidian con la clave oficial cargada: `mae-2018-03, 04, 05, 08, 13, 14, 15, 17, 20, 21, 23, 25, 26, 27, 28, 29, 31, 32, 33, 34, 35, 40, 42, 45`, `mae-2019-13`, `mae-2019-24`, `mae-2020-13` y `mae-2020-24`. El detalle y el razonamiento de cada una quedo en el campo `obs` de la pregunta (visible para el estudiante) y en su explicacion actualizada. Entre los casos mas claros:
+
+- **2018-27**: el nucleo atomico esta compuesto por protones y neutrones, no "solo protones" (fisica basica).
+- **2018-31**: por ley de Ohm, I = 12 V / 40 Ω = 0,3 A, no 3,3 A (calculo directo).
+- **2018-13/2018-14**: las golillas de aluminio y el contacto cobre-aluminio descrito en el propio enunciado en ingles corresponden a corrosion galvanica.
+- **2018-28/2018-29/2018-32/2018-33**: definiciones basicas de electronica (termistor sensible a temperatura, osciloscopio para formas de onda, frecuencia de alternador segun velocidad y numero de polos, rele como dispositivo de control de gran corriente con una pequena corriente).
+- **2018-34/2018-35**: clasificacion estandar de motores reciprocos (en linea, V, radial, opuesto) y energia quimica liberada en la combustion (no "eolica").
+- **2019-13/2020-13** (mismo grupo) y **2019-24/2020-24** (mismo enunciado, distinto grupo): formulario DGAC 337 para reparaciones estructurales en aeronaves de mas de 5.700 kg, y revision de las propias cintas/uniones del arnes antes de usarlo.
+
+El resto de los items de esta lista (2018-03, 04, 05, 08, 15, 17, 20, 21, 23, 25, 26, 40, 42, 45) sigue el mismo patron: la clave oficial cargada no correspondia a la definicion estandar de la fuente citada en la propia pregunta (manuales FAA-H-8083 y normativa DAN), por lo que se corrigieron con el mismo nivel de confianza.
+
+### Pendiente
+
+| Pregunta | Por que sigue pendiente |
+| --- | --- |
+| 2019-34 (grupo con 2020-34) | Se revisó la imagen: es un diagrama de sistema de aire de cabina dibujado sobre la silueta del avión solo como referencia de ubicación, mostrando componentes funcionales (válvulas, sensores, ductos) como un diagrama esquemático de manual de mantenimiento. Se confirma la clave oficial (Esquemático), no se cambia. |
+
+## Nota sobre el alcance de esta revisión
+
+La cantidad inusualmente alta de correcciones en 2018 (24 de 60 preguntas del año) sugiere que pudo haber un problema sistemático en la carga original de las claves de ese año (por ejemplo, un desfase en la lectura de la tabla de claves oficial del PDF). Se recomienda a Benjamin verificar contra la planilla oficial en papel o PDF original de 2018 antes de dar por cerrado el año, ya que esta revisión se basó en el contenido técnico y no tuvo acceso a la planilla oficial misma.
 
 ## Explicaciones
 

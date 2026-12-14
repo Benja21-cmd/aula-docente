@@ -1009,7 +1009,7 @@
     "n": 3,
     "a": "ingles",
     "m": "t",
-    "c": 2,
+    "c": 3,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-03.webp"],
     "v": "ok",
     "s": "“It is the main power source, it is used to move the aircraft, and includes all the components that belong to it, except the propeller”. Which of the following options is described in the previous sentence?",
@@ -1018,7 +1018,8 @@
       "Thrust Digital Engine Control.",
       "Auxiliary Power Unit.",
       "Aircraft Engine. Fuente: DAR 08, Reglamento de Aeronavegabilidad"
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: La definición (“fuente principal de poder, usada para mover la aeronave, que incluye todos sus componentes excepto la hélice”) corresponde al motor de la aeronave (Aircraft Engine), no a la APU, que es una fuente de poder auxiliar y no la fuente principal de propulsión. Por lo tanto, la alternativa correcta es D, no la C (Auxiliary Power Unit.) de la planilla oficial."
   },
   {
     "id": "mae-2018-04",
@@ -1026,7 +1027,7 @@
     "n": 4,
     "a": "ingles",
     "m": "t",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-04.webp"],
     "v": "ok",
     "s": "“This manual carries detail information for the technician concerning an aircraft’s primary and secondary structure, criteria for evaluating the severity of the detected damage, determining the feasibility of a repair, and alignment/inspection information” In which of the following technical publications is defined the previous paragraph?",
@@ -1035,7 +1036,8 @@
       "Aircraft Maintenance Manual (AMM)",
       "Structural Repair Manual (SRM)",
       "Illustrated Parts catalog (IPC). Fuente: FAA-H-8083-30A, Chapter 2, page 2-38"
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: La descripción (información sobre estructura primaria y secundaria, criterios para evaluar daños y factibilidad de reparación) corresponde al Structural Repair Manual (SRM), no al catálogo ilustrado de partes (IPC), que solo lista componentes y números de parte. Por lo tanto, la alternativa correcta es C, no la D (Illustrated Parts catalog (IPC).) de la planilla oficial."
   },
   {
     "id": "mae-2018-05",
@@ -1043,7 +1045,7 @@
     "n": 5,
     "a": "ingles",
     "m": "t",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-05.webp"],
     "v": "ok",
     "s": "Which of the following options can provide the maximum take-off weight of an aircraft?",
@@ -1052,7 +1054,8 @@
       "Special Flight Permission.",
       "Export Certificate.",
       "CMA Certificate. Fuente: FAA-8083-30A, Chapter 2, page 2-33."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: El peso máximo de despegue de una aeronave se obtiene del Type Certificate Data Sheet (TCDS), el documento oficial que fija los límites de certificación del modelo; el 'CMA Certificate' no corresponde a esa función. Por lo tanto, la alternativa correcta es A, no la D (CMA Certificate.) de la planilla oficial."
   },
   {
     "id": "mae-2018-06",
@@ -1094,7 +1097,7 @@
     "n": 8,
     "a": "fundamentos",
     "m": "t",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-08.webp"],
     "v": "ok",
     "s": "Considerando los diferentes dispositivos o mecanismos que influyen en la generación de sustentación a baja velocidad de un avión. Existe uno, ubicado delante de los alerones, que permite que el aire fluya desde la parte inferior del ala hacia la parte superior evitando que el aire de la capa límite se vuelva turbulento y se separe del ala. Considerando estas características, ¿a cuál de estos dispositivos o mecanismos nos referimos?",
@@ -1103,7 +1106,8 @@
       "A los Slats.",
       "A los Flaps.",
       "A los Spoilers. Fuente:  Aviation Maintenance Technician Handbook-General, FAA-H-8083-30A, Chapter 5 and page 5-47."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: La descripción (dispositivo ubicado delante de los alerones que permite que el aire fluya desde la parte inferior hacia la superior del ala, evitando que la capa límite se separe) corresponde a los slats, dispositivos de borde de ataque; los flaps se usan para aumentar la curvatura del ala y no cumplen esa función de reenergizar la capa límite. Por lo tanto, la alternativa correcta es B, no la C (A los Flaps.) de la planilla oficial."
   },
   {
     "id": "mae-2018-09",
@@ -1179,7 +1183,7 @@
     "n": 13,
     "a": "mantenimiento",
     "m": "t",
-    "c": 0,
+    "c": 3,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-13.webp"],
     "v": "ok",
     "s": "De acuerdo a las técnicas estándares, las golillas de aluminio son usadas bajo las cabezas de los pernos o de las tuercas, cuando son instalados en estructuras de aleación de aluminio, en particular, ¿Qué evita su instalación?",
@@ -1188,7 +1192,8 @@
       "La tensión.",
       "El desgaste.",
       "La corrosión. Fuente: FAA-H-8083-30A, página 7-40"
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: Una golilla de aluminio bajo las cabezas de pernos o tuercas, instalada en estructuras de aleación de aluminio, evita el contacto directo entre metales distintos y, con ello, la corrosión galvánica; no cumple una función relacionada con la fricción. Por lo tanto, la alternativa correcta es D, no la A (La fricción.) de la planilla oficial."
   },
   {
     "id": "mae-2018-14",
@@ -1196,7 +1201,7 @@
     "n": 14,
     "a": "fundamentos",
     "m": "t",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-14.webp"],
     "v": "ok",
     "s": "The use of copper rivets in aircraft repair is limited. Copper rivets can be used only on copper alloys or nonmetallic materials such as leather. If a copper rivet is inserted into an aluminum-alloy structure, two dissimilar metals are brought in contact with each other. Remember, all metals possess a small electrical potential. Dissimilar metals in contact with each other in the presence of moisture cause an electrical current to flow between them and chemical byproducts to be formed. Principally, this results in the deterioration of one of the metals.\nFuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 7 page 7-56.\nDe acuerdo con la información entregada, si un daño en un recubrimiento de aluminio del ala es reparado con remaches de cobre, sin consultar al fabricante de la aeronave, ¿Qué problema podría causar el uso de este sujetador?",
@@ -1205,7 +1210,8 @@
       "Generación de corrosión galvánica.",
       "Inadecuada resistencia mecánica.",
       "Excesiva resistencia mecánica."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: El propio enunciado describe el mecanismo clásico de la corrosión galvánica: metales distintos en contacto, en presencia de humedad, generan una corriente eléctrica y productos químicos que deterioran uno de los metales. Por lo tanto, la alternativa correcta es B, no la C (Inadecuada resistencia mecánica.) de la planilla oficial."
   },
   {
     "id": "mae-2018-15",
@@ -1213,7 +1219,7 @@
     "n": 15,
     "a": "mantenimiento",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-15.webp"],
     "v": "ok",
     "s": "Durante una verificación de un cuadramiento y paralelismo del conjunto de las bielas, y considerando las técnicas estándares establecidas en el manual de mantenimiento del motor, ¿qué herramienta debería ocupar?",
@@ -1222,7 +1228,8 @@
       "Medidores de espesor.",
       "Bloques paralelos.",
       "Llaves de corona. Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 2 página 10-"
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: Para verificar el cuadramiento y paralelismo de un conjunto de bielas, la técnica estándar usa bloques paralelos, no un calibrador de distancia. Por lo tanto, la alternativa correcta es C, no la A (Calibrador de distancia.) de la planilla oficial."
   },
   {
     "id": "mae-2018-16",
@@ -1247,7 +1254,7 @@
     "n": 17,
     "a": "mantenimiento",
     "m": "t",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-17.webp"],
     "v": "ok",
     "s": "Es un procedimiento utilizado en el mantenimiento preventivo de los motores de aviación, en el cual se quema una muestra de aceite y se analiza la composición de la longitud de onda de la luz resultante, en el cual cada elemento químico produce un tipo de luz e indica la cantidad de partes del elemento por millón existentes en la muestra de aceite. En relación con lo expuesto, ¿cómo denomina a este método?",
@@ -1256,7 +1263,8 @@
       "Físico-químico.",
       "Combinado",
       "Térmico. Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 1 página G-25."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: Quemar una muestra de aceite y analizar la longitud de onda de la luz resultante, para determinar la cantidad de partes por millón de cada elemento, es el método de análisis espectrométrico (SOAP), no un método térmico. Por lo tanto, la alternativa correcta es A, no la D (Térmico.) de la planilla oficial."
   },
   {
     "id": "mae-2018-18",
@@ -1298,7 +1306,7 @@
     "n": 20,
     "a": "fundamentos",
     "m": "t",
-    "c": 0,
+    "c": 1,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-20.webp"],
     "v": "ok",
     "s": "Tanto la autoridad aeronáutica como los fabricantes establecen el requisito de efectuar el procedimiento de peso y balance a las aeronaves cada vez que es sometida a una alteración o modificación. ¿Cuál de las siguientes alternativas justifica este procedimiento?",
@@ -1307,7 +1315,8 @@
       "Permite identificar el peso vacío de la aeronave y la ubicación del centro de gravedad.",
       "Permite identificar la intercepción de los ejes longitudinal, vertical y lateral de una aeronave",
       "Permite identificar el ángulo diedro formado entre las alas y el fuselaje de la aeronave en el despegue. Fuente: FAA-8083-30A, página 6-2."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: El procedimiento de peso y balance permite identificar el peso vacío de la aeronave y la ubicación de su centro de gravedad, no el ángulo de ataque, que es un concepto aerodinámico distinto. Por lo tanto, la alternativa correcta es B, no la A (Permite identificar el ángulo de ataque de la aeronave con relación al viento relativo.) de la planilla oficial."
   },
   {
     "id": "mae-2018-21",
@@ -1315,7 +1324,7 @@
     "n": 21,
     "a": "mantenimiento",
     "m": "t",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-21.webp"],
     "v": "ok",
     "s": "¿Qué entiende por “Rango de Temperatura Crítica” de un metal ferroso?",
@@ -1324,7 +1333,8 @@
       "Temperatura donde aparecen las primeras fisuras del material ferroso.",
       "Temperatura a la cual comienza el endurecimiento del metal ferroso.",
       "Temperatura de fusión de un metal ferroso. Fuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 7 page 7-19."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: El rango de temperatura crítica de un metal ferroso es la temperatura a la cual comienza el endurecimiento del metal (rango de transformación), no la temperatura en que aparecen fisuras. Por lo tanto, la alternativa correcta es C, no la B (Temperatura donde aparecen las primeras fisuras del material ferroso.) de la planilla oficial."
   },
   {
     "id": "mae-2018-22",
@@ -1349,7 +1359,7 @@
     "n": 23,
     "a": "fundamentos",
     "m": "t",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-23.webp"],
     "v": "ok",
     "s": "Durante el vuelo estacionario, de un helicóptero, el rotor principal tiende a desplazarse o moverse en la dirección del empuje del rotor de cola. En particular. ¿Cómo se denomina esta tendencia?",
@@ -1358,7 +1368,8 @@
       "De rotación.",
       "De alabeo.",
       "De viraje. Fuente: FAA-H-8083-31, Aviation Maintenance Technician Handbook Airframe Volume 1, Capitulo 2, Pág. 2-22"
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: La tendencia del rotor principal de un helicóptero a desplazarse en la dirección del empuje del rotor de cola se denomina tendencia de traslación, no tendencia de viraje. Por lo tanto, la alternativa correcta es A, no la D (De viraje.) de la planilla oficial."
   },
   {
     "id": "mae-2018-24",
@@ -1383,7 +1394,7 @@
     "n": 25,
     "a": "mantenimiento",
     "m": "t",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-25.webp"],
     "v": "ok",
     "s": "La palanca colectiva del helicóptero determina los cambios de paso de las palas del rotor principal, también posee un control de fricción ajustable por el piloto. ¿Cuál es la función de este control?",
@@ -1392,7 +1403,8 @@
       "Ayuda a evitar el movimiento involuntario del alabeo colectivo.",
       "Ayuda a evitar el movimiento involuntario del cabeceo colectivo.",
       "Ayuda a evitar el movimiento involuntario del guiñada colectiva. Fuente: FAA-H-8083-31, Aviation Maintenance Technician Handbook Airframe Volume 1, Capitulo 2, Pág. 2-29"
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: El control de fricción de la palanca colectiva ayuda a evitar el movimiento involuntario de la propia palanca (su seguro colectivo); 'guiñada colectiva' no corresponde a un movimiento real de la palanca colectiva. Por lo tanto, la alternativa correcta es A, no la D (Ayuda a evitar el movimiento involuntario del guiñada colectiva.) de la planilla oficial."
   },
   {
     "id": "mae-2018-26",
@@ -1400,7 +1412,7 @@
     "n": 26,
     "a": "mantenimiento",
     "m": "t",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-26.webp"],
     "v": "ok",
     "s": "Durante el ajuste (rigging) a los controles de vuelo de un helicóptero se deben regular y coordinar sus movimientos En consecuencia, ¿Qué componentes debieran ser regulados?",
@@ -1409,7 +1421,8 @@
       "El elevador, el estabilizador horizontal y las palas del rotor principal.",
       "El timón de dirección, el estabilizador vertical y el colector.",
       "El estabilizador vertical, estabilizador horizontal y colector. Fuente: FAA-H-8083-31, Aviation Maintenance Technician Handbook Airframe     Volume 1, Capitulo 2, Pág. 2-26"
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: El rigging de los controles de vuelo de un helicóptero coordina el rotor principal y sus controles con el rotor de cola y sus controles; los términos de ala fija (elevador, estabilizador horizontal) no se aplican a un helicóptero. Por lo tanto, la alternativa correcta es A, no la B (El elevador, el estabilizador horizontal y las palas del rotor principal.) de la planilla oficial."
   },
   {
     "id": "mae-2018-27",
@@ -1417,7 +1430,7 @@
     "n": 27,
     "a": "mantenimiento",
     "m": "t",
-    "c": 2,
+    "c": 0,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-27.webp"],
     "v": "ok",
     "s": "Qué elemento/s que compone/n el núcleo de un átomo:",
@@ -1426,7 +1439,8 @@
       "Neutrones y Electrónes.",
       "Solo Protones.",
       "Solo Neutrones. Fuente: FAA-H-8083-30 A, Capitulo 12, página 12-2."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: El núcleo de un átomo está compuesto por protones y neutrones; los electrones orbitan fuera del núcleo. Por lo tanto, la alternativa correcta es A, no la C (Solo Protones.) de la planilla oficial."
   },
   {
     "id": "mae-2018-28",
@@ -1434,7 +1448,7 @@
     "n": 28,
     "a": "mantenimiento",
     "m": "t",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-28.webp"],
     "v": "ok",
     "s": "¿Qué tipo de resistencia es un thermistor?",
@@ -1443,7 +1457,8 @@
       "Resistencia variable a la luz.",
       "Resistencia sensible a la temperatura.",
       "Resistencia sensible a la presión. Fuente: FAA-H-8083-30 A, Capitulo 12, página 12-29."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: Un termistor es, por definición, una resistencia sensible a la temperatura (su resistencia varía con ella), no a la luz. Por lo tanto, la alternativa correcta es C, no la B (Resistencia variable a la luz.) de la planilla oficial."
   },
   {
     "id": "mae-2018-29",
@@ -1451,7 +1466,7 @@
     "n": 29,
     "a": "mantenimiento",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-29.webp"],
     "v": "ok",
     "s": "De los siguientes instrumentos utilizados para efectuar mediciones eléctricas, ¿cual permite ver y cuantificar las características de las formas de una onda en una señal eléctrica?",
@@ -1460,7 +1475,8 @@
       "Capacitómetro.",
       "Osciloscopio.",
       "Amperímetro. Fuente: FAA-H-8083-30A Capítulo 12, página 12-78"
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: El instrumento que permite ver y cuantificar la forma de una onda en una señal eléctrica es el osciloscopio, no el multímetro digital. Por lo tanto, la alternativa correcta es C, no la A (Multímetro digital.) de la planilla oficial."
   },
   {
     "id": "mae-2018-30",
@@ -1485,7 +1501,7 @@
     "n": 31,
     "a": "mantenimiento",
     "m": "t",
-    "c": 2,
+    "c": 0,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-31.webp"],
     "v": "ok",
     "s": "Dos resistencias en serie, R1= 10 ohms y R2= 30 ohms, se conectan a una fuente de poder de 12 volts DC. Aplicando la ley de ohm se puede concluir que:",
@@ -1494,7 +1510,8 @@
       "I =  3 Amp.",
       "I = 3,3 Amp.",
       "I = 30 Amp. Fuente: FAA-H-8083-30 A capítulo 12 página 12-35"
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: Aplicando la ley de Ohm con R1 + R2 = 40 Ω y V = 12 V: I = 12 ÷ 40 = 0,3 A. Por lo tanto, la alternativa correcta es A, no la C (I = 3,3 Amp.) de la planilla oficial."
   },
   {
     "id": "mae-2018-32",
@@ -1502,7 +1519,7 @@
     "n": 32,
     "a": "mantenimiento",
     "m": "t",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-32.webp"],
     "v": "ok",
     "s": "¿De qué factores depende la frecuencia del voltaje de un alternador?",
@@ -1511,7 +1528,8 @@
       "La velocidad de rotación y el número de polos.",
       "El voltaje aplicado al rotor como al estator.",
       "El voltaje y frecuencia aplicada al estator. Fuente: FAA-H-8030-30 A Pág. 12-159"
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: La frecuencia del voltaje de un alternador depende de la velocidad de rotación y el número de polos, no del voltaje aplicado al rotor y al estator. Por lo tanto, la alternativa correcta es B, no la C (El voltaje aplicado al rotor como al estator.) de la planilla oficial."
   },
   {
     "id": "mae-2018-33",
@@ -1519,7 +1537,7 @@
     "n": 33,
     "a": "mantenimiento",
     "m": "t",
-    "c": 2,
+    "c": 3,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-33.webp"],
     "v": "ok",
     "s": "Un dispositivo electromecánico, que con una pequeña cantidad de corriente, puede controlar una gran cantidad de corriente, a qué dispositivo corresponde:",
@@ -1528,7 +1546,8 @@
       "Disyuntor",
       "Interruptor",
       "Relé Fuente: FAA-H-8083-30 A Pág. 12-34"
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: Un dispositivo electromecánico que, con una pequeña cantidad de corriente, controla una gran cantidad de corriente es un relé; un interruptor simple no cumple esa función de control. Por lo tanto, la alternativa correcta es D, no la C (Interruptor) de la planilla oficial."
   },
   {
     "id": "mae-2018-34",
@@ -1536,7 +1555,7 @@
     "n": 34,
     "a": "mantenimiento",
     "m": "t",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-34.webp"],
     "v": "ok",
     "s": "Los motores recíprocos, considerando la disposición de los cilindros con respecto a eje longitudinal del avión, ¿cómo son clasificados?",
@@ -1545,7 +1564,8 @@
       "En paralelo, vertical, radial y oblicuo.",
       "En línea, paralelo, transversal y radial.",
       "En línea, alternativos, paralelos y vertical. Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 1 página 1-4."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: La clasificación estándar de los motores recíprocos, según la disposición de sus cilindros respecto del eje longitudinal del avión, es: en línea, en V, radial y opuesto. Por lo tanto, la alternativa correcta es A, no la B (En paralelo, vertical, radial y oblicuo.) de la planilla oficial."
   },
   {
     "id": "mae-2018-35",
@@ -1553,7 +1573,7 @@
     "n": 35,
     "a": "fundamentos",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-35.webp"],
     "v": "ok",
     "s": "Los motores recíprocos son máquinas que convierten la mezcla de combustible y aire en energía térmica y posteriormente la transforman en empuje para la hélice. En consecuencia, ¿cuál es la energía producida durante este este proceso?",
@@ -1562,7 +1582,8 @@
       "Cinética.",
       "Química",
       "Mecánica. Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 1 página 1-6."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: La combustión de la mezcla de combustible y aire libera la energía química almacenada en el combustible; la energía eólica no guarda relación con un motor de combustión. Por lo tanto, la alternativa correcta es C, no la A (Eolica.) de la planilla oficial."
   },
   {
     "id": "mae-2018-36",
@@ -1638,7 +1659,7 @@
     "n": 40,
     "a": "normativa",
     "m": "t",
-    "c": 2,
+    "c": 0,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-40.webp"],
     "v": "ok",
     "s": "Como supervisor de mantenimiento que efectúa control de calidad en un Centro de Mantenimiento Aeronáutico (CMA), ¿qué documento solicitaría antes de aprobar la instalación de un componente en una aeronave?",
@@ -1647,7 +1668,8 @@
       "Una tarjeta emitida por una estación de reparación.",
       "Un formulario expresamente aprobado por el CMA.",
       "Un certificado emitido por el diseñador del producto. Fuente: Norma aeronáutica DAN 43, capítulo B, párrafo 43.107 (“INSTALACIÓN DE PARTES”), letra (e), página B.5."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: Antes de aprobar la instalación de un componente, el documento estándar exigido es un formulario D.G.A.C. 8130-3 o equivalente (certificado de liberación reconocido internacionalmente), no 'un formulario aprobado por el CMA'. Por lo tanto, la alternativa correcta es A, no la C (Un formulario expresamente aprobado por el CMA.) de la planilla oficial."
   },
   {
     "id": "mae-2018-41",
@@ -1672,7 +1694,7 @@
     "n": 42,
     "a": "normativa",
     "m": "t",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-42.webp"],
     "v": "ok",
     "s": "En un Centro de Mantenimiento Aeronáutico (CMA), se debe diseñar un programa de capacitación para satisfacer los requisitos de capacitación del personal de mantenimiento, ¿En qué consiste este programa?",
@@ -1681,7 +1703,8 @@
       "De una inducción al CMA y una avanzada en aeronave y sistemas de acuerdo  las habilitaciones.",
       "De una instrucción inicial y recurrente para asegurar que obtengan y mantengan las competencias técnicas.",
       "De una instrucción inicial de avión y de metrología para obtener competencias básicas en el tipo de aeronaves. Fuente: Norma aeronáutica DAN 145, Capítulo B, párrafo 145.109 (“REQUISITOS DE CAPACITACIÓN (INSTRUCCIÓN Y ENTRENAMIENTO) DEL PERSONAL DE MANTENIMIENTO”), letra (a), página B.5."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: El programa de capacitación de un CMA consiste en instrucción inicial y recurrente, para asegurar que el personal obtenga y mantenga sus competencias técnicas. Por lo tanto, la alternativa correcta es C, no la D (De una instrucción inicial de avión y de metrología para obtener competencias básicas en el tipo de aeronaves.) de la planilla oficial."
   },
   {
     "id": "mae-2018-43",
@@ -1723,7 +1746,7 @@
     "n": 45,
     "a": "genericas",
     "m": "t",
-    "c": 2,
+    "c": 0,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-45.webp"],
     "v": "ok",
     "s": "¿Para qué sirven los Equipos de Protección Personal (EPP’s)?",
@@ -1732,7 +1755,8 @@
       "Previenen la ocurrencia de enfermedades profesionales causadas por diferentes actividades habituales a los trabajadores.",
       "Certifican la calidad de vida de los trabajadores en determinadas tareas, sin que corran peligros innecesarios.",
       "Previenen los accidentes del trabajo producidos por las actividades laborales cotidianas. Fuente: http://www.achs.cl/portal/Empresas/fichas/Documents/procedimiento-para-equipos-de- proteccion-personal.pdf Preguntas genéricas"
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: Los EPP protegen a los trabajadores cuando las medidas de control ingenieril y administrativas resultan insuficientes frente a los peligros existentes; no 'certifican la calidad de vida' de los trabajadores. Por lo tanto, la alternativa correcta es A, no la C (Certifican la calidad de vida de los trabajadores en determinadas tareas, sin que corran peligros innecesarios.) de la planilla oficial."
   },
   {
     "id": "mae-2018-46",
@@ -2185,7 +2209,7 @@
     "n": 13,
     "a": "normativa",
     "m": "t",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2019-13.webp"],
     "v": "ok",
     "s": "Al terminar una reparación estructural en unos recubrimientos del fuselaje en un avión Boeing modelo 757, que tiene un peso máximo de despegue (PMD) superior a los 5.700 kilogramos, ¿qué acción se requiere para su control de acuerdo con los requerimientos normativos?",
@@ -2196,7 +2220,8 @@
       "Completar un formulario DGAC 8110-3"
     ],
     "g": "mae-r2019-13",
-    "rep": [2019, 2020]
+    "rep": [2019, 2020],
+    "obs": "DeProfe cambió esta respuesta: Para una reparación estructural en una aeronave con peso máximo de despegue superior a 5.700 kg, el control normativo exige completar el formulario DGAC 337, no informar anualmente reparaciones menores. Por lo tanto, la alternativa correcta es C, no la B (Informar anualmente las reparaciones menores a la DGAC.) de la planilla oficial."
   },
   {
     "id": "mae-2019-14",
@@ -2376,7 +2401,7 @@
     "n": 24,
     "a": "mantenimiento",
     "m": "t",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2019-24.webp"],
     "v": "ok",
     "s": "Lea el siguiente caso y responda.\nUn mecánico de mantenimiento de aeronaves debe realizar una inspección visual en un avión Airbus A320, específicamente, en la sección de winglet del ala derecha.  Esta labor considera trabajo en altura y deberá usar un arnés para cuerpo completo como elemento de protección personal.\nRespecto del equipo de protección personal, ¿qué debe revisar el mecánico antes de comenzar el trabajo?",
@@ -2385,7 +2410,8 @@
       "Las cintas y uniones en los puntos de fijación.",
       "Las escaleras y andamios en el área de trabajo.",
       "La superficie y estado general del ala en el avión."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: Antes de usar el arnés, el mecánico debe revisar las propias cintas y uniones del arnés en sus puntos de fijación, no las escaleras y andamios del área de trabajo, que son equipos distintos. Por lo tanto, la alternativa correcta es B, no la C (Las escaleras y andamios en el área de trabajo.) de la planilla oficial."
   },
   {
     "id": "mae-2019-25",
@@ -3208,7 +3234,7 @@
     "n": 13,
     "a": "normativa",
     "m": "t",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2020-13.webp"],
     "v": "ok",
     "s": "Al terminar una reparación estructural en unos recubrimientos del fuselaje en un avión Boeing modelo 757, que tiene un peso máximo de despegue (PMD) superior a los 5.700 kilogramos, ¿qué acción se requiere para su control de acuerdo con los requerimientos normativos?",
@@ -3219,7 +3245,8 @@
       "Completar un formulario DGAC 8110-3"
     ],
     "g": "mae-r2019-13",
-    "rep": [2019, 2020]
+    "rep": [2019, 2020],
+    "obs": "DeProfe cambió esta respuesta: para una reparación estructural en una aeronave con peso máximo de despegue superior a 5.700 kg, el control normativo exige completar el formulario DGAC 337, no informar anualmente reparaciones menores. Por lo tanto, la alternativa correcta es C, no la B (Informar anualmente las reparaciones menores a la DGAC.) de la planilla oficial."
   },
   {
     "id": "mae-2020-14",
@@ -3399,7 +3426,7 @@
     "n": 24,
     "a": "mantenimiento",
     "m": "t",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2020-24.webp"],
     "v": "ok",
     "s": "Lea el siguiente caso y responda.\nRespecto del equipo de protección personal, ¿qué debe revisar el mecánico antes de comenzar el trabajo?",
@@ -3408,7 +3435,8 @@
       "Las cintas y uniones en los puntos de fijación.",
       "Las escaleras y andamios en el área de trabajo.",
       "La superficie y estado general del ala en el avión."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: Antes de usar el arnés, el mecánico debe revisar las propias cintas y uniones del arnés en sus puntos de fijación, no las escaleras y andamios del área de trabajo, que son equipos distintos. Por lo tanto, la alternativa correcta es B, no la C (Las escaleras y andamios en el área de trabajo.) de la planilla oficial."
   },
   {
     "id": "mae-2020-25",
