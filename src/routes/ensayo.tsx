@@ -349,6 +349,7 @@ function Portada({
   const [sel, setSel] = useState<"guiado" | number>(
     anioInicial && c.anios.includes(anioInicial) ? anioInicial : "guiado",
   );
+  const [abierto, setAbierto] = useState(false);
   const diagnostico = progreso.ensayos.length === 0;
   const previa = useMemo(() => vistaPrevia(progreso, c), [progreso, c]);
   const n = sel === "guiado" ? 60 : c.puntuables.filter((q) => q.y === sel).length;
@@ -378,7 +379,10 @@ function Portada({
         type="button"
         role="radio"
         aria-checked={activa}
-        onClick={() => setSel(valor)}
+        onClick={() => {
+          setSel(valor);
+          setAbierto(false);
+        }}
         className={`group/op flex w-full cursor-pointer items-center gap-4 rounded-2xl border-2 p-4 text-left transition-colors ${
           ambar
             ? activa
@@ -456,9 +460,15 @@ function Portada({
               ? "border-ambar bg-ambar-soft dark:bg-card"
               : "border-ambar/40 bg-ambar-soft/60 hover:border-ambar hover:bg-ambar-soft dark:border-ambar/50 dark:bg-card dark:hover:bg-ambar/10"
           }`}
-          open={sel !== "guiado"}
+          open={abierto}
         >
-          <summary className="flex cursor-pointer list-none items-center gap-4 p-4">
+          <summary
+            className="flex cursor-pointer list-none items-center gap-4 p-4"
+            onClick={(e) => {
+              e.preventDefault();
+              setAbierto((a) => !a);
+            }}
+          >
             <span
               aria-hidden="true"
               className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border-[1.5px] transition-colors ${
@@ -469,10 +479,14 @@ function Portada({
             </span>
             <span className="min-w-0 flex-1">
               <span className="block text-lg font-bold leading-snug">
-                Rendir una prueba oficial completa de un año
+                {sel === "guiado"
+                  ? "Rendir una prueba oficial completa de un año"
+                  : `Prueba oficial ${sel} seleccionada`}
               </span>
               <span className="block text-sm text-muted-foreground">
-                Elige un año entre {c.anios[0]} y {c.anios[c.anios.length - 1]}, tal como salió
+                {sel === "guiado"
+                  ? `Elige un año entre ${c.anios[0]} y ${c.anios[c.anios.length - 1]}, tal como salió`
+                  : "Toca para elegir otro año"}
               </span>
             </span>
             <span
