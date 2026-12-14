@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, useBlocker } from "@tanstack/react-router";
 import { useMarcarExamen } from "@/lib/modoExamen";
 import { useHidratado } from "@/hooks/use-hidratado";
 import {
@@ -23,7 +23,15 @@ import { entero } from "@/lib/busqueda";
 import { Cargando, ContentEmpty } from "@/components/ContentEmpty";
 import { HojaRespuestas, type MarcaHoja } from "@/components/ecep/HojaRespuestas";
 import { PreguntaCard } from "@/components/ecep/PreguntaCard";
+import { AvisoSinConexion, ConfirmarSalida } from "@/components/ecep/AvisosSesion";
 import { usePrecargarImagenes } from "@/components/ecep/usePrecarga";
+import {
+  borrarSesion,
+  guardarSesion,
+  leerSesion,
+  segundosRestantes,
+  type EnsayoEnCurso,
+} from "@/lib/sesionGuardada";
 import { Button } from "@/components/ui/button";
 import { areaDe, specialtySearch, type Contenido } from "@/data/catalog";
 import { areaAccent, type AreaId } from "@/data/ecep/areas";
@@ -105,6 +113,8 @@ interface Sesion {
   preguntas: Pregunta[];
   /** Orden de las alternativas de las preguntas que vuelven por haberse fallado. */
   ordenes: Record<string, number[]>;
+  /** Ensayo guardado que se retoma: conserva su reloj, sus respuestas y la pregunta abierta. */
+  reanudar?: EnsayoEnCurso;
 }
 
 function EnsayoPage() {
@@ -116,11 +126,24 @@ function EnsayoPage() {
   if (c.cargando) return <Cargando tipo="ensayo" />;
   if (!questions.length) return <ContentEmpty name={specialty?.name ?? "esta especialidad"} />;
   return (
-    <Ensayo key={`${hidratado ? "enlace" : "html"}-${c.id}`} c={c} anioInicial={search.anio} />
+    <Ensayo
+      key={`${hidratado ? "enlace" : "html"}-${c.id}`}
+      c={c}
+      anioInicial={search.anio}
+      hidratado={hidratado}
+    />
   );
 }
 
-function Ensayo({ c, anioInicial }: { c: Contenido; anioInicial: number | undefined }) {
+function Ensayo({
+  c,
+  anioInicial,
+  hidratado,
+}: {
+  c: Contenido;
+  anioInicial: number | undefined;
+  hidratado: boolean;
+}) {
   const progreso = delEspecialidad(useProgreso(), c.id);
   const [rendido, setRendido] = useState<
     | (Sesion & {
@@ -132,7 +155,55 @@ function Ensayo({ c, anioInicial }: { c: Contenido; anioInicial: number | undefi
     | null
   >(null);
   const [activo, setActivo] = useState<Sesion | null>(null);
+  // Un ensayo que se cortó (pestaña cerrada, página recargada) se ofrece al volver. Solo se lee en
+  // el navegador: el HTML generado de antemano no lo conoce.
+  const [pendiente, setPendiente] = useState<EnsayoEnCurso | null>(() =>
+    hidratado ? leerSesion("ensayo", c.id) : null,
+  );
   const ultimo = ultimoVisible(progreso.ensayos, c);
+
+  /** Rearma el ensayo guardado con las preguntas actuales del banco; si falta alguna, lo descarta. */
+  const retomar = () => {
+    if (!pendiente) return;
+    const porId = new Map(c.questions.map((q) => [q.id, q]));
+    const preguntas: Pregunta[] = [];
+    for (const id of pendiente.ids) {
+      const q = porId.get(id);
+      if (!q) {
+        borrarSesion("ensayo", c.id);
+        setPendiente(null);
+        return;
+      }
+      preguntas.push(q);
+    }
+    const o = pendiente.origen;
+    setRendido(null);
+    setActivo({
+      origen:
+        o.tipo === "anio"
+          ? o
+          : {
+              tipo: "guiado",
+              plan: {
+                preguntas,
+                ordenes: pendiente.ordenes,
+                falladas: o.falladas,
+                nuevas: o.nuevas,
+                repaso: o.repaso,
+                etapa: o.etapa,
+              },
+            },
+      preguntas,
+      ordenes: pendiente.ordenes,
+      reanudar: pendiente,
+    });
+    setPendiente(null);
+  };
+
+  const descartar = () => {
+    borrarSesion("ensayo", c.id);
+    setPendiente(null);
+  };
 
   /** Vuelve a abrir el último ensayo con lo que se respondió, sin guardarlo de nuevo. */
   const verUltimo = () => {
@@ -190,6 +261,7 @@ function Ensayo({ c, anioInicial }: { c: Contenido; anioInicial: number | undefi
     return (
       <Rindiendo
         {...activo}
+        esp={c.id}
         alTerminar={(respuestas, segundos, tiempos) =>
           setRendido({ ...activo, respuestas, segundos, tiempos })
         }
@@ -201,6 +273,9 @@ function Ensayo({ c, anioInicial }: { c: Contenido; anioInicial: number | undefi
     <Portada
       c={c}
       anioInicial={anioInicial}
+      pendiente={pendiente}
+      alRetomar={retomar}
+      alDescartar={descartar}
       alEmpezarGuiado={empezarGuiado}
       ultimo={progreso.ensayos[0]}
       alVerUltimo={ultimo ? verUltimo : undefined}
@@ -248,6 +323,9 @@ function nombreOrigen(o: Origen) {
 function Portada({
   c,
   anioInicial,
+  pendiente,
+  alRetomar,
+  alDescartar,
   alEmpezarGuiado,
   alEmpezarAnio,
   ultimo,
@@ -255,6 +333,9 @@ function Portada({
 }: {
   c: Contenido;
   anioInicial: number | undefined;
+  pendiente: EnsayoEnCurso | null;
+  alRetomar: () => void;
+  alDescartar: () => void;
   alEmpezarGuiado: () => void;
   alEmpezarAnio: (anio: number) => void;
   ultimo: EnsayoGuardado | undefined;
@@ -347,6 +428,10 @@ function Portada({
           terminar ves tu hoja de respuestas y el resultado por eje.
         </p>
       </header>
+
+      {pendiente && (
+        <EnsayoPendiente s={pendiente} alRetomar={alRetomar} alDescartar={alDescartar} />
+      )}
 
       <div role="radiogroup" aria-label="Qué ensayo rendir" className="space-y-3">
         {opcion(
@@ -468,13 +553,52 @@ function Portada({
   );
 }
 
+function EnsayoPendiente({
+  s,
+  alRetomar,
+  alDescartar,
+}: {
+  s: EnsayoEnCurso;
+  alRetomar: () => void;
+  alDescartar: () => void;
+}) {
+  const restante = segundosRestantes(s);
+  const contestadas = Object.keys(s.resp).length;
+  const nombre = s.origen.tipo === "anio" ? `Prueba ECEP ${s.origen.anio}` : "Ensayo de 60";
+  return (
+    <section
+      aria-label="Ensayo en curso"
+      className="space-y-3 rounded-2xl border-2 border-ambar bg-ambar-soft p-5 dark:bg-card"
+    >
+      <p className="text-lg font-extrabold">Dejaste un ensayo sin terminar</p>
+      <p className="text-sm leading-6">
+        {nombre}: {contestadas} de {s.ids.length} respondidas.{" "}
+        {restante > 0
+          ? `Te quedan ${reloj(restante)}; el reloj siguió corriendo mientras no estabas.`
+          : "Se acabó el tiempo; puedes ver tus resultados con lo que alcanzaste a responder."}
+      </p>
+      <div className="grid gap-3 sm:grid-cols-2">
+        <Button variant="highlight" className="h-12 font-bold" onClick={alRetomar}>
+          {restante > 0 ? "Continuar el ensayo" : "Ver mis resultados"}
+        </Button>
+        <Button variant="outline" className="h-12" onClick={alDescartar}>
+          Descartarlo
+        </Button>
+      </div>
+    </section>
+  );
+}
+
 function Rindiendo({
   origen,
   preguntas,
   ordenes,
+  reanudar,
+  esp,
   alTerminar,
   alCancelar,
 }: Sesion & {
+  esp: string;
   alTerminar: (
     r: Record<string, number>,
     segundos: number,
@@ -484,18 +608,19 @@ function Rindiendo({
 }) {
   const total = preguntas.length * SEGUNDOS_POR_PREGUNTA;
   useMarcarExamen();
-  const fin = useRef(Date.now() + total * 1000);
-  const [restante, setRestante] = useState(total);
-  const [i, setI] = useState(0);
-  usePrecargarImagenes(preguntas, i);
-  const [resp, setResp] = useState<Record<string, number>>({});
-  const [marcas, setMarcas] = useState<Set<string>>(new Set());
+  // Un ensayo retomado conserva su hora de término: el reloj siguió corriendo mientras estuvo cerrado.
+  const fin = useRef(reanudar?.fin ?? Date.now() + total * 1000);
+  const [restante, setRestante] = useState(() => (reanudar ? segundosRestantes(reanudar) : total));
+  const [i, setI] = useState(() => Math.min(reanudar?.i ?? 0, preguntas.length - 1));
+  usePrecargarImagenes(preguntas, i, 6);
+  const [resp, setResp] = useState<Record<string, number>>(reanudar?.resp ?? {});
+  const [marcas, setMarcas] = useState<Set<string>>(new Set(reanudar?.marcas ?? []));
   const [mapa, setMapa] = useState(false);
   const [confirmar, setConfirmar] = useState(false);
 
   // Segundos en cada pregunta: el tiempo corrido se le suma a la que estaba abierta.
-  const tiempos = useRef<Record<string, number>>({});
-  const abierta = useRef(preguntas[0]!.id);
+  const tiempos = useRef<Record<string, number>>({ ...reanudar?.tiempos });
+  const abierta = useRef(preguntas[Math.min(reanudar?.i ?? 0, preguntas.length - 1)]!.id);
   const desde = useRef(Date.now());
   const acumular = () => {
     const ahora = Date.now();
@@ -511,6 +636,7 @@ function Rindiendo({
     for (const [id, s] of Object.entries(tiempos.current)) {
       if (s >= 1) redondeados[id] = Math.round(s);
     }
+    borrarSesion("ensayo", esp);
     alTerminar(resp, agotado ? total : usados, redondeados);
   };
   const terminarRef = useRef(terminar);
@@ -528,11 +654,40 @@ function Rindiendo({
     return () => window.clearInterval(id);
   }, []);
 
+  // Cada cambio se guarda en el dispositivo para poder retomar si se cierra o se recarga la página.
   useEffect(() => {
-    const aviso = (e: BeforeUnloadEvent) => e.preventDefault();
-    window.addEventListener("beforeunload", aviso);
-    return () => window.removeEventListener("beforeunload", aviso);
-  }, []);
+    guardarSesion({
+      tipo: "ensayo",
+      esp,
+      origen:
+        origen.tipo === "anio"
+          ? origen
+          : {
+              tipo: "guiado",
+              etapa: origen.plan.etapa,
+              falladas: origen.plan.falladas,
+              nuevas: origen.plan.nuevas,
+              repaso: origen.plan.repaso,
+            },
+      ids: preguntas.map((p) => p.id),
+      ordenes,
+      fin: fin.current,
+      total,
+      i,
+      resp,
+      marcas: [...marcas],
+      tiempos: { ...tiempos.current },
+      guardada: Date.now(),
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [i, resp, marcas]);
+
+  // Salir por cualquier camino (Atrás, un enlace, cerrar la pestaña) pide confirmación primero.
+  const bloqueo = useBlocker({
+    shouldBlockFn: () => true,
+    enableBeforeUnload: true,
+    withResolver: true,
+  });
 
   useEffect(() => {
     acumular(); // el tiempo hasta ahora es de la pregunta anterior
@@ -571,6 +726,8 @@ function Rindiendo({
           <Grid3x3 /> Mapa
         </Button>
       </div>
+
+      <AvisoSinConexion />
 
       <p className="text-sm font-semibold text-muted-foreground">{nombreOrigen(origen)}</p>
 
@@ -654,12 +811,26 @@ function Rindiendo({
           </div>
           <button
             type="button"
-            onClick={alCancelar}
+            onClick={() => {
+              borrarSesion("ensayo", esp);
+              alCancelar();
+            }}
             className="mt-4 block w-full text-center text-sm font-semibold text-destructive"
           >
             Abandonar sin guardar
           </button>
         </Modal>
+      )}
+
+      {bloqueo.status === "blocked" && (
+        <ConfirmarSalida
+          titulo="¿Seguro que quieres salir?"
+          texto={`Tu ensayo queda guardado con ${contestadas} respuesta${contestadas === 1 ? "" : "s"}, pero el reloj sigue corriendo: te quedan ${reloj(restante)}. Puedes continuar desde la pantalla de Ensayo.`}
+          seguir="Seguir rindiendo"
+          salir="Salir por ahora"
+          alSeguir={() => bloqueo.reset()}
+          alSalir={() => bloqueo.proceed()}
+        />
       )}
     </div>
   );

@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, useBlocker } from "@tanstack/react-router";
 import { useHidratado } from "@/hooks/use-hidratado";
 import { Bookmark, Check, ChevronRight, RotateCcw, Shuffle } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
@@ -6,6 +6,7 @@ import { entero, enumerado, texto } from "@/lib/busqueda";
 import { useContenido } from "@/lib/especialidad";
 import { Cargando, ContentEmpty } from "@/components/ContentEmpty";
 import { ChipEje, PreguntaCard } from "@/components/ecep/PreguntaCard";
+import { AvisoSinConexion, ConfirmarSalida } from "@/components/ecep/AvisosSesion";
 import { usePrecargarImagenes } from "@/components/ecep/usePrecarga";
 import { Button } from "@/components/ui/button";
 import { areaAccent, areaDe, specialtySearch, type Contenido } from "@/data/catalog";
@@ -14,6 +15,7 @@ import { type Pregunta } from "@/data/bank";
 import { alternarMarca, dominio, registrarRespuesta, useProgreso } from "@/lib/progress";
 import { ordenesPara } from "@/lib/ordenAlternativas";
 import { armarSesion, candidatas, composicion, type Modo } from "@/lib/seleccion";
+import { borrarSesion, guardarSesion, leerSesion, type RondaEnCurso } from "@/lib/sesionGuardada";
 
 type PracticarBusqueda = {
   especialidad?: string | undefined;
@@ -62,6 +64,7 @@ function PracticarPage() {
     <Practica
       key={`${hidratado ? "enlace" : "html"}-${specialty?.id}`}
       c={c}
+      hidratado={hidratado}
       eje={search.eje && c.areaPorId[search.eje] ? search.eje : undefined}
       modo={search.modo}
       anio={search.anio}
@@ -83,11 +86,13 @@ const DESCRIPCION: Record<Modo, string> = {
 
 function Practica({
   c,
+  hidratado,
   eje,
   modo,
   anio,
 }: {
   c: Contenido;
+  hidratado: boolean;
   eje: AreaId | undefined;
   modo: Modo | undefined;
   anio: number | undefined;
@@ -98,7 +103,13 @@ function Practica({
     preguntas: Pregunta[];
     ordenes: Record<string, number[]>;
     sesion: Sesion;
+    reanudar?: RondaEnCurso;
   } | null>(null);
+  // Una ronda que se cortó (pestaña cerrada, página recargada) se ofrece al volver. Solo se lee en
+  // el navegador: el HTML generado de antemano no la conoce.
+  const [pendiente, setPendiente] = useState<RondaEnCurso | null>(() =>
+    hidratado ? leerSesion("ronda", c.id) : null,
+  );
   const [tam, setTam] = useState<number>(10);
   // Lo que el usuario escribe en «Otra»: queda vacío mientras use uno de los tres botones.
   const [otra, setOtra] = useState("");
@@ -110,9 +121,35 @@ function Practica({
     [modoActual, eje, anio, progreso, c],
   );
 
+  /** Rearma la ronda guardada con las preguntas actuales del banco; si falta alguna, la descarta. */
+  const retomar = () => {
+    if (!pendiente) return;
+    const porId = new Map(c.questions.map((q) => [q.id, q]));
+    const preguntas = pendiente.ids.map((id) => porId.get(id));
+    if (preguntas.some((q) => !q)) {
+      borrarSesion("ronda", c.id);
+      setPendiente(null);
+      return;
+    }
+    setRonda({
+      preguntas: preguntas as Pregunta[],
+      ordenes: pendiente.ordenes,
+      sesion: pendiente.sesion as Sesion,
+      reanudar: pendiente,
+    });
+    setPendiente(null);
+  };
+
+  const descartar = () => {
+    borrarSesion("ronda", c.id);
+    setPendiente(null);
+  };
+
   /** En «Mis errores» las preguntas vuelven con las alternativas en otro orden. */
   const iniciar = (sesion: Sesion) => {
     const preguntas = armarSesion(sesion, progreso, tam, Math.random, c.puntuables);
+    borrarSesion("ronda", c.id);
+    setPendiente(null);
     setRonda({
       preguntas,
       ordenes: sesion.modo === "errores" ? ordenesPara(preguntas) : {},
@@ -134,9 +171,16 @@ function Practica({
     return (
       <Ronda
         key={ronda.preguntas.map((q) => q.id).join()}
+        esp={c.id}
         preguntas={ronda.preguntas}
         ordenes={ronda.ordenes}
-        alSalir={() => setRonda(null)}
+        sesion={ronda.sesion}
+        reanudar={ronda.reanudar}
+        alSalir={() => {
+          setRonda(null);
+          // Quedó una ronda a medias: se vuelve a ofrecer en esta misma pantalla.
+          setPendiente(hidratado ? leerSesion("ronda", c.id) : null);
+        }}
         alRepetir={() => iniciar(ronda.sesion)}
       />
     );
@@ -244,6 +288,28 @@ function Practica({
             : "Responde una pregunta a la vez. Al instante ves si acertaste y cuál era la respuesta correcta."}
         </p>
       </header>
+
+      {pendiente && (
+        <section
+          aria-label="Ronda en curso"
+          className="space-y-3 rounded-2xl border-2 border-ambar bg-ambar-soft p-5 dark:bg-card"
+        >
+          <p className="text-lg font-extrabold">Dejaste una ronda sin terminar</p>
+          <p className="text-sm leading-6">
+            Llevas {pendiente.resultados.length} de {pendiente.ids.length} preguntas y{" "}
+            {pendiente.resultados.filter((r) => r.ok).length} bien. Lo que respondiste ya quedó
+            guardado.
+          </p>
+          <div className="grid gap-3 sm:grid-cols-2">
+            <Button variant="highlight" className="h-12 font-bold" onClick={retomar}>
+              Continuar la ronda
+            </Button>
+            <Button variant="outline" className="h-12" onClick={descartar}>
+              Descartarla
+            </Button>
+          </div>
+        </section>
+      )}
 
       <div className="grid gap-x-6 gap-y-8 lg:grid-cols-[1.25fr_1fr] lg:items-start">
         <div className="space-y-4 lg:col-start-1 lg:row-start-1">
@@ -537,25 +603,67 @@ function Practica({
 }
 
 function Ronda({
+  esp,
   preguntas,
   ordenes,
+  sesion,
+  reanudar,
   alSalir,
   alRepetir,
 }: {
+  esp: string;
   preguntas: Pregunta[];
   ordenes: Record<string, number[]>;
+  sesion: Sesion;
+  reanudar: RondaEnCurso | undefined;
   alSalir: () => void;
   alRepetir: () => void;
 }) {
   const progreso = useProgreso();
-  const [i, setI] = useState(0);
-  usePrecargarImagenes(preguntas, i);
+  const [i, setI] = useState(reanudar?.i ?? 0);
+  usePrecargarImagenes(preguntas, i, 5);
   const [elegida, setElegida] = useState<number | null>(null);
   const [xp, setXp] = useState<number | null>(null);
-  const [resultados, setResultados] = useState<{ q: Pregunta; ok: boolean; xp: number }[]>([]);
+  const [resultados, setResultados] = useState<{ q: Pregunta; ok: boolean; xp: number }[]>(() => {
+    const porId = new Map(preguntas.map((p) => [p.id, p]));
+    return (reanudar?.resultados ?? []).flatMap((r) => {
+      const q = porId.get(r.id);
+      return q ? [{ q, ok: r.ok, xp: r.xp }] : [];
+    });
+  });
+  const [confirmarSalida, setConfirmarSalida] = useState(false);
 
   const q = preguntas[i];
   const terminada = i >= preguntas.length;
+  // Hay algo que perder solo si ya respondió alguna y la ronda sigue abierta.
+  const enCurso = resultados.length > 0 && !terminada;
+
+  // Cada respuesta se anota en el dispositivo para poder retomar la ronda si se cierra la página.
+  useEffect(() => {
+    if (terminada || resultados.length === 0) {
+      borrarSesion("ronda", esp);
+      return;
+    }
+    guardarSesion({
+      tipo: "ronda",
+      esp,
+      sesion,
+      ids: preguntas.map((p) => p.id),
+      ordenes,
+      // Si ya respondió la pregunta abierta, al volver sigue en la siguiente.
+      i: elegida !== null ? i + 1 : i,
+      resultados: resultados.map((r) => ({ id: r.q.id, ok: r.ok, xp: r.xp })),
+      guardada: Date.now(),
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [i, elegida, resultados, terminada]);
+
+  // Salir por cualquier camino (Atrás, un enlace, cerrar la pestaña) pide confirmación primero.
+  const bloqueo = useBlocker({
+    shouldBlockFn: () => enCurso,
+    enableBeforeUnload: () => enCurso,
+    withResolver: true,
+  });
 
   useEffect(() => {
     window.scrollTo({ top: 0 });
@@ -586,7 +694,7 @@ function Ronda({
       <div className="flex items-center gap-3">
         <button
           type="button"
-          onClick={alSalir}
+          onClick={() => (enCurso ? setConfirmarSalida(true) : alSalir())}
           className="text-sm font-semibold text-muted-foreground hover:text-foreground"
         >
           ← Salir
@@ -620,6 +728,8 @@ function Ronda({
         <span className="text-sm font-extrabold tabular-nums">{aciertos} bien</span>
       </div>
 
+      <AvisoSinConexion />
+
       <PreguntaCard
         q={q}
         numero={i + 1}
@@ -644,6 +754,23 @@ function Ronda({
             {i + 1 === preguntas.length ? "Ver resultados" : "Siguiente"}
           </Button>
         </div>
+      )}
+
+      {(confirmarSalida || bloqueo.status === "blocked") && (
+        <ConfirmarSalida
+          titulo="¿Seguro que quieres salir?"
+          texto={`Llevas ${resultados.length} de ${preguntas.length} preguntas. Lo que respondiste ya quedó guardado y puedes continuar la ronda desde Practicar.`}
+          seguir="Seguir practicando"
+          salir="Salir por ahora"
+          alSeguir={() => {
+            setConfirmarSalida(false);
+            if (bloqueo.status === "blocked") bloqueo.reset();
+          }}
+          alSalir={() => {
+            if (bloqueo.status === "blocked") bloqueo.proceed();
+            else alSalir();
+          }}
+        />
       )}
     </div>
   );
