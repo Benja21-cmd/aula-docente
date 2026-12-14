@@ -33,33 +33,33 @@ const opciones: {
   {
     id: "whatsapp",
     nombre: "WhatsApp",
-    icono: <IconoWhatsApp className="h-8 w-8" />,
+    icono: <IconoWhatsApp className="h-7 w-7" />,
     url: (e) => `https://wa.me/?text=${encodeURIComponent(`${TEXTO_SITIO} ${e}`)}`,
   },
   {
     id: "facebook",
     nombre: "Facebook",
-    icono: <Facebook className="h-8 w-8" aria-hidden="true" />,
+    icono: <Facebook className="h-7 w-7" aria-hidden="true" />,
     url: (e) => `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(e)}`,
   },
   {
     id: "instagram",
     nombre: "Instagram (copia el enlace para pegarlo)",
-    icono: <Instagram className="h-8 w-8" aria-hidden="true" />,
+    icono: <Instagram className="h-7 w-7" aria-hidden="true" />,
     // Instagram no tiene enlace para compartir desde una web: se copia el enlace y se abre la app.
     url: () => "https://www.instagram.com/",
   },
   {
     id: "x",
     nombre: "X",
-    icono: <IconoX className="h-7 w-7" />,
+    icono: <IconoX className="h-6 w-6" />,
     url: (e) =>
       `https://twitter.com/intent/tweet?text=${encodeURIComponent(TEXTO_SITIO)}&url=${encodeURIComponent(e)}`,
   },
   {
     id: "linkedin",
     nombre: "LinkedIn",
-    icono: <Linkedin className="h-8 w-8" aria-hidden="true" />,
+    icono: <Linkedin className="h-7 w-7" aria-hidden="true" />,
     url: (e) => `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(e)}`,
   },
 ];
@@ -119,7 +119,7 @@ export function BotonCompartir() {
         </button>
       </DropdownMenuTrigger>
       <DropdownMenuContent
-        align="end"
+        align="center"
         aria-label="Compartir DeProfe!"
         onPointerEnter={entrar}
         onPointerLeave={salir}
@@ -127,9 +127,9 @@ export function BotonCompartir() {
         onInteractOutside={(e) => {
           if (e.target instanceof Node && boton.current?.contains(e.target)) e.preventDefault();
         }}
-        className="w-auto rounded-xl p-1.5 shadow-none"
+        className="w-auto rounded-xl p-1 shadow-none"
       >
-        <div className="flex gap-0.5">
+        <div className="flex">
           {opciones.map((o) => (
             <DropdownMenuItem
               key={o.id}
@@ -143,7 +143,7 @@ export function BotonCompartir() {
                   void marcarCopiado();
                 }
               }}
-              className="h-12 w-11 justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
+              className="h-10 w-10 justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
             >
               {o.icono}
             </DropdownMenuItem>
@@ -155,12 +155,12 @@ export function BotonCompartir() {
               e.preventDefault();
               void marcarCopiado();
             }}
-            className="h-12 w-11 justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
+            className="h-10 w-10 justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
           >
             {copiado ? (
-              <Check className="h-8 w-8" aria-hidden="true" />
+              <Check className="h-7 w-7" aria-hidden="true" />
             ) : (
-              <Link2 className="h-8 w-8" aria-hidden="true" />
+              <Link2 className="h-7 w-7" aria-hidden="true" />
             )}
           </DropdownMenuItem>
         </div>
