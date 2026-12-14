@@ -5,12 +5,12 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/news")({
   head: () => ({
     meta: [
-      { title: "Dp news! — DeProfe!" },
+      { title: "Dp news — DeProfe!" },
       {
         name: "description",
-        content: "Dp news!, la sección de novedades de DeProfe!, en construcción.",
+        content: "Dp news, la sección de novedades de DeProfe!, en construcción.",
       },
-      { property: "og:title", content: "Dp news! — DeProfe!" },
+      { property: "og:title", content: "Dp news — DeProfe!" },
       { property: "og:type", content: "website" },
     ],
   }),
@@ -24,7 +24,7 @@ function NewsPage() {
         <Construction className="h-7 w-7" aria-hidden="true" />
       </span>
       <div className="space-y-2">
-        <h1 className="text-3xl sm:text-4xl">Dp news!</h1>
+        <h1 className="text-3xl sm:text-4xl">Dp news</h1>
         <p className="text-lg font-semibold">Página en construcción</p>
         <p className="text-muted-foreground">Estamos trabajando en esta sección.</p>
       </div>

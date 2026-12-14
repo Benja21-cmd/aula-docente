@@ -64,7 +64,7 @@ const PRINCIPALES = [
 ];
 
 /** Solo en la barra lateral del computador: la barra inferior del celular queda con las cinco principales. */
-const LATERALES = [...PRINCIPALES, { to: "/news" as const, label: "Dp news!", icon: Newspaper }];
+const LATERALES = [...PRINCIPALES, { to: "/news" as const, label: "Dp news", icon: Newspaper }];
 
 /** Fuera del menú principal para no recargar la barra inferior del celular. */
 const SECUNDARIAS = [{ to: "/datos" as const, label: "Mis datos", icon: UserRound }];
@@ -173,7 +173,7 @@ function seccion(pathname: string): string {
   if (pathname.startsWith("/practicar")) return "Practicar";
   if (pathname.startsWith("/ensayo")) return "Ensayo";
   if (pathname.startsWith("/progreso")) return "Progreso";
-  if (pathname.startsWith("/news")) return "Dp news!";
+  if (pathname.startsWith("/news")) return "Dp news";
   if (pathname.startsWith("/datos")) return "Mis datos";
   if (pathname.startsWith("/especialidades")) return "Elegir especialidad";
   return "DeProfe!";
