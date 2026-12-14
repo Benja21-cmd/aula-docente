@@ -28,6 +28,7 @@ const rutas = [
   "/biblioteca",
   "/temario",
   "/progreso",
+  "/news",
   "/datos",
   "/especialidades",
   ...(process.env.PRERENDER_EXTRA?.split(",").filter(Boolean) ?? []),

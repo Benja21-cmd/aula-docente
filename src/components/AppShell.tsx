@@ -11,6 +11,7 @@ import {
   Menu,
   Share2,
   Moon,
+  Newspaper,
   Settings2,
   Sun,
   UserRound,
@@ -61,6 +62,9 @@ const PRINCIPALES = [
   { to: "/ensayo" as const, label: "Ensayo", icon: Timer },
   { to: "/progreso" as const, label: "Progreso", icon: TrendingUp },
 ];
+
+/** Solo en la barra lateral del computador: la barra inferior del celular queda con las cinco principales. */
+const LATERALES = [...PRINCIPALES, { to: "/news" as const, label: "Dp news!", icon: Newspaper }];
 
 /** Fuera del menú principal para no recargar la barra inferior del celular. */
 const SECUNDARIAS = [{ to: "/datos" as const, label: "Mis datos", icon: UserRound }];
@@ -169,6 +173,7 @@ function seccion(pathname: string): string {
   if (pathname.startsWith("/practicar")) return "Practicar";
   if (pathname.startsWith("/ensayo")) return "Ensayo";
   if (pathname.startsWith("/progreso")) return "Progreso";
+  if (pathname.startsWith("/news")) return "Dp news!";
   if (pathname.startsWith("/datos")) return "Mis datos";
   if (pathname.startsWith("/especialidades")) return "Elegir especialidad";
   return "DeProfe!";
@@ -571,7 +576,7 @@ function BarraLateral({ pathname }: { pathname: string }) {
         <SelectorLateral />
 
         <nav aria-label="Navegación principal" className="flex flex-1 flex-col gap-1">
-          {PRINCIPALES.map(({ to, label, icon: Icon }) => {
+          {LATERALES.map(({ to, label, icon: Icon }) => {
             const on = activa(pathname, to);
             return (
               <Link
