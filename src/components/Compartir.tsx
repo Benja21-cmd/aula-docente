@@ -34,20 +34,20 @@ const opciones: {
   {
     id: "whatsapp",
     nombre: "WhatsApp",
-    icono: <IconoWhatsApp className="h-4 w-4" />,
+    icono: <IconoWhatsApp className="h-5 w-5" />,
     url: (e) => `https://wa.me/?text=${encodeURIComponent(`${TEXTO_SITIO} ${e}`)}`,
   },
   {
     id: "correo",
     nombre: "Correo",
-    icono: <Mail className="h-4 w-4" aria-hidden="true" />,
+    icono: <Mail className="h-5 w-5" aria-hidden="true" />,
     url: (e) =>
       `mailto:?subject=${encodeURIComponent("DeProfe!, preparación para la ECEP")}&body=${encodeURIComponent(`${TEXTO_SITIO}\n\n${e}`)}`,
   },
   {
     id: "facebook",
     nombre: "Facebook",
-    icono: <Facebook className="h-4 w-4" aria-hidden="true" />,
+    icono: <Facebook className="h-5 w-5" aria-hidden="true" />,
     url: (e) => `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(e)}`,
   },
   {
@@ -60,7 +60,7 @@ const opciones: {
   {
     id: "linkedin",
     nombre: "LinkedIn",
-    icono: <Linkedin className="h-4 w-4" aria-hidden="true" />,
+    icono: <Linkedin className="h-5 w-5" aria-hidden="true" />,
     url: (e) => `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(e)}`,
   },
 ];
@@ -94,42 +94,44 @@ export function BotonCompartir() {
           </span>
         </button>
       </DropdownMenuTrigger>
-      <DropdownMenuContent align="end" className="w-60 rounded-xl p-1.5 shadow-none">
-        <DropdownMenuLabel className="text-xs font-semibold text-muted-foreground">
+      <DropdownMenuContent align="end" className="w-auto rounded-xl p-2 shadow-none">
+        <DropdownMenuLabel className="px-2 pb-1 text-xs font-semibold text-muted-foreground">
           Compartir DeProfe!
         </DropdownMenuLabel>
-        {opciones.map((o) => (
+        <div className="flex gap-1">
+          {opciones.map((o) => (
+            <DropdownMenuItem
+              key={o.id}
+              onSelect={() => abrir(o.url(enlaceDelSitio()))}
+              className="w-[4.25rem] flex-col gap-1.5 rounded-lg px-1 py-2 text-xs font-semibold"
+            >
+              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-highlight-soft text-highlight">
+                {o.icono}
+              </span>
+              {o.nombre}
+            </DropdownMenuItem>
+          ))}
           <DropdownMenuItem
-            key={o.id}
-            onSelect={() => abrir(o.url(enlaceDelSitio()))}
-            className="gap-3 rounded-lg py-2 font-semibold"
+            onSelect={async (e) => {
+              e.preventDefault();
+              if (await copiar(enlaceDelSitio())) {
+                setCopiado(true);
+                clearTimeout(temporizador.current);
+                temporizador.current = setTimeout(() => setCopiado(false), 2000);
+              }
+            }}
+            className="w-[4.25rem] flex-col gap-1.5 rounded-lg px-1 py-2 text-xs font-semibold"
           >
-            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-highlight-soft text-highlight">
-              {o.icono}
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-highlight-soft text-highlight">
+              {copiado ? (
+                <Check className="h-5 w-5" aria-hidden="true" />
+              ) : (
+                <Link2 className="h-5 w-5" aria-hidden="true" />
+              )}
             </span>
-            {o.nombre}
+            {copiado ? "¡Listo!" : "Copiar"}
           </DropdownMenuItem>
-        ))}
-        <DropdownMenuItem
-          onSelect={async (e) => {
-            e.preventDefault();
-            if (await copiar(enlaceDelSitio())) {
-              setCopiado(true);
-              clearTimeout(temporizador.current);
-              temporizador.current = setTimeout(() => setCopiado(false), 2000);
-            }
-          }}
-          className="gap-3 rounded-lg py-2 font-semibold"
-        >
-          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-highlight-soft text-highlight">
-            {copiado ? (
-              <Check className="h-4 w-4" aria-hidden="true" />
-            ) : (
-              <Link2 className="h-4 w-4" aria-hidden="true" />
-            )}
-          </span>
-          {copiado ? "¡Enlace copiado!" : "Copiar enlace"}
-        </DropdownMenuItem>
+        </div>
       </DropdownMenuContent>
     </DropdownMenu>
   );
