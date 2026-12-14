@@ -24,6 +24,7 @@ import bancoReligionEvangelica from "./ebs/religion-evangelica-media/banco.json"
 import bancoIngles from "./ebs/ingles-media/banco.json";
 import bancoMusica from "./ebs/musica-media/banco.json";
 import bancoElectricidad from "./ebs/electricidad-tp/banco.json";
+import bancoGrafica from "./ebs/grafica-tp/banco.json";
 import bancoGastronomia from "./ebs/gastronomia-tp/banco.json";
 import bancoForestal from "./ebs/forestal-tp/banco.json";
 import bancoMinera from "./ebs/explotacion-minera-tp/banco.json";
@@ -50,6 +51,10 @@ const explicacionesForestal = import.meta.glob<Record<string, string>>(
 );
 const explicacionesGastronomia = import.meta.glob<Record<string, string>>(
   "./ebs/gastronomia-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesGrafica = import.meta.glob<Record<string, string>>(
+  "./ebs/grafica-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
 const explicacionesElectricidad = import.meta.glob<Record<string, string>>(
@@ -186,6 +191,7 @@ function revisar(nombre: string, banco: Banco, archivos: Record<string, Record<s
 }
 
 revisar("Explicaciones Electricidad TP", bancoElectricidad as Banco, explicacionesElectricidad);
+revisar("Explicaciones Gráfica TP", bancoGrafica as Banco, explicacionesGrafica);
 revisar("Explicaciones Gastronomía TP", bancoGastronomia as Banco, explicacionesGastronomia);
 revisar("Explicaciones Forestal TP", bancoForestal as Banco, explicacionesForestal);
 revisar("Explicaciones Explotación Minera TP", bancoMinera as Banco, explicacionesMinera);
@@ -542,6 +548,22 @@ describe("Cobertura Forestal TP", () => {
 describe("Cobertura Gastronomía TP", () => {
   const ids = new Set(Object.values(explicacionesGastronomia).flatMap((m) => Object.keys(m)));
   const preguntas = bancoGastronomia as { id: string; m: string; s?: string; o?: string[] }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+describe("Cobertura Gráfica TP", () => {
+  const ids = new Set(Object.values(explicacionesGrafica).flatMap((m) => Object.keys(m)));
+  const preguntas = bancoGrafica as { id: string; m: string; s?: string; o?: string[] }[];
 
   it("toda pregunta tiene su explicación pedagógica", () => {
     expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);

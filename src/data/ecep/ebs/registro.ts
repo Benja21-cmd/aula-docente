@@ -27,6 +27,7 @@ export const EBS: EbsInfo[] = [
   },
   { id: "forestal-tp", slug: "forestal-tp", prefijo: "tfo", explicaciones: true },
   { id: "gastronomia-tp", slug: "gastronomia-tp", prefijo: "tga", explicaciones: true },
+  { id: "grafica-tp", slug: "grafica-tp", prefijo: "tgr", explicaciones: true },
   { id: "lenguaje-basica", slug: "lenguaje", prefijo: "ebl", explicaciones: true },
   { id: "matematica-basica", slug: "matematica", prefijo: "ebm", explicaciones: true },
   { id: "ciencias-basica", slug: "ciencias", prefijo: "ebc", explicaciones: true },
