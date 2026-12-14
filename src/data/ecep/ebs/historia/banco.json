@@ -75,7 +75,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2017-05.webp"],
     "v": "ok",
-    "s": "Lea el siguiente texto:\n[...] Un grupo de niños está leyendo un texto con información de un grupo indígena (diaguitas) que trabaja la cerámica. El texto está acompañado por una lámina que muestra a mujeres moliendo granos en un mortero, y cacharros de cerámica al lado de ellas.\nLa profesora se acerca al grupo y uno de los niños dice:\n- “Estos indígenas hacían artesanías de cerámica”. “¿Para qué usaban esos utensilios?”, pregunta la profesora. - “Para adornar las casas”, afirma el niño. - La profesora mira la ilustración e insiste: “¿Por qué piensas que usaban esos objetos como adorno?” - “Para eso las compra mi mamá”. - Y otro niño agrega: “Sí, a mi mamá también le gustan las artesanías. En mi casa hay un montón”.[..]\nAisenberg, Beatriz (adaptación)\n¿Qué complejidad en la comprensión del tiempo histórico queda de manifiesto en la situación descrita?",
+    "s": "Lea el siguiente texto:\n\n[...] Un grupo de niños está leyendo un texto con información de un grupo indígena (diaguitas) que trabaja la cerámica. El texto está acompañado por una lámina que muestra a mujeres moliendo granos en un mortero, y cacharros de cerámica al lado de ellas.\n\nLa profesora se acerca al grupo y uno de los niños dice:\n<l>“Estos indígenas hacían artesanías de cerámica”. “¿Para qué usaban esos utensilios?”, pregunta la profesora.</l>\n<l>“Para adornar las casas”, afirma el niño.</l>\n<l>La profesora mira la ilustración e insiste: “¿Por qué piensas que usaban esos objetos como adorno?”.</l>\n<l>“Para eso las compra mi mamá”.</l>\n<l>Y otro niño agrega: “Sí, a mi mamá también le gustan las artesanías. En mi casa hay un montón”.[..]</l>\n<r>Aisenberg, Beatriz (adaptación)</r>\n\n¿Qué complejidad en la comprensión del tiempo histórico queda de manifiesto en la situación descrita?",
     "o": [
       "La dificultad de reconocer en objetos cotidianos el carácter de fuente histórica.",
       "La tendencia a atribuir significado a objetos y situaciones desde los referentes contemporáneos.",
@@ -146,7 +146,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2017-09.webp"],
     "v": "ok",
-    "s": "Una docente diseña la evaluación para la unidad “La sociedad colonial” de 5° Básico a partir del objetivo de describir cómo era la organización de la sociedad y las actividades económicas durante el periodo colonial. Por ello, decidió incluir el siguiente texto como parte del instrumento:\nEn 1779 se realizó el primer censo de población comprendiendo a todo el Obispado de Santiago, el cual arrojó, para el corregimiento de Santiago, 40 607 habitantes, de los cuales un 52,49 % eran españoles; un 15,43 % mestizos; un 13,43 % indios y un 18,64 % mulatos y negros. Es probable que una parte considerable del total anterior (tal vez unos 30 000) habitaran la ciudad de Santiago en el año en el que se realizó el recuento, suma que hablando también exclusivamente del radio urbano, habría subido a 60 000 a fines de la década de 1810.\nHistoria de una sociedad urbana, De Ramón, A\n¿Cuál de las siguientes preguntas se podría formular para analizar el texto anterior y evaluar el logro del objetivo propuesto?",
+    "s": "Una docente diseña la evaluación para la unidad “La sociedad colonial” de 5° Básico a partir del objetivo de describir cómo era la organización de la sociedad y las actividades económicas durante el periodo colonial. Por ello, decidió incluir el siguiente texto como parte del instrumento:\n\nEn 1779 se realizó el primer censo de población comprendiendo a todo el Obispado de Santiago, el cual arrojó, para el corregimiento de Santiago, 40 607 habitantes, de los cuales un 52,49 % eran españoles; un 15,43 % mestizos; un 13,43 % indios y un 18,64 % mulatos y negros. Es probable que una parte considerable del total anterior (tal vez unos 30 000) habitaran la ciudad de Santiago en el año en el que se realizó el recuento, suma que hablando también exclusivamente del radio urbano, habría subido a 60 000 a fines de la década de 1810.\n<r><i>Historia de una sociedad urbana</i>, De Ramón, A</r>\n\n¿Cuál de las siguientes preguntas se podría formular para analizar el texto anterior y evaluar el logro del objetivo propuesto?",
     "o": [
       "¿Qué criterio se usaba para establecer los grupos sociales en la Capitanía General de Chile a fines del siglo XVIII?",
       "¿Cómo era la estructura poblacional a fines del siglo XVIII en la Capitanía General de Chile?",
@@ -327,7 +327,7 @@
     "c": 2,
     "img": ["/ecep/eb-historia/q/2017-20.webp"],
     "v": "ok",
-    "s": "¿Cuál es el criterio de causalidad histórica correcto para la siguiente relación? El descubrimiento del vapor como fuente de energía −→la Revolución Industrial",
+    "s": "¿Cuál es el criterio de causalidad histórica correcto para la siguiente relación?\n\n<m>El descubrimiento del vapor como fuente de energía → la Revolución Industrial</m>",
     "o": [
       "De continuidad - productivo.",
       "Estructural - social.",
@@ -363,7 +363,7 @@
     "c": 2,
     "img": ["/ecep/eb-historia/q/2017-22.webp"],
     "v": "ok",
-    "s": "http://edsoncastillo.blogspot.com ¿Qué criterio fue empleado en la periodificación histórica de la imagen anterior?",
+    "s": "<r>http://edsoncastillo.blogspot.com</r>\n\n¿Qué criterio fue empleado en la periodificación histórica de la imagen anterior?",
     "o": ["Cultural.", "Ideológico.", "Económico.", "Político."],
     "ie": ["/ecep/eb-historia/f/2017-22.webp"],
     "pre": "Observe la siguiente imagen:"
@@ -451,7 +451,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2017-28.webp"],
     "v": "ok",
-    "s": "Lea la siguiente fuente:\nDecreto de la Asamblea Nacional Constituyente\nArtículo 1: La Asamblea Nacional destruye enteramente el régimen feudal y decreta que en todos los derechos y deberes tanto feudales como censuales [...] son abolidos sin indemnización, y todos los otros son declarados redimibles [...]\nArtículo 4: Todas las justicias señoriales son suprimidas sin ninguna indemnización.\nArtículo 11: Todos los ciudadanos, [...] pueden ser admitidos a todos los empleos y dignidades eclesiásticas, civiles y militares y ninguna profesión útil significará envilecimiento.\nParís, Francia 5 de agosto de 1789\n¿Qué planteamiento de la Ilustración sirve de sustento ideológico para las transformaciones propuestas en la fuente anterior?",
+    "s": "Lea la siguiente fuente:\n\n<c>Decreto de la Asamblea Nacional Constituyente</c>\n\nArtículo 1: La Asamblea Nacional destruye enteramente el régimen feudal y decreta que en todos los derechos y deberes tanto feudales como censuales [...] son abolidos sin indemnización, y todos los otros son declarados redimibles [...].\nArtículo 4: Todas las justicias señoriales son suprimidas sin ninguna indemnización.\nArtículo 11: Todos los ciudadanos, [...] pueden ser admitidos a todos los empleos y dignidades eclesiásticas, civiles y militares y ninguna profesión útil significará envilecimiento.\n<r>París, Francia 5 de agosto de 1789</r>\n\n¿Qué planteamiento de la Ilustración sirve de sustento ideológico para las transformaciones propuestas en la fuente anterior?",
     "o": ["Libertad individual.", "Igualdad.", "Constitucionalismo.", "Soberanía popular."],
     "g": "ebh-r2017-28",
     "rep": [2017, 2018, 2019]
@@ -570,7 +570,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2017-35.webp"],
     "v": "ok",
-    "s": "Un profesor trabaja con sus estudiantes de 6° Básico en el siguiente objetivo de aprendizaje:\ncaracterizar geográficamente las regiones político-administrativas del país. Por ello, decide conectar\nel tema con la siguiente noticia sobre la creación de la región de Ñuble y así desarrollar el análisis de\nfuente.\nSenado aprueba la creación de la XVI Región de Ñuble\nLa iniciativa que queda ahora lista para su promulgación, crea además tres nuevas provincias\nChile tendrá su decimosexta región. Así lo decidió este miércoles la sala del Senado luego de aprobar con 26 votos a favor, dos en contra y cero abstenciones en su tercer trámite el proyecto que crea la nueva Región del Ñuble. La iniciativa que ahora queda lista para su promulgación creará además tres nuevas provincias: Diguillín (Chillán, Chillán Viejo, Quillón, Bulnes, San Ignacio, El Carmen, Pinto, Pemuco y Yungay), Punilla (San Carlos, Ñiquén, Coihueco, San Fabián y San Nicolás), e Itata (Quirihue, Cobquecura, Ninhue, Treguaco, Coelemu, Portezuelo y Ránquil.\nwww.ahoranoticias.cl\n¿Qué tipo de información referente a la organización político administrativa de Chile puede extraer el\nestudiante a partir de la noticia anterior?",
+    "s": "Un profesor trabaja con sus estudiantes de 6° Básico en el siguiente objetivo de aprendizaje: caracterizar geográficamente las regiones político-administrativas del país. Por ello, decide conectar el tema con la siguiente noticia sobre la creación de la región de Ñuble y así desarrollar el análisis de fuente.\n\n<b>Senado aprueba la creación de la XVI Región de Ñuble</b>\nLa iniciativa que queda ahora lista para su promulgación, crea además tres nuevas provincias\n\nChile tendrá su decimosexta región. Así lo decidió este miércoles la sala del Senado luego de aprobar con 26 votos a favor, dos en contra y cero abstenciones en su tercer trámite el proyecto que crea la nueva Región del Ñuble. La iniciativa que ahora queda lista para su promulgación creará además tres nuevas provincias: Diguillín (Chillán, Chillán Viejo, Quillón, Bulnes, San Ignacio, El Carmen, Pinto, Pemuco y Yungay), Punilla (San Carlos, Ñiquén, Coihueco, San Fabián y San Nicolás), e Itata (Quirihue, Cobquecura, Ninhue, Treguaco, Coelemu, Portezuelo y Ránquil.\n<r>www.ahoranoticias.cl</r>\n\n¿Qué tipo de información referente a la organización político administrativa de Chile puede extraer el estudiante a partir de la noticia anterior?",
     "o": [
       "Los criterios técnicos para crear una región.",
       "La configuración espacial de la región como unidad territorial.",
@@ -587,7 +587,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2017-36.webp"],
     "v": "ok",
-    "s": "Lea el siguiente texto:\nLa selección e intencionalidad de lo que se define actualmente como saber escolar espacial en el área de las ciencias sociales acusa los cambios epistemológicos que se han ido sucediendo en la geografía y que, en mayor o menor grado, se han reflejado en las aulas y generando una yuxtaposición de enfoques. Se distingue una primera opción que identifica el saber escolar geográfico con el saber enciclopédico; una segunda, en la que se priorizan los conocimientos técnicos o habilidades geográficas; una tercera, en la que la disciplina geográfica es el instrumento para desarrollar las capacidades y valores en torno al espacio y, más recientemente, la geografía se plantea cómo enseñar a pensar el espacio para favorecer el desarrollo de una consciencia social crítica.\nEnseñar y aprender Ciencias Sociales, Geografía e Historia en la educación secundaria, Benejam y Pagés (Coord)\nSuponga que una docente estructuró el siguiente trabajo para sus estudiantes:\nSelecciona una de las dieciséis regiones de Chile, y a partir de ella elabora una ficha temática que contenga la siguiente información:\n- Mapa político y físico.\n- Tabla demográfica con estructura de la población.\n- Noticias sobre la explotación de sus principales recursos naturales.\n- Fotografías de sus paisajes representativos.\nDe acuerdo con el texto anterior, ¿en cuál de los enfoques descritos para la enseñanza de la geografía se inserta el trabajo propuesto?",
+    "s": "Lea el siguiente texto:\n\n\nLa selección e intencionalidad de lo que se define actualmente como saber escolar espacial en el área de las ciencias sociales acusa los cambios epistemológicos que se han ido sucediendo en la geografía y que, en mayor o menor grado, se han reflejado en las aulas y generando una yuxtaposición de enfoques. Se distingue una primera opción que identifica el saber escolar geográfico con el saber enciclopédico; una segunda, en la que se priorizan los conocimientos técnicos o habilidades geográficas; una tercera, en la que la disciplina geográfica es el instrumento para desarrollar las capacidades y valores en torno al espacio y, más recientemente, la geografía se plantea cómo enseñar a pensar el espacio para favorecer el desarrollo de una consciencia social crítica.\n<r><i>Enseñar y aprender Ciencias Sociales, Geografía e Historia en la educación secundaria</i>, Benejam y Pagés (Coord)</r>\n\n\nSuponga que una docente estructuró el siguiente trabajo para sus estudiantes:\n\nSelecciona una de las dieciséis regiones de Chile, y a partir de ella elabora una ficha temática que contenga la siguiente información:\n<l>Mapa político y físico.</l>\n<l>Tabla demográfica con estructura de la población.</l>\n<l>Noticias sobre la explotación de sus principales recursos naturales.</l>\n<l>Fotografías de sus paisajes representativos.</l>\n\nDe acuerdo con el texto anterior, ¿en cuál de los enfoques descritos para la enseñanza de la geografía se inserta el trabajo propuesto?",
     "o": [
       "Trabaja un conocimiento descriptivo dado que busca la acumulación de información que no implica mayor profundización, por lo tanto es enciclopedista.",
       "Recopila información de fuentes geográficas, como mapas y datos demográficos, por lo que busca el desarrollo de técnicas o habilidades geográficas.",
@@ -620,7 +620,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2017-38.webp"],
     "v": "ok",
-    "s": "¿Cuál de las siguientes opciones presenta una característica predominante en el proceso de configuración del actual territorio de Chile?",
+    "s": "¿Cuál de las siguientes opciones presenta una característica <u>predominante</u> en el proceso de configuración del actual territorio de Chile?",
     "o": [
       "La necesidad de implementar la tricontinentalidad.",
       "La motivación por obtener recursos naturales.",
@@ -658,7 +658,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2017-40.webp"],
     "v": "ok",
-    "s": "Atendiendo al desarrollo de la habilidad de orientarse en el espacio utilizando categorías de localización absoluta, una profesora plantea a sus estudiantes la siguiente pregunta: ¿qué datos nos sirven para reconocer la localización absoluta de Chile? Algunas de las respuestas fueron:\n- “Está al sur del continente”. - “Limita con Perú y Bolivia al norte”. - “Chile está al este del océano Pacífico”.\nDesde el punto de vista de una evaluación diagnóstica, ¿qué conclusión es correcta respecto del manejo conceptual de los estudiantes?",
+    "s": "Atendiendo al desarrollo de la habilidad de orientarse en el espacio utilizando categorías de localización absoluta, una profesora plantea a sus estudiantes la siguiente pregunta: ¿qué datos nos sirven para reconocer la localización absoluta de Chile? Algunas de las respuestas fueron:\n<l>“Está al sur del continente”.</l>\n<l>“Limita con Perú y Bolivia al norte”.</l>\n<l>“Chile está al este del océano Pacífico”.</l>\n\nDesde el punto de vista de una evaluación diagnóstica, ¿qué conclusión es correcta respecto del manejo conceptual de los estudiantes?",
     "o": [
       "Utilizan conceptos de ubicación relativa para referirse a la localización absoluta.",
       "Se ubican espacialmente en el continente, pero no en marcos regionales mayores.",
@@ -783,7 +783,7 @@
     "c": 2,
     "img": ["/ecep/eb-historia/q/2017-47.webp"],
     "v": "ok",
-    "s": "www.curriculumenlineamineduc.cl Luego pide a sus estudiantes que identifiquen cuál de las regiones presenta mayor densidad. Los estudiantes responden a coro “la Metropolitana”. Entonces el docente dice: “¿alguien me puede decir por qué?”. Martina responde: “Obvio, porque Santiago es la capital y tiene más gente”. El profesor sostiene que será necesario volver al concepto de densidad.\n¿Cuál es la debilidad conceptual que detectó el profesor a partir de la respuesta de la estudiante?",
+    "s": "<r>www.curriculumenlineamineduc.cl</r>\n\nLuego pide a sus estudiantes que identifiquen cuál de las regiones presenta mayor densidad. Los estudiantes responden a coro “la Metropolitana”. Entonces el docente dice: “¿alguien me puede decir por qué?”. Martina responde: “Obvio, porque Santiago es la capital y tiene más gente”. El profesor sostiene que será necesario volver al concepto de densidad.\n\n¿Cuál es la debilidad conceptual que detectó el profesor a partir de la respuesta de la estudiante?",
     "o": [
       "El establecer que la densidad se refiere a la cantidad total de población que habita un espacio.",
       "El suponer que la ubicación espacial incide directamente en la distribución de la población.",
@@ -861,7 +861,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2017-51.webp"],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nCon la finalidad de que sus estudiantes puedan reconocer el impacto y los desafíos que presentan para Chile los problemas globales, un docente decide ver el problema del agotamiento de ciertos recursos y su impacto sobre la población. A modo de introducción, aplicó la técnica de lluvia de ideas a partir del concepto de sostenibilidad ambiental y obtuvo las siguientes respuestas de sus estudiantes:\n- “Es cuando la naturaleza se preserva para el futuro”. - “Es una medida para cuidar el medio ambiente”. - “Es preocuparse por las condiciones del medio ambiente para cuidar los ecosistemas”.\nDe acuerdo con los comentarios registrados, ¿qué dificultad para introducir el concepto de sostenibilidad ambiental encontró el docente?",
+    "s": "Lea la siguiente situación:\n\n\nCon la finalidad de que sus estudiantes puedan reconocer el impacto y los desafíos que presentan para Chile los problemas globales, un docente decide ver el problema del agotamiento de ciertos recursos y su impacto sobre la población. A modo de introducción, aplicó la técnica de lluvia de ideas a partir del concepto de sostenibilidad ambiental y obtuvo las siguientes respuestas de sus estudiantes:\n\n\n<l>“Es cuando la naturaleza se preserva para el futuro”.</l>\n<l>“Es una medida para cuidar el medio ambiente”.</l>\n<l>“Es preocuparse por las condiciones del medio ambiente para cuidar los ecosistemas”.</l>\n\nDe acuerdo con los comentarios registrados, ¿qué dificultad para introducir el concepto de sostenibilidad ambiental encontró el docente?",
     "o": [
       "El nivel de pensamiento concreto revelado en la descripción del término.",
       "La carga valórica implícita otorgada al término.",
@@ -1033,7 +1033,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2018-03.webp"],
     "v": "ok",
-    "s": "Lea el siguiente texto:\n[...] Un grupo de niños está leyendo un texto con información de un grupo indígena (diaguitas) que trabaja la cerámica. El texto está acompañado por una lámina que muestra a mujeres moliendo granos en un mortero y cacharros de cerámica al lado de ellas.\nLa profesora se acerca al grupo y uno de los niños dice:\n- “Estos indígenas hacían artesanías de cerámica”. “¿Para qué usaban esos utensilios?”, pregunta la profesora. - “Para adornar las casas”, afirma el niño. - La profesora mira la ilustración e insiste: “¿Por qué piensas que usaban esos objetos como adorno?” - “Para eso las compra mi mamá”. - Y otro niño agrega: “Sí, a mi mamá también le gustan las artesanías. En mi casa hay un montón”. [...]\nBeatriz Aisenberg (Adaptación)\n¿Qué complejidad en la comprensión del tiempo histórico queda de manifiesto en la situación descrita en el texto anterior?",
+    "s": "Lea el siguiente texto:\n\n[...] Un grupo de niños está leyendo un texto con información de un grupo indígena (diaguitas) que trabaja la cerámica. El texto está acompañado por una lámina que muestra a mujeres moliendo granos en un mortero y cacharros de cerámica al lado de ellas.\n\nLa profesora se acerca al grupo y uno de los niños dice:\n<l>“Estos indígenas hacían artesanías de cerámica”. “¿Para qué usaban esos utensilios?”, pregunta la profesora.</l>\n<l>“Para adornar las casas”, afirma el niño.</l>\n<l>La profesora mira la ilustración e insiste: “¿Por qué piensas que usaban esos objetos como adorno?”.</l>\n<l>“Para eso las compra mi mamá”.</l>\n<l>Y otro niño agrega: “Sí, a mi mamá también le gustan las artesanías. En mi casa hay un montón”. [...]</l>\n<r>Beatriz Aisenberg (Adaptación)</r>\n\n¿Qué complejidad en la comprensión del tiempo histórico queda de manifiesto en la situación descrita en el texto anterior?",
     "o": [
       "La dificultad de reconocer en objetos cotidianos el carácter de fuente histórica.",
       "La tendencia a atribuir significado a objetos y situaciones desde los referentes contemporáneos.",
@@ -1314,7 +1314,7 @@
     "c": 2,
     "img": ["/ecep/eb-historia/q/2018-21.webp"],
     "v": "ok",
-    "s": "Lea la siguiente fuente:\nLa constitución espartana\nEntre las muchas innovaciones hechas por Licurgo, la principal fue la creación de la Gerusía, que igualado con la autoridad real en la toma de decisiones, sirvió de modo favorable a la salud del sistema político espartano. Porque estando en el aire el poder, e inclinándose a veces los reyes a la tiranía y la muchedumbre a la democracia, fue equilibrado con la autoridad de aquellos ancianos, quienes le dieron origen y consistencia. Así, los 28 ancianos de la Gerusía se adhirieron a los reyes siempre que había que contrarrestar a la democracia y dieron vigor al pueblo para evitar la tiranía.\nVidas paralelas, Plutarco\n¿Qué característica de las formas de organización política desarrolladas durante la Antigüedad está presente en la fuente anterior?",
+    "s": "Lea la siguiente fuente:\n\n<c>La constitución espartana</c>\n\nEntre las muchas innovaciones hechas por Licurgo, la principal fue la creación de la Gerusía, que igualado con la autoridad real en la toma de decisiones, sirvió de modo favorable a la salud del sistema político espartano. Porque estando en el aire el poder, e inclinándose a veces los reyes a la tiranía y la muchedumbre a la democracia, fue equilibrado con la autoridad de aquellos ancianos, quienes le dieron origen y consistencia. Así, los 28 ancianos de la Gerusía se adhirieron a los reyes siempre que había que contrarrestar a la democracia y dieron vigor al pueblo para evitar la tiranía.\n<r><i>Vidas paralelas</i>, Plutarco</r>\n\n¿Qué característica de las formas de organización política desarrolladas durante la Antigüedad está presente en la fuente anterior?",
     "o": [
       "La división de poderes.",
       "La concentración del poder político.",
@@ -1421,7 +1421,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2018-27.webp", "/ecep/eb-historia/q/2018-27-b.webp"],
     "v": "ok",
-    "s": "Lea la siguiente fuente:\nDecreto de la Asamblea Nacional Constituyente\nArtículo 1: La Asamblea Nacional destruye enteramente el régimen feudal y decreta que en todos los derechos y deberes tanto feudales como censuales [...] son abolidos sin indemnización, y todos los otros son declarados redimibles [...].\nArtículo 4: Todas las justicias señoriales son suprimidas sin ninguna indemnización.\nArtículo 11: Todos los ciudadanos, [...] pueden ser admitidos a todos los empleos y dignidades eclesiásticas, civiles y militares y ninguna profesión útil significará envilecimiento.\nParís, Francia 5 de agosto de 1789\n¿Qué planteamiento de la Ilustración sirve de sustento ideológico para las transformaciones propuestas en la fuente anterior?",
+    "s": "Lea la siguiente fuente:\n\n<c>Decreto de la Asamblea Nacional Constituyente</c>\n\nArtículo 1: La Asamblea Nacional destruye enteramente el régimen feudal y decreta que en todos los derechos y deberes tanto feudales como censuales [...] son abolidos sin indemnización, y todos los otros son declarados redimibles [...].\nArtículo 4: Todas las justicias señoriales son suprimidas sin ninguna indemnización.\nArtículo 11: Todos los ciudadanos, [...] pueden ser admitidos a todos los empleos y dignidades eclesiásticas, civiles y militares y ninguna profesión útil significará envilecimiento.\n<r>París, Francia 5 de agosto de 1789</r>\n\n¿Qué planteamiento de la Ilustración sirve de sustento ideológico para las transformaciones propuestas en la fuente anterior?",
     "o": ["Libertad individual.", "Igualdad.", "Constitucionalismo.", "Soberanía popular."],
     "g": "ebh-r2017-28",
     "rep": [2017, 2018, 2019]
@@ -1454,7 +1454,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2018-29.webp"],
     "v": "ok",
-    "s": "Un docente en la clase de 8° Básico para el objetivo: “Identificar la presencia de las ideas ilustradas en los procesos revolucionarios de fines del siglo XVIII”, planificó como actividad de inicio que sus estudiantes lean y anoten en sus cuadernos la siguiente definición:\nLa Ilustración fue un movimiento cultural e intelectual europeo (especialmente en Francia, Inglaterra y Alemania) que se desarrolló desde mediados del siglo XVIII, época que es llamada el Siglo de las Luces. Se trataba de que los hombres iluminados por la luz de la razón debían establecer una nueva organización que habría de reemplazar al caduco Antiguo Régimen.\nLuego, la clase continuó su desarrollo.\nEn relación con el objetivo, ¿cuál es la principal debilidad que presenta la actividad de inicio señalada en la pregunta anterior?",
+    "s": "Un docente en la clase de 8° Básico para el objetivo: “Identificar la presencia de las ideas ilustradas en los procesos revolucionarios de fines del siglo XVIII”, planificó como actividad de inicio que sus estudiantes lean y anoten en sus cuadernos la siguiente definición:\n\nLa Ilustración fue un movimiento cultural e intelectual europeo (especialmente en Francia, Inglaterra y Alemania) que se desarrolló desde mediados del siglo XVIII, época que es llamada el Siglo de las Luces. Se trataba de que los hombres iluminados por la luz de la razón debían establecer una nueva organización que habría de reemplazar al caduco Antiguo Régimen.\n\nLuego, la clase continuó su desarrollo.\n\nEn relación con el objetivo, ¿cuál es la principal debilidad que presenta la actividad de inicio señalada en la pregunta anterior?",
     "o": [
       "El contenido del texto es genérico, por lo que no contribuye a establecer relaciones.",
       "El lenguaje empleado es complejo, por lo que para que se entienda se requiere mucho tiempo de la clase.",
@@ -1581,7 +1581,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2018-37.webp"],
     "v": "ok",
-    "s": "¿Cuál de las siguientes opciones presenta una característica predominante en el proceso de configuración del actual territorio de Chile?",
+    "s": "¿Cuál de las siguientes opciones presenta una característica <u>predominante</u> en el proceso de configuración del actual territorio de Chile?",
     "o": [
       "La necesidad de implementar la tricontinentalidad.",
       "La motivación por obtener recursos naturales.",
@@ -1614,7 +1614,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2018-39.webp"],
     "v": "ok",
-    "s": "Atendiendo al desarrollo de la habilidad de orientarse en el espacio utilizando categorías de localización absoluta, una profesora plantea a sus estudiantes la siguiente pregunta: ¿qué datos nos sirven para reconocer la localización absoluta de Chile? Algunas de las respuestas fueron: - “Está al sur del continente”. - “Limita con Perú y Bolivia al norte”. - “Chile está al este del océano Pacífico”.\nDesde el punto de vista de una evaluación diagnóstica, ¿qué conclusión es correcta respecto del manejo conceptual de los estudiantes?",
+    "s": "Atendiendo al desarrollo de la habilidad de orientarse en el espacio utilizando categorías de localización absoluta, una profesora plantea a sus estudiantes la siguiente pregunta: ¿qué datos nos sirven para reconocer la localización absoluta de Chile? Algunas de las respuestas fueron:\n<l>“Está al sur del continente”.</l>\n<l>“Limita con Perú y Bolivia al norte”.</l>\n<l>“Chile está al este del océano Pacífico”.</l>\n\nDesde el punto de vista de una evaluación diagnóstica, ¿qué conclusión es correcta respecto del manejo conceptual de los estudiantes?",
     "o": [
       "Utilizan conceptos de ubicación relativa para referirse a la localización absoluta.",
       "Se ubican espacialmente en el continente, pero no en marcos regionales mayores.",
@@ -1747,7 +1747,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2018-46.webp"],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nEn la etapa de inicio de la unidad “Las características de la población de Chile”, un docente planifica como objetivo de la clase que sus estudiantes de 5° Básico apliquen los conceptos referidos a la estructura de la población. Para esto prepara un conjunto de preguntas que deben ser contestadas por los estudiantes a partir del siguiente texto:\nChile, por cada 100 personas\nDe acuerdo con los resultados del Censo 2017, por cada 100 personas que hay en el país, 49 son hombres y 51 son mujeres. De ellas, 26 están en edad fértil (15 a 49 años). A su vez, de cada 100 personas, 7 son niños y niñas menores de 5 años, 20 son menores de 15 años, 43 son jóvenes menores de 30 años, 69 tienen edad de trabajar (15-64 años) y 11 tienen 65 años y más.\nwww.ine.cl\n¿Cuál de las siguientes preguntas pueden responder los estudiantes a partir de la fuente anterior?",
+    "s": "Lea la siguiente situación:\n\nEn la etapa de inicio de la unidad “Las características de la población de Chile”, un docente planifica como objetivo de la clase que sus estudiantes de 5° Básico apliquen los conceptos referidos a la estructura de la población. Para esto prepara un conjunto de preguntas que deben ser contestadas por los estudiantes a partir del siguiente texto:\n\n<c>Chile, por cada 100 personas</c>\n\nDe acuerdo con los resultados del Censo 2017, por cada 100 personas que hay en el país, 49 son hombres y 51 son mujeres.\n\nA su vez, de cada 100 personas, 7 son niños y niñas menores de 5 años, 20 son menores de 15 años, 43 son jóvenes menores de 30 años, 69 tienen edad de trabajar (15-64 años) y 11 tienen 65 años y más.\n<r>www.ine.cl</r>\n\n¿Cuál de las siguientes preguntas pueden responder los estudiantes a partir de la fuente anterior?",
     "o": [
       "¿Cuál es la tasa de natalidad de Chile?",
       "¿Cuánto es el volumen total de población?",
@@ -1764,7 +1764,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2018-47.webp"],
     "v": "ok",
-    "s": "www.datos.bancomundial.org ¿Cuál es la tendencia observable en la tasa de mortalidad en el periodo 1960-2015?",
+    "s": "<r>www.datos.bancomundial.org</r>\n\n¿Cuál es la tendencia observable en la tasa de mortalidad en el periodo 1960-2015?",
     "o": [
       "Se registra una reducción del indicador a nivel global en la región.",
       "Se verifica una disminución de la brecha en la tasa a nivel regional.",
@@ -1974,7 +1974,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2019-02.webp"],
     "v": "ok",
-    "s": "Lea el siguiente texto:\n[...] Un grupo de niños está leyendo un texto con información sobre un grupo indígena (diaguitas) que trabaja la cerámica. El texto está acompañado por una lámina que muestra a mujeres moliendo granos en un mortero y cacharros de cerámica al lado de ellas.\nLa profesora se acerca al grupo y uno de los niños dice:\n“Estos indígenas hacían artesanías de cerámica”. “¿Para qué usaban esos utensilios?”, pregunta la profesora. “Para adornar las casas”, afirma el niño. La profesora mira la ilustración e insiste: “¿Por qué piensas que usaban esos objetos como adorno?”. “Para eso las compra mi mamá”. Y otro niño agrega: “Sí, a mi mamá también le gustan las artesanías. En mi casa hay un montón”. [...]\nBeatriz Aisenberg (Adaptación)\n¿Qué complejidad en la comprensión del tiempo histórico queda de manifiesto en la situación descrita en el texto anterior?",
+    "s": "Lea el siguiente texto:\n\n[...] Un grupo de niños está leyendo un texto con información sobre un grupo indígena (diaguitas) que trabaja la cerámica. El texto está acompañado por una lámina que muestra a mujeres moliendo granos en un mortero y cacharros de cerámica al lado de ellas.\n\nLa profesora se acerca al grupo y uno de los niños dice:\n“Estos indígenas hacían artesanías de cerámica”. “¿Para qué usaban esos utensilios?”, pregunta la profesora.\n“Para adornar las casas”, afirma el niño.\nLa profesora mira la ilustración e insiste: “¿Por qué piensas que usaban esos objetos como adorno?”.\n“Para eso las compra mi mamá”.\nY otro niño agrega: “Sí, a mi mamá también le gustan las artesanías. En mi casa hay un montón”. [...]\n<r>Beatriz Aisenberg (Adaptación)</r>\n\n¿Qué complejidad en la comprensión del tiempo histórico queda de manifiesto en la situación descrita en el texto anterior?",
     "o": [
       "La dificultad de reconocer en objetos cotidianos el carácter de fuente histórica.",
       "La tendencia a atribuir significado a objetos y situaciones desde los referentes contemporáneos.",
@@ -2047,7 +2047,7 @@
     "c": 2,
     "img": ["/ecep/eb-historia/q/2019-06.webp"],
     "v": "ok",
-    "s": "Una docente de 8° Básico, al término de una unidad, evaluará la capacidad de sus estudiantes para seleccionar fuentes de información, considerando su confiabilidad. Para ello, está elaborando una pauta y ha formulado los siguientes indicadores de evaluación: 1. Identifican al autor de la fuente.\n2. Describen brevemente el origen o contexto de la fuente.\n¿Cuál de los siguientes indicadores, atingente al contenido y nivel de los estudiantes, permite completar esta pauta de evaluación?",
+    "s": "Una docente de 8° Básico, al término de una unidad, evaluará la capacidad de sus estudiantes para seleccionar fuentes de información, considerando su confiabilidad. Para ello, está elaborando una pauta y ha formulado los siguientes indicadores de evaluación:\n\n1. Identifican al autor de la fuente.\n2. Describen brevemente el origen o contexto de la fuente.\n\n¿Cuál de los siguientes indicadores, atingente al contenido y nivel de los estudiantes, permite completar esta pauta de evaluación?",
     "o": [
       "Identifican el tipo de fuente.",
       "Argumentan sobre el sentido de la fuente.",
@@ -2085,7 +2085,7 @@
     "c": 2,
     "img": ["/ecep/eb-historia/q/2019-08.webp"],
     "v": "ok",
-    "s": "Una docente, para la unidad “La independencia de Chile”, está elaborando la siguiente planificación:\nObjetivo de aprendizaje: Explicar el desarrollo del proceso de independencia de Chile, considerando actores y bandos que se enfrentaron, hombres y mujeres destacados, avances y retrocesos de la causa patriota y algunos acontecimientos significativos.\nObjetivo de la clase: Distinguir las posiciones de patriotas y realistas frente al proceso de emancipación.\nHabilidad de pensamiento promovida: Pensamiento crítico.\n¿Cuál de las siguientes posibles actividades es consistente con los propósitos de la clase y podría incluirse en la planificación?",
+    "s": "Una docente, para la unidad “La independencia de Chile”, está elaborando la siguiente planificación:\n\n<b>Objetivo de aprendizaje:</b> Explicar el desarrollo del proceso de independencia de Chile, considerando actores y bandos que se enfrentaron, hombres y mujeres destacados, avances y retrocesos de la causa patriota y algunos acontecimientos significativos.\n\n<b>Objetivo de la clase:</b> Distinguir las posiciones de patriotas y realistas frente al proceso de emancipación.\n\n<b>Habilidad de pensamiento promovida:</b> Pensamiento crítico.\n\n¿Cuál de las siguientes posibles actividades es consistente con los propósitos de la clase y podría incluirse en la planificación?",
     "o": [
       "Completar un organizador gráfico con las etapas de la Independencia.",
       "Construir un diario mural con la descripción de los héroes de la Independencia.",
@@ -2229,7 +2229,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2019-16.webp"],
     "v": "ok",
-    "s": "Elecciones presidenciales de 2017\n¿Qué cambio en nuestro sistema político es consecuencia de la evolución representada en las imágenes anteriores?",
+    "s": "¿Qué cambio en nuestro sistema político es consecuencia de la evolución representada en las imágenes anteriores?",
     "o": [
       "La mayor representatividad de las autoridades.",
       "El incremento de la transparencia electoral.",
@@ -2250,7 +2250,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2019-17.webp"],
     "v": "ok",
-    "s": "Lea los siguientes textos:\nTexto 1: Aunque no consiguió la mayoría, el gobierno restringió el espacio de maniobra de la oposición, a la que no le quedó otro camino que la sedición abierta y el llamado a la insubordinación militar. A ello se dedicaría sin tardar. De ahí en adelante se asistiría a la intervención repetida de militares en la vida política; [. . . ] la multiplicación de atentados fascistas junto a las maniobras dilatorias de la oposición en el Congreso [. . . ] el aumento de las huelgas políticas; por último, y sobre todo, el “tanquetazo” del 29 de junio de 1973, donde un grupo de militares intentaba sublevarse y hacerse del poder.\nLos movimientos sociales en Chile.1973-1993, Patrick Guillaudat y Pierre Mouterde\nTexto 2: Nunca antes de septiembre de 1973 hubo en Chile una reacción tan decisiva frente a un gobierno: por primera y única vez en la historia de Chile, se invoca el derecho de rebelión “para deponer al gobierno ilegítimo, inmoral y no representativo del gran sentir nacional”. [. . . ] Dicen que fueron la CIA y el gran capital quienes activaron ese rechazo. [. . . ] Ni siquiera fue la pura Guerra Fría. Fue algo mucho más simple: el espíritu indomable de sobrevivencia de chilenos libres: dueñas de casa, mineros, profesionales, estudiantes, transportistas, comerciantes, empleados, agricultores. Ellos comenzaron una rebelión que, sin la acción final de las Fuerzas Armadas y de Orden, quizás habría fracasado ante la pertinacia de las fuerzas militarizadas que enfrentaban.\nNunca antes, nunca más, Gonzalo Rojas\n¿En qué se diferencia la visión de estos historiadores acerca del golpe de Estado de 1973?",
+    "s": "Lea los siguientes textos:\n\n<b>Texto 1</b>\nAunque no consiguió la mayoría, el gobierno restringió el espacio de maniobra de la oposición, a la que no le quedó otro camino que la sedición abierta y el llamado a la insubordinación militar. A ello se dedicaría sin tardar. De ahí en adelante se asistiría a la intervención repetida de militares en la vida política; [. . . ] la multiplicación de atentados fascistas junto a las maniobras dilatorias de la oposición en el Congreso [. . . ] el aumento de las huelgas políticas; por último, y sobre todo, el “tanquetazo” del 29 de junio de 1973, donde un grupo de militares intentaba sublevarse y hacerse del poder.\n<r><i>Los movimientos sociales en Chile. 1973-1993</i>, Patrick Guillaudat y Pierre Mouterde</r>\n\n<b>Texto 2</b>\nNunca antes de septiembre de 1973 hubo en Chile una reacción tan decisiva frente a un gobierno: por primera y única vez en la historia de Chile, se invoca el derecho de rebelión “para deponer al gobierno ilegítimo, inmoral y no representativo del gran sentir nacional”. [. . . ] Dicen que fueron la CIA y el gran capital quienes activaron ese rechazo. [. . . ] Ni siquiera fue la pura Guerra Fría. Fue algo mucho más simple: el espíritu indomable de sobrevivencia de chilenos libres: dueñas de casa, mineros, profesionales, estudiantes, transportistas, comerciantes, empleados, agricultores. Ellos comenzaron una rebelión que, sin la acción final de las Fuerzas Armadas y de Orden, quizás habría fracasado ante la pertinacia de las fuerzas militarizadas que enfrentaban.\n<r><i>Nunca antes, nunca más</i>, Gonzalo Rojas</r>\n\n¿En qué se diferencia la visión de estos historiadores acerca del golpe de Estado de 1973?",
     "o": [
       "En el rol atribuido a la población civil: el texto 1 niega su influencia en los hechos; el texto 2 resalta su participación, excluyendo otros factores.",
       "En el protagonismo de los militares: el texto 1 destaca los anhelos de poder de los militares; el texto 2, en cambio, resalta el heroísmo de las Fuerzas Armadas.",
@@ -2345,7 +2345,7 @@
     "c": 2,
     "img": ["/ecep/eb-historia/q/2019-22.webp"],
     "v": "ok",
-    "s": "Lea la siguiente fuente:\nLa constitución espartana\nEntre las muchas innovaciones hechas por Licurgo, la principal fue la creación de la Gerusía, que igualada con la autoridad real en la toma de decisiones, sirvió de modo favorable a la salud del sistema político espartano. Porque estando en el aire el poder, e inclinándose a veces los reyes a la tiranía y la muchedumbre a la democracia, fue equilibrada con la autoridad de aquellos ancianos, quienes le dieron origen y consistencia. Así, los 28 ancianos de la Gerusía se adhirieron a los reyes siempre que había que contrarrestar la democracia y dieron vigor al pueblo para evitar la tiranía.\nVidas paralelas, Plutarco\n¿Qué característica de las formas de organización política desarrolladas durante la Antigüedad está presente en la fuente anterior?",
+    "s": "Lea la siguiente fuente:\n\n<c>La constitución espartana</c>\n\nEntre las muchas innovaciones hechas por Licurgo, la principal fue la creación de la Gerusía, que igualada con la autoridad real en la toma de decisiones, sirvió de modo favorable a la salud del sistema político espartano. Porque estando en el aire el poder, e inclinándose a veces los reyes a la tiranía y la muchedumbre a la democracia, fue equilibrada con la autoridad de aquellos ancianos, quienes le dieron origen y consistencia. Así, los 28 ancianos de la Gerusía se adhirieron a los reyes siempre que había que contrarrestar la democracia y dieron vigor al pueblo para evitar la tiranía.\n<r><i>Vidas paralelas</i>, Plutarco</r>\n\n¿Qué característica de las formas de organización política desarrolladas durante la Antigüedad está presente en la fuente anterior?",
     "o": [
       "La división de poderes.",
       "La concentración del poder político.",
@@ -2364,7 +2364,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2019-23.webp"],
     "v": "ok",
-    "s": "Lea la siguiente fuente:\nDisfrutamos de un régimen político que no imita las leyes de los vecinos; más que imitadores de otros, en efecto, nosotros mismos servimos de modelo para algunos. [. . . ]; respecto de las leyes, todos gozan de iguales derechos en la defensa de sus intereses particulares; en lo relativo a los honores, cualquiera que se distinga en algún aspecto puede acceder a los cargos públicos, pues se lo elige más por sus méritos que por su categoría social; y tampoco al que es pobre, por su parte, su oscura posición le impide prestar sus servicios a la patria, si es que tiene la posibilidad de hacerlo. Tenemos por norma respetar la libertad, tanto en los asuntos públicos como en las rivalidades diarias de unos con otros, sin enojarnos con nuestro vecino cuando él actúa espontáneamente, ni exteriorizar nuestra molestia, pues esta, aunque innocua, es ingrata de presenciar. Si bien en los asuntos privados somos indulgentes, en los públicos, en cambio, ante todo por un respetuoso temor, jamás obramos ilegalmente, sino que obedecemos a quienes les toca el turno de mandar, y acatamos las leyes, en particular las dictadas en favor de los que son víctimas de una injusticia, y las que, aunque no estén escritas, todos consideran vergonzoso infringir.\nEl discurso fúnebre de Pericles\n¿Qué afirmación contenida en la fuente anterior corresponde a una característica distintiva del sistema democrático ateniense?",
+    "s": "Lea la siguiente fuente:\n\nDisfrutamos de un régimen político que no imita las leyes de los vecinos; más que imitadores de otros, en efecto, nosotros mismos servimos de modelo para algunos. [. . . ]; respecto de las leyes, todos gozan de iguales derechos en la defensa de sus intereses particulares; en lo relativo a los honores, cualquiera que se distinga en algún aspecto puede acceder a los cargos públicos, pues se lo elige más por sus méritos que por su categoría social; y tampoco al que es pobre, por su parte, su oscura posición le impide prestar sus servicios a la patria, si es que tiene la posibilidad de hacerlo.\n\nTenemos por norma respetar la libertad, tanto en los asuntos públicos como en las rivalidades diarias de unos con otros, sin enojarnos con nuestro vecino cuando él actúa espontáneamente, ni exteriorizar nuestra molestia, pues esta, aunque innocua, es ingrata de presenciar. Si bien en los asuntos privados somos indulgentes, en los públicos, en cambio, ante todo por un respetuoso temor, jamás obramos ilegalmente, sino que obedecemos a quienes les toca el turno de mandar, y acatamos las leyes, en particular las dictadas en favor de los que son víctimas de una injusticia, y las que, aunque no estén escritas, todos consideran vergonzoso infringir.\n<r><i>El discurso fúnebre de Pericles</i></r>\n\n¿Qué afirmación contenida en la fuente anterior corresponde a una característica distintiva del sistema democrático ateniense?",
     "o": [
       "“... Si bien en los asuntos privados somos indulgentes, en los públicos, en cambio, ante todo por un respetuoso temor, jamás obramos ilegalmente...”.",
       "“... Disfrutamos de un régimen político que no imita las leyes de los vecinos; más que imitadores de otros...”.",
@@ -2397,7 +2397,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2019-25.webp"],
     "v": "ok",
-    "s": "Lea el siguiente texto:\nHomenaje y Fidelidad en el siglo XII En primer lugar, cumplieron los homenajes de la manera siguiente: el conde pidió (al futuro vasallo) si deseaba convertirse sin reservas en su hombre, y este respondió: “así lo quiero”. Luego sus manos unidas a las del conde que las estrechó se aliaron mediante un beso. En segundo lugar, aquel que rindió un homenaje comprometió su fe en estos términos: “prometo por mí ser fiel, a partir de este instante, al conde Guillermo, y guardarle ante todos y totalmente mi homenaje de buena fe y malicia”. En tercer lugar, juró sobre reliquias de los santos. Enseguida, con la vara que tenía en la mano, el conde les dio la investidura a todos aquellos que mediante este pacto le habían prometido seguridad, hecho homenajes y prestado juramento.\nDocumentos para el estudio de la Historia Universal, Olga Poblete\n¿Qué rasgo característico de la estructura social feudal está descrito en el texto anterior?",
+    "s": "Lea el siguiente texto:\n\n<c>Homenaje y Fidelidad en el siglo XII</c>\n\nEn primer lugar, cumplieron los homenajes de la manera siguiente: el conde pidió (al futuro vasallo) si deseaba convertirse sin reservas en su hombre, y este respondió: “así lo quiero”. Luego sus manos unidas a las del conde que las estrechó se aliaron mediante un beso. En segundo lugar, aquel que rindió un homenaje comprometió su fe en estos términos: “prometo por mí ser fiel, a partir de este instante, al conde Guillermo, y guardarle ante todos y totalmente mi homenaje de buena fe y malicia”. En tercer lugar, juró sobre reliquias de los santos. Enseguida, con la vara que tenía en la mano, el conde les dio la investidura a todos aquellos que mediante este pacto le habían prometido seguridad, hecho homenajes y prestado juramento.\n<r><i>Documentos para el estudio de la Historia Universal</i>, Olga Poblete</r>\n\n¿Qué rasgo característico de la estructura social feudal está descrito en el texto anterior?",
     "o": [
       "La estructura autárquica de la sociedad.",
       "La sacralización de las relaciones sociales.",
@@ -2473,7 +2473,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2019-29.webp"],
     "v": "ok",
-    "s": "Lea la siguiente fuente:\nDecreto de la Asamblea Nacional Constituyente\nArtículo 1: La Asamblea Nacional destruye enteramente el régimen feudal y decreta que todos los derechos y deberes tanto feudales como censuales [...] son abolidos sin indemnización, y todos los otros son declarados redimibles [...].\nArtículo 4: Todas las justicias señoriales son suprimidas sin ninguna indemnización.\nArtículo 11: Todos los ciudadanos, [...] pueden ser admitidos a todos los empleos y dignidades eclesiásticas, civiles y militares y ninguna profesión útil significará envilecimiento.\nParís, Francia, 5 de agosto de 1789\n¿Qué planteamiento de la Ilustración sirve de sustento ideológico para las transformaciones propuestas en la fuente anterior?",
+    "s": "Lea la siguiente fuente:\n\n<c>Decreto de la Asamblea Nacional Constituyente</c>\n\nArtículo 1: La Asamblea Nacional destruye enteramente el régimen feudal y decreta que todos los derechos y deberes tanto feudales como censuales [...] son abolidos sin indemnización, y todos los otros son declarados redimibles [...].\nArtículo 4: Todas las justicias señoriales son suprimidas sin ninguna indemnización.\nArtículo 11: Todos los ciudadanos, [...] pueden ser admitidos a todos los empleos y dignidades eclesiásticas, civiles y militares y ninguna profesión útil significará envilecimiento.\n<r>París, Francia, 5 de agosto de 1789</r>\n\n¿Qué planteamiento de la Ilustración sirve de sustento ideológico para las transformaciones propuestas en la fuente anterior?",
     "o": ["Libertad individual.", "Igualdad.", "Constitucionalismo.", "Soberanía popular."],
     "g": "ebh-r2017-28",
     "rep": [2017, 2018, 2019]
@@ -2602,7 +2602,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2019-36.webp"],
     "v": "ok",
-    "s": "El monocultivo es una práctica agrícola muy utilizada por las ventajas económicas derivadas de su implementación. Sin embargo, acarrea una serie de daños para el medio ambiente.\n¿Cuál es una consecuencia ambiental negativa de corto plazo para el área de emplazamiento de los monocultivos?",
+    "s": "El monocultivo es una práctica agrícola muy utilizada por las ventajas económicas derivadas de su implementación. Sin embargo, acarrea una serie de daños para el medio ambiente.\n\n¿Cuál es una consecuencia ambiental negativa <u>de corto plazo</u> para el área de emplazamiento de los monocultivos?",
     "o": [
       "Degradación de suelos.",
       "Pérdida de biodiversidad.",
@@ -2642,7 +2642,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2019-38.webp"],
     "v": "ok",
-    "s": "Atendiendo al desarrollo de la habilidad de orientarse en el espacio utilizando categorías de localización absoluta, una profesora plantea a sus estudiantes la siguiente pregunta: ¿qué datos nos sirven para reconocer la localización absoluta de Chile? Algunas de las respuestas fueron: - “Está al sur del continente”. - “Limita con Perú y Bolivia al norte”. - “Chile está al este del océano Pacífico”.\nDesde el punto de vista de una evaluación diagnóstica, ¿qué conclusión es correcta respecto del manejo conceptual de los estudiantes?",
+    "s": "Atendiendo al desarrollo de la habilidad de orientarse en el espacio utilizando categorías de localización absoluta, una profesora plantea a sus estudiantes la siguiente pregunta: ¿qué datos nos sirven para reconocer la localización absoluta de Chile? Algunas de las respuestas fueron:\n<l>“Está al sur del continente”.</l>\n<l>“Limita con Perú y Bolivia al norte”.</l>\n<l>“Chile está al este del océano Pacífico”.</l>\n\nDesde el punto de vista de una evaluación diagnóstica, ¿qué conclusión es correcta respecto del manejo conceptual de los estudiantes?",
     "o": [
       "Utilizan conceptos de ubicación relativa para referirse a la localización absoluta.",
       "Se ubican espacialmente en el continente, pero no en marcos regionales mayores.",
@@ -2758,7 +2758,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2019-44.webp"],
     "v": "ok",
-    "s": "Al momento de revisar las respuestas de sus estudiantes, encontró que muchos de ellos reiteraban las siguientes ideas:\n1. En la cordillera de los Andes, la mayor altura es el volcán Licancabur, de 5.916 metros. 2. Antofagasta se encuentra en la planicie litoral.\n¿Qué dificultad referida al análisis espacial, esperable en estudiantes de 5° Básico, presenta este tipo de respuesta?",
+    "s": "Al momento de revisar las respuestas de sus estudiantes, encontró que muchos de ellos reiteraban las siguientes ideas:\n1. En la cordillera de los Andes, la mayor altura es el volcán Licancabur, de 5.916 metros.\n2. Antofagasta se encuentra en la planicie litoral.\n\n¿Qué dificultad referida al análisis espacial, esperable en estudiantes de 5° Básico, presenta este tipo de respuesta?",
     "o": [
       "La comprensión de los fenómenos espaciales como hitos aislados.",
       "La incapacidad para visualizar el dinamismo del espacio geográfico.",
@@ -2800,7 +2800,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2019-46.webp"],
     "v": "ok",
-    "s": "Meses del año De acuerdo con la información anterior, ¿por qué es posible clasificar el clima de Chapiquiña como “desértico de altura”?",
+    "s": "De acuerdo con la información anterior, ¿por qué es posible clasificar el clima de Chapiquiña como “desértico de altura”?",
     "o": [
       "Por la escasa amplitud térmica anual que presenta.",
       "Por el volumen total de las precipitaciones que se registran.",
@@ -2808,7 +2808,7 @@
       "Por la marcada estacionalidad en la ocurrencia de las precipitaciones."
     ],
     "ie": ["/ecep/eb-historia/f/2019-46.webp"],
-    "pre": "Observe el siguiente climograma: Estación Chapiquiña\nAltitud: 3362 m Temperaturas promedio: 9,4°C Precipitaciones: 178 mm anuales",
+    "pre": "Observe el siguiente climograma:\n<c>Estación Chapiquiña</c>\nAltitud: 3362 m\nTemperaturas promedio: 9,4 °C\nPrecipitaciones: 178 mm anuales",
     "g": "ebh-r2019-46",
     "rep": [2019, 2020]
   },
@@ -2821,7 +2821,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2019-47.webp"],
     "v": "ok",
-    "s": "Considerando que el río Serrano describe el comportamiento predominante en los sistemas fluviales en la Zona Austral de Chile, ¿qué característica predomina en los ríos de esa zona geográfica?",
+    "s": "Considerando que el río Serrano describe el comportamiento <u>predominante</u> en los sistemas fluviales en la Zona Austral de Chile, ¿qué característica <u>predomina</u> en los ríos de esa zona geográfica?",
     "o": [
       "La alta capacidad erosiva del caudal.",
       "La alimentación predominantemente glaciar.",
@@ -3131,7 +3131,7 @@
     "c": 2,
     "img": ["/ecep/eb-historia/q/2020-06.webp"],
     "v": "ok",
-    "s": "Una docente de 8°Básico, al término de una unidad, evaluará la capacidad de sus estudiantes para seleccionar fuentes de información, considerando su confiabilidad. Para ello, está elaborando una pauta y ha formulado los siguientes indicadores de evaluación: 1. Identifican al autor de la fuente.\n2. Describen brevemente el origen o contexto de la fuente.\n¿Cuál de los siguientes indicadores, atingente al contenido y nivel de los estudiantes, permite completar esta pauta de evaluación?",
+    "s": "Una docente de 8°Básico, al término de una unidad, evaluará la capacidad de sus estudiantes para seleccionar fuentes de información, considerando su confiabilidad. Para ello, está elaborando una pauta y ha formulado los siguientes indicadores de evaluación:\n\n1. Identifican al autor de la fuente.\n2. Describen brevemente el origen o contexto de la fuente.\n\n¿Cuál de los siguientes indicadores, atingente al contenido y nivel de los estudiantes, permite completar esta pauta de evaluación?",
     "o": [
       "Identifican el tipo de fuente.",
       "Argumentan sobre el sentido de la fuente.",
@@ -3169,7 +3169,7 @@
     "c": 2,
     "img": ["/ecep/eb-historia/q/2020-08.webp"],
     "v": "ok",
-    "s": "Una docente, para la unidad “La independencia de Chile”, está elaborando la siguiente planificación:\nObjetivo de aprendizaje: Explicar el desarrollo del proceso de independencia de Chile, considerando actores y bandos que se enfrentaron, hombres y mujeres destacados, avances y retrocesos de la causa patriota y algunos acontecimientos significativos.\nObjetivo de la clase: Distinguir las posiciones de patriotas y realistas frente al proceso de emancipación.\nHabilidad de pensamiento promovida: Pensamiento crítico.\n¿Cuál de las siguientes posibles actividades es consistente con los propósitos de la clase y podría incluirse en la planificación?",
+    "s": "Una docente, para la unidad “La independencia de Chile”, está elaborando la siguiente planificación:\n\n<b>Objetivo de aprendizaje:</b> Explicar el desarrollo del proceso de independencia de Chile, considerando actores y bandos que se enfrentaron, hombres y mujeres destacados, avances y retrocesos de la causa patriota y algunos acontecimientos significativos.\n\n<b>Objetivo de la clase:</b> Distinguir las posiciones de patriotas y realistas frente al proceso de emancipación.\n\n<b>Habilidad de pensamiento promovida:</b> Pensamiento crítico.\n\n¿Cuál de las siguientes posibles actividades es consistente con los propósitos de la clase y podría incluirse en la planificación?",
     "o": [
       "Completar un organizador gráfico con las etapas de la Independencia.",
       "Construir un diario mural con la descripción de los héroes de la Independencia.",
@@ -3311,7 +3311,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2020-16.webp"],
     "v": "ok",
-    "s": "Elecciones presidenciales de 2017\n¿Qué cambio en nuestro sistema político es consecuencia de la evolución representada en las imágenes anteriores?",
+    "s": "¿Qué cambio en nuestro sistema político es consecuencia de la evolución representada en las imágenes anteriores?",
     "o": [
       "La mayor representatividad de las autoridades.",
       "El incremento de la transparencia electoral.",
@@ -3332,7 +3332,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2020-17.webp"],
     "v": "ok",
-    "s": "Lea los siguientes textos:\nTexto 1: Aunque no consiguió la mayoría, el gobierno restringió el espacio de maniobra de la oposición, a la que no le quedó otro camino que la sedición abierta y el llamado a la insubordinación militar. A ello se dedicaría sin tardar. De ahí en adelante se asistiría a la intervención repetida de militares en la vida política; [. . . ] la multiplicación de atentados fascistas junto a las maniobras dilatorias de la oposición en el Congreso [. . . ] el aumento de las huelgas políticas; por último, y sobre todo, el “tanquetazo” del 29 de junio de 1973, donde un grupo de militares intentaba sublevarse y hacerse del poder.\nLos movimientos sociales en Chile.1973-1993, Patrick Guillaudat y Pierre Mouterde\nTexto 2: Nunca antes de septiembre de 1973 hubo en Chile una reacción tan decisiva frente a un gobierno: por primera y única vez en la historia de Chile, se invoca el derecho de rebelión “para deponer al gobierno ilegítimo, inmoral y no representativo del gran sentir nacional”. [. . . ] Dicen que fueron la CIA y el gran capital quienes activaron ese rechazo. [. . . ] Ni siquiera fue la pura Guerra Fría. Fue algo mucho más simple: el espíritu indomable de sobrevivencia de chilenos libres: dueñas de casa, mineros, profesionales, estudiantes, transportistas, comerciantes, empleados, agricultores. Ellos comenzaron una rebelión que, sin la acción final de las Fuerzas Armadas y de Orden, quizás habría fracasado ante la pertinacia de las fuerzas militarizadas que enfrentaban.\nNunca antes, nunca más, Gonzalo Rojas\n¿En qué se diferencia la visión de estos historiadores acerca del golpe de Estado de 1973?",
+    "s": "Lea los siguientes textos:\n\n<b>Texto 1</b>\nAunque no consiguió la mayoría, el gobierno restringió el espacio de maniobra de la oposición, a la que no le quedó otro camino que la sedición abierta y el llamado a la insubordinación militar. A ello se dedicaría sin tardar. De ahí en adelante se asistiría a la intervención repetida de militares en la vida política; [. . . ] la multiplicación de atentados fascistas junto a las maniobras dilatorias de la oposición en el Congreso [. . . ] el aumento de las huelgas políticas; por último, y sobre todo, el “tanquetazo” del 29 de junio de 1973, donde un grupo de militares intentaba sublevarse y hacerse del poder.\n<r><i>Los movimientos sociales en Chile. 1973-1993</i>, Patrick Guillaudat y Pierre Mouterde</r>\n\n<b>Texto 2</b>\nNunca antes de septiembre de 1973 hubo en Chile una reacción tan decisiva frente a un gobierno: por primera y única vez en la historia de Chile, se invoca el derecho de rebelión “para deponer al gobierno ilegítimo, inmoral y no representativo del gran sentir nacional”. [. . . ] Dicen que fueron la CIA y el gran capital quienes activaron ese rechazo. [. . . ] Ni siquiera fue la pura Guerra Fría. Fue algo mucho más simple: el espíritu indomable de sobrevivencia de chilenos libres: dueñas de casa, mineros, profesionales, estudiantes, transportistas, comerciantes, empleados, agricultores. Ellos comenzaron una rebelión que, sin la acción final de las Fuerzas Armadas y de Orden, quizás habría fracasado ante la pertinacia de las fuerzas militarizadas que enfrentaban.\n<r><i>Nunca antes, nunca más</i>, Gonzalo Rojas</r>\n\n¿En qué se diferencia la visión de estos historiadores acerca del golpe de Estado de 1973?",
     "o": [
       "En el rol atribuido a la población civil: el texto 1 niega su influencia en los hechos; el texto 2 resalta su participación, excluyendo otros factores.",
       "En el protagonismo de los militares: el texto 1 destaca los anhelos de poder de los militares; el texto 2, en cambio, resalta el heroísmo de las Fuerzas Armadas.",
@@ -3441,7 +3441,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2020-23.webp"],
     "v": "ok",
-    "s": "Lea la siguiente fuente:\nDisfrutamos de un régimen político que no imita las leyes de los vecinos; más que imitadores de otros, en efecto, nosotros mismos servimos de modelo para algunos. [. . . ]; respecto de las leyes, todos gozan de iguales derechos en la defensa de sus intereses particulares; en lo relativo a los honores, cualquiera que se distinga en algún aspecto puede acceder a los cargos públicos, pues se lo elige más por sus méritos que por su categoría social; y tampoco al que es pobre, por su parte, su oscura posición le impide prestar sus servicios a la patria, si es que tiene la posibilidad de hacerlo. Tenemos por norma respetar la libertad, tanto en los asuntos públicos como en las rivalidades diarias de unos con otros, sin enojarnos con nuestro vecino cuando él actúa espontáneamente, ni exteriorizar nuestra molestia, pues esta, aunque innocua, es ingrata de presenciar. Si bien en los asuntos privados somos indulgentes, en los públicos, en cambio, ante todo por un respetuoso temor, jamás obramos ilegalmente, sino que obedecemos a quienes les toca el turno de mandar, y acatamos las leyes, en particular las dictadas en favor de los que son víctimas de una injusticia, y las que, aunque no estén escritas, todos consideran vergonzoso infringir.\nEl discurso fúnebre de Pericles\n¿Qué afirmación contenida en la fuente anterior corresponde a una característica distintiva del sistema democrático ateniense?",
+    "s": "Lea la siguiente fuente:\n\nDisfrutamos de un régimen político que no imita las leyes de los vecinos; más que imitadores de otros, en efecto, nosotros mismos servimos de modelo para algunos. [. . . ]; respecto de las leyes, todos gozan de iguales derechos en la defensa de sus intereses particulares; en lo relativo a los honores, cualquiera que se distinga en algún aspecto puede acceder a los cargos públicos, pues se lo elige más por sus méritos que por su categoría social; y tampoco al que es pobre, por su parte, su oscura posición le impide prestar sus servicios a la patria, si es que tiene la posibilidad de hacerlo.\n\nTenemos por norma respetar la libertad, tanto en los asuntos públicos como en las rivalidades diarias de unos con otros, sin enojarnos con nuestro vecino cuando él actúa espontáneamente, ni exteriorizar nuestra molestia, pues esta, aunque innocua, es ingrata de presenciar. Si bien en los asuntos privados somos indulgentes, en los públicos, en cambio, ante todo por un respetuoso temor, jamás obramos ilegalmente, sino que obedecemos a quienes les toca el turno de mandar, y acatamos las leyes, en particular las dictadas en favor de los que son víctimas de una injusticia, y las que, aunque no estén escritas, todos consideran vergonzoso infringir.\n<r><i>El discurso fúnebre de Pericles</i></r>\n\n¿Qué afirmación contenida en la fuente anterior corresponde a una característica distintiva del sistema democrático ateniense?",
     "o": [
       "“... Si bien en los asuntos privados somos indulgentes, en los públicos, en cambio, ante todo por un respetuoso temor, jamás obramos ilegalmente...”.",
       "“... Disfrutamos de un régimen político que no imita las leyes de los vecinos; más que imitadores de otros...”.",
@@ -3474,7 +3474,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2020-25.webp"],
     "v": "ok",
-    "s": "Lea el siguiente texto:\nHomenaje y Fidelidad en el siglo XII En primer lugar, cumplieron los homenajes de la manera siguiente: el conde pidió (al futuro vasallo) si deseaba convertirse sin reservas en su hombre, y este respondió: “así lo quiero”. Luego sus manos unidas a las del conde que las estrechó se aliaron mediante un beso. En segundo lugar, aquel que rindió un homenaje comprometió su fe en estos términos: “prometo por mí ser fiel, a partir de este instante, al conde Guillermo, y guardarle ante todos y totalmente mi homenaje de buena fe y malicia”. En tercer lugar, juró sobre reliquias de los santos. Enseguida, con la vara que tenía en la mano, el conde les dio la investidura a todos aquellos que mediante este pacto le habían prometido seguridad, hecho homenajes y prestado juramento.\nDocumentos para el estudio de la Historia Universal, Olga Poblete\n¿Qué rasgo característico de la estructura social feudal está descrito en el texto anterior?",
+    "s": "Lea el siguiente texto:\n\n<c>Homenaje y Fidelidad en el siglo XII</c>\n\nEn primer lugar, cumplieron los homenajes de la manera siguiente: el conde pidió (al futuro vasallo) si deseaba convertirse sin reservas en su hombre, y este respondió: “así lo quiero”. Luego sus manos unidas a las del conde que las estrechó se aliaron mediante un beso. En segundo lugar, aquel que rindió un homenaje comprometió su fe en estos términos: “prometo por mí ser fiel, a partir de este instante, al conde Guillermo, y guardarle ante todos y totalmente mi homenaje de buena fe y malicia”. En tercer lugar, juró sobre reliquias de los santos. Enseguida, con la vara que tenía en la mano, el conde les dio la investidura a todos aquellos que mediante este pacto le habían prometido seguridad, hecho homenajes y prestado juramento.\n<r><i>Documentos para el estudio de la Historia Universal</i>, Olga Poblete</r>\n\n¿Qué rasgo característico de la estructura social feudal está descrito en el texto anterior?",
     "o": [
       "La estructura autárquica de la sociedad.",
       "La sacralización de las relaciones sociales.",
@@ -3531,7 +3531,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2020-28.webp"],
     "v": "ok",
-    "s": "Lea el siguiente texto:\nLa selección e intencionalidad de lo que se define actualmente como saber escolar espacial en el área de las ciencias sociales acusa los cambios epistemológicos que se han ido sucediendo en la geografía y que, en mayor o menor grado, se han reflejado en las aulas y generando una yuxtaposición de enfoques. Se distingue una primera opción que identifica el saber escolar geográfico con el saber enciclopédico; una segunda, en la que se priorizan los conocimientos técnicos o habilidades geográficas; una tercera, en la que la disciplina geográfica es el instrumento para desarrollar las capacidades y valores en torno al espacio y, más recientemente, la geografía se plantea cómo enseñar a pensar el espacio para favorecer el desarrollo de una consciencia social crítica.\nEnseñar y aprender Ciencias Sociales, Geografía e Historia en la educación secundaria, Benejam y Pagés (Coord)\nSuponga que una docente estructuró el siguiente trabajo para sus estudiantes:\nSelecciona una de las dieciséis regiones de Chile, y a partir de ella elabora una ficha temática que contenga la siguiente información:\n- Mapa político y físico.\n- Tabla demográfica con estructura de la población.\n- Noticias sobre la explotación de sus principales recursos naturales.\n- Fotografías de sus paisajes representativos.\nDe acuerdo con el texto anterior, ¿en cuál de los enfoques descritos para la enseñanza de la geografía se inserta el trabajo propuesto?",
+    "s": "Lea el siguiente texto:\n\nLa selección e intencionalidad de lo que se define actualmente como saber escolar espacial en el área de las ciencias sociales acusa los cambios epistemológicos que se han ido sucediendo en la geografía y que, en mayor o menor grado, se han reflejado en las aulas y generando una yuxtaposición de enfoques. Se distingue una primera opción que identifica el saber escolar geográfico con el saber enciclopédico; una segunda, en la que se priorizan los conocimientos técnicos o habilidades geográficas; una tercera, en la que la disciplina geográfica es el instrumento para desarrollar las capacidades y valores en torno al espacio y, más recientemente, la geografía se plantea cómo enseñar a pensar el espacio para favorecer el desarrollo de una consciencia social crítica.\n<r><i>Enseñar y aprender Ciencias Sociales, Geografía e Historia en la educación secundaria</i>, Benejam y Pagés (Coord)</r>\n\nSuponga que una docente estructuró el siguiente trabajo para sus estudiantes:\n\nSelecciona una de las dieciséis regiones de Chile, y a partir de ella elabora una ficha temática que contenga la siguiente información:\n<l>Mapa político y físico.</l>\n<l>Tabla demográfica con estructura de la población.</l>\n<l>Noticias sobre la explotación de sus principales recursos naturales.</l>\n<l>Fotografías de sus paisajes representativos.</l>\n\nDe acuerdo con el texto anterior, ¿en cuál de los enfoques descritos para la enseñanza de la geografía se inserta el trabajo propuesto?",
     "o": [
       "Trabaja un conocimiento descriptivo dado que busca la acumulación de información que no implica mayor profundización, por lo tanto es enciclopedista.",
       "Recopila información de fuentes geográficas, como mapas y datos demográficos, por lo que busca el desarrollo de técnicas o habilidades geográficas.",
@@ -3682,7 +3682,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2020-36.webp"],
     "v": "ok",
-    "s": "El monocultivo es una práctica agrícola muy utilizada por las ventajas económicas derivadas de su implementación. Sin embargo, acarrea una serie de daños para el medio ambiente.\n¿Cuál es una consecuencia ambiental negativa de corto plazo para el área de emplazamiento de los monocultivos?",
+    "s": "El monocultivo es una práctica agrícola muy utilizada por las ventajas económicas derivadas de su implementación. Sin embargo, acarrea una serie de daños para el medio ambiente.\n\n¿Cuál es una consecuencia ambiental negativa <u>de corto plazo</u> para el área de emplazamiento de los monocultivos?",
     "o": [
       "Degradación de suelos.",
       "Pérdida de biodiversidad.",
@@ -3722,7 +3722,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2020-38.webp"],
     "v": "ok",
-    "s": "www.mediateca.cl\nLuego solicita a un estudiante que describa cómo es el comportamiento de las precipitaciones. Este señala que las lluvias son pocas, parejas y similares en el año; el profesor dice: “fijémonos bien en la imagen, miren nuevamente y con más atención el climograma”.\n¿Qué error presente en la respuesta del estudiante es el de mayor relevancia para la comprensión del climograma?",
+    "s": "<r>www.mediateca.cl</r>\n\nLuego solicita a un estudiante que describa cómo es el comportamiento de las precipitaciones. Este señala que las lluvias son pocas, parejas y similares en el año; el profesor dice: “fijémonos bien en la imagen, miren nuevamente y con más atención el climograma”.\n\n¿Qué error presente en la respuesta del estudiante es el de <u>mayor relevancia</u> para la comprensión del climograma?",
     "o": [
       "Leer los valores de la línea del gráfico como los promedios de las precipitaciones mensuales.",
       "Interpretar los datos del gráfico minimizando la importancia de la escala.",
@@ -3741,7 +3741,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2020-39.webp"],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nCon la finalidad de que sus estudiantes puedan reconocer el impacto y los desafíos que presentan para Chile los problemas globales, un docente decide ver el problema del agotamiento de ciertos recursos y su impacto sobre la población. A modo de introducción, aplicó la técnica de lluvia de ideas a partir del concepto de sostenibilidad ambiental y obtuvo las siguientes respuestas de sus estudiantes:\n- “Es cuando la naturaleza se preserva para el futuro”. - “Es una medida para cuidar el medio ambiente”. - “Es preocuparse por las condiciones del medio ambiente para cuidar los ecosistemas”.\nDe acuerdo con los comentarios registrados, ¿qué dificultad para introducir el concepto de sostenibilidad ambiental encontró el docente?",
+    "s": "Lea la siguiente situación:\n\nCon la finalidad de que sus estudiantes puedan reconocer el impacto y los desafíos que presentan para Chile los problemas globales, un docente decide ver el problema del agotamiento de ciertos recursos y su impacto sobre la población. A modo de introducción, aplicó la técnica de lluvia de ideas a partir del concepto de sostenibilidad ambiental y obtuvo las siguientes respuestas de sus estudiantes:\n\n<l>“Es cuando la naturaleza se preserva para el futuro”.</l>\n<l>“Es una medida para cuidar el medio ambiente”.</l>\n<l>“Es preocuparse por las condiciones del medio ambiente para cuidar los ecosistemas”.</l>\n\nDe acuerdo con los comentarios registrados, ¿qué dificultad para introducir el concepto de sostenibilidad ambiental encontró el docente?",
     "o": [
       "El nivel de pensamiento concreto revelado en la descripción del término.",
       "La carga valórica implícita otorgada al término.",
@@ -3837,7 +3837,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2020-44.webp"],
     "v": "ok",
-    "s": "Al momento de revisar las respuestas de sus estudiantes, encontró que muchos de ellos reiteraban las siguientes ideas:\n1. En la cordillera de los Andes, la mayor altura es el volcán Licancabur, de 5.916 metros. 2. Antofagasta se encuentra en la planicie litoral.\n¿Qué dificultad referida al análisis espacial, esperable en estudiantes de 5° Básico, presenta este tipo de respuesta?",
+    "s": "Al momento de revisar las respuestas de sus estudiantes, encontró que muchos de ellos reiteraban las siguientes ideas:\n1. En la cordillera de los Andes, la mayor altura es el volcán Licancabur, de 5.916 metros.\n2. Antofagasta se encuentra en la planicie litoral.\n\n¿Qué dificultad referida al análisis espacial, esperable en estudiantes de 5° Básico, presenta este tipo de respuesta?",
     "o": [
       "La comprensión de los fenómenos espaciales como hitos aislados.",
       "La incapacidad para visualizar el dinamismo del espacio geográfico.",
@@ -3879,7 +3879,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2020-46.webp"],
     "v": "ok",
-    "s": "Meses del año\nDe acuerdo con la información anterior, ¿por qué es posible clasificar el clima de Chapiquiña como “desértico de altura”?",
+    "s": "De acuerdo con la información anterior, ¿por qué es posible clasificar el clima de Chapiquiña como “desértico de altura”?",
     "o": [
       "Por la escasa amplitud térmica anual que presenta.",
       "Por el volumen total de las precipitaciones que se registran.",
@@ -3887,7 +3887,7 @@
       "Por la marcada estacionalidad en la ocurrencia de las precipitaciones."
     ],
     "ie": ["/ecep/eb-historia/f/2020-46.webp"],
-    "pre": "Observe el siguiente climograma:\nEstación Chapiquiña\nAltitud: 3362 m Temperaturas promedio: 9,4°C Precipitaciones: 178 mm anuales",
+    "pre": "Observe el siguiente climograma:\n<c>Estación Chapiquiña</c>\nAltitud: 3362 m\nTemperaturas promedio: 9,4 °C\nPrecipitaciones: 178 mm anuales",
     "g": "ebh-r2019-46",
     "rep": [2019, 2020]
   },
@@ -3900,7 +3900,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2020-47.webp"],
     "v": "ok",
-    "s": "Considerando que el río Serrano describe el comportamiento predominante en los sistemas fluviales en la Zona Austral de Chile, ¿qué característica predomina en los ríos de esa zona geográfica?",
+    "s": "Considerando que el río Serrano describe el comportamiento <u>predominante</u> en los sistemas fluviales en la Zona Austral de Chile, ¿qué característica <u>predomina</u> en los ríos de esa zona geográfica?",
     "o": [
       "La alta capacidad erosiva del caudal.",
       "La alimentación predominantemente glaciar.",
@@ -4238,7 +4238,7 @@
     "c": 2,
     "img": ["/ecep/eb-historia/q/2021-05.webp"],
     "v": "ok",
-    "s": "Una docente de 8° Básico, al término de una unidad, evaluará la capacidad de sus estudiantes para seleccionar fuentes de información, considerando su confiabilidad. Para ello, está elaborando una pauta y ha formulado los siguientes indicadores de evaluación:\n1. Identifican al autor de la fuente.\n2. Describen brevemente el origen o contexto de la fuente.\n¿Cuál de los siguientes indicadores, atingente al contenido y nivel de los estudiantes, permite completar esta pauta de evaluación?",
+    "s": "Una docente de 8° Básico, al término de una unidad, evaluará la capacidad de sus estudiantes para seleccionar fuentes de información, considerando su confiabilidad. Para ello, está elaborando una pauta y ha formulado los siguientes indicadores de evaluación:\n1. Identifican al autor de la fuente.\n2. Describen brevemente el origen o contexto de la fuente.\n\n¿Cuál de los siguientes indicadores, atingente al contenido y nivel de los estudiantes, permite completar esta pauta de evaluación?",
     "o": [
       "Identifican el tipo de fuente.",
       "Argumentan sobre el sentido de la fuente.",
@@ -4278,7 +4278,7 @@
     "c": 2,
     "img": ["/ecep/eb-historia/q/2021-07.webp"],
     "v": "ok",
-    "s": "Una docente de 8° Básico para la unidad La independencia de Chile, está elaborando la siguiente planificación:\nObjetivo de aprendizaje: Explicar el desarrollo del proceso de independencia de Chile, considerando actores y bandos que se enfrentaron, hombres y mujeres destacados, avances y retrocesos de la causa patriota y algunos acontecimientos significativos.\nObjetivo de la clase: Distinguir las posiciones de patriotas y realistas frente al proceso de emancipación.\nHabilidad de pensamiento promovida: Pensamiento crítico.\n¿Cuál de las siguientes posibles actividades es consistente con los propósitos de la clase y podría incluirse en la planificación?",
+    "s": "Una docente de 8° Básico para la unidad La independencia de Chile, está elaborando la siguiente planificación:\n\n<b>Objetivo de aprendizaje:</b> Explicar el desarrollo del proceso de independencia de Chile, considerando actores y bandos que se enfrentaron, hombres y mujeres destacados, avances y retrocesos de la causa patriota y algunos acontecimientos significativos.\n\n<b>Objetivo de la clase:</b> Distinguir las posiciones de patriotas y realistas frente al proceso de emancipación.\n\n<b>Habilidad de pensamiento promovida:</b> Pensamiento crítico.\n\n¿Cuál de las siguientes posibles actividades es consistente con los propósitos de la clase y podría incluirse en la planificación?",
     "o": [
       "Completar un organizador gráfico con las etapas de la Independencia.",
       "Construir un diario mural con la descripción de los héroes de la Independencia.",
@@ -4297,7 +4297,7 @@
     "c": 2,
     "img": ["/ecep/eb-historia/q/2021-08.webp"],
     "v": "ok",
-    "s": "Una docente de 6° básico, luego de trabajar con sus estudiantes la conformación del territorio nacional, evaluará el aprendizaje de los estudiantes respecto del objetivo: “Distinguir las transformaciones en la conformación del territorio de Chile durante el siglo XIX, considerando colonizaciones europeas, la incorporación de Isla de Pascua, la ocupación de la Araucanía, la Guerra del Pacífico, entre otros procesos”.\n¿Cuál de las siguientes actividades le permitiría evaluar de manera más directa dicho aprendizaje?",
+    "s": "Una docente de 6° básico, luego de trabajar con sus estudiantes la conformación del territorio nacional, evaluará el aprendizaje de los estudiantes respecto del objetivo: “Distinguir las transformaciones en la conformación del territorio de Chile durante el siglo XIX, considerando colonizaciones europeas, la incorporación de Isla de Pascua, la ocupación de la Araucanía, la Guerra del Pacífico, entre otros procesos”.\n\n¿Cuál de las siguientes actividades le permitiría evaluar de manera <u>más directa</u> dicho aprendizaje?",
     "o": [
       "Los estudiantes localizan en un mapa de Chile los cambios en los límites internacionales de nuestro país durante el siglo XIX.",
       "Los estudiantes crean una línea de tiempo con los diferentes momentos en la consolidación del territorio nacional durante el siglo XIX.",
@@ -4413,10 +4413,10 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2021-15.webp"],
     "v": "ok",
-    "s": "Una docente de 8° Básico, trabaja en la unidad Surgimiento de las monarquías nacionales, con el propósito de promover la habilidad de lectura y análisis de fuentes, específicamente la confiabilidad de las fuentes, considerando el énfasis curricular de formación del pensamiento histórico. Para esto propone la lectura de la siguiente fuente:\nNadie podrá negar que el poder [...] de los monarcas creció al aumentar los recursos económicos y los efectivos de los ejércitos. Además, la ley no sólo protegía los súbditos, sino también las atribuciones legales de los príncipes. Los hombres de leyes constituían uno de los principales elementos de la reforma de las monarquías. Y esto era particularmente cierto en los países en que la profesionalidad del Derecho [...] tenía sus raíces en las leyes de la antigua Roma [...].\nLa Europa de la Reforma. 1517 — 1559, El ton Geoffrey (1999).\n¿Cuál de las siguientes actividades permitiría promover de forma directa el análisis de la confiabilidad de la fuente por parte de los estudiantes?",
+    "s": "Una docente de 8° Básico, trabaja en la unidad Surgimiento de las monarquías nacionales, con el propósito de promover la habilidad de lectura y análisis de fuentes, específicamente la confiabilidad de las fuentes, considerando el énfasis curricular de formación del pensamiento histórico. Para esto propone la lectura de la siguiente fuente:\n\nNadie podrá negar que el poder [...] de los monarcas creció al aumentar los recursos económicos y los efectivos de los ejércitos. Además, la ley no sólo protegía los súbditos, sino también las atribuciones legales de los príncipes. Los hombres de leyes constituían uno de los principales elementos de la reforma de las monarquías. Y esto era particularmente cierto en los países en que la profesionalidad del Derecho [...] tenía sus raíces en las leyes de la antigua Roma [...].\n<r><i>La Europa de la Reforma. 1517 — 1559</i>, Elton Geoffrey (1999).</r>\n\n¿Cuál de las siguientes actividades permitiría promover de <u>forma directa</u> el análisis de la confiabilidad de la fuente por parte de los estudiantes?",
     "o": [
       "Determinar el tipo de fuente, primaria o secundaria, según su año de publicación.",
-      "Establecer quién es El ton Geoffrey y cuál fue su intencionalidad al escribir la fuente.",
+      "Establecer quién es Elton Geoffrey y cuál fue su intencionalidad al escribir la fuente.",
       "Identificar cuál es el planteamiento histórico del autor sobre las monarquías nacionales.",
       "Describir la utilidad del texto sobre el poder del monarca para entender el surgimiento de las monarquías nacionales."
     ]
@@ -4496,7 +4496,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2021-20.webp"],
     "v": "ok",
-    "s": "¿Cuál es una de las principales características del relieve de la Zona Sur de Chile que se representa\nen la imagen anterior?",
+    "s": "¿Cuál es una de las principales características del relieve de la Zona Sur de Chile que se representa en la imagen anterior?",
     "o": [
       "La presencia de valles pequeños frecuentemente surcados por ríos.",
       "La existencia de una depresión intermedia ancha y plana.",
@@ -4504,7 +4504,7 @@
       "La presencia de un litoral estrecho por el avance de la cordillera de la Costa."
     ],
     "ie": ["/ecep/eb-historia/f/2021-20.webp"],
-    "pre": "Observe el siguiente perfil topográfico: Perfil Topográfico 41? Latitud Sur",
+    "pre": "Observe el siguiente perfil topográfico:",
     "g": "ebh-r2021-20",
     "rep": [2021, 2022]
   },
@@ -4517,7 +4517,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2021-21.webp"],
     "v": "ok",
-    "s": "De acuerdo con la información anterior, ¿por qué es posible clasificar el clima de Chapiquiña como\ndesértico de altura?",
+    "s": "De acuerdo con la información anterior, ¿por qué es posible clasificar el clima de Chapiquiña como desértico de altura?",
     "o": [
       "Por la escasa amplitud térmica anual que presenta.",
       "Por el volumen total de las precipitaciones que se registran.",
@@ -4525,7 +4525,7 @@
       "Por la marcada estacionalidad en la ocurrencia de las precipitaciones."
     ],
     "ie": ["/ecep/eb-historia/f/2021-21.webp"],
-    "pre": "Observe el siguiente climograma:\nEstación Chapiquiña\nAltitud: 3362 m\nTemperaturas promedio: 9,4 *C\nPrecipitaciones: 178 mm anuales"
+    "pre": "Observe el siguiente climograma:\n<c>Estación Chapiquiña</c>\nAltitud: 3362 m\nTemperaturas promedio: 9,4 °C\nPrecipitaciones: 178 mm anuales"
   },
   {
     "id": "ebh-2021-22",
@@ -4590,7 +4590,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2021-25.webp"],
     "v": "ok",
-    "s": "https-//ourworidindata.org/age-structure Considerando la información del cuadro anterior, ¿qué proceso demográfico se profundizaría en el año 21007?",
+    "s": "Considerando la información del cuadro anterior, ¿qué proceso demográfico se profundizaría en el año 2100?",
     "o": [
       "Reducción de la tasa de reemplazo.",
       "Aumento de la tasa de dependencia.",
@@ -4609,7 +4609,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2021-26.webp"],
     "v": "ok",
-    "s": "Según el esquema anterior, ¿cuál sería una de las consecuencias, en el largo plazo, de la urbanización en el ciclo del agua?",
+    "s": "Según el esquema anterior, ¿cuál sería una de las consecuencias, en el <u>largo plazo</u>, de la urbanización en el ciclo del agua?",
     "o": [
       "El incremento de las inundaciones.",
       "La disminución del caudal de los ríos.",
@@ -4617,7 +4617,7 @@
       "El aumento de la porosidad de los suelos."
     ],
     "ie": ["/ecep/eb-historia/f/2021-26.webp"],
-    "pre": "Observe el siguiente esquema: Influencias de la urbanización en el ciclo del agua Evapotranspiración Evapotranspiración"
+    "pre": "Observe el siguiente esquema:"
   },
   {
     "id": "ebh-2021-27",
@@ -4649,7 +4649,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2021-28.webp"],
     "v": "ok",
-    "s": "Lea el siguiente texto:\nLa Bahía de Coquimbo ha tenido una expansión del mercado inmobiliario de segunda residencia en forma constante, producto de la aplicación de políticas de renovación urbana y especulación inmobiliaria. En el año 2004, los permisos de edificación en Las Vegas Sur fueron de 8 741 m? y aumentaron a 46 883 m? durante el año 2011, alcanzando la urbanización casi el 50% de la superficie disponible. Esto permitió que las urbanizaciones que solían tener entre 3 a 4 pisos, hoy lleguen a 8 pisos frente al mar y a 15 pisos en el Proyecto Laguna del Mar. Así, el modelo planteado por el desarrollador inmobiliario se transforma en un fenómeno que urbaniza la superficie disponible, sin evaluar la identidad del lugar y transformando el espacio en un imaginario colectivo del turismo mundial. Ejemplo de ello es Laguna del Mar, que cuenta con canchas de tenis, laguna navegable, senderos peatonales, cafeterías y proyectos complementarios de entretenimiento.\nDebido a estos proyectos, en el frente costero hoy existen 931 habitantes y una población flotante de 763, mientras que en la zona de Laguna del Mar existe una población residente de 1 774 y flotante de 1 126. En la zona de segunda línea, la población existente es de 4 000 habitantes y una flotante de 5 300.\nUrbanizaciones de borde costero y los desafios de la política urbana de escala local, Jorque Inzulza y Susanne Séguer. Adaptación.\nLa expansión del mercado inmobiliario en la bahía de Coquimbo ha tenido efectos geográficos a corto plazo, ¿cuál de estos efectos se desprende del texto anterior?",
+    "s": "Lea el siguiente texto:\n\nLa Bahía de Coquimbo ha tenido una expansión del mercado inmobiliario de segunda residencia en forma constante, producto de la aplicación de políticas de renovación urbana y especulación inmobiliaria. En el año 2004, los permisos de edificación en Las Vegas Sur fueron de 8 741 m² y aumentaron a 46 883 m² durante el año 2011, alcanzando la urbanización casi el 50% de la superficie disponible. Esto permitió que las urbanizaciones que solían tener entre 3 a 4 pisos, hoy lleguen a 8 pisos frente al mar y a 15 pisos en el Proyecto Laguna del Mar. Así, el modelo planteado por el desarrollador inmobiliario se transforma en un fenómeno que urbaniza la superficie disponible, sin evaluar la identidad del lugar y transformando el espacio en un imaginario colectivo del turismo mundial. Ejemplo de ello es Laguna del Mar, que cuenta con canchas de tenis, laguna navegable, senderos peatonales, cafeterías y proyectos complementarios de entretenimiento.\nDebido a estos proyectos, en el frente costero hoy existen 931 habitantes y una población flotante de 763, mientras que en la zona de Laguna del Mar existe una población residente de 1 774 y flotante de 1 126. En la zona de segunda línea, la población existente es de 4 000 habitantes y una flotante de 5 300.\n<r><i>Urbanizaciones de borde costero y los desafíos de la política urbana de escala local</i>, Jorque Inzulza y Susanne Séguer. Adaptación.</r>\n\nLa expansión del mercado inmobiliario en la bahía de Coquimbo ha tenido efectos geográficos a corto plazo, ¿cuál de estos efectos se desprende del texto anterior?",
     "o": [
       "La gentrificación que da valor a nuevos terrenos.",
       "La formación de una conurbación con fines económicos.",
@@ -4685,7 +4685,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2021-30.webp"],
     "v": "ok",
-    "s": "Lea la siguiente fuente:\nLos campesinos cultivan la tierra a cambio del derecho de usar la tierra comunitaria [...]. Por otra parte, estos deberes no resultan solamente de las concepciones acerca de la propiedad universal del gobernante; este transmite también a sus sujetos una protección divina, asegura el orden de la sociedad y ofrece favores y recompensas. En especial, asegura el mantenimiento de los campesinos viejos y enfermos, incapaces para el trabajo. En tiempos de hambre reparten a las comunidades las reservas de sus graneros. Los campesinos tienen así, el sentimiento de participar en el consumo de los productos que entregan a título de tributo.\nLos vencidos, Nathan Wachtel\n¿Qué práctica económica se describe en la fuente anterior?",
+    "s": "Lea la siguiente fuente:\n\nLos campesinos cultivan la tierra a cambio del derecho de usar la tierra comunitaria [...]. Por otra parte, estos deberes no resultan solamente de las concepciones acerca de la propiedad universal del gobernante; este transmite también a sus sujetos una protección divina, asegura el orden de la sociedad y ofrece favores y recompensas. En especial, asegura el mantenimiento de los campesinos viejos y enfermos, incapaces para el trabajo. En tiempos de hambre reparten a las comunidades las reservas de sus graneros. Los campesinos tienen así, el sentimiento de participar en el consumo de los productos que entregan a título de tributo.\n<r><i>Los vencidos</i>, Nathan Wachtel</r>\n\n¿Qué práctica económica se describe en la fuente anterior?",
     "o": ["Redistribución.", "Intercambio.", "Subsidiariedad.", "Dependencia."],
     "g": "ebh-r2021-30",
     "rep": [2021, 2022]
@@ -4732,7 +4732,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2021-33.webp"],
     "v": "ok",
-    "s": "Lea la siguiente fuente:\nSi se ha declarado que los pueblos de América forman una parte integrante de la monarquía, si se ha reconocido que tienen los mismos derechos y privilegios que los de la península y en ellos se han establecido juntas provinciales, ¿no debemos establecerlas también nosotros?\nDiscurso pronunciado por José Miguel Infante en el Cabildo abierto del 18 de septiembre de 1810.\nDe acuerdo con las palabras de Infante, ¿qué principio ideológico estuvo implícito en la formación de la Primera Junta de Gobierno?",
+    "s": "Lea la siguiente fuente:\n\nSi se ha declarado que los pueblos de América forman una parte integrante de la monarquía, si se ha reconocido que tienen los mismos derechos y privilegios que los de la península y en ellos se han establecido juntas provinciales, ¿no debemos establecerlas también nosotros?\n<r>Discurso pronunciado por José Miguel Infante en el Cabildo abierto del 18 de septiembre de 1810.</r>\n\nDe acuerdo con las palabras de Infante, ¿qué principio ideológico estuvo implícito en la formación de la Primera Junta de Gobierno?",
     "o": [
       "Libertad política.",
       "División de poderes.",
@@ -4854,7 +4854,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2021-40.webp"],
     "v": "ok",
-    "s": "Elecciones presidenciales de 2017\nwww.memoriachilena.cl ¿Qué cambio en nuestro sistema político es consecuencia de la evolución representada en las imágenes anteriores?",
+    "s": "¿Qué cambio en nuestro sistema político es consecuencia de la evolución representada en las imágenes anteriores?",
     "o": [
       "La mayor representatividad de las autoridades.",
       "El incremento de la transparencia electoral.",
@@ -4875,7 +4875,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2021-41.webp"],
     "v": "ok",
-    "s": "Lea el siguiente texto:\nA las mujeres que parían antes, cuando el cerebro y la cabeza del niño eran todavía relativamente pequeños y flexibles, les fue mejor y vivieron para tener más hijos. Por consiguiente, la selección natural favoreció los nacimientos más tempranos. Y, en efecto, en comparación con otros animales, los humanos nacen prematuramente, cuando muchos de sus sistemas vitales están todavía subdesarrollados [...] los bebés humanos son desvalidos, y dependientes durante muchos años para su sustento, protección y educación. [....] en el Paleolítico, las madres solitarias apenas podían conseguir suficiente comida para su propia prole y para ellas al llevar consigo niños necesitados. Criar a los niños requería la ayuda constante de otros miembros de la familia y los vecinos. De animales a dioses. Breve historia de la humanidad, Y uval Noah\nSegún la tesis expuesta en el texto anterior, ¿cuál fue un impacto del desarrollo evolutivo de los homínidos?",
+    "s": "Lea el siguiente texto:\n\nA las mujeres que parían antes, cuando el cerebro y la cabeza del niño eran todavía relativamente pequeños y flexibles, les fue mejor y vivieron para tener más hijos. Por consiguiente, la selección natural favoreció los nacimientos más tempranos. Y, en efecto, en comparación con otros animales, los humanos nacen prematuramente, cuando muchos de sus sistemas vitales están todavía subdesarrollados [...] los bebés humanos son desvalidos, y dependientes durante muchos años para su sustento, protección y educación. [....] en el Paleolítico, las madres solitarias apenas podían conseguir suficiente comida para su propia prole y para ellas al llevar consigo niños necesitados. Criar a los niños requería la ayuda constante de otros miembros de la familia y los vecinos.\n<r><i>De animales a dioses. Breve historia de la humanidad</i>, Yuval Noah</r>\n\nSegún la tesis expuesta en el texto anterior, ¿cuál fue un impacto del desarrollo evolutivo de los homínidos?",
     "o": [
       "La aparición de la división social del trabajo.",
       "La asignación de tareas según categoría social.",
@@ -5031,7 +5031,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2021-50.webp"],
     "v": "ok",
-    "s": "Lea la siguiente noticia:\nIsapres: el derecho a la protección de la salud privada\nEn los últimos meses, el Tribunal Constitucional y la Corte Suprema han dictado sentencias contra el accionar inconstitucional y arbitrario de las isapres. Estas son parte de un derrotero jurisprudencial que se inicia en el año 2008 con la primera sentencia de inaplicabilidad de la tabla de factores de riesgo Rol N* 976-2008 del Tribunal Constitucional. Esta se instituyó como la sentencia germinal que cambió la forma de entender, desde la perspectiva constitucional, el derecho a la protección de la salud en el sistema privado.\nEl Mercurio: 12 de noviembre de 2013. Adaptación.\n¿Qué derecho se resguarda con las sentencias que se mencionan en la noticia anterior?",
+    "s": "Lea la siguiente noticia:\nIsapres: el derecho a la protección de la salud privada\nEn los últimos meses, el Tribunal Constitucional y la Corte Suprema han dictado sentencias contra el accionar inconstitucional y arbitrario de las isapres. Estas son parte de un derrotero jurisprudencial que se inicia en el año 2008 con la primera sentencia de inaplicabilidad de la tabla de factores de riesgo Rol N° 976-2008 del Tribunal Constitucional. Esta se instituyó como la sentencia germinal que cambió la forma de entender, desde la perspectiva constitucional, el derecho a la protección de la salud en el sistema privado.\nEl Mercurio: 12 de noviembre de 2013. Adaptación.\n¿Qué derecho se resguarda con las sentencias que se mencionan en la noticia anterior?",
     "o": [
       "Seguridad social.",
       "Presentar peticiones a la autoridad.",
@@ -5084,7 +5084,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2022-03.webp"],
     "v": "ok",
-    "s": "Al revisar el trabajo, se encuentra con las siguientes respuestas de un alumno: 1. Clima templado. 2. Porque posee una estación seca y otra lluviosa, y sus temperaturas son bajas en invierno.\nConsiderando estas respuestas, ¿cuál de las siguientes intervenciones del docente, a modo de retroalimentación formativa, facilita de mejor manera que el estudiante reconozca su error?",
+    "s": "Al revisar el trabajo, se encuentra con las siguientes respuestas de un alumno:\n<i>1. Clima templado.</i>\n<i>2. Porque posee una estación seca y otra lluviosa, y sus temperaturas son bajas en invierno.</i>\n\nConsiderando estas respuestas, ¿cuál de las siguientes intervenciones del docente, a modo de retroalimentación formativa, facilita de mejor manera que el estudiante reconozca su error?",
     "o": [
       "Tu respuesta es errónea. Observa nuevamente el climograma de Calama y determina si la diferencia de temperatura anual es alta o baja. ¿Ocurre lo mismo en ciudades localizadas en un clima templado? ¿Y qué pasa con la precipitación?",
       "No es un clima templado. Al estar situado Calama en el norte del país, ¿cómo son las temperaturas en comparación con las que se dan en un clima templado?, ¿en qué meses llueve en Calama?, ¿esto coincide con los meses en que llueve en un clima templado?",
@@ -5160,7 +5160,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2022-07.webp"],
     "v": "ok",
-    "s": "www.science.upjs.sk ¿Qué característica del proceso de hominización se representa a través del recurso seleccionado?",
+    "s": "¿Qué característica del proceso de hominización se representa a través del recurso seleccionado?",
     "o": [
       "La dispersión geográfica de las diferentes especies humanas.",
       "La influencia de la localización en la evolución humana.",
@@ -5246,7 +5246,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2022-12.webp"],
     "v": "ok",
-    "s": "En un 7° Básico, en la unidad La Edad Media, una docente plantea como objetivo: “Desarrollar empatía histórica por medio de la distinción de las relaciones fronterizas entre cristianos, musulmanes y judíos en la península Ibérica”. Para ello, les pide a los estudiantes construir un relato que dé cuenta de las relaciones existentes en esa época:\nAl monitorear la actividad, observa que varios estudiantes no reconocen la existencia de relaciones fronterizas entre musulmanes, cristianos y judíos. Por ejemplo, encuentra varios trabajos con contenidos similares al siguiente: Mi nombre es Muhamed, soy un joven musulmán que vive en el Califato de Córdoba, toda mi familia es seguidora de la religión musulmana y vendemos alfombras en el mercado. No nos relacionamos con los cristianos ni los judíos, porque son infieles.\nConsiderando la evidencia recogida, ¿qué nueva actividad puede plantear la docente a los estudiantes para abordar el objetivo propuesto, con foco en el desarrollo de la empatía histórica?",
+    "s": "En un 7° Básico, en la unidad La Edad Media, una docente plantea como objetivo: “Desarrollar empatía histórica por medio de la distinción de las relaciones fronterizas entre cristianos, musulmanes y judíos en la península Ibérica”. Para ello, les pide a los estudiantes construir un relato que dé cuenta de las relaciones existentes en esa época:\n\nAl monitorear la actividad, observa que varios estudiantes no reconocen la existencia de relaciones fronterizas entre musulmanes, cristianos y judíos. Por ejemplo, encuentra varios trabajos con contenidos similares al siguiente: <i>Mi nombre es Muhamed, soy un joven musulmán que vive en el Califato de Córdoba, toda mi familia es seguidora de la religión musulmana y vendemos alfombras en el mercado. No nos relacionamos con los cristianos ni los judíos, porque son infieles.</i>\n\nConsiderando la evidencia recogida, ¿qué nueva actividad puede plantear la docente a los estudiantes para abordar el objetivo propuesto, con foco en el desarrollo de la empatía histórica?",
     "o": [
       "Describir, individualmente, cómo imaginan que vivían e interactuaban los pueblos que habitaban en la península Ibérica, a partir de la observación de imágenes.",
       "Representar, grupalmente, las diferentes dinámicas de convivencia que se dieron dentro de la península Ibérica, a partir del registro de testimonios de cada uno de los pueblos que la habitaron.",
@@ -5318,7 +5318,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2022-16.webp"],
     "v": "ok",
-    "s": "www.cartoeduca.cl ¿Cuál es una de las principales características del relieve de la Zona Sur de Chile que se representa en la imagen anterior?",
+    "s": "<r>www.cartoeduca.cl</r>\n\n¿Cuál es una de las principales características del relieve de la Zona Sur de Chile que se representa en la imagen anterior?",
     "o": [
       "La presencia de valles pequeños frecuentemente surcados por ríos.",
       "La existencia de una depresión intermedia ancha y plana.",
@@ -5326,7 +5326,7 @@
       "La presencia de un litoral estrecho por el avance de la cordillera de la Costa."
     ],
     "ie": ["/ecep/eb-historia/f/2022-16.webp"],
-    "pre": "Observe el siguiente perfil topográfico: Perfil Topográfico 41* Latitud Sur",
+    "pre": "Observe el siguiente perfil topográfico:",
     "g": "ebh-r2021-20",
     "rep": [2021, 2022]
   },
@@ -5430,7 +5430,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2022-22.webp"],
     "v": "ok",
-    "s": "Mapa de los usos de suelo zona centro-sur de Chile\nSegún la información del mapa, ¿cuál ha sido el principal efecto de los cambios experimentados en el uso del suelo en la zona centro-sur de Chile?",
+    "s": "Según la información del mapa, ¿cuál ha sido el principal efecto de los cambios experimentados en el uso del suelo en la zona centro-sur de Chile?",
     "o": [
       "El aumento de la deforestación.",
       "La reconversión del sector primario.",
@@ -5438,7 +5438,7 @@
       "El debilitamiento de las tierras para la actividad pecuaria."
     ],
     "ie": ["/ecep/eb-historia/f/2022-22.webp"],
-    "pre": "Observe el siguiente mapa: Uso del suelo zona centro sur de Chile entre 1986 y 2011"
+    "pre": "Observe el siguiente mapa:"
   },
   {
     "id": "ebh-2022-23",
@@ -5468,7 +5468,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2022-24.webp"],
     "v": "ok",
-    "s": "Lea el siguiente texto:\nLa Bahía de Coquimbo ha tenido una expansión del mercado inmobiliario de segunda residencia en forma constante, producto de la aplicación de políticas de renovación urbana y especulación inmobiliaria. En el año 2004, los permisos de edificación en Las Vegas Sur fueron de 8 741 m? y aumentaron a 46 883 m? durante el año 2011, alcanzando la urbanización casi el 50 % de la superficie disponible. Esto permitió que las urbanizaciones que solían tener entre 3 a 4 pisos, hoy lleguen a 8 pisos frente al mar y a 15 pisos en el Proyecto Laguna del Mar. Así, el modelo planteado por el desarrollador inmobiliario se transforma en un fenómeno que urbaniza la superficie disponible, sin evaluar la identidad del lugar y transformando el espacio en un imaginario colectivo del turismo mundial. Ejemplo de ello es Laguna del Mar, que cuenta con canchas de tenis, laguna navegable, senderos peatonales, cafeterías y proyectos complementarios de entretenimiento. Debido a estos proyectos, en el frente costero hoy existen 931 habitantes y una población flotante de 763, mientras que en la zona de Laguna del Mar existe una población residente de 1 774 y flotante de 1 126. En la zona de segunda línea, la población existente es de 4 000 habitantes y una flotante de 5 300.\nUrbanizaciones de borde costero y los desafíos de la política urbana de escala local, Jorque Inzulza y Susanne Séguer (2016). Adaptación.\nLa expansión del mercado inmobiliario en la bahía de Coquimbo ha tenido efectos geográficos a corto plazo, ¿cuál de estos efectos se desprende del texto anterior?",
+    "s": "Lea el siguiente texto:\n\nLa Bahía de Coquimbo ha tenido una expansión del mercado inmobiliario de segunda residencia en forma constante, producto de la aplicación de políticas de renovación urbana y especulación inmobiliaria. En el año 2004, los permisos de edificación en Las Vegas Sur fueron de 8 741 m² y aumentaron a 46 883 m² durante el año 2011, alcanzando la urbanización casi el 50 % de la superficie disponible. Esto permitió que las urbanizaciones que solían tener entre 3 a 4 pisos, hoy lleguen a 8 pisos frente al mar y a 15 pisos en el Proyecto Laguna del Mar. Así, el modelo planteado por el desarrollador inmobiliario se transforma en un fenómeno que urbaniza la superficie disponible, sin evaluar la identidad del lugar y transformando el espacio en un imaginario colectivo del turismo mundial. Ejemplo de ello es Laguna del Mar, que cuenta con canchas de tenis, laguna navegable, senderos peatonales, cafeterías y proyectos complementarios de entretenimiento. Debido a estos proyectos, en el frente costero hoy existen 931 habitantes y una población flotante de 763, mientras que en la zona de Laguna del Mar existe una población residente de 1 774 y flotante de 1 126. En la zona de segunda línea, la población existente es de 4 000 habitantes y una flotante de 5 300.\n<r><i>Urbanizaciones de borde costero y los desafíos de la política urbana de escala local</i>, Jorque Inzulza y Susanne Séguer (2016). Adaptación.</r>\n\nLa expansión del mercado inmobiliario en la bahía de Coquimbo ha tenido efectos geográficos a corto plazo, ¿cuál de estos efectos se desprende del texto anterior?",
     "o": [
       "La gentrificación que da valor a nuevos terrenos.",
       "La formación de una conurbación con fines económicos.",
@@ -5487,7 +5487,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2022-25.webp"],
     "v": "ok",
-    "s": "Lea la siguiente fuente:\nLos campesinos cultivan la tierra a cambio del derecho de usar la tierra comunitaria [...]. Por otra parte, estos deberes no resultan solamente de las concepciones acerca de la propiedad universal del gobernante; este transmite también a sus sujetos una protección divina, asegura el orden de la sociedad y ofrece favores y recompensas. En especial, asegura el mantenimiento de los campesinos viejos y enfermos, incapaces para el trabajo. En tiempos de hambre reparten a las comunidades las reservas de sus graneros. Los campesinos tienen así, el sentimiento de participar en el consumo de los productos que entregan a título de tributo. Los vencidos, Nathan Wachtel\n¿Qué práctica económica se describe en la fuente anterior?",
+    "s": "Lea la siguiente fuente:\n\nLos campesinos cultivan la tierra a cambio del derecho de usar la tierra comunitaria [...]. Por otra parte, estos deberes no resultan solamente de las concepciones acerca de la propiedad universal del gobernante; este transmite también a sus sujetos una protección divina, asegura el orden de la sociedad y ofrece favores y recompensas. En especial, asegura el mantenimiento de los campesinos viejos y enfermos, incapaces para el trabajo. En tiempos de hambre reparten a las comunidades las reservas de sus graneros. Los campesinos tienen así, el sentimiento de participar en el consumo de los productos que entregan a título de tributo.\n<r><i>Los vencidos</i>, Nathan Wachtel</r>\n\n¿Qué práctica económica se describe en la fuente anterior?",
     "o": ["Redistribución.", "Intercambio.", "Subsidiariedad.", "Dependencia."],
     "g": "ebh-r2021-30",
     "rep": [2021, 2022]
@@ -5535,7 +5535,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2022-28.webp"],
     "v": "ok",
-    "s": "Lea la información extraída de las siguientes fuentes:\nTexto 1\nLuego de explorar y ocupar con la fuerza de las armas los territorios de la América, la Corona española inició la colonización de estos territorios imponiendo nuevas formas de organización, así como la lengua, la religión y las leyes. En este contexto, la colonización en América sería justificada jurídica y teológicamente bajo la idea de la extirpación de idolatrías que se conocía desde tiempos antiguos, en ello pondrían todos sus esfuerzos las órdenes religiosas que llegarían a América.\nItzá Eudave Eusebio, 1 ión, colonización y memoria indígena en la narrativa de Fray Bernardino de Sahagún, disponible en Diálogo Andino, N*49, Arica, 2016.\nTexto 2\nNo olvidemos que los religiosos encargados de adoctrinar a los indígenas llegaron a lo que hoy es México justo tras la caída de la gran Tenochtitlan —en 1523 lo hicieron los franciscanos, en 1526 los dominicos y en 1533 los agustinos— ni que todos estos frailes eran funcionarios del rey, pagados por la corona y desembarcados en el Nuevo Mundo con una encomienda: convertir a los indígenas paganos en cristianos susceptibles de ser explotados. La evangelización fue clave para el plan español de expansión.\nAdaptación de Antonio Rubial, entrevista El amor predicado por la gelización y la violencia ejercida por los conquistadores, 2019.\n¿En qué coinciden ambos autores respecto del efecto de la evangelización en la conquista de América?",
+    "s": "Lea la información extraída de las siguientes fuentes:\n\n<b>Texto 1</b>\nLuego de explorar y ocupar con la fuerza de las armas los territorios de la América, la Corona española inició la colonización de estos territorios imponiendo nuevas formas de organización, así como la lengua, la religión y las leyes. En este contexto, la colonización en América sería justificada jurídica y teológicamente bajo la idea de la extirpación de idolatrías que se conocía desde tiempos antiguos, en ello pondrían todos sus esfuerzos las órdenes religiosas que llegarían a América.\n<r>Itzá Eudave Eusebio, Invención, colonización y memoria indígena en la narrativa de Fray Bernardino de Sahagún, disponible en Diálogo Andino, N°49, Arica, 2016.</r>\n\n<b>Texto 2</b>\nNo olvidemos que los religiosos encargados de adoctrinar a los indígenas llegaron a lo que hoy es México justo tras la caída de la gran Tenochtitlan —en 1523 lo hicieron los franciscanos, en 1526 los dominicos y en 1533 los agustinos— ni que todos estos frailes eran funcionarios del rey, pagados por la corona y desembarcados en el Nuevo Mundo con una encomienda: convertir a los indígenas paganos en cristianos susceptibles de ser explotados. La evangelización fue clave para el plan español de expansión.\n<r>Adaptación de Antonio Rubial, entrevista El amor predicado por la evangelización y la violencia ejercida por los conquistadores, 2019.</r>\n\n¿En qué coinciden ambos autores respecto del efecto de la evangelización en la conquista de América?",
     "o": [
       "Permitió regular el trato de los peninsulares a los indígenas.",
       "Tuvo un rol político, al propiciar el sometimiento de la población indígena.",
@@ -5552,7 +5552,7 @@
     "c": 2,
     "img": ["/ecep/eb-historia/q/2022-29.webp"],
     "v": "ok",
-    "s": "Lea los siguientes textos:\nTexto 1 Desde el siglo XVI, la prohibición de comerciar con otros países obligaba a que todos los productos vendidos en América fuesen de España. La falta en la península de una moderna mentalidad comercial con visión de futuro hizo que la burguesía española se acomodase a las ventajas legales que el sistema les ofrecía. Exportaba desde los Países Bajos los productos manufacturados; los únicos productos elaborados realmente en España que cruzaban el Atlántico eran, por ejemplo, el vino y el aceite, que pronto pudieron ser producidos en tierras americanas. Cuando las clases criollas descubrieron el contrabando como un sistema barato de conseguir con mayor rapidez los productos que el monopolio sevillano ofrecía al doble o al triple de su precio, la complementariedad económica entre España y América quedó en la práctica rota, provocando la caída del comercio indiano hasta mediados del siglo XVII.\nJuan Santos Atahualpa, Arturo E, de la Torre López (2004)\nTexto 2 Es posible detectar cómo el rígido sistema comercial español, creado en favor de una elite, permitió el desarrollo del comercio de contrabando. El comercio ilícito lo llevaban a cabo ingleses, holandeses y franceses, en los países del Caribe, vía Buenos Aires, y a partir del siglo XVIII, directamente en la costa suramericana. Los colonos tendían a establecer fuertes vínculos con los contrabandistas, pues este comercio les daba acceso a una mayor variedad de artículos a precios más bajos de los que se obtenían a través del monopolio y su mecanismo de flotas. Dentro del tráfico ilícito, Buenos Aires fue destacando gradualmente, ya que su ubicación lejos del poder español de las Antillas y de Lima, unido a su proximidad al Brasil portugués, impedía una vigilancia adecuada.\nHistoria de América en perspectiva latinoamericana, Carlos A raya Pochet (1984)\nSegún ambas fuentes, ¿cuál es la razón principal del surgimiento del contrabando en América?",
+    "s": "Lea los siguientes textos:\n\n<b>Texto 1</b>\nDesde el siglo XVI, la prohibición de comerciar con otros países obligaba a que todos los productos vendidos en América fuesen de España. La falta en la península de una moderna mentalidad comercial con visión de futuro hizo que la burguesía española se acomodase a las ventajas legales que el sistema les ofrecía. Exportaba desde los Países Bajos los productos manufacturados; los únicos productos elaborados realmente en España que cruzaban el Atlántico eran, por ejemplo, el vino y el aceite, que pronto pudieron ser producidos en tierras americanas. Cuando las clases criollas descubrieron el contrabando como un sistema barato de conseguir con mayor rapidez los productos que el monopolio sevillano ofrecía al doble o al triple de su precio, la complementariedad económica entre España y América quedó en la práctica rota, provocando la caída del comercio indiano hasta mediados del siglo XVII.\n<r>Juan Santos Atahualpa, Arturo E. de la Torre López (2004)</r>\n\n<b>Texto 2</b>\nEs posible detectar cómo el rígido sistema comercial español, creado en favor de una elite, permitió el desarrollo del comercio de contrabando. El comercio ilícito lo llevaban a cabo ingleses, holandeses y franceses, en los países del Caribe, vía Buenos Aires, y a partir del siglo XVIII, directamente en la costa suramericana. Los colonos tendían a establecer fuertes vínculos con los contrabandistas, pues este comercio les daba acceso a una mayor variedad de artículos a precios más bajos de los que se obtenían a través del monopolio y su mecanismo de flotas. Dentro del tráfico ilícito, Buenos Aires fue destacando gradualmente, ya que su ubicación lejos del poder español de las Antillas y de Lima, unido a su proximidad al Brasil portugués, impedía una vigilancia adecuada.\n<r><i>Historia de América en perspectiva latinoamericana</i>, Carlos Araya Pochet (1984)</r>\n\nSegún ambas fuentes, ¿cuál es la razón principal del surgimiento del contrabando en América?",
     "o": [
       "La política monetaria establecida por la Corona con sus colonias, que afectaba los precios de los bienes.",
       "La escasez de productos manufacturados traídos desde la metrópoli a las colonias, que produjo un desabastecimiento.",
@@ -5569,7 +5569,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2022-30.webp"],
     "v": "ok",
-    "s": "Lea la siguiente fuente:\nSi se ha declarado que los pueblos de América forman una parte integrante de la monarquía, si se ha reconocido que tienen los mismos derechos y privilegios que los de la península y en ellos se han establecido juntas provinciales, ¿no debemos establecerlas también nosotros? Discurso pronunciado por José Miguel Infante en el Cabildo abierto del 18 de septiembre de 1810,\nDe acuerdo con las palabras de Infante, ¿qué principio ideológico estuvo implícito en la formación de la Primera Junta de Gobierno?",
+    "s": "Lea la siguiente fuente:\n\nSi se ha declarado que los pueblos de América forman una parte integrante de la monarquía, si se ha reconocido que tienen los mismos derechos y privilegios que los de la península y en ellos se han establecido juntas provinciales, ¿no debemos establecerlas también nosotros?\n<r>Discurso pronunciado por José Miguel Infante en el Cabildo abierto del 18 de septiembre de 1810.</r>\n\nDe acuerdo con las palabras de Infante, ¿qué principio ideológico estuvo implícito en la formación de la Primera Junta de Gobierno?",
     "o": [
       "Libertad política.",
       "División de poderes.",
@@ -5691,7 +5691,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2022-37.webp"],
     "v": "ok",
-    "s": "El Jeneral Pililo, el 10 de Septiembre de 1896 Considerando los planteamientos de la historiografía tradicional, ¿qué característica de la implementación del sistema Parlamentario se representa en la anterior caricatura?",
+    "s": "<r><i>El Jeneral Pililo, el 10 de Septiembre de 1896</i></r>\n\nConsiderando los planteamientos de la historiografía tradicional, ¿qué característica de la implementación del sistema Parlamentario se representa en la anterior caricatura?",
     "o": [
       "La decadencia del sistema político autoritario.",
       "La pérdida de poder del presidente de la república.",
@@ -5710,7 +5710,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2022-38.webp"],
     "v": "ok",
-    "s": "Lea el siguiente texto:\nA las mujeres que parían antes, cuando el cerebro y la cabeza del niño eran todavía relativamente pequeños y flexibles, les fue mejor y vivieron para tener más hijos. Por consiguiente, la selección natural favoreció los nacimientos más tempranos. Y, en efecto, en comparación con otros animales, los humanos nacen prematuramente, cuando muchos de sus sistemas vitales están todavía subdesarrollados [...] los bebés humanos son desvalidos, y dependientes durante muchos años para su sustento, protección y educación. [...] en el Paleolítico, las madres solitarias apenas podían conseguir suficiente comida para su propia prole y para ellas al llevar consigo niños necesitados. Criar a los niños requería la ayuda constante de otros miembros de la familia y los vecinos. De animales a dioses. Breve historia de la humanidad, Y uval Noah (2014)\nSegún la tesis expuesta en el texto anterior, ¿cuál fue un impacto del desarrollo evolutivo de los homínidos?",
+    "s": "Lea el siguiente texto:\n\nA las mujeres que parían antes, cuando el cerebro y la cabeza del niño eran todavía relativamente pequeños y flexibles, les fue mejor y vivieron para tener más hijos. Por consiguiente, la selección natural favoreció los nacimientos más tempranos. Y, en efecto, en comparación con otros animales, los humanos nacen prematuramente, cuando muchos de sus sistemas vitales están todavía subdesarrollados [...] los bebés humanos son desvalidos, y dependientes durante muchos años para su sustento, protección y educación. [...] en el Paleolítico, las madres solitarias apenas podían conseguir suficiente comida para su propia prole y para ellas al llevar consigo niños necesitados. Criar a los niños requería la ayuda constante de otros miembros de la familia y los vecinos.\n<r><i>De animales a dioses. Breve historia de la humanidad</i>, Yuval Noah (2014)</r>\n\nSegún la tesis expuesta en el texto anterior, ¿cuál fue un impacto del desarrollo evolutivo de los homínidos?",
     "o": [
       "La aparición de la división social del trabajo.",
       "La asignación de tareas según categoría social.",
@@ -5889,7 +5889,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2022-49.webp"],
     "v": "ok",
-    "s": "Lea la siguiente noticia:\nIsapre: TC declaró inaplicable tabla de factores en plan de afiliada 5 de septiembre de 2018. El Tribunal Constitucional (TC) acogió de forma parcial el requerimiento de una afiliada de isapre [...], en el que declara que la tabla de factores que usan actualmente las isapres para determinar el riesgo de un afiliado o sus cargas, y con ello el precio de los planes de salud, no se puede aplicar en el caso particular, por tratarse de una acción inconstitucional. [...] La sentencia del TC, publicada hoy, acoge dos de los tres requerimientos que hizo la recurrente, declarando inaplicable el literal m del artículo 170 y el 199 del DFL N? 1 del Ministerio de Salud, que definen qué es tabla de factores y el precio base de un plan de salud.\nDiario La Tercera\nEn la situación descrita, ¿por qué la intervención del Tribunal Constitucional se ajusta a derecho?",
+    "s": "Lea la siguiente noticia:\n\n<b>Isapre: TC declaró inaplicable tabla de factores en plan de afiliada</b>\n5 de septiembre de 2018. El Tribunal Constitucional (TC) acogió de forma parcial el requerimiento de una afiliada de isapre [...], en el que declara que la tabla de factores que usan actualmente las isapres para determinar el riesgo de un afiliado o sus cargas, y con ello el precio de los planes de salud, no se puede aplicar en el caso particular, por tratarse de una acción inconstitucional. [...] La sentencia del TC, publicada hoy, acoge dos de los tres requerimientos que hizo la recurrente, declarando inaplicable el literal m del artículo 170 y el 199 del DFL N° 1 del Ministerio de Salud, que definen qué es tabla de factores y el precio base de un plan de salud.\n<r>Diario La Tercera</r>\n\nEn la situación descrita, ¿por qué la intervención del Tribunal Constitucional se ajusta a derecho?",
     "o": [
       "Porque resuelve la inaplicabilidad de un precepto legal contrario a la Constitución.",
       "Porque en su función fiscalizadora, vela porque las instituciones actúen con probidad.",
@@ -5906,7 +5906,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2022-50.webp"],
     "v": "ok",
-    "s": "Lea la siguiente noticia:\nContraloría pidió al municipio justificar gasto por $568 millones\nAnuncian juicio de cuentas sobre un municipio y su alcaldesa, buscando que se justifique el gasto de $568 millones o que se reintegren dichos fondos. En las 158 páginas del informe, se concluye que hubo desembolsos insuficientemente acreditados por la municipalidad. Entre ellos, están: gastos por $26 millones para difusión de noticias en internet, la capacitación a Pucón por $48 millones y regalos publicitarios por $137 millones. Este juicio de cuentas busca recuperar $568 millones que hoy se cuestionan. El informe también cuestiona la contratación de asesores sin que se hubiera justificado sus servicios y contratos por trato directo.\nwww.ennchile.com\n¿Por qué la Contraloría General de la República es la institución que debe hacerse cargo de investigar la situación descrita en el texto anterior?",
+    "s": "Lea la siguiente noticia:\n\n<b>Contraloría pidió al municipio justificar gasto por $568 millones</b>\nAnuncian juicio de cuentas sobre un municipio y su alcaldesa, buscando que se justifique el gasto de $568 millones o que se reintegren dichos fondos. En las 158 páginas del informe, se concluye que hubo desembolsos insuficientemente acreditados por la municipalidad. Entre ellos, están: gastos por $26 millones para difusión de noticias en internet, la capacitación a Pucón por $48 millones y regalos publicitarios por $137 millones. Este juicio de cuentas busca recuperar $568 millones que hoy se cuestionan. El informe también cuestiona la contratación de asesores sin que se hubiera justificado sus servicios y contratos por trato directo.\n<r>www.cnnchile.com</r>\n\n¿Por qué la Contraloría General de la República es la institución que debe hacerse cargo de investigar la situación descrita en el texto anterior?",
     "o": [
       "Porque la legislación le otorga la función de fiscalizar el dinero del fisco.",
       "Porque la ley le atribuye la facultad de investigar acciones que constituyen delito.",
@@ -5959,7 +5959,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2024-03.webp"],
     "v": "ok",
-    "s": "El Informe Desigualdad Regional en Chile (PNUD, 2018) concluye que “durante la última década todas las regiones han mejorado en la mayoría de los indicadores […]. No obstante, junto a estos avances los datos revelan importantes brechas interregionales en indicadores más complejos”, tales como salud, salarios y oferta educativa. Programa de las Naciones Unidas para el Desarrollo (2018). Desigualdad Regional en Chile. Ingresos, salud y educación en perspectiva territorial. Naciones Unidas\nA partir de esta conclusión, ¿cómo se pueden disminuir las desigualdades interregionales en Chile?",
+    "s": "El Informe <i>Desigualdad Regional en Chile</i> (PNUD, 2018) concluye que “durante la última década todas las regiones han mejorado en la mayoría de los indicadores […]. No obstante, junto a estos avances los datos revelan importantes brechas interregionales en indicadores más complejos”, tales como salud, salarios y oferta educativa.\n<r>Programa de las Naciones Unidas para el Desarrollo (2018). <i>Desigualdad Regional en Chile. Ingresos, salud y educación en perspectiva territorial.</i> Naciones Unidas</r>\n\nA partir de esta conclusión, ¿cómo se pueden disminuir las desigualdades interregionales en Chile?",
     "o": [
       "Combinando los indicadores básicos con políticas territorialmente focalizadas en indicadores más complejos.",
       "Atendiendo prioritariamente los indicadores complejos del desarrollo como salarios, acceso y cobertura educacional en algunas regiones.",
@@ -5993,7 +5993,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2024-05.webp"],
     "v": "ok",
-    "s": "www.educarchile.cl Köppen climatetypes in Chile Adam Peterson\n¿Cuál de los siguientes criterios para definir una región es factible aplicar a través del anterior\nrecurso pedagógico?",
+    "s": "¿Cuál de los siguientes criterios para definir una región es factible aplicar a través del anterior recurso pedagógico?",
     "o": [
       "La escala de los fenómenos geográficos.",
       "Las relaciones medio-hábitat humano.",
@@ -6101,7 +6101,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2024-11.webp"],
     "v": "ok",
-    "s": "En su Boletín sobre Demografía de 2020, las Naciones Unidas informan que:\nSe espera que la población mundial aumente en dos mil millones de personas, de los 7.700 millones actuales a 9.700 millones en 2050, antes de alcanzar un máximo de casi 11.000 millones a finales de siglo, a medida que siga disminuyendo la tasa de fecundidad. Durante este período, se prevé que la población mundial será cada vez más urbana y que la población de 65 años o más superará en número a la de menores de 5 años. Se prevé que, de aquí a 2050, la mitad del crecimiento de la población mundial se originará en solo 9 países, a saber: India, Nigeria, Pakistán, República Democrática del Congo, Etiopía, Tanzania, Indonesia, Egipto y los Estados Unidos de América (en orden decreciente).\nNaciones Unidas (2023). Cambios demográficos. Naciones Unidas. https://www.un.org/es/un75/shifting-demographics\nA partir del extracto anterior, ¿qué medida será urgente tomar para mitigar los efectos del crecimiento de población a nivel global?",
+    "s": "En su Boletín sobre Demografía de 2020, las Naciones Unidas informan que:\n\nSe espera que la población mundial aumente en dos mil millones de personas, de los 7.700 millones actuales a 9.700 millones en 2050, antes de alcanzar un máximo de casi 11.000 millones a finales de siglo, a medida que siga disminuyendo la tasa de fecundidad. Durante este período, se prevé que la población mundial será cada vez más urbana y que la población de 65 años o más superará en número a la de menores de 5 años. Se prevé que, de aquí a 2050, la mitad del crecimiento de la población mundial se originará en solo 9 países, a saber: India, Nigeria, Pakistán, República Democrática del Congo, Etiopía, Tanzania, Indonesia, Egipto y los Estados Unidos de América (en orden decreciente).\n<r>Naciones Unidas (2023). Cambios demográficos. <i>Naciones Unidas.</i> https://www.un.org/es/un75/shifting-demographics</r>\n\nA partir del extracto anterior, ¿qué medida será urgente tomar para mitigar los efectos del crecimiento de población a nivel global?",
     "o": [
       "Disminuir la presión social inmigrante de los países, sobre todo en aquellos en los que tienen la mitad del crecimiento de la población mundial.",
       "Aumentar la tasa de fecundidad a nivel mundial, sobre todo porque está en peligro el recambio generacional al haber pocos nacimientos.",
@@ -6118,7 +6118,7 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2024-12.webp"],
     "v": "ok",
-    "s": "Lea el siguiente texto:\n“Hace aproximadamente 12.000 años, durante el Neolítico, el surgimiento de la agricultura revolucionó la historia, […] permitió a la humanidad introducir cambios tan trascendentales como el sedentarismo y la formación de poblaciones que han marcado por completo el desarrollo de nuestra historia”.\nCrespo, C. (2022). ¿Cuál fue el origen de la agricultura? National Geographic. https:// www.nationalgeographic.es/historia/2022/01/cual-fue-el-origen-de-la-agricultura\nSegún la información anterior, ¿cuál de las siguientes opciones expresa correctamente el impacto que permitió el desarrollo de la agricultura?",
+    "s": "Lea el siguiente texto:\n\n“Hace aproximadamente 12.000 años, durante el Neolítico, el surgimiento de la agricultura revolucionó la historia, […] permitió a la humanidad introducir cambios tan trascendentales como el sedentarismo y la formación de poblaciones que han marcado por completo el desarrollo de nuestra historia”.\n<r>Crespo, C. (2022). ¿Cuál fue el origen de la agricultura? <i>National Geographic</i>. https://www.nationalgeographic.es/historia/2022/01/cual-fue-el-origen-de-la-agricultura</r>\n\nSegún la información anterior, ¿cuál de las siguientes opciones expresa correctamente el impacto que permitió el desarrollo de la agricultura?",
     "o": [
       "El decrecimiento de comunidades nómades.",
       "El auge del mercado laboral orientado a la explotación de la tierra.",
@@ -6215,7 +6215,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2024-18.webp"],
     "v": "ok",
-    "s": "Lea los siguientes textos sobre el proceso de organización de las expediciones a América:\nFuente A “La tarea de ocupar las nuevas tierras no fue una actividad organizada por el Estado, salvo por excepción. Por lo general, el rey no incurría en gastos y dejaba entregada la organización y realización a capitanes de conquistas, que se comprometían a correr con su financiamiento, reunir soldados, naves y en lograr éxito con ella… el Estado señalaba el territorio y delegaba en el capitán algunos atributos. Las diversas estipulaciones entre el Estado y el jefe conquistador quedaron consagradas mediante un contrato o capitulación”. Villalobos, S. (1980). Historia de Chile. Tomo 1. Editorial Universitaria\nFuente B “Las cosas suplicadas es que Vuestras Altezas dan y otorgan a don Cristóbal de Colón, son las que se siguen: [...] Ítem que de todas y cualesquiera mercadurías, sean perlas, piedras preciosas, oro, plata, especiería, y otras cualesquiera cosas y mercadurías de cualquiera especie, nombre y manera que sean, que se compraren, trocaren, hallaren, ganaren y hubieren dentro en los límites de dicho Almirantazgo, que desde ahora Vuestras Altezas hacen merced al dicho don Cristóbal [...]”. Capitulaciones de Santa Fe (17 de abril de 1492). Archivo General de Indias.\nAl contrastar las fuentes, ¿qué afirmación explica la organización de las empresas de conquista?",
+    "s": "Lea los siguientes textos sobre el proceso de organización de las expediciones a América:\n\n<b>Fuente A</b>\n“La tarea de ocupar las nuevas tierras no fue una actividad organizada por el Estado, salvo por excepción. Por lo general, el rey no incurría en gastos y dejaba entregada la organización y realización a capitanes de conquistas, que se comprometían a correr con su financiamiento, reunir soldados, naves y en lograr éxito con ella… el Estado señalaba el territorio y delegaba en el capitán algunos atributos. Las diversas estipulaciones entre el Estado y el jefe conquistador quedaron consagradas mediante un contrato o capitulación”.\n<r>Villalobos, S. (1980). <i>Historia de Chile. Tomo 1.</i> Editorial Universitaria</r>\n\n<b>Fuente B</b>\n“Las cosas suplicadas es que Vuestras Altezas dan y otorgan a don Cristóbal de Colón, son las que se siguen: [...] Ítem que de todas y cualesquiera mercadurías, sean perlas, piedras preciosas, oro, plata, especiería, y otras cualesquiera cosas y mercadurías de cualquiera especie, nombre y manera que sean, que se compraren, trocaren, hallaren, ganaren y hubieren dentro en los límites de dicho Almirantazgo, que desde ahora Vuestras Altezas hacen merced al dicho don Cristóbal [...]”.\n<r><i>Capitulaciones de Santa Fe</i> (17 de abril de 1492). Archivo General de Indias.</r>\n\nAl contrastar las fuentes, ¿qué afirmación explica la organización de las empresas de conquista?",
     "o": [
       "Todas las empresas de conquista deben tener firmada una capitulación, así como también el financiamiento del Estado en cada una de ellas.",
       "La excepción a las empresas de conquista, que fueron en su mayoría privadas, estuvo representada en la empresa colombina, dado el fuerte financiamiento del Estado.",
@@ -6251,7 +6251,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2024-20.webp"],
     "v": "ok",
-    "s": "Lea el siguiente extracto de una fuente secundaria que aborda el rol de José Miguel Carrera durante el proceso de emancipación:\n“Pensamos que detrás de Carrera no existe un programa propiamente tal, por lo menos mientras busca afianzar su poder. El lenguaje republicano-liberal de Carrera es un expediente legitimador moderno para justificar una nueva y moderna forma de hacer política: la personalidad caudillesca. […] Carrera no fue un revolucionario: más bien hizo uso de un lenguaje revolucionario. Su manejo incluso fue altamente manipulador; en ningún momento, por ejemplo, intentó asegurar la completa independencia de Chile, aun cuando su régimen fue el que más se acercó a ella”.\nJocelyn-Holt, A. (2023). La independencia de Chile. Tradición, modernización y mito. Debolsillo\nDe acuerdo con la fuente, ¿qué visión de Carrera tiene Jocelyn-Holt?",
+    "s": "Lea el siguiente extracto de una fuente secundaria que aborda el rol de José Miguel Carrera durante el proceso de emancipación:\n\n“Pensamos que detrás de Carrera no existe un programa propiamente tal, por lo menos mientras busca afianzar su poder. El lenguaje republicano-liberal de Carrera es un expediente legitimador moderno para justificar una nueva y moderna forma de hacer política: la personalidad caudillesca. […] Carrera no fue un revolucionario: más bien hizo uso de un lenguaje revolucionario. Su manejo incluso fue altamente manipulador; en ningún momento, por ejemplo, intentó asegurar la completa independencia de Chile, aun cuando su régimen fue el que más se acercó a ella”.\n<r>Jocelyn-Holt, A. (2023). <i>La independencia de Chile. Tradición, modernización y mito.</i> Debolsillo</r>\n\nDe acuerdo con la fuente, ¿qué visión de Carrera tiene Jocelyn-Holt?",
     "o": [
       "El de un prócer que promovió la independencia, mediante el uso de conceptos asociados al liberalismo.",
       "El de un caudillo militar que empleó un discurso republicano y liberal, pero no promovió la emancipación.",
@@ -6278,7 +6278,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2024-22.webp"],
     "v": "ok",
-    "s": "Lea el siguiente fragmento de una carta de Diego Portales:\n“¡Para qué carajo sirven las constituciones y papeles, si son incapaces de poner remedio a un mal que se sabe existe!... En Chile la ley no sirve para otra cosa que no sea producir la anarquía ... el libertinaje, el pleito eterno... ¡Maldita ley entonces si no deja al brazo del Gobierno proceder libremente en el momento oportuno! […]”\nPortales, D. (1834). Carta a Antonio Garfias. En E. de la Cruz (comp.), Epistolario de don Diego Portales. Tomo III. Ministerio de Justicia.\nDe acuerdo con la fuente, ¿qué expresa Diego Portales sobre el ideario político del contexto en que se ubica?",
+    "s": "Lea el siguiente fragmento de una carta de Diego Portales:\n\n“¡Para qué carajo sirven las constituciones y papeles, si son incapaces de poner remedio a un mal que se sabe existe!... En Chile la ley no sirve para otra cosa que no sea producir la anarquía ... el libertinaje, el pleito eterno... ¡Maldita ley entonces si no deja al brazo del Gobierno proceder libremente en el momento oportuno! […]”\n<r>Portales, D. (1834). Carta a Antonio Garfias. En E. de la Cruz (comp.), <i>Epistolario de don Diego Portales. Tomo III.</i> Ministerio de Justicia.</r>\n\nDe acuerdo con la fuente, ¿qué expresa Diego Portales sobre el ideario político del contexto en que se ubica?",
     "o": [
       "Se expresa hastiado del período de ensayos constitucionales, por la falta de una autoridad central que imponga orden.",
       "Manifiesta su desprecio al constitucionalismo, en un momento en que existe una hegemonía conservadora en el país.",
@@ -6295,7 +6295,7 @@
     "c": 3,
     "img": ["/ecep/eb-historia/q/2024-23.webp"],
     "v": "ok",
-    "s": "Lea la siguiente fuente:\n“Disfrutamos de un régimen político que no imita las leyes de los vecinos; más que imitadores de otros, en efecto, nosotros mismos servimos de modelo para algunos […]; respecto a las leyes, todos gozan de iguales derechos en la defensa de sus intereses particulares; en lo relativo a los honores, cualquiera que se distinga en algún aspecto puede acceder a los cargos públicos, pues se lo elige más por sus méritos que por su categoría social; y tampoco al que es pobre, por su parte, su oscura posición le impide prestar sus servicios a la patria, si es que tiene la posibilidad de hacerlo.\nTenemos por norma respetar la libertad, tanto en los asuntos públicos como en las rivalidades diarias de unos con otros, sin enojarnos con nuestro vecino cuando él actúa espontáneamente, ni exteriorizar nuestra molestia, pues esta, aunque inocua, es ingrata de presenciar. Si bien en los asuntos privados somos indulgentes, en los públicos, en cambio, ante todo por un respetuoso temor, jamás obramos ilegalmente, sino que obedecemos a quienes les toca el turno de mandar, y acatamos las leyes, en particular las dictadas en favor de los que son víctimas de una injusticia, y las que, aunque no estén escritas, todos consideran vergonzoso infringir”.\nDdooss. (s.f.). El discurso fúnebre de Pericles. Ddooss. Recuperado de https://ddooss.org/textos/documentos/el- discurso-funebre-de-pericles\n¿Qué afirmación contenida en la fuente anterior corresponde a una característica distintiva del sistema democrático ateniense?",
+    "s": "Lea la siguiente fuente:\n\n“Disfrutamos de un régimen político que no imita las leyes de los vecinos; más que imitadores de otros, en efecto, nosotros mismos servimos de modelo para algunos […]; respecto a las leyes, todos gozan de iguales derechos en la defensa de sus intereses particulares; en lo relativo a los honores, cualquiera que se distinga en algún aspecto puede acceder a los cargos públicos, pues se lo elige más por sus méritos que por su categoría social; y tampoco al que es pobre, por su parte, su oscura posición le impide prestar sus servicios a la patria, si es que tiene la posibilidad de hacerlo.\n\nTenemos por norma respetar la libertad, tanto en los asuntos públicos como en las rivalidades diarias de unos con otros, sin enojarnos con nuestro vecino cuando él actúa espontáneamente, ni exteriorizar nuestra molestia, pues esta, aunque inocua, es ingrata de presenciar. Si bien en los asuntos privados somos indulgentes, en los públicos, en cambio, ante todo por un respetuoso temor, jamás obramos ilegalmente, sino que obedecemos a quienes les toca el turno de mandar, y acatamos las leyes, en particular las dictadas en favor de los que son víctimas de una injusticia, y las que, aunque no estén escritas, todos consideran vergonzoso infringir”.\n<r>Ddooss. (s.f.). El discurso fúnebre de Pericles. <i>Ddooss.</i> Recuperado de https://ddooss.org/textos/documentos/el-discurso-funebre-de-pericles</r>\n\n¿Qué afirmación contenida en la fuente anterior corresponde a una característica distintiva del sistema democrático ateniense?",
     "o": [
       "“Si bien en los asuntos privados somos indulgentes, en los públicos, en cambio, ante todo por un respetuoso temor, jamás obramos ilegalmente…”.",
       "“Disfrutamos de un régimen político que no limita las leyes de los vecinos”.",
@@ -6401,12 +6401,12 @@
     "c": 0,
     "img": ["/ecep/eb-historia/q/2024-29.webp"],
     "v": "ok",
-    "s": "Lea atentamente los siguientes extractos de textos:\n“A fines del siglo XVIII encontramos que el salariado minero [...] no posee una comprensión de su ubicación y de las relaciones que ellos deben tener en el sistema social, […] su desarrollo en términos de comprensión social no estaba avanzado a fines del siglo XVIII”.\nCarmagnani, M. (1963). El salariado minero en Chile colonial. Su desarrollo en una sociedad provincial en el Norte Chico, 1690-1800. Universidad de Chile.\n“Durante las dos décadas que enmarcaron el tránsito del siglo XIX al XX, el norte salitrero chileno asistió a la formación definitiva, en los niveles discursivo, organizacional y político, de una clase obrera”.\nPinto, J. (2004). Discursos de clase en el ciclo salitrero: la construcción ideológica del sujeto obrero en Chile, 1890-1912. Revista de Historia Social y de las Mentalidades, 8(1), 131-198.\nAl comparar los textos proporcionados, ¿cómo se refleja la transformación de la clase trabajadora desde el periodo Colonial hasta el Republicano en términos de estructura social y comprensión de su posición en la sociedad?\nA",
+    "s": "Lea atentamente los siguientes extractos de textos:\n\n“A fines del siglo XVIII encontramos que el salariado minero [...] no posee una comprensión de su ubicación y de las relaciones que ellos deben tener en el sistema social, […] su desarrollo en términos de comprensión social no estaba avanzado a fines del siglo XVIII”.\n<r>Carmagnani, M. (1963). <i>El salariado minero en Chile colonial. Su desarrollo en una sociedad provincial en el Norte Chico, 1690-1800.</i> Universidad de Chile.</r>\n\n“Durante las dos décadas que enmarcaron el tránsito del siglo XIX al XX, el norte salitrero chileno asistió a la formación definitiva, en los niveles discursivo, organizacional y político, de una clase obrera”.\n<r>Pinto, J. (2004). Discursos de clase en el ciclo salitrero: la construcción ideológica del sujeto obrero en Chile, 1890-1912. <i>Revista de Historia Social y de las Mentalidades</i>, 8(1), 131-198.</r>\n\nAl comparar los textos proporcionados, ¿cómo se refleja la transformación de la clase trabajadora desde el periodo Colonial hasta el Republicano en términos de estructura social y comprensión de su posición en la sociedad?",
     "o": [
-      "A través del desarrollo de una identidad de clase más definida y estructurada. organización laboral. económico de cada periodo.",
+      "A través del desarrollo de una identidad de clase más definida y estructurada.",
       "Mediante la implementación y evolución de leyes sociales que regulan el trabajo.",
-      "Por la modernización de las estructuras políticas y económicas que impactan en la",
-      "Por la transformación y reestructuración de la organización del trabajo en el contexto"
+      "Por la modernización de las estructuras políticas y económicas que impactan en la organización laboral.",
+      "Por la transformación y reestructuración de la organización del trabajo en el contexto económico de cada periodo."
     ]
   },
   {
@@ -6486,7 +6486,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2024-34.webp"],
     "v": "ok",
-    "s": "Lea el siguiente texto:\nA Fines de los años 1540 cierta devoción mariana se había desarrollado en una humilde capilla al norte de la Ciudad de México en el lugar mismo en que antaño se levantaba un santuario dedicado a Toci, la diosa madre. Aquella devoción […] había conocido el fervor de los indios que seguían llevando a la virgen española ofrendas que antaño destinaban a la diosa […] agregando el temor [de los españoles] de ver que los indígenas siguieron adorando con el nombre de Toci a la antigua madre de los dioses y no a la virgen María. Gruzinsk, Serge. De Cristóbal Colón a “Blade Runner” (1492-2019)\n¿Qué concepto describe la situación señalada en el texto anterior?",
+    "s": "Lea el siguiente texto:\n\nA Fines de los años 1540 cierta devoción mariana se había desarrollado en una humilde capilla al norte de la Ciudad de México en el lugar mismo en que antaño se levantaba un santuario dedicado a Toci, la diosa madre. Aquella devoción […] había conocido el fervor de los indios que seguían llevando a la virgen española ofrendas que antaño destinaban a la diosa […] agregando el temor [de los españoles] de ver que los indígenas siguieron adorando con el nombre de Toci a la antigua madre de los dioses y no a la virgen María.\n<r>Gruzinski, Serge. <i>De Cristóbal Colón a “Blade Runner”</i> (1492-2019)</r>\n\n¿Qué concepto describe la situación señalada en el texto anterior?",
     "o": ["Aculturación.", "Sincretismo.", "Transculturación.", "Evangelización."]
   },
   {
@@ -6517,7 +6517,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2024-36.webp"],
     "v": "ok",
-    "s": "El monocultivo es una práctica agrícola muy utilizada por las ventajas económicas derivadas de su implementación. Sin embargo, acarrea una serie de daños para el medio ambiente.\n¿Cuál es una consecuencia ambiental negativa de corto plazo para el área de emplazamiento de los monocultivos?",
+    "s": "El monocultivo es una práctica agrícola muy utilizada por las ventajas económicas derivadas de su implementación. Sin embargo, acarrea una serie de daños para el medio ambiente.\n\n¿Cuál es una consecuencia ambiental negativa <u>de corto plazo</u> para el área de emplazamiento de los monocultivos?",
     "o": [
       "Degradación de suelos.",
       "Pérdida de biodiversidad.",
@@ -6756,7 +6756,7 @@
     "c": 2,
     "img": ["/ecep/eb-historia/q/2024-50.webp"],
     "v": "ok",
-    "s": "Lea siguiente fuente:\nAugusto ganó la voluntad de los soldados con donativos, la del pueblo con la abundancia de alimentos y la de todos con la dulzura de la paz. Su poder fue creciendo insensiblemente al atribuirse los poderes del Senado, de los magistrados y de los comicios, sin que nadie le contradijese. Los más valerosos ciudadanos, y los otros nobles cayendo en, que cuanto más pronto se mostraban a la servidumbre tanto más rápido llegaban las riquezas y los honores; viéndose engrandecidos por este medio, quisieron más el Estado presente seguro, que el pasado peligroso. Ni a las mismas provincias fue desagradable esta forma de Estado, sospechosas del gobierno del Senado, de las disputas de los poderosos y de la avaricia [ambición] de los magistrados. Suetonio. (1984). Vidas de los doce Césares (Vol. 1). p. 20.\nSegún esta fuente sobre el imperio romano, ¿qué característica política distinguió el periodo de la República de la época del Imperio?",
+    "s": "Lea siguiente fuente:\n\nAugusto ganó la voluntad de los soldados con donativos, la del pueblo con la abundancia de alimentos y la de todos con la dulzura de la paz. Su poder fue creciendo insensiblemente al atribuirse los poderes del Senado, de los magistrados y de los comicios, sin que nadie le contradijese. Los más valerosos ciudadanos, y los otros nobles cayendo en, que cuanto más pronto se mostraban a la servidumbre tanto más rápido llegaban las riquezas y los honores; viéndose engrandecidos por este medio, quisieron más el Estado presente seguro, que el pasado peligroso. Ni a las mismas provincias fue desagradable esta forma de Estado, sospechosas del gobierno del Senado, de las disputas de los poderosos y de la avaricia [ambición] de los magistrados.\n<r>Suetonio. (1984). <i>Vidas de los doce Césares</i> (Vol. 1). p. 20.</r>\n\nSegún esta fuente sobre el imperio romano, ¿qué característica política distinguió el periodo de la República de la época del Imperio?",
     "o": [
       "La participación restringida de la población.",
       "La admisión de ciudadanía a los habitantes de los territorios conquistados.",
@@ -6773,7 +6773,7 @@
     "c": 1,
     "img": ["/ecep/eb-historia/q/2024-51.webp"],
     "v": "ok",
-    "s": "Lea el siguiente texto:\nHomenaje y idelidad en el siglo XII\nEn primer lugar, cumplieron los homenajes de la manera siguiente: el conde pidió (al futuro vasallo) si deseaba convertirse sin reservas en su hombre, y este respondió: “así lo quiero”. Luego sus manos unidas a las del conde que las estrechó se aliaron mediante un beso. En segundo lugar, aquel que rindió un homenaje comprometió su fe en estos términos: “prometo por mí ser fiel, a partir de este instante, al conde Guillermo, y guardarle ante todos y totalmente mi homenaje de buena fe y malicia”. En tercer lugar, juró sobre la reliquia de los santos. Enseguida, con la vara que tenía en la mano, el conde les dio la investidura a todos aquellos que mediante este pacto le habían prometido seguridad, hecho homenajes y prestado juramento.\nPoblete, O. (1962) Documentos para el estudio de la historia. p. 134.\n¿Qué rasgo característico de la estructura social feudal está descrito en el texto anterior?",
+    "s": "Lea el siguiente texto:\n\n<c>Homenaje y Fidelidad en el siglo XII</c>\n\nEn primer lugar, cumplieron los homenajes de la manera siguiente: el conde pidió (al futuro vasallo) si deseaba convertirse sin reservas en su hombre, y este respondió: “así lo quiero”. Luego sus manos unidas a las del conde que las estrechó se aliaron mediante un beso. En segundo lugar, aquel que rindió un homenaje comprometió su fe en estos términos: “prometo por mí ser fiel, a partir de este instante, al conde Guillermo, y guardarle ante todos y totalmente mi homenaje de buena fe y malicia”. En tercer lugar, juró sobre la reliquia de los santos. Enseguida, con la vara que tenía en la mano, el conde les dio la investidura a todos aquellos que mediante este pacto le habían prometido seguridad, hecho homenajes y prestado juramento.\n<r>Poblete, O. (1962) <i>Documentos para el estudio de la historia.</i> p. 134.</r>\n\n¿Qué rasgo característico de la estructura social feudal está descrito en el texto anterior?",
     "o": [
       "La estructura autárquica de la sociedad.",
       "La sacralización de las relaciones sociales.",

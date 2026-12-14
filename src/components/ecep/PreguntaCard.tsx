@@ -9,7 +9,13 @@ import { partirEnunciado } from "@/lib/enunciado";
 import { ReportarPregunta } from "./ReportarPregunta";
 import { useExplicacion } from "./useExplicacion";
 import { Texto } from "./Texto";
-import { htmlConFormulas, textoPlano, tieneFormulas, useKatex } from "@/lib/matematica";
+import {
+  htmlConFormulas,
+  LINEA_ESPECIAL,
+  textoPlano,
+  tieneFormulas,
+  useKatex,
+} from "@/lib/matematica";
 
 /** Visor a tamaño real: en el celular las imágenes de la prueba se reducen y el texto no se lee. */
 function Visor({ src, alt, onCerrar }: { src: string; alt: string; onCerrar: () => void }) {
@@ -54,12 +60,78 @@ function Visor({ src, alt, onCerrar }: { src: string; alt: string; onCerrar: () 
   );
 }
 
-/** Texto de contexto del enunciado: párrafos en serif, más sobrios que la pregunta. */
+/**
+ * Texto de contexto del enunciado: párrafos en serif, más sobrios que la pregunta. Las líneas con
+ * formato propio (fuentes, títulos, listas) se dibujan aparte; ver LINEA_ESPECIAL.
+ */
 function Parrafos({ texto }: { texto: string }) {
+  const clases = "font-serif text-[0.9375rem] leading-[1.6] text-foreground/85 sm:text-base";
+  const lineas = texto.split("\n");
+  if (!lineas.some((l) => LINEA_ESPECIAL.test(l))) {
+    return (
+      <p className={`whitespace-pre-line ${clases}`}>
+        <Texto>{texto}</Texto>
+      </p>
+    );
+  }
+  type Bloque = { tipo: "p" | "r" | "c" | "l" | "m"; texto: string; espacio: boolean };
+  const bloques: Bloque[] = [];
+  let hueco = false;
+  for (const l of lineas) {
+    const m = LINEA_ESPECIAL.exec(l);
+    const ult = bloques[bloques.length - 1];
+    if (m) {
+      const cierraP = ult?.tipo === "p" && /\n\s*$/.test(ult.texto);
+      bloques.push({
+        tipo: m[1] as "r" | "c" | "l" | "m",
+        texto: m[2] ?? "",
+        espacio: hueco || cierraP,
+      });
+      hueco = false;
+    } else if (l.trim() === "" && (!ult || ult.tipo !== "p")) {
+      hueco = true;
+    } else if (ult?.tipo === "p") {
+      ult.texto += `\n${l}`;
+    } else {
+      bloques.push({ tipo: "p", texto: l, espacio: hueco });
+      hueco = false;
+    }
+  }
   return (
-    <p className="whitespace-pre-line font-serif text-[0.9375rem] leading-[1.6] text-foreground/85 sm:text-base">
-      <Texto>{texto}</Texto>
-    </p>
+    <div className={`flex flex-col gap-2 ${clases}`}>
+      {bloques
+        .filter((b) => b.texto.trim() !== "")
+        .map((b, k) => {
+          const sep = k > 0 && b.espacio ? "mt-2 " : "";
+          return b.tipo === "p" ? (
+            <p key={k} className={`${sep}whitespace-pre-line`}>
+              <Texto>{b.texto.replace(/^\n+|\n+$/g, "")}</Texto>
+            </p>
+          ) : b.tipo === "r" ? (
+            <p
+              key={k}
+              className={`${sep}text-right text-[0.8125rem] leading-snug text-foreground/70 sm:text-sm`}
+            >
+              <Texto>{b.texto}</Texto>
+            </p>
+          ) : b.tipo === "m" ? (
+            <p key={k} className={`${sep}text-center`}>
+              <Texto>{b.texto}</Texto>
+            </p>
+          ) : b.tipo === "c" ? (
+            <p key={k} className={`${sep}text-center font-bold`}>
+              <Texto>{b.texto}</Texto>
+            </p>
+          ) : (
+            <p key={k} className={`${sep}flex gap-2 pl-4`}>
+              <span aria-hidden="true">–</span>
+              <span className="min-w-0 flex-1">
+                <Texto>{b.texto}</Texto>
+              </span>
+            </p>
+          );
+        })}
+    </div>
   );
 }
 
