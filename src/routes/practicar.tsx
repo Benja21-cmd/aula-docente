@@ -1,15 +1,6 @@
 import { createFileRoute, Link, useBlocker } from "@tanstack/react-router";
 import { useHidratado } from "@/hooks/use-hidratado";
-import {
-  Bookmark,
-  Check,
-  ChevronRight,
-  ClipboardList,
-  RotateCcw,
-  Shuffle,
-  X,
-  Zap,
-} from "lucide-react";
+import { Bookmark, Check, ChevronRight, ClipboardList, RotateCcw, Shuffle, X } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { entero, enumerado, texto } from "@/lib/busqueda";
 import { useContenido } from "@/lib/especialidad";
@@ -888,45 +879,6 @@ function Ronda({
   );
 }
 
-/** Anillo con los aciertos de la ronda: el arco se dibuja una vez al llegar. */
-function AnilloResultado({ aciertos, total }: { aciertos: number; total: number }) {
-  const r = 52;
-  const largo = 2 * Math.PI * r;
-  const fraccion = total ? aciertos / total : 0;
-  const [dibujado, setDibujado] = useState(false);
-  useEffect(() => {
-    const id = requestAnimationFrame(() => setDibujado(true));
-    return () => cancelAnimationFrame(id);
-  }, []);
-  return (
-    <div className="relative h-36 w-36 shrink-0 sm:h-40 sm:w-40">
-      <svg viewBox="0 0 120 120" className="h-full w-full -rotate-90" aria-hidden="true">
-        <circle cx="60" cy="60" r={r} fill="none" strokeWidth="9" className="stroke-white/20" />
-        <circle
-          cx="60"
-          cy="60"
-          r={r}
-          fill="none"
-          strokeWidth="9"
-          strokeLinecap="round"
-          className="stroke-ambar"
-          style={{
-            strokeDasharray: largo,
-            strokeDashoffset: dibujado ? largo * (1 - fraccion) : largo,
-            transition: "stroke-dashoffset 0.9s cubic-bezier(0.3, 0, 0.2, 1)",
-          }}
-        />
-      </svg>
-      <p className="absolute inset-0 flex flex-col items-center justify-center leading-none">
-        <span className="text-5xl font-extrabold tabular-nums tracking-tight text-white sm:text-6xl">
-          {aciertos}
-        </span>
-        <span className="mt-1 text-sm font-semibold text-white/75">de {total}</span>
-      </p>
-    </div>
-  );
-}
-
 function Resumen({
   resultados,
   alSalir,
@@ -942,7 +894,7 @@ function Resumen({
   const aciertos = resultados.filter((r) => r.ok).length;
   const pct = total ? Math.round((aciertos / total) * 100) : 0;
   const xp = resultados.reduce((s, r) => s + r.xp, 0);
-  const falladas = resultados.filter((r) => !r.ok);
+  const falladas = resultados.filter((r) => !r.ok).length;
   const mensaje =
     pct >= 80
       ? "¡Excelente ronda!"
@@ -970,162 +922,162 @@ function Resumen({
     .sort((a, b) => a.ok / a.total - b.ok / b.total || b.total - a.total)[0];
 
   return (
-    <div className="max-w-5xl space-y-5 lg:space-y-6">
-      <section className="rounded-3xl bg-highlight p-5 text-white sm:p-7 lg:p-8">
-        <div className="grid gap-6 lg:grid-cols-[auto_minmax(0,1fr)_14rem] lg:items-center lg:gap-10">
-          <div className="flex items-center gap-5 sm:gap-6">
-            <AnilloResultado aciertos={aciertos} total={total} />
-            <div className="min-w-0 space-y-1.5 lg:hidden">
-              <h1 className="text-2xl leading-tight text-white sm:text-3xl">{mensaje}</h1>
-              <p className="text-sm text-white/75">{pct} % de aciertos</p>
+    <div className="grid max-w-5xl gap-5 lg:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)] lg:items-start lg:gap-6">
+      <div className="space-y-5 lg:space-y-6">
+        <section className="space-y-6 rounded-3xl bg-card p-6 sm:p-8">
+          <div className="flex flex-col items-start gap-3 sm:flex-row sm:items-end sm:gap-5">
+            <p className="flex items-baseline font-serif leading-none text-highlight">
+              <span className="text-7xl font-semibold tabular-nums sm:text-8xl">{aciertos}</span>
+              <span className="ml-2 whitespace-nowrap text-2xl text-muted-foreground sm:text-3xl">
+                de {total}
+              </span>
+            </p>
+            <div className="min-w-0 pb-1">
+              <h1 className="text-2xl leading-tight sm:text-3xl">{mensaje}</h1>
+              <p className="mt-1 text-sm text-muted-foreground">
+                {pct} % de aciertos ·{" "}
+                <span className="anim-xp font-bold text-highlight">+{xp} XP</span>
+              </p>
             </div>
           </div>
 
-          <div className="min-w-0 space-y-4">
-            <div className="hidden space-y-1.5 lg:block">
-              <h1 className="text-4xl leading-tight text-white">{mensaje}</h1>
-              <p className="text-white/75">{pct} % de aciertos en esta ronda</p>
-            </div>
-            <ul className="flex flex-wrap gap-2">
-              <li className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3.5 py-1.5 text-sm font-bold text-white">
-                <Check className="h-4 w-4 text-white" strokeWidth={3} aria-hidden="true" />
-                {aciertos} {aciertos === 1 ? "correcta" : "correctas"}
-              </li>
-              <li className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3.5 py-1.5 text-sm font-bold text-white">
-                <X className="h-4 w-4 text-ambar" strokeWidth={3} aria-hidden="true" />
-                {falladas.length} {falladas.length === 1 ? "incorrecta" : "incorrectas"}
-              </li>
-              <li className="anim-xp inline-flex items-center gap-1.5 rounded-full bg-ambar px-3.5 py-1.5 text-sm font-bold text-ambar-ink">
-                <Zap className="h-4 w-4" aria-hidden="true" />+{xp} XP
-              </li>
-            </ul>
+          <div
+            className="flex h-2.5 gap-1"
+            role="img"
+            aria-label={`${aciertos} correctas y ${falladas} incorrectas de ${total}`}
+          >
+            {resultados.map(({ q, ok }) => (
+              <span
+                key={q.id}
+                className={`min-w-0 flex-1 rounded-full ${ok ? "bg-highlight" : "bg-ambar"}`}
+              />
+            ))}
           </div>
 
-          <div className="grid gap-3">
-            <Button
-              className="h-12 bg-white font-bold text-highlight hover:bg-white/90"
-              onClick={alRepetir}
-            >
-              <RotateCcw /> Otra ronda
-            </Button>
-            <Button
-              variant="outline"
-              className="h-12 border-white/60 bg-transparent text-white hover:bg-white/10 hover:text-white"
-              onClick={alSalir}
-            >
-              Cambiar filtros
-            </Button>
+          <div className="grid gap-3 sm:grid-cols-2">
+            {falladas > 0 ? (
+              <>
+                <Button variant="highlight" className="h-12 font-bold" onClick={alRepasar}>
+                  <RotateCcw /> Repasar mis errores ({falladas})
+                </Button>
+                <Button variant="outline" className="h-12 font-semibold" onClick={alRepetir}>
+                  Otra ronda
+                </Button>
+              </>
+            ) : (
+              <>
+                <Button variant="highlight" className="h-12 font-bold" onClick={alRepetir}>
+                  <RotateCcw /> Otra ronda
+                </Button>
+                <Button variant="outline" className="h-12 font-semibold" onClick={alSalir}>
+                  Cambiar filtros
+                </Button>
+              </>
+            )}
+          </div>
+          <p className="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm font-semibold">
+            {falladas > 0 && (
+              <button
+                type="button"
+                onClick={alSalir}
+                className="underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+              >
+                Cambiar filtros
+              </button>
+            )}
             <Link
               to="/progreso"
-              className="pt-1 text-center text-sm font-semibold text-white underline underline-offset-4 hover:decoration-ambar hover:decoration-2"
+              className="underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
             >
               Ver mi progreso
             </Link>
-          </div>
-        </div>
-      </section>
+          </p>
+        </section>
 
-      <section
-        aria-labelledby="tus-respuestas"
-        className="space-y-3 rounded-2xl bg-card p-5 sm:p-6"
-      >
-        <h2 id="tus-respuestas" className="text-xl">
-          Tus respuestas, una por una
-        </h2>
-        <ol className="flex flex-wrap gap-2">
-          {resultados.map(({ q, ok }, k) => (
-            <li
-              key={q.id}
-              title={`Pregunta ${k + 1}: ${ok ? "correcta" : "incorrecta"}`}
-              aria-label={`Pregunta ${k + 1}: ${ok ? "correcta" : "incorrecta"}`}
-              className={`flex h-9 w-9 items-center justify-center rounded-full text-sm font-bold tabular-nums ${
-                ok
-                  ? "bg-highlight text-highlight-foreground"
-                  : "border-2 border-ambar bg-card text-ambar-ink"
-              }`}
-            >
-              {k + 1}
-            </li>
-          ))}
-        </ol>
-      </section>
-
-      <div className="grid gap-5 lg:grid-cols-2 lg:items-start lg:gap-6">
-        {porEje.length > 0 && (
-          <section className="flex flex-col gap-4 rounded-2xl bg-card p-5 sm:p-7">
-            <h2 className="text-xl">Cómo te fue por eje</h2>
-            <ul className="space-y-4">
-              {porEje.map((e) => {
-                const por = Math.round((e.ok / e.total) * 100);
-                return (
-                  <li key={e.nombre} className="space-y-1.5">
-                    <div className="flex items-baseline justify-between gap-3 text-sm">
-                      <span className="inline-flex min-w-0 items-center gap-2 font-semibold">
-                        <span
-                          aria-hidden="true"
-                          className="h-2.5 w-2.5 shrink-0 rounded-full"
-                          style={{ background: areaAccent(e.hue) }}
-                        />
-                        <span className="truncate">{e.nombre}</span>
-                      </span>
-                      <span className="shrink-0 tabular-nums text-muted-foreground">
-                        {e.ok} de {e.total} · <strong className="text-foreground">{por}%</strong>
-                      </span>
-                    </div>
-                    <div className="h-2 overflow-hidden rounded-full bg-border">
-                      <div
-                        className={`h-full rounded-full ${por >= 50 ? "bg-highlight" : "bg-ambar"}`}
-                        style={{ width: `${por}%` }}
-                      />
-                    </div>
-                  </li>
-                );
-              })}
-            </ul>
-            {reforzar && (
-              <p className="rounded-xl border-l-4 border-ambar bg-highlight-soft px-4 py-3 text-sm leading-6">
-                Refuerza primero <strong>{reforzar.nombre}</strong>: acertaste {reforzar.ok} de{" "}
-                {reforzar.total}.
-              </p>
-            )}
-          </section>
-        )}
-
-        <section className="flex flex-col gap-3 rounded-2xl bg-card p-5 sm:p-7">
-          {falladas.length > 0 ? (
-            <>
-              <h2 className="text-xl">Para repasar ({falladas.length})</h2>
-              <ul className="divide-y divide-border">
-                {falladas.map(({ q }) => (
-                  <li key={q.id} className="flex items-center justify-between gap-4 py-2.5">
-                    <ChipEje q={q} />
-                    <span className="shrink-0 text-sm text-muted-foreground">
-                      Pregunta {q.n} · ECEP {q.y}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-              <p className="text-sm text-muted-foreground">
-                Quedaron guardadas en «Mis errores» para que las repases cuando quieras.
-              </p>
-              <Button variant="highlight" className="mt-auto h-12 font-bold" onClick={alRepasar}>
-                <RotateCcw /> Repasar mis errores ahora
-              </Button>
-            </>
-          ) : (
-            <div className="flex flex-1 flex-col items-start justify-center gap-3 rounded-xl bg-sky p-5 text-sky-ink">
-              <span className="flex h-11 w-11 items-center justify-center rounded-full bg-card/80">
-                <Check className="h-6 w-6" strokeWidth={3} aria-hidden="true" />
-              </span>
-              <h2 className="text-xl text-foreground">Sin errores</h2>
-              <p className="text-sm leading-6 text-foreground/80">
-                Respondiste bien todas las preguntas de esta ronda. Prueba con otra para seguir
-                sumando.
-              </p>
-            </div>
+        <section aria-labelledby="tus-respuestas" className="rounded-3xl bg-card p-6 sm:p-8">
+          <h2 id="tus-respuestas" className="text-xl">
+            Tus respuestas
+          </h2>
+          <ol className="mt-3 divide-y divide-border">
+            {resultados.map(({ q, ok }, k) => (
+              <li key={q.id} className="flex items-center gap-3 py-3">
+                <span
+                  aria-label={ok ? "Correcta" : "Incorrecta"}
+                  className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full ${
+                    ok
+                      ? "bg-highlight text-highlight-foreground"
+                      : "border-2 border-ambar text-ambar-ink"
+                  }`}
+                >
+                  {ok ? (
+                    <Check className="h-4 w-4" strokeWidth={3} aria-hidden="true" />
+                  ) : (
+                    <X className="h-4 w-4" strokeWidth={3} aria-hidden="true" />
+                  )}
+                </span>
+                <span className="w-5 shrink-0 text-sm font-bold tabular-nums text-muted-foreground">
+                  {k + 1}
+                </span>
+                <span className="flex min-w-0 flex-1 flex-col items-start gap-0.5 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
+                  <ChipEje q={q} />
+                  <span className="text-sm text-muted-foreground">
+                    ECEP {q.y}, pregunta {q.n}
+                  </span>
+                </span>
+              </li>
+            ))}
+          </ol>
+          {falladas > 0 && (
+            <p className="mt-3 text-sm text-muted-foreground">
+              Las incorrectas quedaron guardadas en «Mis errores» para repasarlas cuando quieras.
+            </p>
           )}
         </section>
       </div>
+
+      {porEje.length > 0 && (
+        <section className="space-y-5 rounded-3xl bg-card p-6 sm:p-8">
+          <h2 className="text-xl">Por eje</h2>
+          <ul className="space-y-4">
+            {porEje.map((e) => {
+              const por = Math.round((e.ok / e.total) * 100);
+              return (
+                <li key={e.nombre} className="space-y-1.5">
+                  <div className="flex items-baseline justify-between gap-3 text-sm">
+                    <span className="inline-flex min-w-0 items-center gap-2 font-semibold">
+                      <span
+                        aria-hidden="true"
+                        className="h-2.5 w-2.5 shrink-0 rounded-full"
+                        style={{ background: areaAccent(e.hue) }}
+                      />
+                      <span className="truncate">{e.nombre}</span>
+                    </span>
+                    <span className="shrink-0 tabular-nums text-muted-foreground">
+                      {e.ok} de {e.total}
+                    </span>
+                  </div>
+                  <div className="h-2 overflow-hidden rounded-full bg-border">
+                    <div
+                      className={`h-full rounded-full ${por >= 50 ? "bg-highlight" : "bg-ambar"}`}
+                      style={{ width: `${por}%` }}
+                    />
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+          {reforzar ? (
+            <p className="border-t border-border pt-4 text-sm leading-6">
+              Refuerza primero <strong>{reforzar.nombre}</strong>: acertaste {reforzar.ok} de{" "}
+              {reforzar.total}.
+            </p>
+          ) : (
+            <p className="border-t border-border pt-4 text-sm leading-6">
+              Sin errores: todos los ejes de esta ronda los respondiste bien.
+            </p>
+          )}
+        </section>
+      )}
     </div>
   );
 }
