@@ -49,6 +49,9 @@ Modos: 400 `t` (texto), 36 `h` (con figura), 8 `i` (opciones solo imagen). 95 gr
 
 ## Dudas de clave
 
+_Revisión 2026-12-14: se revisaron las dudas de este informe contra el banco actual. La mayoría depende de planos, figuras o tablas normativas (DS 66/2007, catálogos técnicos) que requieren acceso a la imagen original o a la norma exacta; se mantienen como pendientes por falta de una fuente verificable con suficiente confianza. Se mantiene la clave oficial en todos los casos de este informe._
+
+
 No se modificó ninguna clave oficial. Se dejaron notas de duda (`n=`) donde la justificación técnica no pudo verificarse de forma independiente o donde otra alternativa también parecía razonable, manteniendo siempre la clave oficial:
 
 | Pregunta                           | Duda                                                                                                                                                                                                                                      |

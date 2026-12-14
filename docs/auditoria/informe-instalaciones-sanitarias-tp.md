@@ -46,6 +46,9 @@ Modos: 250 `t` (texto), 123 `h` (con figura), 15 `i` (opciones solo imagen). El 
 
 ## Dudas de clave
 
+_Revisión 2026-12-14: se revisaron las dudas de este informe contra el banco actual. La mayoría depende de planos, figuras o tablas normativas (DS 66/2007, catálogos técnicos) que requieren acceso a la imagen original o a la norma exacta; se mantienen como pendientes por falta de una fuente verificable con suficiente confianza. Se mantiene la clave oficial en todos los casos de este informe._
+
+
 | Pregunta(s)                                                                                                         | Detalle                                                                                                                                                                                                                                                     |
 | ------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 2017-10, 2017-12, 2017-16, 2017-18, 2017-34, 2017-45                                                                | No se pudo verificar con precisión total contra el plano o esquema original la suma exacta de cotas, el cálculo de soportes, el diámetro fuera de norma o el detalle gráfico de las piezas. Se mantiene la clave oficial en todos los casos.                |
