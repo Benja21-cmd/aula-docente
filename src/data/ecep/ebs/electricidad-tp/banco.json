@@ -1123,13 +1123,14 @@
     "n": 13,
     "a": "circuitos",
     "m": "t",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-electricidad-tp/q/2018-13.webp"],
     "v": "ok",
     "s": "Se tiene una instalación eléctrica en un ambiente seco protegido con un disyuntor de 16 A y con una carga de 12 A.\nConsiderando esta información y la NCh Elec. 4/2003, ¿cuál es el valor de la resistencia de una puesta a tierra para esta instalación?",
     "o": ["0,6 Ω", "0,8 Ω", "1,25 Ω", "1,67 Ω"],
     "g": "tel-r2018-13",
-    "rep": [2018, 2019]
+    "rep": [2018, 2019],
+    "obs": "DeProfe cambió esta respuesta: la NCh Elec. 4/2003 calcula la resistencia de puesta a tierra con la corriente nominal de la protección automática (R = 50 / (2,5 × I_disyuntor)), como lo confirman las preguntas con el mismo criterio (10 A → 2 Ω), por lo que con el disyuntor de 16 A la alternativa correcta es 1,25 Ω, no 1,67 Ω de la planilla oficial."
   },
   {
     "id": "tel-2018-14",
@@ -2061,13 +2062,14 @@
     "n": 13,
     "a": "circuitos",
     "m": "t",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-electricidad-tp/q/2019-13.webp"],
     "v": "ok",
     "s": "Se tiene una instalación eléctrica en un ambiente seco protegido con un disyuntor de 16 A y con una carga de 12 A.\nConsiderando esta información y la NCh Elec. 4/2003, ¿cuál es el valor de la resistencia de una puesta a tierra para esta instalación?",
     "o": ["0,6 Ω", "0,8 Ω", "1,25 Ω", "1,67 Ω"],
     "g": "tel-r2018-13",
-    "rep": [2018, 2019]
+    "rep": [2018, 2019],
+    "obs": "DeProfe cambió esta respuesta: la NCh Elec. 4/2003 calcula la resistencia de puesta a tierra con la corriente nominal de la protección automática (R = 50 / (2,5 × I_disyuntor)), como lo confirman las preguntas con el mismo criterio (10 A → 2 Ω), por lo que con el disyuntor de 16 A la alternativa correcta es 1,25 Ω, no 1,67 Ω de la planilla oficial."
   },
   {
     "id": "tel-2019-14",
@@ -5614,7 +5616,7 @@
     "n": 6,
     "a": "genericas",
     "m": "t",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-electricidad-tp/q/2024-06.webp"],
     "v": "ok",
     "s": "Un docente solicita a sus estudiantes la elaboración de un documento que organice el procedimiento para el montaje y puesta en marcha de un motor monofásico. El proceso de realización de este debe ser sencillo y el documento debe permitir identificar los requisitos de instalación del motor, sus características técnicas, como el orden de los pasos a seguir; contar con gráficos de torta, barras y tablas elaboradas a partir de los datos que caracterizan al motor. Puesto que el objetivo es usar el documento en terreno durante una instalación, se requiere que este pueda ser impreso en papel o ser visualizado en pantalla, con letras grandes, diagramas y esquemas.\nDado los requerimientos, ¿cuál es el formato de software que permite a las y los estudiantes crear el documento con las características mencionadas?",
@@ -5623,7 +5625,8 @@
       "El de un software que produzca publicaciones imprimibles, como Publisher®.",
       "El de un software que procese texto, el cual permita crear tablas o diagramas como Word ®.",
       "El de un software que cree láminas con diferente tipo de información en una presentación, como Powerpoint ®."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: lo pedido es un documento secuencial e imprimible con texto, tablas y gráficos para usar en terreno, que es lo que permite un procesador de texto como Word, por lo que la alternativa correcta es la C, no la D (PowerPoint, pensado para láminas de presentación) de la planilla oficial."
   },
   {
     "id": "tel-2024-07",

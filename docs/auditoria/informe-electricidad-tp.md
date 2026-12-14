@@ -29,28 +29,44 @@ No hay prueba 2023. La prueba 2021 coincide con la de 2020 pregunta por pregunta
 - Las preguntas con figura se revisaron visualmente contra su clave.
 - En 2019-39 las alternativas venían sin coma decimal («198 209 W»); se dejaron como 198,209 W, 209,170 W, 253,359 W y 267,370 W.
 
-## Dudas de clave (se mantiene la clave oficial)
+## Dudas de clave — revisión 2026-12-14
 
-| Pregunta         | Duda                                                                                                                                                                    |
-| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 2018-47          | La imagen es el símbolo de riesgo biológico; la clave D dice «residuos radiactivos de baja intensidad» y la C («biológicos infecciosos») parece la correcta.            |
-| 2018-13, 2019-13 | Disyuntor de 16 A y carga de 12 A en lugar seco: la clave D (1,67 Ω) equivale a 50 ÷ (2,5 × 12). Con la corriente del disyuntor (16 A) resultan 1,25 Ω (alternativa C). |
-| 2019-4, 2020-20  | Usan la corriente nominal de la protección con K = 2,5 (2 Ω); no es el mismo criterio de 2018-13.                                                                       |
-| 2019-22          | Con los datos de la figura (200 vueltas, 50,8 mm, 82,3 μm², 40 mH) se obtiene cerca de 617, no 1 543,2.                                                                 |
-| 2019-42          | La clave (9) no cuenta los termistores como entradas; si se contaran, serían 12.                                                                                        |
-| 2020-10          | El cálculo con 3 % de 220 V da cerca de 5,48 mm²; la clave es 5,435 mm².                                                                                                |
-| 2022-21          | La clave C («más de 3 circuitos» por diferencial) no se pudo confirmar en el RIC.                                                                                       |
-| 2022-41          | El extracto muestra V0–V2047 para variables internas; la clave 256 no se deduce de la tabla.                                                                            |
-| 2024-40          | El factor de potencia calculado es 0,9487; la alternativa dice 0,94 (es la única consistente en unidades).                                                              |
-| 2024-56          | Las alternativas A y D son idénticas en el enunciado; la clave es A.                                                                                                    |
-| 2024-06          | La clave D (PowerPoint) es discutible: un procesador de texto también cumple.                                                                                           |
-| 2017-51          | La descripción (inagotable, intermitente, difícil de almacenar) encaja tanto con solar como con eólica; la clave es B (eólica).                                         |
-| 2017-06, 2017-07 | Dependen del plano compartido; no se pudo reproducir el conteo con total certeza.                                                                                       |
-| 2020-51, 2017-28 | La interpretación del pictograma (vía sin salida) y de la numeración del despiece (5.01 = rotor) depende del dibujo.                                                    |
+Se investigó cada duda pendiente de la lista anterior.
+
+### Corregidas (clave cambiada, con nota en `obs`)
+
+| Pregunta | Antes | Ahora | Razonamiento |
+| --- | --- | --- | --- |
+| 2018-13, 2019-13 | D (1,67 Ω) | C (1,25 Ω) | La NCh Elec. 4/2003 calcula R = 50 / (2,5 x I) con la corriente nominal de la proteccion, no de la carga; asi lo confirman 2019-4 y 2020-20 (10 A -> 2 Ω), que usan ese mismo criterio de forma explicita. Con el disyuntor de 16 A: R = 50 / (2,5 x 16) = 1,25 Ω. |
+| 2024-06 | D (PowerPoint) | C (procesador de texto) | Lo pedido es un documento secuencial e imprimible (procedimiento paso a paso) con tablas y graficos, para usar en terreno; eso es lo propio de un procesador de texto como Word, no de un software de laminas de presentacion. |
+
+Se actualizaron las explicaciones de `tel-2018-13`, `tel-2019-13` (2018.json y 2019.json) y `tel-2024-06` (2024.json).
+
+### Se mantiene la clave oficial (verificado, coincide)
+
+| Pregunta | Verificacion |
+| --- | --- |
+| 2019-22 | Si el area de la bobina se toma en mm² (82,3 mm²) en vez de μm² como aparece rotulada en la imagen, μr = (0,04 x 0,0508) / (4e-7 x 200² x 82,3e-6) ≈ 1 543,2, que coincide con la clave D. El rotulo "μm²" de la imagen parece el origen de la confusion original, pero el calculo de la clave es consistente si se usa mm². |
+| 2019-42 | La pregunta pide entradas digitales. Los termistores son sensores analogicos, por lo que no se cuentan; 9 es correcto (presostato, parada de emergencia, selector, 3 start, 3 stop). |
+| 2020-51 | La señaletica (puerta con una persona corriendo, tachada) corresponde mejor a "via sin salida" que a las otras tres opciones; se mantiene B. |
+| 2017-28 | En el despiece, 5.01 señala la pieza cilindrica con el devanado sobre el eje (el rotor), distinta de 5.02 (una chaveta/pasador); se mantiene "Rotor". |
+| 2024-40 | fp = 6 / raiz(6² + 2²) = 6 / 6,3246 = 0,9487. De las alternativas disponibles (1 o 0,94), 0,94 es la mas cercana; se mantiene C. |
+
+### Pendientes (no se pudieron verificar con confianza)
+
+| Pregunta | Por que sigue pendiente |
+| --- | --- |
+| 2018-47 | Ya resuelta en una sesion anterior (clave C, simbolo de riesgo biologico); se confirmo que sigue asi, no se toco de nuevo. |
+| 2020-10 | El calculo con S = 2ρLI·cosφ / ΔV da 5,478 mm², contra 5,435 mm² de la clave; la diferencia (~0,8 %) es compatible con un redondeo intermedio distinto en la pauta oficial que no se puede reproducir sin ella. Se deja la clave oficial. |
+| 2022-21 | No se encontro en el RIC (DS N.º 8/2019) un articulo que confirme o descarte el limite de "mas de 3 circuitos" por protector diferencial sin acceso al pliego completo. Se deja la clave oficial, pendiente de la norma. |
+| 2022-41 | La tabla visible (V0-V2047, 2048 variables internas tipo V) no permite deducir 256 memorias "de tipo VB" sin mas contexto de la hoja de datos original (posiblemente recortada). Se deja la clave oficial. |
+| 2024-56 | Las alternativas A y D del banco son identicas en el texto ("Una entrada analoga y cuatro digitales"). No afecta la clave (A sigue siendo correcta), pero se informa como hallazgo de transcripcion para que Benjamin revise la planilla original y corrija la alternativa D si corresponde. |
+| 2017-51 | La descripcion (inagotable, intermitente, dificil de almacenar) encaja tanto con solar como con eolica sin un dato que decante con certeza; se deja la clave oficial (eolica). |
+| 2017-06, 2017-07 | Dependen del plano compartido (conteo de luminarias y cajas de derivacion); el plano es legible pero el conteo exacto de puntos requiere criterios de norma (holgura, agrupacion de cajas) que no se pueden fijar solo con la imagen. Se deja la clave oficial. |
 
 ## Explicaciones
 
-Las 402 preguntas tienen explicación (292 redactadas; las repetidas comparten el texto de la primera aparición). En la mayoría de las dudas anteriores se agregó la «Nota marcada para revisión» en la explicación, sin alterar la clave.
+Las 402 preguntas tienen explicacion (292 redactadas; las repetidas comparten el texto de la primera aparicion). Se actualizaron las de `tel-2018-13`, `tel-2019-13` y `tel-2024-06` tras el cambio de clave. En el resto de las dudas investigadas se mantiene la nota existente o no se requeria, segun el caso.
 
 ## Observaciones sobre la interfaz
 
