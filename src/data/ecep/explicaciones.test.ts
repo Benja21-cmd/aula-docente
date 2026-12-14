@@ -6,6 +6,7 @@ import bancoMat from "./mat/banco.json";
 import bancoEb from "./eb/banco.json";
 import bancoParvularia from "./ebs/parvularia/banco.json";
 import bancoLenguaje from "./ebs/lenguaje/banco.json";
+import bancoCienciasBasica from "./ebs/ciencias/banco.json";
 import bancoCiencias from "./ebs/ciencia-ciudadania-media/banco.json";
 import bancoFrances from "./ebs/frances-media/banco.json";
 import bancoFilosofia from "./ebs/filosofia-media/banco.json";
@@ -34,6 +35,10 @@ const explicacionesParvularia = import.meta.glob<Record<string, string>>(
 );
 const explicacionesLenguaje = import.meta.glob<Record<string, string>>(
   "./ebs/lenguaje/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesCienciasBasica = import.meta.glob<Record<string, string>>(
+  "./ebs/ciencias/explicaciones/*.json",
   { eager: true, import: "default" },
 );
 const explicacionesCiencias = import.meta.glob<Record<string, string>>(
@@ -91,6 +96,11 @@ revisar("Explicaciones Matemática", bancoMat as Banco, explicacionesMat);
 revisar("Explicaciones Generalista", bancoEb as Banco, explicacionesEb);
 revisar("Explicaciones Parvularia", bancoParvularia as Banco, explicacionesParvularia);
 revisar("Explicaciones Lenguaje segundo ciclo", bancoLenguaje as Banco, explicacionesLenguaje);
+revisar(
+  "Explicaciones Ciencias Naturales segundo ciclo",
+  bancoCienciasBasica as Banco,
+  explicacionesCienciasBasica,
+);
 revisar("Explicaciones Ciencias para la Ciudadanía", bancoCiencias as Banco, explicacionesCiencias);
 revisar("Explicaciones Francés media", bancoFrances as Banco, explicacionesFrances);
 revisar("Explicaciones Filosofía media", bancoFilosofia as Banco, explicacionesFilosofia);
@@ -133,6 +143,14 @@ describe("Explicaciones Lenguaje segundo ciclo: cobertura", () => {
   it("cada pregunta del banco tiene su explicación", () => {
     const con = new Set(Object.values(explicacionesLenguaje).flatMap((d) => Object.keys(d)));
     const sin = (bancoLenguaje as Banco).filter((q) => !con.has(q.id)).map((q) => q.id);
+    expect(sin).toEqual([]);
+  });
+});
+
+describe("Explicaciones Ciencias Naturales segundo ciclo: cobertura", () => {
+  it("cada pregunta del banco tiene su explicación", () => {
+    const con = new Set(Object.values(explicacionesCienciasBasica).flatMap((d) => Object.keys(d)));
+    const sin = (bancoCienciasBasica as Banco).filter((q) => !con.has(q.id)).map((q) => q.id);
     expect(sin).toEqual([]);
   });
 });

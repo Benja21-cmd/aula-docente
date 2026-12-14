@@ -68,3 +68,16 @@ No se tocó la interfaz. Para Benjamin:
 - Las preguntas de tipo imagen (`m: i`) no tienen texto, por lo que no se pueden buscar ni se pueden aplicar subrayados; el subrayado de «mejor» en 2018-24 y similares solo vive en la imagen.
 - Los nombres científicos van en cursiva en la prueba (por ejemplo, _Larus dominicanus_ en 2022-37); el formato permitido en el banco no tiene cursiva, así que se muestran sin ella.
 - Los subíndices y superíndices (NADPH₂, cm², Ca⁺²) se escribieron con caracteres Unicode donde existen; «Ca+2» queda como en el banco.
+
+## Explicaciones
+
+Se redactaron las explicaciones de las 389 preguntas (`src/data/ecep/ebs/ciencias/explicaciones/AAAA.json`, un archivo por año) y se activaron en el registro (`explicaciones: true`). Las preguntas repetidas entre años comparten el mismo texto. Se agregó la cobertura de Ciencias Naturales segundo ciclo a `explicaciones.test.ts`.
+
+Preguntas con "Nota marcada para revisión" (se mantiene la clave oficial):
+
+- 2017-26, 2017-33 y 2017-44 (ver dudas de clave más arriba).
+- 2024-06: la opción C también es una actividad grupal.
+- 2024-23: la opción D parece compatible con la tabla.
+- 2024-24: el montaje muestra más de dos estados y más de un cambio de fase que lo que dice la clave D.
+
+Observación: varias explicaciones de 2022 y 2024 son breves; conviene una pasada pedagógica de Benjamin o Víctor.
