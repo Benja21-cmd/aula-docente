@@ -22,7 +22,8 @@ export const EB_ID = "generalista-basica";
 export const SPECIALTIES: Specialty[] = [
   {
     id: PILOT_ID,
-    name: "Logística",
+    name: "Administración, mención Logística",
+    short: "Adm. Logística",
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
