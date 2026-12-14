@@ -1367,9 +1367,9 @@ function Resultados({
                     <button
                       type="button"
                       onClick={() => abrirRevision(x.i, false)}
-                      className="flex w-full items-center gap-3 py-3.5 text-left text-base hover:bg-surface sm:gap-4 sm:text-lg"
+                      className="flex w-full items-center gap-3 py-2.5 text-left text-sm hover:bg-surface"
                     >
-                      <span className="w-20 shrink-0 text-lg font-extrabold tabular-nums sm:w-28 sm:text-xl">
+                      <span className="w-16 shrink-0 font-extrabold tabular-nums">
                         {tiempoCorto(x.t)}
                       </span>
                       <span className="min-w-0 flex-1 leading-snug">
@@ -1377,7 +1377,7 @@ function Resultados({
                         <span className="text-muted-foreground"> · {areaDe(x.q)?.corto}</span>
                       </span>
                       <span
-                        className={`shrink-0 text-sm font-bold sm:text-base ${ok ? "text-success" : "text-destructive"}`}
+                        className={`shrink-0 text-base font-bold ${ok ? "text-success" : "text-destructive"}`}
                       >
                         {respuestas[x.q.id] === undefined
                           ? "En blanco"
