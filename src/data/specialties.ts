@@ -129,6 +129,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 258, desde: 2017, hasta: 2021, ejes: 6 },
   },
   {
+    id: "mecanica-industrial-tp",
+    name: "Mecánica Industrial",
+    short: "Mec. Industrial",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 300, desde: 2017, hasta: 2024, ejes: 9 },
+  },
+  {
     id: LL_ID,
     name: "Lengua y Literatura",
     level: "Enseñanza Media",
