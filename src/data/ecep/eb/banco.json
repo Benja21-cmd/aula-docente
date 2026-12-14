@@ -3167,7 +3167,7 @@
     "n": 22,
     "a": "matematica",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb/q/2020-22.webp"],
     "v": "ok",
     "s": "Un docente de un 3°Básico trabajó con sus estudiantes la expresión de la multiplicación como suma iterada, y realizó una evaluación para monitorear sus aprendizajes. En esta evaluación, los estudiantes debían escribir la multiplicación realizada, su expresión mediante la adición de sumandos iguales y la expresión en palabras de la operación de multiplicación en cada problema resuelto. Al revisarla, el docente se da cuenta de que uno de ellos presentó la siguiente respuesta a uno de los problemas:\nProblema: Si tengo 6 gallinas y cada una de ellas tiene dos patas, ¿cuántas patas hay en total?\nRespuesta: 2 · 6 = 6 + 6 = 12 “Dos veces seis”.\nA pesar de que el resultado final es correcto, ¿cuál de los siguientes comentarios de retroalimentación entregaría una información necesaria para que el estudiante interprete correctamente los datos en este problema?",
@@ -3176,7 +3176,8 @@
       "Tu resultado es correcto, pero ¿recuerdas que en las tablas de multiplicar el 2 por 6 es igual a 6 por 2? Son lo mismo, pero no son iguales en este problema. ¿Te diste cuenta?",
       "El resultado está correcto, pero ¿crees que representaste la multiplicación mediante todos los sumandos necesarios? Fíjate que tú escribiste “2 veces 6” y no “6 veces 2”.",
       "El número que calculaste es correcto, pero ¿estás seguro de que seguiste todos los pasos para resolver un problema? Revisa para que veas qué paso te falta."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: la retroalimentación que explica que el estudiante escribió \"2 veces 6\" en vez de \"6 veces 2\" (6 gallinas x 2 patas) es la que entrega la información necesaria para interpretar correctamente los datos del problema, por lo que la alternativa correcta es C, no la A de la planilla oficial."
   },
   {
     "id": "eb-2020-23",
@@ -5383,7 +5384,7 @@
     "n": 53,
     "a": "lenguaje",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb/q/2024-53.webp"],
     "v": "ok",
     "s": "Considerando el siguiente Objetivo de Aprendizaje de segundo básico: Comprender poemas adecuados al nivel e interpretar el lenguaje figurado presente en ellos.\n¿Qué actividad permite evaluar el logro del Objetivo de Aprendizaje anterior?",
@@ -5392,7 +5393,8 @@
       "Seleccionar varios poemas que contengan lenguaje figurado para la lectura en clases.",
       "Pedir que expliquen cómo el lenguaje figurado contribuye al significado de textos.",
       "Declamar poemas que contengan lenguaje figurado diverso."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: para evaluar la interpretación del lenguaje figurado (y no solo su comprensión general), la actividad debe pedir que expliquen cómo el lenguaje figurado aporta al significado del texto, por lo que la alternativa correcta es C, no la A de la planilla oficial."
   },
   {
     "id": "eb-2024-54",

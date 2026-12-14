@@ -61,6 +61,13 @@ Se decidió la clave de cada duda. Se cambiaron tres, siempre con nota para el e
 | `eb-2024-20` | A                | C                      | La única actividad que verifica ordenar y comparar decimales.                                                 |
 | `eb-2024-26` | D                | A                      | La D no plantea ninguna resta; la A es una resta de un solo paso con igual denominador.                       |
 
-Se mantuvo la clave oficial en `eb-2024-08`, `eb-2024-38`, `eb-2024-39`, `eb-2024-53` y `eb-2020-22`; el razonamiento está en el reporte.
+Se mantuvo la clave oficial en `eb-2024-08`, `eb-2024-38` y `eb-2024-39`; el razonamiento está en el reporte. En una revisión posterior se decidieron las dos dudas que quedaban pendientes:
+
+| id           | Planilla oficial | Clave en la plataforma | Motivo                                                                                                                                                                                 |
+| ------------ | ----------------- | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `eb-2020-22` | A                 | C                       | La pregunta pide la retroalimentación que entregue la información necesaria para interpretar bien los datos. Solo la C señala el error exacto: el estudiante escribió «2 veces 6» en vez de «6 veces 2» (6 gallinas de 2 patas cada una). |
+| `eb-2024-53` | A                 | C                       | El Objetivo de Aprendizaje pide interpretar el lenguaje figurado, no solo comprender el poema en general. Solo la C evalúa esa interpretación (explicar cómo el lenguaje figurado aporta al significado); la A evalúa comprensión general. |
+
+`eb-2024-08` se revisó de nuevo: aunque el riego por gravedad (B, oficial) es menos eficiente que el goteo (D), Valdivia es una zona fría y lluviosa poco apropiada para el cultivo de sandías, por lo que D no es claramente mejor. Se mantiene la clave oficial B, sin cambios.
 
 Imágenes: la tabla del 100 de `eb-2021-21` se redibujó (no hay PDF en el repositorio para recortarla de nuevo) con la misma disposición y al doble de resolución, y se reemplazó también dentro de la imagen completa de la pregunta. A los recuadros de `eb-2019-13` y `eb-2019-56` les faltaba el borde derecho y se completó.
