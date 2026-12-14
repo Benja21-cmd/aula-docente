@@ -14,7 +14,7 @@ Banco: `src/data/ecep/ebs/ingles/banco.json` · 354 preguntas · años 2017, 201
 | Imágenes/audios faltantes | 0 |
 | Correcciones de modo (`i`→`t`) | 44 |
 | Preguntas enlazadas como duplicado (`g`) | 42 |
-| Dudas de clave (`c`) | 1 |
+| Dudas de clave (`c`) | 1 (resuelta, ver abajo) |
 | Cobertura de verificación visual (texto vs. imagen) | 2017 y 2018 completos (116/116); 44/44 preguntas modo `i` de todo el banco; ~35 preguntas modo `h` de 2019–2020. El resto (2019–2020 modo `t`, y la mayor parte de 2021/2024) se verificó por detección automática de duplicados exactos y aproximados sobre el texto almacenado, no por inspección visual pregunta a pregunta |
 
 ## Correcciones aplicadas
@@ -56,18 +56,17 @@ Método: comparación exacta de `s`+`o` entre todas las preguntas no agrupadas, 
 
 ## Dudas de clave
 
-| ID 1 | ID 2 | Texto | Clave 1 | Clave 2 |
-|---|---|---|---|---|
-| `ebi-2018-58` | `ebi-2019-58` | "Mrs. Varela is preparing her lesson of the unit 'Countries, Cultures and Customs'... which option represents an activity consistent with the lesson goal?" | `c=3` ("Students answer a written survey...") | `c=2` ("Students role-play a situation created by them...") |
+| ID | Clave oficial (planilla) | Clave aplicada | Razonamiento |
+|---|---|---|---|
+| `ebi-2018-58` | D) "Students answer a written survey..." | **C) "Students role-play a situation created by them using expressions to describe quantity."** | El objetivo de la clase exige dos condiciones a la vez: actividad **oral** y centrada en **expresiones de cantidad**. Solo la alternativa C cumple ambas (role-play = oral, y es sobre cantidad). La A es sobre cantidad pero escrita; la B es oral pero sobre costumbres/tradiciones, no cantidad; la D mezcla una encuesta escrita con una parte oral, pero tampoco se centra en cantidad. La planilla oficial de 2019 ya tenía esta misma pregunta con clave C, lo que confirma el criterio. |
 
-Ambas preguntas tienen enunciado y alternativas idénticos (transcripción verificada visualmente en ambas imágenes), pero la clave oficial almacenada difiere entre el banco de 2018 y el de 2019. No se enlazaron bajo un `g` común ni se modificó ninguna de las dos claves, según la regla de no tocar `c` sin instrucción expresa. Se requiere que Benjamin confirme cuál de las dos claves es la correcta (o si ambas lo son, por un cambio de criterio de corrección entre años) antes de unificarlas.
+`ebi-2018-58` ahora comparte clave y grupo (`g: "ebi-r2018-58"`) con `ebi-2019-58`. Se dejó una nota en `obs` de `ebi-2018-58` señalando que DeProfe cambió la respuesta respecto de la planilla oficial de 2018, por el motivo indicado arriba. Esto se resolvió aplicando la regla vigente: ante una duda de clave, se investiga y se corrige directamente, dejando constancia cuando la corrección difiere del PDF/planilla oficial.
 
 ## Pendientes
 
 - Verificación visual pregunta a pregunta de los años 2021 y 2024 en modo `t`/`h` (actualmente solo cubiertos por la detección automática de duplicados y, en el caso de los `i`, por revisión visual completa ya realizada).
 - Verificación visual del resto de preguntas modo `t` de 2019 y 2020 (la detección automática de duplicados sí cubre el 100% del banco, pero no reemplaza una revisión visual de cada ítem contra su imagen original).
-- Resolver la duda de clave de `ebi-2018-58` / `ebi-2019-58` indicada arriba.
-- Redacción de explicaciones para las 354 preguntas (247 primarias tras agrupar duplicados), en curso como siguiente etapa de este mismo encargo.
+- Redacción de explicaciones: completada para las 354 preguntas (284 primarias tras agrupar duplicados).
 
 ## Hallazgos de interfaz
 

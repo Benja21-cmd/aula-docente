@@ -1973,7 +1973,7 @@
     "n": 58,
     "a": "lengua",
     "m": "t",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-ingles/q/2018-58.webp"],
     "v": "ok",
     "s": "Mrs. Varela is preparing her lesson of the unit \"Countries, Cultures and Customs\" for 8th Grade A. She has presented key vocabulary about countries and traditions, as well as expressions to describe quantity, such as \"There are...\"; \"all the/plenty of/several...\" Next, in pairs, students drill the vocabulary and expressions. For this lesson, the learning goal is: \"To express and describe quantity making use of correct language expressions, orally\".\nBased on the previous context, which option represents an activity consistent with the lesson goal?",
@@ -1983,7 +1983,8 @@
       "Students role-play a situation created by them using expressions to describe quantity.",
       "Students answer a written survey about customs and traditions and then they ask one another about their respective answers."
     ],
-    "g": null
+    "g": "ebi-r2018-58",
+    "obs": "DeProfe cambió esta respuesta: la evidencia revisada coincide en que la alternativa correcta es C (role-play usando expresiones de cantidad, que es oral y se ajusta al objetivo \"orally\"/\"quantity\"), no la D de la planilla oficial."
   },
   {
     "id": "ebi-2019-01",
@@ -2995,7 +2996,7 @@
       "Students role-play a situation created by them using expressions to describe quantity.",
       "Students answer a written survey about customs and traditions and then they ask one another about their respective answers."
     ],
-    "g": null
+    "g": "ebi-r2018-58"
   },
   {
     "id": "ebi-2020-01",

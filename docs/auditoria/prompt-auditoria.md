@@ -44,8 +44,17 @@ la prueba (`public/ecep/eb-<ESPECIALIDAD>/q/AAAA-NN.webp`, campo `img`) con lo q
 errores de transcripción, ortografía, formato de alternativas, `m` evidentemente equivocado, `a`
 claramente mal puesto y `g`/`rep` mal formados.
 
-**No toques, solo informa:** la clave `c`, las exclusiones `x`, los `id`, y cualquier duda sobre el
-contenido o la normativa. Esas decisiones las toma Benjamin.
+**No toques, solo informa:** las exclusiones `x`, los `id`, y cualquier duda sobre normativa que no
+puedas verificar tú mismo. Esas decisiones las toma Benjamin.
+
+**Clave (`c`) — regla vigente:** cuando haya una duda de clave (dos preguntas iguales con claves
+oficiales distintas entre años, o una clave que no calza con el contenido), investígala tú mismo
+(razonamiento gramatical/de contenido, búsqueda si corresponde) y determina cuál crees que es la
+alternativa correcta. Corrige `c` directamente a esa alternativa. Si tu conclusión coincide con la
+clave oficial, no hace falta nota. Si tu conclusión difiere de lo que indica la planilla o el PDF
+oficial, dejas igual la corrección pero agregas una nota en `obs` con este formato: "DeProfe cambió
+esta respuesta: la evidencia revisada coincide en que la alternativa correcta es X, no la Y de la
+planilla oficial." Documenta igualmente el caso en «Dudas de clave» del informe, con tu razonamiento.
 
 Si una pregunta tiene un problema que no puedes resolver sin la planilla oficial o el PDF original (por
 ejemplo una imagen cortada), anótala como pendiente y sigue. No esperes.
