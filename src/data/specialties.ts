@@ -84,6 +84,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 444, desde: 2017, hasta: 2024, ejes: 6 },
   },
   {
+    id: "gastronomia-tp",
+    name: "Gastronomía",
+    short: "Gastronomía",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 444, desde: 2017, hasta: 2024, ejes: 9 },
+  },
+  {
     id: LL_ID,
     name: "Lengua y Literatura",
     level: "Enseñanza Media",
