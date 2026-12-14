@@ -36,24 +36,27 @@ No hay prueba 2023. La prueba 2022 tiene 42 ítems porque así viene en el PDF; 
 - Se recalcularon las preguntas numéricas: 2020-34 y 2022-25 (potencia relativa 0,96), 2020-37 (RQD, roca regular), 2020-13 (15 600 ÷ 1 132 ≈ 14), 2024-19 (32 886 m/mes), 2024-44 (450 m³/min ≈ 15 885 CFM) y 2024-60 (índice de trabajo ≈ 10 kWh/t).
 - Las preguntas con figura se revisaron visualmente contra su clave.
 
-## Dudas de clave (se mantiene la clave oficial)
+## Dudas de clave (revisión 2026-12-14)
 
-| Pregunta                                                                                                            | Duda                                                                                                                                                                         |
-| ------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 2017-14                                                                                                             | La clave D (muestreo sistemático) frente a un muestreo temporal.                                                                                                             |
-| 2018-10                                                                                                             | La alternativa D parece más razonable que la clave B.                                                                                                                        |
-| 2018-38                                                                                                             | La clave C (compactación) frente a la alternativa de vibraciones.                                                                                                            |
-| 2018-39 y 2019-21                                                                                                   | Misma pregunta con claves distintas en el razonamiento: en 2018-39 la clave A («pila») y en 2019-21 la clave C («espécimen»), que es la coherente con la teoría de muestreo. |
-| 2020-12                                                                                                             | La densidad figura como «6 000 ton/yd³», unidad inconsistente: solo con 6 000 lb/yd³ (≈ 2,7 t/yd³) se llega a 14 yd³.                                                        |
-| 2020-13                                                                                                             | El cociente es 13,8; estrictamente caben 13 equipos y la clave oficial es 14.                                                                                                |
-| 2020-15                                                                                                             | No se pudo reproducir el caudal de 1 496 m³/min con los datos del enunciado.                                                                                                 |
-| 2020-35                                                                                                             | La producción calculada (≈ 54 000 t) se aproxima, pero no coincide exactamente con la alternativa B (54 403).                                                                |
-| 2020-06, 2019-19, 2020-30                                                                                           | Alternativas distintas de la clave podrían ser igualmente válidas (chancador giratorio para 1 700 t/h; Raise Borer; conteo de pozos).                                        |
-| 2024-01                                                                                                             | El enunciado habla de desechos de alta y baja ley y la clave solo reconoce botaderos de baja ley.                                                                            |
-| 2024-33                                                                                                             | No se pudo confirmar el valor de 30 Hz con una fuente abierta.                                                                                                               |
-| 2024-37                                                                                                             | El muestreo por conglomerados clásico toma todos los elementos de los grupos sorteados; la clave C corresponde a un muestreo bietápico.                                      |
-| 2017-03, 2017-07, 2017-18, 2017-23, 2017-32, 2017-36, 2017-39, 2018-09, 2018-17, 2018-31, 2018-34, 2018-45, 2018-47 | Se agregó nota en la explicación por interpretación dependiente del enunciado o de la figura.                                                                                |
-| 2019-03, 2019-06, 2019-15, 2019-16, 2019-26, 2019-41, 2019-42, 2020-08, 2020-23, 2020-29 y varios ítems de 2024     | No se pudo contrastar el valor o la afirmación con el texto del D.S. 132 o con una fuente abierta.                                                                           |
+**Resueltas (clave corregida):**
+
+| Pregunta(s) | Cambio | Motivo |
+|---|---|---|
+| 2018-39 / 2019-21 | A → C ("Un espécimen") | Misma pregunta en ambos años con claves distintas; la teoría del muestreo (Gy) establece que una selección que no respeta la equiprobabilidad es un «espécimen», no una «muestra». Se unificaron con el mismo `g`. |
+| 2018-10 | B → D | Solo la alternativa D (metros de perforación requeridos por día ÷ rendimiento del equipo) es dimensionalmente consistente con calcular un número de equipos. |
+| 2018-38 | C → D ("Vibraciones") | Las vibraciones son el único efecto transitorio de la lista; degradación, desplazamiento y compactación son efectos permanentes del macizo. |
+
+**Verificadas, se mantiene la clave oficial (cálculo confirmado):**
+
+| Pregunta | Verificación |
+|---|---|
+| 2020-35 | Recalculando productividad de la pala (40,5 yd³ × 0,85 de llenado × densidad 1,9 ton/m³ × 1080 min/día) se obtiene ≈ 54 025 t/día, consistente con la alternativa B (54 403 t/día) dentro del margen de redondeo esperable en un ejercicio de este tipo. |
+| 2020-13 | 520 000 CFM × 0,03 = 15 600 m³/min disponibles; 15 600 ÷ 1 132 ≈ 13,8 cargadores. No hay alternativa "13"; entre las opciones dadas (1, 3, 14, 34), 14 es la aproximación razonable para un ejercicio de este tipo. |
+| 2020-06 | Para roca de baja/nula abrasividad, el chancador de impacto es la opción técnicamente más adecuada (se prefiere sobre giratorio/mandíbula justamente cuando la abrasividad es baja); la clave oficial es correcta. |
+
+**Pendientes (no se pudo verificar con confianza suficiente; se mantiene la clave oficial):**
+
+2017-14 (el enunciado real de este id es sobre tipos de fortificación, no sobre muestreo como describía una versión anterior de este informe; hay indicios de que «Fortificación Activa» podría ser más correcta que «Fortificación Sistemática», pero sin una fuente de terminología específica del curso no se cambia), 2020-12, 2020-15 (cálculos de D.S. 132 que requieren la fórmula exacta del reglamento), 2019-19 (TBM vs Raise Borer, ambas definiciones son técnicamente defendibles sin el texto fuente exacto), 2020-30 (condiciones previas a tronadura según D.S. 132, no se encontró el artículo exacto), 2024-01 (clasificación de botaderos por ley), 2024-33 (frecuencia de geófono, sin fuente abierta confiable), 2024-37 (la clave oficial describe en realidad un muestreo bietápico, no un muestreo por conglomerados clásico; ninguna alternativa calza exactamente con la definición estricta de conglomerados — se marca como pregunta con posible error de diseño, pero sin una alternativa claramente mejor no se cambia), y el resto de ítems de 2017, 2018, 2019, 2020 y 2024 ya documentados como "no se pudo contrastar con el D.S. 132 o con fuente abierta" en la versión anterior de este informe, que siguen en el mismo estado.
 
 ## Explicaciones
 

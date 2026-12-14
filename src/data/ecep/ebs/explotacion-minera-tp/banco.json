@@ -1124,7 +1124,7 @@
     "n": 10,
     "a": "tronadura",
     "m": "t",
-    "c": 1,
+    "c": 3,
     "img": ["/ecep/eb-explotacion-minera-tp/q/2018-10.webp"],
     "v": "ok",
     "s": "En una perforación es relevante determinar con anticipación el número y el tipo de equipos y herramientas a utilizar. ¿Qué variables deben ser consideradas para realizar el cálculo?",
@@ -1133,7 +1133,8 @@
       "Metros de perforación requeridos por día divididos por el tonelaje removido por cada tiro.",
       "Tonelaje por metro perforado multiplicado por el rendimiento del equipo de perforación.",
       "Metros de perforación requeridos por día divididos por el rendimiento del equipo de perforación."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: para obtener el número de equipos de perforación se necesitan los metros de perforación requeridos por día divididos por el rendimiento (metros/día) de un equipo, que es la única alternativa dimensionalmente consistente con calcular una cantidad de equipos; las otras combinan unidades que no producen ese resultado. Alternativa correcta: D, no la B de la planilla oficial."
   },
   {
     "id": "tmi-2018-11",
@@ -1596,7 +1597,7 @@
     "n": 38,
     "a": "tronadura",
     "m": "t",
-    "c": 2,
+    "c": 3,
     "img": ["/ecep/eb-explotacion-minera-tp/q/2018-38.webp"],
     "v": "ok",
     "s": "En una tronadura, cuando se tiene un diseño deficiente o una operación de carguío deficiente, se pueden producir efectos colaterales no deseados. Estos efectos pueden ser transitorios o permanentes. ¿Cuál de las siguientes opciones corresponde a un efecto transitorio?",
@@ -1605,7 +1606,8 @@
       "Desplazamiento de bloques.",
       "Compactación del terreno.",
       "Vibraciones."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: en tronadura, las vibraciones son el efecto transitorio por excelencia (se disipan apenas termina la detonación), mientras que la degradación de la roca, el desplazamiento de bloques y la compactación del terreno son efectos permanentes (cambios duraderos en el macizo). Alternativa correcta: D, no la C de la planilla oficial."
   },
   {
     "id": "tmi-2018-39",
@@ -1613,11 +1615,13 @@
     "n": 39,
     "a": "tronadura",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-explotacion-minera-tp/q/2018-39.webp"],
     "v": "ok",
     "s": "En el proceso de obtención de muestras, el objetivo es conseguir una que sea equiprobable, lo que ocurre cuando todas las partículas del lote tienen la misma probabilidad de ser elegidas. ¿Qué se obtiene cuando no se cumple esta condición?",
-    "o": ["Una pila.", "Un bolón.", "Un espécimen.", "Una mala muestra."]
+    "o": ["Una pila.", "Un bolón.", "Un espécimen.", "Una mala muestra."],
+    "g": "tmi-r2018-39",
+    "obs": "DeProfe cambió esta respuesta: en la teoría del muestreo (Gy), cuando no se cumple la equiprobabilidad de selección de partículas, lo obtenido no es una muestra válida sino un «espécimen»; la misma pregunta en la prueba 2019 (2019-21) ya tenía esta clave, por lo que la alternativa correcta es C, no la A de la planilla oficial de 2018."
   },
   {
     "id": "tmi-2018-40",
@@ -2332,7 +2336,8 @@
     "img": ["/ecep/eb-explotacion-minera-tp/q/2019-21.webp"],
     "v": "ok",
     "s": "El principio fundamental del muestreo minero es obtener una muestra equiprobable, en donde todas las partículas del lote tienen la misma probabilidad de ser elegidas.\n¿Qué se obtiene cuando no se cumple esta condición?:",
-    "o": ["Una pila.", "Un bolón.", "Un espécimen.", "Una mala muestra."]
+    "o": ["Una pila.", "Un bolón.", "Un espécimen.", "Una mala muestra."],
+    "g": "tmi-r2018-39"
   },
   {
     "id": "tmi-2019-22",
