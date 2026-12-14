@@ -46,6 +46,11 @@ estado "Nuevo". La última columna ("Qué se corrigió") es para ti. No se guard
 tenías el script pegado, **vuelve a pegar el archivo nuevo** y publícalo otra vez ("Administrar
 implementaciones" → editar → nueva versión) para que reciba los reportes.
 
+Todos los reportes se guardan: el script no pone tope por minuto ni por total. Si algo falla al guardar
+(por ejemplo, un mensaje con un formato raro), el mensaje original queda en la pestaña **Sin procesar**
+para que lo revises a mano. Cada vez que cambie este archivo hay que volver a pegarlo y publicar una
+**nueva versión**; si solo se pega y no se publica, la dirección sigue usando el script anterior.
+
 ## Cómo escribirles
 
 Recomendado: WhatsApp Business (la app gratuita). Les escribes tú o Víctor, con tu propio número, el día

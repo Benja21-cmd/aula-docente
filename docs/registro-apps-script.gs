@@ -32,7 +32,13 @@ const COLUMNAS_AUTOMATICAS = 13; // hasta "Estado"
 
 function doPost(e) {
   const candado = LockService.getScriptLock();
-  candado.waitLock(15000);
+  let conCandado = false;
+  try {
+    candado.waitLock(30000);
+    conCandado = true;
+  } catch (err) {
+    // Mucha gente enviando a la vez: se sigue igual, mejor guardar sin candado que perder el aviso.
+  }
   try {
     const d = JSON.parse(e.postData.contents);
     const hoja = obtenerHoja();
@@ -44,11 +50,28 @@ function doPost(e) {
       guardarReporte(d);
     }
   } catch (err) {
-    // Se ignora lo que no sea un mensaje válido de DeProfe!.
+    // Nada se pierde: lo que no se pudo procesar queda tal cual en la pestaña "Sin procesar".
+    guardarSinProcesar(e && e.postData ? e.postData.contents : "", err);
   } finally {
-    candado.releaseLock();
+    if (conCandado) candado.releaseLock();
   }
   return ContentService.createTextOutput("ok");
+}
+
+/** Respaldo: si algo falla al guardar, el mensaje original queda en una pestaña para revisarlo a mano. */
+function guardarSinProcesar(texto, err) {
+  try {
+    const libro = SpreadsheetApp.getActiveSpreadsheet();
+    let hoja = libro.getSheetByName("Sin procesar");
+    if (!hoja) {
+      hoja = libro.insertSheet("Sin procesar");
+      hoja.getRange(1, 1, 1, 3).setValues([["Recibido", "Error", "Mensaje original"]]).setFontWeight("bold");
+      hoja.setFrozenRows(1);
+    }
+    hoja.appendRow([new Date(), String(err), String(texto).slice(0, 5000)]);
+  } catch (e2) {
+    // Sin más recursos.
+  }
 }
 
 function doGet() {
@@ -160,23 +183,8 @@ function obtenerHojaReportes() {
   return hoja;
 }
 
-/**
- * Freno contra abuso: la dirección de este script queda a la vista en el sitio (como en cualquier
- * página sin servidor), así que se limita a 40 reportes por minuto y 3.000 filas en total.
- */
-function demasiadosReportes() {
-  const cache = CacheService.getScriptCache();
-  const n = Number(cache.get("reportes_minuto") || 0);
-  if (n >= 40) return true;
-  cache.put("reportes_minuto", String(n + 1), 60);
-  return obtenerHojaReportes().getLastRow() > 3000;
-}
-
 function guardarReporte(d) {
-  // Los identificadores reales son como "ebm-2024-06" o "2023-28".
-  if (!/^[a-z0-9]{1,12}(-[a-z0-9]{1,12}){0,3}$/i.test(String(d.pregunta || ""))) return;
-  if (!MOTIVOS[d.motivo]) return;
-  if (demasiadosReportes()) return;
+  // Todos los reportes se guardan: no hay tope por minuto ni por total, y un dato raro se anota igual.
   const comentario = String(d.comentario || "").slice(0, 600);
   obtenerHojaReportes().appendRow([
     new Date(),
@@ -184,7 +192,7 @@ function guardarReporte(d) {
     Number(d.anio) || "",
     Number(d.numero) || "",
     limpiar(d.especialidad),
-    MOTIVOS[d.motivo],
+    MOTIVOS[d.motivo] || limpiar(d.motivo),
     /^[=+\-@]/.test(comentario) ? "'" + comentario : comentario,
     limpiar(d.marco),
     limpiar(d.nombre),
