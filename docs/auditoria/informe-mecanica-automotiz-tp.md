@@ -47,15 +47,29 @@ Se definieron 6 ejes, correspondientes a los 6 dominios del Temario ECEP 2026 de
 - Se ejecutó `chk_r.py` y `build2.py` para cada año: "faltan 0" en los 8 años (2021 cubierto automáticamente por la relación DUP con 2020), sin preguntas pendientes de explicación ni discrepancias entre la clave oficial y el razonamiento de la explicación.
 - Se verificó que todas las rutas de imagen (`img`/`ie`) referenciadas en el banco (444 preguntas) existen en `public/ecep/eb-mecanica-automotiz-tp/`.
 
-## Dudas de clave
+## Dudas de clave — revisión 2026-12-14
 
-| Pregunta(s)       | Detalle                                                                                                                                                                                                                                                                                                       |
-| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 2018-14           | La clave oficial clasifica el sistema ABS/ESP como un elemento "pasivo" de seguridad, en un sentido distinto al uso habitual del término (seguridad activa/pasiva). Se mantiene la clave oficial.                                                                                                             |
-| 2022-24           | No se pudo verificar con precisión total el alcance exacto del DS N°129/2002 citado en la pregunta sobre niveles de ruido. Se mantiene la clave oficial.                                                                                                                                                      |
-| 2022-32 / 2023-28 | La clave oficial identifica el sensor de velocidad de la caja de transmisión (VSS) como componente de "seguridad activa", mientras que el actuador del airbag suele clasificarse como seguridad pasiva en otras preguntas de este mismo banco. Se mantiene la clave oficial en ambos ítems (comparten grupo). |
-| 2023-13           | La clave oficial identifica como indicador de lista de cotejo la conexión de los bornes de la batería, un paso procedimental más básico que otros indicadores más específicos del sistema de luces evaluado. Se mantiene la clave oficial.                                                                    |
-| 2024-04           | La clave oficial orienta a consultar al comité paritario de higiene y seguridad, mientras que la entrega del equipo de protección personal es, en general, un deber directo de la empresa. Se mantiene la clave oficial.                                                                                      |
+### Corregidas (clave cambiada, con nota en `obs`)
+
+| Pregunta | Antes | Ahora | Razonamiento |
+| --- | --- | --- | --- |
+| 2018-14 | B (pasivo) | A (activo) | El ABS y el ESP actuan antes del impacto para evitarlo, lo que los clasifica como seguridad activa; el mismo banco usa ese criterio en 2022-32/2023-28 (el sensor VSS, que alimenta estos sistemas, se marca como "activo"). |
+| 2023-13 | A (conecta bornes de bateria) | C (conecta puntos del rele y verifica funcionamiento) | El indicador de una lista de cotejo debe medir justo el aprendizaje evaluado (verificar el sistema de luces); conectar los bornes de la bateria es un paso previo generico que no verifica ese sistema. |
+
+Se actualizaron las explicaciones de `mau-2018-14` (2018.json) y `mau-2023-13` (2023.json).
+
+### Se mantiene la clave oficial (verificado)
+
+| Pregunta | Verificacion |
+| --- | --- |
+| 2022-24 | El DS N.º 129/2002 corresponde a la norma de emision de ruido para buses de locomocion colectiva urbana y rural (confirmado por fuentes oficiales del MMA/MTT); coincide con la clave D. |
+| 2022-32, 2023-28 | El sensor VSS alimenta sistemas de seguridad activa (ABS/control de traccion); el actuador del airbag es seguridad pasiva. Coincide con la clave D y es consistente con la correccion de 2018-14. |
+
+### Pendiente
+
+| Pregunta | Por que sigue pendiente |
+| --- | --- |
+| 2024-04 | La ley chilena exige comite paritario de higiene y seguridad en empresas de 25 o mas trabajadores (aplica aqui, con 30) y ese comite es un organismo valido para plantear la falta de EPP; no se encontro una base legal clara para preferir otra alternativa sobre la oficial. Se deja la clave oficial (A). |
 
 ## Explicaciones
 

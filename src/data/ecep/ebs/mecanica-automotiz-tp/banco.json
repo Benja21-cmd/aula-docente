@@ -1160,7 +1160,7 @@
     "n": 14,
     "a": "control",
     "m": "t",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-mecanica-automotiz-tp/q/2018-14.webp"],
     "v": "ok",
     "s": "El sistema antibloqueo de frenos (ABS) y el sistema de control de tracción (ESP), ¿a qué sistema de seguridad pertenecen?",
@@ -1169,7 +1169,8 @@
       "Sistema de seguridad pasivo.",
       "Sistema de seguridad articulado.",
       "Sistema de seguridad instantáneo."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: la bibliografía técnica clasifica el ABS y el ESP como sistemas de seguridad activa (actúan antes del impacto para evitar el accidente), y así lo usa el mismo banco en otra pregunta (VSS, sensor que alimenta estos sistemas, se clasifica como activo), por lo que la alternativa correcta es A, no la B (pasivo) de la planilla oficial."
   },
   {
     "id": "mau-2018-15",
@@ -6075,7 +6076,7 @@
     "n": 13,
     "a": "ensenanza",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-mecanica-automotiz-tp/q/2023-13.webp"],
     "v": "ok",
     "s": "Un docente va a evaluar la unidad “Mantenimiento de los sistemas eléctricos y electrónicos” con una actividad en la que los estudiantes deben verificar el correcto funcionamiento del sistema de luces de un vehículo. Esta actividad será evaluada mediante una lista de cotejo, la cual cuenta con una serie de indicadores de evaluación. ¿Cuál de los siguientes indicadores de evaluación da cuenta del aprendizaje?",
@@ -6084,7 +6085,8 @@
       "El estudiante realiza el mantenimiento completo al sistema de luces.",
       "El estudiante conecta los cuatro puntos eléctricos del relé de luces y verifica el funcionamiento del componente energizado.",
       "El estudiante comprueba los valores de resistencia en todos los cables de las luces de carretera, pero también en algunos que no son parte del sistema de luces."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: el indicador debe medir específicamente el aprendizaje evaluado (verificar el funcionamiento del sistema de luces), y solo la alternativa C describe una acción de comprobación directa y acotada sobre el sistema de luces (conectar los puntos del relé y verificar su funcionamiento energizado); conectar los cables de la batería no evalúa el sistema de luces, por lo que la alternativa correcta es C, no la A de la planilla oficial."
   },
   {
     "id": "mau-2023-14",
