@@ -274,6 +274,7 @@ function Ensayo({
         {...activo}
         esp={c.id}
         nombreEsp={c.specialty?.name ?? ""}
+        nivelEsp={c.specialty?.level ?? ""}
         alTerminar={(respuestas, segundos, tiempos) =>
           setRendido({ ...activo, respuestas, segundos, tiempos })
         }
@@ -629,11 +630,13 @@ function Rindiendo({
   reanudar,
   esp,
   nombreEsp,
+  nivelEsp,
   alTerminar,
   alCancelar,
 }: Sesion & {
   esp: string;
   nombreEsp: string;
+  nivelEsp: string;
   alTerminar: (
     r: Record<string, number>,
     segundos: number,
@@ -754,11 +757,16 @@ function Rindiendo({
         </span>
         {nombreEsp && (
           <span
-            className="ml-auto hidden min-w-0 max-w-[40%] items-center gap-2.5 rounded-full bg-highlight-soft py-1.5 pr-4 pl-3.5 text-base font-bold text-highlight sm:inline-flex md:absolute md:left-1/2 md:ml-0 md:-translate-x-1/2"
-            title={nombreEsp}
+            className="ml-auto hidden min-w-0 max-w-[40%] items-center gap-2.5 rounded-2xl bg-highlight-soft py-1.5 pr-4 pl-3.5 text-highlight sm:inline-flex md:absolute md:left-1/2 md:ml-0 md:-translate-x-1/2"
+            title={`${nivelEsp} · ${nombreEsp}`}
           >
             <GraduationCap className="h-5 w-5 shrink-0" aria-hidden="true" />
-            <span className="truncate">{nombreEsp}</span>
+            <span className="flex min-w-0 flex-col leading-tight">
+              {nivelEsp && nivelEsp !== nombreEsp && (
+                <span className="truncate text-xs font-semibold opacity-80">{nivelEsp}</span>
+              )}
+              <span className="truncate text-base font-bold">{nombreEsp}</span>
+            </span>
           </span>
         )}
         <Button
@@ -775,9 +783,14 @@ function Rindiendo({
 
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
         {nombreEsp && (
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-highlight-soft py-1 pr-3 pl-2.5 text-sm font-bold text-highlight sm:hidden">
+          <span className="inline-flex items-center gap-2 rounded-2xl bg-highlight-soft py-1.5 pr-3.5 pl-2.5 text-highlight sm:hidden">
             <GraduationCap className="h-4 w-4 shrink-0" aria-hidden="true" />
-            {nombreEsp}
+            <span className="flex flex-col leading-tight">
+              {nivelEsp && nivelEsp !== nombreEsp && (
+                <span className="text-xs font-semibold opacity-80">{nivelEsp}</span>
+              )}
+              <span className="text-sm font-bold">{nombreEsp}</span>
+            </span>
           </span>
         )}
         <p className="text-sm font-semibold text-muted-foreground">{nombreOrigen(origen)}</p>
