@@ -15,6 +15,7 @@ import bancoHistoria from "./ebs/historia-media/banco.json";
 import bancoHistoriaBasica from "./ebs/historia/banco.json";
 import bancoEdFisicaBasica from "./ebs/edfisica/banco.json";
 import bancoFrancesBasica from "./ebs/frances/banco.json";
+import bancoArtesBasica from "./ebs/artes/banco.json";
 import bancoBiologia from "./ebs/biologia-media/banco.json";
 import bancoFisica from "./ebs/fisica-media/banco.json";
 import bancoQuimica from "./ebs/quimica-media/banco.json";
@@ -131,6 +132,10 @@ const explicacionesFrancesBasica = import.meta.glob<Record<string, string>>(
 );
 const explicacionesBiologia = import.meta.glob<Record<string, string>>(
   "./ebs/biologia-media/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesArtesBasica = import.meta.glob<Record<string, string>>(
+  "./ebs/artes/explicaciones/*.json",
   { eager: true, import: "default" },
 );
 const explicacionesArtesVisuales = import.meta.glob<Record<string, string>>(
@@ -253,6 +258,7 @@ revisar(
   explicacionesEdFisicaBasica,
 );
 revisar("Explicaciones Francés Básica", bancoFrancesBasica as Banco, explicacionesFrancesBasica);
+revisar("Explicaciones Artes Visuales Básica", bancoArtesBasica as Banco, explicacionesArtesBasica);
 revisar("Explicaciones Historia media", bancoHistoria as Banco, explicacionesHistoria);
 revisar("Explicaciones Biología media", bancoBiologia as Banco, explicacionesBiologia);
 revisar("Explicaciones Física media", bancoFisica as Banco, explicacionesFisica);
@@ -290,9 +296,7 @@ describe("Explicaciones Historia Básica: cobertura", () => {
 
 describe("Explicaciones Educación Física Básica: cobertura", () => {
   it("cada pregunta puntuable tiene su explicación", () => {
-    const con = new Set(
-      Object.values(explicacionesEdFisicaBasica).flatMap((d) => Object.keys(d)),
-    );
+    const con = new Set(Object.values(explicacionesEdFisicaBasica).flatMap((d) => Object.keys(d)));
     const sin = (bancoEdFisicaBasica as (Banco[number] & { x?: number })[])
       .filter((q) => !q.x && !con.has(q.id))
       .map((q) => q.id);
@@ -304,6 +308,16 @@ describe("Explicaciones Francés Básica: cobertura", () => {
   it("cada pregunta puntuable tiene su explicación", () => {
     const con = new Set(Object.values(explicacionesFrancesBasica).flatMap((d) => Object.keys(d)));
     const sin = (bancoFrancesBasica as (Banco[number] & { x?: number })[])
+      .filter((q) => !q.x && !con.has(q.id))
+      .map((q) => q.id);
+    expect(sin).toEqual([]);
+  });
+});
+
+describe("Explicaciones Artes Visuales Básica: cobertura", () => {
+  it("cada pregunta puntuable tiene su explicación", () => {
+    const con = new Set(Object.values(explicacionesArtesBasica).flatMap((d) => Object.keys(d)));
+    const sin = (bancoArtesBasica as (Banco[number] & { x?: number })[])
       .filter((q) => !q.x && !con.has(q.id))
       .map((q) => q.id);
     expect(sin).toEqual([]);
