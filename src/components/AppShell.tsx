@@ -654,19 +654,25 @@ export function AppShell({ children }: { children: ReactNode }) {
         </main>
 
         {!enEnsayo && !enPractica && (
-          <footer className="border-t border-border">
-            <div className="ancho-contenido mx-auto flex flex-col gap-3 px-4 pb-28 pt-6 text-sm text-muted-foreground sm:px-6 xl:px-10 xl:lat-min:px-12 xl:flex-row xl:items-center xl:justify-between xl:pb-6">
-              <p className="max-w-[60ch] leading-6">
-                Material de estudio, ejercicios y ensayos para preparar la Evaluación de
-                Conocimientos Específicos y Pedagógicos. Plataforma independiente del Ministerio de
-                Educación.
-              </p>
-              <p className="flex items-center gap-4 text-xs">
-                <Link to="/datos" className="font-semibold underline underline-offset-4">
+          <footer className="border-t border-border bg-card/60">
+            <div className="ancho-contenido mx-auto flex flex-col gap-5 px-4 pb-28 pt-8 sm:px-6 xl:flex-row xl:items-center xl:justify-between xl:gap-12 xl:px-10 xl:pb-8 xl:lat-min:px-12">
+              <div className="flex max-w-[74ch] flex-col gap-3">
+                <LogoCompleto alto={30} className="shrink-0" />
+                <p className="text-[0.95rem] leading-7 text-foreground/75">
+                  Material de estudio, ejercicios y ensayos para preparar la Evaluación de
+                  Conocimientos Específicos y Pedagógicos. Plataforma independiente del Ministerio
+                  de Educación.
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm xl:flex-col xl:items-end xl:gap-2">
+                <Link
+                  to="/datos"
+                  className="font-semibold text-foreground underline decoration-2 underline-offset-4"
+                >
                   Mis datos
                 </Link>
-                <span>© {new Date().getFullYear()} DeProfe!</span>
-              </p>
+                <span className="text-foreground/65">© {new Date().getFullYear()} DeProfe!</span>
+              </div>
             </div>
           </footer>
         )}
