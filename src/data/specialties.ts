@@ -102,6 +102,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 444, desde: 2017, hasta: 2024, ejes: 5 },
   },
   {
+    id: "instalaciones-sanitarias-tp",
+    name: "Instalaciones Sanitarias",
+    short: "Inst. Sanitarias",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 388, desde: 2017, hasta: 2024, ejes: 5 },
+  },
+  {
     id: LL_ID,
     name: "Lengua y Literatura",
     level: "Enseñanza Media",

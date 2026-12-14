@@ -24,6 +24,7 @@ import bancoReligionEvangelica from "./ebs/religion-evangelica-media/banco.json"
 import bancoIngles from "./ebs/ingles-media/banco.json";
 import bancoMusica from "./ebs/musica-media/banco.json";
 import bancoElectricidad from "./ebs/electricidad-tp/banco.json";
+import bancoInstalacionesSanitarias from "./ebs/instalaciones-sanitarias-tp/banco.json";
 import bancoGrafica from "./ebs/grafica-tp/banco.json";
 import bancoGastronomia from "./ebs/gastronomia-tp/banco.json";
 import bancoForestal from "./ebs/forestal-tp/banco.json";
@@ -55,6 +56,10 @@ const explicacionesGastronomia = import.meta.glob<Record<string, string>>(
 );
 const explicacionesGrafica = import.meta.glob<Record<string, string>>(
   "./ebs/grafica-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesInstalacionesSanitarias = import.meta.glob<Record<string, string>>(
+  "./ebs/instalaciones-sanitarias-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
 const explicacionesElectricidad = import.meta.glob<Record<string, string>>(
@@ -191,6 +196,11 @@ function revisar(nombre: string, banco: Banco, archivos: Record<string, Record<s
 }
 
 revisar("Explicaciones Electricidad TP", bancoElectricidad as Banco, explicacionesElectricidad);
+revisar(
+  "Explicaciones Instalaciones Sanitarias TP",
+  bancoInstalacionesSanitarias as Banco,
+  explicacionesInstalacionesSanitarias,
+);
 revisar("Explicaciones Gráfica TP", bancoGrafica as Banco, explicacionesGrafica);
 revisar("Explicaciones Gastronomía TP", bancoGastronomia as Banco, explicacionesGastronomia);
 revisar("Explicaciones Forestal TP", bancoForestal as Banco, explicacionesForestal);
@@ -564,6 +574,29 @@ describe("Cobertura Gastronomía TP", () => {
 describe("Cobertura Gráfica TP", () => {
   const ids = new Set(Object.values(explicacionesGrafica).flatMap((m) => Object.keys(m)));
   const preguntas = bancoGrafica as { id: string; m: string; s?: string; o?: string[] }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+describe("Cobertura Instalaciones Sanitarias TP", () => {
+  const ids = new Set(
+    Object.values(explicacionesInstalacionesSanitarias).flatMap((m) => Object.keys(m)),
+  );
+  const preguntas = bancoInstalacionesSanitarias as {
+    id: string;
+    m: string;
+    s?: string;
+    o?: string[];
+  }[];
 
   it("toda pregunta tiene su explicación pedagógica", () => {
     expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
