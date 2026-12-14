@@ -52,7 +52,7 @@ export const EBS: EbsInfo[] = [
   },
   { id: "filosofia-media", slug: "filosofia-media", prefijo: "mfl", explicaciones: false },
   { id: "fisica-media", slug: "fisica-media", prefijo: "mfs", explicaciones: false },
-  { id: "frances-media", slug: "frances-media", prefijo: "mfr", explicaciones: false },
+  { id: "frances-media", slug: "frances-media", prefijo: "mfr", explicaciones: true },
   { id: "historia-media", slug: "historia-media", prefijo: "mhi", explicaciones: false },
   { id: "ingles-media", slug: "ingles-media", prefijo: "min", explicaciones: false },
   { id: "musica-media", slug: "musica-media", prefijo: "mmu", explicaciones: false },
