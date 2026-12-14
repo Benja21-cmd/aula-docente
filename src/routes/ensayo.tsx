@@ -375,6 +375,7 @@ function Portada({
     const activa = sel === valor;
     const ambar = tono === "ambar";
     const mejor = mejores.get(clave);
+    const hecha = ambar && mejor !== undefined;
     return (
       <button
         key={clave}
@@ -389,7 +390,9 @@ function Portada({
           ambar
             ? activa
               ? "border-ambar bg-ambar/25 hover:bg-ambar/35 dark:bg-ambar/12 dark:hover:bg-ambar/20"
-              : "border-transparent bg-card hover:border-ambar hover:bg-ambar-soft dark:bg-surface dark:hover:bg-ambar/15"
+              : hecha
+                ? "border-transparent bg-surface hover:border-ambar hover:bg-ambar-soft dark:bg-background dark:hover:bg-ambar/15"
+                : "border-transparent bg-card hover:border-ambar hover:bg-ambar-soft dark:bg-surface dark:hover:bg-ambar/15"
             : activa
               ? "border-highlight bg-highlight-soft hover:bg-highlight/15"
               : "border-border bg-card hover:border-highlight hover:bg-highlight-soft"
@@ -417,6 +420,11 @@ function Portada({
           <span className="block text-lg font-bold leading-snug">{titulo}</span>
           <span className="block text-sm text-muted-foreground">{detalle}</span>
         </span>
+        {hecha && (
+          <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-success/15 px-2.5 py-1 text-xs font-bold text-success">
+            <Check className="h-3.5 w-3.5" strokeWidth={3} aria-hidden="true" /> Hecha
+          </span>
+        )}
         {mejor !== undefined && (
           <span className="shrink-0 text-sm font-bold tabular-nums text-success">
             Mejor {mejor} %
@@ -943,6 +951,12 @@ function Resultados({
   alReiniciar: () => void;
 }) {
   const progreso = delEspecialidad(useProgreso(), c.id);
+  const hechos = useMemo(() => {
+    const h = new Set<number>();
+    for (const e of progreso.ensayos) if (typeof e.anio === "number") h.add(e.anio);
+    if (origen.tipo === "anio") h.add(origen.anio);
+    return h;
+  }, [progreso.ensayos, origen]);
   const guardado = useRef(false);
   const [listo, setListo] = useState(false);
   const [xp, setXp] = useState(0);
@@ -1252,6 +1266,12 @@ function Resultados({
             <div className="space-y-2 pt-1">
               <p className="text-sm font-semibold">
                 ¿Prefieres una prueba oficial completa de un año?
+                {hechos.size > 0 && (
+                  <span className="font-normal text-muted-foreground">
+                    {" "}
+                    Las que ya rendiste llevan una marca.
+                  </span>
+                )}
               </p>
               <div className="flex flex-wrap gap-2">
                 {c.anios
@@ -1261,9 +1281,14 @@ function Resultados({
                     <Button
                       key={y}
                       variant="outline"
-                      className="h-10 px-4 text-sm font-semibold"
+                      className={`h-10 px-4 text-sm font-semibold ${
+                        hechos.has(y) ? "border-success/50 bg-success/10 hover:bg-success/20" : ""
+                      }`}
                       onClick={() => alAnio(y)}
                     >
+                      {hechos.has(y) && (
+                        <Check className="text-success" strokeWidth={3} aria-label="Ya rendida" />
+                      )}
                       Prueba {y}
                     </Button>
                   ))}
@@ -1369,7 +1394,7 @@ function Resultados({
                       onClick={() => abrirRevision(x.i, false)}
                       className="flex w-full items-center gap-3 py-2.5 text-left text-sm hover:bg-surface"
                     >
-                      <span className="w-16 shrink-0 font-extrabold tabular-nums">
+                      <span className="min-w-[5.5rem] shrink-0 whitespace-nowrap font-extrabold tabular-nums">
                         {tiempoCorto(x.t)}
                       </span>
                       <span className="min-w-0 flex-1 leading-snug">
