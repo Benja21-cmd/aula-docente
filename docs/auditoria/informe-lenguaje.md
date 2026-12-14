@@ -1,0 +1,46 @@
+# Informe de auditoría: Lenguaje y Comunicación, segundo ciclo (`lenguaje-basica`)
+
+Banco: `src/data/ecep/ebs/lenguaje/banco.json` (389 preguntas: 2017, 2018, 2019, 2020, 2021, 2022 y 2024). Imágenes: `public/ecep/eb-lenguaje/`.
+
+Se revisó cada pregunta, año por año desde 2024 hacia atrás, comparando lo que muestra la plataforma (enunciado, alternativas y formato) con la imagen de la prueba, y resolviendo cada pregunta para contrastar la clave. Después se cruzaron todos los años para encontrar preguntas repetidas. Este banco no tiene explicaciones, así que no hubo que actualizarlas.
+
+El detalle, una fila por hallazgo, está en `reporte-lenguaje.tsv` (mismo formato que la hoja «Reportes», con una columna de estado).
+
+## Resumen
+
+| Concepto                                                             | Cantidad               |
+| -------------------------------------------------------------------- | ---------------------- |
+| Preguntas revisadas                                                  | 389                    |
+| Preguntas modificadas en el banco                                    | 244                    |
+| Hallazgos en el reporte                                              | 151 (en 144 preguntas) |
+| Formato (versos, párrafos, diálogos, títulos, fuentes, agrupaciones) | 93                     |
+| Subrayados que faltaban                                              | 24                     |
+| Ortografía (tildes, puntuación, palabras repetidas, cortes)          | 22                     |
+| Imágenes                                                             | 9                      |
+| Dudas de clave (se mantiene la oficial)                              | 3                      |
+| Claves cambiadas                                                     | 0                      |
+| Pendientes                                                           | 0                      |
+
+Varias filas del reporte agrupan el mismo problema en varias preguntas (por ejemplo, el mismo poema repetido en dos o tres años), por eso hay más preguntas modificadas que filas.
+
+## Lo más importante
+
+- **Poemas y obras de teatro comprimidos.** Es lo más frecuente en este banco: sonetos, décimas, romances, haikus y fragmentos dramáticos venían en un solo párrafo, y muchas preguntas preguntan justamente por la forma (cuartetos y tercetos, décima, anáfora al inicio de cada verso, acotaciones). Se recuperó un verso por línea y una intervención por línea, tal como en la prueba, en todos los años donde se repiten.
+- **Textos de otras preguntas pegados como imagen.** `2017-27`, `2017-35`, `2017-38`, `2018-23`, `2019-01`, `2019-12`, `2020-01` y `2020-12` mostraban, como segunda imagen, el texto de lectura de las preguntas siguientes. Se quitó (esas preguntas ya lo tienen).
+- **`2019-44` y `2020-44`:** la imagen del cómic no tenía los números de las viñetas, y las alternativas hablan de «la viñeta 2» y «la viñeta 3». Se recortó de nuevo desde la prueba, con la numeración.
+- **`2018-22` (y su par de 2017):** es un caligrama y la pregunta dice «según su forma»; en texto plano la figura se perdía. Quedó como imagen.
+- **Subrayados:** se marcaron los 24 que trae la prueba («predomina», «más adecuada», «mejor manera», «disturba / perturba», los versos finales de «La ciudad» en 2017, etc.).
+- **Preguntas repetidas sin agrupar:** 29 grupos de preguntas idénticas entre años no estaban marcados, así que en la práctica general aparecían dos o tres veces. Se agruparon. En tres de esos pares el eje no coincidía; se igualó (detalle en el reporte).
+- **Ortografía:** «Goehte» (Goethe), «Esteé Lauder» (Estée), «Ramón Diaz» (Díaz), «Si, ya voy» (Sí), «caraterísticas», «es es», «el el», alternativas mal cortadas en `2017-39`, «8°Básico» sin espacio en 2020 y puntos suspensivos con espacios («[. . . ]»).
+
+## Dudas de clave (se mantiene la oficial)
+
+| id            | Clave oficial | Alternativa defendible | Por qué se mantiene la oficial                                                                                                                                                    |
+| ------------- | ------------- | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `ebl-2024-47` | C             | D                      | Es una columna de opinión, y «promover la reflexión» (D) es defendible, pero los dos primeros párrafos sí informan las consecuencias (estudio de ESO, Observatorio Vera Rubin).   |
+| `ebl-2024-53` | D             | C                      | La oración subrayada es condicional, así que la C («requisito») es defendible, pero la D (por qué hay que aprender desde la infancia) también se sostiene.                        |
+| `ebl-2024-56` | B             | C                      | La C también está bien tildada. En la B, «Donde quiera» debería ir junto («Dondequiera»), pero eso no es un problema de tilde, que es lo que pregunta el ítem: la B sigue válida. |
+
+## Observación para la interfaz (no se tocó)
+
+La plataforma no muestra líneas en blanco, así que en los poemas no se ve la separación entre estrofas (los versos sí salen uno por línea). Afecta poco, salvo en `2021-21` («Crótalo»), que pregunta por las estrofas inicial y final.
