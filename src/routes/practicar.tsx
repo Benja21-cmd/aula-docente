@@ -859,7 +859,7 @@ function AnilloResultado({ aciertos, total }: { aciertos: number; total: number 
   return (
     <div className="relative h-36 w-36 shrink-0 sm:h-40 sm:w-40">
       <svg viewBox="0 0 120 120" className="h-full w-full -rotate-90" aria-hidden="true">
-        <circle cx="60" cy="60" r={r} fill="none" strokeWidth="9" className="stroke-border" />
+        <circle cx="60" cy="60" r={r} fill="none" strokeWidth="9" className="stroke-white/20" />
         <circle
           cx="60"
           cy="60"
@@ -867,7 +867,7 @@ function AnilloResultado({ aciertos, total }: { aciertos: number; total: number 
           fill="none"
           strokeWidth="9"
           strokeLinecap="round"
-          className="stroke-highlight"
+          className="stroke-ambar"
           style={{
             strokeDasharray: largo,
             strokeDashoffset: dibujado ? largo * (1 - fraccion) : largo,
@@ -876,10 +876,10 @@ function AnilloResultado({ aciertos, total }: { aciertos: number; total: number 
         />
       </svg>
       <p className="absolute inset-0 flex flex-col items-center justify-center leading-none">
-        <span className="text-5xl font-extrabold tabular-nums tracking-tight sm:text-6xl">
+        <span className="text-5xl font-extrabold tabular-nums tracking-tight text-white sm:text-6xl">
           {aciertos}
         </span>
-        <span className="mt-1 text-sm font-semibold text-muted-foreground">de {total}</span>
+        <span className="mt-1 text-sm font-semibold text-white/75">de {total}</span>
       </p>
     </div>
   );
@@ -907,8 +907,6 @@ function Resumen({
       : pct >= 50
         ? "Buen avance, sigue así"
         : "Cada error enseña algo";
-  // El color de la tarjeta principal cuenta cómo te fue antes de leer nada.
-  const fondo = pct >= 80 ? "bg-mint" : pct >= 50 ? "bg-sky" : "bg-ambar-soft dark:bg-card";
 
   // Aciertos por eje, en el orden en que aparecieron en la ronda.
   const porEje = useMemo(() => {
@@ -931,46 +929,53 @@ function Resumen({
 
   return (
     <div className="max-w-5xl space-y-5 lg:space-y-6">
-      <section className={`rounded-3xl p-5 sm:p-7 lg:p-8 ${fondo}`}>
+      <section className="rounded-3xl bg-highlight p-5 text-white sm:p-7 lg:p-8">
         <div className="grid gap-6 lg:grid-cols-[auto_minmax(0,1fr)_14rem] lg:items-center lg:gap-10">
           <div className="flex items-center gap-5 sm:gap-6">
             <AnilloResultado aciertos={aciertos} total={total} />
             <div className="min-w-0 space-y-1.5 lg:hidden">
-              <h1 className="text-2xl leading-tight sm:text-3xl">{mensaje}</h1>
-              <p className="text-sm text-foreground/70">{pct} % de aciertos</p>
+              <h1 className="text-2xl leading-tight text-white sm:text-3xl">{mensaje}</h1>
+              <p className="text-sm text-white/75">{pct} % de aciertos</p>
             </div>
           </div>
 
           <div className="min-w-0 space-y-4">
             <div className="hidden space-y-1.5 lg:block">
-              <h1 className="text-4xl leading-tight">{mensaje}</h1>
-              <p className="text-foreground/70">{pct} % de aciertos en esta ronda</p>
+              <h1 className="text-4xl leading-tight text-white">{mensaje}</h1>
+              <p className="text-white/75">{pct} % de aciertos en esta ronda</p>
             </div>
             <ul className="flex flex-wrap gap-2">
-              <li className="inline-flex items-center gap-1.5 rounded-full bg-card/85 px-3.5 py-1.5 text-sm font-bold">
-                <Check className="h-4 w-4 text-success" strokeWidth={3} aria-hidden="true" />
+              <li className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3.5 py-1.5 text-sm font-bold text-white">
+                <Check className="h-4 w-4 text-white" strokeWidth={3} aria-hidden="true" />
                 {aciertos} {aciertos === 1 ? "correcta" : "correctas"}
               </li>
-              <li className="inline-flex items-center gap-1.5 rounded-full bg-card/85 px-3.5 py-1.5 text-sm font-bold">
-                <X className="h-4 w-4 text-destructive" strokeWidth={3} aria-hidden="true" />
+              <li className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3.5 py-1.5 text-sm font-bold text-white">
+                <X className="h-4 w-4 text-ambar" strokeWidth={3} aria-hidden="true" />
                 {falladas.length} {falladas.length === 1 ? "incorrecta" : "incorrectas"}
               </li>
-              <li className="anim-xp inline-flex items-center gap-1.5 rounded-full bg-card/85 px-3.5 py-1.5 text-sm font-bold text-highlight">
+              <li className="anim-xp inline-flex items-center gap-1.5 rounded-full bg-ambar px-3.5 py-1.5 text-sm font-bold text-ambar-ink">
                 <Zap className="h-4 w-4" aria-hidden="true" />+{xp} XP
               </li>
             </ul>
           </div>
 
           <div className="grid gap-3">
-            <Button variant="highlight" className="h-12 font-bold" onClick={alRepetir}>
+            <Button
+              className="h-12 bg-white font-bold text-highlight hover:bg-white/90"
+              onClick={alRepetir}
+            >
               <RotateCcw /> Otra ronda
             </Button>
-            <Button variant="outline" className="h-12 bg-card/85" onClick={alSalir}>
+            <Button
+              variant="outline"
+              className="h-12 border-white/60 bg-transparent text-white hover:bg-white/10 hover:text-white"
+              onClick={alSalir}
+            >
               Cambiar filtros
             </Button>
             <Link
               to="/progreso"
-              className="pt-1 text-center text-sm font-semibold underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+              className="pt-1 text-center text-sm font-semibold text-white underline underline-offset-4 hover:decoration-ambar hover:decoration-2"
             >
               Ver mi progreso
             </Link>
@@ -993,8 +998,8 @@ function Resumen({
               aria-label={`Pregunta ${k + 1}: ${ok ? "correcta" : "incorrecta"}`}
               className={`flex h-9 w-9 items-center justify-center rounded-full text-sm font-bold tabular-nums ${
                 ok
-                  ? "bg-success text-success-foreground"
-                  : "border-2 border-destructive/50 bg-destructive/10 text-destructive"
+                  ? "bg-highlight text-highlight-foreground"
+                  : "border-2 border-ambar bg-ambar-soft text-ambar-ink dark:bg-muted"
               }`}
             >
               {k + 1}
@@ -1027,8 +1032,8 @@ function Resumen({
                     </div>
                     <div className="h-2 overflow-hidden rounded-full bg-border">
                       <div
-                        className="h-full rounded-full"
-                        style={{ width: `${por}%`, background: areaAccent(e.hue) }}
+                        className={`h-full rounded-full ${por >= 50 ? "bg-highlight" : "bg-ambar"}`}
+                        style={{ width: `${por}%` }}
                       />
                     </div>
                   </li>
@@ -1066,7 +1071,7 @@ function Resumen({
               </Button>
             </>
           ) : (
-            <div className="flex flex-1 flex-col items-start justify-center gap-3 rounded-xl bg-mint p-5 text-mint-ink">
+            <div className="flex flex-1 flex-col items-start justify-center gap-3 rounded-xl bg-sky p-5 text-sky-ink">
               <span className="flex h-11 w-11 items-center justify-center rounded-full bg-card/80">
                 <Check className="h-6 w-6" strokeWidth={3} aria-hidden="true" />
               </span>
