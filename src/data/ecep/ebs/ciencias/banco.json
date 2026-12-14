@@ -465,11 +465,12 @@
     "n": 26,
     "a": "fuerza",
     "m": "i",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-ciencias/q/2017-26.webp"],
     "v": "ok",
     "g": "ebc-r2017-26",
-    "rep": [2017, 2020]
+    "rep": [2017, 2020],
+    "obs": "DeProfe cambió esta respuesta: en un circuito en paralelo, cada ampolleta queda conectada directamente entre los dos terminales de la fuente, por lo que todas tienen el mismo voltaje (ley general del circuito en paralelo, sin depender de que las ampolletas sean idénticas), por lo que la alternativa correcta es B, no la C de la planilla oficial."
   },
   {
     "id": "ebc-2017-27",
@@ -3520,11 +3521,12 @@
     "n": 25,
     "a": "fuerza",
     "m": "i",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-ciencias/q/2020-25.webp"],
     "v": "ok",
     "g": "ebc-r2017-26",
-    "rep": [2017, 2020]
+    "rep": [2017, 2020],
+    "obs": "DeProfe cambió esta respuesta: en un circuito en paralelo, cada ampolleta queda conectada directamente entre los dos terminales de la fuente, por lo que todas tienen el mismo voltaje (ley general del circuito en paralelo, sin depender de que las ampolletas sean idénticas), por lo que la alternativa correcta es B, no la C de la planilla oficial."
   },
   {
     "id": "ebc-2020-26",
@@ -6175,7 +6177,7 @@
     "n": 24,
     "a": "ensenanza",
     "m": "t",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-ciencias/q/2024-24.webp"],
     "v": "ok",
     "s": "Una docente de sexto básico realiza el siguiente experimento, con el fin de reconocer los diferentes estados de agregación de la materia y cómo estos cambian de fase:\nMateriales: • 1 vaso de vidrio, 5 cubos de hielo, 1 frasco transparente con tapa (en que quepa el vaso de vidrio), y 1 lámpara.\nMontaje: • Viertan los cubos de hielo en el vaso, introdúzcanlo en el frasco y tápenlo. • Acerquen la lámpara encendida al frasco, durante 20 minutos. • Posteriormente, lleven el frasco caliente a un lugar más frío.\n¿Por qué la actividad experimental anterior permite lograr el objetivo propuesto?",
