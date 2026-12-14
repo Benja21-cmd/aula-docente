@@ -31,6 +31,8 @@ export interface Contenido extends BaseDeEspecialidad {
   hayFichas: boolean;
   /** Las preguntas traen explicación paso a paso redactada. */
   hayExplicaciones: boolean;
+  /** Aviso sobre las pruebas por año de esta especialidad, si lo tiene. */
+  avisoPruebas?: string | undefined;
 }
 
 function construir(
@@ -40,6 +42,7 @@ function construir(
   fichas: Record<string, Ficha[]>,
   cargando = false,
   hayExplicaciones = false,
+  avisoPruebas?: string,
 ): Contenido {
   const conFichas: AreaConFichas[] = areas.map((a) => ({ ...a, fichas: fichas[a.id] ?? [] }));
   const puntuables = banco.filter((q) => !q.x && !q.sa);
@@ -54,6 +57,7 @@ function construir(
     anios: [...new Set(puntuables.map((q) => q.y))].sort((a, b) => a - b),
     hayFichas: conFichas.some((a) => a.fichas.length > 0),
     hayExplicaciones,
+    avisoPruebas,
   };
 }
 
@@ -111,6 +115,7 @@ for (const info of EBS) {
         {},
         false,
         info.explicaciones,
+        info.avisoPruebas,
       ),
     );
 }

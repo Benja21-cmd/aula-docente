@@ -11,6 +11,8 @@ export interface EbsInfo {
   prefijo: string;
   /** Ya trae explicaciones paso a paso redactadas. */
   explicaciones: boolean;
+  /** Aviso bajo la lista de pruebas por año (por ejemplo, años que no se cargan porque repiten otra prueba). */
+  avisoPruebas?: string;
 }
 
 export const EBS: EbsInfo[] = [
@@ -21,7 +23,14 @@ export const EBS: EbsInfo[] = [
   { id: "historia-basica", slug: "historia", prefijo: "ebh", explicaciones: false },
   { id: "edfisica-basica", slug: "edfisica", prefijo: "ebe", explicaciones: false },
   { id: "artes-basica", slug: "artes", prefijo: "eba", explicaciones: false },
-  { id: "ingles-basica", slug: "ingles", prefijo: "ebi", explicaciones: false },
+  {
+    id: "ingles-basica",
+    slug: "ingles",
+    prefijo: "ebi",
+    explicaciones: false,
+    avisoPruebas:
+      "Aquí faltan 2022 y 2023 porque son exactamente la misma prueba de 2021: mismo cuadernillo, mismos audios y mismas claves.",
+  },
   { id: "musica-basica", slug: "musica", prefijo: "ebu", explicaciones: false },
   { id: "frances-basica", slug: "frances", prefijo: "ebf", explicaciones: false },
   { id: "tecnologia-basica", slug: "tecnologia", prefijo: "ebt", explicaciones: false },

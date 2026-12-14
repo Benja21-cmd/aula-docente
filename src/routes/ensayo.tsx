@@ -523,6 +523,11 @@ function Portada({
                       "ambar",
                     ),
                   )}
+                {c.avisoPruebas && (
+                  <p className="px-1 pt-1 text-sm leading-6 text-muted-foreground">
+                    {c.avisoPruebas}
+                  </p>
+                )}
               </div>
             </div>
           </div>
@@ -1321,6 +1326,9 @@ function Resultados({
                     </Button>
                   ))}
               </div>
+              {c.avisoPruebas && (
+                <p className="text-sm leading-6 text-muted-foreground">{c.avisoPruebas}</p>
+              )}
             </div>
           )}
           <div className="flex flex-wrap items-center gap-x-7 gap-y-3 pt-1 text-base font-semibold">

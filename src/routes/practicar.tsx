@@ -595,6 +595,9 @@ function Practica({
                 );
               })}
             </ul>
+            {c.avisoPruebas && (
+              <p className="text-sm leading-6 text-muted-foreground">{c.avisoPruebas}</p>
+            )}
           </section>
         )}
       </div>
