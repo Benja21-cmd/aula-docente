@@ -50,3 +50,17 @@ La más clara es `eb-2024-49`: la misma pregunta salió en 2020 con clave A y en
 ## Hallazgos de interfaz
 
 - Ninguno nuevo: los subrayados, saltos de línea y fracciones corregidos se muestran con lo que la plataforma ya soporta.
+
+## Segunda etapa: claves e imágenes (con autorización de Benjamin)
+
+Se decidió la clave de cada duda. Se cambiaron tres, siempre con nota para el estudiante (`obs`), estado `corregida` y explicación reescrita:
+
+| id           | Planilla oficial | Clave en la plataforma | Motivo                                                                                                        |
+| ------------ | ---------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------- |
+| `eb-2024-49` | C                | A                      | Es la misma pregunta de 2020, cuya clave oficial es A. Ahora quedan agrupadas como repetidas (`eb-r2020-49`). |
+| `eb-2024-20` | A                | C                      | La única actividad que verifica ordenar y comparar decimales.                                                 |
+| `eb-2024-26` | D                | A                      | La D no plantea ninguna resta; la A es una resta de un solo paso con igual denominador.                       |
+
+Se mantuvo la clave oficial en `eb-2024-08`, `eb-2024-38`, `eb-2024-39`, `eb-2024-53` y `eb-2020-22`; el razonamiento está en el reporte.
+
+Imágenes: la tabla del 100 de `eb-2021-21` se redibujó (no hay PDF en el repositorio para recortarla de nuevo) con la misma disposición y al doble de resolución, y se reemplazó también dentro de la imagen completa de la pregunta. A los recuadros de `eb-2019-13` y `eb-2019-56` les faltaba el borde derecho y se completó.
