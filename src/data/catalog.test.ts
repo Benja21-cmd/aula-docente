@@ -42,7 +42,9 @@ describe("Specialty content", () => {
             ? "especial"
             : id.endsWith("-media")
               ? "media"
-              : "basica",
+              : id.endsWith("-tp")
+                ? "tp"
+                : "basica",
       );
       expect(c.specialty?.active).toBe(true);
       expect(c.hayExplicaciones).toBe(explicaciones);

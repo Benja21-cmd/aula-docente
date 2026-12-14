@@ -39,6 +39,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 338, desde: 2018, hasta: 2024, ejes: 9 },
   },
   {
+    id: "electricidad-tp",
+    name: "Electricidad",
+    short: "Electricidad",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 402, desde: 2017, hasta: 2024, ejes: 6 },
+  },
+  {
     id: LL_ID,
     name: "Lengua y Literatura",
     level: "Enseñanza Media",
