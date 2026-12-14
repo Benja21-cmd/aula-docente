@@ -15,7 +15,7 @@ export interface EbsInfo {
 
 export const EBS: EbsInfo[] = [
   { id: "lenguaje-basica", slug: "lenguaje", prefijo: "ebl", explicaciones: true },
-  { id: "matematica-basica", slug: "matematica", prefijo: "ebm", explicaciones: false },
+  { id: "matematica-basica", slug: "matematica", prefijo: "ebm", explicaciones: true },
   { id: "ciencias-basica", slug: "ciencias", prefijo: "ebc", explicaciones: true },
   { id: "historia-basica", slug: "historia", prefijo: "ebh", explicaciones: false },
   { id: "edfisica-basica", slug: "edfisica", prefijo: "ebe", explicaciones: false },

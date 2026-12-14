@@ -7,6 +7,7 @@ import bancoEb from "./eb/banco.json";
 import bancoParvularia from "./ebs/parvularia/banco.json";
 import bancoLenguaje from "./ebs/lenguaje/banco.json";
 import bancoCienciasBasica from "./ebs/ciencias/banco.json";
+import bancoMatematicaBasica from "./ebs/matematica/banco.json";
 import bancoCiencias from "./ebs/ciencia-ciudadania-media/banco.json";
 import bancoFrances from "./ebs/frances-media/banco.json";
 import bancoFilosofia from "./ebs/filosofia-media/banco.json";
@@ -40,6 +41,10 @@ const explicacionesLenguaje = import.meta.glob<Record<string, string>>(
 );
 const explicacionesCienciasBasica = import.meta.glob<Record<string, string>>(
   "./ebs/ciencias/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesMatematicaBasica = import.meta.glob<Record<string, string>>(
+  "./ebs/matematica/explicaciones/*.json",
   { eager: true, import: "default" },
 );
 const explicacionesCiencias = import.meta.glob<Record<string, string>>(
@@ -106,6 +111,11 @@ revisar(
   bancoCienciasBasica as Banco,
   explicacionesCienciasBasica,
 );
+revisar(
+  "Explicaciones Matemática segundo ciclo",
+  bancoMatematicaBasica as Banco,
+  explicacionesMatematicaBasica,
+);
 revisar("Explicaciones Ciencias para la Ciudadanía", bancoCiencias as Banco, explicacionesCiencias);
 revisar("Explicaciones Francés media", bancoFrances as Banco, explicacionesFrances);
 revisar("Explicaciones Filosofía media", bancoFilosofia as Banco, explicacionesFilosofia);
@@ -157,6 +167,20 @@ describe("Explicaciones Ciencias Naturales segundo ciclo: cobertura", () => {
   it("cada pregunta del banco tiene su explicación", () => {
     const con = new Set(Object.values(explicacionesCienciasBasica).flatMap((d) => Object.keys(d)));
     const sin = (bancoCienciasBasica as Banco).filter((q) => !con.has(q.id)).map((q) => q.id);
+    expect(sin).toEqual([]);
+  });
+});
+
+describe("Explicaciones Matemática segundo ciclo: cobertura", () => {
+  it("cada pregunta del banco tiene su explicación", () => {
+    const con = new Set(
+      Object.values(explicacionesMatematicaBasica).flatMap((d) => Object.keys(d)),
+    );
+    // ebm-2018-08: la imagen del enunciado está dañada y falta el original; sin explicación hasta recuperarlo.
+    const pendientes = new Set(["ebm-2018-08"]);
+    const sin = (bancoMatematicaBasica as Banco)
+      .filter((q) => !con.has(q.id) && !pendientes.has(q.id))
+      .map((q) => q.id);
     expect(sin).toEqual([]);
   });
 });
