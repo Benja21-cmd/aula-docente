@@ -1,16 +1,17 @@
 import { createFileRoute, Link, useBlocker } from "@tanstack/react-router";
 import { useHidratado } from "@/hooks/use-hidratado";
-import { Bookmark, Check, ChevronRight, RotateCcw, Shuffle } from "lucide-react";
+import { Bookmark, Check, ChevronRight, RotateCcw, Shuffle, X, Zap } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { entero, enumerado, texto } from "@/lib/busqueda";
 import { useContenido } from "@/lib/especialidad";
 import { Cargando, ContentEmpty } from "@/components/ContentEmpty";
+import { ICONOS } from "@/components/ecep/iconosEje";
 import { ChipEje, PreguntaCard } from "@/components/ecep/PreguntaCard";
 import { AvisoSinConexion, ConfirmarSalida } from "@/components/ecep/AvisosSesion";
 import { usePrecargarImagenes } from "@/components/ecep/usePrecarga";
 import { Button } from "@/components/ui/button";
 import { areaAccent, areaDe, specialtySearch, type Contenido } from "@/data/catalog";
-import { type AreaId } from "@/data/ecep/areas";
+import { areaSoft, type AreaId } from "@/data/ecep/areas";
 import { type Pregunta } from "@/data/bank";
 import { alternarMarca, dominio, registrarRespuesta, useProgreso } from "@/lib/progress";
 import { ordenesPara } from "@/lib/ordenAlternativas";
@@ -111,6 +112,7 @@ function Practica({
     hidratado ? leerSesion("ronda", c.id) : null,
   );
   const [tam, setTam] = useState<number>(10);
+  const [vista, setVista] = useState<"eje" | "prueba">(anio ? "prueba" : "eje");
   // Lo que el usuario escribe en «Otra»: queda vacío mientras use uno de los tres botones.
   const [otra, setOtra] = useState("");
   const modoActual: Modo = modo ?? "rapida";
@@ -182,6 +184,7 @@ function Practica({
           setPendiente(hidratado ? leerSesion("ronda", c.id) : null);
         }}
         alRepetir={() => iniciar(ronda.sesion)}
+        alRepasar={() => iniciar({ modo: "errores" })}
       />
     );
   }
@@ -264,6 +267,10 @@ function Practica({
       : []),
   ];
 
+  const global = dominio(
+    progreso,
+    c.puntuables.map((q) => q.id),
+  );
   const ejes = c.areas.map((a) => {
     const ids = c.puntuables.filter((q) => q.a === a.id);
     const d = dominio(
@@ -450,6 +457,31 @@ function Practica({
             </div>
           </section>
 
+          <section
+            aria-label={`Tu avance en ${c.specialty?.name ?? "esta especialidad"}`}
+            className="grid grid-cols-3 gap-3"
+          >
+            {[
+              { valor: `${global.respondidas}`, texto: `de ${global.total} respondidas` },
+              {
+                valor: global.respondidas
+                  ? `${Math.round((global.acertadas / global.respondidas) * 100)}%`
+                  : "—",
+                texto: "de aciertos",
+              },
+              { valor: `${errores}`, texto: "por repasar" },
+            ].map((x) => (
+              <p key={x.texto} className="rounded-2xl bg-card px-4 py-3.5">
+                <span className="block font-serif text-3xl font-semibold leading-none tabular-nums">
+                  {x.valor}
+                </span>
+                <span className="mt-1.5 block text-xs leading-4 text-muted-foreground">
+                  {x.texto}
+                </span>
+              </p>
+            ))}
+          </section>
+
           {otras.length > 0 && (
             <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
               {otras.map((o) => (
@@ -489,92 +521,121 @@ function Practica({
           )}
         </div>
 
-        <section className="space-y-3 lg:col-span-2 lg:row-start-2" aria-labelledby="por-eje">
+        <section
+          className="space-y-4 lg:col-start-2 lg:row-start-1"
+          aria-labelledby="elige-practicar"
+        >
           <div>
-            <h2 id="por-eje" className="text-2xl sm:text-3xl">
-              Por eje
+            <h2 id="elige-practicar" className="text-2xl sm:text-3xl">
+              Elige qué practicar
             </h2>
             <p className="mt-1 text-sm text-muted-foreground">
-              Toca uno para una ronda de {tam} preguntas de ese eje.
+              {vista === "eje"
+                ? `Toca un eje y empiezas al instante una ronda de ${tam} preguntas de ese eje.`
+                : "Una prueba de un año, en su orden original y desde la primera pregunta que aún no respondes."}
             </p>
           </div>
-          <ul className="grid gap-2 sm:grid-cols-2 sm:gap-3">
-            {ejes.map(({ area: a, d, falladas }) => {
-              const elegido = eje === a.id;
-              return (
-                <li key={a.id} className="sm:[&:nth-child(odd):last-child]:col-span-2">
-                  <button
-                    type="button"
-                    onClick={() => iniciar({ modo: "rapida", eje: a.id })}
-                    aria-current={elegido ? "true" : undefined}
-                    className={`group h-full w-full rounded-2xl p-4 text-left transition-colors hover:bg-highlight-soft ${
-                      elegido ? "bg-highlight-soft" : "bg-card"
-                    }`}
-                  >
-                    <span className="flex items-baseline justify-between gap-3">
-                      <span className="flex items-center gap-2.5 font-bold leading-snug">
-                        <span
-                          aria-hidden="true"
-                          className="h-2.5 w-2.5 shrink-0 rounded-full"
-                          style={{ background: areaAccent(a.hue) }}
-                        />
-                        {a.nombre}
-                      </span>
-                      <span className="flex shrink-0 items-center gap-1.5 text-sm tabular-nums text-muted-foreground">
-                        {d.respondidas}/{d.total}
-                        <ChevronRight
-                          className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
-                          aria-hidden="true"
-                        />
-                      </span>
-                    </span>
-                    <span className="mt-2.5 block h-1.5 overflow-hidden rounded-full bg-border">
-                      <span
-                        className="block h-full rounded-full"
-                        style={{
-                          width: `${d.total ? (d.respondidas / d.total) * 100 : 0}%`,
-                          background: areaAccent(a.hue),
-                        }}
-                      />
-                    </span>
-                    {falladas > 0 && (
-                      <span className="mt-2 block text-xs font-bold text-ambar-ink">
-                        {falladas === 1 ? "1 por repasar" : `${falladas} por repasar`}
-                      </span>
-                    )}
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-        </section>
-        {pruebas.length > 0 && (
-          <section className="space-y-3 lg:col-start-2 lg:row-start-1" aria-labelledby="por-prueba">
-            <div>
-              <h2 id="por-prueba" className="text-2xl sm:text-3xl">
-                Por prueba
-              </h2>
-              <p className="mt-1 text-sm text-muted-foreground">
-                Una prueba de un año, en su orden original y desde la primera pregunta que aún no
-                respondes.
-              </p>
+
+          {pruebas.length > 0 && (
+            <div
+              role="tablist"
+              aria-label="Cómo elegir"
+              className="grid grid-cols-2 gap-1 rounded-xl bg-muted p-1"
+            >
+              {(
+                [
+                  ["eje", "Por eje"],
+                  ["prueba", "Por prueba"],
+                ] as const
+              ).map(([v, etiqueta]) => (
+                <button
+                  key={v}
+                  type="button"
+                  role="tab"
+                  aria-selected={vista === v}
+                  onClick={() => setVista(v)}
+                  className={`h-10 rounded-lg text-sm font-bold transition-colors ${
+                    vista === v
+                      ? "bg-card text-foreground shadow-sm"
+                      : "text-muted-foreground hover:text-foreground"
+                  }`}
+                >
+                  {etiqueta}
+                </button>
+              ))}
             </div>
-            <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-2">
+          )}
+
+          {vista === "eje" || pruebas.length === 0 ? (
+            <ul className="space-y-2.5">
+              {ejes.map(({ area: a, d, falladas }) => {
+                const elegido = eje === a.id;
+                const Icono = ICONOS[a.icono];
+                return (
+                  <li key={a.id}>
+                    <button
+                      type="button"
+                      onClick={() => iniciar({ modo: "rapida", eje: a.id })}
+                      aria-current={elegido ? "true" : undefined}
+                      className={`group flex w-full items-center gap-3.5 rounded-2xl border p-3.5 text-left transition-colors hover:bg-highlight-soft ${
+                        elegido ? "border-highlight bg-highlight-soft" : "border-border bg-card"
+                      }`}
+                    >
+                      <span
+                        aria-hidden="true"
+                        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl"
+                        style={{ background: areaSoft(a.hue), color: areaAccent(a.hue) }}
+                      >
+                        <Icono className="h-5 w-5" />
+                      </span>
+                      <span className="min-w-0 flex-1 space-y-1.5">
+                        <span className="flex items-baseline justify-between gap-3">
+                          <span className="font-bold leading-snug">{a.nombre}</span>
+                          <span className="shrink-0 text-xs tabular-nums text-muted-foreground">
+                            {d.respondidas}/{d.total}
+                          </span>
+                        </span>
+                        <span className="block h-1.5 overflow-hidden rounded-full bg-border">
+                          <span
+                            className="block h-full rounded-full"
+                            style={{
+                              width: `${d.total ? (d.respondidas / d.total) * 100 : 0}%`,
+                              background: areaAccent(a.hue),
+                            }}
+                          />
+                        </span>
+                        {falladas > 0 && (
+                          <span className="block text-xs font-bold text-ambar-ink">
+                            {falladas === 1 ? "1 por repasar" : `${falladas} por repasar`}
+                          </span>
+                        )}
+                      </span>
+                      <ChevronRight
+                        className="h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5"
+                        aria-hidden="true"
+                      />
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          ) : (
+            <ul className="grid grid-cols-2 gap-2.5">
               {pruebas.map(({ anio: y, d }) => {
                 const completa = d.total > 0 && d.respondidas >= d.total;
                 return (
-                  <li key={y}>
+                  <li key={y} className="[&:nth-child(odd):last-child]:col-span-2">
                     <button
                       type="button"
                       onClick={() => iniciar({ modo: "rapida", anio: y })}
                       aria-current={anio === y ? "true" : undefined}
-                      className={`w-full rounded-2xl px-4 py-3.5 text-left transition-colors hover:bg-highlight-soft ${
-                        anio === y ? "bg-highlight-soft" : "bg-card"
+                      className={`w-full rounded-2xl border px-4 py-3.5 text-left transition-colors hover:bg-highlight-soft ${
+                        anio === y ? "border-highlight bg-highlight-soft" : "border-border bg-card"
                       }`}
                     >
                       <span className="flex items-baseline justify-between gap-2">
                         <span className="font-serif text-xl font-semibold tabular-nums">{y}</span>
-                        <span className="flex items-center gap-1.5 text-sm tabular-nums text-muted-foreground">
+                        <span className="flex items-center gap-1.5 text-xs tabular-nums text-muted-foreground">
                           {completa && (
                             <Check
                               className="h-4 w-4 text-highlight"
@@ -584,7 +645,7 @@ function Practica({
                           {d.respondidas}/{d.total}
                         </span>
                       </span>
-                      <span className="mt-2 block h-1.5 overflow-hidden rounded-full bg-border">
+                      <span className="mt-2.5 block h-1.5 overflow-hidden rounded-full bg-border">
                         <span
                           className="block h-full rounded-full bg-highlight"
                           style={{ width: `${d.total ? (d.respondidas / d.total) * 100 : 0}%` }}
@@ -595,11 +656,8 @@ function Practica({
                 );
               })}
             </ul>
-            {c.avisoPruebas && (
-              <p className="text-sm leading-6 text-muted-foreground">{c.avisoPruebas}</p>
-            )}
-          </section>
-        )}
+          )}
+        </section>
       </div>
     </div>
   );
@@ -613,6 +671,7 @@ function Ronda({
   reanudar,
   alSalir,
   alRepetir,
+  alRepasar,
 }: {
   esp: string;
   preguntas: Pregunta[];
@@ -621,6 +680,7 @@ function Ronda({
   reanudar: RondaEnCurso | undefined;
   alSalir: () => void;
   alRepetir: () => void;
+  alRepasar: () => void;
 }) {
   const progreso = useProgreso();
   const [i, setI] = useState(reanudar?.i ?? 0);
@@ -673,7 +733,14 @@ function Ronda({
   }, [i]);
 
   if (terminada || !q) {
-    return <Resumen resultados={resultados} alSalir={alSalir} alRepetir={alRepetir} />;
+    return (
+      <Resumen
+        resultados={resultados}
+        alSalir={alSalir}
+        alRepetir={alRepetir}
+        alRepasar={alRepasar}
+      />
+    );
   }
 
   const responder = (idx: number) => {
@@ -822,10 +889,12 @@ function Resumen({
   resultados,
   alSalir,
   alRepetir,
+  alRepasar,
 }: {
   resultados: { q: Pregunta; ok: boolean; xp: number }[];
   alSalir: () => void;
   alRepetir: () => void;
+  alRepasar: () => void;
 }) {
   const total = resultados.length;
   const aciertos = resultados.filter((r) => r.ok).length;
@@ -838,6 +907,8 @@ function Resumen({
       : pct >= 50
         ? "Buen avance, sigue así"
         : "Cada error enseña algo";
+  // El color de la tarjeta principal cuenta cómo te fue antes de leer nada.
+  const fondo = pct >= 80 ? "bg-mint" : pct >= 50 ? "bg-sky" : "bg-ambar-soft dark:bg-card";
 
   // Aciertos por eje, en el orden en que aparecieron en la ronda.
   const porEje = useMemo(() => {
@@ -859,116 +930,121 @@ function Resumen({
     .sort((a, b) => a.ok / a.total - b.ok / b.total || b.total - a.total)[0];
 
   return (
-    <div className="space-y-5 lg:space-y-6">
-      <section className="grid gap-6 rounded-2xl bg-card p-5 sm:p-7 lg:grid-cols-[auto_minmax(0,1fr)_17rem] lg:items-center lg:gap-10 lg:p-8">
-        <div className="flex items-center gap-5 sm:gap-6">
-          <AnilloResultado aciertos={aciertos} total={total} />
-          <div className="min-w-0 space-y-1.5 lg:hidden">
-            <h1 className="text-2xl leading-tight sm:text-3xl">{mensaje}</h1>
-            <p className="text-sm text-muted-foreground">{pct} % de aciertos</p>
-          </div>
-        </div>
-
-        <div className="min-w-0 space-y-5">
-          <div className="hidden space-y-1.5 lg:block">
-            <h1 className="text-4xl leading-tight">{mensaje}</h1>
-            <p className="text-muted-foreground">{pct} % de aciertos en esta ronda</p>
+    <div className="max-w-5xl space-y-5 lg:space-y-6">
+      <section className={`rounded-3xl p-5 sm:p-7 lg:p-8 ${fondo}`}>
+        <div className="grid gap-6 lg:grid-cols-[auto_minmax(0,1fr)_14rem] lg:items-center lg:gap-10">
+          <div className="flex items-center gap-5 sm:gap-6">
+            <AnilloResultado aciertos={aciertos} total={total} />
+            <div className="min-w-0 space-y-1.5 lg:hidden">
+              <h1 className="text-2xl leading-tight sm:text-3xl">{mensaje}</h1>
+              <p className="text-sm text-foreground/70">{pct} % de aciertos</p>
+            </div>
           </div>
 
-          <dl className="grid grid-cols-3 gap-3">
-            <div className="rounded-xl bg-surface px-4 py-3">
-              <dt className="text-xs text-muted-foreground">Correctas</dt>
-              <dd className="text-2xl font-extrabold tabular-nums leading-tight text-success">
-                {aciertos}
-              </dd>
+          <div className="min-w-0 space-y-4">
+            <div className="hidden space-y-1.5 lg:block">
+              <h1 className="text-4xl leading-tight">{mensaje}</h1>
+              <p className="text-foreground/70">{pct} % de aciertos en esta ronda</p>
             </div>
-            <div className="rounded-xl bg-surface px-4 py-3">
-              <dt className="text-xs text-muted-foreground">Incorrectas</dt>
-              <dd className="text-2xl font-extrabold tabular-nums leading-tight text-destructive">
-                {falladas.length}
-              </dd>
-            </div>
-            <div className="rounded-xl bg-surface px-4 py-3">
-              <dt className="text-xs text-muted-foreground">Puntos</dt>
-              <dd className="anim-xp whitespace-nowrap text-xl font-extrabold tabular-nums leading-tight text-highlight sm:text-2xl">
-                +{xp} XP
-              </dd>
-            </div>
-          </dl>
-
-          <div
-            className="flex gap-1.5"
-            role="img"
-            aria-label={`Respuestas de la ronda: ${aciertos} correctas y ${falladas.length} incorrectas`}
-          >
-            {resultados.map(({ q, ok }, k) => (
-              <span
-                key={q.id}
-                title={`Pregunta ${k + 1}: ${ok ? "correcta" : "incorrecta"}`}
-                className={`h-2 flex-1 rounded-full ${ok ? "bg-success" : "bg-destructive/40"}`}
-              />
-            ))}
+            <ul className="flex flex-wrap gap-2">
+              <li className="inline-flex items-center gap-1.5 rounded-full bg-card/85 px-3.5 py-1.5 text-sm font-bold">
+                <Check className="h-4 w-4 text-success" strokeWidth={3} aria-hidden="true" />
+                {aciertos} {aciertos === 1 ? "correcta" : "correctas"}
+              </li>
+              <li className="inline-flex items-center gap-1.5 rounded-full bg-card/85 px-3.5 py-1.5 text-sm font-bold">
+                <X className="h-4 w-4 text-destructive" strokeWidth={3} aria-hidden="true" />
+                {falladas.length} {falladas.length === 1 ? "incorrecta" : "incorrectas"}
+              </li>
+              <li className="anim-xp inline-flex items-center gap-1.5 rounded-full bg-card/85 px-3.5 py-1.5 text-sm font-bold text-highlight">
+                <Zap className="h-4 w-4" aria-hidden="true" />+{xp} XP
+              </li>
+            </ul>
           </div>
-        </div>
 
-        <div className="grid gap-3">
-          <Button variant="highlight" className="h-12 font-bold" onClick={alRepetir}>
-            <RotateCcw /> Otra ronda
-          </Button>
-          <Button variant="outline" className="h-12" onClick={alSalir}>
-            Cambiar filtros
-          </Button>
-          <Link
-            to="/progreso"
-            className="pt-1 text-center text-sm font-semibold underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
-          >
-            Ver mi progreso
-          </Link>
+          <div className="grid gap-3">
+            <Button variant="highlight" className="h-12 font-bold" onClick={alRepetir}>
+              <RotateCcw /> Otra ronda
+            </Button>
+            <Button variant="outline" className="h-12 bg-card/85" onClick={alSalir}>
+              Cambiar filtros
+            </Button>
+            <Link
+              to="/progreso"
+              className="pt-1 text-center text-sm font-semibold underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+            >
+              Ver mi progreso
+            </Link>
+          </div>
         </div>
       </section>
 
-      <div className="grid gap-5 lg:grid-cols-2 lg:gap-6">
+      <section
+        aria-labelledby="tus-respuestas"
+        className="space-y-3 rounded-2xl bg-card p-5 sm:p-6"
+      >
+        <h2 id="tus-respuestas" className="text-xl">
+          Tus respuestas, una por una
+        </h2>
+        <ol className="flex flex-wrap gap-2">
+          {resultados.map(({ q, ok }, k) => (
+            <li
+              key={q.id}
+              title={`Pregunta ${k + 1}: ${ok ? "correcta" : "incorrecta"}`}
+              aria-label={`Pregunta ${k + 1}: ${ok ? "correcta" : "incorrecta"}`}
+              className={`flex h-9 w-9 items-center justify-center rounded-full text-sm font-bold tabular-nums ${
+                ok
+                  ? "bg-success text-success-foreground"
+                  : "border-2 border-destructive/50 bg-destructive/10 text-destructive"
+              }`}
+            >
+              {k + 1}
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <div className="grid gap-5 lg:grid-cols-2 lg:items-start lg:gap-6">
         {porEje.length > 0 && (
           <section className="flex flex-col gap-4 rounded-2xl bg-card p-5 sm:p-7">
-            <h2 className="text-xl">Por eje</h2>
-            <ul className="flex flex-1 flex-col justify-between gap-4">
-              {porEje.map((e) => (
-                <li key={e.nombre} className="space-y-1.5">
-                  <div className="flex items-baseline justify-between gap-3 text-sm">
-                    <span className="inline-flex min-w-0 items-center gap-2 font-semibold">
-                      <span
-                        aria-hidden="true"
-                        className="h-2 w-2 shrink-0 rounded-full"
-                        style={{ background: areaAccent(e.hue) }}
+            <h2 className="text-xl">Cómo te fue por eje</h2>
+            <ul className="space-y-4">
+              {porEje.map((e) => {
+                const por = Math.round((e.ok / e.total) * 100);
+                return (
+                  <li key={e.nombre} className="space-y-1.5">
+                    <div className="flex items-baseline justify-between gap-3 text-sm">
+                      <span className="inline-flex min-w-0 items-center gap-2 font-semibold">
+                        <span
+                          aria-hidden="true"
+                          className="h-2.5 w-2.5 shrink-0 rounded-full"
+                          style={{ background: areaAccent(e.hue) }}
+                        />
+                        <span className="truncate">{e.nombre}</span>
+                      </span>
+                      <span className="shrink-0 tabular-nums text-muted-foreground">
+                        {e.ok} de {e.total} · <strong className="text-foreground">{por}%</strong>
+                      </span>
+                    </div>
+                    <div className="h-2 overflow-hidden rounded-full bg-border">
+                      <div
+                        className="h-full rounded-full"
+                        style={{ width: `${por}%`, background: areaAccent(e.hue) }}
                       />
-                      <span className="truncate">{e.nombre}</span>
-                    </span>
-                    <span className="shrink-0 tabular-nums text-muted-foreground">
-                      {e.ok} de {e.total}
-                    </span>
-                  </div>
-                  <div className="h-1.5 overflow-hidden rounded-full bg-border">
-                    <div
-                      className="h-full rounded-full"
-                      style={{
-                        width: `${(e.ok / e.total) * 100}%`,
-                        background: areaAccent(e.hue),
-                      }}
-                    />
-                  </div>
-                </li>
-              ))}
+                    </div>
+                  </li>
+                );
+              })}
             </ul>
             {reforzar && (
-              <p className="mt-auto border-t border-border pt-4 text-sm leading-6 text-muted-foreground">
-                Refuerza primero <strong className="text-foreground">{reforzar.nombre}</strong>:
-                acertaste {reforzar.ok} de {reforzar.total}.
+              <p className="rounded-xl bg-ambar-soft px-4 py-3 text-sm leading-6 dark:bg-muted">
+                Refuerza primero <strong>{reforzar.nombre}</strong>: acertaste {reforzar.ok} de{" "}
+                {reforzar.total}.
               </p>
             )}
           </section>
         )}
 
-        <section className="space-y-3 rounded-2xl bg-card p-5 sm:p-7">
+        <section className="flex flex-col gap-3 rounded-2xl bg-card p-5 sm:p-7">
           {falladas.length > 0 ? (
             <>
               <h2 className="text-xl">Para repasar ({falladas.length})</h2>
@@ -982,18 +1058,24 @@ function Resumen({
                   </li>
                 ))}
               </ul>
-              <p className="pt-1 text-sm text-muted-foreground">
+              <p className="text-sm text-muted-foreground">
                 Quedaron guardadas en «Mis errores» para que las repases cuando quieras.
               </p>
+              <Button variant="highlight" className="mt-auto h-12 font-bold" onClick={alRepasar}>
+                <RotateCcw /> Repasar mis errores ahora
+              </Button>
             </>
           ) : (
-            <>
-              <h2 className="text-xl">Sin errores</h2>
-              <p className="text-sm text-muted-foreground">
+            <div className="flex flex-1 flex-col items-start justify-center gap-3 rounded-xl bg-mint p-5 text-mint-ink">
+              <span className="flex h-11 w-11 items-center justify-center rounded-full bg-card/80">
+                <Check className="h-6 w-6" strokeWidth={3} aria-hidden="true" />
+              </span>
+              <h2 className="text-xl text-foreground">Sin errores</h2>
+              <p className="text-sm leading-6 text-foreground/80">
                 Respondiste bien todas las preguntas de esta ronda. Prueba con otra para seguir
                 sumando.
               </p>
-            </>
+            </div>
           )}
         </section>
       </div>
