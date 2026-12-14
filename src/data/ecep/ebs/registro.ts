@@ -54,7 +54,7 @@ export const EBS: EbsInfo[] = [
   { id: "fisica-media", slug: "fisica-media", prefijo: "mfs", explicaciones: true },
   { id: "frances-media", slug: "frances-media", prefijo: "mfr", explicaciones: true },
   { id: "historia-media", slug: "historia-media", prefijo: "mhi", explicaciones: true },
-  { id: "ingles-media", slug: "ingles-media", prefijo: "min", explicaciones: false },
+  { id: "ingles-media", slug: "ingles-media", prefijo: "min", explicaciones: true },
   { id: "musica-media", slug: "musica-media", prefijo: "mmu", explicaciones: false },
   { id: "quimica-media", slug: "quimica-media", prefijo: "mqu", explicaciones: true },
   {
