@@ -1,8 +1,8 @@
 import {
   ArrowLeft,
-  Bell,
   CalendarDays,
   Check,
+  ClipboardCheck,
   Gift,
   Loader2,
   MessageCircle,
@@ -464,7 +464,7 @@ function Datos({ r, alEditar }: { r: Registro; alEditar: () => void }) {
   return (
     <div>
       <Encabezado
-        icono={<Bell className="h-5 w-5" />}
+        icono={<ClipboardCheck className="h-5 w-5" />}
         titulo="Tu recordatorio está activo"
         texto={
           dias !== null
@@ -547,7 +547,7 @@ export function InvitacionRegistro({
           aria-hidden="true"
           className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-card text-highlight"
         >
-          <Bell className="campana h-5 w-5" />
+          <ClipboardCheck className="aviso-prueba h-5 w-5" />
         </span>
         <div>
           <h2 className="font-serif text-xl font-medium leading-tight">
@@ -667,7 +667,7 @@ export function InvitacionAutomatica() {
             </DialogDescription>
             <ul className="mt-4 space-y-2 text-sm font-semibold">
               <li className="flex items-center gap-3 rounded-xl bg-muted px-3.5 py-3">
-                <Bell className="h-4 w-4 shrink-0 text-highlight" aria-hidden="true" />
+                <ClipboardCheck className="h-4 w-4 shrink-0 text-highlight" aria-hidden="true" />
                 <span>En el menú (☰ arriba a la derecha), en «Recordatorio de mi prueba»</span>
               </li>
               <li className="flex items-center gap-3 rounded-xl bg-muted px-3.5 py-3">

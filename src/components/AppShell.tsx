@@ -1,7 +1,7 @@
 import { Link, useRouterState } from "@tanstack/react-router";
 import type { MouseEvent } from "react";
 import {
-  Bell,
+  ClipboardCheck,
   BookOpen,
   CalendarDays,
   GraduationCap,
@@ -193,7 +193,7 @@ function BotonRecordatorio() {
       : dias === 0
         ? "Tu prueba es hoy"
         : `Faltan ${dias} ${dias === 1 ? "día" : "días"}`;
-  const Icono = registro && dias !== null ? CalendarDays : Bell;
+  const Icono = registro && dias !== null ? CalendarDays : ClipboardCheck;
   return (
     <button
       type="button"
@@ -206,13 +206,13 @@ function BotonRecordatorio() {
           : "w-9 border-border bg-card text-foreground hover:border-highlight hover:bg-highlight-soft"
       }`}
     >
-      <Icono className={`h-4 w-4 ${registro ? "" : "campana"}`} aria-hidden="true" />
+      <Icono className={`h-4 w-4 ${registro ? "" : "aviso-prueba"}`} aria-hidden="true" />
       {registro && <span>{texto}</span>}
       {!registro && (
-        <span
-          aria-hidden="true"
-          className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full border-2 border-card bg-highlight"
-        />
+        <span aria-hidden="true" className="absolute -right-1 -top-1 flex h-3 w-3">
+          <span className="absolute inline-flex h-full w-full rounded-full bg-highlight opacity-70 motion-safe:animate-ping" />
+          <span className="relative inline-flex h-3 w-3 rounded-full border-2 border-card bg-highlight" />
+        </span>
       )}
     </button>
   );
@@ -418,7 +418,10 @@ function MenuMovil() {
                 className={`${enlace} justify-between text-left`}
               >
                 <span className="flex items-center gap-2.5">
-                  <Bell className={`h-4 w-4 ${registro ? "" : "campana"}`} aria-hidden="true" />
+                  <ClipboardCheck
+                    className={`h-4 w-4 ${registro ? "" : "aviso-prueba"}`}
+                    aria-hidden="true"
+                  />
                   Recordatorio de mi prueba
                 </span>
                 {registro && dias !== null && (
