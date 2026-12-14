@@ -6,18 +6,18 @@ Se revisó cada pregunta comparando el texto de la plataforma con la imagen de l
 
 ## Resumen
 
-| Concepto                                                                | Cantidad                       |
-| ----------------------------------------------------------------------- | ------------------------------ |
-| Preguntas revisadas                                                     | 389                            |
-| Preguntas modificadas en el banco                                       | 102                            |
-| Ejes (`a`) corregidos                                                   | 65                             |
-| Textos corregidos (transcripción, símbolos, puntuación, texto filtrado) | 45                             |
-| Subrayados agregados                                                    | 12                             |
-| Repeticiones enlazadas como grupo                                       | 10 preguntas (5 grupos nuevos) |
-| Figuras recortadas de nuevo                                             | 6                              |
-| Dudas de clave (se mantiene la oficial)                                 | 4                              |
-| Claves cambiadas                                                        | 0                              |
-| Pendientes (necesitan el PDF original)                                  | 4                              |
+| Concepto                                                                | Cantidad                                               |
+| ----------------------------------------------------------------------- | ------------------------------------------------------ |
+| Preguntas revisadas                                                     | 389                                                    |
+| Preguntas modificadas en el banco                                       | 102                                                    |
+| Ejes (`a`) corregidos                                                   | 65                                                     |
+| Textos corregidos (transcripción, símbolos, puntuación, texto filtrado) | 45                                                     |
+| Subrayados agregados                                                    | 12                                                     |
+| Repeticiones enlazadas como grupo                                       | 10 preguntas (5 grupos nuevos)                         |
+| Figuras recortadas de nuevo                                             | 6, más 3 imágenes de pregunta regeneradas desde el PDF |
+| Dudas de clave (se mantiene la oficial)                                 | 4                                                      |
+| Claves cambiadas                                                        | 0                                                      |
+| Pendientes (necesitan el PDF original)                                  | 0 (2017-44 es así en la prueba)                        |
 
 ## Correcciones aplicadas
 
