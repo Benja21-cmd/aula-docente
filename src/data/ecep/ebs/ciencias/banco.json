@@ -63,7 +63,7 @@
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2017-04.webp"],
     "v": "ok",
-    "s": "¿Cuál de los siguientes indicadores de evaluación se relaciona de manera directa con esta actividad?",
+    "s": "¿Cuál de los siguientes indicadores de evaluación se relaciona de manera <u>directa</u> con esta actividad?",
     "o": [
       "Comprenden que la inmunidad adquirida produce anticuerpos.",
       "Comprenden que la inmunidad adquirida posee memoria.",
@@ -171,7 +171,7 @@
     "c": 2,
     "img": ["/ecep/eb-ciencias/q/2017-10.webp"],
     "v": "ok",
-    "s": "Una profesora desea evaluar el siguiente objetivo de aprendizaje:\nExplicar que los seres vivos están formados por una o más células y que estas se organizan en tejidos, órganos y sistemas.\n¿Cuál de los siguientes indicadores de aprendizaje de los estudiantes está directamente relacionado con el objetivo que se desea evaluar?",
+    "s": "Una profesora desea evaluar el siguiente objetivo de aprendizaje:\nExplicar que los seres vivos están formados por una o más células y que estas se organizan en tejidos, órganos y sistemas.\n¿Cuál de los siguientes indicadores de aprendizaje de los estudiantes está <u>directamente</u> relacionado con el objetivo que se desea evaluar?",
     "o": [
       "Describen tejidos celulares de diferentes sistemas del cuerpo humano.",
       "Comprenden que toda célula proviene de otra célula preexistente.",
@@ -446,7 +446,7 @@
     "id": "ebc-2017-25",
     "y": 2017,
     "n": 25,
-    "a": "seres_vivos",
+    "a": "fuerza",
     "m": "t",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2017-25.webp"],
@@ -463,11 +463,13 @@
     "id": "ebc-2017-26",
     "y": 2017,
     "n": 26,
-    "a": "seres_vivos",
+    "a": "fuerza",
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ciencias/q/2017-26.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebc-r2017-26",
+    "rep": [2017, 2020]
   },
   {
     "id": "ebc-2017-27",
@@ -487,7 +489,7 @@
     "id": "ebc-2017-28",
     "y": 2017,
     "n": 28,
-    "a": "razonamiento",
+    "a": "materia",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2017-28.webp"],
@@ -537,7 +539,7 @@
     "id": "ebc-2017-31",
     "y": 2017,
     "n": 31,
-    "a": "seres_vivos",
+    "a": "materia",
     "m": "t",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2017-31.webp"],
@@ -624,7 +626,7 @@
     "id": "ebc-2017-36",
     "y": 2017,
     "n": 36,
-    "a": "fuerza",
+    "a": "tierra",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2017-36.webp"],
@@ -662,7 +664,7 @@
     "id": "ebc-2017-38",
     "y": 2017,
     "n": 38,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2017-38.webp"],
@@ -747,7 +749,7 @@
     "id": "ebc-2017-43",
     "y": 2017,
     "n": 43,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2017-43.webp"],
@@ -766,7 +768,7 @@
     "id": "ebc-2017-44",
     "y": 2017,
     "n": 44,
-    "a": "fuerza",
+    "a": "seres_vivos",
     "m": "h",
     "c": 3,
     "img": ["/ecep/eb-ciencias/q/2017-44.webp"],
@@ -794,7 +796,7 @@
     "id": "ebc-2017-46",
     "y": 2017,
     "n": 46,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "t",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2017-46.webp"],
@@ -1285,7 +1287,7 @@
     "id": "ebc-2018-17",
     "y": 2018,
     "n": 17,
-    "a": "razonamiento",
+    "a": "ensenanza",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2018-17.webp"],
@@ -1409,7 +1411,7 @@
     "id": "ebc-2018-24",
     "y": 2018,
     "n": 24,
-    "a": "seres_vivos",
+    "a": "fuerza",
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ciencias/q/2018-24.webp"],
@@ -1452,7 +1454,7 @@
     "id": "ebc-2018-27",
     "y": 2018,
     "n": 27,
-    "a": "seres_vivos",
+    "a": "fuerza",
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ciencias/q/2018-27.webp"],
@@ -1462,7 +1464,7 @@
     "id": "ebc-2018-28",
     "y": 2018,
     "n": 28,
-    "a": "razonamiento",
+    "a": "materia",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2018-28.webp"],
@@ -1554,7 +1556,7 @@
     "id": "ebc-2018-33",
     "y": 2018,
     "n": 33,
-    "a": "seres_vivos",
+    "a": "tierra",
     "m": "h",
     "c": 3,
     "img": ["/ecep/eb-ciencias/q/2018-33.webp"],
@@ -1594,7 +1596,7 @@
     "id": "ebc-2018-35",
     "y": 2018,
     "n": 35,
-    "a": "fuerza",
+    "a": "tierra",
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-ciencias/q/2018-35.webp"],
@@ -1613,12 +1615,12 @@
     "id": "ebc-2018-36",
     "y": 2018,
     "n": 36,
-    "a": "seres_vivos",
+    "a": "tierra",
     "m": "h",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2018-36.webp"],
     "v": "ok",
-    "s": "¿A qué problema ambiental, de nivel atmosférico, contribuye la concentración de metano indicada en\nel gráfico anterior?",
+    "s": "¿A qué problema ambiental, de nivel atmosférico, contribuye la concentración de metano indicada en el gráfico anterior?",
     "o": [
       "A la acidificación de la lluvia.",
       "Al aumento del efecto invernadero.",
@@ -1757,7 +1759,7 @@
     "id": "ebc-2018-44",
     "y": 2018,
     "n": 44,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2018-44.webp"],
@@ -1788,7 +1790,7 @@
     "id": "ebc-2018-46",
     "y": 2018,
     "n": 46,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "t",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2018-46.webp"],
@@ -1939,7 +1941,7 @@
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2018-55.webp"],
     "v": "ok",
-    "s": "¿Cuál es la conclusión que responde correctamente a la pregunta inicial del experimento?",
+    "s": "¿Cuál es la conclusión que <u>responde correctamente a la pregunta inicial</u> del experimento?",
     "o": [
       "El agua asciende desde el suelo hacia las hojas por el xilema.",
       "El agua asciende por el tallo hacia las hojas en contra de la gravedad.",
@@ -1987,7 +1989,7 @@
     "id": "ebc-2018-58",
     "y": 2018,
     "n": 58,
-    "a": "seres_vivos",
+    "a": "razonamiento",
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2018-58.webp"],
@@ -1997,11 +1999,13 @@
     "id": "ebc-2019-01",
     "y": 2019,
     "n": 1,
-    "a": "seres_vivos",
+    "a": "ensenanza",
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2019-01.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebc-r2019-01",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebc-2019-02",
@@ -2066,11 +2070,13 @@
     "id": "ebc-2019-05",
     "y": 2019,
     "n": 5,
-    "a": "seres_vivos",
+    "a": "ensenanza",
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2019-05.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebc-r2019-05",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebc-2019-06",
@@ -2262,7 +2268,7 @@
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2019-16.webp"],
     "v": "ok",
-    "s": "En un 7°Básico, durante la planificación de su clase, un profesor ha planteado el objetivo de clasificar\nlas propiedades de la materia.\nAl realizar una lluvia de ideas en la actividad de cierre, detecta que los estudiantes confunden las\npropiedades generales de la materia con las propiedades específicas de esta.\n¿Cuál de las siguientes actividades le permitiría al profesor reorientar el trabajo de los estudiantes\npara que puedan distinguir estas propiedades?\nA A partir de un listado de propiedades de la materia, se pide a los estudiantes que las clasifiquen\ncomo físicas o químicas y den un ejemplo para cada una de ellas.",
+    "s": "En un 7°Básico, durante la planificación de su clase, un profesor ha planteado el objetivo de clasificar las propiedades de la materia.\nAl realizar una lluvia de ideas en la actividad de cierre, detecta que los estudiantes confunden las propiedades generales de la materia con las propiedades específicas de esta.\n¿Cuál de las siguientes actividades le permitiría al profesor reorientar el trabajo de los estudiantes para que puedan distinguir estas propiedades?",
     "o": [
       "A partir de un listado de propiedades de la materia, se pide a los estudiantes que las clasifiquen como físicas o químicas y den un ejemplo para cada una de ellas.",
       "A partir de una actividad experimental, se pide a los estudiantes que determinen el volumen, la conductividad y la densidad de distintas sustancias y luego las comparen.",
@@ -2281,7 +2287,7 @@
     "c": 3,
     "img": ["/ecep/eb-ciencias/q/2019-17.webp"],
     "v": "ok",
-    "s": "Un profesor de 7°Básico ha planteado el siguiente objetivo para su clase: “Explicar el comportamiento de los gases en relación con la ley de Boyle”.\n¿Qué conocimiento es imprescindible que dominen previamente los estudiantes para poder comprender este contenido?",
+    "s": "Un profesor de 7°Básico ha planteado el siguiente objetivo para su clase: “Explicar el comportamiento de los gases en relación con la ley de Boyle”.\n¿Qué conocimiento es <u>imprescindible</u> que dominen previamente los estudiantes para poder comprender este contenido?",
     "o": [
       "Las propiedades de la materia.",
       "La energía cinética de los gases.",
@@ -2474,7 +2480,7 @@
     "id": "ebc-2019-27",
     "y": 2019,
     "n": 27,
-    "a": "seres_vivos",
+    "a": "fuerza",
     "m": "t",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2019-27.webp"],
@@ -2579,12 +2585,12 @@
     "id": "ebc-2019-33",
     "y": 2019,
     "n": 33,
-    "a": "fuerza",
+    "a": "tierra",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2019-33.webp"],
     "v": "ok",
-    "s": "¿Cuál de los siguientes fenómenos meteorológicos se relaciona directamente con la latitud?",
+    "s": "¿Cuál de los siguientes fenómenos meteorológicos se relaciona <u>directamente</u> con la latitud?",
     "o": ["Vientos.", "Insolación.", "Humedad.", "Presión atmosférica."],
     "g": "ebc-r2019-33",
     "rep": [2019, 2020]
@@ -2614,7 +2620,7 @@
     "id": "ebc-2019-35",
     "y": 2019,
     "n": 35,
-    "a": "fuerza",
+    "a": "tierra",
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-ciencias/q/2019-35.webp"],
@@ -2673,7 +2679,7 @@
     "id": "ebc-2019-38",
     "y": 2019,
     "n": 38,
-    "a": "fuerza",
+    "a": "ambiente",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2019-38.webp"],
@@ -2711,7 +2717,7 @@
     "id": "ebc-2019-40",
     "y": 2019,
     "n": 40,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "h",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2019-40.webp"],
@@ -2737,7 +2743,7 @@
     "c": 3,
     "img": ["/ecep/eb-ciencias/q/2019-41.webp"],
     "v": "ok",
-    "s": "En relación con los componentes celulares, ¿cuál de las siguientes estructuras está presente exclusivamente en las células animales?",
+    "s": "En relación con los componentes celulares, ¿cuál de las siguientes estructuras está presente <u>exclusivamente</u> en las células animales?",
     "o": [
       "Estructura semipermeable que permite el intercambio con el medio.",
       "Conjunto de sacos membranosos responsables de la síntesis de lípidos.",
@@ -2784,7 +2790,7 @@
     "id": "ebc-2019-44",
     "y": 2019,
     "n": 44,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2019-44.webp"],
@@ -2864,7 +2870,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ciencias/q/2019-48.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebc-r2019-48",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebc-2019-49",
@@ -2889,7 +2897,7 @@
     "id": "ebc-2019-50",
     "y": 2019,
     "n": 50,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2019-50.webp"],
@@ -2924,7 +2932,7 @@
     "id": "ebc-2019-52",
     "y": 2019,
     "n": 52,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2019-52.webp"],
@@ -2967,7 +2975,7 @@
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2019-54.webp"],
     "v": "ok",
-    "s": "(*) El calostro es una sustancia producida por las glándulas mamarias durante la preñez y finaliza pocos días después del parto. Se caracteriza por ser rico en nutrientes (por ejemplo, proteínas) y anticuerpos.\nA partir de los resultados obtenidos, ¿cuál de las siguientes opciones plantea una conclusión de esta\ninvestigación?\nA Entre más temprana sea la alimentación con calostro después del nacimiento, menor es la\nmortalidad de las novillas.",
+    "s": "(*) El calostro es una sustancia producida por las glándulas mamarias durante la preñez y finaliza pocos días después del parto. Se caracteriza por ser rico en nutrientes (por ejemplo, proteínas) y anticuerpos.\nA partir de los resultados obtenidos, ¿cuál de las siguientes opciones plantea una conclusión de esta investigación?",
     "o": [
       "Entre más temprana sea la alimentación con calostro después del nacimiento, menor es la mortalidad de las novillas.",
       "El calostro suministrado a las novillas 24 horas después de nacer es el que contiene mayor concentración de anticuerpos G.",
@@ -2975,7 +2983,7 @@
       "Después de transcurridas algunas horas de alimentación con calostro, la concentración de anticuerpos G en el plasma de las novillas se mantiene constante hasta que se finaliza el tiempo de medición."
     ],
     "ie": ["/ecep/eb-ciencias/f/2019-54.webp"],
-    "pre": "Un grupo de científicos realizó una investigación para evaluar cómo afecta en la transferencia de anticuerpos G la cantidad de calostro(∗) suministrado a novillas y el momento en el cual fueron\nalimentadas por primera vez. Los pasos de la investigación fueron los siguientes:\n- A un grupo (A) de novillas se las comenzó a alimentar con calostro inmediatamente después de nacer y a otro grupo (B), doce horas después del nacimiento. Luego, se les mantuvo la alimentación cada doce horas. - Cada uno de estos grupos se subdividió en tres subgrupos, variando la masa de calostro con el que se alimentó a las novillas. - Se midió la concentración de anticuerpos G en el plasma sanguíneo en cada uno de los subgrupos y se relacionaron estas concentraciones con la inmunidad transferida y la mortalidad de las novillas.\nEn el siguiente gráfico se muestran los resultados obtenidos:",
+    "pre": "Un grupo de científicos realizó una investigación para evaluar cómo afecta en la transferencia de anticuerpos G la cantidad de calostro(∗) suministrado a novillas y el momento en el cual fueron alimentadas por primera vez. Los pasos de la investigación fueron los siguientes:\n- A un grupo (A) de novillas se las comenzó a alimentar con calostro inmediatamente después de nacer y a otro grupo (B), doce horas después del nacimiento. Luego, se les mantuvo la alimentación cada doce horas. - Cada uno de estos grupos se subdividió en tres subgrupos, variando la masa de calostro con el que se alimentó a las novillas. - Se midió la concentración de anticuerpos G en el plasma sanguíneo en cada uno de los subgrupos y se relacionaron estas concentraciones con la inmunidad transferida y la mortalidad de las novillas.\nEn el siguiente gráfico se muestran los resultados obtenidos:",
     "g": "ebc-r2019-54",
     "rep": [2019, 2020]
   },
@@ -3056,11 +3064,13 @@
     "id": "ebc-2020-01",
     "y": 2020,
     "n": 1,
-    "a": "seres_vivos",
+    "a": "ensenanza",
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2020-01.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebc-r2019-01",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebc-2020-02",
@@ -3125,11 +3135,13 @@
     "id": "ebc-2020-05",
     "y": 2020,
     "n": 5,
-    "a": "seres_vivos",
+    "a": "ensenanza",
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2020-05.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebc-r2019-05",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebc-2020-06",
@@ -3140,7 +3152,7 @@
     "c": 2,
     "img": ["/ecep/eb-ciencias/q/2020-06.webp"],
     "v": "ok",
-    "s": "Una profesora desea evaluar el siguiente objetivo de aprendizaje:\nExplicar que los seres vivos están formados por una o más células y que estas se organizan en tejidos, órganos y sistemas.\n¿Cuál de los siguientes indicadores de aprendizaje de los estudiantes está directamente relacionado con el objetivo que se desea evaluar?",
+    "s": "Una profesora desea evaluar el siguiente objetivo de aprendizaje:\nExplicar que los seres vivos están formados por una o más células y que estas se organizan en tejidos, órganos y sistemas.\n¿Cuál de los siguientes indicadores de aprendizaje de los estudiantes está <u>directamente</u> relacionado con el objetivo que se desea evaluar?",
     "o": [
       "Describen tejidos celulares de diferentes sistemas del cuerpo humano.",
       "Comprenden que toda célula proviene de otra célula preexistente.",
@@ -3332,7 +3344,7 @@
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2020-16.webp"],
     "v": "ok",
-    "s": "En un 7°Básico, durante la planificación de su clase, un profesor ha planteado el objetivo de clasificar\nlas propiedades de la materia.\nAl realizar una lluvia de ideas en la actividad de cierre, detecta que los estudiantes confunden las\npropiedades generales de la materia con las propiedades específicas de esta.\n¿Cuál de las siguientes actividades le permitiría al profesor reorientar el trabajo de los estudiantes\npara que puedan distinguir estas propiedades?\nA A partir de un listado de propiedades de la materia, se pide a los estudiantes que las clasifiquen\ncomo físicas o químicas y den un ejemplo para cada una de ellas.",
+    "s": "En un 7°Básico, durante la planificación de su clase, un profesor ha planteado el objetivo de clasificar las propiedades de la materia.\nAl realizar una lluvia de ideas en la actividad de cierre, detecta que los estudiantes confunden las propiedades generales de la materia con las propiedades específicas de esta.\n¿Cuál de las siguientes actividades le permitiría al profesor reorientar el trabajo de los estudiantes para que puedan distinguir estas propiedades?",
     "o": [
       "A partir de un listado de propiedades de la materia, se pide a los estudiantes que las clasifiquen como físicas o químicas y den un ejemplo para cada una de ellas.",
       "A partir de una actividad experimental, se pide a los estudiantes que determinen el volumen, la conductividad y la densidad de distintas sustancias y luego las comparen.",
@@ -3351,7 +3363,7 @@
     "c": 3,
     "img": ["/ecep/eb-ciencias/q/2020-17.webp"],
     "v": "ok",
-    "s": "Un profesor de 7°Básico ha planteado el siguiente objetivo para su clase: “Explicar el comportamiento de los gases en relación con la ley de Boyle”.\n¿Qué conocimiento es imprescindible que dominen previamente los estudiantes para poder comprender este contenido?",
+    "s": "Un profesor de 7°Básico ha planteado el siguiente objetivo para su clase: “Explicar el comportamiento de los gases en relación con la ley de Boyle”.\n¿Qué conocimiento es <u>imprescindible</u> que dominen previamente los estudiantes para poder comprender este contenido?",
     "o": [
       "Las propiedades de la materia.",
       "La energía cinética de los gases.",
@@ -3506,11 +3518,13 @@
     "id": "ebc-2020-25",
     "y": 2020,
     "n": 25,
-    "a": "seres_vivos",
+    "a": "fuerza",
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-ciencias/q/2020-25.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebc-r2017-26",
+    "rep": [2017, 2020]
   },
   {
     "id": "ebc-2020-26",
@@ -3535,7 +3549,7 @@
     "id": "ebc-2020-27",
     "y": 2020,
     "n": 27,
-    "a": "seres_vivos",
+    "a": "fuerza",
     "m": "t",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2020-27.webp"],
@@ -3639,12 +3653,12 @@
     "id": "ebc-2020-33",
     "y": 2020,
     "n": 33,
-    "a": "fuerza",
+    "a": "tierra",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2020-33.webp"],
     "v": "ok",
-    "s": "¿Cuál de los siguientes fenómenos meteorológicos se relaciona directamente con la latitud?",
+    "s": "¿Cuál de los siguientes fenómenos meteorológicos se relaciona <u>directamente</u> con la latitud?",
     "o": ["Vientos.", "Insolación.", "Humedad.", "Presión atmosférica."],
     "g": "ebc-r2019-33",
     "rep": [2019, 2020]
@@ -3726,7 +3740,7 @@
     "id": "ebc-2020-38",
     "y": 2020,
     "n": 38,
-    "a": "fuerza",
+    "a": "ambiente",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2020-38.webp"],
@@ -3764,7 +3778,7 @@
     "id": "ebc-2020-40",
     "y": 2020,
     "n": 40,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "h",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2020-40.webp"],
@@ -3790,7 +3804,7 @@
     "c": 3,
     "img": ["/ecep/eb-ciencias/q/2020-41.webp"],
     "v": "ok",
-    "s": "En relación con los componentes celulares, ¿cuál de las siguientes estructuras está presente exclusivamente en las células animales?",
+    "s": "En relación con los componentes celulares, ¿cuál de las siguientes estructuras está presente <u>exclusivamente</u> en las células animales?",
     "o": [
       "Estructura semipermeable que permite el intercambio con el medio.",
       "Conjunto de sacos membranosos responsables de la síntesis de lípidos.",
@@ -3861,7 +3875,7 @@
     "id": "ebc-2020-45",
     "y": 2020,
     "n": 45,
-    "a": "fuerza",
+    "a": "seres_vivos",
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-ciencias/q/2020-45.webp"],
@@ -3920,7 +3934,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-ciencias/q/2020-48.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebc-r2019-48",
+    "rep": [2019, 2020]
   },
   {
     "id": "ebc-2020-49",
@@ -3945,7 +3961,7 @@
     "id": "ebc-2020-50",
     "y": 2020,
     "n": 50,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2020-50.webp"],
@@ -3980,7 +3996,7 @@
     "id": "ebc-2020-52",
     "y": 2020,
     "n": 52,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2020-52.webp"],
@@ -4025,7 +4041,7 @@
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2020-54.webp"],
     "v": "ok",
-    "s": "(*) El calostro es una sustancia producida por las glándulas mamarias durante la preñez y finaliza pocos días después del parto. Se caracteriza por ser rico en nutrientes (por ejemplo, proteínas) y anticuerpos.\nA partir de los resultados obtenidos, ¿cuál de las siguientes opciones plantea una conclusión de esta\ninvestigación?\nA Entre más temprana sea la alimentación con calostro después del nacimiento, menor es la\nmortalidad de las novillas.",
+    "s": "(*) El calostro es una sustancia producida por las glándulas mamarias durante la preñez y finaliza pocos días después del parto. Se caracteriza por ser rico en nutrientes (por ejemplo, proteínas) y anticuerpos.\nA partir de los resultados obtenidos, ¿cuál de las siguientes opciones plantea una conclusión de esta investigación?",
     "o": [
       "Entre más temprana sea la alimentación con calostro después del nacimiento, menor es la mortalidad de las novillas.",
       "El calostro suministrado a las novillas 24 horas después de nacer es el que contiene mayor concentración de anticuerpos G.",
@@ -4033,7 +4049,7 @@
       "Después de transcurridas algunas horas de alimentación con calostro, la concentración de anticuerpos G en el plasma de las novillas se mantiene constante hasta que se finaliza el tiempo de medición."
     ],
     "ie": ["/ecep/eb-ciencias/f/2020-54.webp"],
-    "pre": "Un grupo de científicos realizó una investigación para evaluar cómo afecta en la transferencia de anticuerpos G la cantidad de calostro(∗) suministrado a novillas y el momento en el cual fueron\nalimentadas por primera vez. Los pasos de la investigación fueron los siguientes:\n- A un grupo (A) de novillas se las comenzó a alimentar con calostro inmediatamente después de nacer y a otro grupo (B), doce horas después del nacimiento. Luego, se les mantuvo la alimentación cada doce horas. - Cada uno de estos grupos se subdividió en tres subgrupos, variando la masa de calostro con el que se alimentó a las novillas. - Se midió la concentración de anticuerpos G en el plasma sanguíneo en cada uno de los subgrupos y se relacionaron estas concentraciones con la inmunidad transferida y la mortalidad de las novillas.\nEn el siguiente gráfico se muestran los resultados obtenidos:",
+    "pre": "Un grupo de científicos realizó una investigación para evaluar cómo afecta en la transferencia de anticuerpos G la cantidad de calostro(∗) suministrado a novillas y el momento en el cual fueron alimentadas por primera vez. Los pasos de la investigación fueron los siguientes:\n- A un grupo (A) de novillas se las comenzó a alimentar con calostro inmediatamente después de nacer y a otro grupo (B), doce horas después del nacimiento. Luego, se les mantuvo la alimentación cada doce horas. - Cada uno de estos grupos se subdividió en tres subgrupos, variando la masa de calostro con el que se alimentó a las novillas. - Se midió la concentración de anticuerpos G en el plasma sanguíneo en cada uno de los subgrupos y se relacionaron estas concentraciones con la inmunidad transferida y la mortalidad de las novillas.\nEn el siguiente gráfico se muestran los resultados obtenidos:",
     "g": "ebc-r2019-54",
     "rep": [2019, 2020]
   },
@@ -4163,7 +4179,7 @@
     "o": [
       "Máquina que transforma la materia orgánica en energía.",
       "Estructura que permite que se mantenga un orden dentro de la fábrica.",
-      "Centro de control que posee la información de la fábrica y dirige lo que sucede en ella,",
+      "Centro de control que posee la información de la fábrica y dirige lo que sucede en ella.",
       "Máquina que marca productos para que sean llevados fuera de la fábrica."
     ]
   },
@@ -4209,7 +4225,7 @@
     "o": [
       "Son sintetizadas en el aparato de Golgi. Posteriormente, transportadas en vesículas al RER, donde son modificadas y empaquetadas en vacuolas que se fusionan con la membrana plasmática y son liberadas por exocitosis.",
       "Son sintetizadas en el REL. Posteriormente, transportadas en vesículas al aparato de Golgi, donde son modificadas y empaquetadas en vesículas de secreción que se fusionan con la membrana plasmática y son liberadas por exocitosis.",
-      "Son sintetizadas por ribosomas libres en el citosol, Posteriormente, entran al aparato de Golgi, donde son modificadas y empaquetadas en vesículas de secreción que se fusionan con la membrana plasmática, liberando las enzimas por exocitosis.",
+      "Son sintetizadas por ribosomas libres en el citosol. Posteriormente, entran al aparato de Golgi, donde son modificadas y empaquetadas en vesículas de secreción que se fusionan con la membrana plasmática, liberando las enzimas por exocitosis.",
       "Son sintetizadas en el RER. Posteriormente, transportadas en vesículas al aparato de Golgi, donde son modificadas y empaquetadas en vesículas de secreción que se fusionan con la membrana plasmática, liberando las enzimas por exocitosis."
     ]
   },
@@ -4279,7 +4295,7 @@
     "o": [
       "Actividad experimental en la que los estudiantes, al interior de la sala, toquen con la mano un trozo de madera, otro de metal y otro de plástico, y registren cuál sienten más frío y más caliente. Luego, miden y registran la temperatura de los mismos materiales, de manera que comprueben el flujo de calor.",
       "Actividad experimental en la que exista flujo de calor entre dos vasos con agua a distinta temperatura, demostrando lo que ocurre con dicho flujo cuando uno de los vasos se cubre con un calcetín de lana natural.",
-      "Actividad experimental en la que expongan tres vasos con agua a 10 *C: uno al sol, otro a un mechero y el último junto a un vaso con agua a 70 *C, Luego, toman el tiempo que demoran en alcanzar los 15 *C, de manera que comprueben el flujo de calor.",
+      "Actividad experimental en la que expongan tres vasos con agua a 10 °C: uno al sol, otro a un mechero y el último junto a un vaso con agua a 70 °C. Luego, toman el tiempo que demoran en alcanzar los 15 °C, de manera que comprueben el flujo de calor.",
       "Actividad experimental en la que expongan una pinza de acero y otra de aluminio a la llama de un mechero y luego, utilizando un termómetro, registren la temperatura de cada una, de manera que comprueben el flujo de calor."
     ]
   },
@@ -4315,7 +4331,7 @@
     "o": [
       "Forman diferentes compuestos químicos a partir de la elección de dos o más elementos.",
       "Determinan la cantidad total de átomos que participan en una reacción química.",
-      "Relacionan la masa de los elementos en un compuesto con la masa total de este,",
+      "Relacionan la masa de los elementos en un compuesto con la masa total de este.",
       "Determinan la masa de un elemento presente en tres compuestos distintos de igual masa."
     ],
     "g": "ebc-r2021-10",
@@ -4380,11 +4396,13 @@
     "id": "ebc-2021-14",
     "y": 2021,
     "n": 14,
-    "a": "seres_vivos",
+    "a": "razonamiento",
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2021-14.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebc-r2021-14",
+    "rep": [2021, 2022]
   },
   {
     "id": "ebc-2021-15",
@@ -4397,10 +4415,10 @@
     "v": "ok",
     "s": "¿Qué diseño experimental respondería al problema de investigación planteado por el grupo de científicos?",
     "o": [
-      "Incubar micelios de Trichoderma spp y del hongo fitopatógeno en una cápsula de Petri durante 20 días seguidos a una temperatura de 25 *C. Finalmente, determinar el efecto de Trichoderma spp al crecimiento del hongo fitopatógeno.",
-      "Colocar diferentes cepas de Trichoderma spp en diferentes cápsulas de Petri y permitir su crecimiento a 25 *C; luego, agregar a una de las cápsulas el hongo fitopatógeno. Finalmente, determinar el crecimiento de Trichoderma spp y del hongo fitopatógeno.",
-      "Incubar una cepa de Trichoderma spp en una cápsula de Petri y permitir su crecimiento hasta cubrir la superficie completa de la cápsula; luego, agregar el hongo fitopatógeno y exponerlo a una temperatura de 25 *C. Finalmente, determinar el crecimiento del hongo fitopatógeno.",
-      "Colocar en diferentes cápsulas de Petri micelios del hongo fitopatógeno e incubarlos a 25 *C, hasta que cubran totalmente la superficie de la cápsula; luego, agregar a cada cápsula una cepa diferente de Trichoderma spp. Finalmente, determinar el crecimiento del hongo fitopatógeno."
+      "Incubar micelios de Trichoderma spp y del hongo fitopatógeno en una cápsula de Petri durante 20 días seguidos a una temperatura de 25 °C. Finalmente, determinar el efecto de Trichoderma spp al crecimiento del hongo fitopatógeno.",
+      "Colocar diferentes cepas de Trichoderma spp en diferentes cápsulas de Petri y permitir su crecimiento a 25 °C; luego, agregar a una de las cápsulas el hongo fitopatógeno. Finalmente, determinar el crecimiento de Trichoderma spp y del hongo fitopatógeno.",
+      "Incubar una cepa de Trichoderma spp en una cápsula de Petri y permitir su crecimiento hasta cubrir la superficie completa de la cápsula; luego, agregar el hongo fitopatógeno y exponerlo a una temperatura de 25 °C. Finalmente, determinar el crecimiento del hongo fitopatógeno.",
+      "Colocar en diferentes cápsulas de Petri micelios del hongo fitopatógeno e incubarlos a 25 °C, hasta que cubran totalmente la superficie de la cápsula; luego, agregar a cada cápsula una cepa diferente de Trichoderma spp. Finalmente, determinar el crecimiento del hongo fitopatógeno."
     ],
     "ie": ["/ecep/eb-ciencias/f/2021-15.webp"],
     "pre": "En los cultivos agrícolas existe un hongo fitopatógeno que produce la pudrición de las raíces. Para combatirlo, se pueden utilizar agentes biológicos, dentro de los cuales se encuentran las diferentes cepas del hongo Trichoderma spp.\nA partir de la información anterior, un grupo de científicos ha planteado la siguiente pregunta de investigación:"
@@ -4431,7 +4449,7 @@
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2021-17.webp"],
     "v": "ok",
-    "s": "Un grupo de científicas llevó a cabo una investigación cuyo propósito es determinar los efectos protectores del ácido fólico sobre el timo de ratas con síndrome alcohólico fetal experimental. El procedimiento realizado fue el siguiente:\nSe utilizaron 24 ratas Wistar juveniles y gestantes, divididas en tres grupos, formados por ocho ratas cada uno:\n= Grupo A: se les suministró etanol al 40% a razón de 5 g/kg de peso corporal y ácido fólico 400 Hg/kg de peso corporal por día.\n= Grupo B: se les suministró ácido fólico diluido en agua a razón de 400 ug/kg de peso corporal por día.\n= Grupo C: se les suministró agua mediante el mismo procedimiento que al resto de los grupos.\nEl tratamiento se extendió durante toda la gestación hasta el parto. Se tomaron dos crías por cada madre y se les practicó la eutanasia a los 35 días de vida posnatal. Se les extrajo el timo y se obtuvieron cortes de 4 micrómetros, los cuales se colorearon. Utilizando un programa digital para morfometría, midieron las áreas de la corteza y médula del timo, así como la relación entre ambas variables. Finalmente, se compararon las muestras recogidas de los individuos de todos los grupos.\n¿Qué modificación se podría efectuar en el diseño experimental realizado por las científicas, para obtener resultados más concluyentes?",
+    "s": "Un grupo de científicas llevó a cabo una investigación cuyo propósito es determinar los efectos protectores del ácido fólico sobre el timo de ratas con síndrome alcohólico fetal experimental. El procedimiento realizado fue el siguiente:\nSe utilizaron 24 ratas Wistar juveniles y gestantes, divididas en tres grupos, formados por ocho ratas cada uno:\n• Grupo A: se les suministró etanol al 40% a razón de 5 g/kg de peso corporal y ácido fólico 400 µg/kg de peso corporal por día.\n• Grupo B: se les suministró ácido fólico diluido en agua a razón de 400 µg/kg de peso corporal por día.\n• Grupo C: se les suministró agua mediante el mismo procedimiento que al resto de los grupos.\nEl tratamiento se extendió durante toda la gestación hasta el parto. Se tomaron dos crías por cada madre y se les practicó la eutanasia a los 35 días de vida posnatal. Se les extrajo el timo y se obtuvieron cortes de 4 micrómetros, los cuales se colorearon. Utilizando un programa digital para morfometría, midieron las áreas de la corteza y médula del timo, así como la relación entre ambas variables. Finalmente, se compararon las muestras recogidas de los individuos de todos los grupos.\n¿Qué modificación se podría efectuar en el diseño experimental realizado por las científicas, para obtener resultados más concluyentes?",
     "o": [
       "Eliminar el grupo experimental tratado con ácido fólico.",
       "Establecer un cuarto grupo experimental tratado solo con etanol.",
@@ -4546,12 +4564,12 @@
     "id": "ebc-2021-24",
     "y": 2021,
     "n": 24,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "t",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2021-24.webp"],
     "v": "ok",
-    "s": "Considerando que los componentes del humo del tabaco mencionados a continuación pueden causar la muerte de las personas por envenenamiento, ¿cuál de las siguientes sustancias es la principal responsable de reducir el nivel de oxígeno arterial?",
+    "s": "Considerando que los componentes del humo del tabaco mencionados a continuación pueden causar la muerte de las personas por envenenamiento, ¿cuál de las siguientes sustancias es la <u>principal</u> responsable de reducir el nivel de oxígeno arterial?",
     "o": ["Monóxido de carbono.", "Alquitrán.", "Dióxido de carbono.", "Nicotina."]
   },
   {
@@ -4594,7 +4612,7 @@
     "id": "ebc-2021-27",
     "y": 2021,
     "n": 27,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2021-27.webp"],
@@ -4604,7 +4622,7 @@
       "Liberación del oxígeno presente en el dióxido de carbono.",
       "Ruptura de la molécula de agua con liberación de oxígeno.",
       "Unión del dióxido de carbono con el agua para formar glucosa y oxígeno.",
-      "Ruptura de la molécula de NADPH con obtención de energía."
+      "Ruptura de la molécula de NADPH₂ con obtención de energía."
     ],
     "g": "ebc-r2021-27",
     "rep": [2021, 2022]
@@ -4618,7 +4636,7 @@
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2021-28.webp"],
     "v": "ok",
-    "s": "Fuente: NOAA, 2016,\nConsiderando la tabla anterior, ¿cuál de las siguientes afirmaciones describe mejor el efecto que tiene la actividad humana en las concentraciones de GEl?",
+    "s": "Fuente: NOAA, 2016.\nConsiderando la tabla anterior, ¿cuál de las siguientes afirmaciones describe <u>mejor</u> el efecto que tiene la actividad humana en las concentraciones de GEI?",
     "o": [
       "El mayor incremento porcentual de GEI se debe principalmente al uso de combustibles fósiles, el cual se acrecentó con el inicio de la Revolución Industrial.",
       "El mayor incremento porcentual de GEI se debe al aumento de la población mundial que ha modificado los patrones de consumo, acrecentando la actividad ganadera.",
@@ -4626,7 +4644,7 @@
       "El mayor incremento porcentual de GEI se debe principalmente a la transformación de grandes extensiones de bosque para asentamientos humanos, en forma de ciudades y pueblos."
     ],
     "ie": ["/ecep/eb-ciencias/f/2021-28.webp"],
-    "pre": "Observe la siguiente tabla que muestra la evolución de la concentración de gases de efecto invernadero (GE!) en el tiempo:\nConcentración de gases de efecto invernadero (GEI) en la atmósfera"
+    "pre": "Observe la siguiente tabla que muestra la evolución de la concentración de gases de efecto invernadero (GEI) en el tiempo:\nConcentración de gases de efecto invernadero (GEI) en la atmósfera"
   },
   {
     "id": "ebc-2021-29",
@@ -4700,7 +4718,7 @@
     "id": "ebc-2021-33",
     "y": 2021,
     "n": 33,
-    "a": "seres_vivos",
+    "a": "fuerza",
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2021-33.webp"],
@@ -4710,7 +4728,7 @@
     "id": "ebc-2021-34",
     "y": 2021,
     "n": 34,
-    "a": "materia",
+    "a": "fuerza",
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-ciencias/q/2021-34.webp"],
@@ -4753,7 +4771,7 @@
     "v": "ok",
     "s": "De acuerdo con la liberación y absorción de energía durante los cambios de estado, ¿con qué procesos se relacionan los cambios indicados con los números 1 y 2?",
     "o": [
-      "En 1, el proceso es endotérmico, es decir, el agua en estado sólido absorbe calor, En 2, el proceso es exotérmico, es decir, el agua gaseosa libera calor.",
+      "En 1, el proceso es endotérmico, es decir, el agua en estado sólido absorbe calor. En 2, el proceso es exotérmico, es decir, el agua gaseosa libera calor.",
       "Ambos son procesos exótermicos, ya que para que ocurran necesitan liberar calor.",
       "Ambos son procesos endotérmicos, ya que para que ocurran necesitan absorber calor.",
       "Ambos son procesos exótermicos, ya que para que ocurran necesitan absorber calor."
@@ -4774,7 +4792,7 @@
     "v": "ok",
     "s": "De acuerdo con el esquema anterior, ¿qué función cumple la estructura indicada con la letra “y”?",
     "o": [
-      "Su ministra energía eléctrica al circuito.",
+      "Suministra energía eléctrica al circuito.",
       "Permite o interrumpe el flujo de corriente eléctrica.",
       "Transforma la energía eléctrica en otro tipo de energía, por ejemplo, lumínica.",
       "Conecta los distintos elementos del circuito, permitiendo el flujo de corriente eléctrica."
@@ -4831,7 +4849,7 @@
     "id": "ebc-2021-41",
     "y": 2021,
     "n": 41,
-    "a": "fuerza",
+    "a": "tierra",
     "m": "t",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2021-41.webp"],
@@ -4873,7 +4891,7 @@
     "s": "Una profesora se encuentra trabajando la unidad Calor y Energía con un 8° Básico. Para una de las clases planifica una actividad experimental cuyo objetivo es que los estudiantes demuestren que el calor absorbido depende del calor específico de cada sustancia.\n¿Cuál de los siguientes procedimientos experimentales es pertinente para abordar el objetivo propuesto?",
     "o": [
       "Calentar iguales masas de agua y de glicerina en distintos vasos de precipitado y medir la temperatura inicial y la temperatura final al cabo de un tiempo dado.",
-      "Agregar 50 mL de agua a 90 *C a dos vasos del mismo tamaño, uno de vidrio y otro de plumavit, y medir el tiempo que demoran en disminuir la temperatura del agua a 25 *C.",
+      "Agregar 50 mL de agua a 90 °C a dos vasos del mismo tamaño, uno de vidrio y otro de plumavit, y medir el tiempo que demoran en disminuir la temperatura del agua a 25 °C.",
       "Calentar 50 mL de agua pura y 50 mL de agua con sal en distintos vasos de precipitado y medir el tiempo que demora el agua pura y el agua con sal en alcanzar el punto de ebullición.",
       "Calentar en un mechero una cuchara de metal y luego colocarla en un vaso con agua a temperatura ambiente y medir la temperatura del agua cada 20 segundos hasta que se mantenga constante."
     ]
@@ -4942,7 +4960,7 @@
     "v": "ok",
     "s": "En un 8° Básico, un profesor ha realizado una evaluación sobre el átomo y la formación de iones. Los resultados determinan que un porcentaje importante de los estudiantes cree que la formación de cationes se produce debido a que el átomo agrega o “gana” protones.\n¿Qué actividad puede plantear el profesor a sus estudiantes para propiciar una correcta comprensión de la formación de cationes?",
     "o": [
-      "Pedir a los estudiantes que a partir del número atómico (Z) y el número másico (A), determinen la cantidad de protones, electrones y neutrones de distintos ¡ones.",
+      "Pedir a los estudiantes que a partir del número atómico (Z) y el número másico (A), determinen la cantidad de protones, electrones y neutrones de distintos iones.",
       "Solicitar a los estudiantes que elaboren, junto con el profesor, una tabla con el número de protones, electrones y neutrones de diferentes cationes y aniones.",
       "Pedir a los estudiantes que elaboren en la pizarra un esquema conceptual que relacione los siguientes conceptos: núcleo, corteza, electrones, protones, neutrones, iones, cationes y aniones.",
       "Solicitar a los estudiantes que comparen la estructura de un átomo de sodio en estado neutro con la estructura del sodio como ion, atendiendo al número de protones, electrones y neutrones de cada uno."
@@ -4957,15 +4975,15 @@
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2022-06.webp"],
     "v": "ok",
-    "s": "Www Íao.org\nAl escuchar las respuestas de los estudiantes, la profesora detecta que responden a partir de una lectura directa de los resultados o estableciendo conclusiones.\n¿Cuál de las siguientes preguntas formulada por la profesora a los estudiantes permite promover la elaboración de inferencias a partir del análisis del gráfico anterior?",
+    "s": "Al escuchar las respuestas de los estudiantes, la profesora detecta que responden a partir de una lectura directa de los resultados o estableciendo conclusiones.\n¿Cuál de las siguientes preguntas formulada por la profesora a los estudiantes permite promover la elaboración de inferencias a partir del análisis del gráfico anterior?",
     "o": [
       "¿Por qué el hielo flota sobre el agua en estado líquido?",
       "¿Cómo cambia la densidad del agua a medida que va aumentando la temperatura?",
       "¿Qué relación existe entre la temperatura del agua y su densidad?",
-      "¿Qué ocurre con la densidad del agua sobre los 4 *C, al aumentar la temperatura?"
+      "¿Qué ocurre con la densidad del agua sobre los 4 °C, al aumentar la temperatura?"
     ],
     "ie": ["/ecep/eb-ciencias/f/2022-06.webp"],
-    "pre": "Una profesora se encuentra trabajando con un 8° Básico, en la unidad de Temperatura y Calor, el planteamiento de inferencias. En este contexto, les solicita realizar inferencias a partir del análisis de los resultados que se presentan en el siguiente gráfico:\nDensidad"
+    "pre": "Una profesora se encuentra trabajando con un 8° Básico, en la unidad de Temperatura y Calor, el planteamiento de inferencias. En este contexto, les solicita realizar inferencias a partir del análisis de los resultados que se presentan en el siguiente gráfico:"
   },
   {
     "id": "ebc-2022-07",
@@ -4990,7 +5008,7 @@
     "id": "ebc-2022-08",
     "y": 2022,
     "n": 8,
-    "a": "seres_vivos",
+    "a": "ensenanza",
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2022-08.webp"],
@@ -5042,7 +5060,7 @@
     "s": "Un profesor de 7° Básico se encuentra planificando, para la unidad Fuerza, una clase cuyo objetivo es explicar de manera conceptual la fuerza de un resorte, o ley de Hooke.\n¿Cuál de los siguientes aprendizajes previos es necesario que los estudiantes hayan adquirido para comprender esta ley?",
     "o": [
       "Representación de la magnitud, dirección y sentido de una fuerza.",
-      "Relación entre fuerza peso y deformación que experimenta un cuerpo,",
+      "Relación entre fuerza peso y deformación que experimenta un cuerpo.",
       "Distinción de la fuerza elástica o restauradora que experimentan algunos materiales.",
       "Reconocimiento de los efectos de la fuerza en la forma y movimiento de los cuerpos."
     ]
@@ -5176,11 +5194,13 @@
     "id": "ebc-2022-19",
     "y": 2022,
     "n": 19,
-    "a": "seres_vivos",
+    "a": "razonamiento",
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2022-19.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebc-r2021-14",
+    "rep": [2021, 2022]
   },
   {
     "id": "ebc-2022-20",
@@ -5208,7 +5228,7 @@
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2022-21.webp"],
     "v": "ok",
-    "s": "Una profesora le pide a sus estudiantes que pongan a prueba el siguiente protocolo experimental:\n= En la punta de la lengua de diez compañeros que tienen los ojos vendados, se colocan alternadamente dos gotas de jugo de limón, dos gotas de agua con sal, dos gotas de agua con azúcar y dos gotas de café sin azúcar y se le pide a cada uno que diga el gusto que percibe. = El procedimiento se repite en la parte posterior de la lengua y en los costados de esta.\n¿Cuál de las siguientes preguntas se responde con este diseño experimental?",
+    "s": "Una profesora le pide a sus estudiantes que pongan a prueba el siguiente protocolo experimental:\n• En la punta de la lengua de diez compañeros que tienen los ojos vendados, se colocan alternadamente dos gotas de jugo de limón, dos gotas de agua con sal, dos gotas de agua con azúcar y dos gotas de café sin azúcar y se le pide a cada uno que diga el gusto que percibe.\n• El procedimiento se repite en la parte posterior de la lengua y en los costados de esta.\n¿Cuál de las siguientes preguntas se responde con este diseño experimental?",
     "o": [
       "¿Se perciben los diferentes sabores en zonas particulares de la lengua?",
       "¿Se ubican los diferentes receptores del gusto en las papilas gustativas?",
@@ -5220,7 +5240,7 @@
     "id": "ebc-2022-22",
     "y": 2022,
     "n": 22,
-    "a": "razonamiento",
+    "a": "materia",
     "m": "h",
     "c": 3,
     "img": ["/ecep/eb-ciencias/q/2022-22.webp"],
@@ -5233,7 +5253,7 @@
       "Los átomos tienen un núcleo positivo muy pequeño en comparación con el tamaño total del átomo."
     ],
     "ie": ["/ecep/eb-ciencias/f/2022-22.webp"],
-    "pre": "En la figura se esquematiza uno de los experimentos realizados para averiguar más sobre la constitución de la materia. En él, se bombardea una delgada lámina de oro con partículas alfa (positivas), las cuales, luego de pasar por la lámina, chocan con una pantalla fosforescente y emiten un destello. Después de realizar varias veces la experiencia, se observó que algunas de las partículas cambiaban notablemente su dirección de movimiento, incluso rebotando en ángulos mayores de 90%,"
+    "pre": "En la figura se esquematiza uno de los experimentos realizados para averiguar más sobre la constitución de la materia. En él, se bombardea una delgada lámina de oro con partículas alfa (positivas), las cuales, luego de pasar por la lámina, chocan con una pantalla fosforescente y emiten un destello. Después de realizar varias veces la experiencia, se observó que algunas de las partículas cambiaban notablemente su dirección de movimiento, incluso rebotando en ángulos mayores de 90°."
   },
   {
     "id": "ebc-2022-23",
@@ -5244,7 +5264,7 @@
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2022-23.webp"],
     "v": "ok",
-    "s": "Un grupo de científicas llevó a cabo una investigación cuyo propósito era determinar los efectos protectores del ácido fólico sobre el timo de ratas con síndrome alcohólico fetal experimental. El procedimiento realizado fue el siguiente:\nSe utilizaron 24 ratas Wistar juveniles y gestantes, divididas en tres grupos, formados por ocho ratas cada uno:\n= Grupo A: se les suministró etanol al 40 % a razón de 5 g/kg de peso corporal y ácido fólico 400 Ug/kg de peso corporal por día.\n= Grupo B: se les suministró ácido fólico diluido en agua a razón de 400 Ug/kg de peso corporal por día.\n= Grupo C: se les suministró agua mediante el mismo procedimiento que al resto de los grupos.\nEl tratamiento se extendió durante toda la gestación hasta el parto. Se tomaron dos crías por cada madre y se les practicó la eutanasia a los 35 días de vida posnatal. Se les extrajo el timo y se obtuvieron cortes de 4 micrómetros, los cuales se colorearon. Utilizando un programa digital para morfometría, midieron las áreas de la corteza y médula del timo, así como la relación entre ambas variables. Finalmente, se compararon las muestras recogidas de los individuos de todos los grupos.\n¿Qué modificación se podría efectuar en el diseño experimental realizado por las científicas, para obtener resultados más concluyentes?",
+    "s": "Un grupo de científicas llevó a cabo una investigación cuyo propósito era determinar los efectos protectores del ácido fólico sobre el timo de ratas con síndrome alcohólico fetal experimental. El procedimiento realizado fue el siguiente:\nSe utilizaron 24 ratas Wistar juveniles y gestantes, divididas en tres grupos, formados por ocho ratas cada uno:\n• Grupo A: se les suministró etanol al 40 % a razón de 5 g/kg de peso corporal y ácido fólico 400 µg/kg de peso corporal por día.\n• Grupo B: se les suministró ácido fólico diluido en agua a razón de 400 µg/kg de peso corporal por día.\n• Grupo C: se les suministró agua mediante el mismo procedimiento que al resto de los grupos.\nEl tratamiento se extendió durante toda la gestación hasta el parto. Se tomaron dos crías por cada madre y se les practicó la eutanasia a los 35 días de vida posnatal. Se les extrajo el timo y se obtuvieron cortes de 4 micrómetros, los cuales se colorearon. Utilizando un programa digital para morfometría, midieron las áreas de la corteza y médula del timo, así como la relación entre ambas variables. Finalmente, se compararon las muestras recogidas de los individuos de todos los grupos.\n¿Qué modificación se podría efectuar en el diseño experimental realizado por las científicas, para obtener resultados más concluyentes?",
     "o": [
       "Eliminar el grupo experimental tratado con ácido fólico.",
       "Establecer un cuarto grupo experimental tratado solo con etanol.",
@@ -5292,23 +5312,23 @@
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2022-26.webp"],
     "v": "ok",
-    "s": "Cantidad de ATP consumido por la neurona.\nDe acuerdo con el análisis del gráfico anterior, ¿a través de qué tipo de transporte de membrana sale\nsodio al medio extracelular?",
+    "s": "De acuerdo con el análisis del gráfico anterior, ¿a través de qué tipo de transporte de membrana sale sodio al medio extracelular?",
     "o": ["Activo.", "Pasivo.", "Difusión.", "Mediado por canales."],
     "ie": ["/ecep/eb-ciencias/f/2022-26.webp"],
-    "pre": "Observe el siguiente gráfico: Cantidad de sodio transportado por una neurona/consumo de ATP."
+    "pre": "Observe el siguiente gráfico:"
   },
   {
     "id": "ebc-2022-27",
     "y": 2022,
     "n": 27,
-    "a": "fuerza",
+    "a": "seres_vivos",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2022-27.webp"],
     "v": "ok",
     "s": "¿Cómo se conduce el bolo alimenticio en la primera parte del tubo digestivo, luego de la fase oral de la deglución?",
     "o": [
-      "A'través de varias acciones voluntarias: el bolo es deglutido y la epiglotis tapona la faringe y el bolo es impulsado por el movimiento de las paredes de la laringe.",
+      "A través de varias acciones voluntarias: el bolo es deglutido y la epiglotis tapona la faringe y el bolo es impulsado por el movimiento de las paredes de la laringe.",
       "A través de varias acciones reflejas: se cierra el velo del paladar, la epiglotis tapona la laringe y el bolo es impulsado por el movimiento de las paredes del esófago.",
       "A través de varias acciones reflejas: se cierra el velo del paladar, la epiglotis tapona la faringe y el bolo es impulsado por el movimiento de las paredes del esófago.",
       "A través de varias acciones voluntarias: el bolo es deglutido y la epiglotis tapona la laringe que al mismo tiempo impulsa el bolo a lo largo de las paredes de la faringe."
@@ -5332,7 +5352,7 @@
     "id": "ebc-2022-29",
     "y": 2022,
     "n": 29,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-ciencias/q/2022-29.webp"],
@@ -5349,12 +5369,12 @@
     "id": "ebc-2022-30",
     "y": 2022,
     "n": 30,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-ciencias/q/2022-30.webp"],
     "v": "ok",
-    "s": "S0.-\n¿En cuál de las siguientes opciones se describen características de la respuesta fagocítica de los neutrófilos?",
+    "s": "¿En cuál de las siguientes opciones se describen características de la respuesta fagocítica de los neutrófilos?",
     "o": [
       "Es más rápida y más intensa ante una segunda exposición al mismo antígeno.",
       "Genera una reacción que se hace efectiva después de horas o días del contacto con el antígeno.",
@@ -5366,7 +5386,7 @@
     "id": "ebc-2022-31",
     "y": 2022,
     "n": 31,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-ciencias/q/2022-31.webp"],
@@ -5405,7 +5425,7 @@
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2022-33.webp"],
     "v": "ok",
-    "s": "De acuerdo con el análisis de los gráficos anteriores, ¿a qué eventos del ciclo menstrual corresponden\nlos gráficos 1, 2, 3 y 4, respectivamente?",
+    "s": "De acuerdo con el análisis de los gráficos anteriores, ¿a qué eventos del ciclo menstrual corresponden los gráficos 1, 2, 3 y 4, respectivamente?",
     "o": [
       "Desarrollo folicular - ovulación - menstruación - desarrollo del cuerpo lúteo.",
       "Desarrollo folicular - menstruación - desarrollo del cuerpo lúteo - ovulación.",
@@ -5413,7 +5433,7 @@
       "Menstruación - desarrollo folicular - ovulación - desarrollo del cuerpo lúteo."
     ],
     "ie": ["/ecep/eb-ciencias/f/2022-33.webp"],
-    "pre": "Analice los siguientes gráficos: [1] [2] [3] [4] % MÁXIMO % MÁXIMO % MÁXIMO % MÁXIMO"
+    "pre": "Analice los siguientes gráficos:"
   },
   {
     "id": "ebc-2022-34",
@@ -5438,7 +5458,7 @@
     "id": "ebc-2022-35",
     "y": 2022,
     "n": 35,
-    "a": "fuerza",
+    "a": "seres_vivos",
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-ciencias/q/2022-35.webp"],
@@ -5455,7 +5475,7 @@
     "id": "ebc-2022-36",
     "y": 2022,
     "n": 36,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2022-36.webp"],
@@ -5465,7 +5485,7 @@
       "Liberación del oxígeno presente en el dióxido de carbono.",
       "Ruptura de la molécula de agua con liberación de oxígeno.",
       "Unión del dióxido de carbono con el agua para formar glucosa y oxígeno.",
-      "Ruptura de la molécula de NADPHa con obtención de energía."
+      "Ruptura de la molécula de NADPH₂ con obtención de energía."
     ],
     "g": "ebc-r2021-27",
     "rep": [2021, 2022]
@@ -5479,10 +5499,10 @@
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2022-37.webp"],
     "v": "ok",
-    "s": "La gaviota común La rus dominicanus es uno de los depredadores de Concholepas concholepas (loco), un gastrópodo carnívoro que habita en las costas de Chile y que en estado adulto se alimenta principalmente de Perumytilus purpuratus (chorito) y picorocos de la especie Balanus laevis. Estas especies, a su vez, se alimentan de fitoplancton y zooplancton típicos de estas costas.\nConsiderando la información anterior, ¿cuál es una de las consecuencias más a corto plazo que provoca la sobreexplotación de Concholepas concholepas en el país?",
+    "s": "La gaviota común Larus dominicanus es uno de los depredadores de Concholepas concholepas (loco), un gastrópodo carnívoro que habita en las costas de Chile y que en estado adulto se alimenta principalmente de Perumytilus purpuratus (chorito) y picorocos de la especie Balanus laevis. Estas especies, a su vez, se alimentan de fitoplancton y zooplancton típicos de estas costas.\nConsiderando la información anterior, ¿cuál es una de las consecuencias más a corto plazo que provoca la sobreexplotación de Concholepas concholepas en el país?",
     "o": [
-      "Aumento de la densidad poblacional de Balanus laevis,",
-      "Mantención de la densidad poblacional de La rus dominicanus.",
+      "Aumento de la densidad poblacional de Balanus laevis.",
+      "Mantención de la densidad poblacional de Larus dominicanus.",
       "Disminución de la densidad poblacional de Perumytilus purpuratus.",
       "Disminución de la densidad poblacional de las algas que conforman el fitoplancton."
     ]
@@ -5515,7 +5535,7 @@
       "Al aumento de la carga nuclear efectiva de los átomos.",
       "Al aumento del efecto pantalla generado por los electrones del último nivel.",
       "Al aumento de la distancia entre el núcleo del átomo y los electrones del último nivel.",
-      "Ala disminución de la disposición de los átomos a aceptar electrones en su último nivel."
+      "A la disminución de la disposición de los átomos a aceptar electrones en su último nivel."
     ]
   },
   {
@@ -5558,7 +5578,7 @@
     "id": "ebc-2022-42",
     "y": 2022,
     "n": 42,
-    "a": "seres_vivos",
+    "a": "fuerza",
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2022-42.webp"],
@@ -5568,7 +5588,7 @@
     "id": "ebc-2022-43",
     "y": 2022,
     "n": 43,
-    "a": "materia",
+    "a": "fuerza",
     "m": "t",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2022-43.webp"],
@@ -5585,12 +5605,12 @@
     "id": "ebc-2022-44",
     "y": 2022,
     "n": 44,
-    "a": "materia",
+    "a": "fuerza",
     "m": "h",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2022-44.webp"],
     "v": "ok",
-    "s": "Masa: 1 kg Masa: 1 kg Masa: 1 kg\nÁrea proyectada Área proyectada Área proyectada 490 cm? 550 cm? 480 cm?\nEn este caso, el área proyectada se define como el área perpendicular al eje de la gravedad.\nTomando en cuenta que los tres objetos se sueltan con velocidad inicial de O m/s, ¿cuál(es) de ellos\nllegará(n) primero al suelo y por qué?",
+    "s": "En este caso, el área proyectada se define como el área perpendicular al eje de la gravedad.\nTomando en cuenta que los tres objetos se sueltan con velocidad inicial de 0 m/s, ¿cuál(es) de ellos llegará(n) primero al suelo y por qué?",
     "o": [
       "El bloque de madera, porque tiene una menor área proyectada.",
       "La pelota de baloncesto, pues tiene una menor fuerza de empuje.",
@@ -5598,7 +5618,7 @@
       "Todos los objetos llegarán al mismo tiempo al suelo, ya que tienen la misma masa."
     ],
     "ie": ["/ecep/eb-ciencias/f/2022-44.webp"],
-    "pre": "Se lanzan tres objetos distintos hacia la superficie de la Tierra, desde un avión que se encuentra volando en la atmósfera a más de 4 000 metros de altura. Los objetos tienen las siguientes dimensiones y masas:\nPelota de baloncesto Caja metálica Bloque de madera"
+    "pre": "Se lanzan tres objetos distintos hacia la superficie de la Tierra, desde un avión que se encuentra volando en la atmósfera a más de 4 000 metros de altura. Los objetos tienen las siguientes dimensiones y masas:"
   },
   {
     "id": "ebc-2022-45",
@@ -5609,11 +5629,11 @@
     "c": 2,
     "img": ["/ecep/eb-ciencias/q/2022-45.webp"],
     "v": "ok",
-    "s": "Paredes de material conductor térmico.\nA partir de la información presentada en la figura, ¿cuál de las siguientes afirmaciones referidas al intercambio energético es correcta?",
+    "s": "A partir de la información presentada en la figura, ¿cuál de las siguientes afirmaciones referidas al intercambio energético es correcta?",
     "o": [
-      "Siel sistema está en equilibrio térmico, A, B y C tendrán el mismo calor.",
-      "SiC presenta mayor calor que A y B, entonces C le transfiere calor a A y B.",
-      "SiA y B tienen inicialmente mayor temperatura que C, entonces A y B le transfieren calor a C.",
+      "Si el sistema está en equilibrio térmico, A, B y C tendrán el mismo calor.",
+      "Si C presenta mayor calor que A y B, entonces C le transfiere calor a A y B.",
+      "Si A y B tienen inicialmente mayor temperatura que C, entonces A y B le transfieren calor a C.",
       "Si el sistema llega al equilibrio térmico, A y B tendrán diferentes temperaturas debido al aislamiento térmico."
     ],
     "ie": ["/ecep/eb-ciencias/f/2022-45.webp"],
@@ -5628,7 +5648,7 @@
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2022-46.webp"],
     "v": "ok",
-    "s": "Una persona se prepara una taza de té con agua de un hervidor que tiene un termómetro incorporado, el cual marca una temperatura de 96 *C. Antes de intentar beber el té, deja una cuchara metálica en el interior de la taza y espera unos minutos a que el agua se enfríe. Durante este tiempo, observa que sale vapor de la superficie del líquido y, cuando intenta revolver el té, percibe que la cuchara se calentó. A partir de la situación descrita, ¿cómo se explica en términos físicos el enfriamiento del agua en la situación descrita?",
+    "s": "Una persona se prepara una taza de té con agua de un hervidor que tiene un termómetro incorporado, el cual marca una temperatura de 96 °C. Antes de intentar beber el té, deja una cuchara metálica en el interior de la taza y espera unos minutos a que el agua se enfríe. Durante este tiempo, observa que sale vapor de la superficie del líquido y, cuando intenta revolver el té, percibe que la cuchara se calentó. A partir de la situación descrita, ¿cómo se explica en términos físicos el enfriamiento del agua en la situación descrita?",
     "o": [
       "Se produjo una transferencia de energía térmica desde la cuchara y el aire hacia el agua, debido a que tienen diferentes temperaturas, lo que provocó que el agua disminuyera su temperatura.",
       "Se produjo el flujo de una determinada cantidad de calor desde el agua recién vertida en la taza de té hacia la cuchara y el aire, lo que provocó que la energía térmica del agua disminuyera y que la de la cuchara junto con la del aire aumentaran.",
@@ -5745,7 +5765,7 @@
     "id": "ebc-2022-53",
     "y": 2022,
     "n": 53,
-    "a": "seres_vivos",
+    "a": "tierra",
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2022-53.webp"],
@@ -5820,7 +5840,7 @@
     "id": "ebc-2024-05",
     "y": 2024,
     "n": 5,
-    "a": "tierra",
+    "a": "materia",
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-ciencias/q/2024-05.webp"],
@@ -6100,7 +6120,7 @@
     "c": 0,
     "img": ["/ecep/eb-ciencias/q/2024-21.webp"],
     "v": "ok",
-    "s": "Godoy, M. y Loyola, F. (2024). Texto del Estudiante Lenguaje y Comunicación 6° Básico. Santillana ¿Cuál es la pregunta de investigación que se busca responder con esta actividad?",
+    "s": "Godoy, M. y Loyola, F. (2024). Texto del Estudiante Lenguaje y Comunicación 6° Básico. Santillana\n¿Cuál es la pregunta de investigación que se busca responder con esta actividad?",
     "o": [
       "¿Qué explica la diferencia en la cantidad de oxígeno liberado por ambos grupos de plantas?",
       "¿Qué condiciones debieron permanecer iguales en ambos grupos de plantas que expliquen la producción de oxígeno?",
@@ -6237,7 +6257,7 @@
     "id": "ebc-2024-29",
     "y": 2024,
     "n": 29,
-    "a": "fuerza",
+    "a": "seres_vivos",
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-ciencias/q/2024-29.webp"],
@@ -6305,7 +6325,7 @@
     "id": "ebc-2024-33",
     "y": 2024,
     "n": 33,
-    "a": "ambiente",
+    "a": "seres_vivos",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2024-33.webp"],
@@ -6351,7 +6371,7 @@
     "id": "ebc-2024-36",
     "y": 2024,
     "n": 36,
-    "a": "materia",
+    "a": "seres_vivos",
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-ciencias/q/2024-36.webp"],
@@ -6525,7 +6545,7 @@
     "id": "ebc-2024-47",
     "y": 2024,
     "n": 47,
-    "a": "materia",
+    "a": "fuerza",
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-ciencias/q/2024-47.webp"],
@@ -6568,7 +6588,7 @@
     "o": [
       "Longitud, medida en metros (m).",
       "Dirección, representada por la recta.",
-      "Velocidad, medida en metros por segundo ( ).",
+      "Velocidad, medida en metros por segundo (m/s).",
       "Módulo, representado con un valor negativo."
     ]
   },
@@ -6709,7 +6729,7 @@
     "id": "ebc-2024-58",
     "y": 2024,
     "n": 58,
-    "a": "fuerza",
+    "a": "tierra",
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-ciencias/q/2024-58.webp"],
@@ -6726,7 +6746,7 @@
     "id": "ebc-2024-59",
     "y": 2024,
     "n": 59,
-    "a": "fuerza",
+    "a": "tierra",
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-ciencias/q/2024-59.webp"],
