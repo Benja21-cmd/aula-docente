@@ -161,15 +161,15 @@ export function PreguntaCard({
 
   return (
     <article className="bg-background sm:overflow-hidden sm:rounded-lg sm:border sm:border-border sm:bg-card">
-      <header className="flex items-start gap-2 pb-1 sm:px-5 sm:pt-3">
-        <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-4 gap-y-1 pt-1.5">
+      <header className="flex flex-col gap-2.5 pb-1 sm:flex-row sm:items-start sm:gap-2 sm:px-5 sm:pt-3">
+        <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-3 gap-y-1 pt-1.5 sm:gap-x-4">
           {numero !== undefined && total !== undefined && (
             <span className="text-sm font-extrabold tabular-nums">
               {numero} <span className="font-medium text-muted-foreground">de {total}</span>
             </span>
           )}
           <ChipEje q={q} />
-          <span className="text-base font-bold text-foreground underline decoration-highlight decoration-2 underline-offset-4">
+          <span className="whitespace-nowrap text-base font-bold text-foreground underline decoration-highlight decoration-2 underline-offset-4">
             ECEP {q.y}, pregunta {q.n}
           </span>
           {q.x && (
@@ -178,7 +178,7 @@ export function PreguntaCard({
             </span>
           )}
         </div>
-        <div className="-mr-2 flex shrink-0 items-center">
+        <div className="flex shrink-0 flex-wrap items-center gap-2 sm:-mr-2 sm:gap-0">
           <ReportarPregunta
             pregunta={q}
             marco={elegida !== null && elegida >= 0 ? (LETRAS[elegida] ?? "") : ""}
