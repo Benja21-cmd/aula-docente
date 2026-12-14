@@ -53,3 +53,12 @@ En la misma pasada:
 - `2019-26` y `2020-26`: «después que con mortales bledos, tomillos y cantuesos,» es un solo verso; estaba partido en dos.
 - `2017-52` y `2020-31`: la prueba dice «¡Qué tremolinatan a deshora!»; el sainete de Ramón de la Cruz dice «¡Qué tremolina / tan a deshora!». Se corrigió a «¡Qué tremolina tan a deshora!».
 - `2020-34` y `2021-26`: la fuente decía «Enrique IV», pero la escena (Castillo de Kenilworth, la rebelión de Cade, acto IV, escena IX) es de «Enrique VI» (segunda parte). Se corrigió la fuente; la clave no cambia.
+
+## Explicaciones
+
+Se redactaron las 389 explicaciones de Lenguaje segundo ciclo (2017–2024), con el formato de `docs/explicaciones.md`. La clave oficial manda en todas. Quedan marcadas para revisión, con nota dentro de la explicación:
+
+- ebl-2024-47: la D también es defendible; se mantiene la C.
+- ebl-2024-53: la C también es defendible; se mantiene la D.
+- ebl-2024-56: «Dondequiera» debería escribirse junto.
+- ebl-2017-24 y su copia ebl-2018-13: con *gustar*, el sujeto es la subordinada «que nos cuenten cuentos», que no está entre las alternativas; se mantiene la B.
