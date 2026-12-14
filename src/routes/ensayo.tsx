@@ -8,6 +8,7 @@ import {
   ChevronDown,
   ClipboardList,
   Flag,
+  GraduationCap,
   Grid3x3,
   Minus,
   Play,
@@ -745,16 +746,17 @@ function Rindiendo({
         </span>
         {nombreEsp && (
           <span
-            className="hidden min-w-0 flex-1 truncate text-center text-base font-extrabold text-highlight sm:block"
+            className="ml-auto hidden min-w-0 items-center gap-2 rounded-full bg-highlight-soft py-1.5 pr-4 pl-3 text-sm font-bold text-highlight sm:inline-flex"
             title={nombreEsp}
           >
-            {nombreEsp}
+            <GraduationCap className="h-4 w-4 shrink-0" aria-hidden="true" />
+            <span className="truncate">{nombreEsp}</span>
           </span>
         )}
         <Button
           variant="outline"
           size="sm"
-          className="ml-auto h-9 rounded-md"
+          className={`ml-auto h-9 rounded-md ${nombreEsp ? "sm:ml-3" : ""}`}
           onClick={() => setMapa(true)}
         >
           <Grid3x3 /> Mapa
@@ -763,12 +765,15 @@ function Rindiendo({
 
       <AvisoSinConexion />
 
-      <p className="text-sm font-semibold text-muted-foreground">
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
         {nombreEsp && (
-          <span className="font-extrabold text-highlight sm:hidden">{nombreEsp} · </span>
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-highlight-soft py-1 pr-3 pl-2.5 text-sm font-bold text-highlight sm:hidden">
+            <GraduationCap className="h-4 w-4 shrink-0" aria-hidden="true" />
+            {nombreEsp}
+          </span>
         )}
-        {nombreOrigen(origen)}
-      </p>
+        <p className="text-sm font-semibold text-muted-foreground">{nombreOrigen(origen)}</p>
+      </div>
 
       <PreguntaCard
         q={q}
