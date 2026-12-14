@@ -103,7 +103,8 @@
     "s": "¿Qué porcentaje aproximado de las ampolletas duraron más de 300 horas?",
     "o": ["33%", "40%", "55%", "60%"],
     "ie": ["/ecep/eb-matematica/f/2017-07.webp"],
-    "pre": "La tabla siguiente muestra el tiempo de duración, en horas, de un tipo de ampolletas:"
+    "pre": "La tabla siguiente muestra el tiempo de duración, en horas, de un tipo de ampolletas:",
+    "obs": "La imagen de la tabla muestra 6000 ampolletas en la última columna; con ese valor el porcentaje no coincide con ninguna alternativa. El cálculo solo da 33 % (clave oficial) si ese valor es 600, lo que sugiere un error de recorte/escaneo de la imagen. Pendiente: se necesita el PDF original para verificar y volver a recortar la figura."
   },
   {
     "id": "ebm-2017-08",
@@ -180,7 +181,8 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-matematica/q/2017-13.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "La alternativa D (A − D < 0) también es siempre verdadera: A es negativo y D positivo, por lo que su resta siempre es negativa. El ítem tiene dos alternativas correctas; se mantiene la clave oficial C."
   },
   {
     "id": "ebm-2017-14",
@@ -808,11 +810,12 @@
     "n": 56,
     "a": "algebra",
     "m": "i",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-matematica/q/2017-56.webp"],
     "v": "ok",
     "g": "ebm-r2017-56",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018, 2019],
+    "obs": "DeProfe cambió esta respuesta: el objetivo de aprendizaje es resolver ecuaciones de primer grado con soluciones enteras en general, no solo del tipo x + b = c; el indicador que más se ajusta es el que evalúa la forma general ax + b = c, por lo que la alternativa correcta es C, no la A de la planilla oficial."
   },
   {
     "id": "ebm-2017-57",
@@ -1614,7 +1617,7 @@
     "n": 56,
     "a": "ensenanza",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-matematica/q/2018-56.webp"],
     "v": "ok",
     "s": "En la unidad de Probabilidad y Estadística de 8° Básico, un profesor trabajó con sus estudiantes el objetivo: evaluar la forma en que los datos están presentados, justificando la elección del gráfico para una determinada situación.\n¿Cuál de las siguientes actividades le permitirá evaluar ese objetivo?",
@@ -1648,11 +1651,12 @@
     "n": 58,
     "a": "numeros",
     "m": "i",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-matematica/q/2018-58.webp"],
     "v": "ok",
     "g": "ebm-r2017-56",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018],
+    "obs": "DeProfe cambió esta respuesta: el objetivo de aprendizaje es resolver ecuaciones de primer grado con soluciones enteras en general, no solo del tipo x + b = c; el indicador que más se ajusta es el que evalúa la forma general ax + b = c, por lo que la alternativa correcta es C, no la A de la planilla oficial."
   },
   {
     "id": "ebm-2019-01",
@@ -2471,7 +2475,7 @@
     "n": 54,
     "a": "ensenanza",
     "m": "h",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-54.webp"],
     "v": "ok",
     "s": "¿Cuál es la dificultad que probablemente explica el error presente en la resolución de los ejercicios del estudiante?",
@@ -2484,7 +2488,8 @@
     "ie": ["/ecep/eb-matematica/f/2019-54.webp"],
     "pre": "En una clase de 8°Básico, un profesor está trabajando la multiplicación de expresiones algebraicas e identificó que muchos de los estudiantes presentan algunas dificultades al multiplicar binomios. Por ejemplo, al revisar el cuaderno de Juan, observó la siguiente resolución en los ejercicios planteados:",
     "g": "ebm-r2019-54",
-    "rep": [2019, 2020]
+    "rep": [2019, 2020],
+    "obs": "DeProfe cambió esta respuesta: en los tres ejercicios el estudiante multiplica solo los primeros términos y los últimos términos de cada binomio (como en la \"suma por diferencia\", a²-b²) y omite los términos cruzados, incluso en binomios que no son conjugados, por lo que la alternativa correcta es C, no la A de la planilla oficial."
   },
   {
     "id": "ebm-2019-55",
@@ -2528,9 +2533,12 @@
     "n": 58,
     "a": "numeros",
     "m": "i",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-matematica/q/2019-58.webp"],
-    "v": "ok"
+    "v": "ok",
+    "g": "ebm-r2017-56",
+    "rep": [2017, 2018, 2019],
+    "obs": "DeProfe cambió esta respuesta: el objetivo de aprendizaje es resolver ecuaciones de primer grado con soluciones enteras en general, no solo del tipo x + b = c; el indicador que más se ajusta es el que evalúa la forma general ax + b = c, por lo que la alternativa correcta es C, no la A de la planilla oficial."
   },
   {
     "id": "ebm-2020-01",
@@ -3343,7 +3351,7 @@
     "n": 54,
     "a": "ensenanza",
     "m": "h",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-matematica/q/2020-54.webp"],
     "v": "ok",
     "s": "De acuerdo a los antecedentes, ¿cuál de las siguientes opciones presenta una posible causa del error que el estudiante comete en la resolución del ejercicio?",
@@ -3356,7 +3364,8 @@
     "ie": ["/ecep/eb-matematica/f/2020-54.webp"],
     "pre": "En una clase de 8°Básico, un profesor está trabajando la multiplicación de expresiones algebraicas e identificó que muchos de los estudiantes presentan algunas dificultades al multiplicar binomios. Por ejemplo, al revisar el cuaderno de Juan, observó la siguiente resolución en los ejercicios planteados:",
     "g": "ebm-r2019-54",
-    "rep": [2019, 2020]
+    "rep": [2019, 2020],
+    "obs": "DeProfe cambió esta respuesta: en los tres ejercicios el estudiante multiplica solo los primeros términos y los últimos términos de cada binomio (como en la \"suma por diferencia\", a²-b²) y omite los términos cruzados, incluso en binomios que no son conjugados, por lo que la alternativa correcta es C, no la A de la planilla oficial."
   },
   {
     "id": "ebm-2020-55",
@@ -5276,7 +5285,7 @@
     "o": [
       "El intervalo modal es [35,40].",
       "Existen 9 estudiantes que obtuvieron más de 35 puntos.",
-      "El 20 % de las personas encuestadas tiene entre 20 y 50 puntos.",
+      "El 20 % de las personas encuestadas tiene entre 20 y 25 puntos.",
       "Existen 100 estudiantes que obtuvieron 40 puntos."
     ],
     "ie": ["/ecep/eb-matematica/f/2024-52.webp"],
