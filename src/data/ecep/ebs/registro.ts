@@ -41,7 +41,7 @@ export const EBS: EbsInfo[] = [
     id: "artes-visuales-media",
     slug: "artes-visuales-media",
     prefijo: "mav",
-    explicaciones: false,
+    explicaciones: true,
   },
   { id: "biologia-media", slug: "biologia-media", prefijo: "mbi", explicaciones: true },
   {
