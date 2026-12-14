@@ -276,3 +276,32 @@ Búsqueda del mismo error en todo el banco (con la imagen a la vista):
 ### Subrayados del original (para cuando la interfaz los soporte)
 
 Detección automática de subrayados en las imágenes; la lista puede estar incompleta: `2018-12`, `2018-33`, `2018-51`, `2018-54`, `2019-02`, `2019-15`, `2019-18`, `2019-21`, `2019-23`, `2019-32`, `2019-47`, `2019-49`, `2019-53`, `2020-07`, `2020-15`, `2020-30`, `2020-40`, `2020-47`, `2020-52`, `2021-06`, `2021-11`, `2021-12`, `2021-14`, `2021-15`, `2021-20`, `2021-29`, `2021-37`, `2021-38`. Casi siempre se subraya «más adecuada/o», «directamente» o «principalmente».
+
+### Explicaciones pedagógicas (2017–2024)
+
+Las 452 preguntas del banco tienen su explicación en `src/data/ecep/ebs/parvularia/explicaciones/AAAA.json` (formato de `docs/explicaciones.md`; las preguntas de grupo comparten la del representante) y la sección está activada con `explicaciones: true`. Las claves que se mantienen como en la planilla oficial pero son discutibles llevan una nota «Marcada para revisión» dentro de la explicación. Pendientes de decisión:
+
+| id                      | Clave | Duda                                                                                                         |
+| ----------------------- | ----- | ------------------------------------------------------------------------------------------------------------ |
+| `epp-2017-40`           | —     | Glicerina: la clave no es del todo clara.                                                                    |
+| `epp-2017-45`           | B     | Fosa marina frente a placas divergentes.                                                                     |
+| `epp-2017-57`           | —     | Himno: letra vigente (Lillo) frente a la de Vera y Pintado (1819).                                           |
+| `epp-2018-09`           | C     | Psicomotricidad fina frente a ejercicios con los pies.                                                       |
+| `epp-2018-13`           | B     | Juego simbólico frente a sociodramático.                                                                     |
+| `epp-2018-18`           | A     | Absurdos verbales: ¿pragmática o semántica?                                                                  |
+| `epp-2018-23`           | B     | Familia de palabras: semántica (B) frente a morfosintáctica (D).                                             |
+| `epp-2018-40`           | A     | Predicción frente a hipótesis.                                                                               |
+| `epp-2018-54`           | —     | Tangrama (A) frente a pulseras (C).                                                                          |
+| `epp-2019-13`           | B     | Relato con más errores.                                                                                      |
+| `epp-2019-17`           | C     | Inmersión temática (C) frente a lectura pública (B).                                                         |
+| `epp-2020-13`           | B     | Agarre digital pronado.                                                                                      |
+| `epp-2020-48` (2021-31) | C     | En la pregunta de mezclas, A también podría servir.                                                          |
+| `epp-2021-22`           | C     | Prelingüística: C frente a D.                                                                                |
+| `epp-2022-15`           | —     | Vacunas del PNI: vigencia (rotavirus).                                                                       |
+| `epp-2022-36`           | B     | Adverbios (B) frente a articulación vibrante (D).                                                            |
+| `epp-2024-06`           | C     | Mateo decide no jugar más con Sofía: ¿resuelve o evita el conflicto?                                         |
+| `epp-2024-14`           | B     | La D también describe consecuencias del estilo permisivo.                                                    |
+| `epp-2024-34`           | B     | Con las tarjetas pollo, gato, gorro y pala hay dos pares con el mismo sonido inicial.                        |
+| `epp-2024-35`           | A     | Copiar «mamá» o «papá» (A) frente a escribir libremente su nombre (D), más cercano a la escritura emergente. |
+| `epp-2024-53`           | A     | Un polerón no es un utensilio doméstico ni un objeto tecnológico.                                            |
+| `epp-2024-54`           | B     | La A también menciona una norma explícita ante sismos, pero repite lo que dijo la educadora.                 |

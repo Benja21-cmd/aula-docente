@@ -4,6 +4,7 @@ import bancoRrhh from "./rh/banco.json";
 import bancoLyl from "./lyl/banco.json";
 import bancoMat from "./mat/banco.json";
 import bancoEb from "./eb/banco.json";
+import bancoParvularia from "./ebs/parvularia/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -23,6 +24,10 @@ const explicacionesEb = import.meta.glob<Record<string, string>>("./eb/explicaci
   eager: true,
   import: "default",
 });
+const explicacionesParvularia = import.meta.glob<Record<string, string>>(
+  "./ebs/parvularia/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 const explicacionesLogistica = import.meta.glob<Record<string, string>>("./explicaciones/*.json", {
   eager: true,
   import: "default",
@@ -64,6 +69,7 @@ revisar("Explicaciones RRHH", bancoRrhh as Banco, explicacionesRrhh);
 revisar("Explicaciones Lengua y Literatura", bancoLyl as Banco, explicacionesLyl);
 revisar("Explicaciones Matemática", bancoMat as Banco, explicacionesMat);
 revisar("Explicaciones Generalista", bancoEb as Banco, explicacionesEb);
+revisar("Explicaciones Parvularia", bancoParvularia as Banco, explicacionesParvularia);
 
 describe("Explicaciones Lengua y Literatura: cobertura", () => {
   it("cada pregunta del banco tiene su explicación", () => {
@@ -87,6 +93,14 @@ describe("Explicaciones Generalista: cobertura", () => {
   it("cada pregunta del banco tiene su explicación", () => {
     const con = new Set(Object.values(explicacionesEb).flatMap((d) => Object.keys(d)));
     const sin = (bancoEb as Banco).filter((q) => !con.has(q.id)).map((q) => q.id);
+    expect(sin).toEqual([]);
+  });
+});
+
+describe("Explicaciones Parvularia: cobertura", () => {
+  it("cada pregunta del banco tiene su explicación", () => {
+    const con = new Set(Object.values(explicacionesParvularia).flatMap((d) => Object.keys(d)));
+    const sin = (bancoParvularia as Banco).filter((q) => !con.has(q.id)).map((q) => q.id);
     expect(sin).toEqual([]);
   });
 });

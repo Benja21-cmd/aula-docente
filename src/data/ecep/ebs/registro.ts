@@ -36,7 +36,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "ebv",
     explicaciones: false,
   },
-  { id: "parvularia", slug: "parvularia", prefijo: "epp", explicaciones: false },
+  { id: "parvularia", slug: "parvularia", prefijo: "epp", explicaciones: true },
   {
     id: "artes-visuales-media",
     slug: "artes-visuales-media",
