@@ -2261,7 +2261,7 @@
     "n": 21,
     "a": "control",
     "m": "h",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-alimentos-tp/q/2019-21.webp"],
     "v": "ok",
     "s": "De acuerdo con los recuentos para enterobacterias y a lo dispuesto en el Reglamento Sanitario de los Alimentos, ¿qué se puede inferir en relación con el lote de yogur?",
@@ -2272,7 +2272,8 @@
       "El lote de yogur es medianamente aceptable, porque los valores están dentro del rango exigido para el parámetro medido."
     ],
     "ie": ["/ecep/eb-alimentos-tp/f/2019-21.webp"],
-    "pre": "Se realizó un análisis microbiológico en cinco muestras de un lote de yogur. El recuento de enterobacterias en las muestras se presenta en la siguiente tabla:"
+    "pre": "Se realizó un análisis microbiológico en cinco muestras de un lote de yogur. El recuento de enterobacterias en las muestras se presenta en la siguiente tabla:",
+    "obs": "DeProfe cambió esta respuesta: con un plan de muestreo de 3 clases (n=5, c=3, m=10, M=100 UFC/g), las 5 muestras (12, 22, 90, 85 y 90 UFC/g) superan el límite m pero ninguna supera M, es decir, las 5 caen en la zona marginal; como el número de resultados marginales (5) supera c=3, el plan exige rechazar el lote, por lo que la alternativa correcta es C, no la D de la planilla oficial."
   },
   {
     "id": "tal-2019-22",
