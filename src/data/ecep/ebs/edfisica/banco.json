@@ -1820,7 +1820,8 @@
     "v": "ok",
     "pre": "Observe el siguiente diseño de piso correspondiente al inicio de una danza folclórica de Chile:",
     "s": "¿A qué danza corresponde el diseño de piso anterior?",
-    "o": ["Pequén.", "Refalosa.", "Cielito.", "Palomita."]
+    "o": ["Pequén.", "Refalosa.", "Cielito.", "Palomita."],
+    "ie": ["/ecep/eb-edfisica/q/2018-58.webp"]
   },
   {
     "id": "ebe-2019-01",
