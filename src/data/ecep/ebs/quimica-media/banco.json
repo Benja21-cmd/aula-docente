@@ -539,11 +539,12 @@
   "n": 29,
   "a": "disoluciones",
   "m": "i",
-  "c": 3,
+  "c": 1,
   "img": [
    "/ecep/eb-quimica-media/q/2017-29.webp"
   ],
-  "v": "ok"
+  "v": "corregida",
+  "obs": "La clave publicada marca D (volumen de H₂SO₄ «levemente menor»), pero la estequiometría 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O exige que los moles de H₂SO₄ sean la mitad de los de NaOH (opción B). Con igual concentración, el volumen de ácido es exactamente la mitad (A también se cumple), nunca «levemente menor». Aquí se usa B."
  },
  {
   "id": "mqu-2017-30",
@@ -3773,11 +3774,12 @@
   "n": 28,
   "a": "disoluciones",
   "m": "i",
-  "c": 3,
+  "c": 1,
   "img": [
    "/ecep/eb-quimica-media/q/2020-28.webp"
   ],
-  "v": "ok"
+  "v": "corregida",
+  "obs": "La clave publicada marca D (volumen de H₂SO₄ «levemente menor»), pero la estequiometría 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O exige que los moles de H₂SO₄ sean la mitad de los de NaOH (opción B). Con igual concentración, el volumen de ácido es exactamente la mitad (A también se cumple), nunca «levemente menor». Aquí se usa B."
  },
  {
   "id": "mqu-2020-29",
