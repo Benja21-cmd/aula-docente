@@ -1,0 +1,60 @@
+# Informe de auditoría: Mecánica Industrial (TP)
+
+## Resumen
+
+| Año  | Preguntas | Fuente       | Observaciones                                                                              |
+| ---- | --------- | ------------ | ------------------------------------------------------------------------------------------- |
+| 2017 | 60        | PDF de texto | Carga directa; se detectaron y corrigieron dos ítems con garble de OCR (ver "Correcciones"). |
+| 2018 | 60        | PDF de texto | Archivo de claves con nombre inconsistente; corregido en la configuración de carga.          |
+| 2019 | 60        | PDF de texto | Carga directa.                                                                               |
+| 2020 | 60        | PDF de texto | Carga directa.                                                                               |
+| 2024 | 60        | PDF de texto | Claves en planilla `.xlsx`; carga directa.                                                   |
+
+Total: 300 preguntas (2017, 2018, 2019, 2020 y 2024). No existen exámenes 2021-2023 en el material fuente de esta especialidad.
+
+Modos: mayoritariamente `t` (texto) y `h` (con figura); 2 ítems `m:"i"` (opciones solo imagen): 2020-37 y 2024-35/2024-60.
+
+## Estructura
+
+Se definieron 9 ejes, correspondientes a los 9 dominios del Temario ECEP 2026 de Mecánica Industrial (más dominios de lo habitual en otras especialidades técnico-profesionales):
+
+- Medición y Control de Calidad
+- Corte y Soldadura
+- Mecánica de Banco
+- Estado de Componentes Electromecánicos
+- Mantenimiento de Sistemas
+- Fabricación de Piezas Mecánicas
+- Fabricación de Matrices y Moldes
+- Competencias Genéricas
+- Enseñanza-Aprendizaje y Currículum EMTP
+
+## Correcciones de carga
+
+- El examen 2018 no fue emparejado automáticamente con su tabla de claves por `mkcfg.py`, debido a una inconsistencia en el nombre del archivo; se corrigió manualmente la entrada `"k"` en la configuración de carga.
+- Se detectó, en los exámenes 2017 y 2018, el problema recurrente de reconocimiento óptico en que el enunciado de la pregunta se filtra dentro del texto de la alternativa A, desplazando su contenido real: ítems 2017-13 (pregunta de temperatura), 2017-18 (diagnóstico de cilindro neumático), 2018-42 (definición de electrodo E-7018) y 2018-43 (causas de agrietamiento en soldadura). En todos los casos se reconstruyó el enunciado y la alternativa afectada leyendo directamente la imagen de la pregunta recortada del PDF original.
+- Se detectaron además varios ítems con el campo de enunciado vacío pese a que el texto de la pregunta era visible en la imagen de origen (2018-25, 2018-28, 2018-31, 2019-28); se completó el enunciado leyendo la imagen correspondiente.
+- Dos ítems de 2018 (2018-45 y 2018-60) presentaron texto residual de diagramación (pie de página del PDF de origen) adherido al final de la última alternativa; se limpió el texto sobrante.
+- Se realizó, adicionalmente al chequeo automático de claves, una verificación sistemática y completa del contenido real (enunciado, alternativas y clave) de cada uno de los 60 ítems del año 2017 contra el banco de datos cargado, lo que permitió detectar y corregir errores de redacción que no son visibles para `chk_r.py` (que solo valida que la alternativa marcada "Correcta" corresponda al índice de la clave oficial, no que su texto describa con precisión el contenido real de esa alternativa): el ítem 2017-38 estaba redactado sobre un contenido técnico distinto al real (ley de Boyle-Mariotte en vez de la ley de continuidad de un actuador), y los ítems 2017-15, 2017-16, 2017-19 y 2017-30 describían de forma imprecisa el contenido de alguna de las alternativas no correctas. Todos fueron reescritos a partir de una lectura directa del banco de datos real.
+- Se verificaron, contra la tabla de claves oficial de cada año (extraída con `pdftotext` o planilla `.xlsx`, según el año), todas las claves de los ítems redactados, confirmando que los índices de respuesta correcta cargados coinciden exactamente con los publicados oficialmente.
+
+## Verificaciones
+
+- Se revisaron las imágenes de todas las preguntas con figura (`m:"h"`) o de alternativas solo-imagen (`m:"i"`) relevantes para la redacción de su explicación, confirmando que corresponden a planos técnicos, esquemas P&ID, símbolos de soldadura, circuitos eléctricos/neumáticos y fotografías de defectos de proceso genuinos, sin recortes corruptos.
+- Se ejecutó `chk_r.py` y `build2.py` para cada uno de los 5 años tras cada corrección: "faltan 0" en todos, sin preguntas pendientes de explicación ni discrepancias entre la clave oficial y el razonamiento de la explicación.
+- Se realizó un volcado completo del banco de datos (`id`, `c`, `m`, `s`, `o`) para los años 2017 y 2024 y se contrastó manualmente cada ítem redactado contra su contenido real, confirmando correspondencia índice-a-índice entre cada alternativa del banco y su descripción en la explicación.
+- Se recalculó manualmente, cuando fue posible, el contenido técnico de ítems numéricos para verificar la clave oficial (por ejemplo, 2020-37: velocidad de giro de husillo mediante n=1000·Vc/(π·D)≈726 rpm, coincidente con la combinación de palancas de la clave oficial; 2024-46: avance en mm/min a partir de avance por revolución y rpm del husillo).
+
+## Dudas de clave
+
+| Pregunta(s) | Detalle                                                                                                                                                                                             |
+| ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 2018-22     | La tabla de diámetros de manguera hidráulica está rotulada en milímetros, pero sus valores corresponden a tamaños nominales en pulgadas (40mm≈1½", 50mm≈2", 75mm≈3", 100mm≈4"); la clave oficial marca 2" (50 mm), aunque 1½" (40 mm) también satisface numéricamente el requerimiento de presión indicado, con mayor margen. Se mantuvo la clave oficial, dejando constancia de la duda en la explicación.                      |
+| 2018-47     | La imagen muestra el símbolo universal de riesgo biológico (trébol de bioseguridad), pero la clave oficial marca "Residuos radiactivos de baja intensidad" (que correspondería al símbolo del trébol radiactivo, visualmente distinto). Se mantuvo la clave oficial, dejando constancia explícita de la discrepancia visual en la explicación.                                                                              |
+
+## Explicaciones
+
+Se redactaron 237 explicaciones propias (45 en 2017, 41 en 2018, 31 en 2019, 30 en 2020 y 60 en 2024, el último año sin reutilización por tratarse de casos pedagógicos y técnicos específicos de ese examen) y se reutilizaron 63 explicaciones ya existentes en otros bancos de esta y otras especialidades TP, para preguntas genéricas, pedagógicas y repetidas entre años (normativa de seguridad, principios curriculares, instrumentos de evaluación, elementos de protección personal, etc.).
+
+## Observaciones sobre la interfaz
+
+Ninguna funcional detectada durante esta auditoría.

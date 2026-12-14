@@ -29,6 +29,7 @@ import bancoInglesBasica from "./ebs/ingles/banco.json";
 import bancoIngles from "./ebs/ingles-media/banco.json";
 import bancoMusica from "./ebs/musica-media/banco.json";
 import bancoElectricidad from "./ebs/electricidad-tp/banco.json";
+import bancoMecanicaIndustrial from "./ebs/mecanica-industrial-tp/banco.json";
 import bancomecanicaDeAeronavesTp from "./ebs/mecanica-de-aeronaves-tp/banco.json";
 import bancoMecanicaAutomotiz from "./ebs/mecanica-automotiz-tp/banco.json";
 import bancoInstalacionesSanitarias from "./ebs/instalaciones-sanitarias-tp/banco.json";
@@ -75,6 +76,10 @@ const explicacionesMecanicaAutomotiz = import.meta.glob<Record<string, string>>(
 );
 const explicacionesmecanicaDeAeronavesTp = import.meta.glob<Record<string, string>>(
   "./ebs/mecanica-de-aeronaves-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesMecanicaIndustrial = import.meta.glob<Record<string, string>>(
+  "./ebs/mecanica-industrial-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
 const explicacionesElectricidad = import.meta.glob<Record<string, string>>(
@@ -231,6 +236,11 @@ function revisar(nombre: string, banco: Banco, archivos: Record<string, Record<s
 }
 
 revisar("Explicaciones Electricidad TP", bancoElectricidad as Banco, explicacionesElectricidad);
+revisar(
+  "Explicaciones Mecánica Industrial TP",
+  bancoMecanicaIndustrial as Banco,
+  explicacionesMecanicaIndustrial,
+);
 revisar(
   "Explicaciones Mecánica de Aeronaves TP",
   bancomecanicaDeAeronavesTp as Banco,
@@ -735,6 +745,29 @@ describe("Cobertura Mecánica de Aeronaves TP", () => {
     Object.values(explicacionesmecanicaDeAeronavesTp).flatMap((m) => Object.keys(m)),
   );
   const preguntas = bancomecanicaDeAeronavesTp as {
+    id: string;
+    m: string;
+    s?: string;
+    o?: string[];
+  }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+describe("Cobertura Mecánica Industrial TP", () => {
+  const ids = new Set(
+    Object.values(explicacionesMecanicaIndustrial).flatMap((m) => Object.keys(m)),
+  );
+  const preguntas = bancoMecanicaIndustrial as {
     id: string;
     m: string;
     s?: string;
