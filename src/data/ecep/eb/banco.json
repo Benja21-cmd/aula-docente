@@ -3598,7 +3598,9 @@
       "Pedir a los estudiantes que construyan un esquema gráfico de la secuencia de acontecimientos durante la lectura.",
       "Incluir preguntas durante la lectura que permitan a los estudiantes realizar apreciaciones sobre las ideas de los textos.",
       "Solicitar a los estudiantes que escriban sus predicciones antes de comenzar la lectura y luego las verifiquen durante la misma."
-    ]
+    ],
+    "g": "eb-r2020-49",
+    "rep": [2020, 2024]
   },
   {
     "id": "eb-2020-50",
@@ -4828,9 +4830,9 @@
     "n": 20,
     "a": "matematica",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb/q/2024-20.webp"],
-    "v": "ok",
+    "v": "corregida",
     "s": "Al abordar una unidad de Matemática de cuarto básico, la docente del nivel debe seleccionar una actividad que permita potenciar la habilidad de ordenar y comparar números decimales.\n¿Cuál de las siguientes actividades permiten verificar el logro del objetivo?",
     "o": [
       "Entregar tarjetas con diez números decimales para que las y los estudiantes los observen y luego los escriban en palabras en su cuaderno.",
@@ -4838,7 +4840,7 @@
       "Entregar tarjetas con números decimales, pedir que los ordenen de menor a mayor y luego tomar dos tarjetas al azar y mencionar cuál es mayor, menor o igual.",
       "Entregar tarjetas con diez decimales, agrupados en parejas, para que los y las estudiantes los representen con bloque multi-base y luego en una cuadrícula."
     ],
-    "obs": "Esta pregunta tiene una clave oficial discutible: el solucionario marca A, pero solo la C pide ordenar y comparar decimales, que es lo que dice el enunciado. Estudia la lógica de la C, pero memoriza que la oficial es la A."
+    "obs": "La planilla oficial marca la A, pero esa actividad (escribir decimales en palabras) no permite verificar si ordenan y comparan decimales, que es lo que pide el enunciado. Aquí se usa la C, la única que pide ordenar y comparar."
   },
   {
     "id": "eb-2024-21",
@@ -4937,10 +4939,10 @@
     "n": 26,
     "a": "matematica",
     "m": "i",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb/q/2024-26.webp"],
-    "v": "ok",
-    "obs": "Esta pregunta tiene una clave oficial discutible: el solucionario marca D, aunque A, B y C son las que plantean restas de fracciones con igual denominador. Memoriza que la clave oficial es la D."
+    "v": "corregida",
+    "obs": "La planilla oficial marca la D, pero el problema de la D reparte un pastel en partes iguales y no plantea ninguna resta. Aquí se usa la A: es una sola resta de fracciones con igual denominador (10/10 − 4/10), la más adecuada para comenzar."
   },
   {
     "id": "eb-2024-27",
@@ -5309,16 +5311,19 @@
     "n": 49,
     "a": "lenguaje",
     "m": "t",
-    "c": 2,
+    "c": 0,
     "img": ["/ecep/eb/q/2024-49.webp"],
-    "v": "ok",
+    "v": "corregida",
     "s": "Una docente de tercero básico se ha dado cuenta de que a la mayoría de sus estudiantes les cuesta reconstruir el significado de las narraciones leídas a partir de sus ideas principales, por lo que ha decidido realizar actividades permanentes durante la lectura de textos narrativos, que contribuyan a desarrollar esta habilidad.\n¿Cuál de las siguientes estrategias podría implementar la profesora en sus clases para que los estudiantes ejerciten la capacidad de reconstruir el significado de lo leído?",
     "o": [
       "Incorporar pausas durante la lectura de los textos para que las y los estudiantes parafraseen lo leído.",
       "Pedir a las y los estudiantes que construyan un esquema gráfico de la secuencia de acontecimientos durante la lectura.",
       "Incluir preguntas durante la lectura que permitan a las y los estudiantes realizar apreciaciones sobre las ideas de los textos.",
       "Solicitar a las y los estudiantes que escriban sus predicciones antes de comenzar la lectura y luego las verifiquen durante la misma."
-    ]
+    ],
+    "obs": "La planilla oficial de 2024 marca la C, pero esta es la misma pregunta de 2020, cuya clave oficial es la A. Aquí se usa la A: parafrasear durante la lectura es lo que ejercita reconstruir el significado a partir de las ideas principales.",
+    "g": "eb-r2020-49",
+    "rep": [2020, 2024]
   },
   {
     "id": "eb-2024-50",
