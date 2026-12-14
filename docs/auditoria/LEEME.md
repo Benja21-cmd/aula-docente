@@ -104,8 +104,8 @@ Hay otro Claude trabajando en paralelo en la interfaz y en la carga de pruebas n
 | lenguaje                    | src/data/ecep/ebs/lenguaje/banco.json                    | 389       | 2017–2024 | no                    |
 | matematica                  | src/data/ecep/ebs/matematica/banco.json                  | 392       | 2017–2024 | no                    |
 | ciencias                    | src/data/ecep/ebs/ciencias/banco.json                    | 389       | 2017–2024 | no                    |
-| historia                    | src/data/ecep/ebs/historia/banco.json                    | 394       | 2017–2024 | no                    |
-| edfisica                    | src/data/ecep/ebs/edfisica/banco.json                    | 395       | 2017–2024 | no                    |
+| historia                    | src/data/ecep/ebs/historia/banco.json                    | 394       | 2017–2024 | sí                    |
+| edfisica                    | src/data/ecep/ebs/edfisica/banco.json                    | 395       | 2017–2024 | sí                    |
 | artes                       | src/data/ecep/ebs/artes/banco.json                       | 414       | 2017–2024 | no                    |
 | ingles                      | src/data/ecep/ebs/ingles/banco.json                      | 354       | 2017–2024 | no                    |
 | musica                      | src/data/ecep/ebs/musica/banco.json                      | 414       | 2017–2024 | no                    |
