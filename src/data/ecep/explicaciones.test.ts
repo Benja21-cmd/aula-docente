@@ -17,6 +17,7 @@ import bancoFisica from "./ebs/fisica-media/banco.json";
 import bancoQuimica from "./ebs/quimica-media/banco.json";
 import bancoArtesVisuales from "./ebs/artes-visuales-media/banco.json";
 import bancoCiudadana from "./ebs/educacion-ciudadana-media/banco.json";
+import bancoTecnologia from "./ebs/tecnologia-media/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -88,6 +89,10 @@ const explicacionesCiudadana = import.meta.glob<Record<string, string>>(
   "./ebs/educacion-ciudadana-media/explicaciones/*.json",
   { eager: true, import: "default" },
 );
+const explicacionesTecnologia = import.meta.glob<Record<string, string>>(
+  "./ebs/tecnologia-media/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 const explicacionesLogistica = import.meta.glob<Record<string, string>>("./explicaciones/*.json", {
   eager: true,
   import: "default",
@@ -149,6 +154,7 @@ revisar("Explicaciones Biología media", bancoBiologia as Banco, explicacionesBi
 revisar("Explicaciones Física media", bancoFisica as Banco, explicacionesFisica);
 revisar("Explicaciones Química media", bancoQuimica as Banco, explicacionesQuimica);
 revisar("Explicaciones Educación Ciudadana media", bancoCiudadana as Banco, explicacionesCiudadana);
+revisar("Explicaciones Tecnología media", bancoTecnologia as Banco, explicacionesTecnologia);
 revisar(
   "Explicaciones Artes Visuales media",
   bancoArtesVisuales as Banco,
@@ -287,6 +293,14 @@ describe("Explicaciones Educación Ciudadana media: cobertura", () => {
   it("cada pregunta del banco tiene su explicación", () => {
     const con = new Set(Object.values(explicacionesCiudadana).flatMap((d) => Object.keys(d)));
     const sin = (bancoCiudadana as Banco).filter((q) => !con.has(q.id)).map((q) => q.id);
+    expect(sin).toEqual([]);
+  });
+});
+
+describe("Explicaciones Tecnología media: cobertura", () => {
+  it("cada pregunta del banco tiene su explicación", () => {
+    const con = new Set(Object.values(explicacionesTecnologia).flatMap((d) => Object.keys(d)));
+    const sin = (bancoTecnologia as Banco).filter((q) => !con.has(q.id)).map((q) => q.id);
     expect(sin).toEqual([]);
   });
 });

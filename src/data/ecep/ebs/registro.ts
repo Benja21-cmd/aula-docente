@@ -69,7 +69,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "mre",
     explicaciones: false,
   },
-  { id: "tecnologia-media", slug: "tecnologia-media", prefijo: "mte", explicaciones: false },
+  { id: "tecnologia-media", slug: "tecnologia-media", prefijo: "mte", explicaciones: true },
   { id: "edfisica-media", slug: "edfisica-media", prefijo: "mef", explicaciones: false },
   {
     id: "educacion-ciudadana-media",
