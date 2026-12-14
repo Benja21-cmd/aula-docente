@@ -929,6 +929,24 @@ function Resumen({
         ? "Buen avance, sigue así"
         : "Cada error enseña algo";
 
+  // «Tus respuestas»: con rondas largas solo se ve un tramo; el resto se abre a pedido.
+  const [filtro, setFiltro] = useState<"falladas" | "correctas" | "todas">(
+    falladas > 0 ? "falladas" : "todas",
+  );
+  const [verTodas, setVerTodas] = useState(false);
+  const POR_DEFECTO = 12;
+  const lista = resultados
+    .map((r, k) => ({ ...r, k }))
+    .filter((r) => (filtro === "todas" ? true : filtro === "falladas" ? !r.ok : r.ok));
+  const visibles = verTodas ? lista : lista.slice(0, POR_DEFECTO);
+  const filtros = (
+    [
+      ["falladas", "Falladas", falladas],
+      ["correctas", "Correctas", aciertos],
+      ["todas", "Todas", total],
+    ] as const
+  ).filter(([v, , n]) => v === "todas" || (n > 0 && n < total));
+
   // Aciertos por eje, en el orden en que aparecieron en la ronda.
   const porEje = useMemo(() => {
     const mapa = new Map<string, { nombre: string; hue: number; ok: number; total: number }>();
@@ -969,14 +987,14 @@ function Resumen({
           </div>
 
           <div
-            className="flex h-2.5 gap-1"
+            className={`flex h-2.5 overflow-hidden rounded-full ${total > 30 ? "gap-px" : "gap-1"}`}
             role="img"
             aria-label={`${aciertos} correctas y ${falladas} incorrectas de ${total}`}
           >
             {resultados.map(({ q, ok }) => (
               <span
                 key={q.id}
-                className={`min-w-0 flex-1 rounded-full ${ok ? "bg-highlight" : "bg-ambar"}`}
+                className={`min-w-0 flex-1 ${total > 30 ? "" : "rounded-full"} ${ok ? "bg-highlight" : "bg-ambar"}`}
               />
             ))}
           </div>
@@ -1019,46 +1037,6 @@ function Resumen({
               Ver mi progreso
             </Link>
           </p>
-        </section>
-
-        <section aria-labelledby="tus-respuestas" className="rounded-3xl bg-card p-6 sm:p-8">
-          <h2 id="tus-respuestas" className="text-xl">
-            Tus respuestas
-          </h2>
-          <ol className="mt-3 divide-y divide-border">
-            {resultados.map(({ q, ok }, k) => (
-              <li key={q.id} className="flex items-center gap-3 py-3">
-                <span
-                  aria-label={ok ? "Correcta" : "Incorrecta"}
-                  className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full ${
-                    ok
-                      ? "bg-highlight text-highlight-foreground"
-                      : "border-2 border-ambar text-ambar-ink"
-                  }`}
-                >
-                  {ok ? (
-                    <Check className="h-4 w-4" strokeWidth={3} aria-hidden="true" />
-                  ) : (
-                    <X className="h-4 w-4" strokeWidth={3} aria-hidden="true" />
-                  )}
-                </span>
-                <span className="w-5 shrink-0 text-sm font-bold tabular-nums text-muted-foreground">
-                  {k + 1}
-                </span>
-                <span className="flex min-w-0 flex-1 flex-col items-start gap-0.5 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
-                  <ChipEje q={q} />
-                  <span className="text-sm text-muted-foreground">
-                    ECEP {q.y}, pregunta {q.n}
-                  </span>
-                </span>
-              </li>
-            ))}
-          </ol>
-          {falladas > 0 && (
-            <p className="mt-3 text-sm text-muted-foreground">
-              Las incorrectas quedaron guardadas en «Mis errores» para repasarlas cuando quieras.
-            </p>
-          )}
         </section>
       </div>
 
@@ -1105,6 +1083,94 @@ function Resumen({
           )}
         </section>
       )}
+
+      <section
+        aria-labelledby="tus-respuestas"
+        className="rounded-3xl bg-card p-6 sm:p-8 lg:col-span-2"
+      >
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <h2 id="tus-respuestas" className="text-xl">
+            Tus respuestas
+          </h2>
+          {filtros.length > 1 && (
+            <div
+              role="tablist"
+              aria-label="Filtrar respuestas"
+              className="flex w-full gap-1 rounded-xl bg-muted p-1 sm:w-auto"
+            >
+              {filtros.map(([v, etiqueta, n]) => (
+                <button
+                  key={v}
+                  type="button"
+                  role="tab"
+                  aria-selected={filtro === v}
+                  onClick={() => {
+                    setFiltro(v);
+                    setVerTodas(false);
+                  }}
+                  className={`h-9 flex-1 whitespace-nowrap rounded-lg px-2 text-sm font-bold transition-colors sm:flex-none sm:px-3 ${
+                    filtro === v
+                      ? "bg-card text-foreground shadow-sm"
+                      : "text-muted-foreground hover:text-foreground"
+                  }`}
+                >
+                  {etiqueta} <span className="tabular-nums opacity-70">{n}</span>
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+
+        <ol className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+          {visibles.map(({ q, ok, k }) => (
+            <li
+              key={q.id}
+              className="flex items-center gap-3 rounded-2xl bg-background px-3 py-2.5"
+            >
+              <span
+                aria-label={ok ? "Correcta" : "Incorrecta"}
+                className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full ${
+                  ok
+                    ? "bg-highlight text-highlight-foreground"
+                    : "border-2 border-ambar text-ambar-ink"
+                }`}
+              >
+                {ok ? (
+                  <Check className="h-4 w-4" strokeWidth={3} aria-hidden="true" />
+                ) : (
+                  <X className="h-4 w-4" strokeWidth={3} aria-hidden="true" />
+                )}
+              </span>
+              <span className="flex min-w-0 flex-1 flex-col items-start gap-0.5">
+                <span className="flex max-w-full items-center gap-2">
+                  <span className="text-sm font-bold tabular-nums text-muted-foreground">
+                    {k + 1}
+                  </span>
+                  <ChipEje q={q} />
+                </span>
+                <span className="text-xs text-muted-foreground">
+                  ECEP {q.y}, pregunta {q.n}
+                </span>
+              </span>
+            </li>
+          ))}
+        </ol>
+
+        {lista.length > POR_DEFECTO && (
+          <button
+            type="button"
+            onClick={() => setVerTodas((v) => !v)}
+            className="mt-4 inline-flex h-10 items-center rounded-xl border border-border px-4 text-sm font-bold transition-colors hover:bg-highlight-soft"
+          >
+            {verTodas ? "Ver menos" : `Ver las ${lista.length - POR_DEFECTO} restantes`}
+          </button>
+        )}
+        {falladas > 0 && (
+          <p className="mt-4 text-sm text-muted-foreground">
+            Las incorrectas quedaron guardadas en «Mis errores» para repasarlas cuando quieras.
+          </p>
+        )}
+      </section>
     </div>
   );
 }
