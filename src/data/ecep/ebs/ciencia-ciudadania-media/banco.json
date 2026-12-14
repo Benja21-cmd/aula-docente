@@ -681,10 +681,17 @@
     "y": 2024,
     "n": 43,
     "a": "ambiente",
-    "m": "i",
+    "m": "t",
     "c": 2,
     "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-43.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "El mundo científico ha estimado que a la humanidad le restan 10 años para resolver los desafíos ambientales. La Inteligencia Artificial y la Transformación Digital pueden jugar un papel fundamental para garantizar la sostenibilidad ambiental.\nDe las siguientes opciones, ¿cuál indica la solución que pueda dar esta tecnología para la problemática ambiental que afecta al planeta?",
+    "o": [
+      "Simulación en Ecología.",
+      "Reducir la huella ambiental.",
+      "Predicción de la calidad del aire.",
+      "Detección de residuos en ecosistemas acuáticos."
+    ]
   },
   {
     "id": "mcc-2024-44",
@@ -755,9 +762,9 @@
     "n": 48,
     "a": "tecnologia",
     "m": "h",
-    "c": 0,
+    "c": 1,
     "img": ["/ecep/eb-ciencia-ciudadania-media/q/2024-48.webp"],
-    "v": "ok",
+    "v": "corregida",
     "s": "Fuente: https://www.epdata.es/datos/cambio-climatico-datos-graficos/447 ¿Qué análisis se puede realizar a partir de esta información?",
     "o": [
       "Entre los años 1995 y 2005 hubo un aumento del nivel del mar por sobre los 4 centímetros.",
@@ -766,7 +773,8 @@
       "El aumento del mar se debe a la expansión del agua del mar a medida que se calienta."
     ],
     "ie": ["/ecep/eb-ciencia-ciudadania-media/f/2024-48.webp"],
-    "pre": "En el siguiente gráfico, se puede apreciar uno de los efectos del cambio climático a nivel global."
+    "pre": "En el siguiente gráfico, se puede apreciar uno de los efectos del cambio climático a nivel global.",
+    "obs": "La clave publicada marca A, pero entre 1995 y 2005 el gráfico muestra un aumento de 26,3 mm (de 12,5 a 38,8 mm), es decir, unos 2,6 cm y no más de 4 cm. Aquí se usa B: en 2019 el nivel marca 94,4 mm, casi 10 cm sobre 1993."
   },
   {
     "id": "mcc-2024-49",
