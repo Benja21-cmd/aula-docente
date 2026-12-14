@@ -1,4 +1,4 @@
-import { Check, Facebook, Instagram, Link2, Linkedin, Mail, Share2 } from "lucide-react";
+import { Check, Facebook, Instagram, Link2, Linkedin, Share2 } from "lucide-react";
 import { useEffect, useRef, useState, type PointerEvent, type ReactNode } from "react";
 import {
   DropdownMenu,
@@ -35,13 +35,6 @@ const opciones: {
     nombre: "WhatsApp",
     icono: <IconoWhatsApp className="h-8 w-8" />,
     url: (e) => `https://wa.me/?text=${encodeURIComponent(`${TEXTO_SITIO} ${e}`)}`,
-  },
-  {
-    id: "correo",
-    nombre: "Correo",
-    icono: <Mail className="h-8 w-8" aria-hidden="true" />,
-    url: (e) =>
-      `mailto:?subject=${encodeURIComponent("DeProfe!, preparación para la ECEP")}&body=${encodeURIComponent(`${TEXTO_SITIO}\n\n${e}`)}`,
   },
   {
     id: "facebook",
@@ -101,10 +94,7 @@ export function BotonCompartir() {
     temporizador.current = setTimeout(() => setCopiado(false), 2500);
   };
 
-  const abrir = (url: string) => {
-    if (url.startsWith("mailto:")) window.location.href = url;
-    else window.open(url, "_blank", "noopener,noreferrer");
-  };
+  const abrir = (url: string) => window.open(url, "_blank", "noopener,noreferrer");
 
   return (
     // Sin bloqueo de scroll: abrir el menú no mueve ni hace vibrar la página.
@@ -137,9 +127,9 @@ export function BotonCompartir() {
         onInteractOutside={(e) => {
           if (e.target instanceof Node && boton.current?.contains(e.target)) e.preventDefault();
         }}
-        className="w-auto rounded-xl p-2 shadow-none"
+        className="w-auto rounded-xl p-1.5 shadow-none"
       >
-        <div className="flex gap-1.5">
+        <div className="flex gap-0.5">
           {opciones.map((o) => (
             <DropdownMenuItem
               key={o.id}
@@ -153,7 +143,7 @@ export function BotonCompartir() {
                   void marcarCopiado();
                 }
               }}
-              className="h-16 w-16 justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
+              className="h-12 w-11 justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
             >
               {o.icono}
             </DropdownMenuItem>
@@ -165,7 +155,7 @@ export function BotonCompartir() {
               e.preventDefault();
               void marcarCopiado();
             }}
-            className="h-16 w-16 justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
+            className="h-12 w-11 justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
           >
             {copiado ? (
               <Check className="h-8 w-8" aria-hidden="true" />
