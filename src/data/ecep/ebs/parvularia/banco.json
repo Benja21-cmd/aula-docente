@@ -275,7 +275,7 @@
     "c": 0,
     "img": ["/ecep/eb-parvularia/q/2017-18.webp"],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nPatricia, educadora de NT1, cada semana invita a cinco niños y niñas de su nivel para que lideren el trabajo de grupos pequeños. Les señala a los niños y niñas que el líder propondrá un juego grupal y animará a sus compañeros a cumplir las reglas del juego propuesto.\nSegún las etapas del desarrollo socio-afectivo planteadas por Erikson, ¿cuál de ellas se ve reflejada en la experiencia de aprendizaje anterior?",
+    "s": "Lea la siguiente situación:\nPatricia, educadora de NT1, cada semana invita a cinco niños y niñas de su nivel para que lideren el trabajo de grupos pequeños.\nLes señala a los niños y niñas que el líder propondrá un juego grupal y animará a sus compañeros a cumplir las reglas del juego propuesto.\nSegún las etapas del desarrollo socio-afectivo planteadas por Erikson, ¿cuál de ellas se ve reflejada en la experiencia de aprendizaje anterior?",
     "o": [
       "Iniciativa vs. culpa.",
       "Confianza vs. desconfianza.",
@@ -616,7 +616,7 @@
     "s": "Didáctica de la Educación Artística, Ricardo Marín",
     "o": ["De abatimiento.", "De transparencia.", "De la línea de base.", "De perpendicularidad."],
     "ie": ["/ecep/eb-parvularia/f/2017-38.webp"],
-    "pre": "¿Qué principio del dibujo infantil predomina en la siguiente imagen?"
+    "pre": "¿Qué principio del dibujo infantil <u>predomina</u> en la siguiente imagen?"
   },
   {
     "id": "epp-2017-39",
@@ -627,7 +627,7 @@
     "c": 2,
     "img": ["/ecep/eb-parvularia/q/2017-39.webp"],
     "v": "ok",
-    "s": "Un grupo de niños y niñas de NT2 observan que en el patio hay muchas flores de diferentes formas y colores. La educadora aprovecha esta curiosidad y los invita a realizar una investigación del tema mediante los siguientes pasos:\n1. Recolectan diferentes tipos de pétalos caídos en el patio. 2. Comparan las formas y los colores de los pétalos recolectados. 3. Responden a la pregunta de la educadora: “¿Qué sucederá si los ponemos en agua?”. 4. Ponen los pétalos dentro de un recipiente con agua.\n¿Qué habilidad de pensamiento científico está promoviendo la educadora con la pregunta que realiza a los niños y niñas durante la actividad?",
+    "s": "Un grupo de niños y niñas de NT2 observan que en el patio hay muchas flores de diferentes formas y colores. La educadora aprovecha esta curiosidad y los invita a realizar una investigación del tema mediante los siguientes pasos:\n1. Recolectan diferentes tipos de pétalos caídos en el patio.\n2. Comparan las formas y los colores de los pétalos recolectados.\n3. Responden a la pregunta de la educadora: “¿Qué sucederá si los ponemos en agua?”.\n4. Ponen los pétalos dentro de un recipiente con agua.\n¿Qué habilidad de pensamiento científico está promoviendo la educadora con la pregunta que realiza a los niños y niñas durante la actividad?",
     "o": [
       "Experimentación.",
       "Observación guiada.",
