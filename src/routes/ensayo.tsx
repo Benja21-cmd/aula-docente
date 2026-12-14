@@ -272,6 +272,7 @@ function Ensayo({
       <Rindiendo
         {...activo}
         esp={c.id}
+        nombreEsp={c.specialty?.name ?? ""}
         alTerminar={(respuestas, segundos, tiempos) =>
           setRendido({ ...activo, respuestas, segundos, tiempos })
         }
@@ -618,10 +619,12 @@ function Rindiendo({
   ordenes,
   reanudar,
   esp,
+  nombreEsp,
   alTerminar,
   alCancelar,
 }: Sesion & {
   esp: string;
+  nombreEsp: string;
   alTerminar: (
     r: Record<string, number>,
     segundos: number,
@@ -740,6 +743,14 @@ function Rindiendo({
         <span className="text-xs font-semibold text-muted-foreground">
           {contestadas}/{preguntas.length} respondidas
         </span>
+        {nombreEsp && (
+          <span
+            className="hidden min-w-0 flex-1 truncate text-center text-base font-extrabold text-highlight sm:block"
+            title={nombreEsp}
+          >
+            {nombreEsp}
+          </span>
+        )}
         <Button
           variant="outline"
           size="sm"
@@ -752,7 +763,12 @@ function Rindiendo({
 
       <AvisoSinConexion />
 
-      <p className="text-sm font-semibold text-muted-foreground">{nombreOrigen(origen)}</p>
+      <p className="text-sm font-semibold text-muted-foreground">
+        {nombreEsp && (
+          <span className="font-extrabold text-highlight sm:hidden">{nombreEsp} · </span>
+        )}
+        {nombreOrigen(origen)}
+      </p>
 
       <PreguntaCard
         q={q}
@@ -1346,9 +1362,9 @@ function Resultados({
                     <button
                       type="button"
                       onClick={() => abrirRevision(x.i, false)}
-                      className="flex w-full items-center gap-3 py-2.5 text-left text-sm hover:bg-surface"
+                      className="flex w-full items-center gap-3 py-3.5 text-left text-base hover:bg-surface sm:gap-4 sm:text-lg"
                     >
-                      <span className="w-12 shrink-0 font-extrabold tabular-nums">
+                      <span className="w-20 shrink-0 text-lg font-extrabold tabular-nums sm:w-28 sm:text-xl">
                         {tiempoCorto(x.t)}
                       </span>
                       <span className="min-w-0 flex-1 leading-snug">
@@ -1356,7 +1372,7 @@ function Resultados({
                         <span className="text-muted-foreground"> · {areaDe(x.q)?.corto}</span>
                       </span>
                       <span
-                        className={`shrink-0 text-xs font-bold ${ok ? "text-success" : "text-destructive"}`}
+                        className={`shrink-0 text-sm font-bold sm:text-base ${ok ? "text-success" : "text-destructive"}`}
                       >
                         {respuestas[x.q.id] === undefined
                           ? "En blanco"
