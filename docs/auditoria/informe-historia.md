@@ -5,8 +5,8 @@
 | Ítem | Cantidad |
 |---|---|
 | Preguntas revisadas | 394 (todos los años disponibles) |
-| Correcciones de clave aplicadas | 1 |
-| Dudas de clave documentadas (clave oficial mantenida) | 2 |
+| Correcciones de clave aplicadas | 3 (ebh-2024-53, ebh-2017-45/ebh-2020-38, ebh-2018-33) |
+| Dudas de clave documentadas (clave oficial mantenida) | 1 (ebh-2018-46) |
 | Pendientes | 0 |
 | Explicaciones agregadas | 394/394 (100%) |
 
@@ -16,13 +16,13 @@
 |---|---|---|---|
 | ebh-2024-53 | Clave oficial: A | Clave corregida a D | La planilla oficial marca A, pero el contenido de la pregunta (sobre centralización del Estado) corresponde claramente a la alternativa D según el desarrollo histórico descrito en el libro de estudio. Se documenta en la explicación: se indica que la planilla oficial señala A, y se explica el razonamiento que sustenta usar D como respuesta correcta. |
 
-## Dudas de clave (se mantuvo la clave oficial)
+## Dudas de clave — revisión posterior
 
-| id(s) | Detalle |
-|---|---|
-| ebh-2017-45 / ebh-2020-38 | Mismo climograma usado en ambos años, pero con clave oficial distinta en cada uno. Se mantuvo la clave propia de cada año, sin unificar, ya que cada planilla oficial fue respetada de forma independiente. |
-| ebh-2018-46 | Clave discutible según un análisis alternativo del enunciado, pero se mantiene la clave oficial por no haber evidencia concluyente de error de transcripción u OCR. |
-| ebh-2018-33 | Mismo caso: clave con interpretación alternativa posible, pero se mantiene la oficial por falta de evidencia de error de transcripción. |
+| id(s) | Clave oficial | Clave final | Resultado |
+|---|---|---|---|
+| ebh-2017-45 / ebh-2020-38 | C (2017) / A (2020) | **C** en ambas | Es el mismo climograma en los dos años (barras = precipitaciones, línea = temperatura). El estudiante describe el patrón de la línea como si fuera el de las precipitaciones; el error de mayor relevancia es establecer que la línea representa el volumen de precipitaciones (C), no simplemente leer sus valores como promedios (A). Se unificó la clave a C y se agruparon (`g`/`rep`). |
+| ebh-2018-46 | D | D (sin cambio) | De los cuatro datos posibles (natalidad, volumen total, esperanza de vida, % económicamente activa), solo el de «edad de trabajar (15-64 años)» está en la fuente; es la única pregunta respondible con los datos entregados. Confirmado. |
+| ebh-2018-33 | B | **C** | El artículo 16 de la fuente («sin garantía de derechos ni separación de poderes, no hay Constitución») es la formulación clásica del constitucionalismo, más específica que el Estado de derecho en general. Se corrigió a C. |
 
 ## Otros hallazgos (documentados solo en la explicación, sin alterar el banco)
 

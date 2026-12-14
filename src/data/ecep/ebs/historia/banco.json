@@ -753,7 +753,9 @@
       "Confundir las unidades de medida representadas por la línea del gráfico."
     ],
     "ie": ["/ecep/eb-historia/f/2017-45.webp"],
-    "pre": "Lea la siguiente situación:\nDurante una de las clases destinadas a caracterizar las grandes zonas naturales de Chile y sus paisajes, el profesor muestra el siguiente climograma:"
+    "pre": "Lea la siguiente situación:\nDurante una de las clases destinadas a caracterizar las grandes zonas naturales de Chile y sus paisajes, el profesor muestra el siguiente climograma:",
+    "g": "ebh-r2017-45",
+    "rep": [2017, 2020]
   },
   {
     "id": "ebh-2017-46",
@@ -1523,7 +1525,7 @@
     "n": 33,
     "a": "ciudadania",
     "m": "t",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-historia/q/2018-33.webp"],
     "v": "ok",
     "s": "Lea la siguiente fuente:\nArtículo 1.- Los hombres nacen y permanecen libres e iguales en derechos. Las distinciones sociales no pueden fundarse más que sobre la utilidad común.\nArtículo 2.- El objetivo de toda asociación política es la conservación de los derechos naturales e imprescriptibles del hombre. Estos derechos son la libertad, la propiedad, la seguridad y la resistencia a la opresión.\nArtículo 3.- El principio de toda soberanía reside esencialmente en la Nación. Ningún cuerpo ni individuo puede ejercer autoridad que no emane expresamente de ella [...].\nArtículo 16: Toda sociedad en la que la garantía de los derechos no está asegurada, ni la separación de los poderes está determinada, no tiene Constitución.\nDeclaración de los Derechos del Hombre y el Ciudadano, 1789\n¿Cuál de los siguientes principios político-jurídicos presente en las repúblicas contemporáneas se releva en la fuente anterior?",
@@ -1532,7 +1534,8 @@
       "El Estado de derecho.",
       "El constitucionalismo.",
       "La representatividad política."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: el artículo 16 de la fuente (\"Toda sociedad en la que la garantía de los derechos no está asegurada, ni la separación de los poderes está determinada, no tiene Constitución\") es la formulación clásica del principio de constitucionalismo (separación de poderes y garantía de derechos como requisitos de una Constitución), por lo que la alternativa correcta es C, no la B de la planilla oficial."
   },
   {
     "id": "ebh-2018-34",
@@ -3719,7 +3722,7 @@
     "n": 38,
     "a": "ensenanza",
     "m": "h",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-historia/q/2020-38.webp"],
     "v": "ok",
     "s": "<r>www.mediateca.cl</r>\n\nLuego solicita a un estudiante que describa cómo es el comportamiento de las precipitaciones. Este señala que las lluvias son pocas, parejas y similares en el año; el profesor dice: “fijémonos bien en la imagen, miren nuevamente y con más atención el climograma”.\n\n¿Qué error presente en la respuesta del estudiante es el de <u>mayor relevancia</u> para la comprensión del climograma?",
@@ -3730,7 +3733,10 @@
       "Confundir las unidades de medida representadas por la línea del gráfico."
     ],
     "ie": ["/ecep/eb-historia/f/2020-38.webp"],
-    "pre": "Lea la siguiente situación:\nDurante una de las clases destinadas a caracterizar las grandes zonas naturales de Chile y sus paisajes, el profesor muestra el siguiente climograma:"
+    "pre": "Lea la siguiente situación:\nDurante una de las clases destinadas a caracterizar las grandes zonas naturales de Chile y sus paisajes, el profesor muestra el siguiente climograma:",
+    "g": "ebh-r2017-45",
+    "rep": [2017, 2020],
+    "obs": "DeProfe cambió esta respuesta: el estudiante describe el patrón de la línea (temperatura) como si fuera el de las precipitaciones (\"pocas, parejas y similares\"), es decir, confunde qué variable representa la línea del climograma; por eso el error de mayor relevancia es establecer que la línea representa el volumen de precipitaciones mensuales, por lo que la alternativa correcta es C, no la A de la planilla oficial."
   },
   {
     "id": "ebh-2020-39",
