@@ -53,13 +53,13 @@ Observación menor sin duda firme: 2019-32 (y 2020-32, 2021-39), clave D (rocas 
 
 ## Pendientes
 
-Necesitan el PDF original (la imagen de la plataforma está cortada, no se puede inventar lo que falta):
+Con los PDF originales de 2017, 2021 y 2022 se cerraron los pendientes de imágenes:
 
-- 2021-33: la imagen termina antes de completar las alternativas B y D (la clave A se ve completa).
-- 2022-42 y 2022-53: la imagen está cortada abajo y falta la alternativa D.
-- 2017-44: el enunciado habla de «gráficos» con alimentos (queso, lentejas, palta, papas), pero la figura solo muestra la curva de glicemia; faltan los datos de alimentos. Clave D (papas) sin verificar.
+- 2021-33, 2022-42 y 2022-53: las imágenes de la plataforma estaban cortadas abajo; se volvieron a generar desde el PDF y ahora muestran todas las alternativas. Las claves (A en las tres) se mantienen; en 2021-33 y 2022-42 la A es el único esquema con peso hacia abajo, normal hacia arriba y roce cinético, coherente con velocidad constante.
+- 2017-44: el PDF original tampoco trae datos de alimentos, solo la curva de glicemia. La pregunta es así en la prueba; no falta nada en la plataforma. Clave D (papas) sin forma de verificarla con el material disponible.
+- 2017-33: el PDF confirma la tabla (suelo 1: partículas gruesas, retención de agua baja); la duda de clave queda como está.
 
-Otros puntos sin cerrar: subrayados dudosos en 2024-19, 2024-38, 2024-39, 2022-18, 2022-35, 2022-40 y 2020-22 (el detector marcó posibles palabras subrayadas, no se confirmaron, no se tocaron). Posibles repeticiones con enunciado distinto, sin enlazar: 2017-15 / 2018-15 / 2019-14, 2017-09 / 2018-09, 2017-06 / 2018-07, 2017-04 / 2020-60, 2018-56 / 2019-58.
+Sin cerrar: no se tenían los PDF de 2018, 2019, 2020 ni 2024. Subrayados dudosos en 2024-19, 2024-38, 2024-39, 2022-18, 2022-35, 2022-40 y 2020-22 (el detector marcó posibles palabras subrayadas, no se confirmaron, no se tocaron). Posibles repeticiones con enunciado distinto, sin enlazar: 2017-15 / 2018-15 / 2019-14, 2017-09 / 2018-09, 2017-06 / 2018-07, 2017-04 / 2020-60, 2018-56 / 2019-58.
 
 ## Hallazgos de interfaz
 
