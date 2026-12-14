@@ -627,13 +627,23 @@ const SIGLAS_NIVEL: Record<string, string> = {
   "Enseñanza Básica": "EB",
   "Enseñanza Media": "EM",
   "Educación Especial": "EE",
-  "Liceo Técnico Profesional": "TP",
+  "Liceo Técnico Profesional": "EMTP",
 };
 
-/** «EB = Inglés, segundo ciclo»: la sigla del nivel identifica la especialidad en una sola línea. */
-function etiquetaEsp(nivel: string, nombre: string) {
+/** La sigla del nivel (EB, EM, EE, EMTP) seguida del nombre, en una sola línea: «EB | Inglés, segundo ciclo». */
+function EtiquetaEsp({ nivel, nombre }: { nivel: string; nombre: string }) {
   const sigla = SIGLAS_NIVEL[nivel];
-  return sigla ? `${sigla} = ${nombre}` : nombre;
+  return (
+    <>
+      {sigla && (
+        <>
+          <span className="shrink-0 font-extrabold">{sigla}</span>
+          <span className="h-4 w-px shrink-0 bg-highlight/40" aria-hidden="true" />
+        </>
+      )}
+      <span className="truncate">{nombre}</span>
+    </>
+  );
 }
 
 function Rindiendo({
@@ -774,7 +784,7 @@ function Rindiendo({
             title={`${nivelEsp} · ${nombreEsp}`}
           >
             <GraduationCap className="h-5 w-5 shrink-0" aria-hidden="true" />
-            <span className="truncate">{etiquetaEsp(nivelEsp, nombreEsp)}</span>
+            <EtiquetaEsp nivel={nivelEsp} nombre={nombreEsp} />
           </span>
         )}
         <Button
@@ -793,7 +803,7 @@ function Rindiendo({
         {nombreEsp && (
           <span className="inline-flex max-w-full items-center gap-1.5 rounded-full bg-highlight-soft py-1 pr-3 pl-2.5 text-sm font-bold text-highlight sm:hidden">
             <GraduationCap className="h-4 w-4 shrink-0" aria-hidden="true" />
-            <span className="truncate">{etiquetaEsp(nivelEsp, nombreEsp)}</span>
+            <EtiquetaEsp nivel={nivelEsp} nombre={nombreEsp} />
           </span>
         )}
         <p className="text-sm font-semibold text-muted-foreground">{nombreOrigen(origen)}</p>
