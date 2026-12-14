@@ -584,10 +584,12 @@
     "y": 2017,
     "n": 39,
     "a": "motricidad",
-    "m": "i",
+    "m": "t",
     "c": 1,
     "img": ["/ecep/eb-edfisica/q/2017-39.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nEn la selección de fútbol de 7° Básico hay un jugador que destaca por sus desplazamientos en la cancha, la técnica para manejar el balón y la capacidad para <u>habilitar a compañeros que logran desmarcarse de los adversarios</u>.\n¿Qué principio general del juego se destaca en el fragmento subrayado?",
+    "o": ["Estrategia.", "Visión periférica.", "Acompañar la jugada.", "Jugar a lo largo y ancho."]
   },
   {
     "id": "ebe-2017-40",
@@ -1812,10 +1814,13 @@
     "y": 2018,
     "n": 58,
     "a": "aptitud",
-    "m": "i",
+    "m": "h",
     "c": 2,
     "img": ["/ecep/eb-edfisica/q/2018-58.webp"],
-    "v": "ok"
+    "v": "ok",
+    "pre": "Observe el siguiente diseño de piso correspondiente al inicio de una danza folclórica de Chile:",
+    "s": "¿A qué danza corresponde el diseño de piso anterior?",
+    "o": ["Pequén.", "Refalosa.", "Cielito.", "Palomita."]
   },
   {
     "id": "ebe-2019-01",
@@ -2799,10 +2804,12 @@
     "y": 2019,
     "n": 58,
     "a": "aptitud",
-    "m": "i",
+    "m": "t",
     "c": 3,
     "img": ["/ecep/eb-edfisica/q/2019-58.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Estudiantes de un 6° Básico, divididos en dos equipos, se encuentran realizando un partido de minibásquetbol como parte de la evaluación de una unidad de aprendizaje. Un integrante de uno de los equipos maneja con mucha habilidad el balón, demuestra constantemente su dominio técnico atacando el tablero y propiciando situaciones de riesgo, pero no logra concretar, favoreciendo la recuperación por parte de sus rivales.\nDe acuerdo con el contexto, ¿qué principio del juego <u>no aplica</u> el estudiante?",
+    "o": ["Visión periférica.", "Jugar a lo largo y ancho.", "Seguir la jugada.", "Jugar simple."]
   },
   {
     "id": "ebe-2020-01",
@@ -3502,10 +3509,12 @@
     "y": 2020,
     "n": 44,
     "a": "motricidad",
-    "m": "i",
+    "m": "t",
     "c": 1,
     "img": ["/ecep/eb-edfisica/q/2020-44.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nEn la selección de fútbol de 7° Básico hay un jugador que destaca por sus desplazamientos en la cancha, la técnica para manejar el balón y la capacidad para <u>habilitar a compañeros que logran desmarcarse de los adversarios</u>.\n¿Qué principio general del juego se destaca en el fragmento subrayado?",
+    "o": ["Estrategia.", "Visión periférica.", "Acompañar la jugada.", "Jugar a lo largo y ancho."]
   },
   {
     "id": "ebe-2020-45",
@@ -4429,10 +4438,12 @@
     "y": 2021,
     "n": 40,
     "a": "aptitud",
-    "m": "i",
+    "m": "t",
     "c": 2,
     "img": ["/ecep/eb-edfisica/q/2021-40.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nEn la selección de fútbol de 7° Básico hay un jugador que destaca por sus desplazamientos en la cancha, la técnica para manejar el balón y la capacidad para <u>habilitar a compañeros que logran desmarcarse de los adversarios</u>.\n¿Qué principio general del juego se destaca en el fragmento subrayado?",
+    "o": ["Estrategia.", "Visión periférica.", "Acompañar la jugada.", "Jugar a lo largo y ancho."]
   },
   {
     "id": "ebe-2021-41",
