@@ -57,6 +57,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 402, desde: 2017, hasta: 2024, ejes: 4 },
   },
   {
+    id: "alimentos-tp",
+    name: "Elaboración Industrial de Alimentos",
+    short: "Alimentos",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 388, desde: 2017, hasta: 2024, ejes: 5 },
+  },
+  {
     id: LL_ID,
     name: "Lengua y Literatura",
     level: "Enseñanza Media",

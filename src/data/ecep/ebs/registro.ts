@@ -18,6 +18,7 @@ export interface EbsInfo {
 export const EBS: EbsInfo[] = [
   { id: "electricidad-tp", slug: "electricidad-tp", prefijo: "tel", explicaciones: true },
   { id: "electronica-tp", slug: "electronica-tp", prefijo: "tec", explicaciones: true },
+  { id: "alimentos-tp", slug: "alimentos-tp", prefijo: "tal", explicaciones: true },
   { id: "lenguaje-basica", slug: "lenguaje", prefijo: "ebl", explicaciones: true },
   { id: "matematica-basica", slug: "matematica", prefijo: "ebm", explicaciones: true },
   { id: "ciencias-basica", slug: "ciencias", prefijo: "ebc", explicaciones: true },
