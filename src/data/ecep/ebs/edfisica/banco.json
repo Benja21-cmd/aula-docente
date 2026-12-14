@@ -1101,8 +1101,8 @@
     "o": [
       "Test de Navette. Salto vertical desde parado. Carrera 50 metros.",
       "Test de Navette. Salto vertical desde parado. Carrera 10 x 5 metros.",
-      "Test de Ruffier (30 sentadillas en 45 segundos) Salto horizontal desde parado. Carrera 50 metros. segundos) Salto horizontal desde parado. Carrera 10 x 5 metros.",
-      "Test de Ruffier (30 sentadillas en 45"
+      "Test de Ruffier (30 sentadillas en 45 segundos). Salto horizontal desde parado. Carrera 50 metros.",
+      "Test de Ruffier (30 sentadillas en 45 segundos). Salto horizontal desde parado. Carrera 10 x 5 metros."
     ]
   },
   {
@@ -1133,10 +1133,10 @@
     "v": "ok",
     "s": "Lea la siguiente situación:\nUn docente planificó una unidad sobre la salud y calidad de vida, en la cual uno de los objetivos es que los estudiantes de 7° Básico desarrollen sus cualidades físicas, y por ello es que diseñó para una clase la realización de un circuito de tres estaciones:\n- Estación 1: 5 series de 5 multisaltos.\n- Estación 2: carrera de 15 metros en zigzag.\n- Estación 3: 2 series de 20 sentadillas.\n¿Qué cualidades físicas trabaja el docente en cada una de las estaciones?",
     "o": [
-      "Estación 1: Resistencia anaeróbica. Estación 2: Agilidad. Estación 2: Velocidad. Estación 3: Fuerza explosiva. Estación 3: Fuerza resistencia.",
-      "Estación 1: Fuerza explosiva. Estación 2: Velocidad. Estación 2: Agilidad. Estación 3: Resistencia muscular. Estación 3: Fuerza resistencia.",
-      "Estación 1: Resistencia anaeróbica.",
-      "Estación 1: Fuerza explosiva."
+      "Estación 1: Resistencia anaeróbica. Estación 2: Agilidad. Estación 3: Fuerza explosiva.",
+      "Estación 1: Fuerza explosiva. Estación 2: Velocidad. Estación 3: Resistencia muscular.",
+      "Estación 1: Resistencia anaeróbica. Estación 2: Velocidad. Estación 3: Fuerza resistencia.",
+      "Estación 1: Fuerza explosiva. Estación 2: Agilidad. Estación 3: Fuerza resistencia."
     ]
   },
   {
