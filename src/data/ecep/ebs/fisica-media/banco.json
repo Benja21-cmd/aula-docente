@@ -6147,11 +6147,12 @@
     "n": 32,
     "a": "mecanica",
     "m": "t",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-fisica-media/q/2024-32.webp"],
-    "v": "ok",
+    "v": "corregida",
     "s": "Un elefante de 1 200 kg se balancea sobre una de sus patas en una superficie de contacto de 0,3 m².\n¿Cuál es la presión que está ejerciendo sobre el suelo?",
-    "o": ["12 000 Pa", "30 000 Pa", "40 000 Pa", "300 000 Pa"]
+    "o": ["12 000 Pa", "30 000 Pa", "40 000 Pa", "300 000 Pa"],
+    "obs": "La clave publicada marca B (30 000 Pa), pero P = F/A = mg/A = 1 200 · 9,8 / 0,3 ≈ 39 200 Pa (≈ 40 000 Pa con g = 10 m/s²). Ninguna otra lectura entrega 30 000 Pa. Aquí se usa C."
   },
   {
     "id": "mfs-2024-33",
