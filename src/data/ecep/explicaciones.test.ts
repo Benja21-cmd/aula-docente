@@ -20,6 +20,7 @@ import bancoCiudadana from "./ebs/educacion-ciudadana-media/banco.json";
 import bancoTecnologia from "./ebs/tecnologia-media/banco.json";
 import bancoEdFisica from "./ebs/edfisica-media/banco.json";
 import bancoReligionCatolica from "./ebs/religion-catolica-media/banco.json";
+import bancoReligionEvangelica from "./ebs/religion-evangelica-media/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -103,6 +104,10 @@ const explicacionesReligionCatolica = import.meta.glob<Record<string, string>>(
   "./ebs/religion-catolica-media/explicaciones/*.json",
   { eager: true, import: "default" },
 );
+const explicacionesReligionEvangelica = import.meta.glob<Record<string, string>>(
+  "./ebs/religion-evangelica-media/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 const explicacionesLogistica = import.meta.glob<Record<string, string>>("./explicaciones/*.json", {
   eager: true,
   import: "default",
@@ -166,6 +171,11 @@ revisar("Explicaciones Química media", bancoQuimica as Banco, explicacionesQuim
 revisar("Explicaciones Educación Ciudadana media", bancoCiudadana as Banco, explicacionesCiudadana);
 revisar("Explicaciones Tecnología media", bancoTecnologia as Banco, explicacionesTecnologia);
 revisar("Explicaciones Educación Física media", bancoEdFisica as Banco, explicacionesEdFisica);
+revisar(
+  "Explicaciones Religión Evangélica media",
+  bancoReligionEvangelica as Banco,
+  explicacionesReligionEvangelica,
+);
 revisar(
   "Explicaciones Religión Católica media",
   bancoReligionCatolica as Banco,
@@ -335,6 +345,16 @@ describe("Explicaciones Religión Católica media: cobertura", () => {
       Object.values(explicacionesReligionCatolica).flatMap((d) => Object.keys(d)),
     );
     const sin = (bancoReligionCatolica as Banco).filter((q) => !con.has(q.id)).map((q) => q.id);
+    expect(sin).toEqual([]);
+  });
+});
+
+describe("Explicaciones Religión Evangélica media: cobertura", () => {
+  it("cada pregunta del banco tiene su explicación", () => {
+    const con = new Set(
+      Object.values(explicacionesReligionEvangelica).flatMap((d) => Object.keys(d)),
+    );
+    const sin = (bancoReligionEvangelica as Banco).filter((q) => !con.has(q.id)).map((q) => q.id);
     expect(sin).toEqual([]);
   });
 });

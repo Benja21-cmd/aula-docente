@@ -67,7 +67,7 @@ export const EBS: EbsInfo[] = [
     id: "religion-evangelica-media",
     slug: "religion-evangelica-media",
     prefijo: "mre",
-    explicaciones: false,
+    explicaciones: true,
   },
   { id: "tecnologia-media", slug: "tecnologia-media", prefijo: "mte", explicaciones: true },
   { id: "edfisica-media", slug: "edfisica-media", prefijo: "mef", explicaciones: true },
