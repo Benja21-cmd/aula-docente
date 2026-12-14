@@ -120,6 +120,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 444, desde: 2017, hasta: 2024, ejes: 6 },
   },
   {
+    id: "mecanica-de-aeronaves-tp",
+    name: "Mecánica de Aeronaves",
+    short: "Mec. de Aeronaves",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 258, desde: 2017, hasta: 2021, ejes: 6 },
+  },
+  {
     id: LL_ID,
     name: "Lengua y Literatura",
     level: "Enseñanza Media",

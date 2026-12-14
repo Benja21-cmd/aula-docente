@@ -52,7 +52,8 @@ describe("Specialty content", () => {
         ["ebf", "mfr", "mcc", "mec"].includes(prefijo) ? 2024 : prefijo === "edm" ? 2020 : 2017,
       );
       // Tecnología de Media se rindió por última vez en 2023.
-      expect(c.anios.at(-1)).toBe(prefijo === "mte" ? 2022 : 2024);
+      // Mecánica de Aeronaves solo cuenta con pruebas oficiales hasta el año 2021.
+      expect(c.anios.at(-1)).toBe(prefijo === "mte" ? 2022 : prefijo === "mae" ? 2021 : 2024);
       expect(c.specialty?.resumen).toEqual({
         preguntas: c.puntuables.length,
         desde: c.anios[0],
