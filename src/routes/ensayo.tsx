@@ -1191,7 +1191,7 @@ function Resultados({
         <div className="space-y-2.5 lg:col-start-1 lg:row-start-2">
           <div className="grid gap-2.5 sm:grid-cols-2">
             <Button variant="highlight" className="h-11 text-sm font-bold" onClick={alSiguiente}>
-              <RotateCcw /> Rendir otro ensayo de 60
+              <RotateCcw /> Rendir otro ensayo de 60 mixto
             </Button>
             <Button
               variant="outline"
@@ -1230,18 +1230,18 @@ function Resultados({
               </div>
             </div>
           )}
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-semibold">
+          <div className="flex flex-wrap items-center gap-x-7 gap-y-3 pt-1 text-base font-semibold">
             <button
               type="button"
               onClick={alCompartir}
-              className="inline-flex items-center gap-1.5 underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
+              className="inline-flex items-center gap-2 underline underline-offset-4 hover:decoration-highlight hover:decoration-2"
             >
-              <Share2 className="h-4 w-4" aria-hidden="true" /> Compartir mi resultado
+              <Share2 className="h-5 w-5" aria-hidden="true" /> Compartir mi resultado
             </button>
             <button
               type="button"
               onClick={alReiniciar}
-              className="text-muted-foreground hover:text-foreground"
+              className="font-bold text-foreground underline decoration-highlight decoration-2 underline-offset-4 hover:text-highlight"
             >
               Volver al inicio
             </button>
