@@ -66,6 +66,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 388, desde: 2017, hasta: 2024, ejes: 5 },
   },
   {
+    id: "explotacion-minera-tp",
+    name: "Explotación Minera",
+    short: "Minera",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 402, desde: 2017, hasta: 2024, ejes: 6 },
+  },
+  {
     id: LL_ID,
     name: "Lengua y Literatura",
     level: "Enseñanza Media",

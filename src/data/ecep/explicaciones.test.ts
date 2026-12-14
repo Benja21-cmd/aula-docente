@@ -24,6 +24,7 @@ import bancoReligionEvangelica from "./ebs/religion-evangelica-media/banco.json"
 import bancoIngles from "./ebs/ingles-media/banco.json";
 import bancoMusica from "./ebs/musica-media/banco.json";
 import bancoElectricidad from "./ebs/electricidad-tp/banco.json";
+import bancoMinera from "./ebs/explotacion-minera-tp/banco.json";
 import bancoAlimentos from "./ebs/alimentos-tp/banco.json";
 import bancoElectronica from "./ebs/electronica-tp/banco.json";
 
@@ -35,6 +36,10 @@ const explicacionesElectronica = import.meta.glob<Record<string, string>>(
 );
 const explicacionesAlimentos = import.meta.glob<Record<string, string>>(
   "./ebs/alimentos-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesMinera = import.meta.glob<Record<string, string>>(
+  "./ebs/explotacion-minera-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
 const explicacionesElectricidad = import.meta.glob<Record<string, string>>(
@@ -171,6 +176,7 @@ function revisar(nombre: string, banco: Banco, archivos: Record<string, Record<s
 }
 
 revisar("Explicaciones Electricidad TP", bancoElectricidad as Banco, explicacionesElectricidad);
+revisar("Explicaciones Explotación Minera TP", bancoMinera as Banco, explicacionesMinera);
 revisar(
   "Explicaciones Elaboración Industrial de Alimentos TP",
   bancoAlimentos as Banco,
@@ -476,6 +482,22 @@ describe("Cobertura Electrónica TP", () => {
 describe("Cobertura Elaboración Industrial de Alimentos TP", () => {
   const ids = new Set(Object.values(explicacionesAlimentos).flatMap((m) => Object.keys(m)));
   const preguntas = bancoAlimentos as { id: string; m: string; s?: string; o?: string[] }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+describe("Cobertura Explotación Minera TP", () => {
+  const ids = new Set(Object.values(explicacionesMinera).flatMap((m) => Object.keys(m)));
+  const preguntas = bancoMinera as { id: string; m: string; s?: string; o?: string[] }[];
 
   it("toda pregunta tiene su explicación pedagógica", () => {
     expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
