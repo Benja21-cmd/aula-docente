@@ -23,9 +23,14 @@ import bancoReligionCatolica from "./ebs/religion-catolica-media/banco.json";
 import bancoReligionEvangelica from "./ebs/religion-evangelica-media/banco.json";
 import bancoIngles from "./ebs/ingles-media/banco.json";
 import bancoMusica from "./ebs/musica-media/banco.json";
+import bancoElectricidad from "./ebs/electricidad-tp/banco.json";
 
 type Banco = { id: string; c: number }[];
 
+const explicacionesElectricidad = import.meta.glob<Record<string, string>>(
+  "./ebs/electricidad-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 const explicacionesRrhh = import.meta.glob<Record<string, string>>("./rh/explicaciones/*.json", {
   eager: true,
   import: "default",
@@ -154,6 +159,8 @@ function revisar(nombre: string, banco: Banco, archivos: Record<string, Record<s
     }
   });
 }
+
+revisar("Explicaciones Electricidad TP", bancoElectricidad as Banco, explicacionesElectricidad);
 
 revisar("Explicaciones RRHH", bancoRrhh as Banco, explicacionesRrhh);
 revisar("Explicaciones Lengua y Literatura", bancoLyl as Banco, explicacionesLyl);
@@ -413,6 +420,22 @@ describe("Cobertura Matemática", () => {
     const campos = (q: (typeof preguntas)[number]) => [q.s ?? "", q.pre ?? "", ...(q.o ?? [])];
     const mal = preguntas.filter((q) =>
       campos(q).some((t) => t.split("\\(").length !== t.split("\\)").length),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+describe("Cobertura Electricidad TP", () => {
+  const ids = new Set(Object.values(explicacionesElectricidad).flatMap((m) => Object.keys(m)));
+  const preguntas = bancoElectricidad as { id: string; m: string; s?: string; o?: string[] }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
     );
     expect(mal.map((q) => q.id)).toEqual([]);
   });

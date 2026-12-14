@@ -92,6 +92,7 @@ Hay otro Claude trabajando en paralelo en la interfaz y en la carga de pruebas n
 | lengua-literatura-media | src/data/ecep/lyl/banco.json | 389 | 2017–2024 | sí |
 | matematica-media | src/data/ecep/mat/banco.json | 392 | 2017–2024 | sí |
 | generalista-basica | src/data/ecep/eb/banco.json | 336 | 2017–2024 | sí |
+| electricidad-tp | src/data/ecep/ebs/electricidad-tp/banco.json | 402 | 2017–2024 | sí |
 | parvularia | src/data/ecep/ebs/parvularia/banco.json | 452 | 2017–2024 | no |
 | lenguaje | src/data/ecep/ebs/lenguaje/banco.json | 389 | 2017–2024 | no |
 | matematica | src/data/ecep/ebs/matematica/banco.json | 392 | 2017–2024 | no |

@@ -937,7 +937,7 @@
       "Limitar la oferta de especialidades de los liceos a las necesidades del contexto.",
       "Regular la tasa de titulación en los liceos técnicos-profesionales, para ajustarse a la oferta laboral.",
       "Vincular el currículum de las especialidades con las necesidades de capital humano del sector productivo.",
-      "Promover la continuidad de estudios de los egresados de liceos técnicos profesionales en instituciones de educación superior. RUT: Sexo: F M Sala: Electricidad"
+      "Promover la continuidad de estudios de los egresados de liceos técnicos profesionales en instituciones de educación superior."
     ]
   },
   {
@@ -2468,7 +2468,7 @@
     "img": ["/ecep/eb-electricidad-tp/q/2019-39.webp"],
     "v": "ok",
     "s": "A partir de la información entregada, ¿cuál es el valor de potencia máxima del panel solar?",
-    "o": ["198 209 W", "209 170 W", "253 359 W", "267 370 W"],
+    "o": ["198,209 W", "209,170 W", "253,359 W", "267,370 W"],
     "ie": ["/ecep/eb-electricidad-tp/f/2019-39.webp"],
     "pre": "Se desea conocer la potencia de un panel solar ya instalado. Desde la hoja de datos se puede extraer la siguiente información:",
     "g": "tel-r2019-39",
@@ -3479,7 +3479,7 @@
     "img": ["/ecep/eb-electricidad-tp/q/2020-39.webp"],
     "v": "ok",
     "s": "A partir de la información entregada, ¿cuál es el valor de potencia máxima del panel solar?",
-    "o": ["198 209 W", "209 170 W", "253 359 W", "267 370 W"],
+    "o": ["198,209 W", "209,170 W", "253,359 W", "267,370 W"],
     "ie": ["/ecep/eb-electricidad-tp/f/2020-39.webp"],
     "pre": "Se desea conocer la potencia de un panel solar ya instalado. Desde la hoja de datos se puede extraer la siguiente información:",
     "g": "tel-r2019-39",
@@ -4515,7 +4515,7 @@
     "img": ["/ecep/eb-electricidad-tp/q/2021-39.webp"],
     "v": "ok",
     "s": "A partir de la información entregada, ¿cuál es el valor de potencia máxima del panel solar?",
-    "o": ["198 209 W", "209 170 W", "253 359 W", "267 370 W"],
+    "o": ["198,209 W", "209,170 W", "253,359 W", "267,370 W"],
     "ie": ["/ecep/eb-electricidad-tp/f/2021-39.webp"],
     "pre": "Se desea conocer la potencia de un panel solar ya instalado. Desde la hoja de datos se puede extraer la siguiente información:",
     "g": "tel-r2019-39",
