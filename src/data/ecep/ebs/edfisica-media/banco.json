@@ -6963,11 +6963,12 @@
   "n": 31,
   "a": "aptitud",
   "m": "t",
-  "c": 2,
+  "c": 1,
   "img": [
    "/ecep/eb-edfisica-media/q/2024-31.webp"
   ],
-  "v": "ok",
+  "v": "corregida",
+  "obs": "La clave oficial de 2024 era C (cocodrilo). La misma pregunta de 2022 tiene como clave el gato, que es la postura que flexibiliza la espalda, alivia las cervicales y fortalece los abdominales; se corrige a B.",
   "s": "¿Cuál de las siguientes posturas de yoga permite flexibilizar la espalda, aliviar la tensión en las cervicales y fortalecer los músculos abdominales?",
   "o": [
    "La rana (bhekasana).",
@@ -7043,11 +7044,12 @@
   "n": 35,
   "a": "motricidad",
   "m": "t",
-  "c": 2,
+  "c": 0,
   "img": [
    "/ecep/eb-edfisica-media/q/2024-35.webp"
   ],
-  "v": "ok",
+  "v": "corregida",
+  "obs": "La clave oficial de 2024 era C (velocidad). La misma pregunta de 2022 tiene como clave la potencia, que es la cualidad preponderante en el despegue del salto alto; se corrige a A.",
   "s": "En la prueba de salto alto de atletismo, ¿qué cualidad física es preponderante para la fase de despegue?",
   "o": [
    "Potencia.",
