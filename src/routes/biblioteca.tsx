@@ -3,6 +3,7 @@ import { useHidratado } from "@/hooks/use-hidratado";
 import { ArrowRight, Check, ChevronDown } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { ICONOS } from "@/components/ecep/iconosEje";
+import { MapaPeso } from "@/components/ecep/MapaPeso";
 import { texto } from "@/lib/busqueda";
 import { useContenido } from "@/lib/especialidad";
 import { Cargando, ContentEmpty } from "@/components/ContentEmpty";
@@ -180,20 +181,18 @@ function SinFichas({ c }: { c: Contenido }) {
         })}
       </ul>
 
-      <Link
-        to="/temario"
-        className="flex items-center justify-between gap-4 rounded-2xl bg-highlight-soft px-5 py-4 transition-opacity hover:opacity-85"
-      >
-        <span className="text-sm leading-6">
-          <span className="block font-bold">¿Qué eje pesa más en la prueba?</span>
-          <span className="text-muted-foreground">
-            Mira cuántas preguntas salieron de cada eje, año por año.
-          </span>
-        </span>
-        <span className="inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-highlight">
-          Mapa de la prueba <ArrowRight className="h-4 w-4" aria-hidden="true" />
-        </span>
-      </Link>
+      <section aria-labelledby="peso-titulo" className="space-y-3">
+        <div>
+          <h2 id="peso-titulo" className="text-2xl sm:text-3xl">
+            Qué pesa más en la prueba
+          </h2>
+          <p className="mt-1 max-w-[60ch] text-sm leading-6 text-muted-foreground">
+            Cuántas preguntas de cada eje salieron en cada año. Mientras más oscura la casilla, más
+            pesó ese eje: ahí conviene invertir tiempo.
+          </p>
+        </div>
+        <MapaPeso c={c} />
+      </section>
     </div>
   );
 }
@@ -218,15 +217,6 @@ function Indice({ c }: { c: Contenido }) {
         </p>
         <p className="text-sm font-semibold">
           {vistas} de {total} fichas leídas
-        </p>
-        <p className="text-sm">
-          <Link
-            to="/temario"
-            className="font-semibold underline decoration-2 underline-offset-4 hover:decoration-highlight"
-          >
-            Ver el mapa de la prueba
-          </Link>
-          <span className="text-muted-foreground"> para saber qué eje pesa más.</span>
         </p>
       </header>
 
@@ -273,6 +263,19 @@ function Indice({ c }: { c: Contenido }) {
           );
         })}
       </ul>
+
+      <section aria-labelledby="peso-titulo" className="space-y-3">
+        <div>
+          <h2 id="peso-titulo" className="text-2xl sm:text-3xl">
+            Qué pesa más en la prueba
+          </h2>
+          <p className="mt-1 max-w-[60ch] text-sm leading-6 text-muted-foreground">
+            Cuántas preguntas de cada eje salieron en cada año. Mientras más oscura la casilla, más
+            pesó ese eje: ahí conviene invertir tiempo.
+          </p>
+        </div>
+        <MapaPeso c={c} />
+      </section>
     </div>
   );
 }
