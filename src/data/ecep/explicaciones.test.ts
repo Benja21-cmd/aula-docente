@@ -16,6 +16,7 @@ import bancoBiologia from "./ebs/biologia-media/banco.json";
 import bancoFisica from "./ebs/fisica-media/banco.json";
 import bancoQuimica from "./ebs/quimica-media/banco.json";
 import bancoArtesVisuales from "./ebs/artes-visuales-media/banco.json";
+import bancoCiudadana from "./ebs/educacion-ciudadana-media/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -83,6 +84,10 @@ const explicacionesQuimica = import.meta.glob<Record<string, string>>(
   "./ebs/quimica-media/explicaciones/*.json",
   { eager: true, import: "default" },
 );
+const explicacionesCiudadana = import.meta.glob<Record<string, string>>(
+  "./ebs/educacion-ciudadana-media/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 const explicacionesLogistica = import.meta.glob<Record<string, string>>("./explicaciones/*.json", {
   eager: true,
   import: "default",
@@ -143,6 +148,7 @@ revisar("Explicaciones Historia media", bancoHistoria as Banco, explicacionesHis
 revisar("Explicaciones Biología media", bancoBiologia as Banco, explicacionesBiologia);
 revisar("Explicaciones Física media", bancoFisica as Banco, explicacionesFisica);
 revisar("Explicaciones Química media", bancoQuimica as Banco, explicacionesQuimica);
+revisar("Explicaciones Educación Ciudadana media", bancoCiudadana as Banco, explicacionesCiudadana);
 revisar(
   "Explicaciones Artes Visuales media",
   bancoArtesVisuales as Banco,
@@ -273,6 +279,14 @@ describe("Explicaciones Química media: cobertura", () => {
   it("cada pregunta del banco tiene su explicación", () => {
     const con = new Set(Object.values(explicacionesQuimica).flatMap((d) => Object.keys(d)));
     const sin = (bancoQuimica as Banco).filter((q) => !con.has(q.id)).map((q) => q.id);
+    expect(sin).toEqual([]);
+  });
+});
+
+describe("Explicaciones Educación Ciudadana media: cobertura", () => {
+  it("cada pregunta del banco tiene su explicación", () => {
+    const con = new Set(Object.values(explicacionesCiudadana).flatMap((d) => Object.keys(d)));
+    const sin = (bancoCiudadana as Banco).filter((q) => !con.has(q.id)).map((q) => q.id);
     expect(sin).toEqual([]);
   });
 });

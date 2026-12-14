@@ -75,7 +75,7 @@ export const EBS: EbsInfo[] = [
     id: "educacion-ciudadana-media",
     slug: "educacion-ciudadana-media",
     prefijo: "mec",
-    explicaciones: false,
+    explicaciones: true,
   },
   {
     id: "dea-especial",
