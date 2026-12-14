@@ -754,10 +754,10 @@ function Rindiendo({
         </span>
         {nombreEsp && (
           <span
-            className="ml-auto hidden min-w-0 max-w-[40%] items-center gap-3 rounded-full bg-highlight-soft py-2.5 pr-6 pl-5 text-lg font-bold text-highlight sm:inline-flex md:absolute md:left-1/2 md:ml-0 md:-translate-x-1/2"
+            className="ml-auto hidden min-w-0 max-w-[40%] items-center gap-2.5 rounded-full bg-highlight-soft py-1.5 pr-4 pl-3.5 text-base font-bold text-highlight sm:inline-flex md:absolute md:left-1/2 md:ml-0 md:-translate-x-1/2"
             title={nombreEsp}
           >
-            <GraduationCap className="h-6 w-6 shrink-0" aria-hidden="true" />
+            <GraduationCap className="h-5 w-5 shrink-0" aria-hidden="true" />
             <span className="truncate">{nombreEsp}</span>
           </span>
         )}
