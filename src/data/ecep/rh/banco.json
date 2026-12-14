@@ -3347,11 +3347,12 @@
     "n": 32,
     "a": "estrategia",
     "m": "t",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/rh/q/2022-32.webp"],
-    "v": "ok",
+    "v": "corregida",
     "s": "Un servicio técnico para automóviles ha recibido la instrucción de incorporar mujeres en el área de operaciones en el plazo de un año. Se realizó el siguiente listado de actividades para implementar esta instrucción:\n1. Buscar estadísticas de tituladas en especialidades técnicas del sector.\n2. Analizar en qué áreas del taller es posible incorporar mujeres.\n3. Definir requerimientos especiales en las instalaciones para incorporar mujeres.\n4. Revisar presupuestos para financiar gastos adicionales e incorporación del nuevo personal.\n5. Buscar información acerca de las áreas de especialización y desempeño profesional de las mujeres tituladas en mecánica automotriz.\n6. Establecer alianzas con institutos y universidades para reclutar alumnas egresadas de carreras afines.\n7. Definir incentivos para estimular la permanencia de mujeres en el área de operaciones.\nPor orden de prioridad, se definieron acciones de corto plazo internas, luego externas, para finalmente abordar las de mayor plazo.\nConsiderando este criterio, ¿qué acciones deben realizarse primero?",
-    "o": ["1 y 5", "2 y 3", "6 y 7", "4 y 7"]
+    "o": ["1 y 5", "2 y 3", "6 y 7", "4 y 7"],
+    "obs": "La clave publicada marca C («6 y 7»), pero el propio enunciado pide priorizar primero las acciones internas de corto plazo, luego las externas y al final las de mayor plazo. Las acciones 2 y 3 (analizar las áreas del taller y definir los requerimientos de las instalaciones) son internas y de corto plazo; la 6 es externa y la 7 es de largo plazo. Aquí se usa B."
   },
   {
     "id": "rh-2022-33",
