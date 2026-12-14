@@ -1,4 +1,4 @@
-import { Check, Facebook, Link2, Linkedin, Mail, Share2 } from "lucide-react";
+import { Check, Facebook, Instagram, Link2, Linkedin, Mail, Share2 } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
   DropdownMenu,
@@ -33,33 +33,40 @@ const opciones: {
   {
     id: "whatsapp",
     nombre: "WhatsApp",
-    icono: <IconoWhatsApp className="h-5 w-5" />,
+    icono: <IconoWhatsApp className="h-7 w-7" />,
     url: (e) => `https://wa.me/?text=${encodeURIComponent(`${TEXTO_SITIO} ${e}`)}`,
   },
   {
     id: "correo",
     nombre: "Correo",
-    icono: <Mail className="h-5 w-5" aria-hidden="true" />,
+    icono: <Mail className="h-7 w-7" aria-hidden="true" />,
     url: (e) =>
       `mailto:?subject=${encodeURIComponent("DeProfe!, preparación para la ECEP")}&body=${encodeURIComponent(`${TEXTO_SITIO}\n\n${e}`)}`,
   },
   {
     id: "facebook",
     nombre: "Facebook",
-    icono: <Facebook className="h-5 w-5" aria-hidden="true" />,
+    icono: <Facebook className="h-7 w-7" aria-hidden="true" />,
     url: (e) => `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(e)}`,
+  },
+  {
+    id: "instagram",
+    nombre: "Instagram (copia el enlace para pegarlo)",
+    icono: <Instagram className="h-7 w-7" aria-hidden="true" />,
+    // Instagram no tiene enlace para compartir desde una web: se copia el enlace y se abre la app.
+    url: () => "https://www.instagram.com/",
   },
   {
     id: "x",
     nombre: "X",
-    icono: <IconoX className="h-4 w-4" />,
+    icono: <IconoX className="h-6 w-6" />,
     url: (e) =>
       `https://twitter.com/intent/tweet?text=${encodeURIComponent(TEXTO_SITIO)}&url=${encodeURIComponent(e)}`,
   },
   {
     id: "linkedin",
     nombre: "LinkedIn",
-    icono: <Linkedin className="h-5 w-5" aria-hidden="true" />,
+    icono: <Linkedin className="h-7 w-7" aria-hidden="true" />,
     url: (e) => `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(e)}`,
   },
 ];
@@ -69,6 +76,13 @@ export function BotonCompartir() {
   const [copiado, setCopiado] = useState(false);
   const temporizador = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   useEffect(() => () => clearTimeout(temporizador.current), []);
+
+  const marcarCopiado = async () => {
+    if (!(await copiar(enlaceDelSitio()))) return;
+    setCopiado(true);
+    clearTimeout(temporizador.current);
+    temporizador.current = setTimeout(() => setCopiado(false), 2500);
+  };
 
   const abrir = (url: string) => {
     if (url.startsWith("mailto:")) window.location.href = url;
@@ -104,8 +118,15 @@ export function BotonCompartir() {
               key={o.id}
               aria-label={o.nombre}
               title={o.nombre}
-              onSelect={() => abrir(o.url(enlaceDelSitio()))}
-              className="h-11 w-11 justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
+              onSelect={(e) => {
+                abrir(o.url(enlaceDelSitio()));
+                if (o.id === "instagram") {
+                  // Se queda abierto el menú para avisar que el enlace ya quedó copiado.
+                  e.preventDefault();
+                  void marcarCopiado();
+                }
+              }}
+              className="h-[3.25rem] w-[3.25rem] justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
             >
               {o.icono}
             </DropdownMenuItem>
@@ -113,20 +134,16 @@ export function BotonCompartir() {
           <DropdownMenuItem
             aria-label={copiado ? "Enlace copiado" : "Copiar enlace"}
             title={copiado ? "¡Enlace copiado!" : "Copiar enlace"}
-            onSelect={async (e) => {
+            onSelect={(e) => {
               e.preventDefault();
-              if (await copiar(enlaceDelSitio())) {
-                setCopiado(true);
-                clearTimeout(temporizador.current);
-                temporizador.current = setTimeout(() => setCopiado(false), 2000);
-              }
+              void marcarCopiado();
             }}
-            className="h-11 w-11 justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
+            className="h-[3.25rem] w-[3.25rem] justify-center rounded-lg p-0 text-highlight focus:bg-highlight-soft focus:text-highlight"
           >
             {copiado ? (
-              <Check className="h-5 w-5" aria-hidden="true" />
+              <Check className="h-7 w-7" aria-hidden="true" />
             ) : (
-              <Link2 className="h-5 w-5" aria-hidden="true" />
+              <Link2 className="h-7 w-7" aria-hidden="true" />
             )}
           </DropdownMenuItem>
         </div>
