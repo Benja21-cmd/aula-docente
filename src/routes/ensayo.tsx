@@ -1381,31 +1381,42 @@ function Resultados({
             aria-hidden="true"
           />
         </summary>
-        <div className="mt-3 space-y-3 text-sm">
-          <ul className="grid gap-x-8 sm:grid-cols-2">
-            {TRAMOS.map((t) => (
-              <li
-                key={t.categoria}
-                className={`flex items-baseline justify-between gap-3 border-b border-border py-2 ${
-                  t.categoria === estimado.categoria ? "font-extrabold" : ""
-                }`}
-              >
-                <span>
-                  Categoría {t.categoria}
-                  {t.categoria === estimado.categoria && " (la tuya)"}
-                </span>
-                <span className="tabular-nums text-muted-foreground">
-                  {t.desde === 0
-                    ? `menos de ${t.hasta + 1} %`
-                    : t.hasta === 100
-                      ? `${t.desde} % o más`
-                      : `${t.desde} a ${t.hasta} %`}
-                  {" · "}
-                  {t.nota[0].toFixed(2).replace(".", ",")} a{" "}
-                  {t.nota[1].toFixed(2).replace(".", ",")}
-                </span>
-              </li>
-            ))}
+        <div className="mt-4 space-y-4 text-sm sm:text-base">
+          <ul className="grid gap-2.5 sm:grid-cols-2">
+            {TRAMOS.map((t) => {
+              const mia = t.categoria === estimado.categoria;
+              return (
+                <li
+                  key={t.categoria}
+                  className={`flex flex-wrap items-center justify-between gap-x-3 gap-y-1 rounded-xl border-2 px-4 py-3 ${
+                    mia
+                      ? "border-highlight bg-highlight-soft font-extrabold text-foreground"
+                      : "border-border"
+                  }`}
+                >
+                  <span className="flex items-center gap-2 font-bold">
+                    Categoría {t.categoria}
+                    {mia && (
+                      <span className="rounded-full bg-highlight px-2.5 py-0.5 text-xs font-bold text-highlight-foreground">
+                        Tu categoría
+                      </span>
+                    )}
+                  </span>
+                  <span
+                    className={`tabular-nums ${mia ? "text-foreground" : "text-muted-foreground"}`}
+                  >
+                    {t.desde === 0
+                      ? `menos de ${t.hasta + 1} %`
+                      : t.hasta === 100
+                        ? `${t.desde} % o más`
+                        : `${t.desde} a ${t.hasta} %`}
+                    {" · "}
+                    {t.nota[0].toFixed(2).replace(".", ",")} a{" "}
+                    {t.nota[1].toFixed(2).replace(".", ",")}
+                  </span>
+                </li>
+              );
+            })}
           </ul>
           <p className="leading-6 text-muted-foreground">
             Con {pct} % de logro, tu puntaje estimado es{" "}
