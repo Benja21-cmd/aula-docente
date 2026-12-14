@@ -5194,11 +5194,14 @@
     "y": 2023,
     "n": 36,
     "a": "despacho",
-    "m": "i",
+    "m": "h",
     "c": 3,
     "img": ["/ecep/q/2023-36.webp"],
     "v": "ok",
-    "obs": "La clave sigue el cálculo de la pauta, pero conviene leer la precisión técnica sobre si realmente se necesitan esos camiones. Reporte de un usuario: la imagen de esta pregunta está cortada (solo muestra las dos tablas de datos, sin el enunciado de la pregunta ni las alternativas). No se pudo reconstruir el contenido faltante sin la imagen original completa; se necesita que Benjamin suba la captura completa del PDF fuente para corregirla."
+    "pre": "Observe las siguientes tablas:",
+    "ie": ["/ecep/q/2023-36-f1.webp", "/ecep/q/2023-36-f2.webp", "/ecep/q/2023-36-f3.webp"],
+    "s": "Una empresa realizará un despacho de distintos productos de consumo masivo. Para determinar el transporte que se requerirá es necesario considerar las dimensiones de los productos y de las potenciales cajas master a utilizar, como también las cantidades a despachar, según lo que se detalla en las siguientes tablas.\n\nPara efectuar el despacho, se cuenta con una flota variable de camiones ligeros, cuyas capacidades de carga se muestran también en las tablas.\n\nEn las cajas se colocaron símbolos pictográficos referidos a la orientación hacia arriba de la posición de los embalajes.\n\nConsiderando la información anterior, ¿cuántos camiones se necesitan para despachar las cantidades solicitadas a un solo destino, optimizando las cajas master?",
+    "o": ["6 camiones.", "7 camiones.", "16 camiones.", "17 camiones."]
   },
   {
     "id": "2023-37",
@@ -6082,11 +6085,17 @@
     "y": 2024,
     "n": 50,
     "a": "despacho",
-    "m": "i",
+    "m": "t",
     "c": 2,
     "img": ["/ecep/q/2024-50.webp"],
     "v": "ok",
-    "obs": "Reporte de un usuario: la imagen está cortada, solo se ve la alternativa A; faltan B, C y D. Se necesita que Benjamin suba la captura completa del PDF fuente para corregirla."
+    "s": "Un emprendimiento que fabrica, vende y distribuye masas en porciones individuales (queques, galletas, bizcochos, etc.), debe entregar el siguiente pedido solicitado desde otra región:\n\nProducto: Queque de mármol — Peso unitario: 95 g — Cantidad: 1.000 — Empaque primario: Envoltorio de la marca.\nProducto: Muffin de arándanos — Peso unitario: 115 g — Cantidad: 420 — Empaque primario: Envoltorio de la marca.\nProducto: Cuchuflí de trufa — Peso unitario: 55 g — Cantidad: 1.120 — Empaque primario: Caja de 5 unidades de la marca.\nProducto: Galleta artesanal — Peso unitario: 120 g — Cantidad: 2.250 — Empaque primario: Envase sellado de la marca.\n\nEl empaque para el traslado de estos productos debe cumplir con las siguientes condiciones:\n- Cajas de 500 gramos de carga.\n- Apilamiento inferior a 7 cajas, para no aplastar los productos.\n- Evitar el volcamiento o derrame.\n- Mantener siempre una sola posición de traslado.\n\nDe acuerdo con las condiciones descritas anteriormente, ¿cuál de los siguientes pedidos cumple con las exigencias de traslado?",
+    "o": [
+      "Queque de mármol: en una caja de cartón de 15 unidades.\nMuffin: en una caja de cartón de 10 unidades.\nCuchuflí: en una caja de cartón de 10 unidades.\nGalleta: en una caja de cartón de 10 unidades.",
+      "Queque de mármol: en una caja de cartón de 5 unidades.\nMuffin: en una caja de cartón de 10 unidades.\nCuchuflí: en una caja de cartón de 15 unidades.\nGalleta: en una caja de cartón de 10 unidades.",
+      "Queque de mármol: en una caja de cartón de 6 unidades.\nMuffin: en una caja de cartón de 8 unidades.\nCuchuflí: en una caja de cartón de 14 unidades.\nGalleta: en una caja de cartón de 6 unidades.",
+      "Queque de mármol: en una caja de cartón de 9 unidades.\nMuffin: en una caja de cartón de 7 unidades.\nCuchuflí: en una caja de cartón de 16 unidades.\nGalleta: en una caja de cartón de 8 unidades."
+    ]
   },
   {
     "id": "2024-51",
