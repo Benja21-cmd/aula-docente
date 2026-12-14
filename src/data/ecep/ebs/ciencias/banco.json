@@ -5859,7 +5859,7 @@
     "n": 6,
     "a": "ensenanza",
     "m": "t",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-ciencias/q/2024-06.webp"],
     "v": "ok",
     "s": "Una docente debe abordar los conceptos de “elementos” y “compuestos”. Para cumplir con este propósito, decidió que primero reforzará los conocimientos previos clave y, además, buscará fomentar el trabajo colaborativo entre sus estudiantes.\n¿Cuál de las siguientes actividades permite a la docente cumplir con su propósito con los y las estudiantes?",
@@ -5868,7 +5868,8 @@
       "Pedirles que identifiquen cinco sustancias puras presentes en su cotidianidad e investigar en grupo en la sala de computación si corresponden a elementos o compuestos.",
       "Solicitarles que desarrollen una guía grupal en la que deban clasificar distintos tipos de materia según su estado de agregación.",
       "Solicitarles un papelógrafo con esquemas que expliquen el comportamiento de las partículas que conforman la materia en sólidos, líquidos y gases."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: la guía grupal sobre clasificación de la materia según su estado de agregación refuerza explícitamente un conocimiento previo necesario para elementos y compuestos, y es explícitamente una actividad grupal (\"guía grupal\"), mientras que la D no indica que sea una actividad colaborativa, por lo que la alternativa correcta es C, no la D de la planilla oficial."
   },
   {
     "id": "ebc-2024-07",

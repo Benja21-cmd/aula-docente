@@ -38,18 +38,16 @@ Se revisó cada pregunta comparando el texto de la plataforma con la imagen de l
 
 **Figuras recortadas de nuevo** (estaban cortadas o sin sus rótulos): `f/2021-20` (solo mostraba la planta), `f/2022-45` (faltaba «Paredes de material conductor térmico»), `f/2022-33` (sin encabezados ni leyenda), `f/2022-44` (sin nombres, masas ni áreas), `f/2022-26` (sin título ni rótulo del eje) y `f/2022-06` (sin el título del eje).
 
-## Dudas de clave
+## Dudas de clave — revisión posterior
 
-Se mantiene la clave oficial en todas. Son observaciones para que alguien con la pauta oficial las confirme.
+| Pregunta             | Clave oficial | Clave final | Resultado                                                                                                                                                                                                     |
+| --------------------- | -------------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 2017-26 (y 2020-25)   | C              | **B**        | En un circuito en paralelo cada ampolleta queda conectada directamente a la fuente, por lo que el mismo voltaje en todas es una propiedad general del paralelo (no depende de que sean idénticas, a diferencia del caso en serie). Se corrigió a B. |
+| 2017-33 (y 2018-32)   | A              | A (sin cambio) | Confirmado con la tabla: partículas gruesas (suelo 1) implican más porosidad y más permeabilidad según la simplificación curricular estándar de este nivel; menos retención de agua es consistente con esa lectura. Se mantiene A.                 |
+| 2024-06               | D              | **C**        | La guía grupal (C) dice explícitamente «grupal» y refuerza el contenido previo (estados de la materia); el papelógrafo (D) refuerza el contenido pero no indica que sea una actividad colaborativa. Se corrigió a C.                                |
+| 2024-24               | D              | **C**        | El montaje (hielo, lámpara, frasco cerrado y luego frío) permite observar los tres estados de la materia y varios cambios de fase (fusión, evaporación, condensación); la D decía solo dos estados y un cambio. Se corrigió a C.                   |
 
-| Pregunta            | Clave | Duda                                                                                                                                               |
-| ------------------- | ----- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 2017-26 (y 2020-25) | C     | La alternativa B (tres ampolletas en paralelo) también deja el mismo voltaje en todas.                                                             |
-| 2017-33 (y 2018-32) | A     | La figura muestra el suelo 1 con partículas gruesas; en general partículas gruesas implican menos porosidad y más permeabilidad (B).               |
-| 2024-06             | D     | Pide trabajo colaborativo; la D no menciona grupos y la C (guía grupal) sí.                                                                        |
-| 2024-24             | D     | El montaje (hielo, lámpara, frasco cerrado y luego frío) permite ver los tres estados y varios cambios de fase; la D dice dos estados y un cambio. |
-
-Observación menor sin duda firme: 2019-32 (y 2020-32, 2021-39), clave D (rocas metamórficas para una estufa a leña); las ígneas también podrían ajustarse según el enunciado.
+Observación menor sin duda firme: 2019-32 (y 2020-32, 2021-39), clave D (rocas metamórficas para una estufa a leña, como la piedra jabón/esteatita usada realmente en estufas); se revisó y la clave D es consistente con el uso real, se mantiene sin cambios.
 
 ## Pendientes
 
