@@ -454,20 +454,18 @@ function Portada({
               }`,
           "mixto",
         )}
-        <details
-          className={`group rounded-2xl border-2 transition-colors ${
+        <div
+          className={`rounded-2xl border-2 transition-colors ${
             sel !== "guiado"
               ? "border-ambar bg-ambar-soft dark:bg-card"
               : "border-ambar/40 bg-ambar-soft/60 hover:border-ambar hover:bg-ambar-soft dark:border-ambar/50 dark:bg-card dark:hover:bg-ambar/10"
           }`}
-          open={abierto}
         >
-          <summary
-            className="flex cursor-pointer list-none items-center gap-4 p-4"
-            onClick={(e) => {
-              e.preventDefault();
-              setAbierto((a) => !a);
-            }}
+          <button
+            type="button"
+            aria-expanded={abierto}
+            className="flex w-full cursor-pointer items-center gap-4 p-4 text-left"
+            onClick={() => setAbierto((a) => !a)}
           >
             <span
               aria-hidden="true"
@@ -491,26 +489,33 @@ function Portada({
             </span>
             <span
               aria-hidden="true"
-              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-ambar/30 text-xl leading-none text-ambar-ink transition-transform group-open:rotate-45"
+              className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-ambar/30 text-xl leading-none text-ambar-ink transition-transform duration-300 ${abierto ? "rotate-45" : ""}`}
             >
               +
             </span>
-          </summary>
-          <div className="space-y-2 border-t border-ambar/40 p-3">
-            {c.anios
-              .slice()
-              .reverse()
-              .map((y) =>
-                opcion(
-                  y,
-                  `Prueba ${y}`,
-                  `${c.puntuables.filter((q) => q.y === y).length} preguntas oficiales`,
-                  String(y),
-                  "ambar",
-                ),
-              )}
+          </button>
+          <div
+            inert={!abierto}
+            className={`grid transition-[grid-template-rows] duration-300 ease-out motion-reduce:transition-none ${abierto ? "grid-rows-[1fr]" : "grid-rows-[0fr]"}`}
+          >
+            <div className="overflow-hidden">
+              <div className="space-y-2 border-t border-ambar/40 p-3">
+                {c.anios
+                  .slice()
+                  .reverse()
+                  .map((y) =>
+                    opcion(
+                      y,
+                      `Prueba ${y}`,
+                      `${c.puntuables.filter((q) => q.y === y).length} preguntas oficiales`,
+                      String(y),
+                      "ambar",
+                    ),
+                  )}
+              </div>
+            </div>
           </div>
-        </details>
+        </div>
       </div>
 
       <section className="space-y-4 rounded-2xl bg-sky p-5 sm:p-6">
