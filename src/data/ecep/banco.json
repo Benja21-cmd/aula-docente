@@ -4236,7 +4236,7 @@
     "img": ["/ecep/q/2021-37.webp"],
     "v": "ok",
     "s": "Una pyme que confecciona y comercializa enteritos necesita rotular sus productos por código EAN13\npara que sean vendidos en una tienda de retal!. Si la empresa tiene enteritos manga larga y manga corta, en color naranjo y en color verde, para 3, 6 y 9 meses, ¿cuántos dígitos corresponden a la identificación del producto en este sistema de codificación?",
-    "o": ["1 dígito.", "2dígitos.", "3 dígitos.", "5 dígitos."],
+    "o": ["1 dígito.", "2 dígitos.", "3 dígitos.", "5 dígitos."],
     "g": "g191",
     "rep": [2020, 2021]
   },
@@ -5023,12 +5023,12 @@
     "c": 0,
     "img": ["/ecep/q/2023-24.webp"],
     "v": "ok",
-    "s": "Una empresa de telecomunicaciones ha definido como misión: Ser la mejor del país, al precio más económico del mercado.",
+    "s": "Una empresa de telecomunicaciones ha definido como misión: Ser la mejor del país, al precio más económico del mercado.\n\nA nivel del directorio de la empresa se reconoce que el mercado de las telecomunicaciones requiere inversiones constantes y que, por tanto, las organizaciones de este rubro deben centrar sus esfuerzos en mejorar sus focos y estar atentas al I+D en tecnologías. Durante el último tiempo se ha conocido que la unidad de servicio al cliente de la empresa ha incrementado la tasa de reclamos, en cuanto a servicio y cobertura; y por otra parte, que han surgido diversos emprendimientos cuyo capital se orienta a ámbitos del rubro que hasta ahora no han cubierto.\n\nPara poder mantener la misión declarada, ¿qué ajustes debe efectuar la empresa en su planificación?",
     "o": [
-      "nivel del directorio de la empresa se reconoce que el mercado de las telecomunicaciones requiere inversiones constantes y que, por tanto, las organizaciones de este rubro deben centrar sus esfuerzos en mejorar sus focos y estar atentas al I+D en tecnologías. Durante el último tiempo se ha conocido que la unidad de servicio al cliente de la empresa ha incrementado la tasa de reclamos, en cuanto a servicio y cobertura; y por otra parte, que han surgido diversos emprendimientos cuyo capital se orienta a ámbitos del rubro que hasta ahora no han cubierto. Para poder mantener la misión declarada, ¿qué ajustes debe efectuar la empresa en su planificación? A  Reorientar los objetivos y enfocarlos a la realidad del mercado.",
+      "Reorientar los objetivos y enfocarlos a la realidad del mercado.",
       "Redefinir la visión de la empresa y establecer logros al largo plazo.",
       "Desarrollar líneas de capacitación al área de contacto con clientes.",
-      "Invertir en desarrollo de áreas de l+D que aumenten su competitividad."
+      "Invertir en desarrollo de áreas de I+D que aumenten su competitividad."
     ]
   },
   {
@@ -5180,12 +5180,14 @@
     "y": 2023,
     "n": 35,
     "a": "inventarios",
-    "m": "t",
+    "m": "h",
     "c": 1,
     "img": ["/ecep/q/2023-35.webp"],
     "v": "ok",
-    "s": "Una empresa de alimentos para mascotas posee una política de gestión de inventarios, utilizando el método de los tres dígitos, que indica almacenar los productos ubicándolos desde el pasillo más lejano al más cercano a medida que son recepcionados, según disponibilidad de ubicación. La tabla que viene a continuación presenta los siguientes datos: SKU, ubicación, número de lote y precio promedio ponderado de 6 productos: INVENTARIO | SKU | UBICACIÓN FA [| 19-03-03 [| AA103 | $1.550 |B_ | 2101-01 | AA234 | $3.450 | 15-02-03 | AA302 | 52.340 | ID | 19-02-02 | AA156 | $1.230 | E — | 15-01-03 |AA165 | $3.867 LE | 15-04-05 | AA267 | $2.652 | De acuerdo con los datos de la tabla anterior, ¿qué criterio se debe aplicar para obtener un picking list con un orden de recolección de A-C-E?",
-    "o": ["LIFO", "FIFO", "Lote menor.", "PMP más alto."]
+    "s": "Una empresa de alimentos para mascotas posee una política de gestión de inventarios, utilizando el método de los tres dígitos, que indica almacenar los productos ubicándolos desde el pasillo más lejano al más cercano a medida que son recepcionados, según disponibilidad de ubicación.\n\nLa tabla muestra el SKU, la ubicación, el número de lote y el precio promedio ponderado de 6 productos.\n\nDe acuerdo con los datos de la tabla anterior, ¿qué criterio se debe aplicar para obtener un picking list con un orden de recolección de A-C-E?",
+    "o": ["LIFO", "FIFO", "Lote menor.", "PMP más alto."],
+    "pre": "Observe la siguiente tabla de inventario:",
+    "ie": ["/ecep/q/2023-35-f.webp"]
   },
   {
     "id": "2023-36",
@@ -5196,7 +5198,7 @@
     "c": 3,
     "img": ["/ecep/q/2023-36.webp"],
     "v": "ok",
-    "obs": "La clave sigue el cálculo de la pauta, pero conviene leer la precisión técnica sobre si realmente se necesitan esos camiones."
+    "obs": "La clave sigue el cálculo de la pauta, pero conviene leer la precisión técnica sobre si realmente se necesitan esos camiones. Reporte de un usuario: la imagen de esta pregunta está cortada (solo muestra las dos tablas de datos, sin el enunciado de la pregunta ni las alternativas). No se pudo reconstruir el contenido faltante sin la imagen original completa; se necesita que Benjamin suba la captura completa del PDF fuente para corregirla."
   },
   {
     "id": "2023-37",
@@ -5226,10 +5228,10 @@
     "v": "ok",
     "s": "Una fábrica de equipos mecánicos está preparando un despacho de 13 máquinas. Cada máquina está desarmada y contenida en un cajón que mide 200 cm de largo, 120 cm de ancho y 130 cm de alto; los cajones pesan 550 kg cada uno, y pueden apilarse unos sobre otros. Para transportar toda la carga al menor costo posible, ¿cuál de los siguientes programas se debe utilizar para realizar el despacho?",
     "o": [
-      "Camión con capacidad de carga: 6,0 toneladas. =m Medidas internas de la carrocería: 9,0 m de largo; 2,5 m de ancho; 2,8 m de alto. m Costo: $200.000/viaje.",
-      "= Camión con capacidad de carga: 7,5 toneladas. =m Medidas internas de la carrocería: 7,5 m de largo; 2,5 m de ancho; 2,8 m de alto. = Costo: $250.000/viaje.",
-      "= Camión con capacidad de carga: 8,0 toneladas. =m Medidas internas de la carrocería: 8,5 m de largo; 2,5 m de ancho; 2,8 m de alto. = Costo: $300.000/viaje.",
-      "= Camión con capacidad de carga: 9,5 toneladas. m Medidas internas de la carrocería: 9,0 m de largo; 2,5 m de ancho; 2,8 m de alto. = Costo: $350.000/viaje."
+      "Camión con capacidad de carga: 6,0 toneladas.\nMedidas internas de la carrocería: 9,0 m de largo; 2,5 m de ancho; 2,8 m de alto.\nCosto: $200.000/viaje.",
+      "Camión con capacidad de carga: 7,5 toneladas.\nMedidas internas de la carrocería: 7,5 m de largo; 2,5 m de ancho; 2,8 m de alto.\nCosto: $250.000/viaje.",
+      "Camión con capacidad de carga: 8,0 toneladas.\nMedidas internas de la carrocería: 8,5 m de largo; 2,5 m de ancho; 2,8 m de alto.\nCosto: $300.000/viaje.",
+      "Camión con capacidad de carga: 9,5 toneladas.\nMedidas internas de la carrocería: 9,0 m de largo; 2,5 m de ancho; 2,8 m de alto.\nCosto: $350.000/viaje."
     ]
   },
   {
@@ -6083,7 +6085,8 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/q/2024-50.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "Reporte de un usuario: la imagen está cortada, solo se ve la alternativa A; faltan B, C y D. Se necesita que Benjamin suba la captura completa del PDF fuente para corregirla."
   },
   {
     "id": "2024-51",
