@@ -422,7 +422,7 @@ function Portada({
           <span className="block text-sm text-muted-foreground">{detalle}</span>
         </span>
         {hecha && (
-          <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-success/15 px-2.5 py-1 text-xs font-bold text-success">
+          <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-highlight-soft px-2.5 py-1 text-xs font-bold text-highlight">
             <Check className="h-3.5 w-3.5" strokeWidth={3} aria-hidden="true" /> Hecha
           </span>
         )}
@@ -1295,12 +1295,14 @@ function Resultados({
                       key={y}
                       variant="outline"
                       className={`h-10 px-4 text-sm font-semibold ${
-                        hechos.has(y) ? "border-success/50 bg-success/10 hover:bg-success/20" : ""
+                        hechos.has(y)
+                          ? "border-highlight bg-highlight-soft text-highlight hover:bg-highlight/15"
+                          : ""
                       }`}
                       onClick={() => alAnio(y)}
                     >
                       {hechos.has(y) && (
-                        <Check className="text-success" strokeWidth={3} aria-label="Ya rendida" />
+                        <Check className="text-highlight" strokeWidth={3} aria-label="Ya rendida" />
                       )}
                       Prueba {y}
                     </Button>
