@@ -12,6 +12,7 @@ import bancoCiencias from "./ebs/ciencia-ciudadania-media/banco.json";
 import bancoFrances from "./ebs/frances-media/banco.json";
 import bancoFilosofia from "./ebs/filosofia-media/banco.json";
 import bancoHistoria from "./ebs/historia-media/banco.json";
+import bancoHistoriaBasica from "./ebs/historia/banco.json";
 import bancoBiologia from "./ebs/biologia-media/banco.json";
 import bancoFisica from "./ebs/fisica-media/banco.json";
 import bancoQuimica from "./ebs/quimica-media/banco.json";
@@ -108,6 +109,10 @@ const explicacionesFrances = import.meta.glob<Record<string, string>>(
 );
 const explicacionesFilosofia = import.meta.glob<Record<string, string>>(
   "./ebs/filosofia-media/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesHistoriaBasica = import.meta.glob<Record<string, string>>(
+  "./ebs/historia/explicaciones/*.json",
   { eager: true, import: "default" },
 );
 const explicacionesHistoria = import.meta.glob<Record<string, string>>(
@@ -231,6 +236,7 @@ revisar(
 revisar("Explicaciones Ciencias para la Ciudadanía", bancoCiencias as Banco, explicacionesCiencias);
 revisar("Explicaciones Francés media", bancoFrances as Banco, explicacionesFrances);
 revisar("Explicaciones Filosofía media", bancoFilosofia as Banco, explicacionesFilosofia);
+revisar("Explicaciones Historia Básica", bancoHistoriaBasica as Banco, explicacionesHistoriaBasica);
 revisar("Explicaciones Historia media", bancoHistoria as Banco, explicacionesHistoria);
 revisar("Explicaciones Biología media", bancoBiologia as Banco, explicacionesBiologia);
 revisar("Explicaciones Física media", bancoFisica as Banco, explicacionesFisica);
@@ -255,6 +261,16 @@ revisar(
   bancoArtesVisuales as Banco,
   explicacionesArtesVisuales,
 );
+
+describe("Explicaciones Historia Básica: cobertura", () => {
+  it("cada pregunta puntuable tiene su explicación", () => {
+    const con = new Set(Object.values(explicacionesHistoriaBasica).flatMap((d) => Object.keys(d)));
+    const sin = (bancoHistoriaBasica as (Banco[number] & { x?: number })[])
+      .filter((q) => !q.x && !con.has(q.id))
+      .map((q) => q.id);
+    expect(sin).toEqual([]);
+  });
+});
 
 describe("Explicaciones Lengua y Literatura: cobertura", () => {
   it("cada pregunta del banco tiene su explicación", () => {

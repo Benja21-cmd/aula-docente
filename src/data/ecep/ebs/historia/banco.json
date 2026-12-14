@@ -6804,16 +6804,17 @@
     "n": 53,
     "a": "historia",
     "m": "t",
-    "c": 0,
+    "c": 3,
     "img": ["/ecep/eb-historia/q/2024-53.webp"],
-    "v": "ok",
+    "v": "corregida",
     "s": "Lea el siguiente texto: Tras su derrota en la guerra de Nueva Granada, el rey árabe Boabdil entrega las llaves de la ciudad a los reyes católicos, Isabel I de Castilla y Fernando II de Aragón, el 2 de enero de 1492.\n¿Cuál es la característica más importante del estado moderno constituido en España en el siglo XV que evidencia este hecho?",
     "o": [
       "El proceso de descentralización del poder político.",
       "La vinculación del poder religioso con la autoridad civil.",
       "El fortalecimiento del Estado a través de la adquisición de colonias.",
       "La concentración del poder en la figura de los reyes por derecho divino."
-    ]
+    ],
+    "obs": "La planilla oficial marca la A, pero el estado moderno español del siglo XV se caracteriza por lo contrario: la centralización del poder en los reyes (la descentralización es propia del feudalismo). Aquí se usa la D: la concentración del poder en la figura de los reyes, que explica que los Reyes Católicos reciban la rendición de Granada."
   },
   {
     "id": "ebh-2024-54",
