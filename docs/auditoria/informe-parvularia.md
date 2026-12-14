@@ -36,7 +36,6 @@ Las preguntas de 2023 son las mismas de 2022 (ver pendientes), así que cada cor
 | `epp-2017-42` | eje: Comunicación → Entorno                                                                                 |
 | `epp-2017-43` | eje: Currículum y normativa → Entorno                                                                       |
 | `epp-2017-44` | alternativa C: «La diferencias» → «Las diferencias»                                                         |
-| `epp-2017-45` | alternativa B: «Fosa Marina.» → «Fosa marina.»; eje: Comunicación → Entorno                                 |
 | `epp-2017-46` | eje: Currículum y normativa → Entorno                                                                       |
 | `epp-2017-47` | grupo: sin grupo → `epp-r2017-47` (años 2017, 2018, 2019)                                                   |
 | `epp-2017-48` | eje: Currículum y normativa → Entorno                                                                       |
@@ -186,13 +185,11 @@ Ninguna clave se cambió. Decide Benjamin.
 | id            | Clave oficial | La mía                  | Razonamiento                                                                                                                                                                                                                                                                                                                                        |
 | ------------- | ------------- | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `epp-2017-40` | A             | A (enunciado con error) | A oficial (densidad) es la intención, pero el enunciado dice que la glicerina sube sobre el agua; la glicerina es más densa que el agua (1,26 g/cm³) y queda abajo. La clave se mantiene, el error está en el enunciado original.                                                                                                                   |
-| `epp-2017-45` | B             | A (o ambigua)           | B oficial; el esquema muestra placas que se separan (límite divergente), que origina volcanismo o una fosa tectónica (rift), no una fosa marina, que se forma por subducción en un límite convergente. Mi respuesta: A, o la pregunta queda ambigua.                                                                                                |
 | `epp-2017-57` | D             | D o B (ambigua)         | D oficial (Eusebio Lillo, autor de la letra actual de 1847). El primer himno (1819) fue de Bernardo de Vera y Pintado (B), así que «el autor del himno nacional» admite dos lecturas. Sugiero precisar con una nota.                                                                                                                                |
 | `epp-2018-13` | B             | D                       | B oficial (simbólico). La escena tiene roles asignados e interacción entre dos niños («señor constructor»), que es la definición de juego sociodramático (D). Discutible.                                                                                                                                                                           |
 | `epp-2018-54` | A             | C                       | A oficial (tangrama). Las relaciones de orientación espacial (derecha, izquierda, arriba, abajo) se trabajan directamente con C (pulseras para identificar derecha e izquierda); el tangrama apunta a composición de figuras. Mi respuesta: C.                                                                                                      |
 | `epp-2022-36` | B             | ninguna clara           | B oficial («no incorpora adverbios»). El relato sí usa un adverbio («no estaba»), y el objetivo evaluado trata de estructuras oracionales y conjugaciones, no de adverbios. Lo que falla en el relato es la estructura de la última oración (no queda claro quién atrapa a quién). Ninguna alternativa lo describe bien; la pregunta es discutible. |
 | `epp-2024-06` | C             | D                       | C oficial (Mateo dice que no puede seguir jugando con Sofía porque no comparte). Ese desempeño describe el conflicto pero no una estrategia para resolverlo. D (Andrea le pide a Francisco compartir los materiales y le da la razón) es un intento de resolución dialogada. Mi respuesta: D.                                                       |
-| `epp-2024-35` | A             | D                       | A oficial (copiar «mamá» o «papá»). La escritura emergente consiste en que el párvulo escriba libremente con sus propios signos; copiar una palabra modelo no es producir signos propios. D (escribir libremente su nombre junto al dibujo) calza con el objetivo y la estrategia. Mi respuesta: D.                                                 |
 
 No hay grupos con claves distintas entre años (se revisaron todos, incluidos los nuevos).
 
@@ -279,29 +276,37 @@ Detección automática de subrayados en las imágenes; la lista puede estar inco
 
 ### Explicaciones pedagógicas (2017–2024)
 
-Las 452 preguntas del banco tienen su explicación en `src/data/ecep/ebs/parvularia/explicaciones/AAAA.json` (formato de `docs/explicaciones.md`; las preguntas de grupo comparten la del representante) y la sección está activada con `explicaciones: true`. Las claves que se mantienen como en la planilla oficial pero son discutibles llevan una nota «Marcada para revisión» dentro de la explicación. Pendientes de decisión:
+Las 452 preguntas del banco tienen su explicación en `src/data/ecep/ebs/parvularia/explicaciones/AAAA.json` (formato de `docs/explicaciones.md`; las preguntas de grupo comparten la del representante) y la sección está activada con `explicaciones: true`. Las claves que se mantienen como en la planilla oficial pero son discutibles llevan una nota «Marcada para revisión» dentro de la explicación. Se mantiene la clave oficial en estas, con la duda explicada. Pendientes de decisión:
 
-| id                      | Clave | Duda                                                                                                         |
-| ----------------------- | ----- | ------------------------------------------------------------------------------------------------------------ |
-| `epp-2017-40`           | —     | Glicerina: la clave no es del todo clara.                                                                    |
-| `epp-2017-45`           | B     | Fosa marina frente a placas divergentes.                                                                     |
-| `epp-2017-57`           | —     | Himno: letra vigente (Lillo) frente a la de Vera y Pintado (1819).                                           |
-| `epp-2018-09`           | C     | Psicomotricidad fina frente a ejercicios con los pies.                                                       |
-| `epp-2018-13`           | B     | Juego simbólico frente a sociodramático.                                                                     |
-| `epp-2018-18`           | A     | Absurdos verbales: ¿pragmática o semántica?                                                                  |
-| `epp-2018-23`           | B     | Familia de palabras: semántica (B) frente a morfosintáctica (D).                                             |
-| `epp-2018-40`           | A     | Predicción frente a hipótesis.                                                                               |
-| `epp-2018-54`           | —     | Tangrama (A) frente a pulseras (C).                                                                          |
-| `epp-2019-13`           | B     | Relato con más errores.                                                                                      |
-| `epp-2019-17`           | C     | Inmersión temática (C) frente a lectura pública (B).                                                         |
-| `epp-2020-13`           | B     | Agarre digital pronado.                                                                                      |
-| `epp-2020-48` (2021-31) | C     | En la pregunta de mezclas, A también podría servir.                                                          |
-| `epp-2021-22`           | C     | Prelingüística: C frente a D.                                                                                |
-| `epp-2022-15`           | —     | Vacunas del PNI: vigencia (rotavirus).                                                                       |
-| `epp-2022-36`           | B     | Adverbios (B) frente a articulación vibrante (D).                                                            |
-| `epp-2024-06`           | C     | Mateo decide no jugar más con Sofía: ¿resuelve o evita el conflicto?                                         |
-| `epp-2024-14`           | B     | La D también describe consecuencias del estilo permisivo.                                                    |
-| `epp-2024-34`           | B     | Con las tarjetas pollo, gato, gorro y pala hay dos pares con el mismo sonido inicial.                        |
-| `epp-2024-35`           | A     | Copiar «mamá» o «papá» (A) frente a escribir libremente su nombre (D), más cercano a la escritura emergente. |
-| `epp-2024-53`           | A     | Un polerón no es un utensilio doméstico ni un objeto tecnológico.                                            |
-| `epp-2024-54`           | B     | La A también menciona una norma explícita ante sismos, pero repite lo que dijo la educadora.                 |
+| id                      | Clave | Duda                                                                                         |
+| ----------------------- | ----- | -------------------------------------------------------------------------------------------- |
+| `epp-2017-40`           | —     | Glicerina: la clave no es del todo clara.                                                    |
+| `epp-2017-57`           | —     | Himno: letra vigente (Lillo) frente a la de Vera y Pintado (1819).                           |
+| `epp-2018-09`           | C     | Psicomotricidad fina frente a ejercicios con los pies.                                       |
+| `epp-2018-13`           | B     | Juego simbólico frente a sociodramático.                                                     |
+| `epp-2018-18`           | A     | Absurdos verbales: ¿pragmática o semántica?                                                  |
+| `epp-2018-23`           | B     | Familia de palabras: semántica (B) frente a morfosintáctica (D).                             |
+| `epp-2018-40`           | A     | Predicción frente a hipótesis.                                                               |
+| `epp-2018-54`           | —     | Tangrama (A) frente a pulseras (C).                                                          |
+| `epp-2019-13`           | B     | Relato con más errores.                                                                      |
+| `epp-2019-17`           | C     | Inmersión temática (C) frente a lectura pública (B).                                         |
+| `epp-2020-13`           | B     | Agarre digital pronado.                                                                      |
+| `epp-2020-48` (2021-31) | C     | En la pregunta de mezclas, A también podría servir.                                          |
+| `epp-2021-22`           | C     | Prelingüística: C frente a D.                                                                |
+| `epp-2022-15`           | —     | Vacunas del PNI: vigencia (rotavirus).                                                       |
+| `epp-2022-36`           | B     | Adverbios (B) frente a articulación vibrante (D).                                            |
+| `epp-2024-06`           | C     | Mateo decide no jugar más con Sofía: ¿resuelve o evita el conflicto?                         |
+| `epp-2024-14`           | B     | La D también describe consecuencias del estilo permisivo.                                    |
+| `epp-2024-53`           | A     | Un polerón no es un utensilio doméstico ni un objeto tecnológico.                            |
+| `epp-2024-54`           | B     | La A también menciona una norma explícita ante sismos, pero repite lo que dijo la educadora. |
+
+### Claves corregidas por contenido (decisión de Benjamin)
+
+Cuando la clave publicada contradice lo que dice la pregunta, el banco usa la respuesta correcta (`v: "corregida"`) y la pregunta lleva una nota `obs` que explica qué marcaba la clave y por qué se cambió. La explicación repite la nota.
+
+| id            | Clave publicada            | Clave en el banco                 | Razón                                                                                                                                  |
+| ------------- | -------------------------- | --------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `epp-2017-45` | B (fosa marina)            | A (erupción volcánica)            | Las placas de la imagen se separan (límite divergente): sube magma y hay volcanismo. La fosa marina se forma cuando las placas chocan. |
+| `epp-2024-35` | A (copiar «mamá» o «papá») | D (escribir libremente su nombre) | La escritura emergente exige producir signos propios, y A, B y C piden copiar o reproducir un modelo.                                  |
+
+Otras revisiones: en `epp-2024-34` la palabra intrusa es PALA, por el sonido final (/a/ frente a /o/), así que la clave B (conciencia fonémica) es correcta y se retiró la duda. En `epp-2022-15` la clave B era correcta al momento de la prueba; hoy ChileAtiende indica que el PNI también incluye la vacuna contra el rotavirus.

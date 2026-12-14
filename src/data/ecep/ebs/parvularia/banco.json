@@ -719,13 +719,14 @@
     "n": 45,
     "a": "entorno",
     "m": "h",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-parvularia/q/2017-45.webp"],
-    "v": "ok",
+    "v": "corregida",
     "s": "¿Qué fenómeno se origina cuando ocurre el movimiento representado en la imagen?",
     "o": ["Erupción volcánica.", "Fosa marina.", "Cordillera.", "Isla."],
     "ie": ["/ecep/eb-parvularia/f/2017-45.webp"],
-    "pre": "Una educadora de NT2 está explicando a los niños y niñas los distintos fenómenos que ocurren en la Tierra a causa de los movimientos de las placas tectónicas, y les muestra la siguiente imagen:"
+    "pre": "Una educadora de NT2 está explicando a los niños y niñas los distintos fenómenos que ocurren en la Tierra a causa de los movimientos de las placas tectónicas, y les muestra la siguiente imagen:",
+    "obs": "La clave publicada de la prueba marca B (fosa marina), pero las flechas de la imagen muestran placas que se separan (límite divergente). La fosa marina se forma cuando las placas chocan y una se hunde bajo la otra. Al separarse, sube magma y se originan erupciones volcánicas. Aquí se usa A."
   },
   {
     "id": "epp-2017-46",
@@ -7224,16 +7225,17 @@
     "n": 35,
     "a": "comunicacion",
     "m": "t",
-    "c": 0,
+    "c": 3,
     "img": ["/ecep/eb-parvularia/q/2024-35.webp"],
-    "v": "ok",
+    "v": "corregida",
     "s": "Una educadora de nivel Medio planifica trabajar con su grupo de niños y niñas el siguiente objetivo de aprendizaje: “Producir sus propios signos gráficos en situaciones lúdicas”, utilizando como estrategia la escritura emergente.\n¿Cuál de las siguientes experiencias de aprendizaje es pertinente para trabajar con los párvulos el objetivo, considerando la estrategia propuesta?",
     "o": [
       "Proponer a los párvulos que copien la palabra mamá o papá en un dibujo de su familia.",
       "Proponer a los párvulos realizar un dibujo para un amigo y, luego, invitarlos a transcribir el nombre de este.",
       "Invitar a los párvulos a reproducir en una caja de arena los trazos producidos por la educadora en la pizarra.",
       "Invitar a los párvulos a dibujar con tiza en el suelo del patio y alentarlos a escribir libremente su nombre junto al dibujo."
-    ]
+    ],
+    "obs": "La clave publicada marca A (copiar «mamá» o «papá»), pero la estrategia pedida es la escritura emergente: producir sus propios signos, sin copiar. Las alternativas A, B y C piden copiar, transcribir o reproducir un modelo; solo la D invita a escribir libremente. Aquí se usa D."
   },
   {
     "id": "epp-2024-36",
