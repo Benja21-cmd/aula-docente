@@ -577,7 +577,7 @@
     "s": "¿Cuál de las siguientes alternativas refleja el correcto uso de la forcípula para medir el DAP [Diámetro a la Altura del Pecho] de un árbol?",
     "o": [
       "Ubicar la forcípula perpendicular al eje del árbol.",
-      "Tomar la medida del diámetro a una altura de 1,2 metros.",
+      "Tomar la medida del diámetro a una altura de 1,3 metros.",
       "Introducir la forcípula de modo que el brazo fijo quede tangente al tronco del árbol.",
       "Leer como medida del diámetro, el número que coincide con la parte exterior del brazo móvil."
     ]
@@ -600,11 +600,12 @@
     "n": 39,
     "a": "manejo",
     "m": "t",
-    "c": 3,
+    "c": 1,
     "img": ["/ecep/eb-forestal-tp/q/2017-39.webp"],
     "v": "ok",
     "s": "En plantas de Pinus radiata que se encuentran en el periodo inmediatamente posterior a la emergencia, ¿cuál de los siguientes agentes de enfermedad es potencialmente el más dañino?",
-    "o": ["Diplodia pinea.", "Botrytis cinerea.", "Corynelia tropica.", "Rhyacionia buoliana."]
+    "o": ["Diplodia pinea.", "Botrytis cinerea.", "Corynelia tropica.", "Rhyacionia buoliana."],
+    "obs": "DeProfe cambió esta respuesta: Rhyacionia buoliana es un insecto (polilla del brote de los pinos), no un agente de enfermedad, por lo que no responde lo que pide la pregunta. Botrytis cinerea es el hongo que causa el «damping-off» (chupadera), la enfermedad más dañina en plántulas recién emergidas de Pinus radiata. Alternativa correcta: B, no la D de la planilla oficial."
   },
   {
     "id": "tfo-2017-40",
@@ -1656,7 +1657,7 @@
     "n": 42,
     "a": "manejo",
     "m": "t",
-    "c": 1,
+    "c": 3,
     "img": ["/ecep/eb-forestal-tp/q/2018-42.webp"],
     "v": "ok",
     "s": "Uno de los procesos fisiológicos fundamentales de las plantas es la fotosíntesis. ¿Cuál de las siguientes afirmaciones define correctamente este proceso?",
@@ -1665,7 +1666,8 @@
       "Es el proceso mediante el cual la planta transloca unidades energéticas desde una fuente lumínica hacia su interior.",
       "Es el proceso mediante el cual se descomponen las moléculas de agua, con la consiguiente liberación de oxígeno.",
       "Es el proceso mediante el cual se construyen las unidades básicas energéticas, necesarias en los procesos internos de la planta."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: la fotosíntesis es, en su definición global, el proceso por el cual la planta construye (sintetiza) sus propias unidades energéticas básicas (glucosa) a partir de luz, agua y CO2. La alternativa B describe de forma imprecisa una «translocación» de energía, término que en botánica se usa para el transporte de azúcares por el floema, no para la fotosíntesis en sí. Alternativa correcta: D, no la B de la planilla oficial."
   },
   {
     "id": "tfo-2018-43",
@@ -5917,7 +5919,7 @@
     "n": 40,
     "a": "proteccion",
     "m": "t",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-forestal-tp/q/2022-40.webp"],
     "v": "ok",
     "s": "Luego de la cosecha de una plantación forestal en un terreno con pendientes sobre 35%, ¿cómo se deben manejar los desechos para proteger el suelo?",
@@ -5928,7 +5930,8 @@
       "Trasladarlos del sitio, para evitar peligro de incendios forestales."
     ],
     "g": "tfo-r2022-40",
-    "rep": [2022, 2023]
+    "rep": [2022, 2023],
+    "obs": "DeProfe cambió esta respuesta: para proteger el suelo de la erosión en pendientes pronunciadas, los desechos de cosecha se deben disponer en fajas paralelas a la curva de nivel, ya que esto frena el escurrimiento del agua; fajas perpendiculares, en cambio, generarían canales que aceleran la erosión. Esto es consistente con la práctica de fajas paralelas usada en las preguntas 2017-24 y 2018-02 de este mismo banco. Alternativa correcta: B, no la C de la planilla oficial."
   },
   {
     "id": "tfo-2022-41",
@@ -6698,7 +6701,7 @@
     "n": 40,
     "a": "proteccion",
     "m": "t",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-forestal-tp/q/2023-40.webp"],
     "v": "ok",
     "s": "Luego de la cosecha de una plantación forestal en un terreno con pendientes sobre 35%, ¿cómo se deben manejar los desechos para proteger el suelo?",
@@ -6709,7 +6712,8 @@
       "Trasladarlos del sitio, para evitar peligro de incendios forestales."
     ],
     "g": "tfo-r2022-40",
-    "rep": [2022, 2023]
+    "rep": [2022, 2023],
+    "obs": "DeProfe cambió esta respuesta: misma razón que tfo-2022-40 (mismo grupo) — las fajas deben ir paralelas a la curva de nivel para frenar el escurrimiento del agua, no perpendiculares."
   },
   {
     "id": "tfo-2023-41",

@@ -35,21 +35,20 @@ Las pruebas 2021 y 2023 resultaron idénticas a las de 2020 y 2022 (misma clave 
 - Se recalcularon las preguntas numéricas: área basal (2017-25 y 2024-19), cubicaciones de Smalian (2017-28, 2017-36 y 2024-53), dosis de nitrógeno (2022-29) y conversiones de 2017-27.
 - Se verificó que el razonamiento «Correcta» de cada explicación coincida con la clave oficial.
 
-## Dudas de clave (se mantiene la clave oficial)
+## Dudas de clave (revisión 2026-12-14)
 
-| Pregunta                   | Duda                                                                                                                         |
-| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| 2017-18                    | La figura sugiere un raleo por lo alto (alternativa A); la clave es D.                                                       |
-| 2017-37                    | El DAP se mide a 1,3 m y la clave habla de 1,2 m; la alternativa A también es válida.                                        |
-| 2017-38                    | El cálculo de densidad da cerca de 29, lejos del rango de la clave (45 a 50).                                                |
-| 2017-39                    | Rhyacionia buoliana es un insecto y no una enfermedad de plántulas; la clave es D.                                           |
-| 2017-07 y 2018-07          | «Nothogagus» está mal escrito en el original; hoy la familia es Nothofagaceae.                                               |
-| 2018-42                    | La clave B; la alternativa D describe mejor el proceso.                                                                      |
-| 2018-45                    | «Savia fruta» por «savia bruta» en el original; se dejó tal como está impreso.                                               |
-| 2019-05, 2019-33 y 2019-43 | Otra alternativa también sería válida.                                                                                       |
-| 2022-40                    | La clave C (fajas perpendiculares a la curva de nivel) contradice la práctica de fajas paralelas usada en 2017-24 y 2018-02. |
-| 2022-17                    | Los volúmenes calculados (0,249; 0,238; 0,241) difieren levemente de los de la alternativa C; el orden coincide.             |
-| Varias de 2017 a 2024      | No se pudo contrastar el valor o la afirmación con una fuente abierta; se agregó nota en la explicación.                     |
+**Resueltas (clave corregida):**
+
+| Pregunta(s) | Cambio | Motivo |
+|---|---|---|
+| 2017-39 | D → B (Botrytis cinerea) | Rhyacionia buoliana es un insecto, no un agente de enfermedad; no responde lo que pide la pregunta. Botrytis cinerea causa el damping-off, la enfermedad más dañina en plántulas recién emergidas. |
+| 2018-42 | B → D | La definición global correcta de fotosíntesis es la construcción de unidades energéticas básicas; la alternativa B usa "transloca" de forma impropia (ese término corresponde al transporte de azúcares por el floema, no a la fotosíntesis). |
+| 2022-40 y 2023-40 (mismo grupo) | C → B (fajas paralelas) | Las fajas de desechos deben ir paralelas a la curva de nivel para frenar el escurrimiento y evitar erosión; perpendiculares generan canales que la aumentan. Consistente con el criterio usado en 2017-24 y 2018-02. |
+| 2017-37 | — (transcripción) | El DAP se mide a 1,3 m, no 1,2 m como decía el texto de la alternativa B; se corrigió el número en el enunciado de la alternativa (no es un cambio de clave, la B seguía siendo la respuesta correcta una vez arreglado el dato). |
+
+**Pendientes (no se pudo verificar con confianza suficiente; se mantiene la clave oficial):**
+
+2017-18 (depende de la figura del perfil de la plantación), 2017-07/2018-07 (errata de transcripción del nombre científico, no afecta la clave), 2018-45 (errata "savia fruta"/"savia bruta", no afecta la clave), 2019-05, 2019-33, 2019-43 (otra alternativa podría ser válida, sin evidencia concluyente para cambiar), 2022-17 (requiere recalcular con los datos exactos de la figura de la troza, no se tuvo tiempo de hacerlo con la precisión necesaria), y el resto de ítems de 2017 a 2024 ya documentados como "no se pudo contrastar con fuente abierta" en la versión anterior de este informe.
 
 ## Explicaciones
 
