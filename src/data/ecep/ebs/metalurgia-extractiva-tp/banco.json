@@ -1702,7 +1702,7 @@
     "n": 17,
     "a": "procesamiento-oxidos",
     "m": "t",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2019-17.webp"],
     "s": "¿Cuál de las siguientes opciones resume los aspectos característicos de la etapa de reextracción del proceso de extracción por solventes?",
     "o": [
@@ -1711,7 +1711,8 @@
       "El cobre permanece en su fase orgánica sin haber transferencia al electrolito.",
       "El cobre permanece en el electrolito sin haber transferencia a la fase orgánica."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: en la reextracción el cobre pasa de la fase orgánica cargada al electrolito pobre, por lo que la alternativa correcta es la A, no la B de la planilla oficial."
   },
   {
     "id": "tme-2019-18",
@@ -2122,7 +2123,7 @@
     "c": 3,
     "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2019-45.webp"],
     "s": "Determinar el consumo de ácido en un mineral es importante para mantener el proceso dentro de parámetros estables. Considerando la técnica que se utiliza para realizar esta medición, ¿cuál es el parámetro que se monitorea?",
-    "o": ["Volumen de solución.", "Masa de mineral.", "Temperatura.", "Ph Preguntas genéricas"],
+    "o": ["Volumen de solución.", "Masa de mineral.", "Temperatura.", "pH."],
     "v": "ok"
   },
   {
