@@ -5064,7 +5064,9 @@
       "Contactar a un proveedor nuevo para comprar los medallones porcionados y así no tener merma.",
       "Utilizar los despuntes en alguna preparación ya existente dentro de la carta, reduciendo la merma al mínimo.",
       "Reestructurar la carta del hotel, para no tener la preparación del filete en formato medallón y así reducir a un mínimo la merma."
-    ]
+    ],
+    "g": "tsh-r2022-01",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-02",
@@ -5080,7 +5082,9 @@
       "Es la optimización del consumo energético, evitando pérdidas en el proceso; contribuye a la reducción de costos fijos en la industria hotelera.",
       "Es la reutilización de la energía a través de distintos mecanismos de control; contribuye a mejorar los procesos operativos de un hotel.",
       "Es el correcto uso de la energía eléctrica a través de nuevas tecnologías; contribuye a que los hoteles puedan mejorar los servicios que entregan a los huéspedes."
-    ]
+    ],
+    "g": "tsh-r2022-02",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-03",
@@ -5096,7 +5100,9 @@
       "Eliminar junto al resto de la basura en contenedores herméticos y agregar bicarbonato para neutralizar el olor.",
       "Identificar los ingredientes y productos que los clientes más rechazan, para luego hacer una reevaluación del menú.",
       "Almacenar los restos de los platos en contenedores para restos orgánicos y compostarlos para su reutilización como abono."
-    ]
+    ],
+    "g": "tsh-r2022-03",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-04",
@@ -5112,7 +5118,9 @@
       "Atención de clientes en el restaurante.",
       "Recepción y check in a un lay-over.",
       "Realización de un site por el hotel."
-    ]
+    ],
+    "g": "tsh-r2022-04",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-05",
@@ -5128,7 +5136,9 @@
       "Comenzaron bien ventilando la habitación, pero debieron hacer el cambio de ropa de cama una vez transcurrido un tiempo de ventilación; además, el aspirado debe ser al final, no al comienzo de la limpieza.",
       "Realizaron correctamente la reposición de productos, toallas y amenities al final de la preparación de la habitación, pero debieron limpiar primero el baño y recién entonces realizar el cambio de ropa de cama.",
       "Comenzaron de manera desorganizada ventilando la habitación antes de aspirar y limpiar el polvo y basura del entorno, pero finalizaron correctamente con la reposición de productos, toallas y amenities."
-    ]
+    ],
+    "g": "tsh-r2022-05",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-06",
@@ -5144,7 +5154,9 @@
       "Sitios webs de reservas (OTA).",
       "Property management system (PMS).",
       "Sistema de distribución global o Global distribution system (GDS)."
-    ]
+    ],
+    "g": "tsh-r2022-06",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-07",
@@ -5160,7 +5172,9 @@
       "Tienen como foco la atención hotelera, donde el primero se encarga del alojamiento y el segundo de actividades y servicios de los pasajeros fuera del hotel.",
       "Comparten sus objetivos de aprendizaje, como por ejemplo, realizar reservas, check in y check out de clientes, ya sea en alojamientos o programas turísticos.",
       "Se complementan pero son independientes. La Hotelería procura la atención personalizada en alojamientos turísticos, y Turismo la implementación de modalidades y programas turísticos."
-    ]
+    ],
+    "g": "tsh-r2022-07",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-08",
@@ -5176,7 +5190,9 @@
       "Respecto al lavado de toallas, los hoteles deben cumplir sus procesos establecidos y certificaciones. En un hotel hay muchas formas de demostrar el compromiso con la sustentabilidad, por ejemplo, el Sello S que entrega Sernatur en Chile y la capacitación del personal.",
       "Existe la utilización de letreros o carteles en las habitaciones y lugares como piscinas, donde se recomienda a los pasajeros ahorrar el lavado de toallas o sábanas en caso de que no lo necesiten. En Chile existe un gran número de hoteles que se ha sumado a esta iniciativa, comprometidos con la sustentabilidad y el medio ambiente.",
       "Las instalaciones de los hoteles se han preparado para apoyar el control de residuos y lavado de toallas más eficiente. Mediante estos cambios, muchos hoteles se han unido al compromiso con el medio ambiente, disminuyendo hasta en un 30% su consumo energético."
-    ]
+    ],
+    "g": "tsh-r2022-08",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-09",
@@ -5192,7 +5208,9 @@
       "Los estudiantes responden un cuestionario de alternativas sobre funciones y departamentos vistos en clase.",
       "Los estudiantes desarrollan un role playing, en el cual ejercitan las distintas funciones asociadas a los departamentos relacionados al área de pisos.",
       "Los estudiantes realizan una investigación y entregan un informe individual en el que se demuestre la organización del departamento de habitaciones."
-    ]
+    ],
+    "g": "tsh-r2022-09",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-10",
@@ -5208,7 +5226,9 @@
       "Los estudiantes deben conocer los procedimientos de reserva para entregar un adecuado reporte.",
       "Los estudiantes deben haber realizado una de sus prácticas en el área de front desk para conocer los procedimientos.",
       "Los estudiantes deben saber cómo utilizar distintos sistemas operativos con el fin de poder realizar una correcta auditoría."
-    ]
+    ],
+    "g": "tsh-r2022-10",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-11",
@@ -5224,7 +5244,9 @@
       "Revenue management.",
       "Macroeconomía; relación entre oferta y demanda.",
       "Técnicas de venta, para acordar tarifas con las agencias y tour operadores."
-    ]
+    ],
+    "g": "tsh-r2022-11",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-12",
@@ -5240,7 +5262,9 @@
       "La importancia de solicitar los datos al departamento de ventas para realizar el correcto procedimiento.",
       "La relevancia del correcto ingreso de datos al sistema, lo que también aporta información a la estadística y estrategias del hotel.",
       "La comunicación con el cliente debe ser en el idioma de origen de éste, lo que aplica especialmente para el recepcionista."
-    ]
+    ],
+    "g": "tsh-r2022-12",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-13",
@@ -5256,7 +5280,9 @@
       "Realizar un ejercicio práctico en una visita a un hotel donde los estudiantes completen una pauta de observación y evalúen el servicio de piso.",
       "Aplicar una prueba escrita que contenga preguntas específicas sobre, por ejemplo, cantidad de amenities por habitación o tipo de sábanas para cada cama.",
       "Realizar un ejercicio práctico en el que se evalúe reconocer y completar documentos de pedidos de reparación a mantenimiento y entrega de ropa a lavandería."
-    ]
+    ],
+    "g": "tsh-r2022-13",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-14",
@@ -5272,7 +5298,9 @@
       "Realizar un instructivo de capacitación para personal de un restaurante, donde los alumnos deban detallar la secuencia del servicio a la americana y del servicio a la inglesa.",
       "Presentar un video de servicio de mesa junto con una guía que le permita a los estudiantes ir tomando nota de las diferencias entre el servicio a la americana y el servicio a la inglesa.",
       "Realizar un ejercicio en grupos de estudiantes en el cual, en una misma mesa, realicen de manera práctica el servicio a la americana y el servicio a la inglesa, relevando las diferencias entre ambos."
-    ]
+    ],
+    "g": "tsh-r2022-14",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-15",
@@ -5283,7 +5311,9 @@
     "c": 0,
     "img": ["/ecep/eb-servicios-hoteleria-tp/q/2022-15.webp"],
     "s": "Según la NCh 2760:2013, ¿cuál de los siguientes alojamientos puede ser calificado como básico?",
-    "o": ["Hostel.", "Hostería.", "Departamento turístico.", "Alojamiento familiar."]
+    "o": ["Hostel.", "Hostería.", "Departamento turístico.", "Alojamiento familiar."],
+    "g": "tsh-r2022-15",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-16",
@@ -5294,7 +5324,9 @@
     "c": 0,
     "img": ["/ecep/eb-servicios-hoteleria-tp/q/2022-16.webp"],
     "s": "Según la NCH 2760:2013, ¿qué establecimiento puede obtener la calificación de “turista superior”?",
-    "o": ["Lodge.", "Hostel.", "Resort.", "Cabaña."]
+    "o": ["Lodge.", "Hostel.", "Resort.", "Cabaña."],
+    "g": "tsh-r2022-16",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-17",
@@ -5305,7 +5337,9 @@
     "c": 3,
     "img": ["/ecep/eb-servicios-hoteleria-tp/q/2022-17.webp"],
     "s": "Un trabajador de una empresa es asignado a un proyecto en una región lejos de su ciudad de\nresidencia por un tiempo de 8 meses, por lo cual busca un alojamiento que esté cerca del centro\nde la ciudad, amoblado, con servicio de aseo y donde pueda cocinar él mismo sus alimentos.\nConsiderando la norma NCh 2760:2013, ¿cuál de los siguientes establecimientos es el que más se\nadapta a sus necesidades?",
-    "o": ["Hotel.", "Lodge.", "Bed & Breakfast.", "Departamento turístico."]
+    "o": ["Hotel.", "Lodge.", "Bed & Breakfast.", "Departamento turístico."],
+    "g": "tsh-r2022-17",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-18",
@@ -5321,7 +5355,9 @@
       "Gerente de Operaciones.",
       "Supervisor de Recepción.",
       "Gerente de Recursos Humanos."
-    ]
+    ],
+    "g": "tsh-r2022-18",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-19",
@@ -5332,7 +5368,9 @@
     "c": 1,
     "img": ["/ecep/eb-servicios-hoteleria-tp/q/2022-19.webp"],
     "s": "En un hotel 5 estrellas, un huésped de categoría VIP ejecutivo llama a recepción para expresar su\nmolestia puesto que la ropa que dejó para ser enviada a lavandería nunca fue retirada. Exige una\nexplicación, ya que en un hotel cinco estrellas estos errores no deberían cometerse.\nUna vez atendido el reclamo, ¿con quién debe comunicarse el recepcionista para que entregue las\nexplicaciones y disculpas correspondientes?",
-    "o": ["Gobernanta.", "Guest relation.", "Jefe de recepción.", "Encargado de lavandería."]
+    "o": ["Gobernanta.", "Guest relation.", "Jefe de recepción.", "Encargado de lavandería."],
+    "g": "tsh-r2022-19",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-20",
@@ -5348,7 +5386,9 @@
       "Informar al gerente en turno, comunicarse con los huéspedes, preguntar si desean su desayuno a la habitación, emitir la comanda con el desayuno que incluye la tarifa y derivar a un garzón.",
       "Comunicarse con los huéspedes, preguntar si desean su desayuno a la habitación, preguntar por restricciones alimentarias, alergias y/o preferencias, informar a la cocina, emitir la comanda y derivar a un garzón.",
       "Informar al gerente en turno, comunicarse con los huéspedes, informar que su desayuno será despachado a la habitación, preguntar por restricciones alimentarias y/o preferencias, emitir la comanda y derivar a un garzón."
-    ]
+    ],
+    "g": "tsh-r2022-20",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-21",
@@ -5364,7 +5404,9 @@
       "Compensar con una estadía y spa cuando esté remodelado, si el huésped no acepta, realizar la devolución del dinero.",
       "Compensar con descuento en su próxima estadía, si el huésped no acepta, ofrecer algún tipo de compensación adicional.",
       "Compensar con una cena en el restaurante, si el huésped no acepta, realizar upgrade a mejor habitación disponible."
-    ]
+    ],
+    "g": "tsh-r2022-21",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-22",
@@ -5380,7 +5422,9 @@
       "El encargado debe realizar la conexión de los equipos junto con el equipo de mantenimiento del hotel y pedirles que estén presentes durante el evento.",
       "El encargado deberá pedir a todo el personal del evento que estén revisando constantemente los cables; se podrá prevenir accidentes si todos están al tanto de los peligros.",
       "El encargado debe asegurarse de que las instalaciones eléctricas estén dentro de la normativa vigente, y una vez conectados todos los equipos, realizar pruebas para asegurarse de que no hay riesgos."
-    ]
+    ],
+    "g": "tsh-r2022-22",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-23",
@@ -5391,7 +5435,9 @@
     "c": 3,
     "img": ["/ecep/eb-servicios-hoteleria-tp/q/2022-23.webp"],
     "s": "El Sr. Johnson solicita la realización de una cena formal para cien personas en un hotel. La cena consta\nde un menú único de cuatro tiempos (aperitivo, entrada, principal y postre) con servicio de vino a la\nmesa. Los invitados son importantes ejecutivos de una empresa transnacional.\n¿Qué dotación de garzones es necesaria para cubrir correctamente este evento?",
-    "o": ["5 garzones.", "7 garzones.", "10 garzones.", "13 garzones."]
+    "o": ["5 garzones.", "7 garzones.", "10 garzones.", "13 garzones."],
+    "g": "tsh-r2022-23",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-24",
@@ -5407,7 +5453,9 @@
       "Evento en mesas - Cena.",
       "Evento de pie - Cheese & Wine.",
       "Evento en mesas - Cóctel a la mesa."
-    ]
+    ],
+    "g": "tsh-r2022-24",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-25",
@@ -5423,7 +5471,9 @@
       "Servicio americano.",
       "Servicio a la inglesa.",
       "Servicio a la francesa."
-    ]
+    ],
+    "g": "tsh-r2022-25",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-26",
@@ -5439,7 +5489,9 @@
       "Intercambiar de posición los pasos 2 y 3.",
       "Eliminar el paso 4.",
       "Reemplazar el paso 4 por Marcar Cubierto."
-    ]
+    ],
+    "g": "tsh-r2022-26",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-27",
@@ -5450,7 +5502,9 @@
     "c": 0,
     "img": ["/ecep/eb-servicios-hoteleria-tp/q/2022-27.webp"],
     "s": "Según la coctelería internacional clásica, ¿cuál de los siguientes cócteles se prepara con 100 cc de\nprosecco y 50 cc de pulpa fresca de durazno?",
-    "o": ["Bellini.", "Puccini.", "Rossini.", "Tintoretto."]
+    "o": ["Bellini.", "Puccini.", "Rossini.", "Tintoretto."],
+    "g": "tsh-r2022-27",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-28",
@@ -5466,7 +5520,9 @@
       "Tequila Sunrise y Ruso Blanco directo al vaso.",
       "Bloody Mary y Brandy Alexander directo al vaso.",
       "Old Fashioned y Moscow mule en vaso mezclador."
-    ]
+    ],
+    "g": "tsh-r2022-28",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-29",
@@ -5477,7 +5533,9 @@
     "c": 1,
     "img": ["/ecep/eb-servicios-hoteleria-tp/q/2022-29.webp"],
     "s": "Lea la siguiente descripción:\nCepa tinta de taninos suaves, cuerpo medio, notas a frutos rojos y cereza, nivel de acidez medio-alto.\n¿A qué cepa de vino corresponde la descripción anterior?",
-    "o": ["Malbec.", "Pinot Noir.", "Carménere.", "Cabernet Sauvignon."]
+    "o": ["Malbec.", "Pinot Noir.", "Carménere.", "Cabernet Sauvignon."],
+    "g": "tsh-r2022-29",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-30",
@@ -5488,7 +5546,9 @@
     "c": 3,
     "img": ["/ecep/eb-servicios-hoteleria-tp/q/2022-30.webp"],
     "s": "En un restaurante costero, un grupo de amigos pide un jardín de mariscos para compartir y ceviche\nde reineta. El sommelier les sugiere para maridar la comida, lo siguiente:\nLes recomiendo un vino que sea de una uva aromática, refrescante e intenso. De alta acidez, para equilibrar\nel yodo de los mariscos y acompañar el ceviche. Que tenga sabores cítricos, frutales verdes y herbales. De\ncuerpo ligero.\nSegún las características descritas, ¿cuál de los siguientes vinos es el sugerido para maridar dicha\ncomida?",
-    "o": ["Chardonnay.", "Gewúrztraminer.", "Moscatel Rosada.", "Sauvignon Blanc."]
+    "o": ["Chardonnay.", "Gewúrztraminer.", "Moscatel Rosada.", "Sauvignon Blanc."],
+    "g": "tsh-r2022-30",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-31",
@@ -5504,7 +5564,9 @@
       "Sauvignon Blanc, Carménére, Late Harvest.",
       "Gewuúrztraminer, Cabernet Franc, Late Harvest.",
       "Sauvignon Blanc, Cabernet Sauvignon, Fortificado."
-    ]
+    ],
+    "g": "tsh-r2022-31",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-32",
@@ -5520,7 +5582,9 @@
       "Reporte de mantenimiento.",
       "Reporte de reservas del día.",
       "Reporte de bloqueos de habitaciones."
-    ]
+    ],
+    "g": "tsh-r2022-32",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-33",
@@ -5536,7 +5600,9 @@
       "Parafrasear o resumir toda la solicitud para verificar que está correcta.",
       "Solicitar tarjeta de crédito para garantizar la reserva.",
       "Avisar al departamento de finanzas de la reserva ingresada."
-    ]
+    ],
+    "g": "tsh-r2022-33",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-34",
@@ -5552,7 +5618,9 @@
       "Factura nacional a nombre de la empresa por $1 200 y factura de exportación por $600.",
       "Factura nacional a nombre de la empresa por $1 285 y factura de exportación por $720.",
       "Factura nacional a nombre de la empresa por $1 428 y factura de exportación por $600."
-    ]
+    ],
+    "g": "tsh-r2022-34",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-35",
@@ -5568,7 +5636,9 @@
       "Sobre el monto bruto de crédito contratado.",
       "Sobre el monto neto de la tarifa de habitación.",
       "Sobre el monto bruto del total de consumos realizados."
-    ]
+    ],
+    "g": "tsh-r2022-35",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-36",
@@ -5584,7 +5654,9 @@
       "Golpear la puerta tres veces e informar a los huéspedes del aseo.",
       "Registrar situación y continuar con el aseo de las otras habitaciones.",
       "Comunicarse con recepción para conocer el estatus de la habitación."
-    ]
+    ],
+    "g": "tsh-r2022-36",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-37",
@@ -5595,7 +5667,9 @@
     "c": 1,
     "img": ["/ecep/eb-servicios-hoteleria-tp/q/2022-37.webp"],
     "s": "La siguiente tabla muestra los turnos de limpieza en distintas zonas de un hotel:\nZona / Turno\nHabitaciones / Mañana\nLobby / Tarde\nCasino del staff / Tarde\nRestaurante / Noche\n¿Qué zona tiene asignado un turno de manera incorrecta?",
-    "o": ["Habitaciones.", "Lobby.", "Casino del staff.", "Restaurante."]
+    "o": ["Habitaciones.", "Lobby.", "Casino del staff.", "Restaurante."],
+    "g": "tsh-r2022-37",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-38",
@@ -5611,7 +5685,9 @@
       "Cambiar una cama doble por dos individuales. Agregar un espumante y chocolates a la habitación.",
       "Cambiar las dos camas individuales por una doble. Agregar un espumante y chocolates a la habitación.",
       "Cambiar de una habitación doble a dos individuales. Agregar vino y chocolates en una de las habitaciones."
-    ]
+    ],
+    "g": "tsh-r2022-38",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-39",
@@ -5627,7 +5703,9 @@
       "Hello sir. Sure, the subway closer are two blocks from here, going to north.",
       "Hello sir. For sure, the closer station is two blocks from here, heading to north.",
       "Hello sir. Yes, we have the most closerest subway station two blocks from here, heading to north."
-    ]
+    ],
+    "g": "tsh-r2022-39",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-40",
@@ -5643,7 +5721,9 @@
       "Dear guest, breakfast is served from 6 a.m. until 11 a.m. every day. Then the restaurant opens for lunch and dinner from 12 m. until 11 p.m. except Sunday. The pool is available from Tuesday to Sunday.",
       "Dear guest, breakfast is served at the restaurant and is a buffet. Then the restaurant opens for lunch and dinner from 12 m. until 11 p.m. except Sunday. The pool is open from 10 a.m. to 9 p.m. and you can use the gym at any time.",
       "Dear guest, breakfast is served from 6 a.m. until 11 a.m. every day. Then the restaurant opens for lunch and dinner from 12 m. until 11 p.m. except Sunday. The pool is open from 10 am to 9 p.m. every day like the gym and common areas."
-    ]
+    ],
+    "g": "tsh-r2022-40",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-41",
@@ -5659,7 +5739,9 @@
       "Señor, no hay ningún problema, los alimentos que tenemos a disposición no contienen pescados o mariscos.",
       "Señor, lamento su estado de salud, pero en ese caso tendría que esperarnos para poder preparar un plato sin sal y condimentos.",
       "No se preocupe, señor. Puede escoger cualquier postre, ya que, por política de la banquetera, todos son libres de lactosa y gluten."
-    ]
+    ],
+    "g": "tsh-r2022-41",
+    "rep": [2022, 2023]
   },
   {
     "id": "tsh-2022-42",
@@ -5675,6 +5757,719 @@
       "They are refreshing cocktails with a low alcohol content.",
       "They are cocktails prepared with lime juice, gin and tonic water.",
       "These cocktails are prepared with eggs, milk and wine with high-level of alcohol content and they are served warm."
-    ]
+    ],
+    "g": "tsh-r2022-42",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-01",
+    "y": 2023,
+    "n": 1,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-01.webp"],
+    "s": "Un docente está trabajando con sus estudiantes respecto de la importancia del uso eficiente de\nrecursos en los distintos ámbitos de la actividad hotelera. Para ejemplificar, les presenta el siguiente\ncaso:\nEl restaurante de un hotel tiene entre sus platos de mayor demanda y rentabilidad los medallones de\nfilete. El chef encargado de la preparación, se da cuenta que al momento de porcionar el cordón del\nfilete para obtener los medallones, se generan muchos despuntes, los cuales se desechan a la basura.\nA partir de esta situación, el docente pregunta a sus estudiantes un ejemplo de un mejor y más\neficiente uso de los recursos del restaurante, cautelando que no se afecten los costos.\nConsiderando la información anterior, ¿cuál de las siguientes propuestas de los estudiantes es un\nejemplo de uso eficiente de recursos que se ajusta a lo solicitado por el docente?",
+    "o": [
+      "Crear una preparación con los despuntes del filete, reduciendo la merma al mínimo.",
+      "Contactar a un proveedor nuevo para comprar los medallones porcionados y así no tener merma.",
+      "Utilizar los despuntes en alguna preparación ya existente dentro de la carta, reduciendo la merma al mínimo.",
+      "Reestructurar la carta del hotel, para no tener la preparación del filete en formato medallón y así reducir a un mínimo la merma."
+    ],
+    "g": "tsh-r2022-01",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-02",
+    "y": 2023,
+    "n": 2,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-02.webp"],
+    "s": "Un docente analizará con sus estudiantes la manera en que se incorpora el concepto de eficiencia\nenergética en la gestión de los distintos tipos de alojamientos y cómo este concepto se relaciona con\nla sustentabilidad de la actividad.\n¿Cuál de las siguientes explicaciones del término eficiencia energética y las consecuencias directas\nsobre los hoteles le permite al docente dar un marco general para este análisis?",
+    "o": [
+      "Es la utilización de energías renovables o limpias; contribuye a que los hoteles puedan invertir más recursos en materia de sustentabilidad.",
+      "Es la optimización del consumo energético, evitando pérdidas en el proceso; contribuye a la reducción de costos fijos en la industria hotelera.",
+      "Es la reutilización de la energía a través de distintos mecanismos de control; contribuye a mejorar los procesos operativos de un hotel.",
+      "Es el correcto uso de la energía eléctrica a través de nuevas tecnologías; contribuye a que los hoteles puedan mejorar los servicios que entregan a los huéspedes."
+    ],
+    "g": "tsh-r2022-02",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-03",
+    "y": 2023,
+    "n": 3,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-03.webp"],
+    "s": "Un profesor propone a sus estudiantes analizar diferentes situaciones y generar propuestas que\nfavorezcan un adecuado manejo de los desechos y residuos en contextos laborales.\n¿Cuál de las siguientes alternativas puede analizar con sus estudiantes como una buena práctica para\nel manejo de los desechos en relación a los restos de los platos de los clientes en un restaurante?",
+    "o": [
+      "Calcular la cantidad de basura que el restaurante genera para gestionar su almacenamiento y retiro.",
+      "Eliminar junto al resto de la basura en contenedores herméticos y agregar bicarbonato para neutralizar el olor.",
+      "Identificar los ingredientes y productos que los clientes más rechazan, para luego hacer una reevaluación del menú.",
+      "Almacenar los restos de los platos en contenedores para restos orgánicos y compostarlos para su reutilización como abono."
+    ],
+    "g": "tsh-r2022-03",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-04",
+    "y": 2023,
+    "n": 4,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-04.webp"],
+    "s": "Un docente planifica una clase cuyo objetivo es que los estudiantes reconozcan la importancia del\ntrabajo en equipo en el ámbito laboral. Para tal efecto, propone actividades de role playing, que\nanalizarán posteriormente.\n¿Cuál de las siguientes tareas propias del servicio de hotelería es más apropiada para el ejercicio\npropuesto por el docente?",
+    "o": [
+      "Limpieza de habitaciones.",
+      "Atención de clientes en el restaurante.",
+      "Recepción y check in a un lay-over.",
+      "Realización de un site por el hotel."
+    ],
+    "g": "tsh-r2022-04",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-05",
+    "y": 2023,
+    "n": 5,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-05.webp"],
+    "s": "Durante una práctica del trabajo de ama de llaves, un docente observa que sus estudiantes no siguen\nlos pasos correctos para la preparación de la habitación.\nLa secuencia realizada por los estudiantes fue la siguiente:\n1. Ventilar la habitación.\n2. Aspirar la habitación.\n3. Quitar la ropa de cama, toallas y alfombras.\n4. Colocar ropa de cama limpia.\n5. Recoger los restos y basura del entorno.\n6. Limpiar el baño.\n7. Reposición de productos, toallas y resto de elementos de cortesía.\n¿Cuál de las siguientes intervenciones del docente reorienta a los estudiantes hacia un trabajo prolijo,\nconsiderando los protocolos de limpieza e higiene en el hotel?",
+    "o": [
+      "El orden de los pasos no es el correcto: debieron haber comenzado limpiando el baño, recogiendo restos y basura del entorno, luego aspirar y recién entonces realizar el cambio de ropa de cama.",
+      "Comenzaron bien ventilando la habitación, pero debieron hacer el cambio de ropa de cama una vez transcurrido un tiempo de ventilación; además, el aspirado debe ser al final, no al comienzo de la limpieza.",
+      "Realizaron correctamente la reposición de productos, toallas y amenities al final de la preparación de la habitación, pero debieron limpiar primero el baño y recién entonces realizar el cambio de ropa de cama.",
+      "Comenzaron de manera desorganizada ventilando la habitación antes de aspirar y limpiar el polvo y basura del entorno, pero finalizaron correctamente con la reposición de productos, toallas y amenities."
+    ],
+    "g": "tsh-r2022-05",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-06",
+    "y": 2023,
+    "n": 6,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-06.webp"],
+    "s": "Un docente está realizando una actividad con sus estudiantes respecto del uso de estrategias para\nrevisar la disponibilidad de habitaciones por categoría.\n¿Cuál de las siguientes herramientas permite a los estudiantes utilizar un planning y ver la\ndisponibilidad de inventario de un hotel?",
+    "o": [
+      "Channel Manager.",
+      "Sitios webs de reservas (OTA).",
+      "Property management system (PMS).",
+      "Sistema de distribución global o Global distribution system (GDS)."
+    ],
+    "g": "tsh-r2022-06",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-07",
+    "y": 2023,
+    "n": 7,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-07.webp"],
+    "s": "En la descripción del contexto laboral que entrega el currículum nacional para la especialidad de\nHotelería, se explica que esta corresponde a una actividad económica que se relaciona con la actividad\nturística.\nDe acuerdo con las orientaciones entregadas en el currículum, ¿qué relación hay entre la especialidad\nde Servicios de Hotelería y la especialidad de Servicios de Turismo?",
+    "o": [
+      "Tienen como foco la atención personalizada de los clientes de hoteles y otros alojamientos turísticos, ya que todos los clientes son turistas.",
+      "Tienen como foco la atención hotelera, donde el primero se encarga del alojamiento y el segundo de actividades y servicios de los pasajeros fuera del hotel.",
+      "Comparten sus objetivos de aprendizaje, como por ejemplo, realizar reservas, check in y check out de clientes, ya sea en alojamientos o programas turísticos.",
+      "Se complementan pero son independientes. La Hotelería procura la atención personalizada en alojamientos turísticos, y Turismo la implementación de modalidades y programas turísticos."
+    ],
+    "g": "tsh-r2022-07",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-08",
+    "y": 2023,
+    "n": 8,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-08.webp"],
+    "s": "Un docente, en una visita pedagógica a uno de los hoteles de la ciudad, solicita a sus estudiantes\nobservar la operación realizada por las mucamas. Al llegar al proceso de manejo de los blancos, un\nestudiante consulta al profesor, “¿cómo se realiza el manejo de las toallas en hoteles con piscinas y/o\nspa, considerando la responsabilidad con el medio ambiente?”\n¿Cuál de las siguientes explicaciones del docente permite responder la inquietud del estudiante,\najustándose a la realidad nacional?",
+    "o": [
+      "El lavado de toallas y sábanas se realiza constantemente en un hotel. Existen diversas maneras de minimizar este gasto, siendo una de estas las instrucciones que se entregan a los huéspedes y al personal.",
+      "Respecto al lavado de toallas, los hoteles deben cumplir sus procesos establecidos y certificaciones. En un hotel hay muchas formas de demostrar el compromiso con la sustentabilidad, por ejemplo, el Sello S que entrega Sernatur en Chile y la capacitación del personal.",
+      "Existe la utilización de letreros o carteles en las habitaciones y lugares como piscinas, donde se recomienda a los pasajeros ahorrar el lavado de toallas o sábanas en caso de que no lo necesiten. En Chile existe un gran número de hoteles que se ha sumado a esta iniciativa, comprometidos con la sustentabilidad y el medio ambiente.",
+      "Las instalaciones de los hoteles se han preparado para apoyar el control de residuos y lavado de toallas más eficiente. Mediante estos cambios, muchos hoteles se han unido al compromiso con el medio ambiente, disminuyendo hasta en un 30% su consumo energético."
+    ],
+    "g": "tsh-r2022-08",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-09",
+    "y": 2023,
+    "n": 9,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-09.webp"],
+    "s": "Un docente está trabajando con los estudiantes el reconocimiento de la organización del\ndepartamento de habitaciones. Luego de definir y explicar el organigrama, las funciones y las\nrelaciones interdepartamentales, propone realizar una actividad donde los estudiantes puedan aplicar\ny demostrar activamente lo aprendido.\n¿Cuál de las siguientes actividades se ajusta al propósito del docente?",
+    "o": [
+      "Los estudiantes realizan, individualmente, un mapa conceptual con los conceptos claves de la materia revisada en clases.",
+      "Los estudiantes responden un cuestionario de alternativas sobre funciones y departamentos vistos en clase.",
+      "Los estudiantes desarrollan un role playing, en el cual ejercitan las distintas funciones asociadas a los departamentos relacionados al área de pisos.",
+      "Los estudiantes realizan una investigación y entregan un informe individual en el que se demuestre la organización del departamento de habitaciones."
+    ],
+    "g": "tsh-r2022-09",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-10",
+    "y": 2023,
+    "n": 10,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-10.webp"],
+    "s": "En una clase de auditoría nocturna, un docente pide a los estudiantes que, mediante una actividad,\nsimulen la revisión de folios y del estado de habitaciones.\n¿Qué experiencia previa o contenido deben manejar los estudiantes para desarrollar la actividad?",
+    "o": [
+      "Los estudiantes deben haber aprendido contabilidad básica, para llevar a cabo un correcto informe.",
+      "Los estudiantes deben conocer los procedimientos de reserva para entregar un adecuado reporte.",
+      "Los estudiantes deben haber realizado una de sus prácticas en el área de front desk para conocer los procedimientos.",
+      "Los estudiantes deben saber cómo utilizar distintos sistemas operativos con el fin de poder realizar una correcta auditoría."
+    ],
+    "g": "tsh-r2022-10",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-11",
+    "y": 2023,
+    "n": 11,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-11.webp"],
+    "s": "Una profesora trabajará con sus estudiantes contenidos relacionados con la venta de productos\nturísticos.\n¿Qué conocimiento previo es necesario que los estudiantes hayan adquirido para relacionar\neficazmente la optimización de cada producto turístico con el marketing mix de estos?",
+    "o": [
+      "Medios publicitarios.",
+      "Revenue management.",
+      "Macroeconomía; relación entre oferta y demanda.",
+      "Técnicas de venta, para acordar tarifas con las agencias y tour operadores."
+    ],
+    "g": "tsh-r2022-11",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-12",
+    "y": 2023,
+    "n": 12,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-12.webp"],
+    "s": "En una actividad de servicio de reservas, los estudiantes toman varias reservas preparadas por el\nprofesor. En cada una de ellas, los estudiantes olvidaron ingresar país de origen e idioma en el sistema.\nConsiderando el desempeño descrito, ¿qué contenido debería reforzar el docente con sus estudiantes?",
+    "o": [
+      "El proceso de check in para poder realizar el procedimiento de manera correcta.",
+      "La importancia de solicitar los datos al departamento de ventas para realizar el correcto procedimiento.",
+      "La relevancia del correcto ingreso de datos al sistema, lo que también aporta información a la estadística y estrategias del hotel.",
+      "La comunicación con el cliente debe ser en el idioma de origen de éste, lo que aplica especialmente para el recepcionista."
+    ],
+    "g": "tsh-r2022-12",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-13",
+    "y": 2023,
+    "n": 13,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-13.webp"],
+    "s": "Al finalizar el módulo, un profesor evaluará de manera íntegra los conocimientos adquiridos por sus\nestudiantes respecto del servicio de habitaciones.\n¿Cuál de las siguientes estrategias de evaluación permite al docente lograr dicho objetivo?",
+    "o": [
+      "Aplicar una prueba de desarrollo en la que los estudiantes describan los pasos para realizar la limpieza de habitaciones ocupadas.",
+      "Realizar un ejercicio práctico en una visita a un hotel donde los estudiantes completen una pauta de observación y evalúen el servicio de piso.",
+      "Aplicar una prueba escrita que contenga preguntas específicas sobre, por ejemplo, cantidad de amenities por habitación o tipo de sábanas para cada cama.",
+      "Realizar un ejercicio práctico en el que se evalúe reconocer y completar documentos de pedidos de reparación a mantenimiento y entrega de ropa a lavandería."
+    ],
+    "g": "tsh-r2022-13",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-14",
+    "y": 2023,
+    "n": 14,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-14.webp"],
+    "s": "De acuerdo con los resultados de una evaluación práctica, un docente se da cuenta que sus\nestudiantes aún se confunden entre el tipo de servicio a la americana y el servicio a la inglesa.\n¿Cuál de las siguientes acciones pedagógicas del profesor permite orientar el aprendizaje de los\nestudiantes y su desempeño respecto de las diferencias entre ambos tipos de servicios?",
+    "o": [
+      "Realizar una actividad en que los estudiantes elaboren un mapa conceptual señalando similitudes y diferencias entre el servicio a la americana y el servicio a la inglesa.",
+      "Realizar un instructivo de capacitación para personal de un restaurante, donde los alumnos deban detallar la secuencia del servicio a la americana y del servicio a la inglesa.",
+      "Presentar un video de servicio de mesa junto con una guía que le permita a los estudiantes ir tomando nota de las diferencias entre el servicio a la americana y el servicio a la inglesa.",
+      "Realizar un ejercicio en grupos de estudiantes en el cual, en una misma mesa, realicen de manera práctica el servicio a la americana y el servicio a la inglesa, relevando las diferencias entre ambos."
+    ],
+    "g": "tsh-r2022-14",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-15",
+    "y": 2023,
+    "n": 15,
+    "a": "alojamiento",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-15.webp"],
+    "s": "Según la NCh 2760:2013, ¿cuál de los siguientes alojamientos puede ser calificado como básico?",
+    "o": ["Hostel.", "Hostería.", "Departamento turístico.", "Alojamiento familiar."],
+    "g": "tsh-r2022-15",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-16",
+    "y": 2023,
+    "n": 16,
+    "a": "alojamiento",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-16.webp"],
+    "s": "Según la NCH 2760:2013, ¿qué establecimiento puede obtener la calificación de “turista superior”?",
+    "o": ["Lodge.", "Hostel.", "Resort.", "Cabaña."],
+    "g": "tsh-r2022-16",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-17",
+    "y": 2023,
+    "n": 17,
+    "a": "alojamiento",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-17.webp"],
+    "s": "Un trabajador de una empresa es asignado a un proyecto en una región lejos de su ciudad de\nresidencia por un tiempo de 8 meses, por lo cual busca un alojamiento que esté cerca del centro\nde la ciudad, amoblado, con servicio de aseo y donde pueda cocinar él mismo sus alimentos.\nConsiderando la norma NCh 2760:2013, ¿cuál de los siguientes establecimientos es el que más se\nadapta a sus necesidades?",
+    "o": ["Hotel.", "Lodge.", "Bed & Breakfast.", "Departamento turístico."],
+    "g": "tsh-r2022-17",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-18",
+    "y": 2023,
+    "n": 18,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-18.webp"],
+    "s": "Un recepcionista de un hotel 5 estrellas solicita una semana de vacaciones, por lo cual es necesario\norganizar el calendario de turnos para no afectar la operación, debido a la alta demanda.\n¿Con quién debe gestionar el recepcionista su solicitud?",
+    "o": [
+      "Gerente de Recepción.",
+      "Gerente de Operaciones.",
+      "Supervisor de Recepción.",
+      "Gerente de Recursos Humanos."
+    ],
+    "g": "tsh-r2022-18",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-19",
+    "y": 2023,
+    "n": 19,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-19.webp"],
+    "s": "En un hotel 5 estrellas, un huésped de categoría VIP ejecutivo llama a recepción para expresar su\nmolestia puesto que la ropa que dejó para ser enviada a lavandería nunca fue retirada. Exige una\nexplicación, ya que en un hotel cinco estrellas estos errores no deberían cometerse.\nUna vez atendido el reclamo, ¿con quién debe comunicarse el recepcionista para que entregue las\nexplicaciones y disculpas correspondientes?",
+    "o": ["Gobernanta.", "Guest relation.", "Jefe de recepción.", "Encargado de lavandería."],
+    "g": "tsh-r2022-19",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-20",
+    "y": 2023,
+    "n": 20,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-20.webp"],
+    "s": "Un grupo de huéspedes de un crucero -la mayoría de avanzada edad y algunos con problemas de\ndesplazamiento- hace ingreso a un hotel boutique del centro de la ciudad. A la mañana siguiente,\ndurante el desayuno buffet, la anfitriona del restaurante se da cuenta que 6 de los huéspedes no\nbajaron a desayunar. Se comunica con ellos y les ofrece desayuno a la habitación.\n¿Cuáles son los pasos a seguir para realizar este proceso?",
+    "o": [
+      "Comunicarse con los huéspedes, informar que su desayuno será despachado a la habitación, informar que este tiene un costo adicional, informar a la cocina y derivar a un garzón.",
+      "Informar al gerente en turno, comunicarse con los huéspedes, preguntar si desean su desayuno a la habitación, emitir la comanda con el desayuno que incluye la tarifa y derivar a un garzón.",
+      "Comunicarse con los huéspedes, preguntar si desean su desayuno a la habitación, preguntar por restricciones alimentarias, alergias y/o preferencias, informar a la cocina, emitir la comanda y derivar a un garzón.",
+      "Informar al gerente en turno, comunicarse con los huéspedes, informar que su desayuno será despachado a la habitación, preguntar por restricciones alimentarias y/o preferencias, emitir la comanda y derivar a un garzón."
+    ],
+    "g": "tsh-r2022-20",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-21",
+    "y": 2023,
+    "n": 21,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-21.webp"],
+    "s": "Un huésped de un hotel 5 estrellas se acerca muy molesto a recepción, ya que el spa no se encuentra\ndisponible por remodelación. Dado que él compró un paquete que incluye dos masajes, solicita el\nreembolso del dinero.\n¿Qué acciones se deben realizar ante esta situación?",
+    "o": [
+      "Compensar con la estadía gratis, si el huésped no acepta, enviar a un hotel similar que cuente con el servicio de spa.",
+      "Compensar con una estadía y spa cuando esté remodelado, si el huésped no acepta, realizar la devolución del dinero.",
+      "Compensar con descuento en su próxima estadía, si el huésped no acepta, ofrecer algún tipo de compensación adicional.",
+      "Compensar con una cena en el restaurante, si el huésped no acepta, realizar upgrade a mejor habitación disponible."
+    ],
+    "g": "tsh-r2022-21",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-22",
+    "y": 2023,
+    "n": 22,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-22.webp"],
+    "s": "Un hotel se prepara para un evento corporativo de fin de año. La empresa ha pedido equipos de\naudiovisual para realizar presentaciones en el escenario durante la comida. Algunas de las solicitudes\nson pantallas, parlantes y micrófonos, pensados para que todos puedan ver y escuchar correctamente\ndesde sus mesas.\nConsiderando el caso presentado, ¿cuál de las siguientes medidas de prevención debe tomar el\nencargado del evento?",
+    "o": [
+      "El encargado debe revisar los extintores para ver si están habilitados en caso de un desperfecto o incendio.",
+      "El encargado debe realizar la conexión de los equipos junto con el equipo de mantenimiento del hotel y pedirles que estén presentes durante el evento.",
+      "El encargado deberá pedir a todo el personal del evento que estén revisando constantemente los cables; se podrá prevenir accidentes si todos están al tanto de los peligros.",
+      "El encargado debe asegurarse de que las instalaciones eléctricas estén dentro de la normativa vigente, y una vez conectados todos los equipos, realizar pruebas para asegurarse de que no hay riesgos."
+    ],
+    "g": "tsh-r2022-22",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-23",
+    "y": 2023,
+    "n": 23,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-23.webp"],
+    "s": "El Sr. Johnson solicita la realización de una cena formal para cien personas en un hotel. La cena consta\nde un menú único de cuatro tiempos (aperitivo, entrada, principal y postre) con servicio de vino a la\nmesa. Los invitados son importantes ejecutivos de una empresa transnacional.\n¿Qué dotación de garzones es necesaria para cubrir correctamente este evento?",
+    "o": ["5 garzones.", "7 garzones.", "10 garzones.", "13 garzones."],
+    "g": "tsh-r2022-23",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-24",
+    "y": 2023,
+    "n": 24,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-24.webp"],
+    "s": "El señor Wong, Gerente de Operaciones de una multinacional de tecnología y telecomunicaciones,\ndecide realizar el lanzamiento de un nuevo producto en un hotel. La compañía se caracteriza por\nestar siempre a la vanguardia en tecnología, e invitará a diferentes líderes de opinión del mundo de\nla televisión, las redes sociales y las comunicaciones, con el fin de que conozcan e interactúen con\nel nuevo producto. Solicita al hotel una propuesta para el servicio de catering, considerando que el\nevento es semiformal y habrá 1 500 invitados.\nSegún las características del evento, ¿cuál de las siguientes alternativas cumple con los\nrequerimientos solicitados?",
+    "o": [
+      "Evento de pie - Cóctel.",
+      "Evento en mesas - Cena.",
+      "Evento de pie - Cheese & Wine.",
+      "Evento en mesas - Cóctel a la mesa."
+    ],
+    "g": "tsh-r2022-24",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-25",
+    "y": 2023,
+    "n": 25,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-25.webp"],
+    "s": "La cena de fin de año de un hotel tiene el siguiente menú:\n• Entrada: carpaccio de salmón.\n• Principal: pechuga de pavo acompañada de papas rústicas.\nLos garzones dispondrán los alimentos en los platos, montando el ingrediente principal frente al\ncomensal y el acompañamiento por el lado superior. Todo esto realizado con ayuda de una tenaza\nen la mano derecha.\n¿Cómo se denomina este tipo de servicio?",
+    "o": [
+      "Servicio ruso.",
+      "Servicio americano.",
+      "Servicio a la inglesa.",
+      "Servicio a la francesa."
+    ],
+    "g": "tsh-r2022-25",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-26",
+    "y": 2023,
+    "n": 26,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-26.webp"],
+    "s": "En el restaurante de un hotel que ofrece menús ejecutivos, se prepara la mesa de los comensales\npara el postre, según el siguiente procedimiento:\n1. Retirar principal\n2. Tomar pedido\n3. Desmigar\n4. Bajar cubiertos\n5. Marcar plato\n¿Qué corrección se debe aplicar al procedimiento anterior?",
+    "o": [
+      "Reemplazar el paso 2 por Desbarazar.",
+      "Intercambiar de posición los pasos 2 y 3.",
+      "Eliminar el paso 4.",
+      "Reemplazar el paso 4 por Marcar Cubierto."
+    ],
+    "g": "tsh-r2022-26",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-27",
+    "y": 2023,
+    "n": 27,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-27.webp"],
+    "s": "Según la coctelería internacional clásica, ¿cuál de los siguientes cócteles se prepara con 100 cc de\nprosecco y 50 cc de pulpa fresca de durazno?",
+    "o": ["Bellini.", "Puccini.", "Rossini.", "Tintoretto."],
+    "g": "tsh-r2022-27",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-28",
+    "y": 2023,
+    "n": 28,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-28.webp"],
+    "s": "Se realizará un evento al cual asistirán 200 personas. Se requiere optimizar las preparaciones en\nvirtud del tiempo y cantidad de asistentes, por tanto, si se deben incluir dos tragos simples, pero de\nexcelente elaboración, ¿cuál de estas combinaciones de cócteles es la más indicada?",
+    "o": [
+      "Pisco sour y White Lady en coctelera.",
+      "Tequila Sunrise y Ruso Blanco directo al vaso.",
+      "Bloody Mary y Brandy Alexander directo al vaso.",
+      "Old Fashioned y Moscow mule en vaso mezclador."
+    ],
+    "g": "tsh-r2022-28",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-29",
+    "y": 2023,
+    "n": 29,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-29.webp"],
+    "s": "Lea la siguiente descripción:\nCepa tinta de taninos suaves, cuerpo medio, notas a frutos rojos y cereza, nivel de acidez medio-alto.\n¿A qué cepa de vino corresponde la descripción anterior?",
+    "o": ["Malbec.", "Pinot Noir.", "Carménere.", "Cabernet Sauvignon."],
+    "g": "tsh-r2022-29",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-30",
+    "y": 2023,
+    "n": 30,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-30.webp"],
+    "s": "En un restaurante costero, un grupo de amigos pide un jardín de mariscos para compartir y ceviche\nde reineta. El sommelier les sugiere para maridar la comida, lo siguiente:\nLes recomiendo un vino que sea de una uva aromática, refrescante e intenso. De alta acidez, para equilibrar\nel yodo de los mariscos y acompañar el ceviche. Que tenga sabores cítricos, frutales verdes y herbales. De\ncuerpo ligero.\nSegún las características descritas, ¿cuál de los siguientes vinos es el sugerido para maridar dicha\ncomida?",
+    "o": ["Chardonnay.", "Gewúrztraminer.", "Moscatel Rosada.", "Sauvignon Blanc."],
+    "g": "tsh-r2022-30",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-31",
+    "y": 2023,
+    "n": 31,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-31.webp"],
+    "s": "En un almuerzo de negocios, el anfitrión de la mesa ha seleccionado previamente el menú, que se\ncompone de lo siguiente:\nEntrada: Tiradito de reineta.\nFondo: Asado de tira de cocción lenta (8 horas) sobre puré de papas chilotas y vegetales salteados en\nreducción de oporto.\nPostre: Tiramisú de frutos rojos.\n¿Qué combinación de vinos es la correcta para lograr un maridaje por complemento, considerando\nque son vinos varietales?",
+    "o": [
+      "Gewúrztraminer, Malbec, Fortificado.",
+      "Sauvignon Blanc, Carménére, Late Harvest.",
+      "Gewuúrztraminer, Cabernet Franc, Late Harvest.",
+      "Sauvignon Blanc, Cabernet Sauvignon, Fortificado."
+    ],
+    "g": "tsh-r2022-31",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-32",
+    "y": 2023,
+    "n": 32,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-32.webp"],
+    "s": "Al iniciar el turno a.m. de la recepción, se recibe al primer cliente walk-in del día, quien solicita\nuna habitación para una estadía de 7 días. El recepcionista revisa la disponibilidad en el reporte\nde ocupación en el sistema y genera el check in en una habitación disponible. A los 5 minutos, el\ncliente llega a la recepción visiblemente molesto, pues la habitación estaba sin electricidad por una\nfalla ocurrida la noche anterior. Antes de que el recepcionista pueda buscar una solución, el cliente se\nretira disgustado.\nPara evitar esta situación, ¿qué documento debió haber chequeado el recepcionista?",
+    "o": [
+      "Reporte de novedades.",
+      "Reporte de mantenimiento.",
+      "Reporte de reservas del día.",
+      "Reporte de bloqueos de habitaciones."
+    ],
+    "g": "tsh-r2022-32",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-33",
+    "y": 2023,
+    "n": 33,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-33.webp"],
+    "s": "En un hotel 5 estrellas, el coordinador ha elaborado el siguiente protocolo para la toma de reservas\ntelefónicas:\n• Responder y saludar utilizando la etiqueta telefónica definida por la cadena.\n• Preguntar el nombre, fechas de estadía y si se ha hospedado previamente.\n• Revisar disponibilidad y ofrecer la tarifa acorde al tipo de habitación disponible.\n• Parafrasear o resumir toda la solicitud para verificar que está correcta.\n• Solicitar tarjeta de crédito para garantizar la reserva.\n• Entregar el número de confirmación (verbal y vía mail).\n• Agradecer y despedir cortésmente la llamada del cliente.\n• Avisar al departamento de finanzas de la reserva ingresada.\n¿Cuál de los pasos del protocolo no corresponde al procedimiento?",
+    "o": [
+      "Revisar disponibilidad y ofrecer la tarifa acorde al tipo de habitación disponible.",
+      "Parafrasear o resumir toda la solicitud para verificar que está correcta.",
+      "Solicitar tarjeta de crédito para garantizar la reserva.",
+      "Avisar al departamento de finanzas de la reserva ingresada."
+    ],
+    "g": "tsh-r2022-33",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-34",
+    "y": 2023,
+    "n": 34,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-34.webp"],
+    "s": "Un huésped canadiense llega a recepción a realizar su check out. Solicita que los gastos de habitación y comidas sean facturados a su empresa con oficina en Chile y los extras a su nombre. Hará el pago de toda la cuenta de forma inmediata con tarjeta de crédito.\nLos gastos, en dólares, son los siguientes:\nItem / Valor sin IVA\nRoom service / $120\nRestaurant / $80\nMasajes / $400\nRent a car / $200\nHabitación / $1000\nTotal / $1800\nConsiderando el beneficio tributario para huéspedes extranjeros, ¿cómo se debe facturar y qué tipo de documento corresponde emitir?",
+    "o": [
+      "Factura nacional a nombre de la empresa por $1 120 y factura de exportación por $680.",
+      "Factura nacional a nombre de la empresa por $1 200 y factura de exportación por $600.",
+      "Factura nacional a nombre de la empresa por $1 285 y factura de exportación por $720.",
+      "Factura nacional a nombre de la empresa por $1 428 y factura de exportación por $600."
+    ],
+    "g": "tsh-r2022-34",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-35",
+    "y": 2023,
+    "n": 35,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-35.webp"],
+    "s": "Luego del pago de la cuenta del huésped, ¿sobre qué valor se calculan las comisiones para las\nagencias de viajes?",
+    "o": [
+      "Sobre el monto neto de crédito contratado.",
+      "Sobre el monto bruto de crédito contratado.",
+      "Sobre el monto neto de la tarifa de habitación.",
+      "Sobre el monto bruto del total de consumos realizados."
+    ],
+    "g": "tsh-r2022-35",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-36",
+    "y": 2023,
+    "n": 36,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-36.webp"],
+    "s": "Un hotel 4 estrellas se encuentra con una alta ocupación en temporada alta. Durante la hora de aseo\ny limpieza de las habitaciones, una mucama se da cuenta de que una habitación que según su reporte\ndebiese estar desocupada, está con cartel de no molestar.\n¿Qué es lo primero que debe hacer la mucama en esta situación?",
+    "o": [
+      "Informar a su supervisora de la situación.",
+      "Golpear la puerta tres veces e informar a los huéspedes del aseo.",
+      "Registrar situación y continuar con el aseo de las otras habitaciones.",
+      "Comunicarse con recepción para conocer el estatus de la habitación."
+    ],
+    "g": "tsh-r2022-36",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-37",
+    "y": 2023,
+    "n": 37,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-37.webp"],
+    "s": "La siguiente tabla muestra los turnos de limpieza en distintas zonas de un hotel:\nZona / Turno\nHabitaciones / Mañana\nLobby / Tarde\nCasino del staff / Tarde\nRestaurante / Noche\n¿Qué zona tiene asignado un turno de manera incorrecta?",
+    "o": ["Habitaciones.", "Lobby.", "Casino del staff.", "Restaurante."],
+    "g": "tsh-r2022-37",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-38",
+    "y": 2023,
+    "n": 38,
+    "a": "ingles",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-38.webp"],
+    "s": "El departamento de reservas de un hotel recibe un correo electrónico de un cliente británico, haciendo\nla siguiente petición:\nHello, good morning!\nI just made a reservation on the hotel's website, but I need to make a modification. I chose two single beds\nbut I really need a double bed. Is it possible to change?\nAlso, we will be celebrating our anniversary. Could you add a bottle of wine and some chocolates?\nThank you very much!\nSegún lo solicitado por el cliente, ¿qué elementos es necesario cambiar y agregar a la reserva?",
+    "o": [
+      "Cambiar las dos camas individuales por una doble. Agregar vino y chocolates a la habitación.",
+      "Cambiar una cama doble por dos individuales. Agregar un espumante y chocolates a la habitación.",
+      "Cambiar las dos camas individuales por una doble. Agregar un espumante y chocolates a la habitación.",
+      "Cambiar de una habitación doble a dos individuales. Agregar vino y chocolates en una de las habitaciones."
+    ],
+    "g": "tsh-r2022-38",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-39",
+    "y": 2023,
+    "n": 39,
+    "a": "ingles",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-39.webp"],
+    "s": "Un huésped británico se acerca a la recepción del hotel y emite la siguiente solicitud:\nGood afternoon. I would like to know where is the nearest subway station, can you help me?\n¿Cuál es la respuesta correcta a esta solicitud?",
+    "o": [
+      "Hello sir. Yes, the more closer one is two blocks from here, going to north.",
+      "Hello sir. Sure, the subway closer are two blocks from here, going to north.",
+      "Hello sir. For sure, the closer station is two blocks from here, heading to north.",
+      "Hello sir. Yes, we have the most closerest subway station two blocks from here, heading to north."
+    ],
+    "g": "tsh-r2022-39",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-40",
+    "y": 2023,
+    "n": 40,
+    "a": "ingles",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-40.webp"],
+    "s": "Una pareja de habla inglesa ha terminado su check in en el hotel. Antes de ir a la habitación, ellos\npreguntan al recepcionista:\nAt what time is the breakfast served? and Could we use the pool tonight?\n¿Cuál de las siguientes frases responde a las preguntas de los huéspedes?",
+    "o": [
+      "Dear guest, breakfast is served at the restaurant until 11 a.m. Then the restaurant opens for lunch and dinner at 12 m. The pool is available from Tuesday to Sunday.",
+      "Dear guest, breakfast is served from 6 a.m. until 11 a.m. every day. Then the restaurant opens for lunch and dinner from 12 m. until 11 p.m. except Sunday. The pool is available from Tuesday to Sunday.",
+      "Dear guest, breakfast is served at the restaurant and is a buffet. Then the restaurant opens for lunch and dinner from 12 m. until 11 p.m. except Sunday. The pool is open from 10 a.m. to 9 p.m. and you can use the gym at any time.",
+      "Dear guest, breakfast is served from 6 a.m. until 11 a.m. every day. Then the restaurant opens for lunch and dinner from 12 m. until 11 p.m. except Sunday. The pool is open from 10 am to 9 p.m. every day like the gym and common areas."
+    ],
+    "g": "tsh-r2022-40",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-41",
+    "y": 2023,
+    "n": 41,
+    "a": "ingles",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-41.webp"],
+    "s": "Frente al buffet, un invitado se acerca al garzón y le comenta: “Excuse me, I have a serious seafood\nallergy. even a single bite could be deadly for me ”.\n¿Cuál de las siguientes respuestas traducidas al español, demuestra que el garzón comprendió la\nrestricción del invitado?",
+    "o": [
+      "Adelante, señor puede escoger cualquier ensalada ya que todas están preparadas con productos orgánicos.",
+      "Señor, no hay ningún problema, los alimentos que tenemos a disposición no contienen pescados o mariscos.",
+      "Señor, lamento su estado de salud, pero en ese caso tendría que esperarnos para poder preparar un plato sin sal y condimentos.",
+      "No se preocupe, señor. Puede escoger cualquier postre, ya que, por política de la banquetera, todos son libres de lactosa y gluten."
+    ],
+    "g": "tsh-r2022-41",
+    "rep": [2022, 2023]
+  },
+  {
+    "id": "tsh-2023-42",
+    "y": 2023,
+    "n": 42,
+    "a": "ingles",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-42.webp"],
+    "s": "Un cliente estadounidense que realizará una celebración familiar en el salón de un hotel en horario\nde tarde, pide al encargado de Alimentos y Bebidas que le recomiende un trago para la recepción de\nlos invitados. Este le ofrece una selección de Fancy Drinks. El cliente le pregunta a qué se refiere con\neste término.\nEn inglés, ¿cómo debería responder el encargado?",
+    "o": [
+      "These are a mix of liquor or a spirit with soda.",
+      "They are refreshing cocktails with a low alcohol content.",
+      "They are cocktails prepared with lime juice, gin and tonic water.",
+      "These cocktails are prepared with eggs, milk and wine with high-level of alcohol content and they are served warm."
+    ],
+    "g": "tsh-r2022-42",
+    "rep": [2022, 2023]
   }
 ]
