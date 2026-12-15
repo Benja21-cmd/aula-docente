@@ -225,7 +225,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
-    resumen: { preguntas: 286, desde: 2017, hasta: 2021, ejes: 5 },
+    resumen: { preguntas: 329, desde: 2017, hasta: 2022, ejes: 5 },
   },
   {
     id: "operaciones-portuarias-tp",
