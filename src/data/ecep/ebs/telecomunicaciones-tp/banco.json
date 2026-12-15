@@ -2942,5 +2942,465 @@
     "c": 3,
     "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-60.webp"],
     "v": "ok"
+  },
+  {
+    "id": "tte-2021-01",
+    "y": 2021,
+    "n": 1,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-01.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-02",
+    "y": 2021,
+    "n": 2,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-02.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-03",
+    "y": 2021,
+    "n": 3,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-03.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-04",
+    "y": 2021,
+    "n": 4,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-04.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-05",
+    "y": 2021,
+    "n": 5,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-05.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-06",
+    "y": 2021,
+    "n": 6,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-06.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-07",
+    "y": 2021,
+    "n": 7,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-07.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-08",
+    "y": 2021,
+    "n": 8,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-08.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-09",
+    "y": 2021,
+    "n": 9,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-09.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-10",
+    "y": 2021,
+    "n": 10,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-10.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-11",
+    "y": 2021,
+    "n": 11,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-11.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-12",
+    "y": 2021,
+    "n": 12,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-12.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-13",
+    "y": 2021,
+    "n": 13,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-13.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-14",
+    "y": 2021,
+    "n": 14,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-14.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-15",
+    "y": 2021,
+    "n": 15,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-15.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-16",
+    "y": 2021,
+    "n": 16,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-16.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-17",
+    "y": 2021,
+    "n": 17,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-17.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-18",
+    "y": 2021,
+    "n": 18,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-18.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-19",
+    "y": 2021,
+    "n": 19,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-19.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-20",
+    "y": 2021,
+    "n": 20,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-20.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-21",
+    "y": 2021,
+    "n": 21,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-21.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-22",
+    "y": 2021,
+    "n": 22,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-22.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-23",
+    "y": 2021,
+    "n": 23,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-23.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-24",
+    "y": 2021,
+    "n": 24,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-24.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-25",
+    "y": 2021,
+    "n": 25,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-25.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-26",
+    "y": 2021,
+    "n": 26,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-26.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-27",
+    "y": 2021,
+    "n": 27,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-27.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-28",
+    "y": 2021,
+    "n": 28,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-28.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-29",
+    "y": 2021,
+    "n": 29,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-29.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-30",
+    "y": 2021,
+    "n": 30,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-30.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-31",
+    "y": 2021,
+    "n": 31,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-31.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-32",
+    "y": 2021,
+    "n": 32,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-32.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-33",
+    "y": 2021,
+    "n": 33,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-33.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-34",
+    "y": 2021,
+    "n": 34,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-34.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-35",
+    "y": 2021,
+    "n": 35,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-35.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-36",
+    "y": 2021,
+    "n": 36,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-36.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-37",
+    "y": 2021,
+    "n": 37,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-37.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-38",
+    "y": 2021,
+    "n": 38,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-38.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-39",
+    "y": 2021,
+    "n": 39,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-39.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-40",
+    "y": 2021,
+    "n": 40,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-40.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-41",
+    "y": 2021,
+    "n": 41,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-41.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-42",
+    "y": 2021,
+    "n": 42,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-42.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-43",
+    "y": 2021,
+    "n": 43,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-43.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-44",
+    "y": 2021,
+    "n": 44,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-44.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-45",
+    "y": 2021,
+    "n": 45,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-45.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2021-46",
+    "y": 2021,
+    "n": 46,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2021-46.webp"],
+    "v": "ok"
   }
 ]
