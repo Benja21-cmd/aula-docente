@@ -85,66 +85,67 @@ Hay otro Claude trabajando en paralelo en la interfaz y en la carga de pruebas n
 
 ## Especialidades (id de datos, banco y estado)
 
-| Carpeta (slug)               | Banco                                                     | Preguntas | Años      | ¿Tiene explicaciones? |
-| ---------------------------- | --------------------------------------------------------- | --------- | --------- | --------------------- |
-| logistica-tp                 | src/data/ecep/banco.json                                  | 402       | 2017–2024 | sí                    |
-| rrhh-tp                      | src/data/ecep/rh/banco.json                               | 338       | 2018–2024 | sí                    |
-| lengua-literatura-media      | src/data/ecep/lyl/banco.json                              | 389       | 2017–2024 | sí                    |
-| matematica-media             | src/data/ecep/mat/banco.json                              | 392       | 2017–2024 | sí                    |
-| generalista-basica           | src/data/ecep/eb/banco.json                               | 336       | 2017–2024 | sí                    |
-| electricidad-tp              | src/data/ecep/ebs/electricidad-tp/banco.json              | 402       | 2017–2024 | sí                    |
-| atencion-enfermeria-tp       | src/data/ecep/ebs/atencion-enfermeria-tp/banco.json       | 443       | 2017–2024 | no                    |
-| asistencia-geologia-tp       | src/data/ecep/ebs/asistencia-geologia-tp/banco.json       | 441       | 2017–2024 | no                    |
-| agropecuaria-pecuaria-tp     | src/data/ecep/ebs/agropecuaria-pecuaria-tp/banco.json     | 384       | 2017–2023 | no                    |
-| agropecuaria-vitivinicola-tp | src/data/ecep/ebs/agropecuaria-vitivinicola-tp/banco.json | 444       | 2017–2024 | no                    |
-| acuicultura-tp               | src/data/ecep/ebs/acuicultura-tp/banco.json               | 444       | 2017–2024 | no                    |
-| agropecuaria-agricultura-tp  | src/data/ecep/ebs/agropecuaria-agricultura-tp/banco.json  | 444       | 2017–2024 | no                    |
-| mecanica-industrial-tp       | src/data/ecep/ebs/mecanica-industrial-tp/banco.json       | 300       | 2017–2024 | sí                    |
-| mecanica-de-aeronaves-tp     | src/data/ecep/ebs/mecanica-de-aeronaves-tp/banco.json     | 258       | 2017–2021 | sí                    |
-| mecanica-automotiz-tp        | src/data/ecep/ebs/mecanica-automotiz-tp/banco.json        | 444       | 2017–2024 | sí                    |
-| instalaciones-sanitarias-tp  | src/data/ecep/ebs/instalaciones-sanitarias-tp/banco.json  | 388       | 2017–2024 | sí                    |
-| grafica-tp                   | src/data/ecep/ebs/grafica-tp/banco.json                   | 444       | 2017–2024 | sí                    |
-| gastronomia-tp               | src/data/ecep/ebs/gastronomia-tp/banco.json               | 444       | 2017–2024 | sí                    |
-| forestal-tp                  | src/data/ecep/ebs/forestal-tp/banco.json                  | 444       | 2017–2024 | sí                    |
-| explotacion-minera-tp        | src/data/ecep/ebs/explotacion-minera-tp/banco.json        | 402       | 2017–2024 | sí                    |
-| alimentos-tp                 | src/data/ecep/ebs/alimentos-tp/banco.json                 | 388       | 2017–2024 | sí                    |
-| electronica-tp               | src/data/ecep/ebs/electronica-tp/banco.json               | 402       | 2017–2024 | sí                    |
-| parvularia                   | src/data/ecep/ebs/parvularia/banco.json                   | 452       | 2017–2024 | no                    |
-| lenguaje                     | src/data/ecep/ebs/lenguaje/banco.json                     | 389       | 2017–2024 | no                    |
-| matematica                   | src/data/ecep/ebs/matematica/banco.json                   | 392       | 2017–2024 | no                    |
-| ciencias                     | src/data/ecep/ebs/ciencias/banco.json                     | 389       | 2017–2024 | no                    |
-| historia                     | src/data/ecep/ebs/historia/banco.json                     | 394       | 2017–2024 | sí                    |
-| edfisica                     | src/data/ecep/ebs/edfisica/banco.json                     | 395       | 2017–2024 | sí                    |
-| artes                        | src/data/ecep/ebs/artes/banco.json                        | 414       | 2017–2024 | sí                    |
-| ingles                       | src/data/ecep/ebs/ingles/banco.json                       | 354       | 2017–2024 | sí                    |
-| musica                       | src/data/ecep/ebs/musica/banco.json                       | 414       | 2017–2024 | sí                    |
-| tecnologia                   | src/data/ecep/ebs/tecnologia/banco.json                   | 294       | 2017–2024 | sí                    |
-| religion-catolica            | src/data/ecep/ebs/religion-catolica/banco.json            | 414       | 2017–2024 | sí                    |
-| religion-evangelica          | src/data/ecep/ebs/religion-evangelica/banco.json          | 414       | 2017–2024 | sí                    |
-| frances                      | src/data/ecep/ebs/frances/banco.json                      | 60        | 2024      | no                    |
-| artes-visuales-media         | src/data/ecep/ebs/artes-visuales-media/banco.json         | 414       | 2017–2024 | no                    |
-| biologia-media               | src/data/ecep/ebs/biologia-media/banco.json               | 388       | 2017–2024 | no                    |
-| fisica-media                 | src/data/ecep/ebs/fisica-media/banco.json                 | 414       | 2017–2024 | no                    |
-| quimica-media                | src/data/ecep/ebs/quimica-media/banco.json                | 414       | 2017–2024 | no                    |
-| filosofia-media              | src/data/ecep/ebs/filosofia-media/banco.json              | 414       | 2017–2024 | no                    |
-| historia-media               | src/data/ecep/ebs/historia-media/banco.json               | 390       | 2017–2024 | no                    |
-| ingles-media                 | src/data/ecep/ebs/ingles-media/banco.json                 | 354       | 2017–2024 | no                    |
-| musica-media                 | src/data/ecep/ebs/musica-media/banco.json                 | 414       | 2017–2024 | no                    |
-| edfisica-media               | src/data/ecep/ebs/edfisica-media/banco.json               | 386       | 2017–2024 | no                    |
-| tecnologia-media             | src/data/ecep/ebs/tecnologia-media/banco.json             | 354       | 2017–2022 | no                    |
-| religion-catolica-media      | src/data/ecep/ebs/religion-catolica-media/banco.json      | 414       | 2017–2024 | no                    |
-| religion-evangelica-media    | src/data/ecep/ebs/religion-evangelica-media/banco.json    | 414       | 2017–2024 | no                    |
-| ciencia-ciudadania-media     | src/data/ecep/ebs/ciencia-ciudadania-media/banco.json     | 60        | 2024      | no                    |
-| educacion-ciudadana-media    | src/data/ecep/ebs/educacion-ciudadana-media/banco.json    | 60        | 2024      | no                    |
-| frances-media                | src/data/ecep/ebs/frances-media/banco.json                | 60        | 2024      | no                    |
-| dea-especial                 | src/data/ecep/ebs/dea-especial/banco.json                 | 401       | 2017–2024 | no                    |
-| tel-especial                 | src/data/ecep/ebs/tel-especial/banco.json                 | 398       | 2017–2024 | no                    |
-| tea-especial                 | src/data/ecep/ebs/tea-especial/banco.json                 | 294       | 2017–2024 | no                    |
-| discapacidad-intelectual     | src/data/ecep/ebs/discapacidad-intelectual/banco.json     | 392       | 2017–2024 | no                    |
-| discapacidad-auditiva        | src/data/ecep/ebs/discapacidad-auditiva/banco.json        | 294       | 2017–2024 | no                    |
-| discapacidad-visual          | src/data/ecep/ebs/discapacidad-visual/banco.json          | 294       | 2017–2024 | no                    |
-| discapacidad-multiple        | src/data/ecep/ebs/discapacidad-multiple/banco.json        | 120       | 2020–2024 | no                    |
-| programacion-tp              | src/data/ecep/ebs/programacion-tp/banco.json              | 409       | 2017–2024 | parcial (solo 2017)   |
+| Carpeta (slug)                 | Banco                                                       | Preguntas | Años      | ¿Tiene explicaciones? |
+| ------------------------------ | ----------------------------------------------------------- | --------- | --------- | --------------------- |
+| logistica-tp                   | src/data/ecep/banco.json                                    | 402       | 2017–2024 | sí                    |
+| rrhh-tp                        | src/data/ecep/rh/banco.json                                 | 338       | 2018–2024 | sí                    |
+| lengua-literatura-media        | src/data/ecep/lyl/banco.json                                | 389       | 2017–2024 | sí                    |
+| matematica-media               | src/data/ecep/mat/banco.json                                | 392       | 2017–2024 | sí                    |
+| generalista-basica             | src/data/ecep/eb/banco.json                                 | 336       | 2017–2024 | sí                    |
+| electricidad-tp                | src/data/ecep/ebs/electricidad-tp/banco.json                | 402       | 2017–2024 | sí                    |
+| atencion-enfermeria-tp         | src/data/ecep/ebs/atencion-enfermeria-tp/banco.json         | 443       | 2017–2024 | no                    |
+| asistencia-geologia-tp         | src/data/ecep/ebs/asistencia-geologia-tp/banco.json         | 441       | 2017–2024 | no                    |
+| agropecuaria-pecuaria-tp       | src/data/ecep/ebs/agropecuaria-pecuaria-tp/banco.json       | 384       | 2017–2023 | no                    |
+| agropecuaria-vitivinicola-tp   | src/data/ecep/ebs/agropecuaria-vitivinicola-tp/banco.json   | 444       | 2017–2024 | no                    |
+| acuicultura-tp                 | src/data/ecep/ebs/acuicultura-tp/banco.json                 | 444       | 2017–2024 | no                    |
+| agropecuaria-agricultura-tp    | src/data/ecep/ebs/agropecuaria-agricultura-tp/banco.json    | 444       | 2017–2024 | no                    |
+| mecanica-industrial-tp         | src/data/ecep/ebs/mecanica-industrial-tp/banco.json         | 300       | 2017–2024 | sí                    |
+| mecanica-de-aeronaves-tp       | src/data/ecep/ebs/mecanica-de-aeronaves-tp/banco.json       | 258       | 2017–2021 | sí                    |
+| mecanica-automotiz-tp          | src/data/ecep/ebs/mecanica-automotiz-tp/banco.json          | 444       | 2017–2024 | sí                    |
+| instalaciones-sanitarias-tp    | src/data/ecep/ebs/instalaciones-sanitarias-tp/banco.json    | 388       | 2017–2024 | sí                    |
+| grafica-tp                     | src/data/ecep/ebs/grafica-tp/banco.json                     | 444       | 2017–2024 | sí                    |
+| gastronomia-tp                 | src/data/ecep/ebs/gastronomia-tp/banco.json                 | 444       | 2017–2024 | sí                    |
+| forestal-tp                    | src/data/ecep/ebs/forestal-tp/banco.json                    | 444       | 2017–2024 | sí                    |
+| explotacion-minera-tp          | src/data/ecep/ebs/explotacion-minera-tp/banco.json          | 402       | 2017–2024 | sí                    |
+| alimentos-tp                   | src/data/ecep/ebs/alimentos-tp/banco.json                   | 388       | 2017–2024 | sí                    |
+| electronica-tp                 | src/data/ecep/ebs/electronica-tp/banco.json                 | 402       | 2017–2024 | sí                    |
+| parvularia                     | src/data/ecep/ebs/parvularia/banco.json                     | 452       | 2017–2024 | no                    |
+| lenguaje                       | src/data/ecep/ebs/lenguaje/banco.json                       | 389       | 2017–2024 | no                    |
+| matematica                     | src/data/ecep/ebs/matematica/banco.json                     | 392       | 2017–2024 | no                    |
+| ciencias                       | src/data/ecep/ebs/ciencias/banco.json                       | 389       | 2017–2024 | no                    |
+| historia                       | src/data/ecep/ebs/historia/banco.json                       | 394       | 2017–2024 | sí                    |
+| edfisica                       | src/data/ecep/ebs/edfisica/banco.json                       | 395       | 2017–2024 | sí                    |
+| artes                          | src/data/ecep/ebs/artes/banco.json                          | 414       | 2017–2024 | sí                    |
+| ingles                         | src/data/ecep/ebs/ingles/banco.json                         | 354       | 2017–2024 | sí                    |
+| musica                         | src/data/ecep/ebs/musica/banco.json                         | 414       | 2017–2024 | sí                    |
+| tecnologia                     | src/data/ecep/ebs/tecnologia/banco.json                     | 294       | 2017–2024 | sí                    |
+| religion-catolica              | src/data/ecep/ebs/religion-catolica/banco.json              | 414       | 2017–2024 | sí                    |
+| religion-evangelica            | src/data/ecep/ebs/religion-evangelica/banco.json            | 414       | 2017–2024 | sí                    |
+| frances                        | src/data/ecep/ebs/frances/banco.json                        | 60        | 2024      | no                    |
+| artes-visuales-media           | src/data/ecep/ebs/artes-visuales-media/banco.json           | 414       | 2017–2024 | no                    |
+| biologia-media                 | src/data/ecep/ebs/biologia-media/banco.json                 | 388       | 2017–2024 | no                    |
+| fisica-media                   | src/data/ecep/ebs/fisica-media/banco.json                   | 414       | 2017–2024 | no                    |
+| quimica-media                  | src/data/ecep/ebs/quimica-media/banco.json                  | 414       | 2017–2024 | no                    |
+| filosofia-media                | src/data/ecep/ebs/filosofia-media/banco.json                | 414       | 2017–2024 | no                    |
+| historia-media                 | src/data/ecep/ebs/historia-media/banco.json                 | 390       | 2017–2024 | no                    |
+| ingles-media                   | src/data/ecep/ebs/ingles-media/banco.json                   | 354       | 2017–2024 | no                    |
+| musica-media                   | src/data/ecep/ebs/musica-media/banco.json                   | 414       | 2017–2024 | no                    |
+| edfisica-media                 | src/data/ecep/ebs/edfisica-media/banco.json                 | 386       | 2017–2024 | no                    |
+| tecnologia-media               | src/data/ecep/ebs/tecnologia-media/banco.json               | 354       | 2017–2022 | no                    |
+| religion-catolica-media        | src/data/ecep/ebs/religion-catolica-media/banco.json        | 414       | 2017–2024 | no                    |
+| religion-evangelica-media      | src/data/ecep/ebs/religion-evangelica-media/banco.json      | 414       | 2017–2024 | no                    |
+| ciencia-ciudadania-media       | src/data/ecep/ebs/ciencia-ciudadania-media/banco.json       | 60        | 2024      | no                    |
+| educacion-ciudadana-media      | src/data/ecep/ebs/educacion-ciudadana-media/banco.json      | 60        | 2024      | no                    |
+| frances-media                  | src/data/ecep/ebs/frances-media/banco.json                  | 60        | 2024      | no                    |
+| dea-especial                   | src/data/ecep/ebs/dea-especial/banco.json                   | 401       | 2017–2024 | no                    |
+| tel-especial                   | src/data/ecep/ebs/tel-especial/banco.json                   | 398       | 2017–2024 | no                    |
+| tea-especial                   | src/data/ecep/ebs/tea-especial/banco.json                   | 294       | 2017–2024 | no                    |
+| discapacidad-intelectual       | src/data/ecep/ebs/discapacidad-intelectual/banco.json       | 392       | 2017–2024 | no                    |
+| discapacidad-auditiva          | src/data/ecep/ebs/discapacidad-auditiva/banco.json          | 294       | 2017–2024 | no                    |
+| discapacidad-visual            | src/data/ecep/ebs/discapacidad-visual/banco.json            | 294       | 2017–2024 | no                    |
+| discapacidad-multiple          | src/data/ecep/ebs/discapacidad-multiple/banco.json          | 120       | 2020–2024 | no                    |
+| programacion-tp                | src/data/ecep/ebs/programacion-tp/banco.json                | 409       | 2017–2024 | parcial (solo 2017)   |
+| vestuario-confeccion-textil-tp | src/data/ecep/ebs/vestuario-confeccion-textil-tp/banco.json | 444       | 2017–2024 | parcial (solo 2017)   |
 
 Nota: las preguntas repetidas entre años comparten `g`, así que el número de preguntas distintas es menor
 que el de la tabla. Cada pregunta cuenta una sola vez en la práctica general.
