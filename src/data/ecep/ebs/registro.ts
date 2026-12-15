@@ -120,7 +120,7 @@ export const EBS: EbsInfo[] = [
   },
   { id: "musica-basica", slug: "musica", prefijo: "ebu", explicaciones: true },
   { id: "frances-basica", slug: "frances", prefijo: "ebf", explicaciones: false },
-  { id: "tecnologia-basica", slug: "tecnologia", prefijo: "ebt", explicaciones: false },
+  { id: "tecnologia-basica", slug: "tecnologia", prefijo: "ebt", explicaciones: true },
   {
     id: "religion-catolica-basica",
     slug: "religion-catolica",
