@@ -1032,9 +1032,9 @@
       "Component Maintenance Manual (CMM).",
       "Aircraft Maintenance Manual (AMM)",
       "Structural Repair Manual (SRM)",
-      "Illustrated Parts catalog (IPC). Fuente: FAA-H-8083-30A, Chapter 2, page 2-38"
+      "Illustrated Parts catalog (IPC)."
     ],
-    "obs": "DeProfe cambió esta respuesta: La descripción (información sobre estructura primaria y secundaria, criterios para evaluar daños y factibilidad de reparación) corresponde al Structural Repair Manual (SRM), no al catálogo ilustrado de partes (IPC), que solo lista componentes y números de parte. Por lo tanto, la alternativa correcta es C, no la D (Illustrated Parts catalog (IPC).) de la planilla oficial."
+    "obs": "DeProfe cambió esta respuesta: La descripción (información sobre estructura primaria y secundaria, criterios para evaluar daños y factibilidad de reparación) corresponde al Structural Repair Manual (SRM), no al catálogo ilustrado de partes (IPC), que solo lista componentes y números de parte. Por lo tanto, la alternativa correcta es C, no la D (Illustrated Parts catalog (IPC).) de la planilla oficial. Fuente: FAA-H-8083-30A, Chapter 2, page 2-38"
   },
   {
     "id": "mae-2018-05",
@@ -1050,9 +1050,9 @@
       "Type Certificate Data Sheet.",
       "Special Flight Permission.",
       "Export Certificate.",
-      "CMA Certificate. Fuente: FAA-8083-30A, Chapter 2, page 2-33."
+      "CMA Certificate."
     ],
-    "obs": "DeProfe cambió esta respuesta: El peso máximo de despegue de una aeronave se obtiene del Type Certificate Data Sheet (TCDS), el documento oficial que fija los límites de certificación del modelo; el 'CMA Certificate' no corresponde a esa función. Por lo tanto, la alternativa correcta es A, no la D (CMA Certificate.) de la planilla oficial."
+    "obs": "DeProfe cambió esta respuesta: El peso máximo de despegue de una aeronave se obtiene del Type Certificate Data Sheet (TCDS), el documento oficial que fija los límites de certificación del modelo; el 'CMA Certificate' no corresponde a esa función. Por lo tanto, la alternativa correcta es A, no la D (CMA Certificate.) de la planilla oficial. Fuente: FAA-8083-30A, Chapter 2, page 2-33."
   },
   {
     "id": "mae-2018-06",
@@ -1068,8 +1068,9 @@
       "Tiene más empuje que arrastre.",
       "Tiene más peso que sustentación.",
       "Tiene más sustentación que peso.",
-      "Tiene más resistencia que arrastre. Fuente:  Aviation Maintenance Technician Handbook-General, FAA-H-8083-30A, Chapter 5 and page 5-37."
-    ]
+      "Tiene más resistencia que arrastre."
+    ],
+    "obs": "Fuente: Aviation Maintenance Technician Handbook-General, FAA-H-8083-30A, Chapter 5 and page 5-37."
   },
   {
     "id": "mae-2018-07",
@@ -1085,8 +1086,9 @@
       "Timón de dirección y alerones.",
       "Timón de dirección y de profundidad.",
       "Timón de dirección, alerones y profundidad.",
-      "Timón de dirección, alerones y compensador. Fuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 5 and page 5-45."
-    ]
+      "Timón de dirección, alerones y compensador."
+    ],
+    "obs": "Fuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 5 and page 5-45."
   },
   {
     "id": "mae-2018-08",
@@ -1098,13 +1100,8 @@
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-08.webp"],
     "v": "ok",
     "s": "Considerando los diferentes dispositivos o mecanismos que influyen en la generación de sustentación a baja velocidad de un avión. Existe uno, ubicado delante de los alerones, que permite que el aire fluya desde la parte inferior del ala hacia la parte superior evitando que el aire de la capa límite se vuelva turbulento y se separe del ala. Considerando estas características, ¿a cuál de estos dispositivos o mecanismos nos referimos?",
-    "o": [
-      "A los Slots.",
-      "A los Slats.",
-      "A los Flaps.",
-      "A los Spoilers. Fuente:  Aviation Maintenance Technician Handbook-General, FAA-H-8083-30A, Chapter 5 and page 5-47."
-    ],
-    "obs": "DeProfe cambió esta respuesta: La descripción (dispositivo ubicado delante de los alerones que permite que el aire fluya desde la parte inferior hacia la superior del ala, evitando que la capa límite se separe) corresponde a los slats, dispositivos de borde de ataque; los flaps se usan para aumentar la curvatura del ala y no cumplen esa función de reenergizar la capa límite. Por lo tanto, la alternativa correcta es B, no la C (A los Flaps.) de la planilla oficial."
+    "o": ["A los Slots.", "A los Slats.", "A los Flaps.", "A los Spoilers."],
+    "obs": "DeProfe cambió esta respuesta: La descripción (dispositivo ubicado delante de los alerones que permite que el aire fluya desde la parte inferior hacia la superior del ala, evitando que la capa límite se separe) corresponde a los slats, dispositivos de borde de ataque; los flaps se usan para aumentar la curvatura del ala y no cumplen esa función de reenergizar la capa límite. Por lo tanto, la alternativa correcta es B, no la C (A los Flaps.) de la planilla oficial. Fuente: Aviation Maintenance Technician Handbook-General, FAA-H-8083-30A, Chapter 5 and page 5-47."
   },
   {
     "id": "mae-2018-09",
@@ -1116,12 +1113,8 @@
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-09.webp"],
     "v": "ok",
     "s": "En dibujo técnico aeronáutico, el tipo de línea ocupada para el achurado de una sección en corte de una pieza, muestra el material de construcción. De los siguientes materiales, ¿cuál se utiliza con más frecuencia para representar a la mayoría de los metales?",
-    "o": [
-      "El de Acero",
-      "El de Aluminio",
-      "El de Magnesio",
-      "El de Hierro fundido Fuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 4 and page 4-2."
-    ]
+    "o": ["El de Acero", "El de Aluminio", "El de Magnesio", "El de Hierro fundido."],
+    "obs": "Fuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 4 and page 4-2."
   },
   {
     "id": "mae-2018-10",
@@ -1137,8 +1130,9 @@
       "Diagrama pictórico.",
       "Diagrama de bloques.",
       "Diagrama esquemático.",
-      "Diagrama de instalación. Fuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 4 and page 4-14 y 4-17."
-    ]
+      "Diagrama de instalación."
+    ],
+    "obs": "Fuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 4 and page 4-14 y 4-17."
   },
   {
     "id": "mae-2018-11",
@@ -1150,12 +1144,8 @@
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-11.webp"],
     "v": "ok",
     "s": "¿Qué tipo de prueba de dureza determina mejor la condición de tratamiento térmico en un material no ferroso?",
-    "o": [
-      "Brinell.",
-      "Barcol.",
-      "Vickers.",
-      "Rockwell. Fuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 7 and page 7-28."
-    ]
+    "o": ["Brinell.", "Barcol.", "Vickers.", "Rockwell."],
+    "obs": "Fuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 7 and page 7-28."
   },
   {
     "id": "mae-2018-12",
@@ -1171,8 +1161,9 @@
       "Tratamiento químico superficial.",
       "Limpieza con detergente suave.",
       "Cubierta de cromato de zinc.",
-      "Cubierta de pintura epóxica. Fuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 8 page 8-11"
-    ]
+      "Cubierta de pintura epóxica."
+    ],
+    "obs": "Fuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 8 page 8-11"
   },
   {
     "id": "mae-2018-13",
@@ -1184,13 +1175,8 @@
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-13.webp"],
     "v": "ok",
     "s": "De acuerdo a las técnicas estándares, las golillas de aluminio son usadas bajo las cabezas de los pernos o de las tuercas, cuando son instalados en estructuras de aleación de aluminio, en particular, ¿Qué evita su instalación?",
-    "o": [
-      "La fricción.",
-      "La tensión.",
-      "El desgaste.",
-      "La corrosión. Fuente: FAA-H-8083-30A, página 7-40"
-    ],
-    "obs": "DeProfe cambió esta respuesta: Una golilla de aluminio bajo las cabezas de pernos o tuercas, instalada en estructuras de aleación de aluminio, evita el contacto directo entre metales distintos y, con ello, la corrosión galvánica; no cumple una función relacionada con la fricción. Por lo tanto, la alternativa correcta es D, no la A (La fricción.) de la planilla oficial."
+    "o": ["La fricción.", "La tensión.", "El desgaste.", "La corrosión."],
+    "obs": "DeProfe cambió esta respuesta: Una golilla de aluminio bajo las cabezas de pernos o tuercas, instalada en estructuras de aleación de aluminio, evita el contacto directo entre metales distintos y, con ello, la corrosión galvánica; no cumple una función relacionada con la fricción. Por lo tanto, la alternativa correcta es D, no la A (La fricción.) de la planilla oficial. Fuente: FAA-H-8083-30A, página 7-40"
   },
   {
     "id": "mae-2018-14",
@@ -1224,9 +1210,9 @@
       "Calibrador de distancia.",
       "Medidores de espesor.",
       "Bloques paralelos.",
-      "Llaves de corona. Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 2 página 10-"
+      "Llaves de corona."
     ],
-    "obs": "DeProfe cambió esta respuesta: Para verificar el cuadramiento y paralelismo de un conjunto de bielas, la técnica estándar usa bloques paralelos, no un calibrador de distancia. Por lo tanto, la alternativa correcta es C, no la A (Calibrador de distancia.) de la planilla oficial."
+    "obs": "DeProfe cambió esta respuesta: Para verificar el cuadramiento y paralelismo de un conjunto de bielas, la técnica estándar usa bloques paralelos, no un calibrador de distancia. Por lo tanto, la alternativa correcta es C, no la A (Calibrador de distancia.) de la planilla oficial. Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 2 página 10-"
   },
   {
     "id": "mae-2018-16",
@@ -1242,8 +1228,9 @@
       "Tacómetro eléctrico.",
       "Tacómetro mecánico.",
       "Tacómetro microscópico.",
-      "Tacómetro estroboscópico. Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 1 página G-26."
-    ]
+      "Tacómetro estroboscópico."
+    ],
+    "obs": "Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 1 página G-26."
   },
   {
     "id": "mae-2018-17",
@@ -1255,13 +1242,8 @@
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-17.webp"],
     "v": "ok",
     "s": "Es un procedimiento utilizado en el mantenimiento preventivo de los motores de aviación, en el cual se quema una muestra de aceite y se analiza la composición de la longitud de onda de la luz resultante, en el cual cada elemento químico produce un tipo de luz e indica la cantidad de partes del elemento por millón existentes en la muestra de aceite. En relación con lo expuesto, ¿cómo denomina a este método?",
-    "o": [
-      "Espectrómetrico.",
-      "Físico-químico.",
-      "Combinado",
-      "Térmico. Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 1 página G-25."
-    ],
-    "obs": "DeProfe cambió esta respuesta: Quemar una muestra de aceite y analizar la longitud de onda de la luz resultante, para determinar la cantidad de partes por millón de cada elemento, es el método de análisis espectrométrico (SOAP), no un método térmico. Por lo tanto, la alternativa correcta es A, no la D (Térmico.) de la planilla oficial."
+    "o": ["Espectrómetrico.", "Físico-químico.", "Combinado", "Térmico."],
+    "obs": "DeProfe cambió esta respuesta: Quemar una muestra de aceite y analizar la longitud de onda de la luz resultante, para determinar la cantidad de partes por millón de cada elemento, es el método de análisis espectrométrico (SOAP), no un método térmico. Por lo tanto, la alternativa correcta es A, no la D (Térmico.) de la planilla oficial. Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 1 página G-25."
   },
   {
     "id": "mae-2018-18",
@@ -1277,8 +1259,9 @@
       "un solvente de limpieza prescrito.",
       "un solvente penetrante.",
       "un solvente a base de agua.",
-      "un solvente a base alcohol. Fuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 10 and page 10- 56."
-    ]
+      "un solvente a base alcohol."
+    ],
+    "obs": "Fuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 10 and page 10- 56."
   },
   {
     "id": "mae-2018-19",
@@ -1294,8 +1277,9 @@
       "Cuando dos metales de igual potencial eléctrico están contacto y se mueven uno sobre el otro.",
       "Cuando dos superficies se ajustan herméticamente, pero pueden moverse una sobre la otra.",
       "Cuando dos metales con diferentes potenciales eléctricos están en contacto y se frotan.",
-      "Cuando dos o más superficies se mueven una en relación con la otra y se frotan. Fuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 8 page 8-10."
-    ]
+      "Cuando dos o más superficies se mueven una en relación con la otra y se frotan."
+    ],
+    "obs": "Fuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 8 page 8-10."
   },
   {
     "id": "mae-2018-20",
@@ -1311,9 +1295,9 @@
       "Permite identificar el ángulo de ataque de la aeronave con relación al viento relativo.",
       "Permite identificar el peso vacío de la aeronave y la ubicación del centro de gravedad.",
       "Permite identificar la intercepción de los ejes longitudinal, vertical y lateral de una aeronave",
-      "Permite identificar el ángulo diedro formado entre las alas y el fuselaje de la aeronave en el despegue. Fuente: FAA-8083-30A, página 6-2."
+      "Permite identificar el ángulo diedro formado entre las alas y el fuselaje de la aeronave en el despegue."
     ],
-    "obs": "DeProfe cambió esta respuesta: El procedimiento de peso y balance permite identificar el peso vacío de la aeronave y la ubicación de su centro de gravedad, no el ángulo de ataque, que es un concepto aerodinámico distinto. Por lo tanto, la alternativa correcta es B, no la A (Permite identificar el ángulo de ataque de la aeronave con relación al viento relativo.) de la planilla oficial."
+    "obs": "DeProfe cambió esta respuesta: El procedimiento de peso y balance permite identificar el peso vacío de la aeronave y la ubicación de su centro de gravedad, no el ángulo de ataque, que es un concepto aerodinámico distinto. Por lo tanto, la alternativa correcta es B, no la A (Permite identificar el ángulo de ataque de la aeronave con relación al viento relativo.) de la planilla oficial. Fuente: FAA-8083-30A, página 6-2."
   },
   {
     "id": "mae-2018-21",
@@ -1329,9 +1313,9 @@
       "Temperatura en la cual las partículas de carbono se disuelven en el acero.",
       "Temperatura donde aparecen las primeras fisuras del material ferroso.",
       "Temperatura a la cual comienza el endurecimiento del metal ferroso.",
-      "Temperatura de fusión de un metal ferroso. Fuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 7 page 7-19."
+      "Temperatura de fusión de un metal ferroso."
     ],
-    "obs": "DeProfe cambió esta respuesta: El rango de temperatura crítica de un metal ferroso es la temperatura a la cual comienza el endurecimiento del metal (rango de transformación), no la temperatura en que aparecen fisuras. Por lo tanto, la alternativa correcta es C, no la B (Temperatura donde aparecen las primeras fisuras del material ferroso.) de la planilla oficial."
+    "obs": "DeProfe cambió esta respuesta: El rango de temperatura crítica de un metal ferroso es la temperatura a la cual comienza el endurecimiento del metal (rango de transformación), no la temperatura en que aparecen fisuras. Por lo tanto, la alternativa correcta es C, no la B (Temperatura donde aparecen las primeras fisuras del material ferroso.) de la planilla oficial. Fuente: Aviation Maintenance Technician Handbook - General, FAA-H-8083-30A, Chapter 7 page 7-19."
   },
   {
     "id": "mae-2018-22",
@@ -1347,8 +1331,9 @@
       "Slat y slot.",
       "Flap Kruger y slat.",
       "Spoiler y estabilizador.",
-      "Flaps y aletas compensadoras. Fuente: FAA-H-8083-31, Aviation Maintenance Technician Handbook Airframe Volume 2, Capitulo 1, Pág. 1-26."
-    ]
+      "Flaps y aletas compensadoras."
+    ],
+    "obs": "Fuente: FAA-H-8083-31, Aviation Maintenance Technician Handbook Airframe Volume 2, Capitulo 1, Pág. 1-26."
   },
   {
     "id": "mae-2018-23",
@@ -1360,13 +1345,8 @@
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-23.webp"],
     "v": "ok",
     "s": "Durante el vuelo estacionario, de un helicóptero, el rotor principal tiende a desplazarse o moverse en la dirección del empuje del rotor de cola. En particular. ¿Cómo se denomina esta tendencia?",
-    "o": [
-      "De traslación.",
-      "De rotación.",
-      "De alabeo.",
-      "De viraje. Fuente: FAA-H-8083-31, Aviation Maintenance Technician Handbook Airframe Volume 1, Capitulo 2, Pág. 2-22"
-    ],
-    "obs": "DeProfe cambió esta respuesta: La tendencia del rotor principal de un helicóptero a desplazarse en la dirección del empuje del rotor de cola se denomina tendencia de traslación, no tendencia de viraje. Por lo tanto, la alternativa correcta es A, no la D (De viraje.) de la planilla oficial."
+    "o": ["De traslación.", "De rotación.", "De alabeo.", "De viraje."],
+    "obs": "DeProfe cambió esta respuesta: La tendencia del rotor principal de un helicóptero a desplazarse en la dirección del empuje del rotor de cola se denomina tendencia de traslación, no tendencia de viraje. Por lo tanto, la alternativa correcta es A, no la D (De viraje.) de la planilla oficial. Fuente: FAA-H-8083-31, Aviation Maintenance Technician Handbook Airframe Volume 1, Capitulo 2, Pág. 2-22"
   },
   {
     "id": "mae-2018-24",
@@ -1382,8 +1362,9 @@
       "Los controles de vuelo se deben regular para que el disco del rotor principal incline ligeramente el mástil principal, cuando el cíclico este centrado.",
       "Los controles de vuelo se deben regular para que el disco del rotor principal se incline ligeramente hacia la izquierda cuando el cíclico este centrado.",
       "Los controles de vuelo se deben regular para que el disco del rotor principal se incline ligeramente hacia la derecha cuando el cíclico este centrado.",
-      "Los controles de vuelo se debe regular para que el disco del rotor principal se incline ligeramente hacia el rotor de cola cuando el cíclico este centrado. Fuente: FAA-H-8083-31, Aviation Maintenance Technician Handbook Airframe Volume 1, Capitulo 2, Pág. 2-22"
-    ]
+      "Los controles de vuelo se debe regular para que el disco del rotor principal se incline ligeramente hacia el rotor de cola cuando el cíclico este centrado."
+    ],
+    "obs": "Fuente: FAA-H-8083-31, Aviation Maintenance Technician Handbook Airframe Volume 1, Capitulo 2, Pág. 2-22"
   },
   {
     "id": "mae-2018-25",
@@ -1399,9 +1380,9 @@
       "Ayuda a evitar el movimiento involuntario del seguro colectivo.",
       "Ayuda a evitar el movimiento involuntario del alabeo colectivo.",
       "Ayuda a evitar el movimiento involuntario del cabeceo colectivo.",
-      "Ayuda a evitar el movimiento involuntario del guiñada colectiva. Fuente: FAA-H-8083-31, Aviation Maintenance Technician Handbook Airframe Volume 1, Capitulo 2, Pág. 2-29"
+      "Ayuda a evitar el movimiento involuntario del guiñada colectiva."
     ],
-    "obs": "DeProfe cambió esta respuesta: El control de fricción de la palanca colectiva ayuda a evitar el movimiento involuntario de la propia palanca (su seguro colectivo); 'guiñada colectiva' no corresponde a un movimiento real de la palanca colectiva. Por lo tanto, la alternativa correcta es A, no la D (Ayuda a evitar el movimiento involuntario del guiñada colectiva.) de la planilla oficial."
+    "obs": "DeProfe cambió esta respuesta: El control de fricción de la palanca colectiva ayuda a evitar el movimiento involuntario de la propia palanca (su seguro colectivo); 'guiñada colectiva' no corresponde a un movimiento real de la palanca colectiva. Por lo tanto, la alternativa correcta es A, no la D (Ayuda a evitar el movimiento involuntario del guiñada colectiva.) de la planilla oficial. Fuente: FAA-H-8083-31, Aviation Maintenance Technician Handbook Airframe Volume 1, Capitulo 2, Pág. 2-29"
   },
   {
     "id": "mae-2018-26",
@@ -1417,9 +1398,9 @@
       "El rotor principal y sus controles y entre el rotor de cola y sus controles.",
       "El elevador, el estabilizador horizontal y las palas del rotor principal.",
       "El timón de dirección, el estabilizador vertical y el colector.",
-      "El estabilizador vertical, estabilizador horizontal y colector. Fuente: FAA-H-8083-31, Aviation Maintenance Technician Handbook Airframe     Volume 1, Capitulo 2, Pág. 2-26"
+      "El estabilizador vertical, estabilizador horizontal y colector."
     ],
-    "obs": "DeProfe cambió esta respuesta: El rigging de los controles de vuelo de un helicóptero coordina el rotor principal y sus controles con el rotor de cola y sus controles; los términos de ala fija (elevador, estabilizador horizontal) no se aplican a un helicóptero. Por lo tanto, la alternativa correcta es A, no la B (El elevador, el estabilizador horizontal y las palas del rotor principal.) de la planilla oficial."
+    "obs": "DeProfe cambió esta respuesta: El rigging de los controles de vuelo de un helicóptero coordina el rotor principal y sus controles con el rotor de cola y sus controles; los términos de ala fija (elevador, estabilizador horizontal) no se aplican a un helicóptero. Por lo tanto, la alternativa correcta es A, no la B (El elevador, el estabilizador horizontal y las palas del rotor principal.) de la planilla oficial. Fuente: FAA-H-8083-31, Aviation Maintenance Technician Handbook Airframe     Volume 1, Capitulo 2, Pág. 2-26"
   },
   {
     "id": "mae-2018-27",
@@ -1431,13 +1412,8 @@
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-27.webp"],
     "v": "ok",
     "s": "Qué elemento/s que compone/n el núcleo de un átomo:",
-    "o": [
-      "Protones y Neutrones.",
-      "Neutrones y Electrónes.",
-      "Solo Protones.",
-      "Solo Neutrones. Fuente: FAA-H-8083-30 A, Capitulo 12, página 12-2."
-    ],
-    "obs": "DeProfe cambió esta respuesta: El núcleo de un átomo está compuesto por protones y neutrones; los electrones orbitan fuera del núcleo. Por lo tanto, la alternativa correcta es A, no la C (Solo Protones.) de la planilla oficial."
+    "o": ["Protones y Neutrones.", "Neutrones y Electrónes.", "Solo Protones.", "Solo Neutrones."],
+    "obs": "DeProfe cambió esta respuesta: El núcleo de un átomo está compuesto por protones y neutrones; los electrones orbitan fuera del núcleo. Por lo tanto, la alternativa correcta es A, no la C (Solo Protones.) de la planilla oficial. Fuente: FAA-H-8083-30 A, Capitulo 12, página 12-2."
   },
   {
     "id": "mae-2018-28",
@@ -1453,9 +1429,9 @@
       "Resistencia fija.",
       "Resistencia variable a la luz.",
       "Resistencia sensible a la temperatura.",
-      "Resistencia sensible a la presión. Fuente: FAA-H-8083-30 A, Capitulo 12, página 12-29."
+      "Resistencia sensible a la presión."
     ],
-    "obs": "DeProfe cambió esta respuesta: Un termistor es, por definición, una resistencia sensible a la temperatura (su resistencia varía con ella), no a la luz. Por lo tanto, la alternativa correcta es C, no la B (Resistencia variable a la luz.) de la planilla oficial."
+    "obs": "DeProfe cambió esta respuesta: Un termistor es, por definición, una resistencia sensible a la temperatura (su resistencia varía con ella), no a la luz. Por lo tanto, la alternativa correcta es C, no la B (Resistencia variable a la luz.) de la planilla oficial. Fuente: FAA-H-8083-30 A, Capitulo 12, página 12-29."
   },
   {
     "id": "mae-2018-29",
@@ -1467,13 +1443,8 @@
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-29.webp"],
     "v": "ok",
     "s": "De los siguientes instrumentos utilizados para efectuar mediciones eléctricas, ¿cual permite ver y cuantificar las características de las formas de una onda en una señal eléctrica?",
-    "o": [
-      "Multímetro digital.",
-      "Capacitómetro.",
-      "Osciloscopio.",
-      "Amperímetro. Fuente: FAA-H-8083-30A Capítulo 12, página 12-78"
-    ],
-    "obs": "DeProfe cambió esta respuesta: El instrumento que permite ver y cuantificar la forma de una onda en una señal eléctrica es el osciloscopio, no el multímetro digital. Por lo tanto, la alternativa correcta es C, no la A (Multímetro digital.) de la planilla oficial."
+    "o": ["Multímetro digital.", "Capacitómetro.", "Osciloscopio.", "Amperímetro."],
+    "obs": "DeProfe cambió esta respuesta: El instrumento que permite ver y cuantificar la forma de una onda en una señal eléctrica es el osciloscopio, no el multímetro digital. Por lo tanto, la alternativa correcta es C, no la A (Multímetro digital.) de la planilla oficial. Fuente: FAA-H-8083-30A Capítulo 12, página 12-78"
   },
   {
     "id": "mae-2018-30",
@@ -1485,12 +1456,8 @@
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-30.webp"],
     "v": "ok",
     "s": "¿Cuál de los siguientes instrumentos permite verificar la aislación de un determinado equipo?",
-    "o": [
-      "Amperímetro.",
-      "Voltimetro",
-      "Capacitómetro",
-      "Megohmetro Fuente: FAA-H-8083-30A capítulo 12, página 12-74."
-    ]
+    "o": ["Amperímetro.", "Voltimetro", "Capacitómetro", "Megohmetro."],
+    "obs": "Fuente: FAA-H-8083-30A capítulo 12, página 12-74."
   },
   {
     "id": "mae-2018-31",
@@ -1502,13 +1469,8 @@
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-31.webp"],
     "v": "ok",
     "s": "Dos resistencias en serie, R1= 10 ohms y R2= 30 ohms, se conectan a una fuente de poder de 12 volts DC. Aplicando la ley de ohm se puede concluir que:",
-    "o": [
-      "I = 0,3 Amp.",
-      "I =  3 Amp.",
-      "I = 3,3 Amp.",
-      "I = 30 Amp. Fuente: FAA-H-8083-30 A capítulo 12 página 12-35"
-    ],
-    "obs": "DeProfe cambió esta respuesta: Aplicando la ley de Ohm con R1 + R2 = 40 Ω y V = 12 V: I = 12 ÷ 40 = 0,3 A. Por lo tanto, la alternativa correcta es A, no la C (I = 3,3 Amp.) de la planilla oficial."
+    "o": ["I = 0,3 Amp.", "I =  3 Amp.", "I = 3,3 Amp.", "I = 30 Amp."],
+    "obs": "DeProfe cambió esta respuesta: Aplicando la ley de Ohm con R1 + R2 = 40 Ω y V = 12 V: I = 12 ÷ 40 = 0,3 A. Por lo tanto, la alternativa correcta es A, no la C (I = 3,3 Amp.) de la planilla oficial. Fuente: FAA-H-8083-30 A capítulo 12 página 12-35"
   },
   {
     "id": "mae-2018-32",
@@ -1524,9 +1486,9 @@
       "La velocidad de rotación y el voltaje de los polos.",
       "La velocidad de rotación y el número de polos.",
       "El voltaje aplicado al rotor como al estator.",
-      "El voltaje y frecuencia aplicada al estator. Fuente: FAA-H-8030-30 A Pág. 12-159"
+      "El voltaje y frecuencia aplicada al estator."
     ],
-    "obs": "DeProfe cambió esta respuesta: La frecuencia del voltaje de un alternador depende de la velocidad de rotación y el número de polos, no del voltaje aplicado al rotor y al estator. Por lo tanto, la alternativa correcta es B, no la C (El voltaje aplicado al rotor como al estator.) de la planilla oficial."
+    "obs": "DeProfe cambió esta respuesta: La frecuencia del voltaje de un alternador depende de la velocidad de rotación y el número de polos, no del voltaje aplicado al rotor y al estator. Por lo tanto, la alternativa correcta es B, no la C (El voltaje aplicado al rotor como al estator.) de la planilla oficial. Fuente: FAA-H-8030-30 A Pág. 12-159"
   },
   {
     "id": "mae-2018-33",
@@ -1538,13 +1500,8 @@
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-33.webp"],
     "v": "ok",
     "s": "Un dispositivo electromecánico, que con una pequeña cantidad de corriente, puede controlar una gran cantidad de corriente, a qué dispositivo corresponde:",
-    "o": [
-      "Micro-interruptor.",
-      "Disyuntor",
-      "Interruptor",
-      "Relé Fuente: FAA-H-8083-30 A Pág. 12-34"
-    ],
-    "obs": "DeProfe cambió esta respuesta: Un dispositivo electromecánico que, con una pequeña cantidad de corriente, controla una gran cantidad de corriente es un relé; un interruptor simple no cumple esa función de control. Por lo tanto, la alternativa correcta es D, no la C (Interruptor) de la planilla oficial."
+    "o": ["Micro-interruptor.", "Disyuntor", "Interruptor", "Relé."],
+    "obs": "DeProfe cambió esta respuesta: Un dispositivo electromecánico que, con una pequeña cantidad de corriente, controla una gran cantidad de corriente es un relé; un interruptor simple no cumple esa función de control. Por lo tanto, la alternativa correcta es D, no la C (Interruptor) de la planilla oficial. Fuente: FAA-H-8083-30 A Pág. 12-34"
   },
   {
     "id": "mae-2018-34",
@@ -1560,9 +1517,9 @@
       "En línea, en “V”, radial y opuesto.",
       "En paralelo, vertical, radial y oblicuo.",
       "En línea, paralelo, transversal y radial.",
-      "En línea, alternativos, paralelos y vertical. Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 1 página 1-4."
+      "En línea, alternativos, paralelos y vertical."
     ],
-    "obs": "DeProfe cambió esta respuesta: La clasificación estándar de los motores recíprocos, según la disposición de sus cilindros respecto del eje longitudinal del avión, es: en línea, en V, radial y opuesto. Por lo tanto, la alternativa correcta es A, no la B (En paralelo, vertical, radial y oblicuo.) de la planilla oficial."
+    "obs": "DeProfe cambió esta respuesta: La clasificación estándar de los motores recíprocos, según la disposición de sus cilindros respecto del eje longitudinal del avión, es: en línea, en V, radial y opuesto. Por lo tanto, la alternativa correcta es A, no la B (En paralelo, vertical, radial y oblicuo.) de la planilla oficial. Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 1 página 1-4."
   },
   {
     "id": "mae-2018-35",
@@ -1574,13 +1531,8 @@
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-35.webp"],
     "v": "ok",
     "s": "Los motores recíprocos son máquinas que convierten la mezcla de combustible y aire en energía térmica y posteriormente la transforman en empuje para la hélice. En consecuencia, ¿cuál es la energía producida durante este este proceso?",
-    "o": [
-      "Eolica.",
-      "Cinética.",
-      "Química",
-      "Mecánica. Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 1 página 1-6."
-    ],
-    "obs": "DeProfe cambió esta respuesta: La combustión de la mezcla de combustible y aire libera la energía química almacenada en el combustible; la energía eólica no guarda relación con un motor de combustión. Por lo tanto, la alternativa correcta es C, no la A (Eolica.) de la planilla oficial."
+    "o": ["Eolica.", "Cinética.", "Química", "Mecánica."],
+    "obs": "DeProfe cambió esta respuesta: La combustión de la mezcla de combustible y aire libera la energía química almacenada en el combustible; la energía eólica no guarda relación con un motor de combustión. Por lo tanto, la alternativa correcta es C, no la A (Eolica.) de la planilla oficial. Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 1 página 1-6."
   },
   {
     "id": "mae-2018-36",
@@ -1596,8 +1548,9 @@
       "Detención total del motor",
       "Perdida eficiencia del compresor.",
       "Perdida de eficiencia de la turbina.",
-      "Excesiva presión de aire del motor. Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 1 página 3-18."
-    ]
+      "Excesiva presión de aire del motor."
+    ],
+    "obs": "Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 1 página 3-18."
   },
   {
     "id": "mae-2018-37",
@@ -1613,8 +1566,9 @@
       "La velocidad del fan (rpm), el tamaño y el peso, el costo y la mantención.",
       "La velocidad del compresor (rpm), La velocidad de avance de la aeronave, La densidad del aire ambiente (circundante).",
       "La velocidad de la turbina (rpm), La velocidad de avance del motor, el costo y la mantención.",
-      "La velocidad de la caja de engranaje (rpm), La velocidad de avance de los accesorios, el volumen del aire ambiente (circundante) Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 1 página 1-38."
-    ]
+      "La velocidad de la caja de engranaje (rpm), La velocidad de avance de los accesorios, el volumen del aire ambiente (circundante)."
+    ],
+    "obs": "Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 1 página 1-38."
   },
   {
     "id": "mae-2018-38",
@@ -1626,12 +1580,8 @@
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-38.webp"],
     "v": "ok",
     "s": "El ruido generado en una turbina a gas se disminuye al descomponer la corriente principal de escape del chorro principal en una serie de chorros más pequeños. Con respecto a lo comentado, ¿qué componente se utiliza para disminuir la cantidad de ruido generados por los gases de escape?",
-    "o": [
-      "Supresores de empuje.",
-      "Supresores de ruido.",
-      "Tubos de escape.",
-      "Posquemadores. Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 1 página 3-32 guez."
-    ]
+    "o": ["Supresores de empuje.", "Supresores de ruido.", "Tubos de escape.", "Posquemadores."],
+    "obs": "Fuente: Aviation Maintenance Technician Handbook-Power Plant, FAA-H-8083-32 Volumen 1 página 3-32 guez."
   },
   {
     "id": "mae-2018-39",
@@ -1647,8 +1597,9 @@
       "Impedir su reutilización fraudulenta en una aeronave.",
       "No poner en riesgo la operación de un aeroplano.",
       "Limitar el uso en los sistemas de una aeronave.",
-      "Controlar la vida útil de los componentes. Fuente:\tNorma aeronáutica DAN 145, Capítulo B, articulo 145.103 (“ALMACENAMIENTO Y CONTROL DE COMPONENTES DE AERONAVE Y MATERIALES”), letra (g), página B-1."
-    ]
+      "Controlar la vida útil de los componentes."
+    ],
+    "obs": "Fuente: Norma aeronáutica DAN 145, Capítulo B, articulo 145.103 (“ALMACENAMIENTO Y CONTROL DE COMPONENTES DE AERONAVE Y MATERIALES”), letra (g), página B-1."
   },
   {
     "id": "mae-2018-40",
@@ -1664,9 +1615,9 @@
       "Un formulario D.G.A.C. 8130-3 o equivalente.",
       "Una tarjeta emitida por una estación de reparación.",
       "Un formulario expresamente aprobado por el CMA.",
-      "Un certificado emitido por el diseñador del producto. Fuente: Norma aeronáutica DAN 43, capítulo B, párrafo 43.107 (“INSTALACIÓN DE PARTES”), letra (e), página B.5."
+      "Un certificado emitido por el diseñador del producto."
     ],
-    "obs": "DeProfe cambió esta respuesta: Antes de aprobar la instalación de un componente, el documento estándar exigido es un formulario D.G.A.C. 8130-3 o equivalente (certificado de liberación reconocido internacionalmente), no 'un formulario aprobado por el CMA'. Por lo tanto, la alternativa correcta es A, no la C (Un formulario expresamente aprobado por el CMA.) de la planilla oficial."
+    "obs": "DeProfe cambió esta respuesta: Antes de aprobar la instalación de un componente, el documento estándar exigido es un formulario D.G.A.C. 8130-3 o equivalente (certificado de liberación reconocido internacionalmente), no 'un formulario aprobado por el CMA'. Por lo tanto, la alternativa correcta es A, no la C (Un formulario expresamente aprobado por el CMA.) de la planilla oficial. Fuente: Norma aeronáutica DAN 43, capítulo B, párrafo 43.107 (“INSTALACIÓN DE PARTES”), letra (e), página B.5."
   },
   {
     "id": "mae-2018-41",
@@ -1682,8 +1633,9 @@
       "Inspeccionar el componente, emitir la conformidad de mantenimiento y establecer la trazabilidad, a través de un certificado 8130-3.",
       "Demostrar que el elemento se encuentra en condición aeronavegable y establecer su trazabilidad, a través del respectivo certificado 8130-3.",
       "Realizar un informe técnico que demuestre la condición de aeronavegabilidad del componente y se emita una tarjeta de condición servible.",
-      "Establecer que el elemento se encuentra en condición servible del componente y se determinar su trazabilidad a través de un formulario DGAC. Fuente:\tNorma Aeronáutica DAN 145, Capítulo A, párrafo 145.103 (“ALMACENAMIENTO Y CONTROL DE COMPONENTES DE AERONAVE Y MATERIALES”), letra (i), página B -1."
-    ]
+      "Establecer que el elemento se encuentra en condición servible del componente y se determinar su trazabilidad a través de un formulario DGAC."
+    ],
+    "obs": "Fuente: Norma Aeronáutica DAN 145, Capítulo A, párrafo 145.103 (“ALMACENAMIENTO Y CONTROL DE COMPONENTES DE AERONAVE Y MATERIALES”), letra (i), página B -1."
   },
   {
     "id": "mae-2018-42",
@@ -1699,9 +1651,9 @@
       "De una instrucción inicial en cada tipo de aeronave de acuerdo al tipo de habilitación del CMA.",
       "De una inducción al CMA y una avanzada en aeronave y sistemas de acuerdo  las habilitaciones.",
       "De una instrucción inicial y recurrente para asegurar que obtengan y mantengan las competencias técnicas.",
-      "De una instrucción inicial de avión y de metrología para obtener competencias básicas en el tipo de aeronaves. Fuente: Norma aeronáutica DAN 145, Capítulo B, párrafo 145.109 (“REQUISITOS DE CAPACITACIÓN (INSTRUCCIÓN Y ENTRENAMIENTO) DEL PERSONAL DE MANTENIMIENTO”), letra (a), página B.5."
+      "De una instrucción inicial de avión y de metrología para obtener competencias básicas en el tipo de aeronaves."
     ],
-    "obs": "DeProfe cambió esta respuesta: El programa de capacitación de un CMA consiste en instrucción inicial y recurrente, para asegurar que el personal obtenga y mantenga sus competencias técnicas. Por lo tanto, la alternativa correcta es C, no la D (De una instrucción inicial de avión y de metrología para obtener competencias básicas en el tipo de aeronaves.) de la planilla oficial."
+    "obs": "DeProfe cambió esta respuesta: El programa de capacitación de un CMA consiste en instrucción inicial y recurrente, para asegurar que el personal obtenga y mantenga sus competencias técnicas. Por lo tanto, la alternativa correcta es C, no la D (De una instrucción inicial de avión y de metrología para obtener competencias básicas en el tipo de aeronaves.) de la planilla oficial. Fuente: Norma aeronáutica DAN 145, Capítulo B, párrafo 145.109 (“REQUISITOS DE CAPACITACIÓN (INSTRUCCIÓN Y ENTRENAMIENTO) DEL PERSONAL DE MANTENIMIENTO”), letra (a), página B.5."
   },
   {
     "id": "mae-2018-43",
@@ -1717,8 +1669,9 @@
       "número de parte, número de serie y modelo.",
       "número de parte, número de serie y año de fabricación.",
       "número de parte, número de serie y su estatus de vida actual.",
-      "número de parte, número de serie y su estatus de vida actual y fabricante. Fuente:\tNorma aeronáutica DAN 43, Capítulo B, 43.109 (“DISPOSICIONES ADICIONALES PARA PARTES CON VIDA LIMITADA”), letra (b), número (2), página B-6."
-    ]
+      "número de parte, número de serie y su estatus de vida actual y fabricante."
+    ],
+    "obs": "Fuente: Norma aeronáutica DAN 43, Capítulo B, 43.109 (“DISPOSICIONES ADICIONALES PARA PARTES CON VIDA LIMITADA”), letra (b), número (2), página B-6."
   },
   {
     "id": "mae-2018-44",
@@ -1730,12 +1683,8 @@
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-44.webp"],
     "v": "ok",
     "s": "“A un equipo de trabajo la tarea de cada uno de los miembros del equipo depende de la tarea de los otros para concluir el trabajo final”. Considerando esta definición, ¿cómo se llama esta cualidad?",
-    "o": [
-      "Interdependencia",
-      "Propósito claro",
-      "Participación",
-      "Interacción Fuente: FACTORES_HUMANOS_MANTENIMIENTO_AERONAUTICO (1) word"
-    ]
+    "o": ["Interdependencia", "Propósito claro", "Participación", "Interacción."],
+    "obs": "Fuente: Factores Humanos en Mantenimiento Aeronáutico."
   },
   {
     "id": "mae-2018-45",
@@ -1751,9 +1700,9 @@
       "Protegen a los trabajadores cuando se hacen insuficientes las medidas de control del tipo ingenieril y administrativas respecto a los peligros existentes.",
       "Previenen la ocurrencia de enfermedades profesionales causadas por diferentes actividades habituales a los trabajadores.",
       "Certifican la calidad de vida de los trabajadores en determinadas tareas, sin que corran peligros innecesarios.",
-      "Previenen los accidentes del trabajo producidos por las actividades laborales cotidianas. Fuente: http://www.achs.cl/portal/Empresas/fichas/Documents/procedimiento-para-equipos-de- proteccion-personal.pdf Preguntas genéricas"
+      "Previenen los accidentes del trabajo producidos por las actividades laborales cotidianas."
     ],
-    "obs": "DeProfe cambió esta respuesta: Los EPP protegen a los trabajadores cuando las medidas de control ingenieril y administrativas resultan insuficientes frente a los peligros existentes; no 'certifican la calidad de vida' de los trabajadores. Por lo tanto, la alternativa correcta es A, no la C (Certifican la calidad de vida de los trabajadores en determinadas tareas, sin que corran peligros innecesarios.) de la planilla oficial."
+    "obs": "DeProfe cambió esta respuesta: Los EPP protegen a los trabajadores cuando las medidas de control ingenieril y administrativas resultan insuficientes frente a los peligros existentes; no 'certifican la calidad de vida' de los trabajadores. Por lo tanto, la alternativa correcta es A, no la C (Certifican la calidad de vida de los trabajadores en determinadas tareas, sin que corran peligros innecesarios.) de la planilla oficial. Fuente: http://www.achs.cl/portal/Empresas/fichas/Documents/procedimiento-para-equipos-de- proteccion-personal.pdf"
   },
   {
     "id": "mae-2018-46",
@@ -1998,7 +1947,7 @@
       "El perfil de egreso.",
       "El contexto laboral.",
       "El sector productivo.",
-      "La competencia y sus dimensiones. HOJA DE RESPUESTAS Preguntas Cerradas"
+      "La competencia y sus dimensiones."
     ]
   },
   {
