@@ -485,9 +485,10 @@
     "n": 49,
     "a": "adulto-mayor",
     "m": "i",
-    "c": 0,
+    "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-49.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el aprendizaje esperado de la especialidad con enfoque de competencia laboral es el de bioseguridad y esterilización propios de la atención clínica, por lo que la alternativa correcta es la B, no la A de la planilla oficial."
   },
   {
     "id": "aten-2017-50",
@@ -535,9 +536,10 @@
     "n": 54,
     "a": "adulto-mayor",
     "m": "i",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-54.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: las señales de obligación son circulares con fondo azul y pictograma blanco, por lo que la alternativa correcta es la B, no la C de la planilla oficial."
   },
   {
     "id": "aten-2017-55",
@@ -545,9 +547,10 @@
     "n": 55,
     "a": "adulto-mayor",
     "m": "i",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-55.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: una fuente primaria es la que entrega el documento original, como Leychile.cl, por lo que la alternativa correcta es la A, no la B de la planilla oficial."
   },
   {
     "id": "aten-2017-56",
@@ -565,9 +568,10 @@
     "n": 57,
     "a": "adulto-mayor",
     "m": "i",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-57.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la contextualización didáctica ocurre en el aula, a nivel micro, por lo que la alternativa correcta es la B, no la C de la planilla oficial."
   },
   {
     "id": "aten-2017-58",
@@ -575,9 +579,10 @@
     "n": 58,
     "a": "adulto-mayor",
     "m": "i",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-58.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la demostración guiada permite abordar de manera directa los objetivos procedimentales, por lo que la alternativa correcta es la C, no la B de la planilla oficial."
   },
   {
     "id": "aten-2017-59",
@@ -585,9 +590,10 @@
     "n": 59,
     "a": "adulto-mayor",
     "m": "i",
-    "c": 3,
+    "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-59.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: tras definir los criterios de evaluación corresponde elaborar los indicadores, por lo que la alternativa correcta es la B, no la D de la planilla oficial."
   },
   {
     "id": "aten-2017-60",
