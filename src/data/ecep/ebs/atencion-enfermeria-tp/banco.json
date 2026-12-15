@@ -1878,7 +1878,7 @@
     "n": 28,
     "a": "adulto-mayor",
     "m": "t",
-    "c": 3,
+    "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-28.webp"],
     "s": "Lea el siguiente caso y responda.\nEl técnico de nivel medio debe relacionar la información que detecta al registrar diversos parámetros de signos vitales en los pacientes y utilizarla para reconocer riesgos inminentes en los mismos, especialmente aquellos relacionados a infecciones [IASS].\n¿Cuál de las siguientes alternativas corresponde a un factor de riesgo de IAAS en un paciente hospitalizado que el/la técnico de nivel medio debe reportar a el/la enfermero?",
     "o": [
@@ -1887,7 +1887,8 @@
       "Paciente adulto con hematoma en esguince de tobillo derecho por caída en sala de hospital.",
       "Temperatura de 38°C en paciente ingresado hace una hora con diagnóstico de ITU sin tratamiento."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: una temperatura de 38 °C en un paciente que ingresó hace una hora con ITU sin tratamiento no es una infección asociada a la atención de salud, por lo que la alternativa correcta es la B, no la D de la planilla oficial."
   },
   {
     "id": "aten-2019-29",
