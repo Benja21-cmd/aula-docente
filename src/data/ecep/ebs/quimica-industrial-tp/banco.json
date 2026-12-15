@@ -880,9 +880,7 @@
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-01.webp"],
     "v": "ok",
     "s": "¿Mediante qué método se separa una mezcla de dos líquidos miscibles entre sí?",
-    "o": ["Centrifugación.", "Decantación.", "Sublimación.", "Destilación."],
-    "g": "tqi-r2018-01",
-    "rep": [2018, 2019]
+    "o": ["Centrifugación.", "Decantación.", "Sublimación.", "Destilación."]
   },
   {
     "id": "tqi-2018-02",
@@ -1487,9 +1485,7 @@
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-39.webp"],
     "v": "ok",
     "s": "¿Cuál es el tipo de bomba que se utiliza para el transporte de líquidos inflamables?",
-    "o": ["De engranaje sin protección.", "Antideflagrante.", "Neumática.", "Cinética."],
-    "g": "tqi-r2018-39",
-    "rep": [2018, 2019]
+    "o": ["De engranaje sin protección.", "Antideflagrante.", "Neumática.", "Cinética."]
   },
   {
     "id": "tqi-2018-40",
@@ -1534,9 +1530,7 @@
       "Con la velocidad del fluido.",
       "Con la variación de la energía cinética.",
       "Con la variación de la energía potencial."
-    ],
-    "g": "tqi-r2018-43",
-    "rep": [2018, 2019]
+    ]
   },
   {
     "id": "tqi-2018-43",
@@ -1843,8 +1837,6 @@
     "v": "corregida",
     "s": "¿Mediante qué método se separa una mezcla de dos líquidos miscibles entre sí?",
     "o": ["Destilación.", "Centrifugación.", "Decantación.", "Sublimación."],
-    "g": "tqi-r2018-01",
-    "rep": [2018, 2019],
     "obs": "DeProfe cambió esta respuesta: la sublimación es el paso directo de un sólido a gas, por lo que no permite separar una mezcla de dos líquidos miscibles; el método que sí lo logra, aprovechando la diferencia entre sus puntos de ebullición, es la destilación, por lo que la alternativa correcta es A, no la D de la planilla oficial."
   },
   {
@@ -2457,9 +2449,7 @@
     "img": ["/ecep/eb-quimica-industrial-tp/q/2019-39.webp"],
     "v": "ok",
     "s": "¿Cuál es el tipo de bomba que se utiliza para el transporte de líquidos inflamables?",
-    "o": ["De engranaje sin protección.", "Antideflagrante.", "Neumática.", "Cinética."],
-    "g": "tqi-r2018-39",
-    "rep": [2018, 2019]
+    "o": ["De engranaje sin protección.", "Antideflagrante.", "Neumática.", "Cinética."]
   },
   {
     "id": "tqi-2019-40",
@@ -2527,9 +2517,7 @@
       "Con la velocidad del fluido.",
       "Con la variación de la energía cinética.",
       "Con la variación de la energía potencial."
-    ],
-    "g": "tqi-r2018-43",
-    "rep": [2018, 2019]
+    ]
   },
   {
     "id": "tqi-2019-44",
