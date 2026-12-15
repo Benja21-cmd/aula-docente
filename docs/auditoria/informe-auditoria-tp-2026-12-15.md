@@ -28,3 +28,12 @@ Siguiendo la indicación del cliente, ante una clave dudosa se decide y se deja 
 - Símbolos «m?» por m² o m³ corruptos: corregidos en Instalaciones Sanitarias (2021-05/06/08, 2022-19: m³), Forestal (2022-17 y 2023-17: m³), Construcción (2021-16 y 2021-35: m²), Agricultura (2021-11, 2022-35, 2023-28: m²), banco base (2023-42: kg/m²) y el enlace de mhi-2023-30.
 - RR.HH. 2024-03 y 2024-04: ya tenían la clave cambiada (C y A) con su nota «DeProfe cambió esta respuesta».
 - Vestuario 2022-31 y 2023-31: el enunciado mezclaba el detalle de piezas con las alternativas; pasaron a imagen. 2024-13 y 2021-60 ya estaban correctos.
+
+## Educación Especial (dea, discapacidad auditiva, intelectual, múltiple, visual, TEA, TEL)
+
+Se aplicaron los mismos chequeos que a TP sobre los 7 bancos (2.193 preguntas): notas internas visibles, texto de pie de página, alternativas vacías, repetidas o partidas, símbolos corruptos, imágenes ausentes, hojas con otra pregunta, espacio en blanco y claves contradictorias entre años.
+
+- Sin hallazgos de notas internas, pies de página, imágenes faltantes ni imágenes con otra pregunta.
+- edm-2020-17 (Discapacidad Múltiple) tenía alternativas partidas y mezcladas; pasó a imagen.
+- 54 imágenes con espacio en blanco sobrante fueron recortadas.
+- Ninguna de estas especialidades tiene explicaciones redactadas todavía (`explicaciones: false`).
