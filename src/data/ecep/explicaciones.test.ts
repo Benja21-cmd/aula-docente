@@ -1384,7 +1384,6 @@ describe("Cobertura Asistencia en Geología TP", () => {
   });
 });
 
-// Todavía no tiene explicaciones redactadas (ver registro.ts); pendiente de una próxima carga.
 describe("Cobertura Atención de Enfermería TP", () => {
   const preguntas = bancoAtencionEnfermeria as {
     id: string;

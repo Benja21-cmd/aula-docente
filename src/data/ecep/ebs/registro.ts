@@ -152,9 +152,9 @@ export const EBS: EbsInfo[] = [
     id: "atencion-enfermeria-tp",
     slug: "atencion-enfermeria-tp",
     prefijo: "aten",
-    explicaciones: false,
+    explicaciones: true,
     avisoPruebas:
-      "Están cargadas las pruebas de 2017 a 2024 (las de 2022 y 2023 tienen solo 42 preguntas oficiales, no 60). Faltan las explicaciones paso a paso, que se agregarán más adelante.",
+      "Están cargadas todas las pruebas disponibles de esta especialidad: 2017 a 2024. Las pruebas de 2022 y 2023 tienen solo 42 preguntas oficiales (no 60).",
   },
   {
     id: "metalurgia-extractiva-tp",
