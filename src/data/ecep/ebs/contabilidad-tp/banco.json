@@ -5037,5 +5037,940 @@
       "Estado de cambios en el patrimonio."
     ],
     "v": "ok"
+  },
+  {
+    "id": "tcn-2024-01",
+    "y": 2024,
+    "n": 1,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-01.webp"],
+    "s": "Una docente explica en clase formas de incorporar prácticas más sustentables en el trabajo diario de la contabilidad y que a la vez sean sostenibles en el tiempo. Las y los estudiantes comentan que el exceso de papel utilizado para imprimir informes y documentos contables es una preocupación ambiental importante.\n\n¿Cuál de las siguientes acciones puede mencionar la docente que evidencie una práctica sustentable en el contexto laboral de la especialidad?",
+    "o": [
+      "Utilizar papel reciclado en lugar de papel nuevo para imprimir los informes.",
+      "Implementar una política de impresión de doble cara y reducir la cantidad de papel utilizado en la oficina.",
+      "Implementar una política que permita a los clientes elegir si desean recibir sus papeles en documentos físicos o en nube.",
+      "Implementar un sistema de gestión de documentos digitales que permita a los clientes acceder a los informes de manera electrónica, reduciendo la necesidad de imprimir."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-02",
+    "y": 2024,
+    "n": 2,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-02.webp"],
+    "s": "Un docente que realiza clases de contabilidad aplicada a sistemas de ofimática, está preocupado por el impacto que genera en el medio ambiente el consumo eléctrico del sistema informático. Por este motivo, busca optimizar el uso de los equipos de informática sin que esto afecte el proceso de aprendizaje de sus estudiantes.\n\nConsiderando la información presentada, ¿cuál de las siguientes estrategias es pertinente que utilice el docente para lograr un mayor ahorro de energía?",
+    "o": [
+      "Asignar un computador para tres estudiantes, para utilizar una menor cantidad de equipos.",
+      "Fijar un bloqueo de pantalla una vez terminada la clase, para evitar un uso excesivo del equipo.",
+      "Disminuir la resolución del monitor, de manera de usar una menor paleta de colores en el computador y así tener menos gasto.",
+      "Fijar un temporizador para que el computador se apague de manera automática al finalizar la clase, para evitar un sobreconsumo de electricidad."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-03",
+    "y": 2024,
+    "n": 3,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-03.webp"],
+    "s": "Una docente está analizando con sus estudiantes cómo se debería abordar la disposición de desechos de papel, que son los más frecuentes en las actividades de contabilidad y la importancia de proceder de acuerdo con las normativas ambientales que regulan su disposición.\n\nConsiderando los tipos de desechos comunes en la especialidad, y de acuerdo con la NCh 3.322/2013, ¿cuál de las siguientes acciones le permite a la docente ejemplificar una buena práctica en el manejo de desechos y residuos?",
+    "o": [
+      "Acopiar restos de envases plásticos en un contenedor de color beige.",
+      "Disponer desechos como papel y cartón en un contenedor de color azul.",
+      "Acopiar documentos obsoletos (papelería) y desechos de tetra pack en un contenedor de color café.",
+      "Disponer residuos eléctricos y electrónicos como artículos de computación, en un contenedor de color gris claro."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-04",
+    "y": 2024,
+    "n": 4,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-04.webp"],
+    "s": "Un docente decide planificar una actividad que permita promover las habilidades del trabajo en equipo entre sus estudiantes, buscando que realicen la tarea eficientemente, minimizando errores.\n\n¿Cuál de las siguientes actividades es apropiada para trabajar en el desarrollo de estas habilidades en las y los estudiantes?",
+    "o": [
+      "Registrar los saldos de apertura del ejercicio contable, conforme a las normativas de estas.",
+      "Realizar el registro contable de los costos del producto y de los gastos del periodo en una empresa, a través de un software.",
+      "Calcular la liquidación de las remuneraciones del periodo en forma análoga y digital, contabilizándolas en el libro auxiliar correspondiente.",
+      "Confeccionar el plan de cuentas de la empresa, determinando la naturaleza de las cuentas y ordenando el tratamiento contable al tipo de empresa."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-05",
+    "y": 2024,
+    "n": 5,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-05.webp"],
+    "s": "Una docente realiza un ejercicio de cálculo de leyes sociales con sus estudiantes, en el que deben considerar como porcentaje de descuento por leyes sociales el 19,42%.\n\nUno de sus estudiantes presenta el siguiente resultado: Sueldo base $750.000; Gratificación $109.250; Movilización $35.000; Colación $85.000; Asignación familiar $38.000; Total haberes $1.017.250; Total líquido a pagar $836.207.\n\nConsiderando el resultado presentado por el estudiante, ¿qué sugerencia de la docente permite reorientar su aprendizaje y corregir el error cometido en el ejercicio?",
+    "o": [
+      "Realiza nuevamente el ejercicio considerando el total de haberes y aplicando la fórmula de forma correcta para obtener el resultado.",
+      "El resultado que presentas contiene un error, te pido que realices nuevamente el cálculo usando los montos entregados aplicando el 19,42%.",
+      "Revisa la normativa laboral sobre remuneración imponible y no imponible. Una vez comprendido esto, realiza nuevamente el cálculo para determinar el resultado del ejercicio.",
+      "Revisa nuevamente el ejercicio, verifica los montos que usaste y vuelve a realizar el cálculo de sumatoria de la remuneración imponible, considerando el porcentaje correcto."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-06",
+    "y": 2024,
+    "n": 6,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-06.webp"],
+    "s": "Un docente está realizando una actividad práctica orientada a procesar contratos de trabajo y documentación relacionada a los requisitos de una empresa. Entrega a sus estudiantes un formato estándar de contrato de trabajo y la actividad consiste en completar 10 contratos con diversos datos entregados ordenadamente en una tabla, en donde se encuentran los datos personales de cada trabajador y las condiciones contractuales de cada uno.\n\n¿Cuál de las siguientes herramientas tecnológicas es la más adecuada para este contexto de aula y el contenido técnico que se desarrolla?",
+    "o": [
+      "La utilización de Excel ®, a través de fórmulas que permitan completar los parámetros de cada contrato.",
+      "La utilización de un software ERP de gestión contable, para emitir los contratos automáticamente.",
+      "La utilización de Word ®, a través de combinación de correspondencia para completar los contratos automáticamente.",
+      "La utilización de un software de gestión de recursos humanos, que permita completar documentos laborales automáticamente."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-07",
+    "y": 2024,
+    "n": 7,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-07.webp"],
+    "s": "Un docente planifica ejercitar las capacidades de trabajo en equipo en el área contable con sus estudiantes. Para ello, seleccionará herramientas que les permitan editar en línea documentos o planillas de cálculo de forma colaborativa, y a la vez estar comunicados vía imagen y audio.\n\nPara el trabajo de las y los estudiantes, ¿qué par de herramientas digitales permite cumplir con el propósito del docente?",
+    "o": [
+      "Teams ® y Canva ®.",
+      "Skype ® y Mentimeter ®.",
+      "Zoom ® y Google Drive ®.",
+      "Google Meet ® y Kahoot! ®."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-08",
+    "y": 2024,
+    "n": 8,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-08.webp"],
+    "s": "¿Cuál de las siguientes opciones corresponde a un objetivo de aprendizaje genérico de la especialidad de Contabilidad?",
+    "o": [
+      "Leer y utilizar información contable sobre la marcha de la empresa, de acuerdo con las normas internacionales de contabilidad y la legislación tributaria vigente.",
+      "Comunicar y presentar información contable básica para usos internos de la empresa, considerando técnicas y formatos establecidos de presentación de la información.",
+      "Organizar y ordenar el lugar de trabajo, de acuerdo con técnicas y procedimientos que permitan disponer y recuperar información u objetos de manera oportuna para el desarrollo de las tareas.",
+      "Realizar las tareas de manera prolija, cumpliendo plazos establecidos y estándares de calidad, y buscando alternativas y soluciones cuando se presentan problemas pertinentes a las funciones desempeñadas."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-09",
+    "y": 2024,
+    "n": 9,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-09.webp"],
+    "s": "Una docente dirige una actividad en una clase sobre control y procedimiento de información contable. Las y los estudiantes deben realizar la conciliación bancaria del banco de una empresa para ser registrada. Durante la actividad, la docente observa que un grupo de estudiantes se confunde en el registro respecto de las fechas y montos de dineros ingresados.\n\n¿Qué actividad realizada por la docente favorece que las y los estudiantes puedan realizar correctamente la conciliación bancaria?",
+    "o": [
+      "Una actividad para que las y los estudiantes identifiquen los egresos e ingresos en la cartola bancaria.",
+      "Una actividad para que las y los estudiantes registren de la cartola bancaria los saldos de diferentes cuentas bancarias.",
+      "Una actividad para que las y los estudiantes revisen los cheques bancarios, e identifiquen cuáles serán girados y cuáles no cobrados.",
+      "Una actividad para que las y los estudiantes registren información a partir del análisis de la cartola bancaria y del libro banco de una empresa."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-10",
+    "y": 2024,
+    "n": 10,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-10.webp"],
+    "s": "Un docente se encuentra revisando el significado y aplicación de la ecuación patrimonial. En su explicación ha notado que sus estudiantes no logran comprender la aplicación de este concepto.\n\n¿Qué ajuste a la enseñanza puede aplicar el docente para favorecer la comprensión y la aplicación del concepto por parte de sus estudiantes?",
+    "o": [
+      "Revisar un balance general real de una empresa, mostrar su conformación y resultados.",
+      "Abordar teóricamente los componentes de la ecuación contable y sus partes, definiendo activo, pasivo y patrimonio.",
+      "Trabajar conceptualmente la clasificación de las cuentas, identificando cada cuenta de pasivo, activo y patrimonio.",
+      "Realizar ejercicios con números reales, en conjunto con sus estudiantes, abordando las partes de la ecuación contable."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-11",
+    "y": 2024,
+    "n": 11,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-11.webp"],
+    "s": "Un docente está trabajando con sus estudiantes el objetivo de aprendizaje: “Determinar la Renta Líquida Imponible” y quiere reforzar conceptualmente estos contenidos para que puedan aplicarlos en forma correcta.\n\n¿Cuál de las siguientes actividades permite al docente abordar de manera global el aprendizaje?",
+    "o": [
+      "El docente junto con sus estudiantes, analizan y profundizan el contenido de los artículos 29 al 33 de la Ley de Renta.",
+      "El docente junto con sus estudiantes, completan una planilla del Servicio de Impuestos Internos (SII) con la información relacionada con la renta líquida imponible.",
+      "El docente presenta tópicos teóricos tales como reconocimiento de agregados, deducidos, tasa impuesto, y luego plantea un caso para desarrollar con sus estudiantes.",
+      "El docente realiza un análisis de caso relacionado con la situación de una Sociedad Limitada donde se incluye la participación de los socios, créditos, multas, intereses, sueldo cónyuge o hijos, depreciación y corrección monetaria mensual."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-12",
+    "y": 2024,
+    "n": 12,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-12.webp"],
+    "s": "En una evaluación sumativa sobre la elaboración de informes contables, un docente detecta que más de la mitad de sus estudiantes presentó dificultad en el registro del balance clasificado.\n\n¿Qué contenido necesita reforzar el docente para reorientar el aprendizaje de las y los estudiantes?",
+    "o": [
+      "Clasificación de activos y pasivos.",
+      "Tipos de gastos, costos e ingresos.",
+      "Definición de saldos deudores y acreedores.",
+      "Clasificación del patrimonio y utilidad del ejercicio."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-13",
+    "y": 2024,
+    "n": 13,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-13.webp"],
+    "s": "Una docente se encuentra trabajando con sus estudiantes el proceso de creación de una sociedad para la implementación de un negocio. En su próxima clase, planifica abordar el siguiente objetivo: “Realizar el proceso de solicitud del Rol Único Tributario”.\n\n¿Qué formulario del Servicio de Impuestos Internos requiere la docente dar a conocer a sus estudiantes para abordar el objetivo de la clase?",
+    "o": ["F 2121.", "F 3230.", "F 3239.", "F 4415."],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-14",
+    "y": 2024,
+    "n": 14,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-14.webp"],
+    "s": "Un docente trabajará con sus estudiantes el nuevo régimen tributario Pro Pyme transparente, vigente desde el 01-01-2020, en qué consiste y cómo aplica. Para ello se basa en el caso de una EIRL, cuyo propietario no presenta otras fuentes de ingreso que los de esta empresa, que no registra créditos por impuestos de primera categoría y sus PPM se encuentran actualizados.\n\nDado este contexto, ¿cuál de las siguientes actividades es pertinente para abordar el contenido señalado?",
+    "o": [
+      "El docente desarrolla un ejercicio que considere las diferencias temporales y permanentes para determinar la base imponible de una empresa y obtener el impuesto a pagar.",
+      "El docente plantea un ejercicio de una empresa que desarrolla actividades afectas al impuesto de primera categoría, se debe determinar la base imponible en base a su contabilidad, sumar el monto del global complementario del dueño y determinar el impuesto a pagar.",
+      "El docente desarrolla un ejercicio que considere la corrección monetaria para los conceptos monetarios, para luego determinar la base imponible de una empresa que presenta solo algunas actividades en primera categoría, luego se debe obtener el impuesto a pagar.",
+      "El docente plantea un ejercicio de una empresa que desarrolla actividades afectas al impuesto de primera categoría, se deben determinar diferencias entre ingresos percibidos y gastos efectivos, para posteriormente completar el F-22 asociado a la empresa con la base imponible y el capital propio."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-15",
+    "y": 2024,
+    "n": 15,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-15.webp"],
+    "s": "Durante las clases de contabilización de operaciones comerciales, una docente planifica una actividad para evaluar si sus estudiantes han aprendido a traspasar la información contable para la elaboración del estado de resultados.\n\n¿Cuál de los siguientes desempeños da cuenta del logro del objetivo de aprendizaje?",
+    "o": [
+      "Reconoce las partes de un balance.",
+      "Identifica los saldos deudores y acreedores.",
+      "Distingue las cuentas de pérdidas y ganancias.",
+      "Relaciona la información de las cuentas de activo y pasivo."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-16",
+    "y": 2024,
+    "n": 16,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-16.webp"],
+    "s": "Una docente plantea un ejercicio grupal en el cual las y los estudiantes deben interpretar los resultados de los indicadores de una empresa y compararlos con los resultados de la competencia. Estos se presentan en la siguiente tabla: Prueba ácida: Empresa 1,39, Competencia 2,45. Endeudamiento patrimonial: Empresa 0,52, Competencia 0,68. ROE: Empresa 13,09, Competencia 10,12.\n\nUn grupo presenta la siguiente interpretación con respecto a los indicadores presentados: Prueba ácida: La empresa tiene una menor capacidad de cubrir su pasivo circulante, pues tiene un activo circulante más líquido en comparación con la industria. Además, la competencia se encuentra sobre los rangos de 0,5, lo que indica que posee una capacidad favorable referente a la respuesta de sus obligaciones de corto plazo, con sus activos circulantes. Endeudamiento patrimonial: La empresa presenta una proporción entre el 52%, con respecto a los activos que han sido financiados con deudas. Por su parte, en la competencia los acreedores tienen una presencia mayor en los activos representados en un 68%. ROE: En este apartado se puede observar que la empresa presenta un resultado sobre patrimonio mayor que la competencia.\n\nConsiderando la respuesta de este grupo, ¿qué orientación de la docente retroalimenta a sus estudiantes de forma correcta?",
+    "o": [
+      "Es correcta la interpretación de endeudamiento patrimonial y ROE, sin embargo la prueba ácida de la empresa posee una liquidez corriente.",
+      "Si bien las interpretaciones de prueba ácida y endeudamiento patrimonial son correctas, deben tener en cuenta el concepto de ROE, ya que este determina el porcentaje de utilidad.",
+      "Si bien interpretaron correctamente los indicadores de prueba ácida y ROE, deben volver a retomar conceptualmente y recordar qué es el endeudamiento patrimonial y su interpretación.",
+      "Si bien aplicaron correctamente la interpretación de los indicadores, deben considerar que en la prueba ácida la competencia puede cubrir casi el doble de los gastos financieros con sus ganancias."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-17",
+    "y": 2024,
+    "n": 17,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-17.webp"],
+    "s": "Una docente aplicará una evaluación diagnóstica en la clase de contabilización de operaciones comerciales. Para la actividad evaluativa solicitará a las y los estudiantes que realicen el registro de transacciones u operaciones de una empresa.\n\n¿Qué tarea específica puede solicitar la docente a las y los estudiantes para verificar que comprenden este proceso?",
+    "o": [
+      "Entregar a las y los estudiantes cartolas bancarias y libro banco, para que realicen la conciliación bancaria de una empresa y determinen el saldo disponible.",
+      "Entregar a las y los estudiantes ejemplos de balances, para que puedan analizar y saber el estado financiero de la empresa, tanto su liquidez como endeudamiento.",
+      "Entregar a las y los estudiantes un listado de los movimientos contables de un periodo, con saldos iniciales y finales, para que elaboren el libro diario, libro mayor y el balance de 8 columnas.",
+      "Entregar a las y los estudiantes un listado de cuentas contables para que elaboren un plan de cuentas, clasificando cada una de ellas, y poder visualizar sus saldos y realizar el balance con dicha información."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-18",
+    "y": 2024,
+    "n": 18,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-18.webp"],
+    "s": "Una docente espera evaluar, en la temática de tratamiento de cuentas si sus estudiantes registran los activos corrientes, reconocen activos fijos, suman el total de los activos, contabilizan los pasivos corrientes, registran los pasivos fijos, contabilizan el total de los pasivos, registran los montos en la cuenta de capital, indicadores correspondientes a la correcta elaboración del balance.\n\n¿Qué instrumento de evaluación es el más adecuado para que la docente evalúe el aprendizaje de dichos contenidos?",
+    "o": ["Rúbrica.", "Lista de cotejo.", "Escala de valoración.", "Guía de observación."],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-19",
+    "y": 2024,
+    "n": 19,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-19.webp"],
+    "s": "En un registro de un préstamo en UF, una empresa consigna los cambios del valor del pasivo contra la cuenta Corrección Monetaria.\n\nConsiderando la actual aplicación de las Normas Internacionales de Información Financiera (NIIF), ¿cuál es la cuenta que se debería utilizar para registrar dichas variaciones?",
+    "o": [
+      "Gastos financieros.",
+      "Resultados por unidades de reajuste.",
+      "Resultados por diferencias de cambio.",
+      "Resultados por variación del valor razonable."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-20",
+    "y": 2024,
+    "n": 20,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-20.webp"],
+    "s": "Lea la siguiente información sobre cuentas de una empresa: Mercadería: Activo. Préstamos bancarios 24 meses: Pasivo. Vehículos: Activo. Mobiliario de oficina: Activo. Maquinaria y equipos: Activo. Utilidades acumuladas: Patrimonio. Dinero en efectivo caja: Activo. Derecho de marca: Pasivo.\n\nConsiderando lo indicado por las NIIF ¿qué cuenta se encuentra mal clasificada en la tabla anterior?",
+    "o": [
+      "Vehículos.",
+      "Derecho de marca.",
+      "Maquinaria y equipos.",
+      "Préstamos bancarios 24 meses."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-21",
+    "y": 2024,
+    "n": 21,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-21.webp"],
+    "s": "Una empresa, que tiene la categoría de sociedad de responsabilidad limitada, presenta los siguientes datos dentro de sus saldos al 31/12/22: Total de activos: $155.000.000. Total de pasivos: $60.000.000. Total de patrimonio: $95.000.000.\n\nCon fecha 10/01/23 el dueño de la empresa hace un retiro de $15.000.000.\n\nConsiderando los antecedentes previamente expuestos, ¿cuáles son los nuevos saldos?",
+    "o": [
+      "Total de activos: $140.000.000. Total de pasivos: $60.000.000. Total de patrimonio: $80.000.000.",
+      "Total de activos: $140.000.000. Total de pasivos: $45.000.000. Total de patrimonio: $95.000.000.",
+      "Total de activos: $155.000.000. Total de pasivos: $75.000.000. Total de patrimonio: $80.000.000.",
+      "Total de activos: $155.000.000. Total de pasivos: $60.000.000. Total de patrimonio: $95.000.000."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-22",
+    "y": 2024,
+    "n": 22,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-22.webp"],
+    "s": "Una empresa comercializadora recibe una gran cantidad de pagos diariamente. La empresa solicita a sus clientes que en la forma de pago se señale a qué factura o boleta corresponde el pago, además de la identificación del cliente. No obstante lo anterior, hay clientes que transfieren o depositan sin entregar ninguna referencia.\n\nAl respecto, ¿cuál sería la mejor medida para controlar contablemente estos pagos no identificados?",
+    "o": [
+      "Rebajar la cuenta Clientes.",
+      "Reconocer los pagos a la cuenta Ingreso por ventas.",
+      "Llevar los pagos a una cuenta de Ingresos diferidos.",
+      "Llevar los pagos a una cuenta de Anticipo de clientes."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-23",
+    "y": 2024,
+    "n": 23,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-23.webp"],
+    "s": "Una empresa que ha llevado a cabo el cierre contable del año 2023, requiere realizar la apertura de la contabilidad del año 2024, para iniciar el ejercicio contable.\n\n¿Qué tratamiento se debe dar a las cuentas contables del Estado de Situación Financiera para realizar dicho procedimiento?",
+    "o": [
+      "Se deben cargar las cuentas de activo que tenían saldo deudor y abonar las cuentas de pasivo y patrimonio que tenían saldo acreedor, al cierre del periodo 2023.",
+      "Se deben acreditar las cuentas de activo que tenían saldo deudor y abonar las cuentas de pasivo y patrimonio que tenían saldo acreedor, al cierre del periodo 2023.",
+      "Se deben acreditar las cuentas de pasivo y patrimonio que tenían saldo deudor y debitar las cuentas de activo que tenían saldo acreedor, al cierre del periodo 2023.",
+      "Se deben debitar las cuentas de pasivo y patrimonio que tenían saldo deudor y cargar las cuentas de activo que tenían saldo acreedor, al cierre del periodo 2023."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-24",
+    "y": 2024,
+    "n": 24,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-24.webp"],
+    "s": "Una empresa presenta los siguientes movimientos en el mes de agosto y requiere contabilizarlos en el libro de compra y ventas: 01/08 Compra de mercaderías a la empresa Alpha Sur $1.800.000 + IVA; 03/08 Compra de mercaderías a la empresa Alpha Norte $2.400.000 IVA incluido; 04/08 Venta de mercadería a la empresa Rivera Norte $1.550.000 + IVA; 05/08 Venta de mercadería a la empresa La Candelaria $3.000.000 + IVA; 06/08 Compra de mercaderías a la empresa La Gourmet $3.100.000 IVA incluido; 07/08 Venta de mercadería a la empresa Jazmines S.A. $550.000 IVA incluido; 09/08 Nota de crédito por devolución venta 05-08, por productos defectuosos, empresa La Candelaria $250.000 IVA incluido.\n\nDe acuerdo con la información entregada y luego de contabilizar los movimientos de la empresa, ¿cuál es el total de ventas netas en el periodo indicado, sin considerar la nota de crédito?",
+    "o": ["$5.012.185", "$5.964.500", "$6.421.849", "$7.642.000"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-25",
+    "y": 2024,
+    "n": 25,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-25.webp"],
+    "s": "Una empresa debe realizar la centralización de las remuneraciones de sus cinco trabajadores para el mes de enero de 2023. Para ello, cuenta con la siguiente información: Cada uno de ellos tiene pactada una remuneración total de $800.000. Las gratificaciones se calculan de acuerdo con el artículo 50 del Código del Trabajo. El monto del sueldo mínimo es de $410.000. La empresa obtuvo utilidades líquidas por un monto de $36.666.600.\n\nConsiderando la información anterior, ¿qué valor se debe colocar en el saldo del libro mayor, correspondiente al gasto por gratificaciones legales del mes de enero de 2023?",
+    "o": ["$811.458", "$1.000.000", "$1.947.500", "$2.000.000"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-26",
+    "y": 2024,
+    "n": 26,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-26.webp"],
+    "s": "En una empresa se realiza una compra de 50 tornos por un valor unitario de $125.000 más IVA. La compra se realiza bajo la factura N° 926. Una vez que llegan los productos, se detectan cinco tornos defectuosos, por lo que se realiza la devolución al proveedor.\n\n¿Cuál es el documento que se debe generar por la devolución y por qué monto?",
+    "o": [
+      "Nota de crédito valor neto $743.750.",
+      "Nota de crédito por mercaderías $625.000 sin IVA.",
+      "Nota de débito por mercaderías $625.000 + IVA crédito $118.750.",
+      "Nota de crédito por mercaderías $625.000 + IVA crédito $118.750."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-27",
+    "y": 2024,
+    "n": 27,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-27.webp"],
+    "s": "Un cliente devuelve a una empresa parte de una partida de mercadería que había pagado en efectivo y solicita que el monto de devolución quede a cuenta de futuras compras.\n\n¿En qué cuenta o partida se debe registrar el anticipo dejado por el cliente?",
+    "o": ["Gasto.", "Activo.", "Pasivo.", "Ingreso."],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-28",
+    "y": 2024,
+    "n": 28,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-28.webp"],
+    "s": "Una empresa compra un computador por un monto de $900.000 valor neto y se cancela al contado, y un mueble por un monto de $350.000 a crédito por 30 días.\n\nConsiderando la información entregada, ¿qué asiento debe utilizar la empresa para registrar los activos?",
+    "o": [
+      "Debe: Equipo computacional $900.000, IVA $171.000, Muebles $294.118, IVA $55.882. Haber: Caja $1.071.000, Proveedores $350.000.",
+      "Debe: Equipo computacional $900.000, IVA $171.000, Muebles $294.118, IVA $55.882. Haber: Proveedores $1.071.000, Proveedores $350.000.",
+      "Debe: Equipo computacional $756.303, IVA $143.697, Muebles $294.118, IVA $55.882. Haber: Caja $900.000, Proveedores $350.000.",
+      "Debe: Equipo computacional $900.000, IVA $171.000, Muebles $294.118, IVA $55.882. Haber: Proveedores $1.071.000, Letras por pagar $350.000."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-29",
+    "y": 2024,
+    "n": 29,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-29.webp"],
+    "s": "En una empresa se han adquirido 2.500 unidades de un producto con un valor unitario neto de $4.250. La forma de pago que establece el proveedor es crédito a 30 días, con una tasa de interés del 2,5%.\n\n¿Qué antecedente falta para poder realizar la contabilización de forma correcta?",
+    "o": [
+      "Información de la forma de pago.",
+      "Información del valor total de la venta.",
+      "Información del impuesto al valor agregado.",
+      "Información del tiempo de la tasa de interés."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-30",
+    "y": 2024,
+    "n": 30,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-30.webp"],
+    "s": "En una empresa se acaba de adquirir un activo no corriente, el que se instalará en dependencias que se explotarán hasta el fin de la vida útil del activo estimada en 20 años. Una vez concluido dicho periodo se procederá a retirar lo construido e instalado en las dependencias. Para el reconocimiento de este material inmovilizado en la partida de Propiedad, Planta y Equipo se ha realizado el siguiente registro:\n\nDebe: Propiedad, planta y equipo $xx.xxx.xxx. Haber: Acreedores $xx.xxx.xxx; Impuesto Aduanero por pagar $xx.xxx.xxx; Fletes y Seguros por pagar $xx.xxx.xxx.\nGlosa: Reconocimiento Inmovilizado Material Importado.\n\n¿Cuál de los siguientes componentes no quedó incluido en el costo del material inmovilizado, según NIC 16?",
+    "o": [
+      "IVA por pagar.",
+      "CIF por pagar.",
+      "Provisión por desmantelamiento.",
+      "Mantenimientos pagados por anticipado."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-31",
+    "y": 2024,
+    "n": 31,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-31.webp"],
+    "s": "Una empresa recibió durante enero de 2023 unas boletas de honorarios de un mismo prestador de servicios por $335.000 y $1.120.000 líquido, por lo que se debe agregar la retención de las boletas recibidas al Formulario 29.\n\n¿Cuál es el monto que debe pagar la empresa por dicha retención en F 29?",
+    "o": ["$178.238", "$189.150", "$203.120", "$217.414"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-32",
+    "y": 2024,
+    "n": 32,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-32.webp"],
+    "s": "Una empresa presenta los siguientes antecedentes para el mes de abril del año 2021: Total IVA crédito fiscal del mes asciende a $1.382.659. Total IVA débito fiscal $10.454.503. Adicionalmente, se sabe que el mes anterior quedó un remanente de $19.267.259.\n\nLos valores informados por el SII para el año 2021: UF marzo 29.718,73, abril 29.721,70, mayo 29.724,67, junio 29.727,64; UTM marzo 50.021, abril 50.221, mayo 50.372, junio 50.322; UTA marzo 600.252, abril 602.652, mayo 604.464, junio 604.464.\n\nA partir de la información anterior, ¿a cuánto asciende el remanente de crédito fiscal para el mes de abril 2021?",
+    "o": ["$10.195.415", "$10.197.173", "$10.253.374", "$10.272.281"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-33",
+    "y": 2024,
+    "n": 33,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-33.webp"],
+    "s": "El contador de una empresa debe realizar la declaración de renta, y para ello solicita la siguiente información: Los activos de la empresa. Los pasivos de la empresa. El saldo de la cuenta capital. Compras y ventas.\n\n¿Qué información falta para poder realizar el cálculo de los impuestos en forma correcta?",
+    "o": [
+      "Flujo de caja.",
+      "Estado de resultados.",
+      "Presupuesto de costos.",
+      "Presupuesto de ventas."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-34",
+    "y": 2024,
+    "n": 34,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-34.webp"],
+    "s": "Se dispone de la siguiente información de una empresa que realizó una importación: Invoice: 452. Valor FOB: US$ 5.000. País de origen sin TLC. Flete y seguro teóricos determinados por el Servicio Nacional de Aduanas: 5% y 2%, respectivamente.\n\n¿Cuánto es el monto del impuesto a las ventas y servicios que debe pagar esta empresa?",
+    "o": ["US$ 950", "US$ 1.016,50", "US$ 1.057,35", "US$ 1.077,49"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-35",
+    "y": 2024,
+    "n": 35,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-35.webp"],
+    "s": "Un pequeño emprendedor contrata una asesoría para determinar el valor CIF de una importación, de la cual se cuenta con la siguiente información: Costo de la importación: USD$50.000. Flete: USD$200. Existe un TLC para la determinación del valor aduanero.\n\nSegún la información presentada, ¿a cuánto asciende el valor CIF?",
+    "o": ["USD$50.200", "USD$51.716", "USD$61.542", "USD$64.589"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-36",
+    "y": 2024,
+    "n": 36,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-36.webp"],
+    "s": "Para poder legalizar la documentación tributaria que permita efectuar transacciones comerciales, un contribuyente debe cumplir con una serie de requisitos ante el Servicio de Impuestos Internos, entre ellos, una declaración jurada. ¿Cuál es el formulario para realizar este trámite?",
+    "o": ["F 29.", "F 2121.", "F 3230.", "F 4415."],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-37",
+    "y": 2024,
+    "n": 37,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-37.webp"],
+    "s": "Según el Artículo 58 del Código del Trabajo, ¿qué descuentos puede aplicar el empleador a las remuneraciones del trabajador de forma unilateral?",
+    "o": [
+      "Descuentos por conceptos de arriendo de habitación y servicios básicos.",
+      "Descuentos por concepto de impuestos que graven a las remuneraciones.",
+      "Descuentos por préstamos con la empresa con un tope del 50% de las remuneraciones.",
+      "Descuentos por conceptos de no pago de efectos de comercio recibidos por el trabajador."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-38",
+    "y": 2024,
+    "n": 38,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-38.webp"],
+    "s": "Un trabajador con renta variable es desvinculado el 31/08/2022 de una empresa en que trabajó por un periodo de 9 años. Se le notifica con 30 días de anticipación, ante lo cual el colaborador decide hacer uso de todo el saldo pendiente de su feriado legal, hasta cumplir el día 30 para no estar presente en la empresa.\n\nSe calculó el finiquito correspondiente con la siguiente información de los últimos 6 meses de remuneración: 03-2022 $2.450.000 Asistencia Laboral mensual Completa; 04-2022 $3.650.000 Asistencia Laboral mensual Completa; 05-2022 $3.150.000 Asistencia Laboral mensual Incompleta; 06-2022 $2.850.000 Asistencia Laboral mensual Incompleta; 07-2022 $2.890.000 Asistencia Laboral mensual Completa; 08-2022 $2.350.000 Asistencia Laboral mensual Incompleta.\n\nConsiderar valor UF: $35.000.\n\nSe presenta un finiquito por un monto de $21.150.000 para ser validado en el departamento de RRHH, pero ahí es rechazado pues no corresponde a la información del trabajador.\n\nConsiderando la situación descrita, ¿por qué razón se rechaza el finiquito?",
+    "o": [
+      "Porque para determinar las indemnizaciones se debe considerar el nivel de asistencia laboral en los últimos 3 meses.",
+      "Porque para calcular la indemnización se debe considerar la remuneración del último mes con asistencia completa.",
+      "Porque para el cálculo del finiquito se deben considerar las 3 últimas remuneraciones, antes del último mes de trabajo.",
+      "Porque para el cálculo del finiquito se deben considerar los últimos 3 meses con asistencia completa del trabajador considerando el tope máximo de 90 UF."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-39",
+    "y": 2024,
+    "n": 39,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-39.webp"],
+    "s": "Un trabajador que se encuentra en proceso de obtener una visa sujeta a contrato de trabajo, percibirá $1.500.000 como monto tributable (afecto a impuesto único de remuneraciones).\n\nDe acuerdo con el D.L. 824/1974, ¿qué responsabilidades tributarias tendrá este trabajador?",
+    "o": [
+      "Quedará exento de pago de impuestos, aun cuando presente aumento de patrimonio o beneficio, dado que no tiene residencia chilena definitiva.",
+      "Deberá pagar un impuesto especial diferente al que se determina como el impuesto único en las liquidaciones de sueldo, pues aún no es residente chileno.",
+      "Deberá pagar un impuesto único de carácter progresivo, aplicando las respectivas rebajas según tabla del Servicio de Impuestos Internos, en tanto cuenta con domicilio.",
+      "Quedará exento de pago de impuestos aunque tenga o no tenga residencia definitiva, ya que se encuentra en el tramo del cálculo del Impuesto Global Complementario."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-40",
+    "y": 2024,
+    "n": 40,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-40.webp"],
+    "s": "Lea la siguiente información de un trabajador con contrato a plazo fijo: Liquidación de sueldo octubre 2023. Imponible: Sueldo base $700.000; Gratificación 25% $158.333; Bono de producción $100.000; Total imponible $958.333. Otros haberes: Colación $50.000; Movilización $50.000. Descuentos legales: 11,44% AFP $109.633; 1,5% APV $14.375; 7% Salud legal $67.083; 2,3% Adicional Isapre $22.042. Total sueldo líquido $845.200.\n\nConsiderando los datos contenidos en la liquidación anterior, ¿cuál es el monto que corresponde a los descuentos obligatorios?",
+    "o": ["$176.716", "$191.091", "$198.758", "$213.133"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-41",
+    "y": 2024,
+    "n": 41,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-41.webp"],
+    "s": "Una empresa contrató a otra empresa contratista para que preste algunos servicios. Luego de un tiempo, la empresa contratista tuvo problemas financieros y no pudo cancelar las cotizaciones previsionales de sus trabajadores.\n\nFrente a esta situación y de acuerdo con la Ley N° 20.123/2006, ¿a quién le corresponde pagar las cotizaciones de los trabajadores de la empresa contratista?",
+    "o": [
+      "A ambas empresas, pues son corresponsables.",
+      "A la empresa contratista, pues es el empleador directo.",
+      "A la empresa principal, pues es solidariamente responsable.",
+      "Al representante legal de la empresa contratista, pues cuenta con las atribuciones requeridas."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-42",
+    "y": 2024,
+    "n": 42,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-42.webp"],
+    "s": "Una empresa dedicada a la construcción de plantas de abastecimiento de combustibles, requiere subcontratar una empresa de movimientos de tierra que opere en labores de excavación. Uno de los requisitos que solicita la empresa de plantas es que la empresa subcontratada se haga responsable de las obligaciones laborales y previsionales.\n\n¿Qué artículo de la Ley 20.123/2006 de subcontratistas se ajusta a la petición de la empresa?",
+    "o": ["Artículo 183-B.", "Artículo 183-F.", "Artículo 183-M.", "Artículo 183-O."],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-43",
+    "y": 2024,
+    "n": 43,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-43.webp"],
+    "s": "En la siguiente tabla se muestra el estado de resultado comparativo entre dos años en una empresa (MM$): Ventas 2021 $320.000, 2022 $420.000. Costo de Ventas 2021 $120.000, 2022 $400.000. Utilidad bruta 2021 $200.000, 2022 $20.000. Gastos operacionales de administración 2021 $-42.500, 2022 $-43.500. Gastos operacionales de ventas 2021 $-45.900, 2022 $-51.500. Total de Gastos operacionales 2021 $-88.400, 2022 $-95.000. Utilidad operacional 2021 $111.600, 2022 $-75.000. Utilidad ventas de inversiones 2021 $2.900, 2022 $2.450. Rendimiento de inversiones 2021 $3.900, 2022 $3.450. Gastos financieros 2021 $-14.100, 2022 $-32.500. Utilidad antes de impuestos 2021 $104.300, 2022 $-101.600. Impuesto (25%) 2021 $-26.075. Utilidad neta del periodo 2021 $78.225, 2022 $-101.600.\n\n¿Cuáles son las principales causas que explican la pérdida durante el año 2022 comparada con el año 2021?",
+    "o": [
+      "El aumento del costo de ventas y gastos financieros.",
+      "El aumento de los gastos operacionales y gastos financieros.",
+      "El aumento de los gastos operacionales de administración y ventas.",
+      "La disminución en utilidad venta de inversiones y rendimiento de inversiones."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-44",
+    "y": 2024,
+    "n": 44,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-44.webp"],
+    "s": "Una empresa que se dedica a la fabricación de artículos de caucho, entrega la siguiente información mensual correspondiente a ingresos y gastos: Ingresos por venta $14.560.000; Costos de producción $3.400.000; Remuneraciones $8.350.000; Fletes y servicios de transporte $1.200.000; Arriendos $650.000; Gastos Generales $127.000; Letras del mes (depósitos) $3.760.000.\n\nPara la preparación del estado de resultados, ¿qué partidas corresponden a gastos variables?",
+    "o": [
+      "Remuneraciones y Arriendos.",
+      "Letras del mes (depósitos) y Costos de producción.",
+      "Fletes y servicios de transporte y Remuneraciones.",
+      "Costos de producción y Fletes y servicios de transporte."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-45",
+    "y": 2024,
+    "n": 45,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-45.webp"],
+    "s": "En una empresa se han registrado con algunos errores, los siguientes datos como hechos económicos: 01-01-X1 Iniciación de actividades con un aporte de capital por $450.000 en efectivo. 01-01-X1 Se realiza el pago del arriendo del local comercial por $50.000 en efectivo. 02-01-X1 Se adquieren muebles al crédito simple por $820.000 neto con un crédito simple. 03-01-X1 Se apertura cuenta corriente bancaria con un depósito en efectivo de $450.000. 04-01-X1 Se documenta parcial la deuda con acreedores por $500.000 con letras de cambio a 30 días. 07-01-X1 Se realiza un abono a la deuda con proveedores por $200.000 con cheque al día.\n\nLo anterior ha dado origen a la siguiente ecuación del inventario: Activo: Caja $-50.000; Banco $250.000; IVA crédito fiscal $155.800; Muebles $820.000; Total $1.175.800. Pasivo + Patrimonio: Capital $450.000; Pérdidas $-50.000; Proveedores $120.000; Letras por pagar $500.000; Total $1.020.000.\n\nConsiderando la información anterior, ¿cuál es el motivo del desbalance en la ecuación contable?",
+    "o": [
+      "Las partidas de banco, caja y proveedores.",
+      "Las partidas de muebles, caja y proveedores.",
+      "Las partidas de pérdidas, caja e IVA crédito fiscal.",
+      "Las partidas de proveedores, caja e IVA crédito fiscal."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-46",
+    "y": 2024,
+    "n": 46,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-46.webp"],
+    "s": "Observe la siguiente tabla que contiene la información correspondiente a salidas y entradas de efectivos de una empresa: Ventas con pagos a 10 días $120.000; Ventas con transferencia bancaria $200.000; Pago de sueldos $50.000; Compra de maquinarias $80.000; Pago de PPM $10.000; Dividendos percibidos $90.000.\n\n¿A cuánto asciende el flujo neto de operaciones?",
+    "o": ["$140.000", "$150.000", "$230.000", "$260.000"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-47",
+    "y": 2024,
+    "n": 47,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-47.webp"],
+    "s": "Observando la información presentada en el balance de una empresa, ¿cómo se puede determinar cuánto es el porcentaje de las cuentas de Caja y Banco que corresponden a los ingresos por venta?",
+    "o": [
+      "Revisando los informes de costos y presupuestos y restándolos a los totales de ambas cuentas.",
+      "Calculando todos los ingresos por concepto de ventas, y restándolos a los totales de ambas cuentas.",
+      "Revisando el detalle de ambas cuentas en el estado de resultados y contrastando con el balance general presentado.",
+      "Revisando el detalle de ambas cuentas en el balance de comprobación y saldos y restándolos a los totales de ambas cuentas."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-48",
+    "y": 2024,
+    "n": 48,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-48.webp"],
+    "s": "Los siguientes datos corresponden a información extraída de los estados financieros de cuatro empresas del mismo sector industrial: Empresa A: Activo corriente 1.000.000, Pasivo corriente 700.000, Inventarios 200.000. Empresa B: Activo corriente 1.500.000, Pasivo corriente 1.000.000, Inventarios 200.000. Empresa C: Activo corriente 800.000, Pasivo corriente 600.000, Inventarios 200.000. Empresa D: Activo corriente 600.000, Pasivo corriente 400.000, Inventarios 150.000.\n\nBasándose en los datos, ¿cuál de las empresas está en una mejor posición en términos de poder cumplir con sus compromisos de corto plazo?",
+    "o": ["Empresa A.", "Empresa B.", "Empresa C.", "Empresa D."],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-49",
+    "y": 2024,
+    "n": 49,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-49.webp"],
+    "s": "Una empresa necesita determinar la utilidad operacional. Para realizar esto, necesita diferenciar las partidas operacionales de las no operacionales de la información que se presenta a continuación: Ventas $10.000.000; Costo de ventas $3.000.000; Ingreso financiero $2.500.000; Gastos financieros $1.500.000; Gasto por remuneraciones $2.500.000; Gasto por servicios básicos $1.000.000.\n\n¿Cuál es el resultado operacional de la empresa?",
+    "o": ["$2.000.000", "$3.500.000", "$4.500.000", "$7.000.000"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-50",
+    "y": 2024,
+    "n": 50,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-50.webp"],
+    "s": "Para iniciar un negocio, dos socios deben llenar el formulario de solicitud de patentes comerciales. Al ir completando el formulario les surge la duda sobre el valor de la patente.\n\n¿Qué parte del formulario de solicitud de patente municipal deben llenar para determinar el valor de la patente municipal?",
+    "o": [
+      "Avalúo de local.",
+      "Cantidad de sucursales.",
+      "Capital propio declarado.",
+      "Tipo de contribuyente (Primera o Segunda Categoría)."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-51",
+    "y": 2024,
+    "n": 51,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-51.webp"],
+    "s": "¿Qué información debe detallarse en el formulario 4415 de Iniciación de Actividades, en relación con la constitución del capital?",
+    "o": [
+      "Capital Inicial y Participación de Utilidades.",
+      "Activos, Pasivos, Capital Inicial y Participación.",
+      "Capital inicial, Capital Enterado, Capital por Enterar y Participación.",
+      "Activos, Pasivos, Capital Inicial, Capital Enterado, Capital por Enterar y Participación."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-52",
+    "y": 2024,
+    "n": 52,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-52.webp"],
+    "s": "Una empresa nacional dedicada a la asesoría de gestión decide ampliar su giro para vender artículos de oficina. Según la normativa legal vigente, ¿qué procedimiento específico se debe realizar en esta situación?",
+    "o": [
+      "Verificación de actividades adjuntando documentos asociados al patrimonio inicial.",
+      "Verificación de actividades adjuntando documentos que validen el giro afecto a IVA.",
+      "Verificación de actividades adjuntando documentos asociados al formulario de iniciación de actividades.",
+      "Verificación de actividades adjuntando documentos asociados al formulario de iniciación de actividades y documentos que validen el giro afecto a IVA."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-53",
+    "y": 2024,
+    "n": 53,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-53.webp"],
+    "s": "Una empresa dedicada a la venta de artículos no perecibles presenta los siguientes saldos de los rubros de su estado de situación financiera al año 2024: Efectivo y equivalente $100.000.000; Deudores por venta $500.000; Inventarios $15.000.000; Impuestos por recuperar $100.000; Propiedad, planta y equipo $50.000.000; Propiedades de inversión $40.000.000; Activos intangibles $80.000.000; Acreedores comerciales $8.000.000; Obligaciones por título de deuda corrientes $4.000.000; Provisiones corrientes $10.500.000; Otros pasivos financieros no corrientes $65.000.000; Capital pagado $100.000.000; Resultados acumulados $69.100.000.\n\nPara definir la liquidez considerando la información presentada, ¿qué valor tienen los indicadores de razón corriente y prueba ácida, respectivamente?",
+    "o": [
+      "Razón Corriente: 3,264. Prueba Ácida: 3,093.",
+      "Razón Corriente: 3,264. Prueba Ácida: 4,741.",
+      "Razón Corriente: 5,138. Prueba Ácida: 3,264.",
+      "Razón Corriente: 5,138. Prueba Ácida: 4,471."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-54",
+    "y": 2024,
+    "n": 54,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-54.webp"],
+    "s": "Una empresa que cotiza en la bolsa presenta los siguientes resultados para 4 periodos, a través de su información financiera: Razón de liquidez 2021 0,33; 2022 0,5; 2023 0,81; 2024 1,02.\n\nA partir de los resultados entregados, ¿cuál es el estado de liquidez de la empresa?",
+    "o": [
+      "La empresa presenta un valor de 0,81 en el periodo 2023 lo que, al ser menor a uno, indica una situación de riesgo, ya que el pasivo corriente sobrepasa al activo corriente.",
+      "La empresa muestra un rango bajo el 0,5 para el periodo 2021, lo que indica una condición favorable para poder cumplir con las obligaciones de corto plazo con sus activos circulantes.",
+      "La empresa presenta un valor mayor a uno para el periodo 2024, lo que indica una situación de riesgo. Además, se encuentra en un rango negativo respecto a la liquidez corriente.",
+      "La empresa para el periodo 2021 y 2022 presenta que un 33% y 50% de los activos, respectivamente, han sido financiados con deudas. Por otra parte, los acreedores poseen un promedio de 41,5% de participación en los activos de la empresa."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-55",
+    "y": 2024,
+    "n": 55,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-55.webp"],
+    "s": "Lea la siguiente información extraída de los estados financieros de una empresa: Plusvalía: $15.000.000. Cuentas por pagar comerciales: $35.946.180. Efectivo y efectivo equivalente: $13.250.777. Cuentas por cobrar comerciales: $3.481.129. Otros pasivos financieros corrientes: $6.915.834. Inventario: $38.731.959. Capital Pagado: $60.519.729. Propiedades, Planta y Equipo: $92.555.725.\n\n¿Cuánto es el capital de trabajo neto de la empresa?",
+    "o": ["$12.601.851", "$13.899.703", "$41.433.519", "$44.637.787"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-56",
+    "y": 2024,
+    "n": 56,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-56.webp"],
+    "s": "Observe el siguiente flujo de caja: Ítem 0/1/2/3/4. Ingresos: $43.800.000, $48.935.550, $55.629.933, $61.546.177. Costo variable: $-29.895.782, $-33.075.198, $-37.599.885, $-41.598.632. Margen de contribución: $13.904.219, $15.860.352, $18.030.049, $19.947.544. Costos fijos: $-1.672.000, $-1.722.160, $-1.773.825, $-1.827.040. Intereses: $-202.860, $-161.638, $-114.645, $-61.072. Depreciación: $-450.000 en cada periodo. BAT: $11.579.359, $13.526.555, $15.691.579, $17.609.432. Impuesto 27%: $-3.126.427, $-3.652.170, $-4.236.726, $-4.754.547. Amortización préstamo: $-294.444, $-335.666, $-382.659, $-436.231. Inversión inicial: $-2.070.000. Préstamo: $1.449.000. Flujo de caja: $-621.000, $8.158.488, $9.538.719, $11.072.194, $12.418.654.\n\n¿Qué inconsistencia presenta el flujo anterior?",
+    "o": [
+      "Falta agregar los aportes de capital.",
+      "Falta deducir las utilidades por entregar.",
+      "Falta agregar la depreciación de cada periodo.",
+      "Falta deducir los Pagos Provisionales Mensuales."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-57",
+    "y": 2024,
+    "n": 57,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-57.webp"],
+    "s": "Una empresa requiere conocer el tiempo de recuperación de su inversión, de acuerdo con los siguientes flujos de efectivo: Inversión inicial $50.000; Año 1 $12.000; Año 2 $13.000; Año 3 $9.000; Año 4 $15.000; Año 5 $16.000; Año 6 $17.000.\n\nConsiderando la información anterior, ¿en cuánto tiempo se recupera la inversión inicial?",
+    "o": ["1,69 años.", "3,12 años.", "4,06 años.", "7,06 años."],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-58",
+    "y": 2024,
+    "n": 58,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-58.webp"],
+    "s": "Un inversionista presenta interés en comprar acciones de una empresa que cotiza en la bolsa. Para tomar la decisión de inversión, requiere conocer el posicionamiento financiero en cuanto a deudas de la empresa en la que está interesado.\n\n¿Qué ratio debe ser presentado al inversionista para que conozca la situación de la empresa?",
+    "o": [
+      "Ratio de apalancamiento.",
+      "Ratio análisis de cobertura.",
+      "Ratio endeudamiento del Activo.",
+      "Ratio endeudamiento Patrimonial."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-59",
+    "y": 2024,
+    "n": 59,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-59.webp"],
+    "s": "¿Qué información debe analizar el área de finanzas de una empresa para aumentar la línea de crédito de un cliente?",
+    "o": [
+      "La cuenta por cobrar de clientes.",
+      "La cuenta por cobrar de deudores.",
+      "El auxiliar de la cuenta del deudor correspondiente.",
+      "El auxiliar de la cuenta del cliente correspondiente."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2024-60",
+    "y": 2024,
+    "n": 60,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2024-60.webp"],
+    "s": "Una empresa está en proceso de búsqueda de nuevos proveedores. El Departamento de Adquisiciones de la empresa está por concretar la alianza con una nueva empresa. Sin embargo, al momento en que el proveedor realiza la tramitación, el banco pone una objeción de inconsistencia sobre la carpeta tributaria de la nueva empresa, dado que el Registro del Contribuyente no es coincidente con los datos del resto de la información tributaria.\n\nDe acuerdo a estos antecedentes, ¿cuál es la información contable que falta en la carpeta tributaria y que deriva en la objeción de inconsistencia presentada?",
+    "o": [
+      "El RUT de la empresa.",
+      "Los estados de resultados.",
+      "La escritura de la empresa.",
+      "La descripción de bienes raíces y propiedades."
+    ],
+    "v": "ok"
   }
 ]
