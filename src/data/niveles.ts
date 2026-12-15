@@ -105,7 +105,6 @@ export const PROXIMAMENTE: Record<NivelId, string[]> = {
     "Agropecuaria (Vitivinícola)",
     "Asistencia en Geología",
     "Atención de Enfermería",
-    "Construcción",
     "Dibujo Técnico",
     "Metalurgia Extractiva",
     "Montaje Industrial",
