@@ -35,7 +35,7 @@
     "s": "Cuando se manipula el dicromato de amonio para obtener nitrógeno, óxido crómico y agua, ¿qué tipo de reacción química interviene?",
     "o": ["Síntesis.", "Combinación.", "Fermentación.", "Descomposición."],
     "g": "tqi-r2017-03",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2017-04",
@@ -104,7 +104,7 @@
     "s": "Lea la siguiente descripción y responda.\n\n«Permite separar dos líquidos no miscibles o un sólido de un líquido aprovechando sus diferentes densidades, actuando sobre este sistema la fuerza de gravedad».\n\n¿A qué método de separación corresponde la descripción anterior?",
     "o": ["Flotación.", "Levigación.", "Decantación.", "Centrifugación."],
     "g": "tqi-r2017-08",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2017-09",
@@ -152,7 +152,7 @@
       "La mantención de la muestra debe estar expuesta a una gran cantidad de aire."
     ],
     "g": "tqi-r2017-11",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2017-12",
@@ -190,7 +190,7 @@
     "s": "Lea el siguiente texto y responda.\n\nPara el transporte de pulpas secas es habitual contar con tanques en sumideros abiertos, donde la carcasa de la bomba queda montada directamente sobre la parte inferior del tanque.\n\n¿Qué tipo de bomba se debe utilizar en estos casos?",
     "o": ["Vertical.", "Horizontal.", "Sumergible.", "Vertical de sumidero."],
     "g": "tqi-r2017-14",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2017-15",
@@ -235,7 +235,7 @@
     "s": "¿Por medio de qué técnica instrumental se puede determinar la concentración de una muestra?",
     "o": ["Neutralización.", "Galvanoplastía.", "Permanganometría.", "Espectrofotometría."],
     "g": "tqi-r2017-17",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2017-18",
@@ -330,7 +330,7 @@
       "Se añade primero un cierto volumen de agua, luego se agrega el ácido y se afora con agua."
     ],
     "g": "tqi-r2017-23",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2017-24",
@@ -411,7 +411,7 @@
       "Análisis potenciométricos."
     ],
     "g": "tqi-r2017-29",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2017-30",
@@ -437,7 +437,9 @@
     "img": ["/ecep/eb-quimica-industrial-tp/q/2017-31.webp"],
     "v": "ok",
     "s": "En la industria del plástico, dependiendo del tipo de objeto a diseñar, se ocupan diversas resinas.\n\nPara elaborar un objeto de moldeo fácil, pero que sea resistente a las altas temperaturas, ¿qué resina se debe utilizar?",
-    "o": ["Poliéster.", "Alquídicas.", "Poliamidas.", "Poliuretanos."]
+    "o": ["Poliéster.", "Alquídicas.", "Poliamidas.", "Poliuretanos."],
+    "g": "tqi-r2017-31",
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2017-32",
@@ -695,7 +697,9 @@
       "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
       "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
       "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ]
+    ],
+    "g": "tqi-r2017-49",
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2017-50",
@@ -719,7 +723,9 @@
     "img": ["/ecep/eb-quimica-industrial-tp/q/2017-51.webp"],
     "v": "ok",
     "s": "Lea la siguiente descripción:\n\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.\n\n¿A qué fuente de energía se refiere la descripción anterior?",
-    "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."]
+    "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."],
+    "g": "tqi-r2017-51",
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2017-52",
@@ -874,7 +880,9 @@
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-01.webp"],
     "v": "ok",
     "s": "¿Mediante qué método se separa una mezcla de dos líquidos miscibles entre sí?",
-    "o": ["Centrifugación.", "Decantación.", "Sublimación.", "Destilación."]
+    "o": ["Centrifugación.", "Decantación.", "Sublimación.", "Destilación."],
+    "g": "tqi-r2018-01",
+    "rep": [2018, 2019]
   },
   {
     "id": "tqi-2018-02",
@@ -905,7 +913,7 @@
     "s": "Cuando se manipula el dicromato de amonio para obtener nitrógeno, óxido crómico y agua, ¿qué tipo de reacción química interviene?",
     "o": ["Síntesis.", "Combinación.", "Fermentación.", "Descomposición."],
     "g": "tqi-r2017-03",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2018-04",
@@ -965,7 +973,9 @@
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-07.webp"],
     "v": "ok",
     "s": "Si desea medir el peso de un cuerpo o realizar una medición de fuerza durante una fase determinada de un proceso de fabricación en la industria química, ¿qué instrumento se debe seleccionar?",
-    "o": ["Barómetro.", "Vacuómetro.", "Nanómetro.", "Dinamómetro."]
+    "o": ["Barómetro.", "Vacuómetro.", "Nanómetro.", "Dinamómetro."],
+    "g": "tqi-r2018-07",
+    "rep": [2018, 2019]
   },
   {
     "id": "tqi-2018-08",
@@ -979,7 +989,7 @@
     "s": "Lea la siguiente descripción y responda.\n\n«Permite separar dos líquidos no miscibles o un sólido de un líquido, aprovechando sus diferentes densidades y mediante el uso de la fuerza de gravedad».\n\n¿A qué método de separación corresponde la descripción anterior?",
     "o": ["Flotación.", "Levigación.", "Decantación.", "Centrifugación."],
     "g": "tqi-r2017-08",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2018-09",
@@ -1032,7 +1042,7 @@
       "La muestra debe estar expuesta a una gran cantidad de aire."
     ],
     "g": "tqi-r2017-11",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2018-12",
@@ -1075,7 +1085,7 @@
     "s": "Lea el siguiente texto y responda.\n\nPara el transporte de pulpas secas es habitual contar con tanques en sumideros abiertos, donde la carcasa de la bomba queda montada directamente sobre la parte inferior del tanque.\n\n¿Qué tipo de bomba se debe utilizar en estos casos?",
     "o": ["Vertical.", "Horizontal.", "Sumergible.", "Vertical de sumidero."],
     "g": "tqi-r2017-14",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2018-15",
@@ -1111,7 +1121,9 @@
       "Neutralizarlos y eliminarlos por el desagüe.",
       "Tratarlos mediante autoclave e incinerarlos.",
       "Disponer un sistema de recolección externo."
-    ]
+    ],
+    "g": "tqi-r2018-16",
+    "rep": [2018, 2019]
   },
   {
     "id": "tqi-2018-17",
@@ -1125,7 +1137,7 @@
     "s": "¿Por medio de qué técnica instrumental se puede determinar la concentración de una muestra?",
     "o": ["Neutralización.", "Galvanoplastía.", "Permanganometría.", "Espectrofotometría."],
     "g": "tqi-r2017-17",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2018-18",
@@ -1228,7 +1240,7 @@
       "Se añade primero un cierto volumen de agua, luego se agrega el ácido y se afora con agua."
     ],
     "g": "tqi-r2017-23",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2018-24",
@@ -1262,7 +1274,9 @@
       "Un ácido graso y agua.",
       "Un álcali y un ácido graso.",
       "Hidróxido de sodio y agua."
-    ]
+    ],
+    "g": "tqi-r2018-25",
+    "rep": [2018, 2019]
   },
   {
     "id": "tqi-2018-26",
@@ -1279,7 +1293,9 @@
       "Provienen solo de fuentes naturales.",
       "Son de bajo peso molecular.",
       "Son biodegradables."
-    ]
+    ],
+    "g": "tqi-r2018-26",
+    "rep": [2018, 2019]
   },
   {
     "id": "tqi-2018-27",
@@ -1327,7 +1343,7 @@
       "Análisis potenciométricos."
     ],
     "g": "tqi-r2017-29",
-    "rep": [2017, 2018]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2018-30",
@@ -1349,11 +1365,14 @@
     "n": 31,
     "a": "procesos-fabricacion",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-31.webp"],
-    "v": "ok",
+    "v": "corregida",
     "s": "En la industria del plástico, dependiendo del tipo de objeto a diseñar, se ocupan diversas resinas. Para elaborar un objeto de moldeo fácil, pero que sea resistente a las altas temperaturas, ¿qué resina se debe utilizar?",
-    "o": ["Poliéster.", "Alquídicas.", "Poliamidas.", "Poliuretanos."]
+    "o": ["Poliéster.", "Alquídicas.", "Poliamidas.", "Poliuretanos."],
+    "obs": "DeProfe cambió esta respuesta: las poliamidas (como el nylon) son resinas termoplásticas que se moldean con facilidad por inyección y, a diferencia del poliéster, las resinas alquídicas o los poliuretanos, mantienen una buena resistencia mecánica a temperaturas elevadas, por lo que la alternativa correcta es C, no la A de la planilla oficial.",
+    "g": "tqi-r2017-31",
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2018-32",
@@ -1468,7 +1487,9 @@
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-39.webp"],
     "v": "ok",
     "s": "¿Cuál es el tipo de bomba que se utiliza para el transporte de líquidos inflamables?",
-    "o": ["De engranaje sin protección.", "Antideflagrante.", "Neumática.", "Cinética."]
+    "o": ["De engranaje sin protección.", "Antideflagrante.", "Neumática.", "Cinética."],
+    "g": "tqi-r2018-39",
+    "rep": [2018, 2019]
   },
   {
     "id": "tqi-2018-40",
@@ -1513,7 +1534,9 @@
       "Con la velocidad del fluido.",
       "Con la variación de la energía cinética.",
       "Con la variación de la energía potencial."
-    ]
+    ],
+    "g": "tqi-r2018-43",
+    "rep": [2018, 2019]
   },
   {
     "id": "tqi-2018-43",
@@ -1542,7 +1565,9 @@
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-44.webp"],
     "v": "ok",
     "s": "Para analizar de manera rápida y confiable materias primas orgánicas, como monómeros (urea, estireno, fenol, varios metacrilatos de alquilo, divinilbenceno, etilenglicol, entre otros), ¿qué tipo de espectroscopía se debe aplicar?",
-    "o": ["UV.", "Raman.", "Visible.", "Fluorescente."]
+    "o": ["UV.", "Raman.", "Visible.", "Fluorescente."],
+    "g": "tqi-r2018-44",
+    "rep": [2018, 2019]
   },
   {
     "id": "tqi-2018-45",
@@ -1629,7 +1654,9 @@
       "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
       "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
       "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ]
+    ],
+    "g": "tqi-r2017-49",
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2018-50",
@@ -1658,7 +1685,9 @@
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-51.webp"],
     "v": "ok",
     "s": "Lea la siguiente descripción:\n\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.\n\n¿A qué fuente de energía se refiere la descripción anterior?",
-    "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."]
+    "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."],
+    "g": "tqi-r2017-51",
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tqi-2018-52",
@@ -1801,6 +1830,985 @@
       "El contexto laboral.",
       "El sector productivo.",
       "La competencia y sus dimensiones."
+    ]
+  },
+  {
+    "id": "tqi-2019-01",
+    "y": 2019,
+    "n": 1,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-01.webp"],
+    "v": "corregida",
+    "s": "¿Mediante qué método se separa una mezcla de dos líquidos miscibles entre sí?",
+    "o": ["Destilación.", "Centrifugación.", "Decantación.", "Sublimación."],
+    "g": "tqi-r2018-01",
+    "rep": [2018, 2019],
+    "obs": "DeProfe cambió esta respuesta: la sublimación es el paso directo de un sólido a gas, por lo que no permite separar una mezcla de dos líquidos miscibles; el método que sí lo logra, aprovechando la diferencia entre sus puntos de ebullición, es la destilación, por lo que la alternativa correcta es A, no la D de la planilla oficial."
+  },
+  {
+    "id": "tqi-2019-02",
+    "y": 2019,
+    "n": 2,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-02.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones señala la principal vía de entrada de los contaminantes químicos?",
+    "o": ["Digestiva.", "Parenteral.", "Acústica.", "Aérea."]
+  },
+  {
+    "id": "tqi-2019-03",
+    "y": 2019,
+    "n": 3,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-03.webp"],
+    "v": "ok",
+    "s": "Cuando se manipula el dicromato de amonio para obtener nitrógeno, óxido crómico y agua, ¿qué tipo de reacción química interviene?",
+    "o": ["Síntesis.", "Combinación.", "Fermentación.", "Descomposición."],
+    "g": "tqi-r2017-03",
+    "rep": [2017, 2018, 2019]
+  },
+  {
+    "id": "tqi-2019-04",
+    "y": 2019,
+    "n": 4,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-04.webp"],
+    "v": "ok",
+    "s": "Para eliminar o reducir la eliminación de contaminantes en la industria química, ¿sobre qué elemento se deben tomar medidas, en primer lugar?",
+    "o": [
+      "Sobre el receptor.",
+      "Sobre el foco emisor.",
+      "Sobre el medio de difusión.",
+      "Sobre el trabajador expuesto."
+    ]
+  },
+  {
+    "id": "tqi-2019-05",
+    "y": 2019,
+    "n": 5,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-05.webp"],
+    "v": "ok",
+    "s": "En la elaboración de barniz, ¿qué proceso es necesario para separar el polímero de la mezcla?",
+    "o": [
+      "Evaporar el solvente por completo.",
+      "Decantar el polímero y retirar el solvente.",
+      "Calentar la mezcla para sublimar el polímero.",
+      "Filtrar cuidadosamente el polímero disuelto."
+    ]
+  },
+  {
+    "id": "tqi-2019-06",
+    "y": 2019,
+    "n": 6,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-06.webp"],
+    "v": "ok",
+    "s": "La cromatografía líquida de alta resolución (HPLC) es un tipo de cromatografía en columna en la que, por acción de una bomba, se hace pasar una mezcla de compuestos en un sistema disolvente. Las columnas más empleadas son las de fase reversa.\n\nEn la determinación de compuestos por HPLC con el empleo de columnas de fase reversa, ¿cuál de las siguientes condiciones se cumple?",
+    "o": [
+      "La polaridad de la fase móvil sea igual a la de la fase estacionaria.",
+      "La polaridad del analito sea igual a la de la fase móvil.",
+      "Los compuestos hidrófobos eluyen primero.",
+      "Los compuestos hidrófobos eluyen más tarde."
+    ]
+  },
+  {
+    "id": "tqi-2019-07",
+    "y": 2019,
+    "n": 7,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-07.webp"],
+    "v": "ok",
+    "s": "Si desea medir el peso de un cuerpo o realizar una medición de fuerza durante una fase determinada de un proceso de fabricación en la industria química, ¿qué instrumento se debe seleccionar?",
+    "o": ["Barómetro.", "Vacuómetro.", "Nanómetro.", "Dinamómetro."],
+    "g": "tqi-r2018-07",
+    "rep": [2018, 2019]
+  },
+  {
+    "id": "tqi-2019-08",
+    "y": 2019,
+    "n": 8,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-08.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción y responda.\n\n«Permite separar dos líquidos no miscibles o un sólido de un líquido, aprovechando sus diferentes densidades y mediante el uso de la fuerza de gravedad».\n\n¿A qué método de separación corresponde la descripción anterior?",
+    "o": ["Flotación.", "Levigación.", "Decantación.", "Centrifugación."],
+    "g": "tqi-r2017-08",
+    "rep": [2017, 2018, 2019]
+  },
+  {
+    "id": "tqi-2019-09",
+    "y": 2019,
+    "n": 9,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-09.webp"],
+    "v": "ok",
+    "s": "La mezcla nítrico-perclórico suele utilizarse para destruir la materia orgánica antes de proceder a la determinación de una muestra.\n\nEn este proceso, ¿cómo debe añadirse el ácido perclórico?",
+    "o": [
+      "Junto con el ácido nítrico.",
+      "Cuando la muestra está fría.",
+      "Indirectamente sobre muestras orgánicas.",
+      "Después del ácido nítrico, en poca cantidad."
+    ]
+  },
+  {
+    "id": "tqi-2019-10",
+    "y": 2019,
+    "n": 10,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-10.webp"],
+    "v": "ok",
+    "s": "Se denomina espectro electromagnético a la radiación electromagnética que emite o absorbe una sustancia.\n\n¿Cuál es la región del espectro electromagnético que da información atómica del producto a analizar?",
+    "o": ["Visible.", "Rayos X.", "Infrarrojo.", "Rayos gamma."]
+  },
+  {
+    "id": "tqi-2019-11",
+    "y": 2019,
+    "n": 11,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-11.webp"],
+    "v": "ok",
+    "s": "A la hora de almacenar la muestra de una sustancia líquida que tiene contenido biológico, ¿qué medida debe considerarse para mantenerla en buenas condiciones?",
+    "o": [
+      "La muestra debe estar a 4 °C.",
+      "La muestra debe estar congelada.",
+      "La muestra debe estar en contacto con humedades extremas.",
+      "La muestra debe estar expuesta a una gran cantidad de aire."
+    ],
+    "g": "tqi-r2017-11",
+    "rep": [2017, 2018, 2019]
+  },
+  {
+    "id": "tqi-2019-12",
+    "y": 2019,
+    "n": 12,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-12.webp"],
+    "v": "ok",
+    "s": "Según los puntos de ebullición de cada sustancia, ¿qué factor modifica el grado de separación producido por una destilación?",
+    "o": ["Masa.", "Volumen.", "Concentración.", "Presión de vapor."]
+  },
+  {
+    "id": "tqi-2019-13",
+    "y": 2019,
+    "n": 13,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-13.webp"],
+    "v": "ok",
+    "s": "Para asegurar una larga vida útil, el tratamiento de aguas de caldera es fundamental. En efecto, ¿qué beneficio principal consigue este proceso?",
+    "o": [
+      "Controlar el pH.",
+      "Remover iones de sodio.",
+      "Remover sólidos suspendidos.",
+      "Evitar corrosión e incrustaciones."
+    ]
+  },
+  {
+    "id": "tqi-2019-14",
+    "y": 2019,
+    "n": 14,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-14.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente texto y responda.\n\nPara el transporte de pulpas secas es habitual contar con tanques en sumideros abiertos, donde la carcasa de la bomba queda montada directamente sobre la parte inferior del tanque.\n\n¿Qué tipo de bomba se debe utilizar en estos casos?",
+    "o": ["Vertical.", "Horizontal.", "Sumergible.", "Vertical de sumidero."],
+    "g": "tqi-r2017-14",
+    "rep": [2017, 2018, 2019]
+  },
+  {
+    "id": "tqi-2019-15",
+    "y": 2019,
+    "n": 15,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-15.webp"],
+    "v": "ok",
+    "s": "La bomba centrífuga es una máquina que tiene la función de generar el movimiento de los fluidos desde un punto a otro de algún proceso.\n\n¿Cuál es una característica que deben tener los fluidos procesados por estas bombas?",
+    "o": [
+      "Alta densidad.",
+      "Baja viscosidad.",
+      "Porcentajes de partículas superiores al 8%.",
+      "Mezclas líquido-gas con no más del 50% en volumen de gas."
+    ]
+  },
+  {
+    "id": "tqi-2019-16",
+    "y": 2019,
+    "n": 16,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-16.webp"],
+    "v": "ok",
+    "s": "La eliminación de desechos y recuperación de material en un laboratorio son procesos de alta importancia debido a los riesgos para las personas y el medioambiente. Por lo anterior, ¿cuál es un procedimiento seguro para eliminar desechos que contienen microorganismos?",
+    "o": [
+      "Envasarlos en contenedores rotulados.",
+      "Neutralizarlos y eliminarlos por el desagüe.",
+      "Tratarlos mediante autoclave e incinerarlos.",
+      "Disponer un sistema de recolección externo."
+    ],
+    "g": "tqi-r2018-16",
+    "rep": [2018, 2019]
+  },
+  {
+    "id": "tqi-2019-17",
+    "y": 2019,
+    "n": 17,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-17.webp"],
+    "v": "ok",
+    "s": "¿Por medio de qué técnica instrumental se puede determinar la concentración de una muestra?",
+    "o": ["Neutralización.", "Galvanoplastía.", "Permanganometría.", "Espectrofotometría."],
+    "g": "tqi-r2017-17",
+    "rep": [2017, 2018, 2019]
+  },
+  {
+    "id": "tqi-2019-18",
+    "y": 2019,
+    "n": 18,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-18.webp"],
+    "v": "ok",
+    "s": "Si mientras está en funcionamiento, el motor de una bomba presenta ruido, vibración, calor y olor excesivo, ¿qué falla puede estar presentando este equipo?",
+    "o": [
+      "Exceso de alineación del eje.",
+      "Falla en las mangueras.",
+      "Cavitación de la bomba.",
+      "Desgaste del rotor."
+    ]
+  },
+  {
+    "id": "tqi-2019-19",
+    "y": 2019,
+    "n": 19,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-19.webp"],
+    "v": "ok",
+    "s": "En los laboratorios químicos industriales se utilizan reactivos peligrosos y se debe cumplir con las normas en su manipulación. Entre estos están las sustancias comburentes.\n\n¿Cuál de las siguientes definiciones corresponde a estas sustancias?",
+    "o": [
+      "Sustancias y preparados que, en contacto con otros, particularmente con los productos inflamables, originan una reacción fuertemente exotérmica.",
+      "Sustancias y productos químicos cuyo punto de ignición es inferior a 0°C y su punto de ebullición inferior o igual a 35°C.",
+      "Sustancias y preparados que, en contacto con el agua y el aire húmedo, desprendan gases inflamables en cantidades peligrosas.",
+      "Sustancias y preparados que pueden explosionar bajo el efecto de una llama."
+    ]
+  },
+  {
+    "id": "tqi-2019-20",
+    "y": 2019,
+    "n": 20,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-20.webp"],
+    "v": "ok",
+    "s": "¿Cuál es una característica de los catalizadores usados en la obtención de biodiesel?",
+    "o": [
+      "Permiten obtener un mayor porcentaje de etanol en los biocombustibles.",
+      "Intervienen en la reacción generando productos menos contaminantes.",
+      "Realizan cambios en la velocidad de reacción sin contaminar el producto.",
+      "Generan diversos tipos de combustibles para el transporte y calefacción doméstica."
+    ]
+  },
+  {
+    "id": "tqi-2019-21",
+    "y": 2019,
+    "n": 21,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-21.webp"],
+    "v": "ok",
+    "s": "¿Qué opción señala correctamente las reacciones que afectan a la cerámica cuando es sometida a alta temperatura durante la cocción?",
+    "o": [
+      "Se produce absorción y emisión de energía.",
+      "Se produce desprendimiento de energía.",
+      "Se producen contracciones.",
+      "Se produce deformación."
+    ]
+  },
+  {
+    "id": "tqi-2019-22",
+    "y": 2019,
+    "n": 22,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-22.webp"],
+    "v": "ok",
+    "s": "La calidad en el muestreo de materias primas garantiza que estas cumplan con las especificaciones requeridas para su utilización en el proceso productivo.\n\n¿Cuál de las siguientes afirmaciones corresponde de manera más exacta a la aplicación de normas de calidad en el muestreo de materias primas?",
+    "o": [
+      "Se deben establecer las normas para la aceptación de las materias primas.",
+      "Se deben establecer los procedimientos para las especificaciones de calidad de la materia prima.",
+      "Se deben establecer procedimientos para la recepción, inspección o control, selección y manejo de la materia prima.",
+      "Se deben establecer las normas para medir y registrar con precisión variables e indicadores de los diferentes métodos de análisis de la materia prima."
+    ]
+  },
+  {
+    "id": "tqi-2019-23",
+    "y": 2019,
+    "n": 23,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-23.webp"],
+    "v": "ok",
+    "s": "Entre las técnicas de preparación de una muestra existe la digestión ácida, en la que se debe preparar una solución concentrada de ácido.\n¿Cuál es el proceso correcto de preparar esta solución de manera segura?",
+    "o": [
+      "Se agrega agua y ácido al mismo tiempo para, posteriormente, aforar con ácido.",
+      "Se añade primero un cierto volumen de ácido y luego se afora con agua destilada.",
+      "Se agrega agua y ácido al mismo tiempo para, posteriormente, aforar con agua destilada.",
+      "Se añade primero un cierto volumen de agua, luego se agrega el ácido y se afora con agua."
+    ],
+    "g": "tqi-r2017-23",
+    "rep": [2017, 2018, 2019]
+  },
+  {
+    "id": "tqi-2019-24",
+    "y": 2019,
+    "n": 24,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-24.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente información y responda.\n\nEl proceso de lixiviación líquido-líquido separa dos sustancias miscibles entre sí por medio de una tercera sustancia. La transferencia del componente disuelto se puede mejorar por la adición de agentes “formadores de complejos”.\n\nEn este contexto, ¿cuál de las siguientes opciones señala una condición que este disolvente debe tener?",
+    "o": [
+      "Capacidad de disolver el soluto, en presencia del diluyente.",
+      "Densidad de extracto y refinado similares.",
+      "Alta tensión interfacial.",
+      "Alta viscosidad."
+    ]
+  },
+  {
+    "id": "tqi-2019-25",
+    "y": 2019,
+    "n": 25,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-25.webp"],
+    "v": "ok",
+    "s": "¿Cuáles son las materias primas que se necesitan para el proceso de saponificación?",
+    "o": [
+      "Un ácido y una base.",
+      "Un ácido graso y agua.",
+      "Un álcali y un ácido graso.",
+      "Hidróxido de sodio y agua."
+    ],
+    "g": "tqi-r2018-25",
+    "rep": [2018, 2019]
+  },
+  {
+    "id": "tqi-2019-26",
+    "y": 2019,
+    "n": 26,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-26.webp"],
+    "v": "ok",
+    "s": "La materia está formada por moléculas que pueden ser de tamaño normal o gigantes. Estas últimas son llamadas polímeros. ¿Cuál es una característica de estas moléculas?",
+    "o": [
+      "Tienen una gran resistencia mecánica.",
+      "Provienen solo de fuentes naturales.",
+      "Son de bajo peso molecular.",
+      "Son biodegradables."
+    ],
+    "g": "tqi-r2018-26",
+    "rep": [2018, 2019]
+  },
+  {
+    "id": "tqi-2019-27",
+    "y": 2019,
+    "n": 27,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-27.webp"],
+    "v": "ok",
+    "s": "Para recubrir un objeto con una pintura electrostática se carga la pieza que se desea recubrir y se hacen chocar contra ellas las partículas de una pintura.\n\n¿De qué material debe ser la pieza para aplicar la técnica descrita?",
+    "o": ["Vidrio.", "Metal.", "Plástico.", "Cerámica."]
+  },
+  {
+    "id": "tqi-2019-28",
+    "y": 2019,
+    "n": 28,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-28.webp"],
+    "v": "ok",
+    "s": "En la industria química, ¿cuál es la base a emplear en la obtención de jabón líquido?",
+    "o": [
+      "Hidróxido de potasio con agua.",
+      "Hidróxido de sodio con agua.",
+      "Hidróxido de potasio y sodio en partes iguales.",
+      "Hidróxido de potasio e hidróxido de sodio con aditivos."
+    ]
+  },
+  {
+    "id": "tqi-2019-29",
+    "y": 2019,
+    "n": 29,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-29.webp"],
+    "v": "ok",
+    "s": "Existen algunas técnicas de laboratorio que facilitan la identificación de un gran número de compuestos orgánicos específicos presentes en el agua y en el agua residual, ¿qué técnica de laboratorio permite identificar un compuesto orgánico en agua?",
+    "o": [
+      "Fotometría.",
+      "Análisis con rayos x.",
+      "Espectrometría de masas.",
+      "Análisis potenciométricos."
+    ],
+    "g": "tqi-r2017-29",
+    "rep": [2017, 2018, 2019]
+  },
+  {
+    "id": "tqi-2019-30",
+    "y": 2019,
+    "n": 30,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-30.webp"],
+    "v": "ok",
+    "s": "¿Qué método de separación se utiliza para obtener crema, materia prima en la elaboración industrial de mantequilla?",
+    "o": ["Decantación.", "Cristalización.", "Centrifugación.", "Destilación fraccionada."]
+  },
+  {
+    "id": "tqi-2019-31",
+    "y": 2019,
+    "n": 31,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-31.webp"],
+    "v": "ok",
+    "s": "En la industria del plástico, dependiendo del tipo de objeto a diseñar, se ocupan diversas resinas.\n\nPara elaborar un objeto de moldeo fácil, pero que sea resistente a las altas temperaturas, ¿qué resina se debe utilizar?",
+    "o": ["Poliéster.", "Alquídicas.", "Poliamidas.", "Poliuretanos."],
+    "g": "tqi-r2017-31",
+    "rep": [2017, 2018, 2019]
+  },
+  {
+    "id": "tqi-2019-32",
+    "y": 2019,
+    "n": 32,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-32.webp"],
+    "v": "ok",
+    "s": "En el contexto de la aplicación de medidas de seguridad en la industria química señale, ¿qué son las fichas de seguridad de un agente químico?",
+    "o": [
+      "Instrucciones de uso y características de los productos químicos.",
+      "Acreditaciones de la no peligrosidad del producto químico utilizado.",
+      "La evaluación del elaborador de productos químicos para el usuario.",
+      "Certificaciones de conformidad del proceso y del producto químico obtenido."
+    ]
+  },
+  {
+    "id": "tqi-2019-33",
+    "y": 2019,
+    "n": 33,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-33.webp"],
+    "v": "ok",
+    "s": "De las siguientes opciones, ¿cuál indica un procedimiento correcto frente a derrames accidentales en un laboratorio que contiene reactivos químicos?",
+    "o": [
+      "Los sólidos y líquidos se deben tratar por igual y recoger al mismo tiempo.",
+      "Los materiales derramados se deben retirar con aserrín u otro producto secante.",
+      "Los sólidos se deben retirar por barrido y los líquidos con materiales inertes.",
+      "Los sólidos se deben recoger por aspiración y los líquidos con materiales absorbentes."
+    ]
+  },
+  {
+    "id": "tqi-2019-34",
+    "y": 2019,
+    "n": 34,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-34.webp"],
+    "v": "ok",
+    "s": "En la realización de muestras de materiales sólidos y líquidos, ¿en cuál de estos casos se obtiene una muestra representativa de todo el material?",
+    "o": [
+      "En sólidos, en una muestra de partículas del mismo tamaño.",
+      "En líquidos, tomando la muestra en puntos superficiales.",
+      "En sólidos, asegurando que la muestra sea heterogénea.",
+      "En líquidos, en una muestra homogénea."
+    ]
+  },
+  {
+    "id": "tqi-2019-35",
+    "y": 2019,
+    "n": 35,
+    "a": "procesos-fabricacion",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-35.webp"],
+    "v": "ok",
+    "s": "Observe la imagen y responda.\n\nSi en la torre de destilación que se observa en la imagen se daña el sistema de calentamiento, impidiendo que la temperatura alcance los 250°C, ¿qué componentes se deberían separar?",
+    "o": [
+      "Diésel y gasolina.",
+      "Gasolina y queroseno.",
+      "Aceites ligeros y diésel.",
+      "Aceites pesados y parafina."
+    ],
+    "pre": "Observe la imagen y responda.",
+    "ie": ["/ecep/eb-quimica-industrial-tp/f/2019-35.webp"]
+  },
+  {
+    "id": "tqi-2019-36",
+    "y": 2019,
+    "n": 36,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-36.webp"],
+    "v": "ok",
+    "s": "En un laboratorio químico, ¿qué medidas de seguridad se deben aplicar cuando se utilizan sustancias como el amoniaco?",
+    "o": [
+      "Usar campanas de extracción.",
+      "Trabajar con las ventanas abiertas.",
+      "Contar con un sistema de refrigeración.",
+      "Utilizar ventiladores que minimicen la concentración de los gases."
+    ]
+  },
+  {
+    "id": "tqi-2019-37",
+    "y": 2019,
+    "n": 37,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-37.webp"],
+    "v": "ok",
+    "s": "Lea el caso y responda.\n\nEn un laboratorio, al pesar hidróxido de sodio (NaOH), el analista tomó del frasco mayor cantidad de la necesaria para el proceso que debía realizar.\n\n¿Qué se recomienda hacer con la cantidad de reactivo sobrante?",
+    "o": [
+      "Botarlo al desagüe para eliminarlo.",
+      "Devolverlo al recipiente de origen para reutilizarlo.",
+      "Desecharlo junto con los demás químicos sobrantes.",
+      "Reservarlo en otro recipiente para utilizarlo posteriormente."
+    ]
+  },
+  {
+    "id": "tqi-2019-38",
+    "y": 2019,
+    "n": 38,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-38.webp"],
+    "v": "ok",
+    "s": "¿Qué fenómeno ocurre si la cocción de cerámica se realiza en hornos no muflados?",
+    "o": [
+      "Mejoran los coeficientes de transporte de calor.",
+      "Aumenta la duración del ciclo de cocción.",
+      "Disminuye la flexibilidad del producto.",
+      "Aumenta el consumo energético."
+    ]
+  },
+  {
+    "id": "tqi-2019-39",
+    "y": 2019,
+    "n": 39,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-39.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el tipo de bomba que se utiliza para el transporte de líquidos inflamables?",
+    "o": ["De engranaje sin protección.", "Antideflagrante.", "Neumática.", "Cinética."],
+    "g": "tqi-r2018-39",
+    "rep": [2018, 2019]
+  },
+  {
+    "id": "tqi-2019-40",
+    "y": 2019,
+    "n": 40,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-40.webp"],
+    "v": "ok",
+    "s": "En los equipos de impulsión de las plantas químicas, se debe observar el nivel y apariencia del aceite en los depósitos de lubricante de la bomba y del motor para determinar si está funcionando todo correctamente. En estas revisiones, ¿qué significa si el aceite presenta una apariencia “lechosa”?",
+    "o": [
+      "Está contaminado con vapor.",
+      "Está contaminado con humedad.",
+      "Está contaminado con materia orgánica.",
+      "Está contaminado con compuestos poliméricos."
+    ]
+  },
+  {
+    "id": "tqi-2019-41",
+    "y": 2019,
+    "n": 41,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-41.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones presenta una definición correcta para sustancias tóxicas, presentes en un laboratorio químico?",
+    "o": [
+      "Son sustancias y preparados que, por inhalación, ingestión o penetración cutánea puedan ocasionar riesgos graves, agudos o crónicos e incluso la muerte.",
+      "Son sustancias que en contacto con otras se inflaman y producen una reacción exotérmica.",
+      "Son sustancias y preparados que generan daños graves al medioambiente.",
+      "Son sustancias y preparados que pueden explosionar bajo el efecto de una llama."
+    ]
+  },
+  {
+    "id": "tqi-2019-42",
+    "y": 2019,
+    "n": 42,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-42.webp"],
+    "v": "ok",
+    "s": "En los diversos procesos de fabricación de una planta química, en términos generales, ¿para qué se utiliza una bomba hidráulica?",
+    "o": [
+      "Para mover el fluido de una zona de mayor altitud a otra de menor altitud.",
+      "Para mover el fluido de una zona de mayor presión a otra de menor presión.",
+      "Para disminuir la presión de un líquido añadiendo energía al sistema hidráulico.",
+      "Para transformar la energía con la que funciona en energía del fluido que intenta mover."
+    ]
+  },
+  {
+    "id": "tqi-2019-43",
+    "y": 2019,
+    "n": 43,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-43.webp"],
+    "v": "ok",
+    "s": "Un medidor de flujo, ¿con qué variable relaciona el caudal?",
+    "o": [
+      "Con el área de la cañería.",
+      "Con la velocidad del fluido.",
+      "Con la variación de la energía cinética.",
+      "Con la variación de la energía potencial."
+    ],
+    "g": "tqi-r2018-43",
+    "rep": [2018, 2019]
+  },
+  {
+    "id": "tqi-2019-44",
+    "y": 2019,
+    "n": 44,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-44.webp"],
+    "v": "ok",
+    "s": "Para analizar de manera rápida y confiable materias primas orgánicas, como monómeros (urea, estireno, fenol, varios metacrilatos de alquilo, divinilbenceno, etilenglicol, entre otros), ¿qué tipo de espectroscopía se debe aplicar?",
+    "o": ["UV.", "Raman.", "Visible.", "Fluorescente."],
+    "g": "tqi-r2018-44",
+    "rep": [2018, 2019]
+  },
+  {
+    "id": "tqi-2019-45",
+    "y": 2019,
+    "n": 45,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-45.webp"],
+    "v": "ok",
+    "s": "Si se tiene un frasco de reactivo sólido desconocido en un laboratorio, ¿qué parámetro físico se debe utilizar para identificar la naturaleza del compuesto?",
+    "o": ["Densidad.", "Solubilidad.", "Temperatura de fusión.", "Temperatura de ebullición."]
+  },
+  {
+    "id": "tqi-2019-46",
+    "y": 2019,
+    "n": 46,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-46.webp"],
+    "v": "ok",
+    "s": "¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
+    "o": [
+      "Tiene una inversión inicial de bajo costo.",
+      "Tiene posibilidades de ser almacenada.",
+      "Se obtiene de fuentes naturales virtualmente inagotables.",
+      "Su implementación tiene un bajo impacto en la biodiversidad."
+    ]
+  },
+  {
+    "id": "tqi-2019-47",
+    "y": 2019,
+    "n": 47,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-47.webp"],
+    "v": "ok",
+    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
+    "o": [
+      "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
+      "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
+      "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
+      "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
+    ]
+  },
+  {
+    "id": "tqi-2019-48",
+    "y": 2019,
+    "n": 48,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-48.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes Objetivos de Aprendizaje responde en su formulación a un enfoque en competencias laborales?",
+    "o": [
+      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y semi-industriales para confeccionar prendas de vestir.",
+      "Aplicar técnicas de alimentación y pesaje en planteles pecuarios con fines productivos, según la especie, el sistema y el destino de la producción.",
+      "Realizar mantenimiento básico, limpieza, lubricado y reemplazo de elementos fungibles, a diferentes tipos de máquinas de impresión y postimpresión.",
+      "Mantener las condiciones higiénicas y de funcionamiento de la infraestructura, utensilios y equipos manuales, mecánicos, eléctricos y electrónicos utilizados en la elaboración gastronómica."
+    ]
+  },
+  {
+    "id": "tqi-2019-49",
+    "y": 2019,
+    "n": 49,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-49.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
+    "o": [
+      "Realiza mantención de una estación monousuario para potenciar su rendimiento de acuerdo con requerimientos de usabilidad, manuales técnicos y normativa vigente.",
+      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
+      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
+      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
+    ],
+    "g": "tqi-r2017-49",
+    "rep": [2017, 2018, 2019]
+  },
+  {
+    "id": "tqi-2019-50",
+    "y": 2019,
+    "n": 50,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-50.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la Ley N° 16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
+    "o": [
+      "La Dirección del Trabajo.",
+      "La Mutual de Seguridad correspondiente.",
+      "La Superintendencia de Seguridad Social.",
+      "El Comité Paritario de Higiene y Seguridad de la empresa."
+    ]
+  },
+  {
+    "id": "tqi-2019-51",
+    "y": 2019,
+    "n": 51,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-51.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción:\n\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.\n\n¿A qué fuente de energía se refiere la descripción anterior?",
+    "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."],
+    "g": "tqi-r2017-51",
+    "rep": [2017, 2018, 2019]
+  },
+  {
+    "id": "tqi-2019-52",
+    "y": 2019,
+    "n": 52,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-52.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las bases curriculares de la Formación Diferenciada Técnico Profesional, ¿qué elemento deben contener los objetivos de aprendizaje que configuran el perfil de egreso de cada especialidad?",
+    "o": [
+      "Los criterios de evaluación para medir las competencias técnicas.",
+      "Las competencias genéricas requeridas para el mundo laboral y las técnicas propias de la especialidad.",
+      "Los procedimientos para lograr competencias y los medios de verificación que lo demuestran.",
+      "Los conocimientos y capacidades que debe tener un(a) estudiante de una determinada especialidad."
+    ]
+  },
+  {
+    "id": "tqi-2019-53",
+    "y": 2019,
+    "n": 53,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-53.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones presenta un beneficio de la contextualización didáctica para el proceso de aprendizaje de los estudiantes?",
+    "o": [
+      "Permite establecer un marco temporal mínimo necesario para el logro de los aprendizajes.",
+      "Permite transformar los programas de estudios a unidades significativas de los procesos de enseñanza-aprendizaje.",
+      "Permite complementar los programas de estudios de acuerdo al requerimiento del entorno del establecimiento educativo.",
+      "Permite adaptar aprendizajes esperados y criterios de evaluación en función de las características socioeducativas de los estudiantes."
+    ]
+  },
+  {
+    "id": "tqi-2019-54",
+    "y": 2019,
+    "n": 54,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-54.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción:\n\nMetodología en la que los estudiantes elaboran un diagnóstico de aquello que desconocen y buscan aprender; fomenta el trabajo colaborativo y permite construir conocimiento de diferentes áreas.\n\n¿A qué estrategia metodológica se refiere el texto anterior?",
+    "o": [
+      "Aprendizaje basado en problemas.",
+      "Estudio de casos para el aprendizaje.",
+      "Uso de texto guía para el aprendizaje.",
+      "Aprendizaje basado en simulación."
+    ]
+  },
+  {
+    "id": "tqi-2019-55",
+    "y": 2019,
+    "n": 55,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-55.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la Gestión e Implementación del Currículum de la Educación Media Técnico Profesional, el proceso de diseño de actividades de evaluación contempla varias etapas consecutivas.\n\n¿En qué momento del diseño se selecciona la estrategia de evaluación?",
+    "o": [
+      "Después de definir indicadores de evaluación.",
+      "Después de definir el objetivo de la evaluación.",
+      "Después de revisar la matriz de análisis didáctico.",
+      "Después de identificar los elementos de competencias clave."
+    ]
+  },
+  {
+    "id": "tqi-2019-56",
+    "y": 2019,
+    "n": 56,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-56.webp"],
+    "v": "ok",
+    "s": "En el año 2001 se instauró el Plan Integral de Seguridad Escolar.\n\n¿Cuáles fueron los elementos de mejora introducidos en el Plan Integral de Seguridad Escolar, respecto de planes anteriores?",
+    "o": [
+      "Otorga responsabilidad de los procedimientos a los profesores de Educación Física.",
+      "Entrega atribuciones a los directores de complejos educacionales para tomar decisiones en situaciones de crisis.",
+      "Permite formular planes y programas de prevención, de acuerdo a las distintas realidades de cada establecimiento educacional.",
+      "Se incluyen pautas y protocolos comunes a todos los establecimientos educacionales, independiente de las zonas geográficas en que se encuentren."
+    ]
+  },
+  {
+    "id": "tqi-2019-57",
+    "y": 2019,
+    "n": 57,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-57.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las recomendaciones que entrega la ONEMI, si un docente está trabajando en el taller con sus estudiantes, ¿qué acción debe realizar este docente <u>durante</u> un sismo fuerte?",
+    "o": [
+      "Bajar objetos peligrosos a nivel del suelo.",
+      "Evacuar a los estudiantes hacia una zona segura.",
+      "Contabilizar a los estudiantes que se encuentran en el lugar.",
+      "Cortar la energía de máquinas o equipos que se estén utilizando."
+    ]
+  },
+  {
+    "id": "tqi-2019-58",
+    "y": 2019,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-58.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las orientaciones para la gestión e implementación del currículum de la FDTP, ¿cuál es la <u>primera</u> tarea a realizar por los docentes para la apropiación del currículum?",
+    "o": [
+      "Ejecutar un diagnóstico escolar.",
+      "Efectuar una contextualización curricular.",
+      "Formalizar el proceso de gestión curricular.",
+      "Realizar un análisis comprensivo del currículum."
+    ]
+  },
+  {
+    "id": "tqi-2019-59",
+    "y": 2019,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-59.webp"],
+    "v": "ok",
+    "s": "En un establecimiento educacional se desarrollaron adecuaciones curriculares consistentes en incluir variables propias del contexto laboral de la especialidad.\n\n¿Qué principio curricular permite este tipo de decisiones?",
+    "o": [
+      "Relevancia Curricular.",
+      "Pertinencia Curricular.",
+      "Progresión Curricular.",
+      "Factibilidad Curricular."
+    ]
+  },
+  {
+    "id": "tqi-2019-60",
+    "y": 2019,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-60.webp"],
+    "v": "ok",
+    "s": "En un liceo, la profesora solicita a los estudiantes que realicen una investigación bibliográfica con fuentes digitales y actualizadas. Los y las estudiantes deben señalar la fuente, según las indicaciones de la profesora.\n\n¿Qué indicaciones debe dar la docente para que los y las estudiantes resguarden la validez de la fuente seleccionada?",
+    "o": [
+      "La fuente debe provenir de redes sociales con autor conocido.",
+      "La fuente debe ser de páginas web visitadas por un alto número de usuarios.",
+      "La fuente debe ser de páginas web internacionales y preferentemente en inglés.",
+      "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet."
     ]
   }
 ]
