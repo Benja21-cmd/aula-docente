@@ -90,6 +90,12 @@ export const EBS: EbsInfo[] = [
     avisoPruebas:
       "No hay prueba 2021 porque es exactamente la misma de 2020: mismo cuadernillo y mismas claves.",
   },
+  {
+    id: "quimica-industrial-tp",
+    slug: "quimica-industrial-tp",
+    prefijo: "tqi",
+    explicaciones: true,
+  },
   { id: "lenguaje-basica", slug: "lenguaje", prefijo: "ebl", explicaciones: true },
   { id: "matematica-basica", slug: "matematica", prefijo: "ebm", explicaciones: true },
   { id: "ciencias-basica", slug: "ciencias", prefijo: "ebc", explicaciones: true },

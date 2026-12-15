@@ -84,6 +84,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 390, desde: 2017, hasta: 2024, ejes: 5 },
   },
   {
+    id: "quimica-industrial-tp",
+    name: "Química Industrial",
+    short: "Química Ind.",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 60, desde: 2017, hasta: 2017, ejes: 5 },
+  },
+  {
     id: "electricidad-tp",
     name: "Electricidad",
     short: "Electricidad",

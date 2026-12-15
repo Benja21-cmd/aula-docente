@@ -54,7 +54,15 @@ describe("Specialty content", () => {
       // Tecnología de Media se rindió por última vez en 2023.
       // Mecánica de Aeronaves solo cuenta con pruebas oficiales hasta el año 2021.
       expect(c.anios.at(-1)).toBe(
-        prefijo === "mte" ? 2022 : prefijo === "mae" ? 2021 : prefijo === "tte" ? 2017 : 2024,
+        prefijo === "mte"
+          ? 2022
+          : prefijo === "mae"
+            ? 2021
+            : prefijo === "tte"
+              ? 2017
+              : prefijo === "tqi"
+                ? 2017 // Química Industrial: años restantes en carga progresiva.
+                : 2024,
       );
       expect(c.specialty?.resumen).toEqual({
         preguntas: c.puntuables.length,

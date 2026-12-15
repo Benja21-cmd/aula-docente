@@ -40,6 +40,7 @@ import bancoMinera from "./ebs/explotacion-minera-tp/banco.json";
 import bancoAlimentos from "./ebs/alimentos-tp/banco.json";
 import bancoElectronica from "./ebs/electronica-tp/banco.json";
 import bancoContabilidad from "./ebs/contabilidad-tp/banco.json";
+import bancoQuimicaIndustrial from "./ebs/quimica-industrial-tp/banco.json";
 import bancoAtencionParvulos from "./ebs/atencion-parvulos-tp/banco.json";
 import bancoConectividadRedes from "./ebs/conectividad-redes-tp/banco.json";
 import bancoConstruccionesMetalicas from "./ebs/construcciones-metalicas-tp/banco.json";
@@ -94,6 +95,10 @@ const explicacionesElectricidad = import.meta.glob<Record<string, string>>(
 );
 const explicacionesContabilidad = import.meta.glob<Record<string, string>>(
   "./ebs/contabilidad-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesQuimicaIndustrial = import.meta.glob<Record<string, string>>(
+  "./ebs/quimica-industrial-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
 const explicacionesRrhh = import.meta.glob<Record<string, string>>("./rh/explicaciones/*.json", {
@@ -267,6 +272,11 @@ function revisar(nombre: string, banco: Banco, archivos: Record<string, Record<s
 
 revisar("Explicaciones Electricidad TP", bancoElectricidad as Banco, explicacionesElectricidad);
 revisar("Explicaciones Contabilidad TP", bancoContabilidad as Banco, explicacionesContabilidad);
+revisar(
+  "Explicaciones Química Industrial TP",
+  bancoQuimicaIndustrial as Banco,
+  explicacionesQuimicaIndustrial,
+);
 revisar(
   "Explicaciones Muebles y Terminaciones en Madera TP",
   bancoMuebles as Banco,
@@ -644,6 +654,22 @@ describe("Cobertura Matemática", () => {
 describe("Cobertura Contabilidad TP", () => {
   const ids = new Set(Object.values(explicacionesContabilidad).flatMap((m) => Object.keys(m)));
   const preguntas = bancoContabilidad as { id: string; m: string; s?: string; o?: string[] }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+describe("Cobertura Química Industrial TP", () => {
+  const ids = new Set(Object.values(explicacionesQuimicaIndustrial).flatMap((m) => Object.keys(m)));
+  const preguntas = bancoQuimicaIndustrial as { id: string; m: string; s?: string; o?: string[] }[];
 
   it("toda pregunta tiene su explicación pedagógica", () => {
     expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
