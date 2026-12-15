@@ -108,7 +108,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
-    resumen: { preguntas: 240, desde: 2017, hasta: 2020, ejes: 5 },
+    resumen: { preguntas: 300, desde: 2017, hasta: 2021, ejes: 5 },
   },
   {
     id: "electricidad-tp",
