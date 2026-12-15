@@ -6454,5 +6454,973 @@
       "Volumetría redox para la determinación de cloruros.",
       "Polarimetría para la determinación de la rotación óptica."
     ]
+  },
+  {
+    "id": "tqi-2024-01",
+    "y": 2024,
+    "n": 1,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-01.webp"],
+    "v": "ok",
+    "s": "Una docente integra en sus clases criterios relacionados con eficiencia energética, por lo que presenta a sus estudiantes diversos ejemplos en los que estos se aplican. Un estudiante comenta que en su práctica en una industria de alimentos le solicitaron preparar una solución amortiguadora de acetato de sodio de pH 4,3. Consulta a la docente qué elemento podría utilizar para controlar el pH final de la solución aplicando el concepto de eficiencia energética, y que cumpla además con criterios de portabilidad y confiablidad. ¿Cuál implemento puede sugerir la docente al estudiante para que realice la medición aplicando dicho concepto y los criterios señalados?",
+    "o": [
+      "pHmetro.",
+      "Varillas de pH 0-6.",
+      "Papel tornasol 0-14.",
+      "Solución indicadora de rojo de metilo."
+    ]
+  },
+  {
+    "id": "tqi-2024-02",
+    "y": 2024,
+    "n": 2,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-02.webp"],
+    "v": "ok",
+    "s": "Un estudiante está realizando su práctica en un laboratorio especializado en la determinación de la distribución de pesos moleculares en poliolefinas. En una clase comenta que ha observado que se genera gran cantidad de triclorobenceno como residuo contaminado con poliolefina, y plantea al docente su inquietud con respecto a cómo debiera manejarse ese residuo para no afectar el medio ambiente. Según la estrategia jerarquizada de la gestión de residuos para la disminución del impacto ambiental, ¿cuál es el procedimiento apropiado que puede proponer el docente para el manejo de este desecho?",
+    "o": [
+      "Incineración del residuo.",
+      "Sustitución por diclorobenceno.",
+      "Precipitación y filtración del polímero.",
+      "Disposición final en el relleno de seguridad."
+    ]
+  },
+  {
+    "id": "tqi-2024-03",
+    "y": 2024,
+    "n": 3,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-03.webp"],
+    "v": "ok",
+    "s": "Durante una clase, una estudiante comenta que vio una noticia sobre la alta contaminación con productos farmacéuticos disueltos en el río de la ciudad, donde el principal problema serían las altas concentraciones de principios activos de fármacos disueltos, tales como compuestos hidrocarbonados aromáticos. Consulta al docente sobre una estrategia que permita abordar esta problemática. ¿Cuál de las siguientes propuestas puede dar el docente, que resulte eficiente y factible para resolver el problema planteado por la estudiante?",
+    "o": [
+      "Remover los contaminantes mediante floculación.",
+      "Realizar una digestión aeróbica para su degradación.",
+      "Degradarlos mediante procesos de oxidación avanzada.",
+      "Separarlos mediante un lavado de fases para su disposición final."
+    ]
+  },
+  {
+    "id": "tqi-2024-04",
+    "y": 2024,
+    "n": 4,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-04.webp"],
+    "v": "ok",
+    "s": "Un docente le explica a su curso que uno de los oxidantes más utilizados y de enorme aplicación en la industria es el permanganato, debido a que es un oxidante muy fuerte y autoindicador. Ante esto, uno de los estudiantes comenta una experiencia observada en una pasantía en un laboratorio de control de calidad, en que tuvo que valorar una solución de hierro (II) con permanganato 0,1 M como titulante, pero que en vez de identificar el punto final por la aparición de una coloración rosa pálido, observó una precipitación de “algo”, sin poder obtener resultados en la valoración requerida. ¿Cuál de las siguientes preguntas del docente le permite orientar al estudiante para que pueda encontrar una explicación a la situación descrita?",
+    "o": [
+      "¿Es realmente un problema lo ocurrido o el precipitado es parte de la reacción?",
+      "¿Incide en el estado de oxidación del permanganato el pH empleado? ¿En qué intervalo de pH realizó la titulación?",
+      "¿De qué manera incide en el precipitado la temperatura a la que se realizó la valoración? ¿A qué temperatura es adecuado trabajar para observar los cambios en la reacción química?",
+      "¿Qué influencia puede estar teniendo en este caso el estandarizado o dilución del titulante? ¿Será necesario reestandarizar o preparar nuevamente para calcular su nueva molaridad y evitar la formación del precipitado?"
+    ]
+  },
+  {
+    "id": "tqi-2024-05",
+    "y": 2024,
+    "n": 5,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-05.webp"],
+    "v": "ok",
+    "s": "Un docente plantea a sus estudiantes el siguiente caso: En un laboratorio de control de calidad, se realizó una separación de 3 sustancias por cromatografía líquida de alta eficiencia. Si bien se debería haber obtenido el cromatograma representado en la imagen como A, se obtuvo el cromatograma representado como B. ¿Cuál de las siguientes orientaciones del docente permite explicar y enfrentar lo ocurrido en esta situación?",
+    "o": [
+      "Cuando se produce ese fenómeno, debido a una pérdida de eficacia de la columna, es necesario cambiarla.",
+      "Ese fenómeno se debe a que el solvente de inyección no es el apropiado. La muestra siempre se debe preparar en la misma fase móvil de la corrida de la muestra.",
+      "Ese fenómeno se debe a una elución tardía de una muestra previa. Para que esto no ocurra, al inyectar una nueva muestra, es clave un buen lavado y acondicionamiento después de la corrida anterior.",
+      "Ese fenómeno es común cuando se emplea un pH bajo en la fase móvil, ya que se disuelve la sílice del relleno de la columna. Para subsanar este error, se debe ajustar el pH de la fase móvil o cambiarlo a uno más básico."
+    ]
+  },
+  {
+    "id": "tqi-2024-06",
+    "y": 2024,
+    "n": 6,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-06.webp"],
+    "v": "ok",
+    "s": "Una docente plantea a sus estudiantes la siguiente actividad grupal: obtener una esencia aromatizante mediante un proceso de fabricación semiindustrial (destilación, arrastre o extracción), y al finalizar entregar un informe técnico sobre el proceso seleccionado y sus resultados. Para esta tarea deberán utilizar tecnologías de la información y comunicación (TICs) que les permitan cumplir con las siguientes condiciones: 1. Organizarse y repartir funciones y responsabilidades de acuerdo con el avance del proceso. 2. Promover un aprendizaje colaborativo caracterizado por la comunicación al interior del equipo y la posibilidad de compartir ideas y cooperar. 3. Utilizar un ambiente de trabajo digital donde puedan compartir archivos durante todo el proceso. Considerando las características, propósitos de la actividad y condiciones solicitadas, ¿cuáles de las siguientes herramientas digitales permitirán a las y los estudiantes llevar a cabo su trabajo?",
+    "o": [
+      "Trello ®, que permite coordinar las tareas y genera alarmas de plazos y Google Hangouts ®, que posibilita debatir y colaborar.",
+      "Jumpshare ®, que permite visualizar y compartir archivos y Tumblr ®, que posibilita enviar audios y vídeos para comunicarse.",
+      "WeTransfer ®, que posibilita colocar archivos pesados en la nube y Google Calendar ®, que permite programar reuniones y recordatorios.",
+      "Hightrack ®, que posibilita gestionar tareas en línea y Wisemapping ®, que permite elaborar mapas conceptuales en forma participativa."
+    ]
+  },
+  {
+    "id": "tqi-2024-07",
+    "y": 2024,
+    "n": 7,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-07.webp"],
+    "v": "ok",
+    "s": "Un docente, durante una experiencia práctica, plantea a sus estudiantes la tarea de determinar cationes metálicos en muestras de agua mediante espectroscopía de absorción UV-visible. Previamente, analizan distintas disoluciones con patrones de los cationes de interés en concentraciones ascendentes, además de las muestras de agua antes mencionadas. Una vez obtenidos los datos, utilizarán un software para procesarlos. ¿Cuál de las siguientes herramientas tecnológicas es la más apropiada para trabajar estos resultados?",
+    "o": ["OriginPro®.", "XPS Peak®.", "Avogadro®.", "ChemDraw®."]
+  },
+  {
+    "id": "tqi-2024-08",
+    "y": 2024,
+    "n": 8,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-08.webp"],
+    "v": "ok",
+    "s": "El equipo técnico de un liceo está trabajando con las y los docentes de la especialidad una propuesta de ajuste para reducir las horas de uno de los módulos y poder destinar más horas a otro que responde mejor al contexto local en que se encuentran, buscando así fortalecer las competencias de sus estudiantes. ¿Qué criterio se debe aplicar para realizar este ajuste, considerando las orientaciones entregadas por el Ministerio de Educación?",
+    "o": [
+      "Cuidar que el ajuste no exceda la cantidad de horas de libre disposición.",
+      "Verificar que se mantengan las horas mínimas asignadas a cada módulo.",
+      "Resguardar que la modificación sea menor al 20 % del tiempo sugerido para dichos módulos.",
+      "Efectuar el ajuste correspondiente en los objetivos del perfil de egreso y el tiempo asociado a estos."
+    ]
+  },
+  {
+    "id": "tqi-2024-09",
+    "y": 2024,
+    "n": 9,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-09.webp"],
+    "v": "ok",
+    "s": "Una docente tiene planificado que sus estudiantes desarrollen experimentalmente la valoración de un agua oxigenada (peróxido de hidrógeno) de concentración desconocida, con permanganato de potasio 0,100 N. ¿Qué contenidos debe pedir a sus estudiantes que repasen para que comprendan y desarrollen la actividad práctica de manera adecuada?",
+    "o": [
+      "Ecuaciones redox y peso equivalente.",
+      "Balance ácido-base y punto final de las valoraciones.",
+      "Uso de indicadores visuales y volumetría de precipitación.",
+      "Valoraciones complexométricas y sus ecuaciones de equilibrio."
+    ]
+  },
+  {
+    "id": "tqi-2024-10",
+    "y": 2024,
+    "n": 10,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-10.webp"],
+    "v": "ok",
+    "s": "Un docente se encuentra preparando una clase sobre tratamientos térmicos en la que trabajará con sus estudiantes la técnica de pasteurizado a nivel industrial por medio de intercambiadores de calor tubulares. Antes de introducir el tema, decide hacer un reforzamiento de los conceptos teóricos básicos sobre los cuales se basa esta tecnología. ¿Cuál de los siguientes grupos de conceptos requieren ser considerados por parte del docente para preparar la clase de reforzamiento?",
+    "o": [
+      "Presión, calor latente y densidad.",
+      "Caudal, calor específico y densidad.",
+      "Viscosidad, calor específico y fracción molar.",
+      "Humedad relativa, calor latente y fracción molar."
+    ]
+  },
+  {
+    "id": "tqi-2024-11",
+    "y": 2024,
+    "n": 11,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-11.webp"],
+    "v": "ok",
+    "s": "Una docente se encuentra tratando contenidos referentes al análisis de muestras por medio de técnicas gravimétricas. Planifica abordar en su clase el uso de factores de conversión para la determinación de elementos metálicos en muestras minerales, por ejemplo de cobre. Considerando lo anterior, ¿cuál de las siguientes estrategias es adecuada para que la docente introduzca a sus estudiantes en este contenido?",
+    "o": [
+      "Efectuar con sus estudiantes una práctica experimental, por medio de la electrodeposición de cobre.",
+      "Plantear a sus estudiantes ejemplos de cálculo, como la determinación de cobre por medio de su electrodeposición.",
+      "Llevar a cabo junto con sus estudiantes una práctica experimental, por medio de la precipitación de hidróxido de cobre.",
+      "Presentar a sus estudiantes ejemplos de cálculo, como la determinación de cobre a partir del óxido de cobre mediante precipitación."
+    ]
+  },
+  {
+    "id": "tqi-2024-12",
+    "y": 2024,
+    "n": 12,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-12.webp"],
+    "v": "ok",
+    "s": "Un docente que está trabajando con un curso técnicas, procesos y equipos de laboratorio, tiene planificado abordar la separación de sustancias empleando disolventes. Para que sus estudiantes comprendan el concepto de separación de disolventes de manera directa y no solo conceptual, ¿qué estrategia puede emplear el docente para presentar dicho contenido?",
+    "o": [
+      "Para una práctica de laboratorio, solicitar a las y los estudiantes que traigan aceite de sus casas y agregarlo en un vaso que contiene agua. Luego, calentar la mezcla hasta la evaporación completa del agua.",
+      "Realizar en el laboratorio, junto con las y los estudiantes, una mezcla de dos compuestos que sean inmiscibles entre sí. Por ejemplo, mezclar cloroformo y agua y separarlos mediante un embudo de decantación.",
+      "Preparar un experimento en el laboratorio en que las y los estudiantes tendrán que separar dos sustancias de estructuras químicas distintas por destilación fraccionada, cuantificando cada una para calcular su rendimiento.",
+      "Presentar a las y los estudiantes el siguiente experimento en el laboratorio: preparar una solución acuosa con tres sustancias coloreadas estructuralmente distintas, separándolas con distintos disolventes, para ejemplificar el concepto de solubilidad."
+    ]
+  },
+  {
+    "id": "tqi-2024-13",
+    "y": 2024,
+    "n": 13,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-13.webp"],
+    "v": "ok",
+    "s": "Una docente tiene planificado abordar en su clase la fabricación de plásticos a nivel industrial, focalizándose en los dos procesos principales: la poliadición y la policondensación, tomando como base los aprendizajes desarrollados en clases previas. ¿Cuál de las siguientes actividades permite a la docente conectar los temas tratados previamente con el nuevo contenido?",
+    "o": [
+      "Solicitar a sus estudiantes que repasen reacciones en cadena y eliminación.",
+      "Pedir a sus estudiantes que indaguen sobre reacciones de dismutación y sustitución.",
+      "Realizar un intercambio de preguntas-respuestas sobre reacciones por condensación.",
+      "Requerir a sus estudiantes que preparen un resumen sobre las reacciones de desplazamiento y descomposición."
+    ]
+  },
+  {
+    "id": "tqi-2024-14",
+    "y": 2024,
+    "n": 14,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-14.webp"],
+    "v": "ok",
+    "s": "Una docente solicitará a sus estudiantes seleccionar una técnica de análisis volumétrico, para cuantificar experimentalmente la siguiente molécula en el próximo laboratorio: Considerando los conocimientos previos de las y los estudiantes, ¿qué preguntas, formuladas por la docente, permiten orientar a sus estudiantes a una adecuada selección de la técnica?",
+    "o": [
+      "¿La molécula será soluble en agua como para poder cuantificarla empleando una volumetría? ¿Por qué?",
+      "¿Qué grupo funcional en la molécula es capaz de reaccionar con ion plata y formar un precipitado? ¿Por qué?",
+      "¿La molécula tiene un grupo ácido o básico que se pueda cuantificar por volumetría ácido-base? ¿Cuál o cuáles son esos grupos?",
+      "De acuerdo con el análisis estructural, ¿la molécula podrá formar complejos y ser cuantificada por volumetría por complejación? ¿Qué grupo es?"
+    ]
+  },
+  {
+    "id": "tqi-2024-15",
+    "y": 2024,
+    "n": 15,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-15.webp"],
+    "v": "ok",
+    "s": "Una docente está trabajando con sus estudiantes el cálculo de unidades de concentración molar y normal, de manera que logren preparar mezclas y soluciones de distinta concentración. ¿Qué actividad permite a la docente obtener evidencia de que las y los estudiantes aprendieron a aplicar el cálculo señalado?",
+    "o": [
+      "Solicitar a sus estudiantes que hagan el cálculo de una concentración molar y normal de ácido sulfúrico.",
+      "Solicitar a sus estudiantes que hagan el cálculo de una concentración molar y normal de ácido clorhídrico.",
+      "Solicitar a sus estudiantes que hagan el cálculo para expresar una solución 2 N de hidróxido de calcio en fracción molar.",
+      "Solicitar a sus estudiantes que hagan el cálculo para expresar la concentración de una solución de permanganato de potasio 1 M en concentración N."
+    ]
+  },
+  {
+    "id": "tqi-2024-16",
+    "y": 2024,
+    "n": 16,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-16.webp"],
+    "v": "ok",
+    "s": "Un docente propone al curso que se organicen en grupos y les solicita realizar la siguiente actividad: Desarrollar una metodología para extraer ácido benzoico que se encuentra disuelto en 50 mL de NaOH 1 M, considerando los siguientes datos de literatura para el ácido benzoico: PM = 122,12 g/mol pKa = 4,2 Solubilidad: metanol 71,5 g/L, etanol 58,4 g/L, acetona 55,6 g/L, éter etílico 40,8 g/L, cloroformo 15 g/L, tolueno 10,6 g/L, agua 0,29 g/L. Cuando revisa los resultados obtenidos por los grupos encuentra que: el 20 % del curso ha empleado metanol como disolvente, a un pH de extracción igual a 4,2. el 50 % del curso ha empleado éter etílico como disolvente, a un pH de extracción igual a 1. el 30 % del curso ha empleado cloroformo como disolvente, a un pH de extracción igual a 2. Considerando los resultados obtenidos, ¿qué contenidos debe reforzar el docente para que sus estudiantes logren el aprendizaje involucrado en la actividad?",
+    "o": [
+      "Solubilidad y pKa.",
+      "pKa y porcentaje de ionización.",
+      "Miscibilidad y pH de extracción.",
+      "Solubilidad y porcentaje de ionización."
+    ]
+  },
+  {
+    "id": "tqi-2024-17",
+    "y": 2024,
+    "n": 17,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-17.webp"],
+    "v": "ok",
+    "s": "Un docente está preparando una lista de cotejo para evaluar si sus estudiantes efectúan los procedimientos necesarios al realizar muestreo de material de empaque y envases, específicamente de 10.000 unidades de botellas de 1 L de PEAD, en una planta de productos químicos automotrices, acorde con la NCh 44/2007, al aplicar inspección normal tipo II. Considerando que se pretende muestrear de acuerdo con dicha norma, ¿qué secuencia de acciones corresponde incluir en la lista de cotejo, después de observar la etiqueta de los productos?",
+    "o": [
+      "Realiza inspección visual; efectúa muestreo de varias unidades; anota sus observaciones y da veredicto final.",
+      "Toma una muestra; realiza inspección visual; anota sus observaciones y aplica distintos análisis acorde con el material.",
+      "Realiza inspección visual; efectúa muestreo de varias unidades; aplica análisis acorde con el producto y anota sus observaciones.",
+      "Toma varias muestras; realiza inspección visual; aplica distintos análisis acorde con el material y anota sus observaciones."
+    ]
+  },
+  {
+    "id": "tqi-2024-18",
+    "y": 2024,
+    "n": 18,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-18.webp"],
+    "v": "ok",
+    "s": "Un docente acaba de finalizar los contenidos relacionados con las propiedades fisicoquímicas de muestras orgánicas, en los que sus estudiantes presentaron ciertas dificultades durante la evaluación. Ahora el docente debe iniciar el tema de técnicas de separación de compuestos orgánicos. Sin embargo, esto podría ser difícil para sus estudiantes, considerando los problemas con el contenido anterior. Para solucionarlo, el docente utilizará un mapa conceptual, relacionando las propiedades fisicoquímicas con la técnica más adecuada a emplear. ¿Por qué el ajuste realizado por el docente ayuda a las y los estudiantes a corregir las dificultades detectadas?",
+    "o": [
+      "Porque permite resumir todos los contenidos anteriores.",
+      "Porque permite volver a trabajar los contenidos observados anteriormente.",
+      "Porque permite vincular de forma gráfica los contenidos previos con los nuevos.",
+      "Porque permite expresar con claridad las técnicas de separación, sus virtudes y debilidades."
+    ]
+  },
+  {
+    "id": "tqi-2024-19",
+    "y": 2024,
+    "n": 19,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-19.webp"],
+    "v": "ok",
+    "s": "En el análisis de agua potable, un parámetro que se debe medir para verificar la calidad física del agua, es el grado de turbiedad o pérdida de transparencia del agua. Según la NCh 409/1.Of 2005, ¿cuál es el procedimiento para calibrar el medidor de turbiedad por método nefelométrico en el análisis de agua potable?",
+    "o": [
+      "Se realiza una medición con patrón 0 UNT de agua libre de turbiedad y luego con patrón secundario 100 UNT obtenidos a partir de patrón primario de formazina de 4.000 UNT. Esto se debe realizar una vez al mes.",
+      "Se debe calibrar una vez por semana con solución patrón primario de formazina de 4.000 UNT y 5 patrones secundarios obtenidos por dilución de patrón primario, que una vez preparados se conservan a 5 ◦ C para futuros usos.",
+      "Se debe realizar una calibración con dos patrones de UNT extremas. Para el rango superior se debe utilizar la suspensión patrón primario de formazina de 4.000 UNT y para el rango inferior, agua libre de turbiedad. Este procedimiento se realiza cada 10 mediciones de muestras problema.",
+      "Se debe calibrar antes de cada uso usando patrones secundarios o suspensiones diluidas de turbiedad en todo el rango de trabajo, preparadas antes de su uso a partir de suspensión de 4.000 UNT y agua exenta de turbiedad. Una vez al mes calibración completa con suspensión estándar primaria de formazina."
+    ]
+  },
+  {
+    "id": "tqi-2024-20",
+    "y": 2024,
+    "n": 20,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-20.webp"],
+    "v": "ok",
+    "s": "Para realizar un análisis proximal de una muestra de mantequilla, ¿cuál de los siguientes instrumentos se debe utilizar?",
+    "o": [
+      "Lanza tomamuestras.",
+      "Cilindros de muestreo.",
+      "Tomamuestras perforador.",
+      "Tomamuestras con bomba de vacío."
+    ]
+  },
+  {
+    "id": "tqi-2024-21",
+    "y": 2024,
+    "n": 21,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-21.webp"],
+    "v": "ok",
+    "s": "Una empresa minera requiere conocer el contenido de hierro de un yacimiento para definir la productividad que se podría obtener con la extracción de este. Según la norma ISO 3165/1976, ¿cuál de los siguientes equipamientos es el indicado para una toma de muestra de hierro desde el mineral?",
+    "o": [
+      "Dippers de acero inoxidable.",
+      "Muestreador de vacío de plástico.",
+      "Sonda de forma cerrada y cilíndrica.",
+      "Bolsa de caucho con válvula de goma."
+    ]
+  },
+  {
+    "id": "tqi-2024-22",
+    "y": 2024,
+    "n": 22,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-22.webp"],
+    "v": "ok",
+    "s": "Se necesita determinar SO 2 en muestras de aire, empleando una metodología de muestreo que sea de bajo costo y que entregue información promedio de la contaminación ambiental. ¿Cuál de los siguientes métodos de muestreo cumple con las características requeridas?",
+    "o": [
+      "Bioindicadores.",
+      "Sensores remotos.",
+      "Muestreadores activos.",
+      "Muestreadores pasivos."
+    ]
+  },
+  {
+    "id": "tqi-2024-23",
+    "y": 2024,
+    "n": 23,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-23.webp"],
+    "v": "ok",
+    "s": "El intervalo normal de hierro en la avena está entre 25 - 100 ppm. Si se requiere hacer esta determinación por espectroscopía de absorción atómica en las muestras obtenidas, ¿cuáles son los criterios analíticos para diseñar una curva de calibrado?",
+    "o": ["Entre 10 – 70 ppm.", "Entre 10 – 115 ppm.", "Entre 40 – 80 ppm.", "Entre 50 – 115 ppm."]
+  },
+  {
+    "id": "tqi-2024-24",
+    "y": 2024,
+    "n": 24,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-24.webp"],
+    "v": "ok",
+    "s": "En una empresa minera se ha planificado comenzar la extracción de molibdeno, dada su abundancia en nuestro país y el gran interés tecnológico que este ofrece. Sin embargo, la empresa necesita previamente conocer la cantidad de metal que se podría llegar a extraer, para lo cual requiere establecer una estrategia de muestreo a granel según la normativa ISO 3165/1976. ¿Cuál de las siguientes estrategias es apropiada para este propósito y se ajusta a la normativa?",
+    "o": [
+      "Recolectar una muestra dentro de un contenedor metálico estandarizado de 1L.",
+      "Retirar al menos 1 kg de material y almacenar en envases plásticos para su análisis.",
+      "Remover productos que se desplacen mecánicamente a intervalos de tiempo regulares.",
+      "Utilizar una sonda vertical, retirando al menos 100 g de material en al menos 5 sectores."
+    ]
+  },
+  {
+    "id": "tqi-2024-25",
+    "y": 2024,
+    "n": 25,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-25.webp"],
+    "v": "ok",
+    "s": "En una planta productora de alimentos procesados, se ha recibido un pedido de leche en polvo a granel en 6 bidones de 240 kg cada uno. ¿Cuál es el procedimiento para obtener una muestra representativa por cada bidón?",
+    "o": [
+      "Muestrear con tubos de ensayo tomando seis porciones superficiales.",
+      "Muestrear de forma vertical puntos equidistantes con una sonda de acero inoxidable.",
+      "Llevar cada bidón al laboratorio de control de calidad y tomar al azar diez muestras de 24 g.",
+      "Utilizar una cuchara de acero inoxidable y extraer seis porciones equivalentes y superficiales de 40 g."
+    ]
+  },
+  {
+    "id": "tqi-2024-26",
+    "y": 2024,
+    "n": 26,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-26.webp"],
+    "v": "ok",
+    "s": "¿Qué pasos se deben seguir para determinar la concentración exacta de una solución de NaOH que será usada como patrón de valoración de ácidos?",
+    "o": [
+      "Usar disolución de ácido sulfúrico (H2 SO4 ) como patrón primario. Valorar la disolución de NaOH con alícuota de disolución de H2 SO4 , usando indicador anaranjado de metilo.",
+      "Usar ácido clorhídrico (HCl) como patrón primario. Valorar la disolución de NaOH con alícuota de HCl, usando indicador verde de bromocresol.",
+      "Usar ftalato ácido de potasio como patrón primario y secarlo en estufa a 105 ◦ C, seguido con estabilización en desecadora. Masar y disolver el ftalato en agua. Valorar la disolución de NaOH con el ftalato, usando indicador fenolftaleína.",
+      "Usar carbonato ácido de sodio como patrón primario. Secar el carbonato en estufa a 105 ◦ C, seguido de estabilización en desecadora. Masar y disolver el carbonato en agua. Valorar la disolución de NaOH con el carbonato, usando indicador rojo de metilo."
+    ]
+  },
+  {
+    "id": "tqi-2024-27",
+    "y": 2024,
+    "n": 27,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-27.webp"],
+    "v": "ok",
+    "s": "En una industria de alimentos se suele determinar, en diversas muestras, el contenido de ácido benzoico mediante la cromatografía líquida de alta eficacia (HPLC). Antes de analizar la disolución que contiene el ácido benzoico de la muestra, se requiere remover todo el contenido insoluble que esta pueda presentar, pues la introducción de material particulado en el equipo podría dañarlo. En la situación descrita, ¿qué procedimiento corresponde realizar antes de analizar el contenido de ácido benzoico?",
+    "o": ["Tamizaje.", "Filtración.", "Destilación.", "Cromatografía en placa fina."]
+  },
+  {
+    "id": "tqi-2024-28",
+    "y": 2024,
+    "n": 28,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-28.webp"],
+    "v": "ok",
+    "s": "La detección y determinación de conservantes en muestras de alimentos es una labor compleja, debido a la gran variedad de compuestos químicos presentes, tales como ácido benzoico, ácido ascórbico, ésteres de ácido 4-hidroxibenzoico, entre otros. Para lograr la cuantificación de estos, es necesario el uso de equipamiento instrumental avanzado, como lo es HPLC. Considerando dicha complejidad, ¿qué procedimiento se debe realizar antes del análisis de una muestra de alimentos?",
+    "o": [
+      "Realizar una curva de calibrado de disoluciones de distintas concentraciones de cada analito por cuantificar.",
+      "Realizar disoluciones con la mezcla de todos los analitos que podría contener la muestra, y cuantificarlos simultáneamente.",
+      "Añadir un estándar interno en disoluciones de la muestra de alimento de distinta concentración, para la cuantificación del analito de interés.",
+      "Añadir una cantidad conocida de uno de los analitos de interés en muestras de alimentos de distinta concentración, como adición de estándar."
+    ]
+  },
+  {
+    "id": "tqi-2024-29",
+    "y": 2024,
+    "n": 29,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-29.webp"],
+    "v": "ok",
+    "s": "Se requiere hacer una determinación de metales pesados en una muestra de agua utilizando la técnica de espectroscopía de absorción atómica según la NCh 2313/10:2020. ¿Cuál es el pretratamiento que se debe realizar para determinar un analito en una muestra de agua potable que será analizada con esta técnica?",
+    "o": [
+      "Diluir la muestra en agua.",
+      "Disolver la muestra en acetona.",
+      "Aplicar en la muestra una digestión ácida.",
+      "Filtrar la muestra en caso de interferencias sólidas."
+    ]
+  },
+  {
+    "id": "tqi-2024-30",
+    "y": 2024,
+    "n": 30,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-30.webp"],
+    "v": "ok",
+    "s": "Para analizar un lodo (barro) proveniente de una planta de tratamiento de aguas servidas, se requiere homogeneizar la muestra para que sea representativa. ¿Cuál de los siguientes análisis se debe realizar previo al procedimiento de homogeneización de dicho lodo?",
+    "o": [
+      "Determinación de pH.",
+      "Determinación de sólidos volátiles.",
+      "Determinación de metales pesados.",
+      "Determinación de materia orgánica."
+    ]
+  },
+  {
+    "id": "tqi-2024-31",
+    "y": 2024,
+    "n": 31,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-31.webp"],
+    "v": "ok",
+    "s": "Para resguardar la calidad del agua potable, se realizan diversos análisis que permiten determinar sus características fisicoquímicas y microbiológicas. En este proceso, ¿qué procedimiento se utiliza para la determinación de cloruro por argentometría directa?",
+    "o": [
+      "Método de Möhr.",
+      "Método de Volhard.",
+      "Análisis de Kjeldahl.",
+      "Complejación con EDTA."
+    ]
+  },
+  {
+    "id": "tqi-2024-32",
+    "y": 2024,
+    "n": 32,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-32.webp"],
+    "v": "ok",
+    "s": "Para identificar y cuantificar los elementos que contiene una muestra de sedimentos para la industria minera, ¿cuál de las siguientes técnicas se debe utilizar para efectuar un análisis instrumental?",
+    "o": [
+      "Emisión de rayos X.",
+      "Absorción de rayos X.",
+      "Difracción de rayos X.",
+      "Fluorescencia de rayos X."
+    ]
+  },
+  {
+    "id": "tqi-2024-33",
+    "y": 2024,
+    "n": 33,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-33.webp"],
+    "v": "ok",
+    "s": "En un laboratorio se requiere separar una mezcla de 3-pentanol y ácido acético. ¿Cuál de las siguientes técnicas permite lograr esta separación?",
+    "o": [
+      "Destilación simple.",
+      "Cristalización a temperatura ambiente.",
+      "Lavado de fase con una disolución de HCl.",
+      "Lavado de fase con una disolución de NaOH."
+    ]
+  },
+  {
+    "id": "tqi-2024-34",
+    "y": 2024,
+    "n": 34,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-34.webp"],
+    "v": "ok",
+    "s": "Durante un transporte de ácido sulfúrico ocurrió un accidente y se derramó una cantidad importante de éste. Dado que es un químico peligroso y altamente corrosivo, es necesario usar un compuesto capaz de neutralizarlo. ¿Cuál de los siguientes compuestos se debe utilizar para mitigar los efectos de este derrame?",
+    "o": ["Agua oxigenada.", "Hidruro de calcio.", "Carbonato de sodio.", "Dicromato de potasio."]
+  },
+  {
+    "id": "tqi-2024-35",
+    "y": 2024,
+    "n": 35,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-35.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tqi-2024-36",
+    "y": 2024,
+    "n": 36,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-36.webp"],
+    "v": "ok",
+    "s": "En un laboratorio de análisis químico se debe evitar que ciertos residuos se mezclen en un mismo recipiente, por el riesgo de que se produzcan reacciones químicas descontroladas y peligrosas. Según lo indicado en el Decreto Supremo 148/2003 del Ministerio de Salud (MINSAL), ¿cuál de las siguientes mezclas de residuos líquidos de un laboratorio de análisis químico son incompatibles?",
+    "o": [
+      "Soluciones acuosas con hidruros metálicos.",
+      "Soluciones de cal con líquidos de limpieza alcalinos.",
+      "Mezcla de residuos alcohólicos con líquidos de aldehídos.",
+      "Aceites minerales residuales con mezcla de hidrocarburo y agua."
+    ]
+  },
+  {
+    "id": "tqi-2024-37",
+    "y": 2024,
+    "n": 37,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-37.webp"],
+    "v": "ok",
+    "s": "En el proceso de saponificación, ¿mediante cuál de las siguientes reacciones se obtienen jabones a partir de triglicéridos?",
+    "o": ["Hidroxilación.", "Hidrogenación.", "Hidrólisis ácida.", "Hidrólisis básica."]
+  },
+  {
+    "id": "tqi-2024-38",
+    "y": 2024,
+    "n": 38,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-38.webp"],
+    "v": "ok",
+    "s": "El peróxido de hidrógeno se obtiene normalmente por la autooxidación de una antraquinona, la cual es reducida a hidroantraquinona con hidrógeno, utilizando catalizadores. Luego, la solución de trabajo es bombeada desde la etapa de hidrogenación a la de oxidación, donde se le inyecta aire comprimido, para oxidar la hidroantraquinona y, al mismo tiempo, el peróxido de hidrógeno es separado, de acuerdo al siguiente esquema: En este proceso, ¿cuál de los siguientes parámetros debe ser controlado?",
+    "o": ["El pH.", "La temperatura.", "La conductividad.", "La concentración del catalizador."]
+  },
+  {
+    "id": "tqi-2024-39",
+    "y": 2024,
+    "n": 39,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-39.webp"],
+    "v": "ok",
+    "s": "El cobre, materia prima de origen mineral muy relevante en Chile, suele encontrarse en forma de óxido y sulfuro de cobre, los cuales deben ser procesados a través de diferentes tratamientos. ¿Qué tratamiento se aplica exclusivamente en la separación de cobre a partir de mineral sulfurado?",
+    "o": [
+      "Triturar el mineral en un tamaño de grano adecuado.",
+      "Tratar con ácido sulfúrico para lixiviar iones de cobre.",
+      "Aplicar un potencial eléctrico para la reducción de cobre.",
+      "Calentar el mineral a altas temperaturas para extraer el metal fundido."
+    ]
+  },
+  {
+    "id": "tqi-2024-40",
+    "y": 2024,
+    "n": 40,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-40.webp"],
+    "v": "ok",
+    "s": "El proceso de Haber–Bosch es un método de gran importancia, ya que permite la obtención de amoniaco a nivel industrial, proceso que se puede resumir en la siguiente reacción, que se caracteriza por ser altamente exotérmica: N2(g) + 3H2(g) ⇄ 2NH3( g) En el proceso descrito, ¿cuál de los siguientes parámetros permitirá mejorar la obtención de amoniaco considerando la reversibilidad de la reacción?",
+    "o": [
+      "Reducir la presión del sistema.",
+      "Aumentar el volumen del sistema.",
+      "Aumentar los moles de nitrógeno.",
+      "Aumentar la temperatura de reacción."
+    ]
+  },
+  {
+    "id": "tqi-2024-41",
+    "y": 2024,
+    "n": 41,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-41.webp"],
+    "v": "ok",
+    "s": "En la industria química se utilizan sales que cumplen una variedad de aplicaciones en alimentos, productos agrícolas, minería, entre otros. Esta diversidad de sales pueden ser obtenidas de distintas formas. ¿Cuál de las siguientes reacciones representa la formación de una sal por la combinación de un metal y un no metal?",
+    "o": [
+      "2K + Cl2 −→ 2KCl",
+      "2Na + 2HCl −→ 2NaCl + H2",
+      "Cu(OH)2 + 2CH3 COOH −→ Cu(CH3 COO)2 + H2 O",
+      "3Ag + 4HNO3 −→ 3AgNO3 + NO + 2H2 O"
+    ]
+  },
+  {
+    "id": "tqi-2024-42",
+    "y": 2024,
+    "n": 42,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-42.webp"],
+    "v": "ok",
+    "s": "Los amonios cuaternarios son una familia de moléculas con un alto poder antimicrobiano, bactericida, fungicida y viricida. Entre los más utilizados del último tiempo, los amonios cuaternarios de cuarta generación, destacan por su simplicidad, se obtienen a base de didecil amina mediante una reacción con cloruro de metilo, obteniendo la correspondiente amina cuaternizada, denominada DDAC. Observe la siguiente reacción que describe la obtención de este producto: Para la óptima obtención de DDAC, ¿cuál de las siguientes opciones representa la correcta proporción estequiométrica entre didecil amina y cloruro de metilo?",
+    "o": ["1:1", "1:2", "1:3", "2:1"]
+  },
+  {
+    "id": "tqi-2024-43",
+    "y": 2024,
+    "n": 43,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-43.webp"],
+    "v": "ok",
+    "s": "Se requiere seleccionar elementos de protección personal para un operario que trabaja en la producción de hidróxido de sodio por electrólisis a partir de cloruro de sodio acuoso. Según lo señalado en la Guía técnica de elementos de protección personal, del Instituto de Salud Pública de Chile, ¿qué tipo de traje debe usar el operario en su trabajo?",
+    "o": [
+      "Traje tipo 1, de protección química, hermético a gases.",
+      "Traje tipo 2, respirable, que proporciona una presión positiva.",
+      "Traje tipo 3, con uniones herméticas a los líquidos, entre las diferentes partes.",
+      "Traje tipo 4, de protección química a líquidos pulverizados."
+    ]
+  },
+  {
+    "id": "tqi-2024-44",
+    "y": 2024,
+    "n": 44,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-44.webp"],
+    "v": "ok",
+    "s": "En el análisis de campo de pH de muestras, se utiliza un pHmetro. Para la calibración de este equipo, ¿cuál de los siguientes pasos es parte del procedimiento que se debe realizar?",
+    "o": [
+      "Sumergir el electrodo calibrado en agua destilada.",
+      "Sumergir el electrodo en soluciones tampón a distintos valores.",
+      "Guardar las soluciones calibradoras empleadas en refrigerador.",
+      "Retirar el electrodo de la disolución y lavarlo con una solución de KCl 3 M."
+    ]
+  },
+  {
+    "id": "tqi-2024-45",
+    "y": 2024,
+    "n": 45,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-45.webp"],
+    "v": "ok",
+    "s": "En un laboratorio de control de calidad se debe realizar el ensayo de identidad para glucosa (PM= 180 g/mol, punto fusión = 146 ◦ C), cuya estructura química se presenta a continuación: ¿Qué equipamiento se requiere utilizar para su identificación como materia prima?",
+    "o": [
+      "Espectrofotómetro infrarrojo.",
+      "Espectrofotómetro ultravioleta-visible.",
+      "Cromatógrafo de gases con columna capilar y detector de ionización de llama.",
+      "Cromatógrafo líquido de alta eficiencia en fase reversa con detector de arreglo de diodos."
+    ]
+  },
+  {
+    "id": "tqi-2024-46",
+    "y": 2024,
+    "n": 46,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-46.webp"],
+    "v": "ok",
+    "s": "La fermentación de azúcares es un proceso de gran importancia en la industria vitivinícola que puede realizarse utilizando almidón. Para que se produzca, primero debe obtenerse glucosa desde el almidón, la que luego pasa por un proceso de fermentación alcohólica. Ambas etapas requieren un cuidado especial de sus parámetros de operación para lograr que se obtenga el nivel óptimo de etanol. En función de lo señalado, ¿cuál de los siguientes controles se debe realizar para una correcta obtención de etanol?",
+    "o": [
+      "Aumentar el pH de hidrólisis a valores que se encuentren entre 8 y 9.",
+      "Utilizar tiempos de fermentación menores a 6 horas, para evitar la descomposición de las levaduras en el proceso.",
+      "Favorecer la hidrólisis de almidón con enzimas amiloglucosidasas (AMG), aumentando la temperatura del reactor a 100 ◦ C.",
+      "Chequear el contenido de azúcares reductores durante la fermentación, obteniendo información del contenido alcohólico."
+    ]
+  },
+  {
+    "id": "tqi-2024-47",
+    "y": 2024,
+    "n": 47,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-47.webp"],
+    "v": "ok",
+    "s": "Para transportar algunos fluidos de alta viscosidad, se requiere que la velocidad de descarga sea casi independiente de la presión de descarga, de manera que se pueda emplear para el control y medida del flujo. Para cumplir con las características descritas, ¿qué equipo se debe utilizar?",
+    "o": [
+      "Compresor.",
+      "Bomba centrífuga.",
+      "Bomba de vacío rotatoria.",
+      "Bomba de desplazamiento positivo."
+    ]
+  },
+  {
+    "id": "tqi-2024-48",
+    "y": 2024,
+    "n": 48,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-48.webp"],
+    "v": "ok",
+    "s": "Los equipos para medir pH son esenciales para muchos análisis, por ejemplo de muestras de agua o de bebidas como vinos; por esto cobra relevancia realizar regularmente labores de mantenimiento para alargar su vida útil. En este sentido, ¿cuál de los siguientes procedimientos puede afectar negativamente el funcionamiento del equipo?",
+    "o": [
+      "Lavar regularmente el electrodo con metanol.",
+      "Rellenar el electrodo con una solución saturada de NaCl.",
+      "Almacenar el electrodo del equipo en una disolución buffer.",
+      "Limpiar regularmente el electrodo con una solución de HCl 0,1 M."
+    ]
+  },
+  {
+    "id": "tqi-2024-49",
+    "y": 2024,
+    "n": 49,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-49.webp"],
+    "v": "ok",
+    "s": "En la siguiente imagen se muestra la estructura química del ácido acetilsalicílico, fármaco conocido popularmente como Aspirina ®: Al respecto, ¿cuál de las siguientes técnicas permite determinar la identidad de la Aspirina ® en una muestra de materia prima?",
+    "o": [
+      "Polarimetría.",
+      "Refractometría.",
+      "Espectrometría visible.",
+      "Espectrometría infrarroja."
+    ]
+  },
+  {
+    "id": "tqi-2024-50",
+    "y": 2024,
+    "n": 50,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-50.webp"],
+    "v": "ok",
+    "s": "¿Qué técnica cuenta con la sensibilidad necesaria para determinar la concentración de cobre en una muestra de agua proveniente del uso de calderas en una planta química?",
+    "o": [
+      "Espectrofotometría atómica con llama.",
+      "Gravimetría por precipitación con hierro.",
+      "Plasma de acoplamiento inductivo (ICP).",
+      "Electrodeposición con electrodo de platino."
+    ]
+  },
+  {
+    "id": "tqi-2024-51",
+    "y": 2024,
+    "n": 51,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-51.webp"],
+    "v": "ok",
+    "s": "En el laboratorio de una viña, ¿qué técnica de análisis instrumental se debe utilizar para determinar el contenido de cloruro en una muestra de vino tinto?",
+    "o": [
+      "Titulación potenciométrica.",
+      "Cromatografía en capa fina.",
+      "Volumetría de precipitación.",
+      "Gravimetría por precipitación."
+    ]
+  },
+  {
+    "id": "tqi-2024-52",
+    "y": 2024,
+    "n": 52,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-52.webp"],
+    "v": "ok",
+    "s": "Durante el proceso de producción de biodiésel se requiere eliminar la humedad de una muestra de aceite, ya que en presencia de agua, en una catálisis básica, se forma jabón como producto indeseado. ¿Qué implementos se deben utilizar para efectuar dicha eliminación?",
+    "o": [
+      "Estufa y vaso de precipitado.",
+      "Centrífuga y tubos de ensayo con tapa.",
+      "Embudo de decantación y soporte universal con pinzas y nueces.",
+      "Columna de separación cromatográfica y soporte universal con matraz."
+    ]
+  },
+  {
+    "id": "tqi-2024-53",
+    "y": 2024,
+    "n": 53,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-53.webp"],
+    "v": "ok",
+    "s": "Considerando que las cualidades organolépticas del vino son importantes porque permiten dar cuenta de su transparencia y claridad, ¿qué técnica instrumental se debe utilizar para analizar la brillantez en el vino?",
+    "o": ["Turbidez.", "Absorbancia.", "Fluorescencia.", "Refractometría."]
+  },
+  {
+    "id": "tqi-2024-54",
+    "y": 2024,
+    "n": 54,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-54.webp"],
+    "v": "ok",
+    "s": "En el proceso de potabilización de agua superficial continental, ¿qué etapa se debe realizar en primera instancia durante la remoción de sólidos?",
+    "o": ["Cribado.", "Filtración.", "Desarenado.", "Coagulación-floculación."]
+  },
+  {
+    "id": "tqi-2024-55",
+    "y": 2024,
+    "n": 55,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-55.webp"],
+    "v": "ok",
+    "s": "En el proceso de producción de frutas es de gran relevancia que el producto llegue en óptimas condiciones organolépticas al consumidor. Considerando este objetivo, ¿qué tipo de medición se debe realizar para el seguimiento de la maduración de la fruta en un proceso de postcosecha?",
+    "o": [
+      "Volumetría ácida para efectuar el seguimiento de azúcares (◦ Brix) y porcentaje de acidez.",
+      "Método electroquímico para seguimiento de etileno, parámetro medido en la bomba de circulación de aire de la cámara de almacenamiento.",
+      "Técnica de seguimiento colorimétrico en contraste con cartas, que, por desaparición de clorofila en el proceso de maduración, desenmascara el color de la fruta.",
+      "Espectroscopía UV-Vis, para seguimiento de antocianinas y clorofila, que desaparecen a medida que avanza la maduración, y determinación de polifenoles y carotenoides, responsables del color."
+    ]
+  },
+  {
+    "id": "tqi-2024-56",
+    "y": 2024,
+    "n": 56,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-56.webp"],
+    "v": "ok",
+    "s": "Para conocer el contenido de cobre en muestras minerales se requiere, en primer lugar, lixiviar los metales, para posteriormente cuantificarlos mediante distintos métodos analíticos. Para este procedimiento, ¿cuál de los siguientes conjuntos de instrumentos e insumos de laboratorio se requiere utilizar?",
+    "o": [
+      "Fuente de potencial, lámina de acero, balanza.",
+      "Bureta, disolución de yoduro de potasio y almidón.",
+      "Embudo gravimétrico, hidróxido de potasio, estufa y balanza.",
+      "Bureta, disolución estandarizada de hidróxido de sodio y fenolftaleína."
+    ]
+  },
+  {
+    "id": "tqi-2024-57",
+    "y": 2024,
+    "n": 57,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-57.webp"],
+    "v": "ok",
+    "s": "En una planta industrial, se requiere determinar el contenido de nitrógeno total en una muestra de aguas residuales. ¿Cuáles son los procedimientos utilizados, secuencialmente, en esta determinación?",
+    "o": [
+      "Filtración al vacío, digestión ácida, valoración.",
+      "Filtración al vacío, secado a 105 ◦ C, titulación por retroceso.",
+      "Digestión ácida, destilación a presión atmosférica, valoración.",
+      "Alcalinización de la muestra, destilación a presión atmosférica, valoración."
+    ]
+  },
+  {
+    "id": "tqi-2024-58",
+    "y": 2024,
+    "n": 58,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-58.webp"],
+    "v": "ok",
+    "s": "Un método clásico para la determinación de nitrógeno, es mediante la conversión de nitrógeno orgánico en cianuro, el que después puede ser cuantificado añadiendo un reactivo para formar azul de prusia. ¿Cuál de los siguientes reactivos se utiliza para la detección de nitrógeno bajo este método?",
+    "o": [
+      "Yoduro de potasio.",
+      "Hidróxido de bario.",
+      "Sulfato de hierro (II).",
+      "Nitroprusiato de sodio."
+    ]
+  },
+  {
+    "id": "tqi-2024-59",
+    "y": 2024,
+    "n": 59,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-59.webp"],
+    "v": "ok",
+    "s": "En una muestra de sedimentos obtenida en una cuenca fluvial, se requiere definir el contenido de carbonatos. En su determinación por retrovaloración, ¿cuál es la secuencia de estados que experimentan los carbonatos durante el proceso del ensayo?",
+    "o": [
+      "Sólido-líquido, sólido, líquido.",
+      "Sólido-líquido, líquido, gaseoso.",
+      "Sólido, líquido, descomposición.",
+      "Líquido, sólido, descomposición."
+    ]
+  },
+  {
+    "id": "tqi-2024-60",
+    "y": 2024,
+    "n": 60,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-60.webp"],
+    "v": "ok",
+    "s": "Si los residuos generados en procesos industriales presentan características de peligrosidad descritas en el artículo 11, del D.S. 148/2004 del MINSAL, deben ser gestionados según lo que ahí indica la autoridad sanitaria. De acuerdo con el decreto señalado, ¿cuál es la técnica que permite determinar y confirmar si un residuo sólido es peligroso por corrosividad?",
+    "o": [
+      "Determinación de corrosión por medio de entornos salinos.",
+      "Determinación colorimétrica de pH, identificando si es inferior a 2,0 o superior a 12,5.",
+      "Método voltamperométrico para la determinación de corrosión en cemento Portland a una tasa mayor de 5 mm por año a 55 ◦ C.",
+      "Método de la tasa de corrosión, con el que se revisa si el acero SAE 1020 se corroe a una tasa mayor de 6,35 mm por año, a una temperatura de 55 ◦ C."
+    ]
   }
 ]
