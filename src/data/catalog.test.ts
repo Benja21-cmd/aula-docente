@@ -63,7 +63,7 @@ describe("Specialty content", () => {
           : prefijo === "mae" || prefijo === "ttn"
             ? 2021
             : prefijo === "tmu"
-              ? 2018 // Muebles y Terminaciones en Madera: años restantes en carga progresiva.
+              ? 2019 // Muebles y Terminaciones en Madera: años restantes en carga progresiva.
               : prefijo === "tmo"
                 ? 2023 // Montaje Industrial solo cuenta con pruebas oficiales hasta el año 2023.
                 : prefijo === "agpe"
