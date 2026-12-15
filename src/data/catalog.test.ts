@@ -66,7 +66,9 @@ describe("Specialty content", () => {
                   ? 2017 // Servicios de Hotelería: años restantes en carga progresiva.
                   : prefijo === "top"
                     ? 2017 // Operaciones Portuarias: años restantes en carga progresiva.
-                    : 2024,
+                    : prefijo === "tmo"
+                      ? 2017 // Montaje Industrial: años restantes en carga progresiva.
+                      : 2024,
       );
       expect(c.specialty?.resumen).toEqual({
         preguntas: c.puntuables.length,
