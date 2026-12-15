@@ -52,7 +52,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "tap",
     explicaciones: true,
     avisoPruebas:
-      "Faltan 2022 y 2023: los PDF de esas pruebas no traen texto extraíble (preguntas renderizadas como imagen completa) y quedan pendientes de una carga manual.",
+      "Está cargada y auditada la prueba 2022. Falta 2023: el PDF de esa prueba no trae texto extraíble (preguntas renderizadas como imagen completa) y queda pendiente de una carga manual.",
   },
   { id: "electricidad-tp", slug: "electricidad-tp", prefijo: "tel", explicaciones: true },
   { id: "electronica-tp", slug: "electronica-tp", prefijo: "tec", explicaciones: true },
