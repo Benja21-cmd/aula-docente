@@ -82,7 +82,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "tcn",
     explicaciones: true,
     avisoPruebas:
-      "No hay prueba 2021 porque es exactamente la misma de 2020: mismo cuadernillo y mismas claves. Por ahora están cargadas las pruebas 2017, 2018, 2019 y 2020. El resto de los años se agregará más adelante.",
+      "No hay prueba 2021 porque es exactamente la misma de 2020: mismo cuadernillo y mismas claves. Por ahora están cargadas las pruebas 2017, 2018, 2019, 2020 y 2022. El resto de los años se agregará más adelante.",
   },
   { id: "lenguaje-basica", slug: "lenguaje", prefijo: "ebl", explicaciones: true },
   { id: "matematica-basica", slug: "matematica", prefijo: "ebm", explicaciones: true },
