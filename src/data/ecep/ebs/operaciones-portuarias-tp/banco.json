@@ -1,0 +1,958 @@
+[
+  {
+    "id": "top-2017-01",
+    "y": 2017,
+    "n": 1,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-01.webp"],
+    "v": "ok",
+    "s": "Respecto de los sistemas utilizados en operaciones portuarias, ¿a qué corresponden los materiales de trinca?",
+    "o": [
+      "A elementos de izaje de la carga.",
+      "A elementos de sujeción de la carga.",
+      "A elementos de apoyo a la descarga.",
+      "A elementos de amarre de la carga a un camión."
+    ]
+  },
+  {
+    "id": "top-2017-02",
+    "y": 2017,
+    "n": 2,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-02.webp"],
+    "v": "ok",
+    "s": "¿Qué tipo de carga peligrosa está prohibido almacenar en los puertos?",
+    "o": [
+      "Gas comprimido y sólidos inflamables.",
+      "Líquidos inflamables y peróxidos.",
+      "Explosivos y radioactivos.",
+      "Corrosivos y veneno."
+    ]
+  },
+  {
+    "id": "top-2017-03",
+    "y": 2017,
+    "n": 3,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-03.webp"],
+    "v": "ok",
+    "s": "¿Qué documento aduanero relacionado con la carga debe presentar el capitán de una nave al arribar al puerto?",
+    "o": [
+      "Plano de estiba.",
+      "Manifiesto para el puerto de descarga.",
+      "Reporte de carga y contenedores dañados.",
+      "Listado de contenedores con siglas y números."
+    ]
+  },
+  {
+    "id": "top-2017-04",
+    "y": 2017,
+    "n": 4,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-04.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la Ley Nº 20.949 del Ministerio del Trabajo y Previsión Social, ¿cuál es el máximo de peso por bulto que puede manipular un trabajador?",
+    "o": ["25 kilos.", "30 kilos.", "40 kilos.", "50 kilos."]
+  },
+  {
+    "id": "top-2017-05",
+    "y": 2017,
+    "n": 5,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-05.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes autorizaciones posibilita el corte de sellos y desconsolidado de los contenedores en zona primaria?",
+    "o": [
+      "La providencia de aduanas.",
+      "La solicitud de una agencia de aduanas.",
+      "El permiso escrito del dueño de la carga.",
+      "La inspección de los seguros de la carga."
+    ]
+  },
+  {
+    "id": "top-2017-06",
+    "y": 2017,
+    "n": 6,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-06.webp"],
+    "v": "ok",
+    "s": "Para transitar con las cargas de forma segura fuera de los recintos portuarios, ¿cuál es un aspecto que se debe considerar?",
+    "o": [
+      "El tipo de embalaje de la carga.",
+      "La capacidad del transporte terrestre.",
+      "Las normas de vialidad de ancho y altura.",
+      "Las especificaciones técnicas de la carga."
+    ]
+  },
+  {
+    "id": "top-2017-07",
+    "y": 2017,
+    "n": 7,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-07.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la norma aduanera, ¿cuántos días deben pasar para que la carga quede en presunción de abandono?",
+    "o": ["30 días.", "60 días.", "90 días.", "120 días."]
+  },
+  {
+    "id": "top-2017-08",
+    "y": 2017,
+    "n": 8,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-08.webp"],
+    "v": "ok",
+    "s": "En operaciones portuarias, ¿cuál de las siguientes secuencias de descarga es correcta?",
+    "o": [
+      "Porteo, transferencia, acopio, despacho.",
+      "Despacho, transferencia, acopio, porteo.",
+      "Transferencia, porteo, acopio, despacho.",
+      "Despacho, transferencia, porteo, acopio."
+    ]
+  },
+  {
+    "id": "top-2017-09",
+    "y": 2017,
+    "n": 9,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-09.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la normativa, ¿cuál es el medio más seguro para subir a bordo de un buque durante la faena de carga y descarga de mercadería?",
+    "o": [
+      "Una pasarela.",
+      "Una escala real.",
+      "Una plancha de atraque.",
+      "Una plataforma elevadora."
+    ]
+  },
+  {
+    "id": "top-2017-10",
+    "y": 2017,
+    "n": 10,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-10.webp"],
+    "v": "ok",
+    "s": "Para el acopio de contenedores, ¿cuál de los siguientes factores condicionará la asignación de su ubicación en el patio?",
+    "o": [
+      "La línea naviera a la que pertenecen los contenedores.",
+      "El tipo de carga al interior de los contenedores.",
+      "El tipo de contenedor al que correspondan.",
+      "La superficie de depósito en el terminal."
+    ]
+  },
+  {
+    "id": "top-2017-11",
+    "y": 2017,
+    "n": 11,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-11.webp"],
+    "v": "ok",
+    "s": "Respecto del proceso de tramitación del traslado de cargas, ¿en qué circunstancias se utiliza el denominado MIC-DTA?",
+    "o": [
+      "En el transporte de cabotaje.",
+      "En el tránsito de cargas de importación vía marítima.",
+      "En la exportación de cargas hacia puertos internacionales.",
+      "En el movimiento de cargas terrestres a nivel internacional."
+    ]
+  },
+  {
+    "id": "top-2017-12",
+    "y": 2017,
+    "n": 12,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-12.webp"],
+    "v": "ok",
+    "s": "¿Qué documento se necesita presentar para aceptar en almacenamiento una carga que será nuevamente enviada al extranjero?",
+    "o": [
+      "Guía de despacho.",
+      "Providencia aduanera.",
+      "Documento único de salida.",
+      "Declaración de reexportación."
+    ]
+  },
+  {
+    "id": "top-2017-13",
+    "y": 2017,
+    "n": 13,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-13.webp"],
+    "v": "ok",
+    "s": "¿Qué tipo de grúa se necesita para apilar contenedores de 20 pies, vacíos?",
+    "o": [
+      "Pórtico de muelle.",
+      "Horquilla para 10 toneladas.",
+      "Portacontenedores de pluma.",
+      "Portacontenedores con spreader."
+    ]
+  },
+  {
+    "id": "top-2017-14",
+    "y": 2017,
+    "n": 14,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-14.webp"],
+    "v": "ok",
+    "s": "Para descargar un bulto de 40 toneladas que tiene cuatro cáncamos, uno en cada esquina superior, y cuyo peso es uniforme, ¿cuál de los siguientes requisitos técnicos debe ser implementado para ejecutar esta maniobra?",
+    "o": [
+      "Cuatro cadenas con cuatro grilletes con capacidad de 12 toneladas cada uno.",
+      "Dos eslingas de 20 metros en U con cuatro grilletes con capacidad para 25 toneladas cada uno.",
+      "Cuatro estrobos de 1 1/4 pulgadas con cuatro grilletes con capacidad para 9,5 toneladas cada uno.",
+      "Cuatro eslingas de tres metros en vertical con cuatro grilletes con capacidad para 8,5 toneladas cada uno."
+    ]
+  },
+  {
+    "id": "top-2017-15",
+    "y": 2017,
+    "n": 15,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-15.webp"],
+    "v": "ok",
+    "s": "Para toda carga recepcionada en los terminales portuarios se debe confeccionar un documento de la recepción oficial. Respecto de dicho documento, ¿cuáles son los datos mínimos que debe consignar en relación directa con la carga?",
+    "o": [
+      "Tipo de embalaje y dimensiones de los mismos.",
+      "Cantidad de bultos, peso y condición de la carga.",
+      "Valor y cantidad de mercancías dentro de los bultos.",
+      "Puerto de embarque, fecha de recepción y manifiesto de carga."
+    ]
+  },
+  {
+    "id": "top-2017-16",
+    "y": 2017,
+    "n": 16,
+    "a": "documentacion-aduanera",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-16.webp"],
+    "v": "ok",
+    "s": "Considerando estos antecedentes, ¿cuál de las siguientes afirmaciones es correcta respecto de la situación aduanera del buque?",
+    "o": [
+      "Ha perdido su calidad de mercancía nacional y debe pagar los impuestos respectivos.",
+      "Mantiene su calidad de mercancía nacional, pero debe pagar los impuestos respectivos.",
+      "Mantiene su calidad de mercancía nacional y está eximido de pagar los impuestos respectivos.",
+      "Ha perdido la calidad de mercancía nacional, pero está eximido de pagar los impuestos respectivos."
+    ],
+    "pre": "Lea el siguiente caso y responda.\n\nLlega a puerto, en el plazo acordado, un buque que transporta maquinaria nacional de una empresa chilena. Este buque había salido temporalmente del país portando la carga de esta empresa.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/f/2017-16.webp"]
+  },
+  {
+    "id": "top-2017-17",
+    "y": 2017,
+    "n": 17,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-17.webp"],
+    "v": "ok",
+    "s": "Para cargar un contenedor en un camión para su despacho a la calle, ¿cuál es el principal requisito técnico que se exige de acuerdo con la normativa?",
+    "o": [
+      "Que la rampa se encuentre reforzada.",
+      "Que tenga operativos los cuatro twistlocks.",
+      "Que el camión tenga una antigüedad menor a 10 años.",
+      "Que el camión cuente con elementos para efectuar reparaciones."
+    ]
+  },
+  {
+    "id": "top-2017-18",
+    "y": 2017,
+    "n": 18,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-18.webp"],
+    "v": "ok",
+    "s": "Respecto de los documentos que se utilizan en la tramitación aduanera de la carga, ¿con qué aspecto se relaciona el conocimiento de embarque o Bill of lading?",
+    "o": [
+      "La estiba de la nave.",
+      "La condición de fletamento.",
+      "Los seguros para la carga.",
+      "El tipo de carga transportada."
+    ]
+  },
+  {
+    "id": "top-2017-19",
+    "y": 2017,
+    "n": 19,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-19.webp"],
+    "v": "ok",
+    "s": "¿Qué documento se utiliza para consignar las cargas de importación?",
+    "o": [
+      "La tarja de descarga.",
+      "El plano de estiba de carga.",
+      "La secuencia de contenedores.",
+      "El listado de carga por bodegas."
+    ]
+  },
+  {
+    "id": "top-2017-20",
+    "y": 2017,
+    "n": 20,
+    "a": "operacion-portuaria",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-20.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes argumentos es correcto presentar al representante legal como respuesta?",
+    "o": [
+      "Un defecto en el recipiente impide la venta de la mercancía al consumidor.",
+      "Un defecto en el recipiente indica defectos en el proceso de almacenaje y conservación.",
+      "Un defecto en el recipiente indica fallas en el fraccionamiento y adaptación del producto en el mercado.",
+      "Un defecto en el recipiente impide la identificación de la carga con las marcas declaradas en el manifiesto."
+    ],
+    "pre": "Lea el siguiente caso y responda.\n\nEn el puerto de Valparaíso se recibe mercadería de una marca famosa, cuyo etiquetado del envase se ha visto gravemente deteriorado en el proceso de almacenamiento. El representante legal de la marca, al verificar retraso en la entrega de la mercancía, pregunta: «¿por qué un defecto en el envase es tan importante en la operación portuaria?»",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/f/2017-20.webp"]
+  },
+  {
+    "id": "top-2017-21",
+    "y": 2017,
+    "n": 21,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-21.webp"],
+    "v": "ok",
+    "s": "En relación con los sistemas de control de cargas, ¿qué opción presenta el conjunto de datos que se utilizan para identificar un vehículo en la tarja?",
+    "o": [
+      "Vin Nº, código NGD y MODEL.",
+      "Vin Nº, identificación del chofer y MODEL.",
+      "N° de serie del motor, código NGD y MODEL.",
+      "Nº de serie del motor, identificación del chofer y MODEL."
+    ]
+  },
+  {
+    "id": "top-2017-22",
+    "y": 2017,
+    "n": 22,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-22.webp"],
+    "v": "ok",
+    "s": "Para la movilización de carga en un contenedor se cuenta con documentación que deja constancia de sus características entre las que se incluye: comprobación de la existencia de contenedor, hora de inicio y puerto de origen, tipo de contenedor, pesos, código ISO, entre otras.\n\n¿Cuál es el documento que contiene todos estos datos?",
+    "o": ["Tarja.", "Bay Plan.", "Terminal Departure R.", "Plano de carga y descarga."]
+  },
+  {
+    "id": "top-2017-23",
+    "y": 2017,
+    "n": 23,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-23.webp"],
+    "v": "ok",
+    "s": "En el proceso de despacho de una carga se debe presentar la documentación legal para cada destinación aduanera. En este sentido, ¿cuál es la documentación mínima que se debe presentar para el retiro de carga en un recinto portuario?",
+    "o": [
+      "DDA, GCP, documentos de entrega de mercancías, con los derechos y almacenaje cancelados.",
+      "DDA, guía de despacho, el carnet de aduana, el padrón del vehículo de transporte y packing list.",
+      "GCP, documento de entrega de mercancías y guía de despacho visados por la agencia de aduanas.",
+      "Documento de recepción, conocimiento de embarque o BL, factura de compra de la carga, mandato del cliente."
+    ]
+  },
+  {
+    "id": "top-2017-24",
+    "y": 2017,
+    "n": 24,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-24.webp"],
+    "v": "ok",
+    "s": "En los procedimientos de movilización de la carga se debe cotejar lo que está declarado en el documento y la carga propiamente tal. ¿Qué opción presenta de manera correcta los aspectos que se deben cotejar?",
+    "o": [
+      "Peso, cantidad, marca y contramarca.",
+      "Altura, volumen, marca y peso.",
+      "Marca, contramarca y altura.",
+      "Volumen, marca y peso."
+    ]
+  },
+  {
+    "id": "top-2017-25",
+    "y": 2017,
+    "n": 25,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-25.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el sistema que se usa para anotar la ubicación de los contenedores en los patios de los puertos?",
+    "o": ["Ejes de coordenadas.", "Bay-Row-Tiers.", "Bay plan.", "IMDG."]
+  },
+  {
+    "id": "top-2017-26",
+    "y": 2017,
+    "n": 26,
+    "a": "documentacion-aduanera",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-26.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes conceptos se asocia con la definición anterior?",
+    "o": [
+      "Tráfico de cabotaje.",
+      "Traslado de mercancías.",
+      "Transporte marítimo portuario.",
+      "Movimiento de cargas nacionalizadas."
+    ],
+    "pre": "Lea la siguiente definición y responda.\n\n«Corresponde al transporte por mar de mercancías nacionales o nacionalizadas, o el uso del transporte marítimo entre dos puntos de la costa del país sin tocar puerto extranjero».",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/f/2017-26.webp"]
+  },
+  {
+    "id": "top-2017-27",
+    "y": 2017,
+    "n": 27,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-27.webp"],
+    "v": "ok",
+    "s": "El elemento contenido en los extintores es indicado en su etiquetado exterior y es diferente de acuerdo con el uso específico para el cual se ha rellenado, en función de la naturaleza del fuego que se espera atacar.\n\nAl respecto, ¿qué elemento de extinción se debe utilizar en caso de fuego en instalaciones eléctricas?",
+    "o": ["Agua.", "Espuma física.", "Anhídrido carbónico.", "Polvos químicos secos."]
+  },
+  {
+    "id": "top-2017-28",
+    "y": 2017,
+    "n": 28,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-28.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el propósito de utilizar un torniquete en una situación de primeros auxilios, cuando ocurre un accidente a un operario portuario?",
+    "o": [
+      "Reducir una hemorragia severa.",
+      "Aislar una herida corto punzante.",
+      "Facilitar el traslado del lesionado.",
+      "Inmovilizar una extremidad fracturada."
+    ]
+  },
+  {
+    "id": "top-2017-29",
+    "y": 2017,
+    "n": 29,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-29.webp"],
+    "v": "ok",
+    "s": "Distintos tipos de carga se pueden estibar en un mismo contenedor y hay que evitar que puedan dañarse mutuamente debido al olor, humedad, polvo, empaque inadecuado o por incompatibilidad.\n\nRespecto de lo anterior, ¿cuál de las siguientes afirmaciones contiene criterios que deben ser considerados para ordenar las cargas dentro de un contenedor?",
+    "o": [
+      "La trinca de la carga con cadenas es la más indicada.",
+      "El centro de gravedad debe estar lo más bajo posible.",
+      "Las cargas deben estar segregadas por su valor económico.",
+      "La organización de las cargas depende del tamaño del contenedor."
+    ]
+  },
+  {
+    "id": "top-2017-30",
+    "y": 2017,
+    "n": 30,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-30.webp"],
+    "v": "ok",
+    "s": "Existen algunas excepciones de pago de IVA al ingresar al país mercancía cuya finalidad es la venta en el territorio nacional. Al respecto, ¿en qué caso de ingreso de mercancía es obligatorio presentar la Guía de Libre Tránsito del Servicio de Impuestos Internos (SII)?",
+    "o": [
+      "Ingreso de infraestructura anteriormente nacionalizada.",
+      "Ingreso de mercadería rotulada como donación.",
+      "Importación de provisiones militares.",
+      "Importación de tabaco."
+    ]
+  },
+  {
+    "id": "top-2017-31",
+    "y": 2017,
+    "n": 31,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-31.webp"],
+    "v": "ok",
+    "s": "Un TEU es una unidad de medida de capacidad de transporte marítimo en contenedores. ¿A qué medidas corresponde?",
+    "o": [
+      "40 pies de largo, por 8 pies de ancho por 8,5 pies de altura.",
+      "20 pies de largo, por 8,5 pies de ancho por 8 pies de altura.",
+      "40 pies de largo, por 6 pies de ancho por 6,5 pies de altura.",
+      "20 pies de largo, por 8 pies de ancho por 8,5 pies de altura."
+    ]
+  },
+  {
+    "id": "top-2017-32",
+    "y": 2017,
+    "n": 32,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-32.webp"],
+    "v": "ok",
+    "s": "¿Cuál es la función de un contenedor reefer?",
+    "o": [
+      "Transportar mercancías sensibles a la temperatura.",
+      "Transportar mercancías de alto valor económico.",
+      "Transportar mercancías sobredimensionadas.",
+      "Transportar mercancías líquidas."
+    ]
+  },
+  {
+    "id": "top-2017-33",
+    "y": 2017,
+    "n": 33,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-33.webp"],
+    "v": "ok",
+    "s": "¿Qué tipo de maniobra se utiliza para transferir los contenedores open top?",
+    "o": [
+      "Gancho superior libre.",
+      "Maniobra sobrealtura.",
+      "Cadenas con maniobra sobrealtura.",
+      "Spreader con maniobra sobrealtura."
+    ]
+  },
+  {
+    "id": "top-2017-34",
+    "y": 2017,
+    "n": 34,
+    "a": "seguridad-prevencion",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-34.webp"],
+    "v": "ok",
+    "s": "¿Qué tipo carga peligrosa identifica esta etiqueta?",
+    "o": [
+      "Clase 5 peróxidos.",
+      "Clase 5 explosivos.",
+      "Clase 5 líquidos inflamables.",
+      "Clase 5 sustancias comburentes."
+    ],
+    "pre": "Observe la siguiente imagen y responda.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/f/2017-34.webp"]
+  },
+  {
+    "id": "top-2017-35",
+    "y": 2017,
+    "n": 35,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-35.webp"],
+    "v": "ok",
+    "s": "El Código Internacional para la Protección de los Buques y de las Instalaciones Portuarias (Código ISPS) describe niveles de seguridad para las instalaciones.\n\nAl respecto, ¿cuántos niveles son establecidos en el código ISPS?",
+    "o": ["Dos niveles.", "Tres niveles.", "Cuatro niveles.", "Cinco niveles."]
+  },
+  {
+    "id": "top-2017-36",
+    "y": 2017,
+    "n": 36,
+    "a": "documentacion-aduanera",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-36.webp"],
+    "v": "ok",
+    "s": "¿Cuál de estos tipos de carga debe ser sometido al procedimiento descrito?",
+    "o": ["Carga peligrosa.", "Carga líquida.", "Carga granel.", "Carga valiosa."],
+    "pre": "Lea el siguiente caso y responda.\n\n«Se solicitó el Documento de Destinación Aduanera (DDA), las guías parciales por camión, el ticket de romaneo que debe contener la tara, la destara y el neto. Luego se van rebajando los kilos de la partida documental. Con el último camión, se cuadran los kilos netos y se coteja con lo manifestado».",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/f/2017-36.webp"]
+  },
+  {
+    "id": "top-2017-37",
+    "y": 2017,
+    "n": 37,
+    "a": "documentacion-aduanera",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-37.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones presenta la respuesta correcta para este pasajero?",
+    "o": [
+      "Debe declarar dichos productos sin pagar derechos.",
+      "Debe obviar el trámite de declaración de dichos productos.",
+      "Debe declarar dichos productos como mercancía de importación.",
+      "Debe considerar esos productos como parte del equipaje de viajero."
+    ],
+    "pre": "Lea el siguiente caso y responda.\n\nHa llegado a puerto una embarcación con pasajeros. Al ingresar a la aduana, uno de los pasajeros pregunta: «¿qué debo hacer con la ropa que traigo para vender?»",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/f/2017-37.webp"]
+  },
+  {
+    "id": "top-2017-38",
+    "y": 2017,
+    "n": 38,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-38.webp"],
+    "v": "ok",
+    "s": "Mantener una actitud atenta durante la jornada laboral es primordial para evitar accidentes, sobre todo cuando se ingresa a zonas de bodega que han permanecido cerradas mucho tiempo.\n\nEn efecto, ¿cuál es el principal peligro al ingresar a espacios cerrados en bodegas de un buque de carga?",
+    "o": [
+      "La falta de visibilidad.",
+      "Las infecciones contagiosas.",
+      "La presencia de gases tóxicos.",
+      "La infraestructura en mal estado."
+    ]
+  },
+  {
+    "id": "top-2017-39",
+    "y": 2017,
+    "n": 39,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-39.webp"],
+    "v": "ok",
+    "s": "Para el almacenaje de carga desconsolidada de grano, ¿cuáles son las medidas de seguridad complementarias?",
+    "o": [
+      "Filtro solar, mascarilla con filtros captadores de polvo y pantalones carpinteros.",
+      "Traje de neoprén, botas de seguridad y lentes con filtro de rayos ultravioleta (UV).",
+      "Mascarilla con filtros captadores de polvo, buzo de papel desechable y antiparras.",
+      "Lentes con filtro de rayos ultravioleta (UV), tapones auditivos y botas de seguridad."
+    ]
+  },
+  {
+    "id": "top-2017-40",
+    "y": 2017,
+    "n": 40,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-40.webp"],
+    "v": "ok",
+    "s": "Las flotas navieras dedicadas al transporte de carga marítima poseen distintos tipos de buques específicos para cada tipo de carga. Al respecto, ¿cuál es el tipo de buque apto para el transporte de graneles líquidos?",
+    "o": ["Petrolero.", "Metanero.", "Bulk Carrier.", "Portacontenedores."],
+    "obs": "DeProfe cambió esta respuesta: un «Bulk Carrier» es un buque granelero construido para transportar carga sólida a granel (grano, mineral, carbón) en bodegas, no líquidos; el buque propio del transporte de graneles líquidos (petróleo crudo y derivados) es el petrolero (tanker), por lo que la alternativa correcta es la A, no la C de la planilla oficial."
+  },
+  {
+    "id": "top-2017-41",
+    "y": 2017,
+    "n": 41,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-41.webp"],
+    "v": "ok",
+    "s": "Para la consolidación de un contenedor dry de 20” con cajas de vino en pallets de 1,00 x 1,10 x 2,00 metros, con 120 cajas cada pallet y un peso por pallet de 1.000 kilos, ¿cuántas cajas se deben considerar en el contenedor para posibilitar el correcto posicionamiento de las grúas de muelle?",
+    "o": ["1.200 cajas.", "1.320 cajas.", "1.640 cajas.", "1.220 cajas."],
+    "obs": "DeProfe cambió esta respuesta: un contenedor dry de 20 pies tiene un largo interior de aproximadamente 5,90 m y un ancho interior de aproximadamente 2,35 m; con pallets de 1,00 x 1,10 m solo caben 5 pallets a lo largo y 2 a lo ancho (10 pallets en total), ya que el espacio que sobra en cada sentido (menos de 1 m) no alcanza para un pallet adicional en ninguna orientación, y la altura de 2,00 m del pallet impide apilar una segunda capa. Con 120 cajas por pallet, eso da 10 × 120 = 1.200 cajas, por lo que la alternativa correcta es la A, no la B de la planilla oficial."
+  },
+  {
+    "id": "top-2017-42",
+    "y": 2017,
+    "n": 42,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-42.webp"],
+    "v": "ok",
+    "s": "Durante el control de un pequeño incendio en una bodega es necesario utilizar un extintor de mano. En esta situación, ¿cuál de los siguientes procedimientos es correcto?",
+    "o": [
+      "Aplicar el contenido del extintor apuntando a la parte superior del fuego.",
+      "Aplicar completamente el contenido del extintor apuntando a la base del fuego.",
+      "Aplicar el contenido del extintor en zigzag apuntando a la parte media del fuego.",
+      "Aplicar el contenido de manera intermitente entre la base y la parte superior del fuego."
+    ]
+  },
+  {
+    "id": "top-2017-43",
+    "y": 2017,
+    "n": 43,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-43.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones describe la correcta aplicación de la reanimación cardiopulmonar (RCP) como proceso de primeros auxilios?",
+    "o": [
+      "Treinta compresiones con el talón de la mano en la parte baja del esternón y dos insuflaciones boca a boca tapando la nariz, con una frecuencia de 120 compresiones por minuto.",
+      "Veinte compresiones con el talón de la mano en la parte baja del esternón y dos insuflaciones boca a boca tapando la nariz, con una frecuencia de 120 compresiones por minuto.",
+      "Treinta compresiones con el talón de la mano en la parte baja del esternón y dos insuflaciones boca a boca tapando la nariz, con una frecuencia de 80 compresiones por minuto.",
+      "Veinte compresiones con el talón de la mano en la parte baja del esternón y dos insuflaciones boca a boca tapando la nariz, con una frecuencia de 80 compresiones por minuto."
+    ]
+  },
+  {
+    "id": "top-2017-44",
+    "y": 2017,
+    "n": 44,
+    "a": "documentacion-aduanera",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-44.webp"],
+    "v": "ok",
+    "s": "¿Cómo se denomina a este procedimiento?",
+    "o": ["Cabotaje.", "Internación.", "Redestinación.", "Transferencia de carga."],
+    "pre": "Lea la siguiente definición y responda.\n\n«Envío de mercancías extranjeras desde una aduana a otra del país, para los fines de importación inmediata o para la continuación de su almacenamiento».",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/f/2017-44.webp"]
+  },
+  {
+    "id": "top-2017-45",
+    "y": 2017,
+    "n": 45,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-45.webp"],
+    "v": "ok",
+    "s": "¿Qué elemento se debe usar durante la estiba de la carga con el fin de evitar accidentes?",
+    "o": [
+      "Ganchos con giratorios de la maniobra del buque.",
+      "Chinguillos de más de dos metros de diámetro.",
+      "Espigones para cargar mercadería.",
+      "Niveladores automáticos."
+    ]
+  },
+  {
+    "id": "top-2017-46",
+    "y": 2017,
+    "n": 46,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-46.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes enfermedades corresponde a una enfermedad profesional propia del trabajo de los/as docentes?",
+    "o": ["Silicosis.", "Disfonía.", "Dermatitis.", "Osteoartritis."]
+  },
+  {
+    "id": "top-2017-47",
+    "y": 2017,
+    "n": 47,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-47.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la Norma 16.744, ¿en cuál de los siguientes casos un accidente de trayecto deja de considerarse como tal?",
+    "o": [
+      "Al circular en auto u otro medio de transporte particular.",
+      "Al tropezar o tener una caída al salir del domicilio rumbo al trabajo.",
+      "Al cambiar el camino habitual entre la casa y el trabajo, para realizar trámites personales.",
+      "Al acudir a un centro asistencial privado, antes que al centro asistencial determinado por institución de seguridad."
+    ]
+  },
+  {
+    "id": "top-2017-48",
+    "y": 2017,
+    "n": 48,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-48.webp"],
+    "v": "ok",
+    "s": "Un docente necesita crear un espacio virtual para interactuar con sus estudiantes y publicar materiales de manera inmediata, que les permita acceder a información o a recursos necesarios para realizar proyectos y actividades de aula; en el cual puedan intervenir enriqueciéndolo con elementos multimediales como videos, sonido, imágenes u otros.\n\n¿Cuál de las siguientes herramientas tecnológicas debería utilizar el docente para este propósito?",
+    "o": ["Blogs.", "Cloud.", "Flickr.", "MySpace."]
+  },
+  {
+    "id": "top-2017-49",
+    "y": 2017,
+    "n": 49,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-49.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
+    "o": [
+      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
+      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
+      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
+      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
+    ]
+  },
+  {
+    "id": "top-2017-50",
+    "y": 2017,
+    "n": 50,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-50.webp"],
+    "v": "ok",
+    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es <u>más apropiado</u> para evaluar el desempeño de los estudiantes?",
+    "o": ["Rúbrica.", "Pauta de cotejo.", "Escala de apreciación.", "Portafolio de evidencias."]
+  },
+  {
+    "id": "top-2017-51",
+    "y": 2017,
+    "n": 51,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-51.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción:\n\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.\n\n¿A qué fuente de energía se refiere la descripción anterior?",
+    "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."]
+  },
+  {
+    "id": "top-2017-52",
+    "y": 2017,
+    "n": 52,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-52.webp"],
+    "v": "ok",
+    "s": "¿Qué opción refiere correctamente a la naturaleza y destino de los residuos industriales?",
+    "o": [
+      "Son elementos tóxicos que no pueden ser eliminados o valorizados.",
+      "Son elementos inorgánicos que no permiten ser tratados por la propia industria.",
+      "Son elementos inertes que no pueden ser desechados por el establecimiento industrial.",
+      "Son elementos sólidos o líquidos que no se tratan en el mismo establecimiento industrial."
+    ]
+  },
+  {
+    "id": "top-2017-53",
+    "y": 2017,
+    "n": 53,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-53.webp"],
+    "v": "ok",
+    "s": "Con el fin de evitar riesgos eléctricos, ¿qué medida preventiva es factible de considerar, antes de utilizar un proyector en clases?",
+    "o": [
+      "Realizar limpieza de enchufes en cada clase.",
+      "Evitar usar el equipo en presencia de agua y humedad.",
+      "Ordenar los materiales como alargadores clasificados en armarios o estanterías.",
+      "Comprobar que los interruptores automáticos estén en buen estado en el tablero."
+    ]
+  },
+  {
+    "id": "top-2017-54",
+    "y": 2017,
+    "n": 54,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-54.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción de una señal de seguridad:\n\nForma circular con fondo de color azul, los bordes y pictograma de color blanco.\n\n¿A qué tipo de señal de seguridad alude la descripción anterior?",
+    "o": ["Peligro.", "Obligación.", "Prohibición.", "Advertencia."]
+  },
+  {
+    "id": "top-2017-55",
+    "y": 2017,
+    "n": 55,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-55.webp"],
+    "v": "ok",
+    "s": "¿Qué alternativa indica una fuente primaria de información?",
+    "o": ["Leychile.cl", "Blogspot.cl", "Wikipedia.org", "SlideShare.net"]
+  },
+  {
+    "id": "top-2017-56",
+    "y": 2017,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-56.webp"],
+    "v": "ok",
+    "s": "En los Planes y Programas de la Formación Diferenciada Técnico Profesional, ¿qué opción presenta correctamente los elementos que componen la estructura de un módulo de la especialidad?",
+    "o": [
+      "Introducción del módulo, objetivos de aprendizaje, criterios de evaluación, perfil de Egreso y bibliografía.",
+      "Introducción del módulo, contexto laboral de la especialidad, criterios de evaluación, perfil de egreso, y descripción de las menciones.",
+      "Introducción del módulo, proyecto curricular, criterios de evaluación, planificaciones de aula y estándares indicativos de desempeño.",
+      "Introducción del módulo, aprendizaje esperado, criterios de evaluación, actividades de aprendizaje, actividades de evaluación, bibliografía y sitios web."
+    ]
+  },
+  {
+    "id": "top-2017-57",
+    "y": 2017,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-57.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la Gestión e Implementación del currículum del Mineduc, ¿cuál de las siguientes acciones, realizadas por el/la docente, ocurre a un nivel micro de desarrollo curricular?",
+    "o": [
+      "Implementación del PME.",
+      "Contextualización didáctica.",
+      "Diseño de módulos de aprendizaje.",
+      "Colaboración en definiciones del PEI."
+    ]
+  },
+  {
+    "id": "top-2017-58",
+    "y": 2017,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-58.webp"],
+    "v": "ok",
+    "s": "En la educación técnico profesional, ¿cuál de las siguientes estrategias metodológicas permite abordar de manera <u>más directa</u> objetivos de aprendizaje procedimentales?",
+    "o": [
+      "Juegos de roles.",
+      "Salida a terreno.",
+      "Demostración guiada.",
+      "Resolución de problemas."
+    ]
+  },
+  {
+    "id": "top-2017-59",
+    "y": 2017,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-59.webp"],
+    "v": "ok",
+    "s": "Un docente técnico profesional ha terminado con el diseño de las actividades de una unidad de aprendizaje. A continuación, para el diseño de la actividad de evaluación, ha determinado cuáles son los criterios de evaluación del aprendizaje que va a evaluar. De acuerdo con las Orientaciones para la Gestión e Implementación del currículum del Mineduc, ¿qué debería realizar a continuación?",
+    "o": [
+      "Definir la actividad.",
+      "Elaborar los indicadores.",
+      "Seleccionar el instrumento.",
+      "Seleccionar la estrategia o técnica."
+    ]
+  },
+  {
+    "id": "top-2017-60",
+    "y": 2017,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-60.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el propósito principal de los «Concursos de Fortalecimiento y Articulación de la Educación Técnico Profesional», organizados por el Ministerio de Educación?",
+    "o": [
+      "Limitar la oferta de especialidades de los liceos a las necesidades del contexto.",
+      "Regular la tasa de titulación en los liceos técnicos-profesionales, para ajustarse a la oferta laboral.",
+      "Vincular el currículum de las especialidades con las necesidades de capital humano del sector productivo.",
+      "Promover la continuidad de estudios de los egresados de liceos técnicos profesionales en instituciones de educación superior."
+    ]
+  }
+]

@@ -49,6 +49,7 @@ import bancoConstruccion from "./ebs/construccion-tp/banco.json";
 import bancoMuebles from "./ebs/muebles-terminaciones-madera-tp/banco.json";
 import bancoDibujoTecnico from "./ebs/dibujo-tecnico-tp/banco.json";
 import bancoMontajeIndustrial from "./ebs/montaje-industrial-tp/banco.json";
+import bancoOperacionesPortuarias from "./ebs/operaciones-portuarias-tp/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -106,6 +107,10 @@ const explicacionesContabilidad = import.meta.glob<Record<string, string>>(
 );
 const explicacionesQuimicaIndustrial = import.meta.glob<Record<string, string>>(
   "./ebs/quimica-industrial-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesOperacionesPortuarias = import.meta.glob<Record<string, string>>(
+  "./ebs/operaciones-portuarias-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
 const explicacionesMontajeIndustrial = import.meta.glob<Record<string, string>>(
@@ -302,6 +307,11 @@ revisar(
   "Explicaciones Montaje Industrial TP",
   bancoMontajeIndustrial as Banco,
   explicacionesMontajeIndustrial,
+);
+revisar(
+  "Explicaciones Operaciones Portuarias TP",
+  bancoOperacionesPortuarias as Banco,
+  explicacionesOperacionesPortuarias,
 );
 revisar(
   "Explicaciones Mecánica Industrial TP",
@@ -812,6 +822,29 @@ describe("Cobertura Construcción TP", () => {
   });
 });
 
+describe("Cobertura Operaciones Portuarias TP", () => {
+  const ids = new Set(
+    Object.values(explicacionesOperacionesPortuarias).flatMap((m) => Object.keys(m)),
+  );
+  const preguntas = bancoOperacionesPortuarias as {
+    id: string;
+    m: string;
+    s?: string;
+    o?: string[];
+  }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
 describe("Cobertura Electricidad TP", () => {
   const ids = new Set(Object.values(explicacionesElectricidad).flatMap((m) => Object.keys(m)));
   const preguntas = bancoElectricidad as { id: string; m: string; s?: string; o?: string[] }[];
@@ -912,7 +945,12 @@ describe("Cobertura Servicios de Hotelería TP", () => {
   const ids = new Set(
     Object.values(explicacionesServiciosHoteleria).flatMap((m) => Object.keys(m)),
   );
-  const preguntas = bancoServiciosHoteleria as { id: string; m: string; s?: string; o?: string[] }[];
+  const preguntas = bancoServiciosHoteleria as {
+    id: string;
+    m: string;
+    s?: string;
+    o?: string[];
+  }[];
 
   it("toda pregunta tiene su explicación pedagógica", () => {
     expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);

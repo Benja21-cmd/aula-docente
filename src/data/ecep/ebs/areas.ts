@@ -4842,6 +4842,139 @@ AREAS_EBS["telecomunicaciones-tp"] = [
   ENSENANZA("Telecomunicaciones"),
 ];
 
+AREAS_EBS["operaciones-portuarias-tp"] = [
+  {
+    id: "operacion-portuaria",
+    nombre: "Operación portuaria",
+    corto: "Operación portuaria",
+    descripcion:
+      "Estiba y desestiba, consolidación y desconsolidación de contenedores, movilización de cargas y su organización y almacenamiento en el terminal.",
+    hue: 210,
+    icono: "warehouse",
+    temario: [
+      {
+        titulo: "Dominio 1.1 · Operaciones de estiba y desestiba",
+        items: [
+          "Identificar sistemas de traslado y acopio de contenedores y cargas de naves mercantes y transporte terrestre.",
+          "Identificar sistemas de trinca y destrinca de contenedores en naves mercantes.",
+          "Seleccionar técnicas en el proceso de trinca y destrinca de acuerdo con el tipo de carga y normas de seguridad portuaria.",
+          "Describir los procesos de estiba y desestiba para cargas de naves mercantes.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.2 · Consolidación y desconsolidación de contenedores",
+        items: [
+          "Reconocer la técnica o método a aplicar en procesos de consolidación y desconsolidación de contenedores.",
+          "Seleccionar el método para la consolidación de la carga en contenedores, a través de medios mecanizados y manuales.",
+          "Seleccionar documentos pertinentes para el envío a destinatario, luego de la consolidación de la carga.",
+          "Reconocer sellos y documentación necesarios para la desconsolidación de contenedores.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.3 · Movilización de distribución de cargas",
+        items: [
+          "Identificar las condiciones de inicio de faenas de movilización y distribución de cargas seguras.",
+          "Seleccionar el sistema de control para la movilización y distribución de cargas.",
+          "Describir procesos de traslado de cargas y mercancías según el tipo de carga y su nivel de peligrosidad (IMDG).",
+          "Identificar trámites administrativos del proceso de movilización de la carga en el sistema portuario.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.4 · Organización y almacenamiento de cargas",
+        items: [
+          "Identificar la simbología internacional convencional usada para los distintos tipos de carga.",
+          "Determinar el plan de almacenaje de contenedores y mercancías según el tipo de carga y los lugares de acopio del terminal.",
+          "Seleccionar equipos a utilizar en el proceso de almacenaje, según las normas de segregación y seguridad portuaria.",
+          "Determinar el proceso de reparación de envases de una carga que presenta defectos.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "documentacion-aduanera",
+    nombre: "Documentación aduanera",
+    corto: "Doc. aduanera",
+    descripcion:
+      "Legislación marítima y aduanera, y tramitación de los documentos de despacho, recepción y tránsito de la carga.",
+    hue: 25,
+    icono: "landmark",
+    temario: [
+      {
+        titulo: "Dominio 2.1 · Legislación marítima-aduanera",
+        items: [
+          "Reconocer implicancias del Reglamento de Operaciones vigente (D.F.L. 3 de 2.345) en la operación aduanera.",
+          "Aplicar conceptos relevantes de la Ordenanza de Aduanas (D.F.L. 30) en distintos contextos de operación aduanera.",
+          "Resolver distintos tipos de problemas de operación aduanera aplicando la normativa vigente.",
+        ],
+      },
+      {
+        titulo: "Dominio 2.2 · Tramitación aduanera",
+        items: [
+          "Identificar vocabulario técnico relacionado con la cadena logística y de transporte marítimo.",
+          "Determinar procesos de tramitación de documentación de despacho aduanero para exportación, reexportación y salida temporal.",
+          "Organizar el proceso de tramitación de documentos de recepción aduanera para importaciones.",
+          "Seleccionar acciones para la tramitación aduanera del tránsito de carga internacional.",
+          "Distinguir la documentación necesaria para la recepción y tramitación de cargas según la normativa aduanera vigente.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "seguridad-prevencion",
+    nombre: "Seguridad y prevención de riesgos",
+    corto: "Seguridad",
+    descripcion:
+      "Medidas de seguridad y prevención en faenas portuarias, manejo de emergencias e incendios y primeros auxilios.",
+    hue: 0,
+    icono: "shield",
+    temario: [
+      {
+        titulo: "Dominio 3.1 · Prevención y control de procesos",
+        items: [
+          "Distinguir medidas de seguridad y prevención de riesgos en las labores vinculadas a las faenas portuarias.",
+          "Distinguir medidas de seguridad en labores a bordo de la nave y en los patios de los recintos portuarios.",
+          "Seleccionar procedimientos para el manejo y control de incendios u otras emergencias en instalaciones portuarias.",
+          "Seleccionar procedimientos de primeros auxilios según el curso básico de seguridad en faenas portuarias.",
+          "Analizar el proceso de manipulación de mercancías peligrosas usando los criterios del Código IMDG y de DIRECTEMAR.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "sustentabilidad-tic",
+    nombre: "Sustentabilidad, seguridad y TIC",
+    corto: "Sustentabilidad",
+    descripcion:
+      "Sustentabilidad ambiental, disposición al trabajo y uso de tecnologías de la información en la especialidad de Operaciones Portuarias.",
+    hue: 140,
+    icono: "shield",
+    temario: [
+      {
+        titulo: "Dominio 4.1 · Sustentabilidad ambiental en la especialidad",
+        items: [
+          "Identificar principios de eficiencia energética y uso eficiente de recursos en contextos laborales de la especialidad.",
+          "Identificar buenas prácticas en el manejo de desechos y residuos, evaluando el cumplimiento de la normativa ambiental.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.2 · Disposición al trabajo en la especialidad",
+        items: [
+          "Seleccionar acciones para orientar a los estudiantes en tareas prolijas y el cumplimiento de estándares de calidad.",
+          "Identificar oportunidades de trabajo en equipo y problemas en contextos laborales de la especialidad.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.3 · Uso de TIC en la especialidad",
+        items: [
+          "Seleccionar herramientas tecnológicas pertinentes al objetivo de aprendizaje técnico de la especialidad.",
+          "Seleccionar herramientas de colaboración y comunicación en línea de acuerdo con el propósito definido.",
+        ],
+      },
+    ],
+  },
+  ENSENANZA("Operaciones Portuarias"),
+];
+
 for (const [id, temario] of Object.entries(TEMARIOS_ESPECIAL)) {
   AREAS_EBS[id] = ejesEspecial(temario);
 }
