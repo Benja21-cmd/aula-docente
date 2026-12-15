@@ -291,6 +291,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 443, desde: 2017, hasta: 2024, ejes: 7 },
   },
   {
+    id: "metalurgia-extractiva-tp",
+    name: "Metalurgia Extractiva",
+    short: "Metalurgia Extractiva",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 398, desde: 2017, hasta: 2024, ejes: 7 },
+  },
+  {
     id: LL_ID,
     name: "Lengua y Literatura",
     level: "Enseñanza Media",

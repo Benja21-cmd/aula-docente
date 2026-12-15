@@ -98,11 +98,7 @@ export const PROXIMAMENTE: Record<NivelId, string[]> = {
   basica: [],
   media: [],
   especial: [],
-  tp: [
-    "Metalurgia Extractiva",
-    "Muebles y Terminaciones en Madera",
-    "Refrigeración y Climatización",
-  ],
+  tp: ["Muebles y Terminaciones en Madera", "Refrigeración y Climatización"],
   epja: [
     "Historia, Geografía y Cs. Sociales (Ed. Básica)",
     "Historia, Geografía y Cs. Sociales (Ed. Media)",

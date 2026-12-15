@@ -152,6 +152,14 @@ export const EBS: EbsInfo[] = [
     avisoPruebas:
       "Están cargadas las pruebas de 2017 a 2024 (las de 2022 y 2023 tienen solo 42 preguntas oficiales, no 60). Faltan las explicaciones paso a paso, que se agregarán más adelante.",
   },
+  {
+    id: "metalurgia-extractiva-tp",
+    slug: "metalurgia-extractiva-tp",
+    prefijo: "tme",
+    explicaciones: false,
+    avisoPruebas:
+      "Están cargadas las pruebas de 2017 a 2022 y la de 2024 (2022 tiene 42 preguntas oficiales, no 60). No se pudo cargar la prueba 2023: el PDF entregado para ese año es una copia idéntica del de 2022, por lo que falta el PDF correcto de esa prueba.",
+  },
   { id: "lenguaje-basica", slug: "lenguaje", prefijo: "ebl", explicaciones: true },
   { id: "matematica-basica", slug: "matematica", prefijo: "ebm", explicaciones: true },
   { id: "ciencias-basica", slug: "ciencias", prefijo: "ebc", explicaciones: true },

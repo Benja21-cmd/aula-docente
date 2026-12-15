@@ -5829,6 +5829,251 @@ AREAS_EBS["atencion-enfermeria-tp"] = [
   },
 ];
 
+/** Ejes de Metalurgia Extractiva (Educación Media Técnico Profesional): dominios del temario oficial 2026 del CPEIP. */
+AREAS_EBS["metalurgia-extractiva-tp"] = [
+  {
+    id: "conminucion",
+    nombre: "Conminución",
+    corto: "Conminución",
+    descripcion:
+      "Chancado y molienda de minerales: equipos, parámetros de operación y reducción de tamaño de partícula.",
+    hue: 25,
+    icono: "wrench",
+    temario: [
+      {
+        titulo: "Dominio 1.1 · Chancado",
+        items: [
+          "Aplicar los postulados de conminución según Rittinger, Bond, Kick, de acuerdo con los requerimientos del proceso.",
+          "Clasificar las etapas de chancado primaria, secundaria y terciaria de acuerdo con características del proceso.",
+          "Identificar los equipos necesarios para el chancado de minerales.",
+          "Reconocer la normativa legal, de seguridad y medioambiental vigente para procesos de chancado.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.2 · Molienda",
+        items: [
+          "Aplicar los fundamentos asociados a la caracterización, tamaño de partículas y modelos de distribución.",
+          "Aplicar los fundamentos de fragmentación de partículas, mecanismos, leyes de conminución y cinética de molienda.",
+          "Identificar los tipos de molienda y los usos para los cuales está definido cada tipo.",
+          "Reconocer los equipos principales y complementarios de molienda.",
+          "Aplicar las normativas legales, de seguridad y medioambientales asociadas a los procesos de molienda.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "procesamiento-oxidos",
+    nombre: "Procesamiento de óxidos de cobre",
+    corto: "Óxidos de cobre",
+    descripcion:
+      "Lixiviación de minerales solubles de cobre, extracción por solvente y electro-obtención.",
+    hue: 200,
+    icono: "flask",
+    temario: [
+      {
+        titulo: "Dominio 2.1 · Lixiviación de minerales solubles de cobre",
+        items: [
+          "Reconocer métodos de lixiviación apropiados de acuerdo con las características del mineral procesado.",
+          "Seleccionar técnicas para la preparación de minerales para procesos de lixiviación.",
+          "Aplicar la normativa legal y medioambiental asociada al proceso de lixiviación.",
+          "Aplicar los parámetros básicos metalúrgicos de recuperación mediante balance de masa.",
+          "Identificar reacciones químicas en el proceso de lixiviación de mineral oxidado.",
+          "Identificar técnicas de adición de reactivos para tratamiento de minerales oxidados.",
+        ],
+      },
+      {
+        titulo: "Dominio 2.2 · Tratamiento de extracción por solvente",
+        items: [
+          "Relacionar la separación de fases según los productos a obtener.",
+          "Identificar técnicas de preparación de reactivos para extracción por solvente.",
+          "Reconocer fases de los equipos de extracción por solventes (S-X).",
+        ],
+      },
+      {
+        titulo: "Dominio 2.3 · Tratamiento de electro-obtención",
+        items: [
+          "Identificar las celdas de electro obtención (E-W) y sus componentes.",
+          "Identificar los fenómenos físicos y químicos que intervienen en el proceso de electro obtención (E-W).",
+          "Aplicar la normativa legal, ambiental y de seguridad relativa a los procesos de electro obtención.",
+          "Determinar la relación de distancia entre ánodo y cátodo.",
+          "Reconocer técnicas de aplicación de la energía eléctrica para iniciar el proceso de manejo de celdas electrolíticas.",
+          "Aplicar las técnicas de cosecha, lavado y/o análisis de calidad de cátodos (limpieza y protección de productos).",
+        ],
+      },
+    ],
+  },
+  {
+    id: "procesamiento-sulfuros",
+    nombre: "Procesamiento de sulfuros de cobre",
+    corto: "Sulfuros de cobre",
+    descripcion:
+      "Principios de flotación de minerales, reactivos y etapas del proceso de flotación.",
+    hue: 280,
+    icono: "triangle",
+    temario: [
+      {
+        titulo: "Dominio 3.1 · Principio de flotación de minerales",
+        items: [
+          "Identificar los fundamentos de flotación de minerales.",
+          "Identificar los procesos metalúrgicos en el tratamiento de minerales sulfurados.",
+          "Seleccionar los equipos para filtración y secado de concentrados.",
+          "Aplicar técnicas para la obtención del concentrado seco.",
+        ],
+      },
+      {
+        titulo: "Dominio 3.2 · Reactivos y etapas de flotación",
+        items: [
+          "Identificar los reactivos de flotación según tratamiento mineralógico.",
+          "Clasificar los reactivos de flotación según objetivos de la etapa de flotación.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "fundicion-refineria",
+    nombre: "Procesos de fundición y refinería",
+    corto: "Fundición y refinería",
+    descripcion: "Fusión y conversión de concentrados, y procesos de refinación del cobre.",
+    hue: 15,
+    icono: "chart",
+    temario: [
+      {
+        titulo: "Dominio 4.1 · Fusión y conversión",
+        items: [
+          "Distinguir las características de los procesos extractivos a alta temperatura (tasas de reacción, equilibrio de reacción, sulfuros metálicos como combustibles, entre otras).",
+          "Identificar los principios de balance de masa y calor y sus reglas generales; Ley de conservación de la materia y Ley de conservación de energía.",
+          "Reconocer normativa legal y medioambiental aplicada a los procesos pirometalúrgicos.",
+          "Distinguir procesos químicos de materias primas y productos obtenidos en tratamiento pirometalúrgico.",
+          "Reconocer equipos y diagramas de flujo de equipos de fusión y conversión.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.2 · Refinación",
+        items: [
+          "Identificar los fundamentos del proceso de refinación a fuego (RAF).",
+          "Reconocer equipos básicos utilizados en refinación.",
+          "Distinguir procesos químicos de fusión y conversión para el tratamiento de escoria, según producto obtenido para posterior refinación.",
+          "Identificar valores del control de calidad, de productos finales, ánodos y escorias.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "operacion-laboratorio",
+    nombre: "Operación de laboratorio",
+    corto: "Laboratorio",
+    descripcion:
+      "Manejo de muestras, análisis químico y control de inventario en el laboratorio metalúrgico.",
+    hue: 160,
+    icono: "flask",
+    temario: [
+      {
+        titulo: "Dominio 5.1 · Manejo de muestras",
+        items: [
+          "Distinguir procedimientos de muestreo aplicados en procesos metalúrgicos para la obtención de muestras de productos intermedios y finales.",
+          "Seleccionar los protocolos de muestreo y rotulado de acuerdo con requerimientos y normativa vigente.",
+        ],
+      },
+      {
+        titulo: "Dominio 5.2 · Ejecución de análisis químico de muestras",
+        items: [
+          "Aplicar pruebas de caracterización a un tipo de muestra, tales como: humedad en minerales, gravedad específica, pH, densidad de pulpas y análisis granulométricos.",
+          "Interpretar los parámetros involucrados en el proceso de flotación a nivel de laboratorio.",
+          "Interpretar los parámetros involucrados en el proceso de lixiviación a nivel de laboratorio.",
+        ],
+      },
+      {
+        titulo: "Dominio 5.3 · Control de inventario",
+        items: [
+          "Aplicar el control de inventarios y pérdidas de materiales, insumos y sustancias utilizados, de acuerdo con requerimientos.",
+          "Identificar procedimientos para manejar pasivos ambientales de procesos metalúrgicos.",
+          "Aplicar procedimientos de manejo y almacenamiento de sustancias peligrosas de acuerdo con normativa legal vigente.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "genericas",
+    nombre: "Competencias genéricas de la especialidad",
+    corto: "Genéricas",
+    descripcion:
+      "Sustentabilidad ambiental, disposición al trabajo y uso de tecnologías de la información y comunicación aplicadas al contexto laboral de Metalurgia Extractiva.",
+    hue: 80,
+    icono: "shield",
+    temario: [
+      {
+        titulo:
+          "Dominio 6.1 · Sustentabilidad ambiental en la especialidad de Metalurgia Extractiva",
+        items: [
+          "Identificar principios y conceptos relativos a eficiencia energética y su aplicación en contextos laborales de su especialidad.",
+          "Identificar ejemplos de uso eficiente de recursos y materias primas en situaciones laborales de su especialidad.",
+          "Identificar buenas prácticas en el manejo de desechos y residuos en contextos laborales, evaluando el cumplimiento de protocolos y normativa ambiental en la especialidad.",
+          "Reconocer prácticas sustentables en el contexto laboral de su especialidad y el impacto de su trabajo en el ámbito social y económico de su localidad.",
+        ],
+      },
+      {
+        titulo: "Dominio 6.2 · Disposición al trabajo en la especialidad de Metalurgia Extractiva",
+        items: [
+          "Seleccionar acciones para orientar a sus estudiantes en el desarrollo de tareas prolijas y el cumplimiento de estándares de calidad en procesos propios de contextos laborales de la especialidad, de acuerdo con manuales, protocolos, orientaciones, normativas, legislación y otras fuentes pertinentes.",
+          "Identificar oportunidades de trabajo en equipo en contextos laborales que favorecen tareas, procesos, procedimientos o productos de su especialidad.",
+          "Identificar problemas que pueden tener sus estudiantes, en contextos laborales y productivos pertinentes a las funciones de la especialidad, orientando la búsqueda de alternativas o soluciones para resolverlos.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 6.3 · Uso de Tecnologías de la Información y la Comunicación-TIC en la especialidad de Metalurgia Extractiva",
+        items: [
+          "Seleccionar diversas herramientas tecnológicas pertinentes al objetivo de aprendizaje técnico en contextos laborales de su especialidad.",
+          "Seleccionar herramientas de colaboración y comunicación en línea, de acuerdo con el propósito definido, como coordinar el trabajo en equipo, intercambiar ideas, ejercitar, modelar actividades propias de contextos laborales, en la enseñanza-aprendizaje de su especialidad.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "ensenanza",
+    nombre: "Currículum, enseñanza y evaluación EMTP",
+    corto: "Enseñanza",
+    descripcion:
+      "Currículum de EMTP, estrategias de enseñanza-aprendizaje y evaluación en la especialidad de Metalurgia Extractiva.",
+    hue: 310,
+    icono: "graduation",
+    temario: [
+      {
+        titulo: "Dominio 7.1 · Currículum de EMTP en la especialidad de Metalurgia Extractiva",
+        items: [
+          "Identificar en los instrumentos curriculares de la EMTP (Bases y Programas), sus fundamentos, conceptos básicos, estructura, componentes y funciones, en el marco de la enseñanza-aprendizaje de la especialidad.",
+          "Reconocer componentes del currículum a considerar en el diseño de la enseñanza (análisis didáctico) de los módulos de la especialidad.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 7.2 · Estrategias para la Enseñanza-Aprendizaje de la especialidad de Metalurgia Extractiva",
+        items: [
+          "Seleccionar variadas estrategias para representar, modelar, organizar y explicar conocimientos y procedimientos en la enseñanza-aprendizaje de la especialidad, que favorezcan el desarrollo de competencias de los y las estudiantes.",
+          "Seleccionar estrategias metodológicas, actividades y/o procedimientos pertinentes a aprendizajes esperados de la especialidad.",
+          "Identificar conocimientos y habilidades previas para el logro de objetivos de aprendizaje de la especialidad.",
+          "Seleccionar estrategias pertinentes para que sus estudiantes conecten lo aprendido (conocimientos y habilidades) con nuevos aprendizajes de la especialidad.",
+          "Identificar errores comunes y dificultades recurrentes de sus estudiantes en el logro de aprendizajes específicos de la especialidad y seleccionar estrategias para abordarlas.",
+          "Reconocer en diversas interacciones pedagógicas, formas precisas y rigurosas de responder consultas, presentar conocimientos y procedimientos, utilizando los conceptos técnicos de la especialidad, de manera pertinente.",
+          "Seleccionar recursos pertinentes al logro de determinados objetivos de aprendizaje de la especialidad, para el desarrollo de competencias en sus estudiantes.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 7.3 · Evaluación para el aprendizaje EMTP en la especialidad de Metalurgia Extractiva",
+        items: [
+          "Seleccionar actividades e instrumentos de evaluación para un determinado propósito y momento del proceso de enseñanza-aprendizaje de la especialidad.",
+          "Identificar criterios e indicadores de evaluación pertinentes para monitorear el logro de aprendizajes y retroalimentar a estudiantes de la especialidad.",
+          "Reconocer prácticas de retroalimentación pertinentes para el logro de aprendizajes específicos, de acuerdo con criterios y sus indicadores, en el marco de desarrollo de competencias en la especialidad.",
+          "Identificar, a partir de evidencia de evaluaciones, logros o aspectos por lograr de estudiantes frente a un determinado aprendizaje.",
+          "Seleccionar propuestas de ajustes al proceso de enseñanza-aprendizaje, coherentes con las evidencias de aprendizaje o resultados de evaluaciones en la especialidad.",
+          "Fundamentar ajustes al proceso de enseñanza-aprendizaje, en función de su pertinencia con las evidencias de resultados de evaluaciones, en un contexto específico de la especialidad.",
+        ],
+      },
+    ],
+  },
+];
+
 /**
  * Ejes de las pruebas de Educación Especial. Siguen los cuatro subdominios del temario oficial 2026 del
  * CPEIP, que son los mismos para las siete especialidades: fundamentos, normativa, caracterización y
