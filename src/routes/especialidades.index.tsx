@@ -106,6 +106,16 @@ function Portada() {
 }
 
 function Niveles() {
+  const navigate = useNavigate();
+  const [busca, setBusca] = useState("");
+  const q = plano(busca.trim());
+  // Búsqueda sobre todas las especialidades de todos los niveles.
+  const encontradas = q
+    ? SPECIALTIES.filter((s) => plano(s.name).includes(q)).map((s) => ({
+        s,
+        nivel: nivelPorId(s.nivel),
+      }))
+    : [];
   return (
     <div className="animate-in space-y-8 duration-300 fade-in">
       <Bienvenida />
@@ -117,6 +127,57 @@ function Niveles() {
           sus propias preguntas, ensayos y progreso: lo que avances en una no se mezcla con la otra.
         </p>
       </header>
+
+      <section aria-label="Buscar especialidad" className="space-y-3">
+        <label className="relative block w-full sm:max-w-md">
+          <span className="sr-only">Buscar tu especialidad en todos los niveles</span>
+          <Search
+            className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground"
+            aria-hidden="true"
+          />
+          <input
+            type="search"
+            value={busca}
+            onChange={(e) => setBusca(e.target.value)}
+            placeholder="Buscar especialidad (ej. electricidad, enfermería)"
+            className="h-12 w-full rounded-xl border border-border bg-card pl-10 pr-3 text-base outline-none focus-visible:border-highlight focus-visible:ring-2 focus-visible:ring-highlight/30"
+          />
+        </label>
+        {q &&
+          (encontradas.length === 0 ? (
+            <p className="text-sm text-muted-foreground">Ninguna especialidad coincide.</p>
+          ) : (
+            <ul className="divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card">
+              {encontradas.map(({ s, nivel }) => (
+                <li key={s.id}>
+                  {s.active ? (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        elegirEspecialidad(s.id);
+                        void navigate({ to: "/" });
+                      }}
+                      className="flex w-full items-center justify-between gap-3 p-4 text-left hover:bg-highlight-soft/60 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-highlight"
+                    >
+                      <span>
+                        <span className="block font-serif text-xl font-medium">{s.name}</span>
+                        <span className="block text-sm text-muted-foreground">{nivel?.nombre}</span>
+                      </span>
+                      <ArrowRight className="h-5 w-5 shrink-0 text-highlight" aria-hidden="true" />
+                    </button>
+                  ) : (
+                    <div className="p-4">
+                      <span className="block font-serif text-xl font-medium">{s.name}</span>
+                      <span className="block text-sm text-muted-foreground">
+                        {nivel?.nombre} · próximamente
+                      </span>
+                    </div>
+                  )}
+                </li>
+              ))}
+            </ul>
+          ))}
+      </section>
 
       <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 xl:gap-6">
         {NIVELES.map((n) => {
@@ -276,7 +337,7 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
           <h2 id="disp-titulo" className="text-3xl">
             Elige tu especialidad
           </h2>
-          {disponibles.length > 8 && (
+          {disponibles.length > 3 && (
             <label className="relative block w-full sm:w-64">
               <span className="sr-only">Buscar tu especialidad</span>
               <Search
