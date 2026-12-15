@@ -48,6 +48,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 360, desde: 2017, hasta: 2024, ejes: 5 },
   },
   {
+    id: "conectividad-redes-tp",
+    name: "Conectividad y Redes",
+    short: "Conect. y Redes",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 300, desde: 2017, hasta: 2024, ejes: 6 },
+  },
+  {
     id: "contabilidad-tp",
     name: "Contabilidad",
     short: "Contabilidad",
