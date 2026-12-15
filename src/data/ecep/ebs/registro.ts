@@ -118,7 +118,7 @@ export const EBS: EbsInfo[] = [
     avisoPruebas:
       "Aquí faltan 2022 y 2023 porque son exactamente la misma prueba de 2021: mismo cuadernillo, mismos audios y mismas claves.",
   },
-  { id: "musica-basica", slug: "musica", prefijo: "ebu", explicaciones: false },
+  { id: "musica-basica", slug: "musica", prefijo: "ebu", explicaciones: true },
   { id: "frances-basica", slug: "frances", prefijo: "ebf", explicaciones: false },
   { id: "tecnologia-basica", slug: "tecnologia", prefijo: "ebt", explicaciones: false },
   {
