@@ -4706,5 +4706,699 @@
     ],
     "g": "tcr-r2020-45",
     "rep": [2020, 2024]
+  },
+  {
+    "id": "tcr-2021-01",
+    "y": 2021,
+    "n": 1,
+    "a": "instalacion",
+    "m": "t",
+    "c": 1,
+    "v": "ok",
+    "s": "Observe la siguiente imagen que representa una medición en un OTDR:\n\n¿A qué tipo de atenuación corresponden los eventos destacados con las flechas?",
+    "o": ["Fantasmas.", "Conectores.", "Empalmes de fusión.", "Empalmes mecánicos."],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-01.webp"]
+  },
+  {
+    "id": "tcr-2021-02",
+    "y": 2021,
+    "n": 2,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 1,
+    "v": "ok",
+    "s": "Se requiere configurar Active Directory con el sistema de archivos ReFS, que es óptimo para el trabajo con máquinas virtuales. ¿Cuál es el tamaño máximo de volumen para el sistema de ficheros ReFS?",
+    "o": ["35 TB", "35 PB", "128 TB", "256 TB"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-02.webp"]
+  },
+  {
+    "id": "tcr-2021-03",
+    "y": 2021,
+    "n": 3,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 3,
+    "v": "ok",
+    "s": "Observe la siguiente imagen y responda.\n\nSegún la imagen, ¿cuál es la configuración del RAID?",
+    "o": ["RAID 0", "RAID 1", "RAID 0 + 1", "RAID 1 + 0"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-03.webp"]
+  },
+  {
+    "id": "tcr-2021-04",
+    "y": 2021,
+    "n": 4,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 3,
+    "v": "ok",
+    "s": "Un técnico de TI actualiza el conjunto microprocesador-disipador térmico y ventilador en la placa madre de un computador personal. Luego de reactivar el funcionamiento del equipo, este comienza a reiniciarse a intervalos de tiempo de cinco minutos aproximadamente.\n\n¿Cuál es la razón que provoca este comportamiento en el equipo intervenido por el técnico de TI?",
+    "o": [
+      "Déficit en la cantidad de memoria RAM existente.",
+      "Diferencias en los voltajes de trabajo del nuevo microprocesador.",
+      "Incompatibilidad entre chipset y nuevo microprocesador instalado.",
+      "Ausencia de pasta disipadora de calor entre el disipador y el microprocesador."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-04.webp"]
+  },
+  {
+    "id": "tcr-2021-05",
+    "y": 2021,
+    "n": 5,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 3,
+    "v": "ok",
+    "s": "Observe la siguiente imagen:\n\nEl servidor DHCP de una empresa ha dejado de funcionar, y el encargado de red ha configurado de manera estática el direccionamiento IP en las 3 computadoras de la red LAN de la oficina, estableciéndose la conectividad total solo en los PC-1 y PC-2, pero ha surgido un problema en el PC-3.\n\nSegún la imagen, ¿qué debería corregir el encargado en el PC-3 para tener conectividad total en la oficina?",
+    "o": ["IP Address.", "Subnet Mask.", "DNS Servers.", "Default Gateway."],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-05.webp"]
+  },
+  {
+    "id": "tcr-2021-06",
+    "y": 2021,
+    "n": 6,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 2,
+    "v": "ok",
+    "s": "Se requiere usar el modificador /FIXBOOT para escribir un nuevo sector de arranque en un equipo con Windows 7. ¿Con qué comando funciona este modificador?",
+    "o": ["SFC", "BCDEDIT", "BOOTREC", "ROBOCOPY"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-06.webp"]
+  },
+  {
+    "id": "tcr-2021-07",
+    "y": 2021,
+    "n": 7,
+    "a": "instalacion",
+    "m": "t",
+    "c": 3,
+    "v": "ok",
+    "s": "Se debe actualizar la red inalámbrica de una oficina, considerando un punto de acceso inalámbrico que cumpla con las características necesarias para alcanzar velocidades de transmisión teóricas de aproximadamente 1 Gbps, y que además sea compatible con los dispositivos que utilizan frecuencias de 5 GHz.\n\n¿Qué estándar se debería considerar en el equipo a instalar?",
+    "o": ["IEEE 802.11b", "IEEE 802.11g", "IEEE 802.11n", "IEEE 802.11ac"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-07.webp"]
+  },
+  {
+    "id": "tcr-2021-08",
+    "y": 2021,
+    "n": 8,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 3,
+    "v": "ok",
+    "s": "Observe la siguiente tabla:\n\nDepartamento | Host | Red | Prefijo | 1er Host Válido | Último Host Válido | Broadcast\nFinanzas | 615 | 192.168.0.0 | 22 | 192.168.0.1 | 192.168.3.254 | 192.168.3.255\nVentas | 500 | 192.168.4.0 | 23 | 192.168.4.1 | 192.168.5.254 | 192.168.5.255\nGerencia | 200 | 192.168.6.0 | 24 | 192.168.6.1 | 192.168.6.254 | 192.168.6.255\nBodega | 15 | 192.168.7.0 | 28 | 192.168.7.1 | 192.168.7.14 | 192.168.7.15\n\nSegún el plan de direccionamiento dado, ¿qué máscaras de subred corresponden a cada departamento?",
+    "o": [
+      "Finanzas:255.248.0.0/Ventas:255.252.0.0/Gerencia:255.254.0.0/Bodega:255.255.0.0",
+      "Finanzas:255.252.0.0/Ventas:255.254.0.0/Gerencia:255.255.0.0/Bodega:255.255.240.0",
+      "Finanzas:255.255.248.0/Ventas:255.255.252.0/Gerencia:255.255.254.0/Bodega:255.255.255.0",
+      "Finanzas:255.255.252.0/Ventas:255.255.254.0/Gerencia:255.255.255.0/Bodega:255.255.255.240"
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-08.webp"]
+  },
+  {
+    "id": "tcr-2021-09",
+    "y": 2021,
+    "n": 9,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 0,
+    "v": "ok",
+    "s": "Usted está configurando una red pequeña que no estará conectada a internet, pero necesita que estos equipos sean capaces de ubicarse por sus nombres propios.\n\n¿Qué servicio permite a los equipos ubicarse por sus nombres propios?",
+    "o": ["DNS", "FTP", "DHCP", "APIPA"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-09.webp"]
+  },
+  {
+    "id": "tcr-2021-10",
+    "y": 2021,
+    "n": 10,
+    "a": "instalacion",
+    "m": "t",
+    "c": 2,
+    "v": "ok",
+    "s": "Observe el siguiente diagrama de cableado estructurado:\n\nDe acuerdo con el estándar de cableado estructurado TIA/EIA 568-C.1, ¿cuál es el largo máximo para el segmento de cableado horizontal?",
+    "o": ["70 m", "80 m", "90 m", "100 m"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-10.webp"]
+  },
+  {
+    "id": "tcr-2021-11",
+    "y": 2021,
+    "n": 11,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 2,
+    "v": "ok",
+    "s": "Observe la siguiente imagen:\n\nSegún el modelo de referencia OSI, ¿cuántos equipos de conmutación de capa 2 se observan en la topología de red?",
+    "o": ["1", "2", "3", "4"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-11.webp"]
+  },
+  {
+    "id": "tcr-2021-12",
+    "y": 2021,
+    "n": 12,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 0,
+    "v": "ok",
+    "s": "Debido a un corte de energía, se requiere comprobar la integridad de los archivos del sistema Windows 10 por consola (CMD). ¿Qué comando se debe ingresar en la consola?",
+    "o": ["sfc /scannow", "chkdsk /f", "scanpst", "defrag"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-12.webp"]
+  },
+  {
+    "id": "tcr-2021-13",
+    "y": 2021,
+    "n": 13,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 1,
+    "v": "ok",
+    "s": "Al realizar el montaje de una placa madre, ¿cuál de los siguientes elementos es fundamental para evitar introducir cargas eléctricas en los circuitos?",
+    "o": [
+      "Tapete antiestático.",
+      "Pulsera antiestática.",
+      "Alfombra antiestática.",
+      "Zapatos de seguridad dieléctricos."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-13.webp"]
+  },
+  {
+    "id": "tcr-2021-14",
+    "y": 2021,
+    "n": 14,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 1,
+    "v": "ok",
+    "s": "De las siguientes herramientas de administración en un servidor Unix/Linux, ¿cuál permite monitorear la red y verificar posibles intrusiones o accesos no autorizados?",
+    "o": ["df", "ss", "top", "uptime"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-14.webp"]
+  },
+  {
+    "id": "tcr-2021-15",
+    "y": 2021,
+    "n": 15,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 3,
+    "v": "ok",
+    "s": "Observe la siguiente imagen:\n\nSegún la imagen anterior, ¿qué procedimiento de configuración de comandos se debe realizar en el router R1 en la interfaz que conecta a la red LAN A?",
+    "o": [
+      "R1>\nR1>enable\nR1#configure terminal\nR1(config)#interface gigabitEthernet 0/0\nR1(config-if)#ip address 192.168.50.1 255.255.255.0\nR1(config-if)#no shutdown",
+      "R1>\nR1>enable\nR1#configure terminal\nR1(config)#interface Serial 0/0/0\nR1(config-if)#ip address 192.168.50.254 255.255.255.0\nR1(config-if)#no shutdown",
+      "R1>\nR1>enable\nR1#configure terminal\nR1(config)#interface gigabitEthernet 0/0\nR1(config-if)#ip address 192.168.50.254 255.255.0.0\nR1(config-if)#no shutdown",
+      "R1>\nR1>enable\nR1#configure terminal\nR1(config)#interface gigabitEthernet 0/0\nR1(config-if)#ip address 192.168.50.254 255.255.255.0\nR1(config-if)#no shutdown"
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-15.webp"]
+  },
+  {
+    "id": "tcr-2021-16",
+    "y": 2021,
+    "n": 16,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 3,
+    "v": "ok",
+    "s": "Observe la siguiente imagen:\n\n¿Cuál es uno de los propósitos de NAT?",
+    "o": [
+      "Inspecciona el tráfico que podría ser perjudicial o que podría utilizarse en un ataque contra la red.",
+      "Traduce las direcciones IP en nombres de dominio fáciles de recordar.",
+      "Filtra el tráfico de la red según los rangos de direcciones IP.",
+      "Traduce direcciones IP privadas en direcciones IP públicas."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-16.webp"]
+  },
+  {
+    "id": "tcr-2021-17",
+    "y": 2021,
+    "n": 17,
+    "a": "instalacion",
+    "m": "t",
+    "c": 0,
+    "v": "ok",
+    "s": "Observe las siguientes imágenes de resultados de certificación NEXT (Display Handset y Remote Handset) de un enlace de cableado:\n\nSegún los datos obtenidos en la certificación de un enlace en categoría 6, ¿cuál de las siguientes acciones permitiría dar solución al problema diagnosticado en la medición?",
+    "o": [
+      "Repasar el ponchado y mantener el trenzado en los cables.",
+      "Cambiar la velocidad nominal de propagación en la certificadora.",
+      "Corregir la configuración de los pines en el módulo RJ-45 hembra.",
+      "Seleccionar una frecuencia de prueba inferior en la certificadora."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-17.webp"]
+  },
+  {
+    "id": "tcr-2021-18",
+    "y": 2021,
+    "n": 18,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 2,
+    "v": "ok",
+    "s": "Lea los siguientes datos y responda.\n\nRouter(config)# access-list 10 permit ip 192.168.1.0 0.0.0.255\nRouter(config)# ip nat inside source list 10 int s 0/0 overload\nRouter(config)# interface fastEthernet 0/0\nRouter(config-if)# ip nat inside\nRouter(config)# interface serial 0/0\nRouter(config-if)# ip nat outside\n\n¿A qué máscara de subred hace alusión la wildcard de la ACL y cuántas son las IP disponibles para la red privada configurada en NAT?",
+    "o": [
+      "Máscara de subred 255.255.254.0 – 254 IPs disponibles.",
+      "Máscara de subred 255.255.255.0 – 255 IPs disponibles.",
+      "Máscara de subred 255.255.255.0 – 254 IPs disponibles.",
+      "Máscara de subred 0.0.0.255 – 254 IPs disponibles."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-18.webp"]
+  },
+  {
+    "id": "tcr-2021-19",
+    "y": 2021,
+    "n": 19,
+    "a": "instalacion",
+    "m": "t",
+    "c": 1,
+    "v": "ok",
+    "s": "Observe el siguiente esquema de red: una red inicial 172.16.0.0/22 debe dividirse en 5 subredes para LAN1 (Ingeniería, 30 hosts), LAN2 (Recursos humanos, 23 hosts), LAN3 (Ventas, 40 hosts), LAN4 (Ingeniería, 30 hosts) y LAN5 (Dirección ejecutiva, 10 hosts), todas conectadas mediante routers a un router central.\n\nConsiderando la red inicial 172.16.0.0/22, ¿qué rango de subredes completo se ajusta a los requerimientos de host de cada subred?",
+    "o": [
+      "172.16.0.0/26 – 172.16.1.0/26",
+      "172.16.0.0/26 – 172.16.3.192/26",
+      "172.16.0.0/27 – 172.16.0.128/27",
+      "172.16.0.0/28 – 172.16.0.128/28"
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-19.webp"]
+  },
+  {
+    "id": "tcr-2021-20",
+    "y": 2021,
+    "n": 20,
+    "a": "instalacion",
+    "m": "t",
+    "c": 1,
+    "v": "ok",
+    "s": "¿Qué prueba de certificación de cableado estructurado considera una longitud máxima de 100 m?",
+    "o": [
+      "Certificación de MPTL.",
+      "Certificación de canal.",
+      "Certificación de patch cord.",
+      "Certificación de enlace permanente."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-20.webp"]
+  },
+  {
+    "id": "tcr-2021-21",
+    "y": 2021,
+    "n": 21,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 1,
+    "v": "ok",
+    "s": "Observe la siguiente imagen: un router R1 conecta, mediante sus interfaces G0/0 y G0/1, a los switches A y B de dos redes LAN, LAN A (NET: 192.168.10.0, Mask: 255.255.255.0, GW: 192.168.10.1) y LAN B (NET: 192.168.20.0, Mask: 255.255.255.0, GW: 192.168.20.1).\n\nSegún la información contenida en la topología anterior, ¿qué plan de direccionamiento en la interfaz de red G0/1 de R1 permite la comunicación con la red LAN B?",
+    "o": [
+      "IP: 192.168.20.1 / Mask: 255.255.0.0",
+      "IP: 192.168.20.1 / Mask: 255.255.255.0",
+      "IP: 192.168.20.0 / Mask: 255.255.255.0",
+      "IP: 192.168.20.255 / Mask: 255.255.255.0"
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-21.webp"]
+  },
+  {
+    "id": "tcr-2021-22",
+    "y": 2021,
+    "n": 22,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 2,
+    "v": "ok",
+    "s": "Observe la siguiente imagen (salida del comando que entrega información de licencia de un router Cisco 1941, con PID CISCO1941/K9, SN FIX1524PY3N, paquete tecnológico ipbasek9 permanente, y registro de configuración 0x2102):\n\nConsiderando la información proporcionada en la imagen, ¿cuál de los siguientes comandos de Cisco IOS permite visualizar dicha información?",
+    "o": ["Show cdp", "Show history", "Show version", "Show running-config"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-22.webp"]
+  },
+  {
+    "id": "tcr-2021-23",
+    "y": 2021,
+    "n": 23,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 2,
+    "v": "ok",
+    "s": "¿Qué ACL utilizada en router Cisco permite tráfico solo al siguiente conjunto de redes: 192.168.24.0 / 192.168.25.0 / 192.168.26.0 / 192.168.27.0?",
+    "o": [
+      "access-list 30 permit 192.168.24.0 0.0.0.255",
+      "access-list 30 permit 192.168.0.0 0.0.15.255",
+      "access-list 30 permit 192.168.24.0 0.0.3.255",
+      "access-list 30 permit 192.168.24.0 0.0.15.255"
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-23.webp"]
+  },
+  {
+    "id": "tcr-2021-24",
+    "y": 2021,
+    "n": 24,
+    "a": "instalacion",
+    "m": "t",
+    "c": 0,
+    "v": "ok",
+    "s": "Un administrador de red advierte que algunos cables Ethernet instalados recientemente transportan señales de datos distorsionados y con errores. Los cables nuevos se instalaron en el cielo raso, cerca de equipos eléctricos.\n\n¿Cuál es el factor que puede interferir con el cableado de cobre y provocar una distorsión de la señal y daños en los datos?",
+    "o": ["EMI.", "Crosstalk.", "Atenuación de la señal.", "Gran longitud de los cables."],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-24.webp"]
+  },
+  {
+    "id": "tcr-2021-25",
+    "y": 2021,
+    "n": 25,
+    "a": "instalacion",
+    "m": "t",
+    "c": 3,
+    "v": "ok",
+    "s": "Una empresa en formación necesita realizar el cableado interno de sus oficinas y tiene dudas acerca de cuál es la mejor opción para realizar este trabajo. El instalador a cargo de la obra les comenta que pueden usar cableado de cobre o fibra óptica.\n\n¿Cuál de las siguientes opciones es una ventaja de utilizar cableado de fibra óptica en lugar de cableado de cobre?",
+    "o": [
+      "Puede instalarse en torno a curvas pronunciadas.",
+      "Suele ser más económico que el cableado de cobre.",
+      "Es más fácil de terminar y de instalar que el cableado de cobre.",
+      "Puede transportar señales a mayor distancia que el cableado de cobre."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-25.webp"]
+  },
+  {
+    "id": "tcr-2021-26",
+    "y": 2021,
+    "n": 26,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 3,
+    "v": "ok",
+    "s": "Se requiere otorgar permisos de acceso sobre un directorio del sistema a tres tipos de usuario:\n- Al propietario del equipo, acceso al directorio de lectura, escritura y ejecución.\n- Al grupo, acceso a escritura y ejecución.\n- A otros usuarios, acceso solo a ejecución.\n\n¿Cuál es la sintaxis correcta de asignación de los permisos, utilizando el comando chmod?",
+    "o": ["chmod 137", "chmod 173", "chmod 713", "chmod 731"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-26.webp"]
+  },
+  {
+    "id": "tcr-2021-27",
+    "y": 2021,
+    "n": 27,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 0,
+    "v": "ok",
+    "s": "¿Cuál de los siguientes sistemas de archivos de Microsoft permite dar formato a unidades que poseen volúmenes con tamaños superiores a 256 TB?",
+    "o": ["ReFS.", "NTFS.", "exFAT.", "FAT32."],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-27.webp"]
+  },
+  {
+    "id": "tcr-2021-28",
+    "y": 2021,
+    "n": 28,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 0,
+    "v": "ok",
+    "s": "Observe la siguiente imagen y responda: un router integrado conectado a Internet entrega acceso por cable (IP 192.168.1.1, WEP ABC123DE35) y acceso inalámbrico a un host con IP 192.168.1.107, subnet mask 255.255.255.0, default gateway 192.168.1.1 y WEP ABC123DE45.\n\nLa figura anterior presenta un caso en el que el host inalámbrico no puede tener acceso a internet, pero sí puede hacerlo el host con conexión por cable.\n\n¿Cuál es la configuración en el host inalámbrico que presenta el problema?",
+    "o": [
+      "La clave WEP del host es incorrecta.",
+      "La dirección IP del host es incorrecta.",
+      "La máscara de subred del host es incorrecta.",
+      "El Gateway por defecto del host es incorrecto."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-28.webp"]
+  },
+  {
+    "id": "tcr-2021-29",
+    "y": 2021,
+    "n": 29,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 3,
+    "v": "ok",
+    "s": "Un técnico detecta lentitud en su computadora a causa de tener muchas aplicaciones abiertas para trabajar, por lo que ha decidido establecer la configuración manual de los valores de la memoria virtual para solucionar este problema.\n\n¿A qué propiedad del sistema deberá acceder para configurar la memoria virtual del computador?",
+    "o": ["Device manager.", "Remote settings.", "System protection.", "Advanced system settings."],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-29.webp"]
+  },
+  {
+    "id": "tcr-2021-30",
+    "y": 2021,
+    "n": 30,
+    "a": "instalacion",
+    "m": "t",
+    "c": 3,
+    "v": "ok",
+    "s": "Se requiere conectar, mediante un enlace inalámbrico, un servidor que tiene una tasa de transferencia promedio de 300 Mbps. Los equipos inalámbricos funcionan en frecuencia de 5500 GHz, tienen antenas de 25 dbm y se encuentran a 10 km de distancia sin elementos u otros equipos que produzcan interferencias o bloqueo de señal. De acuerdo con lo anterior, ¿qué ancho de canal se debe configurar en los dispositivos inalámbricos?",
+    "o": ["20 MHz", "30 MHz", "40 MHz", "80 MHz"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-30.webp"]
+  },
+  {
+    "id": "tcr-2021-31",
+    "y": 2021,
+    "n": 31,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 1,
+    "v": "ok",
+    "s": "Dentro de las aplicaciones gratuitas de análisis de redes, ¿cuál de los siguientes programas permite realizar escaneo de puertos?",
+    "o": ["WinSCP.", "Zenmap.", "Wireshark.", "Amanda Network."],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-31.webp"]
+  },
+  {
+    "id": "tcr-2021-32",
+    "y": 2021,
+    "n": 32,
+    "a": "instalacion",
+    "m": "t",
+    "c": 3,
+    "v": "ok",
+    "s": "¿Cuál de los siguientes roles de un sistema operativo servidor de Windows, permite crear y gestionar unidades organizativas, grupos y usuarios para un entorno corporativo?",
+    "o": ["DNS.", "DHCP.", "Escritorio remoto.", "Dominio de Active Directory."],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-32.webp"]
+  },
+  {
+    "id": "tcr-2021-33",
+    "y": 2021,
+    "n": 33,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "v": "ok",
+    "s": "Chile durante la última década se ha desafiado por incorporar las energías renovables a la matriz energética para lograr una mayor representatividad de ellas. Frente a este desafío, ¿cuál sería una desventaja de la energía geotérmica?",
+    "o": [
+      "Ocupa grandes extensiones de terreno.",
+      "Necesita de un lugar seguro para su almacenamiento.",
+      "Representa un peligro para la fauna de aves de la zona.",
+      "Tiene riesgo de contaminación de aguas con metales tóxicos."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-33.webp"]
+  },
+  {
+    "id": "tcr-2021-34",
+    "y": 2021,
+    "n": 34,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "v": "ok",
+    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
+    "o": [
+      "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
+      "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
+      "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
+      "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-34.webp"]
+  },
+  {
+    "id": "tcr-2021-35",
+    "y": 2021,
+    "n": 35,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "v": "ok",
+    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación\".\n\nBasado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos.\n\nSegún la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
+    "o": [
+      "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
+      "Implementar un banco de préstamo de textos escolares para todos los niveles.",
+      "Asociarse con el servicio técnico de la ciudad para reparar los equipos del liceo.",
+      "Generar un banco de materiales que sea compartido por todo el curso, en vez de que se haga por estudiante."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-35.webp"]
+  },
+  {
+    "id": "tcr-2021-36",
+    "y": 2021,
+    "n": 36,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "v": "ok",
+    "s": "Un docente sale en su hora de colación a pagar unas cuentas, y además aprovecha este tiempo para almorzar con un amigo. Cuando decide regresar al colegio, se da cuenta que está más de media hora atrasado. Por lo que se va corriendo y sufre un accidente en el trayecto; llama al jefe de UTP quien le indica que realice la denuncia y se dirija a la mutual más cercana. Se dirige directamente a la mutual, donde relata los hechos y es atendido, pero le informan que su seguro fue rechazado y que debe pagar la atención médica.\n\nSegún lo establecido en la normativa sobre accidentes laborales, ¿cuál de las siguientes situaciones generó el rechazo del pago del seguro?",
+    "o": [
+      "Realizar trámites en horario de trabajo.",
+      "Duración del trayecto superior al habitual.",
+      "No contar con el parte policial del accidente.",
+      "Comer fuera de las dependencias de la empresa."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-36.webp"]
+  },
+  {
+    "id": "tcr-2021-37",
+    "y": 2021,
+    "n": 37,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "v": "ok",
+    "s": "Luego de un sismo de alta magnitud, se informa alerta de tsunami en una localidad costera.\n\nSegún las recomendaciones de la ONEMI frente a una alerta de tsunami, ¿qué acción deben realizar los encargados de seguridad de un establecimiento educacional que esté ubicado en esta localidad?",
+    "o": [
+      "Instruir el retorno de los estudiantes a sus hogares.",
+      "Conducir a los estudiantes al punto de encuentro familiar.",
+      "Conducir a los estudiantes al área segura definida por la autoridad.",
+      "Dirigir a los estudiantes hacia un área en altura en el establecimiento."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-37.webp"]
+  },
+  {
+    "id": "tcr-2021-38",
+    "y": 2021,
+    "n": 38,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "v": "ok",
+    "s": "Observe la siguiente señalética (un círculo con una barra diagonal, tachando el pictograma de una puerta de salida con una figura corriendo hacia afuera):\n\nSegún lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
+    "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-38.webp"]
+  },
+  {
+    "id": "tcr-2021-39",
+    "y": 2021,
+    "n": 39,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "v": "ok",
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n\n¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "o": [
+      "Un tablero virtual para compartir enlaces como Symbaloo.",
+      "Una aplicación para hacer lluvias de ideas como Stormboard.",
+      "Un servicio de almacenamiento de datos en línea como Google Drive.",
+      "Un sitio para intercambiar opiniones de forma visual como Marqueed."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-39.webp"]
+  },
+  {
+    "id": "tcr-2021-40",
+    "y": 2021,
+    "n": 40,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "o": [
+      "Ejecutar un diagnóstico escolar.",
+      "Efectuar una contextualización curricular.",
+      "Formalizar el proceso de gestión curricular.",
+      "Realizar un análisis comprensivo del currículum."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-40.webp"]
+  },
+  {
+    "id": "tcr-2021-41",
+    "y": 2021,
+    "n": 41,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿qué acción de los docentes corresponde a un nivel micro de la gestión curricular?",
+    "o": [
+      "Realizar la contextualización didáctica.",
+      "Definir indicadores de calidad educativa.",
+      "Elaborar planes y programas propios del establecimiento.",
+      "Diseñar proyectos de mejoramiento educativo para el liceo."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-41.webp"]
+  },
+  {
+    "id": "tcr-2021-42",
+    "y": 2021,
+    "n": 42,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "v": "ok",
+    "s": "Según lo establecido en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿en cuál de las siguientes acciones implementadas por un establecimiento se está aplicando el principio curricular de pertinencia?",
+    "o": [
+      "Priorización de la implementación de determinados módulos del programa siguiendo el PEI.",
+      "Organización de los módulos desde lo más introductorio a lo más cercano al mundo productivo.",
+      "Elaboración de un proyecto de articulación con un centro de formación técnica de nivel superior.",
+      "Análisis de la coherencia entre las demandas de los estudiantes y las necesidades del entorno productivo."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-42.webp"]
+  },
+  {
+    "id": "tcr-2021-43",
+    "y": 2021,
+    "n": 43,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "v": "ok",
+    "s": "Lea la siguiente competencia laboral:\n\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n\n¿A qué dimensión de la competencia corresponde la parte subrayada (\"adaptándose a un contexto cambiante, integral y sistémico\")?",
+    "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-43.webp"]
+  },
+  {
+    "id": "tcr-2021-44",
+    "y": 2021,
+    "n": 44,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "v": "ok",
+    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
+    "o": [
+      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
+      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
+      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
+      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-44.webp"]
+  },
+  {
+    "id": "tcr-2021-45",
+    "y": 2021,
+    "n": 45,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "v": "ok",
+    "s": "El docente de una especialidad de EMTP decide trabajar un aprendizaje del módulo común de Emprendimiento y empleabilidad. En clase, comunica a los estudiantes que, reunidos en grupos, deberán elaborar una propuesta para crear una organización sindical. Les indica que será un proyecto que realizarán durante todo un mes, de manera que tendrán tiempo para revisar las normativas correspondientes, consultar a trabajadores sus experiencias al respecto y elaborar una propuesta acorde al contexto laboral que elijan.\n\nConsiderando el tipo de evidencia que tendrá que obtener el docente del proceso realizado por los estudiantes, ¿cuál sería el instrumento de evaluación más adecuado para aplicar?",
+    "o": [
+      "Entrevista oral.",
+      "Pauta de cotejo.",
+      "Cuestionario escrito.",
+      "Prueba de conocimientos."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-45.webp"]
+  },
+  {
+    "id": "tcr-2021-46",
+    "y": 2021,
+    "n": 46,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "v": "ok",
+    "s": "Un liceo que imparte distintas especialidades de EMTP, decide realizar consultas al sector productivo local y regional para contextualizar los objetivos de aprendizaje que se plantean en las Bases Curriculares.\n\nRespecto de la contextualización, ¿cuál es la información que puede aportar el sector productivo en estas consultas?",
+    "o": [
+      "Sobre los recursos de enseñanza que ofrece el entorno productivo del establecimiento.",
+      "Sobre las habilidades que deben desarrollar los estudiantes para ingresar a trabajar en una empresa local.",
+      "Sobre los desafíos que enfrenta la comunidad y a los que los estudiantes pueden aportar con sus conocimientos.",
+      "Sobre el equipamiento que requiere el establecimiento para desarrollar sus procesos de enseñanza aprendizaje."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-46.webp"]
+  },
+  {
+    "id": "tcr-2021-47",
+    "y": 2021,
+    "n": 47,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "v": "ok",
+    "s": "Según las sugerencias establecidas en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál de las siguientes acciones forma parte del análisis didáctico de los módulos?",
+    "o": [
+      "Seleccionar los objetivos genéricos que se vinculan con los aprendizajes esperados a trabajar.",
+      "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar.",
+      "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
+      "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2021-47.webp"]
   }
 ]
