@@ -270,7 +270,7 @@ export const EBS: EbsInfo[] = [
     id: "discapacidad-multiple",
     slug: "discapacidad-multiple",
     prefijo: "edm",
-    explicaciones: false,
+    explicaciones: true,
   },
   {
     id: "tel-especial",
