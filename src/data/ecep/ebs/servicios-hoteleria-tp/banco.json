@@ -1947,7 +1947,9 @@
     "img": ["/ecep/eb-servicios-hoteleria-tp/q/2019-02.webp"],
     "v": "ok",
     "s": "Un huésped le comenta al personal de recepción de un hotel que desea salir por unos días a un lugar en las afueras de la ciudad. Desea que el alojamiento cuente con los mismos servicios que tiene el hotel; requiere que tenga actividades recreativas y deportivas al interior de sus instalaciones y que ojalá le permita tener contacto con la naturaleza y áreas verdes.\nSegún la clasificación entregada por la NCh 2760:2013, ¿qué tipo de alojamiento se ajusta <u>en mejor medida</u> a lo requerido por el huésped?",
-    "o": ["Lodge.", "Termas.", "Hotel boutique.", "Centro turístico."]
+    "o": ["Lodge.", "Termas.", "Hotel boutique.", "Centro turístico."],
+    "g": "tsh-r2019-02",
+    "rep": [2019, 2020]
   },
   {
     "id": "tsh-2019-03",
@@ -1983,7 +1985,9 @@
       "A diferencia del hostal, el alojamiento familiar debe ofrecer el desayuno de manera opcional.",
       "A diferencia del alojamiento familiar, el hostal debe contar con un servicio de custodia de equipaje.",
       "A diferencia del hostal, el alojamiento familiar debe ofrecer un servicio de recepción al menos durante doce horas al día."
-    ]
+    ],
+    "g": "tsh-r2019-04",
+    "rep": [2019, 2020]
   },
   {
     "id": "tsh-2019-05",
@@ -1996,7 +2000,9 @@
     "v": "ok",
     "s": "Según el Reglamento de condiciones sanitarias, ambientales y de seguridad básica en locales de uso público, Decreto 10/10 del MINSAL, ¿cuántos m² de espacio útil deben considerarse como mínimo, para un bar con capacidad máxima de funcionamiento de 120 clientes?",
     "o": ["80 m²", "100 m²", "120 m²", "132 m²"],
-    "obs": "Nota marcada para revisión: el valor exacto de m² por persona que exige el Decreto 10/10 del MINSAL para locales de uso público debe confirmarse con el texto vigente del reglamento antes de un uso normativo definitivo; se mantiene la clave oficial."
+    "obs": "Nota marcada para revisión: el valor exacto de m² por persona que exige el Decreto 10/10 del MINSAL para locales de uso público debe confirmarse con el texto vigente del reglamento antes de un uso normativo definitivo; se mantiene la clave oficial.",
+    "g": "tsh-r2019-05",
+    "rep": [2019, 2020]
   },
   {
     "id": "tsh-2019-06",
@@ -2009,7 +2015,9 @@
     "v": "ok",
     "s": "Un huésped de nacionalidad estadounidense está realizando su check out el día 14 de abril y desea pagar con su tarjeta de crédito. Al momento de realizar su check in, el día 9 de abril, entregó toda la documentación requerida para poder emitirle una factura de exportación. El costo de la habitación para un turista nacional es de 96 200 CLP (IVA incluido), mientras que el valor del dólar que maneja el hotel es de 650 CLP. Durante su estadía el huésped no realiza ningún gasto adicional que haya que cargar a su cuenta.\nDe acuerdo con lo anterior, ¿cuánto es el valor total que se debe cobrar al huésped?",
     "o": ["622 USD", "740 USD", "746 USD", "888 USD"],
-    "obs": "Nota marcada para revisión: el cálculo exacto requiere aplicar la exención de IVA propia de la factura de exportación a turistas extranjeros (96 200 / 1,19 ≈ 80 840 CLP netos, convertidos a 650 CLP por dólar ≈ 124,4 USD por noche × 5 noches ≈ 622 USD), lo que es coherente con la clave oficial (A), pero se recomienda verificar el detalle exacto del cálculo con un contador antes de usarlo como ejercicio resuelto."
+    "obs": "Nota marcada para revisión: el cálculo exacto requiere aplicar la exención de IVA propia de la factura de exportación a turistas extranjeros (96 200 / 1,19 ≈ 80 840 CLP netos, convertidos a 650 CLP por dólar ≈ 124,4 USD por noche × 5 noches ≈ 622 USD), lo que es coherente con la clave oficial (A), pero se recomienda verificar el detalle exacto del cálculo con un contador antes de usarlo como ejercicio resuelto.",
+    "g": "tsh-r2019-06",
+    "rep": [2019, 2020]
   },
   {
     "id": "tsh-2019-07",
@@ -2041,7 +2049,9 @@
     "v": "ok",
     "s": "En la recepción de un hotel se recibe a un tripulante inglés de un carguero europeo, quien dice no conocer su fecha de salida del país. De acuerdo con las normas que regulan la estadía de extranjeros que ingresan a Chile como tripulantes de un carguero, ¿cuántos días se les permite permanecer en el país desde su fecha de ingreso?",
     "o": ["15 días.", "30 días.", "60 días.", "90 días."],
-    "obs": "Nota marcada para revisión: el plazo exacto que el reglamento de Extranjería otorga a tripulantes de cargueros debe confirmarse con la normativa vigente de Extranjería antes de un uso normativo definitivo; se mantiene la clave oficial."
+    "obs": "Nota marcada para revisión: el plazo exacto que el reglamento de Extranjería otorga a tripulantes de cargueros debe confirmarse con la normativa vigente de Extranjería antes de un uso normativo definitivo; se mantiene la clave oficial.",
+    "g": "tsh-r2019-08",
+    "rep": [2019, 2020]
   },
   {
     "id": "tsh-2019-09",
@@ -2120,7 +2130,9 @@
     "img": ["/ecep/eb-servicios-hoteleria-tp/q/2019-13.webp"],
     "v": "ok",
     "s": "En un hotel cuatro estrellas, que atiende a un perfil de público de negocios, un huésped deja la siguiente nota en su habitación:\n“Estimada Sra. de la limpieza: le pido, por favor, que no vuelva a dejar más jabones en el cuarto de baño, ya que cuento con mi propia pastilla de jabón de tamaño normal y no me gustan los que ustedes otorgan. Por favor, llévese todos los jabones que están en el baño, solo sirven para molestar. Muy agradecido, su huésped”.\nLa mucama que lee la nota está reemplazando al personal habitual, que tiene su día libre. Ante esta situación, y luego de retirar los jabones indicados, ¿cuál es la persona idónea a quien debe informar la mucama?",
-    "o": ["Mayordomo.", "Ama de llaves.", "Supervisora de pisos.", "Secretaria de housekeeper."]
+    "o": ["Mayordomo.", "Ama de llaves.", "Supervisora de pisos.", "Secretaria de housekeeper."],
+    "g": "tsh-r2019-13",
+    "rep": [2019, 2020]
   },
   {
     "id": "tsh-2019-14",
@@ -2166,7 +2178,9 @@
       "Solicitarle que doble la ropa y la deje sobre la mesa, y que luego le indique el número de habitación. Por último, decirle que como gobernanta dejará una nota excusándose por no llevar la ropa a lavandería.",
       "Solicitarle que doble la ropa y la deje sobre la mesa, y que luego le indique el número de habitación. La gobernanta llamará a recepción para que desde allí se excusen con el huésped por no llevar la ropa a lavandería.",
       "Solicitarle que le indique la habitación para ir donde se encuentra. Una vez allí, llenar en conjunto la tarjeta de lavandería, la cual será firmada por la gobernanta. Dejar copia de la tarjeta en la habitación y llevar la bolsa con ropa a lavandería."
-    ]
+    ],
+    "g": "tsh-r2019-16",
+    "rep": [2019, 2020]
   },
   {
     "id": "tsh-2019-17",
@@ -2201,7 +2215,9 @@
       "Seis toallas de baño, tres de mano. Jabón en lavamanos y ducha, dos rollos de papel higiénico y tres vasos.",
       "Tres toallas de cuerpo por huésped, una toalla de mano. Jabón en lavamanos, papel higiénico y tres vasos."
     ],
-    "obs": "Nota marcada para revisión: la cantidad exacta de insumos por pasajero que exige la NCh 2960:2006 para hostales debe confirmarse con el texto vigente de la norma antes de un uso normativo definitivo; se mantiene la clave oficial."
+    "obs": "Nota marcada para revisión: la cantidad exacta de insumos por pasajero que exige la NCh 2960:2006 para hostales debe confirmarse con el texto vigente de la norma antes de un uso normativo definitivo; se mantiene la clave oficial.",
+    "g": "tsh-r2019-18",
+    "rep": [2019, 2020]
   },
   {
     "id": "tsh-2019-19",
@@ -2248,7 +2264,9 @@
     "img": ["/ecep/eb-servicios-hoteleria-tp/q/2019-21.webp"],
     "v": "ok",
     "s": "El supervisor de piso acaba de elaborar el siguiente reporte de status de habitaciones:\nN° Hab / Tipo / Estado\n202 / STD / OC\n204 / STD / SU\n315 / SUITE / OC\n405 / SUITE / SU\n808 / EXEC / OC\n810 / EXEC / RS\n820 / SUITE / FS\n910 / STD / VL\n911 / STD / SU\n920 / EXEC / RS\n921 / EXEC / OC\nDe acuerdo con el reporte, ¿cuántas habitaciones están listas para vender?",
-    "o": ["1", "2", "3", "4"]
+    "o": ["1", "2", "3", "4"],
+    "g": "tsh-r2019-21",
+    "rep": [2019, 2020]
   },
   {
     "id": "tsh-2019-22",
@@ -2262,7 +2280,9 @@
     "s": "Según la imagen anterior, ¿a cuál de los siguientes puntos se debe llevar a los invitados en caso de terremoto?",
     "o": ["Punto A.", "Punto B.", "Punto C.", "Punto D."],
     "pre": "Se está planificando la celebración de un matrimonio en una de las dependencias de una hacienda, cuyas características constructivas corresponden a las de una casa de la época colonial con muros de adobe. Como parte de la planificación se hizo necesario definir el lugar más seguro al cual se debe llevar a los invitados en caso de un gran sismo. La siguiente imagen muestra los puntos escogidos:",
-    "ie": ["/ecep/eb-servicios-hoteleria-tp/f/2019-22.webp"]
+    "ie": ["/ecep/eb-servicios-hoteleria-tp/f/2019-22.webp"],
+    "g": "tsh-r2019-22",
+    "rep": [2019, 2020]
   },
   {
     "id": "tsh-2019-23",
@@ -2395,7 +2415,9 @@
     "img": ["/ecep/eb-servicios-hoteleria-tp/q/2019-31.webp"],
     "v": "ok",
     "s": "Lea la siguiente receta para un cóctel:\nCantidad / Ingrediente\n4,5 cl / Gin\n1 cl / Jarabe de goma\n3 cl / Jugo de limón fresco\n8 cl / Soda\n- / Hielo\nPreparación:\n1. Agregar gin, jarabe de goma, hielo y jugo de limón a la coctelera y batir.\n2. Servir en vaso tumbler.\n3. Rellenar con soda.\n4. Decorar con rodaja de limón.\nCon respecto a la receta anterior, ¿a qué clasificación corresponde el cóctel preparado?",
-    "o": ["Fizz.", "Sling.", "Collins.", "Coolers."]
+    "o": ["Fizz.", "Sling.", "Collins.", "Coolers."],
+    "g": "tsh-r2019-31",
+    "rep": [2019, 2020]
   },
   {
     "id": "tsh-2019-32",
@@ -2436,7 +2458,9 @@
     "img": ["/ecep/eb-servicios-hoteleria-tp/q/2019-34.webp"],
     "v": "ok",
     "s": "Lea la siguiente descripción:\nCostillas de cordero a la parrilla, acompañadas con una salsa de queso cabra maduro, aromatizada con nuez moscada, merquén ahumado, cebolla, laurel, albahaca y tomate. Maridado con un vino con bastante cuerpo y taninos que está potenciado por la crianza en madera.\nDe acuerdo con la descripción anterior, ¿qué característica del plato es el foco del maridaje?",
-    "o": ["Grasa.", "Acidez.", "Picante.", "Especiado."]
+    "o": ["Grasa.", "Acidez.", "Picante.", "Especiado."],
+    "g": "tsh-r2019-34",
+    "rep": [2019, 2020]
   },
   {
     "id": "tsh-2019-35",
@@ -2533,7 +2557,9 @@
       "We have limited room service, but meals can be taken in the lounge at the end of the hall, in the morning from 7:00 to 10:00 and in the evening from 7:00 to 9:00. The bar is open all the time, and if you need extra information, call 022.",
       "Breakfast is served in the lounge at the end of the hall, from 7:00 a.m. to 10:00 a.m. and dinner, from 7:00 p.m. to 9:00 p.m. We do not have lunch service, however, the bar is open 24 hours. If you want to order something to your room, just call 022.",
       "At the room in the end of the hall, breakfast is ready between 7:00 to 10:00 in the morning and lunch between 7:00 p.m. and 9:00 p.m., although we do not have dinner service. The bar is always open and if you want to order something from the room, call 022."
-    ]
+    ],
+    "g": "tsh-r2019-40",
+    "rep": [2019, 2020]
   },
   {
     "id": "tsh-2019-41",
@@ -2550,7 +2576,9 @@
       "Descansar en sus habitaciones antes de irse.",
       "Quedarse hasta medianoche en sus habitaciones.",
       "Retrasar la salida del hotel hasta las 7 de la tarde."
-    ]
+    ],
+    "g": "tsh-r2019-41",
+    "rep": [2019, 2020]
   },
   {
     "id": "tsh-2019-42",
@@ -2622,7 +2650,9 @@
       "The main protein is grilled prawn.",
       "The main protein is grilled pomfret.",
       "The main protein is grilled sea bass."
-    ]
+    ],
+    "g": "tsh-r2019-45",
+    "rep": [2019, 2020]
   },
   {
     "id": "tsh-2019-46",
@@ -2656,7 +2686,9 @@
       "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
       "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
       "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
-    ]
+    ],
+    "g": "tsh-r2019-47",
+    "rep": [2019, 2020]
   },
   {
     "id": "tsh-2019-48",
@@ -2842,7 +2874,9 @@
       "Efectuar una contextualización curricular.",
       "Formalizar el proceso de gestión curricular.",
       "Realizar un análisis comprensivo del currículum."
-    ]
+    ],
+    "g": "tsh-r2019-58",
+    "rep": [2019, 2020]
   },
   {
     "id": "tsh-2019-59",
@@ -2876,6 +2910,989 @@
       "La fuente debe ser de páginas web visitadas por un alto número de usuarios.",
       "La fuente debe ser de páginas web internacionales y preferentemente en inglés.",
       "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet."
+    ]
+  },
+  {
+    "id": "tsh-2020-01",
+    "y": 2020,
+    "n": 1,
+    "a": "alojamiento",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-01.webp"],
+    "v": "ok",
+    "s": "Según la NCh 2760:2013 y 2912:2013, ¿cuál de las siguientes características <u>diferencia</u> a una suite de otro tipo de habitaciones?",
+    "o": [
+      "Tener una superficie total de entre 15 m² y 22,5 m².",
+      "Contar con facilidades para pernoctar más de una persona en camas separadas.",
+      "Tener un clóset con un mínimo de siete colgadores y adicionales del mismo material.",
+      "Contar con un ambiente separado por paredes o muros que incluya sala de estar y/o área de trabajo."
+    ],
+    "obs": "Nota marcada para revisión: el valor exacto de los requisitos de superficie, colgadores y ambiente separado que exigen las NCh 2760:2013 y NCh 2912:2013 para calificar una suite debe confirmarse con el texto vigente de ambas normas; se mantiene la clave oficial (D)."
+  },
+  {
+    "id": "tsh-2020-02",
+    "y": 2020,
+    "n": 2,
+    "a": "alojamiento",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-02.webp"],
+    "v": "ok",
+    "s": "Un huésped le comenta al personal de recepción de un hotel que desea salir por unos días a un lugar en las afueras de la ciudad. Desea que el alojamiento cuente con los mismos servicios que tiene el hotel; requiere que tenga actividades recreativas y deportivas al interior de sus instalaciones y que ojalá le permita tener contacto con la naturaleza y áreas verdes.\nSegún la clasificación entregada por la NCh 2760:2013, ¿qué tipo de alojamiento se ajusta <u>en mejor medida</u> a lo requerido por el huésped?",
+    "o": ["Lodge.", "Termas.", "Hotel boutique.", "Centro turístico."],
+    "g": "tsh-r2019-02",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "tsh-2020-03",
+    "y": 2020,
+    "n": 3,
+    "a": "alojamiento",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-03.webp"],
+    "v": "ok",
+    "s": "El ejecutivo de una importante compañía es asignado a un proyecto fuera de su ciudad de residencia por seis meses. Por ello busca un alojamiento cercano al centro de la ciudad, amoblado, con servicio de mucama y desayuno, pero en el que pueda cocinar sus propios alimentos si así lo requiere.\nConsiderando la NCh 2760:2013, ¿qué tipo de alojamiento se adecua mejor a sus necesidades?",
+    "o": ["Apart hotel.", "Residencial.", "Bed & Breakfast.", "Departamento turístico."]
+  },
+  {
+    "id": "tsh-2020-04",
+    "y": 2020,
+    "n": 4,
+    "a": "alojamiento",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-04.webp"],
+    "v": "ok",
+    "s": "Considerando la NCh 2960:2006 de calificación de hostales y la NCh 2941:2005 de calificación de alojamientos familiares, ¿cuál es una diferencia entre ambos tipos de alojamiento turístico?",
+    "o": [
+      "A diferencia del alojamiento familiar, el hostal debe ofrecer servicio de almuerzo o cena.",
+      "A diferencia del hostal, el alojamiento familiar debe ofrecer el desayuno de manera opcional.",
+      "A diferencia del alojamiento familiar, el hostal debe contar con un servicio de custodia de equipaje.",
+      "A diferencia del hostal, el alojamiento familiar debe ofrecer un servicio de recepción al menos durante doce horas al día."
+    ],
+    "obs": "Nota marcada para revisión: la correspondencia exacta de este requisito de custodia de equipaje con el texto vigente de la NCh 2960:2006 debe confirmarse con la norma; se mantiene la clave oficial (C).",
+    "g": "tsh-r2019-04",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "tsh-2020-05",
+    "y": 2020,
+    "n": 5,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-05.webp"],
+    "v": "ok",
+    "s": "Según el Reglamento de condiciones sanitarias, ambientales y de seguridad básica en locales de uso público, Decreto 10/10 del MINSAL, ¿cuántos m² de espacio útil deben considerarse como mínimo, para un bar con capacidad máxima de funcionamiento de 120 clientes?",
+    "o": ["80 m²", "100 m²", "120 m²", "132 m²"],
+    "obs": "Nota marcada para revisión: el valor exacto de m² por persona que exige el Decreto 10/10 del MINSAL para locales de uso público debe confirmarse con el texto vigente del reglamento antes de un uso normativo definitivo; se mantiene la clave oficial.",
+    "g": "tsh-r2019-05",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "tsh-2020-06",
+    "y": 2020,
+    "n": 6,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-06.webp"],
+    "v": "ok",
+    "s": "Un huésped de nacionalidad estadounidense está realizando su check out el día 14 de abril y desea pagar con su tarjeta de crédito. Al momento de realizar su check in, el día 9 de abril, entregó toda la documentación requerida para poder emitirle una factura de exportación. El costo de la habitación para un turista nacional es de 96 200 CLP (IVA incluido), mientras que el valor del dólar que maneja el hotel es de 650 CLP. Durante su estadía el huésped no realiza ningún gasto adicional que haya que cargar a su cuenta.\nDe acuerdo con lo anterior, ¿cuánto es el valor total que se debe cobrar al huésped?",
+    "o": ["622 USD", "740 USD", "746 USD", "888 USD"],
+    "obs": "Nota marcada para revisión: el cálculo exacto requiere aplicar la exención de IVA propia de la factura de exportación a turistas extranjeros (96 200 / 1,19 ≈ 80 840 CLP netos, convertidos a 650 CLP por dólar ≈ 124,4 USD por noche × 5 noches ≈ 622 USD), lo que es coherente con la clave oficial (A), pero se recomienda verificar el detalle exacto del cálculo con un contador antes de usarlo como ejercicio resuelto.",
+    "g": "tsh-r2019-06",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "tsh-2020-07",
+    "y": 2020,
+    "n": 7,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-07.webp"],
+    "v": "ok",
+    "s": "Un huésped extranjero, residente fuera de Chile ingresa el día 01 de abril a un hotel. Durante el check-in se verifica que sus documentos migratorios se encuentran en regla. El día 03 de abril se acerca a recepción a realizar su check-out. Solicita que los gastos de habitación y comidas sean facturados a su empresa con oficina en Chile y los extras a su reserva. El huésped hará el pago de forma inmediata de toda la cuenta.\nLos gastos son los siguientes:\nÍtem / Valor neto USD\nHabitación / 500\nDesayuno / 200\nServicio de habitación / 50\nRestaurante / 50\nSPA / 100\nTienda de regalos / 200\nTOTAL / 1100\n1 USD = 800 CLP\nDe acuerdo con las normativas de franquicia tributaria vigentes en Chile, ¿qué documentos y a qué montos deben ser emitidos?",
+    "o": [
+      "Factura de exportación a nombre de la empresa por 640 000 CLP y boleta por 240 000 CLP a nombre del huésped.",
+      "Factura nacional a nombre de la empresa por 640 000 CLP y factura de exportación por 300 USD más IVA a nombre del huésped.",
+      "Factura de exportación a nombre de la empresa por 800 USD y factura de exportación por 300 USD a nombre del huésped.",
+      "Factura nacional a nombre de la empresa por 640 000 CLP más IVA y boleta por 240 000 CLP más IVA a nombre del huésped."
+    ],
+    "obs": "Nota marcada para revisión: la franquicia tributaria exacta aplicable a cada ítem (habitación, desayuno, servicio de habitación, restaurante, SPA, tienda de regalos) debe confirmarse con un contador especializado en turismo antes de un uso normativo definitivo; se mantiene la clave oficial (C)."
+  },
+  {
+    "id": "tsh-2020-08",
+    "y": 2020,
+    "n": 8,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-08.webp"],
+    "v": "ok",
+    "s": "En la recepción de un hotel se recibe a un tripulante inglés de un carguero europeo, quien dice no conocer su fecha de salida del país. De acuerdo con las normas que regulan la estadía de extranjeros que ingresan a Chile como tripulantes de un carguero, ¿cuántos días se les permite permanecer en el país desde su fecha de ingreso?",
+    "o": ["15 días.", "30 días.", "60 días.", "90 días."],
+    "obs": "Nota marcada para revisión: el plazo exacto que el reglamento de Extranjería otorga a tripulantes de cargueros debe confirmarse con la normativa vigente de Extranjería antes de un uso normativo definitivo; se mantiene la clave oficial.",
+    "g": "tsh-r2019-08",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "tsh-2020-09",
+    "y": 2020,
+    "n": 9,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-09.webp"],
+    "v": "ok",
+    "s": "Un huésped se hospeda en un hotel cinco estrellas por motivos de negocios. Durante su estadía tendrá diversas reuniones tanto dentro como fuera del hotel. El huésped ha dejado la instrucción al recepcionista, de que cada vez que él no esté y le llegue correspondencia, sea guardada y llevada a su habitación a las 21:00 horas.\n¿Quién es la persona que debe entregar la correspondencia al huésped en su habitación?",
+    "o": ["Botones.", "Concierge.", "Recepcionista.", "Guest relations."],
+    "obs": "Nota marcada para revisión: la asignación exacta de esta función (entrega de correspondencia en horario fijo a la habitación) entre botones y conserje puede variar según el manual operativo del hotel; se mantiene la clave oficial (A)."
+  },
+  {
+    "id": "tsh-2020-10",
+    "y": 2020,
+    "n": 10,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-10.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción:\nEs el área de un hotel encargada de proporcionar todo tipo de información acerca del hotel y gestionar los servicios que contrate el cliente, en persona o por otros medios, como teléfono o correo electrónico.\n¿A qué área de un hotel corresponde la descripción anterior?",
+    "o": ["Ventas.", "Reservas.", "Recepción.", "Guest relations."]
+  },
+  {
+    "id": "tsh-2020-11",
+    "y": 2020,
+    "n": 11,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-11.webp"],
+    "v": "ok",
+    "s": "En un hotel cuatro estrellas, que atiende a un perfil de público de negocios, un huésped deja la siguiente nota en su habitación:\n“Estimada Sra. de la limpieza: le pido, por favor, que no vuelva a dejar más jabones en el cuarto de baño, ya que cuento con mi propia pastilla de jabón de tamaño normal y no me gustan los que ustedes otorgan. Por favor, llévese todos los jabones que están en el baño, solo sirven para molestar. Muy agradecido, su huésped”.\nLa mucama que lee la nota está reemplazando al personal habitual, que tiene su día libre. Ante esta situación, y luego de retirar los jabones indicados, ¿cuál es la persona idónea a quien debe informar la mucama?",
+    "o": ["Mayordomo.", "Ama de llaves.", "Supervisora de pisos.", "Secretaria de housekeeper."],
+    "g": "tsh-r2019-13",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "tsh-2020-12",
+    "y": 2020,
+    "n": 12,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-12.webp"],
+    "v": "ok",
+    "s": "El encargado de capacitar al agente de reservas telefónicas de un hotel presenta a su supervisora los siguientes pasos para gestionar correctamente la atención del cliente:\n1. Saludar utilizando la etiqueta telefónica definida por el hotel.\n2. Preguntar las fechas y categoría de habitación requeridas por el huésped.\n3. Indicar la disponibilidad y las tarifas vigentes.\n4. Parafrasear o resumir todo el pedido del huésped para verificar que esté correcto.\n5. Solicitar la tarjeta de crédito para confirmar la reserva.\n6. Ofrecer opciones de mejor categoría de habitación para obtener un upselling.\n7. Agradecer la preferencia y despedir la llamada.\nEl supervisor detecta un error en el orden de los pasos. ¿Qué modificación debería sugerir para que la secuencia sea la correcta?",
+    "o": [
+      "Luego del paso 3 ubicar el paso 5.",
+      "Luego del paso 3 ubicar el paso 6.",
+      "Luego del paso 5 ubicar el paso 3.",
+      "Luego del paso 6 ubicar el paso 4."
+    ],
+    "obs": "Nota marcada para revisión: la secuencia óptima exacta de una llamada de reservas (en particular dónde insertar el upselling del paso 6) puede variar según el manual de ventas de cada hotel; se mantiene la clave oficial (B)."
+  },
+  {
+    "id": "tsh-2020-13",
+    "y": 2020,
+    "n": 13,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-13.webp"],
+    "v": "ok",
+    "s": "Al bajar al restaurante para tomar su desayuno, un huésped se encuentra con que la taza en la que le sirven el café está trizada. Inmediatamente le solicita al garzón que se la cambie, quien le responde que la trizadura de la taza es su responsabilidad y que al cambiarla se le anotará el cobro de la taza. El huésped, molesto, exige hablar con el encargado del restaurante, a lo que el garzón responde que no se encuentra, señalando que la solución planteada es la única que se le puede ofrecer. El huésped no toma su desayuno y se dirige a guest relations para plantear su disgusto.\n¿Cuál es el proceso que debe seguir el encargado de guest relations para enfrentar la situación?",
+    "o": [
+      "Registrar el reclamo e informar de la situación al encargado de alimentos y bebidas, comprometiendo una respuesta y compensación en un plazo de 48 horas.",
+      "Recibir y registrar el reclamo, informar la situación al encargado de alimentos y bebidas, y ofrecer enviar el desayuno a la habitación del huésped sin costo adicional.",
+      "Informar al encargado de alimentos y bebidas de la situación, informándole el número de habitación del huésped, para que le comunique qué acción se ha tomado para evitar que se repita la situación.",
+      "Registrar el reclamo, entregándole una tarjeta con el número del reclamo y el número de teléfono para hacer seguimiento de su caso una vez informe de la situación al encargado de alimentos y bebidas."
+    ]
+  },
+  {
+    "id": "tsh-2020-14",
+    "y": 2020,
+    "n": 14,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-14.webp"],
+    "v": "ok",
+    "s": "Un cliente se acerca al gerente de turno de AA&BB de un hotel para presentar una queja. El cliente considera que ha recibido un mal servicio por parte del personal de restaurante.\nLuego de escuchar con atención el problema planteado por el cliente, ¿cuál es el primer paso que debe seguir el gerente, según los estándares generales de atención al cliente?",
+    "o": [
+      "Responder al cliente de forma empática cuál será la compensación que se entregará.",
+      "Informar al cliente el grado de importancia que se le da a la queja según los protocolos de la empresa.",
+      "Hacer preguntas o comentarios, parafraseando lo dicho por el cliente, para confirmar si se ha comprendido la queja.",
+      "Solicitar amablemente que registre de forma detallada su queja en el sistema de registro de reclamos de la empresa para que sea gestionada."
+    ]
+  },
+  {
+    "id": "tsh-2020-15",
+    "y": 2020,
+    "n": 15,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-15.webp"],
+    "v": "ok",
+    "s": "¿Qué situación provoca una diferencia en el saldo contable durante el arqueo de caja de recepción?",
+    "o": [
+      "Que se extravíen o falten respaldos de pagos.",
+      "Que se asigne una tarifa errónea a un huésped.",
+      "Que se aplique un tarifa de cambio de dólar mayor al del mercado.",
+      "Que se acepten diferentes medios de pago para un mismo huésped."
+    ]
+  },
+  {
+    "id": "tsh-2020-16",
+    "y": 2020,
+    "n": 16,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-16.webp"],
+    "v": "ok",
+    "s": "El área de recepción de un hostal de categoría turista le entrega al ama de llaves la siguiente información:\nN° hab: 305\nN° pax: 3 (2ADT - 1INF/ +10 años)\nF.I.: 06-07\nF.S.: 08-07\nDe acuerdo con la información entregada y lo señalado en la NCh 2960:2006 sobre requisitos de calificación de hostales, ¿cuántos insumos de baño deben quedar declarados en el reporte de habitaciones para preparar la habitación?",
+    "o": [
+      "Tres toallas de baño, tres de mano. Jabón en lavamanos y ducha, papel higiénico y un vaso.",
+      "Tres toallas de baño, tres de mano. Jabón en lavamanos y ducha, papel higiénico y tres vasos.",
+      "Seis toallas de baño, tres de mano. Jabón en lavamanos y ducha, dos rollos de papel higiénico y tres vasos.",
+      "Tres toallas de cuerpo por huésped, una toalla de mano. Jabón en lavamanos, papel higiénico y tres vasos."
+    ],
+    "obs": "Nota marcada para revisión: la cantidad exacta de insumos por pasajero que exige la NCh 2960:2006 para hostales debe confirmarse con el texto vigente de la norma antes de un uso normativo definitivo; se mantiene la clave oficial.",
+    "g": "tsh-r2019-18",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "tsh-2020-17",
+    "y": 2020,
+    "n": 17,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-17.webp"],
+    "v": "ok",
+    "s": "¿Qué procedimiento <u>no</u> corresponde ejecutar durante la auditoría nocturna de un hotel?",
+    "o": [
+      "Validar los No show del día.",
+      "Verificar que los cobros del día estén correctos.",
+      "Revisar los cargos realizados a las habitaciones.",
+      "Chequear y enviar los Check-out del día siguiente."
+    ]
+  },
+  {
+    "id": "tsh-2020-18",
+    "y": 2020,
+    "n": 18,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-18.webp"],
+    "v": "ok",
+    "s": "Una mucama ingresa a una habitación para realizar su aseo. Al ingresar, observa ropa amontonada sobre la mesa de arrimo, junto a una nota que dice “ropa para lavandería, gracias”. La mucama al ver esto, se comunica con la gobernanta, solicitándole orientación.\n¿Qué debe indicar la gobernanta a la mucama?",
+    "o": [
+      "Solicitarle que introduzca la ropa en la bolsa de lavandería y que luego llene la tarjeta de lavandería. Dejar copia de la tarjeta en la habitación y llevar la bolsa con ropa a lavandería.",
+      "Solicitarle que doble la ropa y la deje sobre la mesa, y que luego le indique el número de habitación. Por último, decirle que como gobernanta dejará una nota excusándose por no llevar la ropa a lavandería.",
+      "Solicitarle que doble la ropa y la deje sobre la mesa, y que luego le indique el número de habitación. La gobernanta llamará a recepción para que desde allí se excusen con el huésped por no llevar la ropa a lavandería.",
+      "Solicitarle que le indique la habitación para ir donde se encuentra. Una vez allí, llenar en conjunto la tarjeta de lavandería, la cual será firmada por la gobernanta. Dejar copia de la tarjeta en la habitación y llevar la bolsa con ropa a lavandería."
+    ],
+    "g": "tsh-r2019-16",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "tsh-2020-19",
+    "y": 2020,
+    "n": 19,
+    "a": "habitaciones",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-19.webp"],
+    "v": "ok",
+    "s": "¿Qué número está <u>correctamente</u> designado?",
+    "o": ["1", "2", "3", "4"],
+    "pre": "Una mucama se está preparando para su turno de pisos y aseo de habitaciones. Observe el siguiente diagrama, que representa su carro de limpieza de habitaciones junto con la respectiva simbología:\nPosición / Elemento\n1 / Artículos de limpieza\n2 / Amenidades\n3 / Toallas\n4 / Ropa de cama",
+    "ie": ["/ecep/eb-servicios-hoteleria-tp/f/2020-19.webp"]
+  },
+  {
+    "id": "tsh-2020-20",
+    "y": 2020,
+    "n": 20,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-20.webp"],
+    "v": "ok",
+    "s": "Mientras realiza la limpieza de una habitación, una mucama rompe el frasco con perfume que trajo el huésped.\nCon el fin de resolver la situación de manera adecuada, ¿qué acción debe realizar la mucama?",
+    "o": [
+      "Reponer el perfume.",
+      "Informar al huésped.",
+      "Compensar al huésped.",
+      "Avisar a su supervisora."
+    ]
+  },
+  {
+    "id": "tsh-2020-21",
+    "y": 2020,
+    "n": 21,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-21.webp"],
+    "v": "ok",
+    "s": "La encargada del área de limpieza está diseñando las rutinas diarias de aseo para un nuevo hotel que se inaugurará en Chillán, dirigido a personas de negocios.\n¿Para qué momento la encargada debe fijar la rutina de aseo profundo diario del lobby y recepción?",
+    "o": [
+      "Durante el mediodía.",
+      "Al inicio del turno de la noche.",
+      "En la mañana, con el primer turno diurno.",
+      "Al amanecer, antes del primer turno diurno."
+    ]
+  },
+  {
+    "id": "tsh-2020-22",
+    "y": 2020,
+    "n": 22,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-22.webp"],
+    "v": "ok",
+    "s": "El supervisor de piso acaba de elaborar el siguiente reporte de status de habitaciones:\nN° Hab / Tipo / Estado\n202 / STD / OC\n204 / STD / SU\n315 / SUITE / OC\n405 / SUITE / SU\n808 / EXEC / OC\n810 / EXEC / RS\n820 / SUITE / FS\n910 / STD / VL\n911 / STD / SU\n920 / EXEC / RS\n921 / EXEC / OC\nDe acuerdo con el reporte, ¿cuántas habitaciones están listas para vender?",
+    "o": ["1", "2", "3", "4"],
+    "g": "tsh-r2019-21",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "tsh-2020-23",
+    "y": 2020,
+    "n": 23,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-23.webp"],
+    "v": "ok",
+    "s": "El encargado de un nuevo centro turístico está elaborando un instructivo que establece los pasos a seguir en la preparación de un evento.\n¿Cuál debe ser el paso previo a “repasar el material a utilizar”?",
+    "o": [
+      "Montar las mesas.",
+      "Asear el comedor de eventos.",
+      "Colocar materiales de big four en la mesa.",
+      "Informar al personal sobre las características de los productos que se servirán."
+    ]
+  },
+  {
+    "id": "tsh-2020-24",
+    "y": 2020,
+    "n": 24,
+    "a": "alojamiento",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-24.webp"],
+    "v": "ok",
+    "s": "Según la imagen anterior, ¿a cuál de los siguientes puntos se debe llevar a los invitados en caso de terremoto?",
+    "o": ["Punto A.", "Punto B.", "Punto C.", "Punto D."],
+    "pre": "Se está planificando la celebración de un matrimonio en una de las dependencias de una hacienda, cuyas características constructivas corresponden a las de una casa de la época colonial con muros de adobe. Como parte de la planificación se hizo necesario definir el lugar más seguro al cual se debe llevar a los invitados en caso de un gran sismo. La siguiente imagen muestra los puntos escogidos:",
+    "ie": ["/ecep/eb-servicios-hoteleria-tp/f/2020-24.webp"],
+    "g": "tsh-r2019-22",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "tsh-2020-25",
+    "y": 2020,
+    "n": 25,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-25.webp"],
+    "v": "ok",
+    "s": "Una empresa de eventos se encuentra elaborando un instructivo para su personal, que indique cómo actuar frente a un accidente por quemadura con agua caliente. El instructivo contiene, entre otras, la siguiente información:\n1. Retirar a la persona del contacto con agua caliente.\n2. Mojar con agua fría la zona afectada.\n3. No retirar la ropa que esté pegada a la piel.\n4. Sacar accesorios como reloj, pulseras u otros.\n5. Cubrir la zona afectada con algodón estéril.\n¿Qué información debe corregirse en el instructivo?",
+    "o": [
+      "2, ya que aumenta la humedad de la zona afectada, debilitando la capa superficial de la piel.",
+      "3, ya que al adherirse la ropa se transmite más calor y se daña más la piel.",
+      "4, ya que los accesorios favorecen la disipación del calor en la zona afectada.",
+      "5, ya que favorece la contaminación de la zona afectada con fibras."
+    ]
+  },
+  {
+    "id": "tsh-2020-26",
+    "y": 2020,
+    "n": 26,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-26.webp"],
+    "v": "ok",
+    "s": "Se requiere preparar un salón para un seminario de 500 personas. El expositor se encontrará en una tarima frente a los asistentes. Se ha de entregar un estándar de buen confort e incluir solo agua durante las exposiciones para los asistentes. Las mesas que se utilizarán son de 1,8 x 0,46 x 0,74 m.\nDada la situación descrita, ¿qué cantidad de mesas y vasos se ajusta mejor al requerimiento?",
+    "o": [
+      "90 mesas y 500 vasos.",
+      "125 mesas y 550 vasos.",
+      "167 mesas y 500 vasos.",
+      "175 mesas y 525 vasos."
+    ],
+    "obs": "Nota marcada para revisión: el cálculo exacto de mesas (según cuántas personas por mesa de 1,8 m permite un estándar de buen confort) y de vasos (incluyendo un margen de reposición) debe contrastarse con el manual de organización de eventos de la especialidad; se mantiene la clave oficial (D)."
+  },
+  {
+    "id": "tsh-2020-27",
+    "y": 2020,
+    "n": 27,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-27.webp"],
+    "v": "ok",
+    "s": "Se está organizando la MEP y montaje de las mesas para un almuerzo corporativo. En el montaje de las mesas, ¿qué elemento sería el siguiente por instalar luego de los cubiertos?",
+    "o": [
+      "Servilleta.",
+      "Plato base.",
+      "Copas y vasos de bebidas.",
+      "Plato panero y cuchillo mantequillero."
+    ]
+  },
+  {
+    "id": "tsh-2020-28",
+    "y": 2020,
+    "n": 28,
+    "a": "alimentos-bebidas",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-28.webp"],
+    "v": "ok",
+    "s": "¿Qué elementos deberían ser retirados para que sea un montaje a la carta?",
+    "o": ["3 y 5", "5 y 11", "1, 2 y 6", "3, 5, 6 y 11"],
+    "pre": "Observe la siguiente imagen de un montaje:",
+    "ie": ["/ecep/eb-servicios-hoteleria-tp/f/2020-28.webp"]
+  },
+  {
+    "id": "tsh-2020-29",
+    "y": 2020,
+    "n": 29,
+    "a": "alimentos-bebidas",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-29.webp"],
+    "v": "ok",
+    "s": "Si en cada puesto se coloca un set, ¿cuál de los siguientes menús se puede servir y montar con el set anterior completo?",
+    "o": [
+      "Pebre de piure, machas a la parmesana envuelta en masa philo y crema de almejas, acompañado de pequeña ensalada.\nCostillas de cordero a la parrilla servidas con salsa de menta y naranja, acompañadas de ratatuoille.\nMousse de chocolate bitter con albahaca, helado de pimienta verde y frutas gratinadas.",
+      "Sopa de cebolla, pan de campo gratinado.\nSuprema de pollo rellena con camarones, acompañada de salsa de ciboulette, cous cous verde, noisette de vegetales a la mostaza Dijon.\nCrema catalana, helado de vino dulce e higos.",
+      "Selección de bruschettas, prosciutto, pulpo y peperonatta.\nLomo saltado con tacu tacu.\nCrema volteada, helado de plátano, salsa de tumbo.",
+      "Lasaña de vegetales.\nCanelones rellenos con pollo, salsa cremosa de tomate y albahaca.\nTiramisú con helado de nutella y salsa de berries."
+    ],
+    "pre": "Observe los siguientes utensilios que serán utilizados para servir un menú (ver imagen: incluye un vaso tipo shot S/I, una cucharita 11,7 cm, dos tenedores 17,6 cm, un cuchillo 17,6 cm, una cuchara 17,6 cm, un tenedor 20,4 cm y un cuchillo 20,4 cm):",
+    "ie": ["/ecep/eb-servicios-hoteleria-tp/f/2020-29.webp"],
+    "obs": "Nota marcada para revisión: distinguir con exactitud qué utensilios de cada set corresponden a cada menú requiere observar con detalle la imagen original (tamaños y tipos exactos de cubiertos); se mantiene la clave oficial (D)."
+  },
+  {
+    "id": "tsh-2020-30",
+    "y": 2020,
+    "n": 30,
+    "a": "alimentos-bebidas",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-30.webp"],
+    "v": "ok",
+    "obs": "Esta pregunta corresponde a una imagen completa en la que el recuadro de simbología (cristalería, zestes cítricos, hielos, insumos, platos, bandeja) y las cuatro alternativas (A, B, C y D) son diagramas de disposición de un carro de servicio de aperitivos, no texto; revise la imagen de la pregunta para ver las cuatro disposiciones."
+  },
+  {
+    "id": "tsh-2020-31",
+    "y": 2020,
+    "n": 31,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-31.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente receta para un cóctel:\nCantidad / Ingrediente\n4,5 cl / Gin\n1 cl / Jarabe de goma\n3 cl / Jugo de limón fresco\n8 cl / Soda\n- / Hielo\nPreparación:\n1. Agregar gin, jarabe de goma, hielo y jugo de limón a la coctelera y batir.\n2. Servir en vaso tumbler.\n3. Rellenar con soda.\n4. Decorar con rodaja de limón.\nCon respecto a la receta anterior, ¿a qué clasificación corresponde el cóctel preparado?",
+    "o": ["Fizz.", "Sling.", "Collins.", "Coolers."],
+    "g": "tsh-r2019-31",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "tsh-2020-32",
+    "y": 2020,
+    "n": 32,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-32.webp"],
+    "v": "ok",
+    "s": "Un cliente solicita al barman que le prepare un Long Island tea, quien procede a realizar la siguiente preparación:\nIngredientes:\n1,5 cl gin\n1,5 cl tequila\n1,5 cl vodka\n1,5 cl ron blanco\n1,5 cl triple sec\n2,5 cl jugo limón fresco\n1 dash de bebida cola\nAgregar todos los ingredientes directamente en un vaso highball con hielo a tope, revolver suavemente, agregar garnish de limón y servir con bombilla.\n¿Qué ajuste habría que realizar a la receta anterior para preparar correctamente un Long Island tea?",
+    "o": [
+      "Agregar jarabe de goma.",
+      "Eliminar el tequila de la receta.",
+      "Cambiar la bebida cola por té helado.",
+      "Utilizar vaso mezclador para preparar el cóctel antes de servirlo."
+    ]
+  },
+  {
+    "id": "tsh-2020-33",
+    "y": 2020,
+    "n": 33,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-33.webp"],
+    "v": "ok",
+    "s": "Luego de agregar la base, ¿qué se debe incorporar para preparar el cóctel Alexander?",
+    "o": [
+      "Crema de menta blanca 30 cm³.",
+      "Crema cacao (negro) 30 cm³; crema fresca 30 cm³.",
+      "Triple sec 20 cm³; jugo naranja 20 cm³; crema fresca 10 cm³.",
+      "Crema cacao (blanca) 30 cm³; crema de menta verde 30 cm³; crema fresca 30 cm³."
+    ]
+  },
+  {
+    "id": "tsh-2020-34",
+    "y": 2020,
+    "n": 34,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-34.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción:\nCostillas de cordero a la parrilla, acompañadas con una salsa de queso cabra maduro, aromatizada con nuez moscada, merquén ahumado, cebolla, laurel, albahaca y tomate. Maridado con un vino con bastante cuerpo y taninos que está potenciado por la crianza en madera.\nDe acuerdo con la descripción anterior, ¿qué característica del plato es el foco del maridaje?",
+    "o": ["Grasa.", "Acidez.", "Picante.", "Especiado."],
+    "g": "tsh-r2019-34",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "tsh-2020-35",
+    "y": 2020,
+    "n": 35,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-35.webp"],
+    "v": "ok",
+    "s": "Se recomienda acompañar un foie gras con un vino Sauternes. ¿Qué se espera lograr con este acompañamiento?",
+    "o": [
+      "Complementar el dulzor del vino.",
+      "Resaltar las características del foie gras.",
+      "Suavizar la grasa del foie gras en el paladar.",
+      "Contrastar el sabor distintivo de cada ingrediente."
+    ],
+    "obs": "Nota marcada para revisión: el foie gras con Sauternes es un maridaje clásico, pero el matiz exacto buscado (suavizar la grasa vs. resaltar o contrastar sabores) puede explicarse de más de una forma según el enfoque pedagógico; se mantiene la clave oficial (D)."
+  },
+  {
+    "id": "tsh-2020-36",
+    "y": 2020,
+    "n": 36,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-36.webp"],
+    "v": "ok",
+    "s": "Para la siguiente preparación:\nSalmón al horno, bañado en salsa blanca de champiñones y acompañado de papas asadas con ciboulette.\n¿Cuál de los siguientes vinos acompaña a este plato, equiparando la fuerza e intensidad del salmón?",
+    "o": ["Merlot.", "Riesling.", "Pinot noir.", "Sauvignon blanc."]
+  },
+  {
+    "id": "tsh-2020-37",
+    "y": 2020,
+    "n": 37,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-37.webp"],
+    "v": "ok",
+    "s": "Vino de cuerpo ligero, con aromas a flores, miel, pera, parafina, goma nueva. Notas a lima, manzana verde, jazmín, naranja, nectarín y de muy buena acidez.\n¿A qué cepa de vino corresponde a esta descripción?",
+    "o": ["Viogner.", "Riesling.", "Gewürztraminer.", "Sauvignon blanc."]
+  },
+  {
+    "id": "tsh-2020-38",
+    "y": 2020,
+    "n": 38,
+    "a": "ingles",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-38.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente correo electrónico enviado a una agencia:\n“Dear Mrs. Smith:\nI have to inform you that we are having a lot of problems with the members of the group. I know your policies of cancellation, and I'm aware that you have kept an allotment for us, but we have decided to change the destination. That's why we need to cancel our bookings, but we would appreciate if you don't charge us any fees, as we have been doing business with your agency for more than 5 years now and would like to keep doing it.\nSincerely,\nRobert Taylor”\n¿Qué está solicitando el Sr. Taylor a la Sra. Smith en el correo anterior?",
+    "o": [
+      "Que no le cobren una multa si cancela la reserva.",
+      "Cancelar el allotment y cambiar el destino para su grupo.",
+      "Que respeten el allotment acordado si cambia la fecha de llegada.",
+      "Informar que ha hecho negocios con otra agencia por lo que desea cancelar la reserva."
+    ]
+  },
+  {
+    "id": "tsh-2020-39",
+    "y": 2020,
+    "n": 39,
+    "a": "ingles",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-39.webp"],
+    "v": "ok",
+    "s": "Tres turistas norteamericanos se acercan a la recepción y le dicen al encargado:\n“We would like to visit the fine arts museum. We know that it is far from here, could you give us some directions so we can choose one of them?”\n¿Cuál es la mejor respuesta que puede dar el recepcionista a la solicitud de los turistas?",
+    "o": [
+      "Take a taxi to our nearest subway station. Then take the subway to Downtown station, where you can find the museum.",
+      "It's better if you go by taxi instead of the subway, so you should take one right outside the hotel.",
+      "Take a taxi to the nearest subway station, five blocks to the south from here, and then take the subway. It's the fastest way of getting to the museum.",
+      "You can take a cab directly to the museum, or you can also take the subway to Downtown station. The museum it's right outside the station."
+    ]
+  },
+  {
+    "id": "tsh-2020-40",
+    "y": 2020,
+    "n": 40,
+    "a": "ingles",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-40.webp"],
+    "v": "ok",
+    "s": "Los Smith se acercan a la recepción solicitando información de los servicios de alimentación y bebidas. Todas las comidas se sirven en el salón que está al final del corredor. De 7 a 10 horas el desayuno y de 19 a 21 horas la cena. No se incluye el almuerzo. El bar funciona de manera continuada y el servicio a la habitación se hace mediante una llamada al 022.\n¿Cuál es la información que debería entregar el recepcionista a los Smith sobre los servicios de alimentación y bebidas, en correcto inglés?",
+    "o": [
+      "Breakfast and dinner must be taken in the lounge at the end of the hall, among 7:00 to 10:00 in the morning and among 7:00 and 9:00 at night, while if you want to drink the bar is always open. If you need anything extra, dial 022.",
+      "We have limited room service, but meals can be taken in the lounge at the end of the hall, in the morning from 7:00 to 10:00 and in the evening from 7:00 to 9:00. The bar is open all the time, and if you need extra information, call 022.",
+      "Breakfast is served in the lounge at the end of the hall, from 7:00 a.m. to 10:00 a.m. and dinner, from 7:00 p.m. to 9:00 p.m. We do not have lunch service, however, the bar is open 24 hours. If you want to order something to your room, just call 022.",
+      "At the room in the end of the hall, breakfast is ready between 7:00 to 10:00 in the morning and lunch between 7:00 p.m. and 9:00 p.m., although we do not have dinner service. The bar is always open and if you want to order something from the room, call 022."
+    ],
+    "g": "tsh-r2019-40",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "tsh-2020-41",
+    "y": 2020,
+    "n": 41,
+    "a": "ingles",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-41.webp"],
+    "v": "ok",
+    "s": "El botones hace llegar hasta la recepción el siguiente mensaje desde una habitación VIP:\n“Our flight was delayed until midnight tomorrow instead of noon. In consequence we'll need a late check out at 7 p.m., and we would like to rest in our rooms until then. If there's a chance to have a snack waiting for us when we leave, we'll be very grateful.”\n¿Qué petición directa hacen los miembros del grupo para el día de su salida?",
+    "o": [
+      "Una colación al momento de salir del hotel.",
+      "Descansar en sus habitaciones antes de irse.",
+      "Quedarse hasta medianoche en sus habitaciones.",
+      "Retrasar la salida del hotel hasta las 7 de la tarde."
+    ],
+    "g": "tsh-r2019-41",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "tsh-2020-42",
+    "y": 2020,
+    "n": 42,
+    "a": "ingles",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-42.webp"],
+    "v": "ok",
+    "s": "Un recepcionista recibe el llamado de un cliente de habla inglesa que acaba de hacer el check in en el hotel, solicitando información respecto del lugar de servicio de desayuno y horario.\n¿Cuál será la forma más correcta de entregar la información solicitada, en inglés?",
+    "o": [
+      "Breakfast is served at the hotel's restaurant, during the morning.",
+      "Breakfast is available from early in the morning, here at the hall level.",
+      "Breakfast is served from 6 to 9 a.m. every morning in the dinning area.",
+      "Breakfast is fine. There is no problem with the attention at the dining area, from 6 to 9 am."
+    ]
+  },
+  {
+    "id": "tsh-2020-43",
+    "y": 2020,
+    "n": 43,
+    "a": "ingles",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-43.webp"],
+    "v": "ok",
+    "s": "Durante un evento, se servirá el siguiente menú:\nEnsalada verde con camarones y vinagreta (limón, sal y aceite).\nPechuga de pavo apanada en maní y salsa de naranja (zumo de naranja, miel, aceite de oliva y vinagre de manzana).\nSalteado de fettuccine, champiñones, berenjenas y zucchine en aceite de oliva.\nTorta de tres leches.\nAntes de empezar, un comensal le comenta al garzón: “I'm highly allergic to dairy and I'm not sure about the ingredients of the menu. Could you make sure that everything I eat is safe, please?”.\n¿Qué respuesta debería dar el garzón al comensal?",
+    "o": [
+      "Of course, everything will be alright if we take out the salad.",
+      "Of course, everything will be alright if we take out the pasta.",
+      "Of course, everything will be alright if we take out the turkey.",
+      "Of course, everything will be alright if we take out the dessert."
+    ]
+  },
+  {
+    "id": "tsh-2020-44",
+    "y": 2020,
+    "n": 44,
+    "a": "ingles",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-44.webp"],
+    "v": "ok",
+    "s": "Durante una cena a la carta, los garzones deben preguntar a los comensales el punto de cocción de su carne. La mesa 8 está compuesta exclusivamente de invitados de habla inglesa. ¿Cómo debe preguntar el punto de cocción en este idioma?",
+    "o": [
+      "How would you like your steak done?",
+      "How would you like your beef heated?",
+      "How would you want your meat made?",
+      "How would you want your meal cooked?"
+    ]
+  },
+  {
+    "id": "tsh-2020-45",
+    "y": 2020,
+    "n": 45,
+    "a": "ingles",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-45.webp"],
+    "v": "ok",
+    "s": "El plato principal de un menú consiste en merluza a la parrilla acompañada de un puré de papa dulce y verduras horneadas. Al acercarse a la mesa, el cliente pregunta, en inglés, cuál es la proteína principal del plato.\n¿Cuál es la respuesta adecuada para la pregunta formulada?",
+    "o": [
+      "The main protein is grilled hake.",
+      "The main protein is grilled prawn.",
+      "The main protein is grilled pomfret.",
+      "The main protein is grilled sea bass."
+    ],
+    "g": "tsh-r2019-45",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "tsh-2020-46",
+    "y": 2020,
+    "n": 46,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-46.webp"],
+    "v": "ok",
+    "s": "Chile durante la última década se ha desafiado por incorporar las energías renovables a la matriz energética para lograr una mayor representatividad de ellas. Frente a este desafío, ¿cuál sería una desventaja de la energía geotérmica?",
+    "o": [
+      "Ocupa grandes extensiones de terreno.",
+      "Necesita de un lugar seguro para su almacenamiento.",
+      "Representa un peligro para la fauna de aves de la zona.",
+      "Tiene riesgo de contaminación de aguas con metales tóxicos."
+    ]
+  },
+  {
+    "id": "tsh-2020-47",
+    "y": 2020,
+    "n": 47,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-47.webp"],
+    "v": "ok",
+    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
+    "o": [
+      "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
+      "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
+      "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
+      "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
+    ],
+    "g": "tsh-r2019-47",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "tsh-2020-48",
+    "y": 2020,
+    "n": 48,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-48.webp"],
+    "v": "ok",
+    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, “La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación”.\nBasado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos.\nSegún la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
+    "o": [
+      "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
+      "Implementar un banco de préstamo de textos escolares para todos los niveles.",
+      "Asociarse con el servicio técnico de la ciudad para reparar los equipos del liceo.",
+      "Generar un banco de materiales que sea compartido por todo el curso, en vez de que se haga por estudiante."
+    ]
+  },
+  {
+    "id": "tsh-2020-49",
+    "y": 2020,
+    "n": 49,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-49.webp"],
+    "v": "ok",
+    "s": "Un docente sale en su hora de colación a pagar unas cuentas, y además aprovecha este tiempo para almorzar con un amigo. Cuando decide regresar al colegio, se da cuenta que está más de media hora atrasado. Por lo que se va corriendo y sufre un accidente en el trayecto; llama al jefe de UTP quien le indica que realice la denuncia y se dirija a la mutual más cercana. Se dirige directamente a la mutual, donde relata los hechos y es atendido, pero le informan que su seguro fue rechazado y que debe pagar la atención médica.\nSegún lo establecido en la normativa sobre accidentes laborales, ¿cuál de las siguientes situaciones generó el rechazo del pago del seguro?",
+    "o": [
+      "Realizar trámites en horario de trabajo.",
+      "Duración del trayecto superior al habitual.",
+      "No contar con el parte policial del accidente.",
+      "Comer fuera de las dependencias de la empresa."
+    ],
+    "obs": "Nota marcada para revisión: la calificación exacta de un accidente de trayecto bajo la Ley N° 16.744 cuando el trabajador se desvía a realizar trámites personales y además alarga su regreso depende de los hechos específicos del caso; se mantiene la clave oficial (A)."
+  },
+  {
+    "id": "tsh-2020-50",
+    "y": 2020,
+    "n": 50,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-50.webp"],
+    "v": "ok",
+    "s": "Luego de un sismo de alta magnitud, se informa alerta de tsunami en una localidad costera.\nSegún las recomendaciones de la ONEMI frente a una alerta de tsunami, ¿qué acción deben realizar los encargados de seguridad de un establecimiento educacional que esté ubicado en esta localidad?",
+    "o": [
+      "Instruir el retorno de los estudiantes a sus hogares.",
+      "Conducir a los estudiantes al punto de encuentro familiar.",
+      "Conducir a los estudiantes al área segura definida por la autoridad.",
+      "Dirigir a los estudiantes hacia un área en altura en el establecimiento."
+    ]
+  },
+  {
+    "id": "tsh-2020-51",
+    "y": 2020,
+    "n": 51,
+    "a": "genericas",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-51.webp"],
+    "v": "ok",
+    "s": "Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
+    "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."],
+    "pre": "Observe la siguiente señalética (pictograma circular con una puerta y una persona saliendo por ella, tachado con una línea diagonal, indicando prohibición):",
+    "ie": ["/ecep/eb-servicios-hoteleria-tp/f/2020-51.webp"]
+  },
+  {
+    "id": "tsh-2020-52",
+    "y": 2020,
+    "n": 52,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-52.webp"],
+    "v": "ok",
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "o": [
+      "Un tablero virtual para compartir enlaces como Symbaloo.",
+      "Una aplicación para hacer lluvias de ideas como Stormboard.",
+      "Un servicio de almacenamiento de datos en línea como Google Drive.",
+      "Un sitio para intercambiar opiniones de forma visual como Marqueed."
+    ]
+  },
+  {
+    "id": "tsh-2020-53",
+    "y": 2020,
+    "n": 53,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-53.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "o": [
+      "Ejecutar un diagnóstico escolar.",
+      "Efectuar una contextualización curricular.",
+      "Formalizar el proceso de gestión curricular.",
+      "Realizar un análisis comprensivo del currículum."
+    ],
+    "g": "tsh-r2019-58",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "tsh-2020-54",
+    "y": 2020,
+    "n": 54,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-54.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿qué acción de los docentes corresponde a un nivel micro de la gestión curricular?",
+    "o": [
+      "Realizar la contextualización didáctica.",
+      "Definir indicadores de calidad educativa.",
+      "Elaborar planes y programas propios del establecimiento.",
+      "Diseñar proyectos de mejoramiento educativo para el liceo."
+    ],
+    "obs": "Nota marcada para revisión: la clasificación exacta de cada acción entre los niveles macro, meso y micro de gestión curricular debe confirmarse con el documento Orientaciones para la gestión e implementación del currículum de la EMTP; se mantiene la clave oficial (A)."
+  },
+  {
+    "id": "tsh-2020-55",
+    "y": 2020,
+    "n": 55,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-55.webp"],
+    "v": "ok",
+    "s": "Según lo establecido en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿en cuál de las siguientes acciones implementadas por un establecimiento se está aplicando el principio curricular de pertinencia?",
+    "o": [
+      "Priorización de la implementación de determinados módulos del programa siguiendo el PEI.",
+      "Organización de los módulos desde lo más introductorio a lo más cercano al mundo productivo.",
+      "Elaboración de un proyecto de articulación con un centro de formación técnica de nivel superior.",
+      "Análisis de la coherencia entre las demandas de los estudiantes y las necesidades del entorno productivo."
+    ]
+  },
+  {
+    "id": "tsh-2020-56",
+    "y": 2020,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-56.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico</u>.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
+    "obs": "Nota marcada para revisión: distinguir con precisión entre actitud, destreza y habilidad para la frase subrayada depende del marco de competencias laborales específico usado como referencia; se mantiene la clave oficial (A)."
+  },
+  {
+    "id": "tsh-2020-57",
+    "y": 2020,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-57.webp"],
+    "v": "ok",
+    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
+    "o": [
+      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
+      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
+      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
+      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
+    ]
+  },
+  {
+    "id": "tsh-2020-58",
+    "y": 2020,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-58.webp"],
+    "v": "ok",
+    "s": "El docente de una especialidad de EMTP decide trabajar un aprendizaje del módulo común de Emprendimiento y empleabilidad. En clase, comunica a los estudiantes que, reunidos en grupos, deberán elaborar una propuesta para crear una organización sindical. Les indica que será un proyecto que realizarán durante todo un mes, de manera que tendrán tiempo para revisar las normativas correspondientes, consultar a trabajadores sus experiencias al respecto y elaborar una propuesta acorde al contexto laboral que elijan.\nConsiderando el tipo de evidencia que tendrá que obtener el docente del proceso realizado por los estudiantes, ¿cuál sería el instrumento de evaluación más adecuado para aplicar?",
+    "o": [
+      "Entrevista oral.",
+      "Pauta de cotejo.",
+      "Cuestionario escrito.",
+      "Prueba de conocimientos."
+    ]
+  },
+  {
+    "id": "tsh-2020-59",
+    "y": 2020,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-59.webp"],
+    "v": "ok",
+    "s": "Un liceo que imparte distintas especialidades de EMTP, decide realizar consultas al sector productivo local y regional para contextualizar los objetivos de aprendizaje que se plantean en las Bases Curriculares.\nRespecto de la contextualización, ¿cuál es la información que puede aportar el sector productivo en estas consultas?",
+    "o": [
+      "Sobre los recursos de enseñanza que ofrece el entorno productivo del establecimiento.",
+      "Sobre las habilidades que deben desarrollar los estudiantes para ingresar a trabajar en una empresa local.",
+      "Sobre los desafíos que enfrenta la comunidad y a los que los estudiantes pueden aportar con sus conocimientos.",
+      "Sobre el equipamiento que requiere el establecimiento para desarrollar sus procesos de enseñanza aprendizaje."
+    ]
+  },
+  {
+    "id": "tsh-2020-60",
+    "y": 2020,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-60.webp"],
+    "v": "ok",
+    "s": "Según las sugerencias establecidas en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál de las siguientes acciones forma parte del análisis didáctico de los módulos?",
+    "o": [
+      "Seleccionar los objetivos genéricos que se vinculan con los aprendizajes esperados a trabajar.",
+      "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar.",
+      "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
+      "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
     ]
   }
 ]

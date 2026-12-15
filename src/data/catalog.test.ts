@@ -63,7 +63,7 @@ describe("Specialty content", () => {
               : prefijo === "tqi"
                 ? 2021 // Química Industrial: años restantes en carga progresiva.
                 : prefijo === "tsh"
-                  ? 2019 // Servicios de Hotelería: años restantes en carga progresiva.
+                  ? 2020 // Servicios de Hotelería: años restantes en carga progresiva.
                   : prefijo === "tmo"
                     ? 2021 // Montaje Industrial: años restantes en carga progresiva.
                     : prefijo === "tdt"
