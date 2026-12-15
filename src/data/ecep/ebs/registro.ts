@@ -44,7 +44,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "tcr",
     explicaciones: true,
     avisoPruebas:
-      "Falta 2022: el PDF de esa prueba no trae texto extraíble (preguntas renderizadas como imagen completa) y queda pendiente de una carga manual. No hay prueba 2023 de esta especialidad.",
+      "Están cargadas y auditadas todas las pruebas disponibles de esta especialidad: 2017 a 2022 y 2024. No hay prueba 2023 de esta especialidad.",
   },
   {
     id: "atencion-parvulos-tp",

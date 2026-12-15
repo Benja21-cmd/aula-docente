@@ -5400,5 +5400,582 @@
       "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
     ],
     "img": ["/ecep/eb-conectividad-redes-tp/q/2021-47.webp"]
+  },
+  {
+    "id": "tcr-2022-01",
+    "y": 2022,
+    "n": 1,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "s": "Una docente de la especialidad explica a sus estudiantes la aplicación de la gestión ambiental en los procesos de fabricación de equipos de computación y cómo el uso de una forma inteligente y respetuosa con el medio ambiente contribuye a alargar su vida útil y también al ahorro.\n\nLuego, solicita a los estudiantes proponer medidas aplicables al taller de computación del colegio, que contribuyan al uso eficiente de los recursos y a un menor consumo de recursos naturales.\n\nRespecto del uso de recursos y menor consumo de energía, ¿cuál de las siguientes medidas propuestas por los estudiantes resulta más eficiente a implementar en el taller?",
+    "o": [
+      "Reducir el consumo de papel impreso.",
+      "Cambiar discos duros físicos por discos en estado sólido.",
+      "Implementar técnicas de administración de energía en equipos.",
+      "Implementar protectores de pantalla en los equipos de escritorio y servidores."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-01.webp"]
+  },
+  {
+    "id": "tcr-2022-02",
+    "y": 2022,
+    "n": 2,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "s": "Una docente está abordando un tema relacionado con los aparatos electrónicos que se convierten en residuos y que son posibles de revisar, limpiar y ser reparados, y de esta forma volver al ciclo productivo ahorrando así energía, recursos y minimizando la generación de basura.\n\nConsiderando el proceso de jerarquización de los residuos, ¿a qué nivel de manejo de residuos está aludiendo la docente en la clase?",
+    "o": ["Reciclaje.", "Prevención.", "Valorización.", "Conversión energética."],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-02.webp"]
+  },
+  {
+    "id": "tcr-2022-03",
+    "y": 2022,
+    "n": 3,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "s": "Un docente monitorea el armado de un computador que realizan sus estudiantes en el taller de computación, y verifica si aplican las técnicas adecuadas. Durante el montaje de la unidad óptica, nota que un estudiante realiza el procedimiento de forma errada y poco prolija.\n\n¿Qué intervención del docente retroalimenta y orienta al estudiante, permitiendo que identifique su error y realice el procedimiento de forma prolija y de acuerdo a la técnica?",
+    "o": [
+      "La forma como desarrollas el montaje de la unidad óptica no es adecuada. Recuerda que este contenido lo vimos en clases, te sugiero trabajar más concentrado, manteniendo tu atención en los detalles del proceso.",
+      "La forma como desarrollas el montaje podría funcionar, pero con el tiempo resultará dañino para el sistema. ¿Sabes por qué? ¿Recuerdas la importancia del anclaje en sistemas de acción mecánica vista en clase? Podrías revisar nuevamente.",
+      "El montaje de la unidad óptica lo estás haciendo de manera incorrecta. Es importante que consideres la cantidad de agujeros para su fijación, no olvides que la unidad trabaja a altas revoluciones y genera grandes vibraciones.",
+      "Si bien la forma como desarrollas el montaje de la unidad óptica es correcta en parte, ¿puedes recordar lo que provocan las vibraciones en el tiempo? Estas generan daño al aflojar la unidad y pueden provocar lecturas erráticas y acortar la duración de la misma."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-03.webp"]
+  },
+  {
+    "id": "tcr-2022-04",
+    "y": 2022,
+    "n": 4,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 2,
+    "s": "Una docente plantea a sus estudiantes la tarea de analizar el siguiente problema y trabajar en una posible solución:\n\nEn una instalación de fibra óptica hacia un hogar (FTTH), al proceder con el montaje final del equipamiento del cliente y realizar las pruebas de conexión correspondientes, esta arroja intermitencia al obtener el servicio de Internet, pero no de televisión.\n\nSi la docente quisiera facilitar la búsqueda de una solución, ¿qué orientación debe entregar a sus estudiantes para encontrar una solución al problema de intermitencia?",
+    "o": [
+      "Recuerden verificar la longitud de onda de 850 nanómetros con un medidor de potencia, para saber si hay problemas de intensidad de señal en las dependencias del cliente.",
+      "Recuerden verificar la longitud de onda de 1.310 nanómetros con un medidor de potencia, para saber si hay problemas de intensidad de señal en las dependencias del cliente.",
+      "Recuerden verificar la longitud de onda de 1.490 nanómetros con un medidor de potencia, para saber si hay problemas de intensidad de señal en las dependencias del cliente.",
+      "Recuerden verificar la longitud de onda de 1.550 nanómetros con un medidor de potencia, para saber si hay problemas de intensidad de señal en las dependencias del cliente."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-04.webp"]
+  },
+  {
+    "id": "tcr-2022-05",
+    "y": 2022,
+    "n": 5,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "s": "Una docente de la especialidad solicita a sus estudiantes realizar el diseño de un diagrama de red lógico dimensionado, utilizando alguna herramienta tecnológica para dibujarlo.\n\n¿Cuál de las siguientes herramientas tecnológicas se ajusta de mejor forma a los requerimientos de confección del diagrama solicitado?",
+    "o": ["Visio®.", "Prezi®.", "AutoCAD®.", "Draw Plus®."],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-05.webp"]
+  },
+  {
+    "id": "tcr-2022-06",
+    "y": 2022,
+    "n": 6,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 0,
+    "s": "Un docente está repasando con sus estudiantes la aplicación de diferentes métodos de seguridad informática que contribuyen a mitigar las amenazas en una red LAN. Luego, pregunta a sus estudiantes sobre el mecanismo que actúa como intermediario entre Internet y las conexiones del navegador, filtrando los paquetes maliciosos que circulan entre ambos puntos.\n\n¿Por cuál de las siguientes herramientas tecnológicas está consultando el docente?",
+    "o": [
+      "Servidor proxy.",
+      "Firewall perimetral de red.",
+      "Cifrado de punto final en la red.",
+      "Escáner de vulnerabilidades de la red."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-06.webp"]
+  },
+  {
+    "id": "tcr-2022-07",
+    "y": 2022,
+    "n": 7,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "s": "El jefe de la Unidad Técnico Pedagógica del liceo, solicita a los jefes de especialidad considerar el “tiempo de libre disposición”, señalado por la autoridad ministerial, para incluir en la formación aprendizajes relacionados con demandas del entorno laboral.\n\n¿Cuál de los siguientes documentos deberán revisar los docentes para ajustarse al requerimiento?",
+    "o": [
+      "Perfil de egreso de la especialidad.",
+      "Bases curriculares de la especialidad.",
+      "Programa de estudios de la especialidad.",
+      "Plan de estudio de la Formación Técnico Profesional."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-07.webp"]
+  },
+  {
+    "id": "tcr-2022-08",
+    "y": 2022,
+    "n": 8,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 0,
+    "s": "En el marco de la seguridad informática, un docente se encuentra preparando el material de clase para trabajar con sus estudiantes los conceptos y procedimientos de protección de datos mediante la encriptación.\n\n¿Cuál de las siguientes imágenes le permite al docente complementar gráficamente la explicación relativa al concepto de “encriptación asimétrica”? (ver imagen con las 4 alternativas gráficas A, B, C y D)",
+    "o": [
+      "(imagen A: Steave cifra con la llave pública de Emily; Emily descifra con su llave privada)",
+      "(imagen B: cifrado simétrico con una única llave compartida entre dos personas)",
+      "(imagen C: cifrado con clave única entre emisor y receptor)",
+      "(imagen D: ilustración genérica de robo de contraseña, sin relación técnica con cifrado asimétrico)"
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-08.webp"]
+  },
+  {
+    "id": "tcr-2022-09",
+    "y": 2022,
+    "n": 9,
+    "a": "instalacion",
+    "m": "t",
+    "c": 3,
+    "s": "Una docente está trabajando el objetivo: “Asignar direccionamiento IP en un enlace WAN entre dos router CISCO® 1941 en packet tracer”. Al ejecutar el comando show controllers aparece la siguiente imagen (salida de terminal mostrando Interface Serial1/1/0, Hardware PowerQUICC MPC860, DCE V.35, clock rate 128000).\n\nA varios estudiantes no les aparece la información de la imagen anterior al ingresar el comando show controllers.\n\n¿Qué pregunta de la docente orienta a los estudiantes para que recuerden la acción necesaria para llegar a la ventana de la imagen?",
+    "o": [
+      "¿Qué comando del modo usuario privilegiado permitiría conseguir la información observada?",
+      "¿Qué orden debe tener la secuencia de comandos para que se despliegue la información observada?",
+      "¿En qué se asemeja la información entregada con la configuración en un puerto que suministra la señal de reloj?",
+      "¿Qué elemento es necesario incorporar físicamente en el dispositivo para que se despliegue la información observada?"
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-09.webp"]
+  },
+  {
+    "id": "tcr-2022-10",
+    "y": 2022,
+    "n": 10,
+    "a": "instalacion",
+    "m": "t",
+    "c": 3,
+    "s": "Una docente desarrolla en clase el uso del programa Cisco® Packet Tracer en la configuración de un router.\n\n¿Qué conocimiento previo es necesario para identificar una interface DCE en un router?",
+    "o": [
+      "La configuración del comando show running-config.",
+      "La configuración del comando show ip interface brief.",
+      "La configuración del comando show interfaces serial 0/0/0",
+      "La configuración del comando show controllers serial 0/0/0"
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-10.webp"]
+  },
+  {
+    "id": "tcr-2022-11",
+    "y": 2022,
+    "n": 11,
+    "a": "instalacion",
+    "m": "t",
+    "c": 3,
+    "s": "Un docente está realizando la demostración de cómo se realiza la conectorización en un cable de red directo, utilizando una de las 2 configuraciones establecidas según norma. Una estudiante levanta la mano y pregunta si es posible utilizar el mismo procedimiento con una combinación de colores distinta de las consideradas en la norma para que funcione.\n\n¿Cuál de las siguientes explicaciones responde con rigor técnico y permitiría la comprensión de todos los estudiantes respecto a este contenido?",
+    "o": [
+      "Es posible y funcionará correctamente, solo si esta combinación es distinta en sus extremos.",
+      "Es posible, el cable quedaría fuera de la normativa, lo que no es correcto por lo tanto no se podría certificar.",
+      "Es posible, pero funcionaría solo por un corto periodo de tiempo y se provocaría una distorsión de la señal por lo que no se podría certificar.",
+      "Es posible, pero no cumpliría con la norma y ninguna de sus especificaciones, en cuanto a operación o rendimiento, y no se podría certificar."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-11.webp"]
+  },
+  {
+    "id": "tcr-2022-12",
+    "y": 2022,
+    "n": 12,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "s": "Una docente prepara una evaluación, en la cual los estudiantes deberán realizar lo siguiente:\n\nEtapa N°1 - Crear una máquina virtual que considere: Nombre de la máquina: Servidor prueba1. Versión del sistema operativo: Windows 10®. Memoria RAM: 1GB. Espacio en disco: 60GB.\nEtapa N°2 - Instalación de Windows 10®.\nEtapa N°3 - Tareas básicas dentro de Windows®.\n\nSegún lo anterior, ¿qué instrumento de evaluación es el apropiado para registrar los resultados obtenidos por los estudiantes?",
+    "o": ["Portafolio.", "Pauta de cotejo.", "Rúbrica analítica.", "Escala de apreciación."],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-12.webp"]
+  },
+  {
+    "id": "tcr-2022-13",
+    "y": 2022,
+    "n": 13,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "s": "Un docente ha planificado una actividad para evaluar el siguiente objetivo de aprendizaje: “Reemplazar una placa madre considerando aspectos técnicos de armado, medidas de seguridad y especificaciones del fabricante”.\n\n¿Cuál de los siguientes indicadores da cuenta del logro del objetivo evaluado?",
+    "o": [
+      "Reconoce las especificaciones técnicas de la placa madre para realizar correctamente el montaje.",
+      "Selecciona herramientas para realizar la instalación de la placa madre y las dispone en el mesón de trabajo.",
+      "Comprende las etapas y secuencias a seguir en el montaje de la placa madre en la chasis del computador.",
+      "Fija la placa madre en el gabinete utilizando las herramientas correctas de acuerdo a protocolo, evitando dañar otros componentes."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-13.webp"]
+  },
+  {
+    "id": "tcr-2022-14",
+    "y": 2022,
+    "n": 14,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "s": "Un docente se encuentra revisando el resultado de una actividad final de evaluación del siguiente aprendizaje esperado: “Instala fibra óptica considerando especificaciones técnicas, procedimientos de implementación, normas de seguridad y preocupación por la realización de un trabajo de calidad”. Para ello elaboró una evaluación que consideró 11 indicadores. Al revisar las evaluaciones obtuvo el resultado mostrado en la tabla adjunta (con 25 estudiantes totales, destacando bajos resultados en indicadores de espacio de trabajo limpio (5/20), presentación de resultados (10/15), comunicación (6/19) y orden del lugar de trabajo (2/23)).\n\nConsiderando esta información, ¿qué aspecto del aprendizaje se necesita reforzar con los estudiantes?",
+    "o": [
+      "Interpretar datos de equipos para medir señales.",
+      "Contenidos vinculados a la comunicación de datos.",
+      "Aprendizajes procedimentales asociados a la actividad.",
+      "Integrar aspectos actitudinales vinculados al aprendizaje esperado."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-14.webp"]
+  },
+  {
+    "id": "tcr-2022-15",
+    "y": 2022,
+    "n": 15,
+    "a": "instalacion",
+    "m": "t",
+    "c": 2,
+    "s": "Observe el siguiente diagrama de cableado estructurado (patch panel conectado por el segmento B a un punto de conexión, y por el segmento C a un computador).\n\nDe acuerdo con el estándar de cableado estructurado TIA/EIA 568-C.1, ¿cuál es el largo máximo para el segmento de cableado horizontal?",
+    "o": ["70 m", "80 m", "90 m", "100 m"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-15.webp"]
+  },
+  {
+    "id": "tcr-2022-16",
+    "y": 2022,
+    "n": 16,
+    "a": "instalacion",
+    "m": "t",
+    "c": 2,
+    "s": "Observe la siguiente imagen (topología con un router conectado a dos switches de acceso con PCs, un tercer switch con PCs y un teléfono IP, y un firewall de aplicación WEB que conecta a servidores WEB y a un segundo router).\n\nSegún el modelo de referencia OSI, ¿cuántos equipos de conmutación de capa 2 se observan en la topología de red?",
+    "o": ["1", "2", "3", "4"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-16.webp"]
+  },
+  {
+    "id": "tcr-2022-17",
+    "y": 2022,
+    "n": 17,
+    "a": "instalacion",
+    "m": "t",
+    "c": 3,
+    "s": "Observe la siguiente tabla con el plan de direccionamiento de cuatro departamentos (Finanzas: 615 hosts, red 192.168.0.0/22; Ventas: 500 hosts, red 192.168.4.0/23; Gerencia: 200 hosts, red 192.168.6.0/24; Bodega: 15 hosts, red 192.168.7.0/28).\n\nSegún el plan de direccionamiento dado, ¿qué máscaras de subred corresponde a cada departamento?",
+    "o": [
+      "Finanzas:255.248.0.0/Ventas:255.252.0.0/Gerencia:255.254.0.0/Bodega:255.255.0.0",
+      "Finanzas:255.252.0.0/Ventas:255.254.0.0/Gerencia:255.255.0.0/Bodega:255.255.240.0",
+      "Finanzas:255.255.248.0/Ventas:255.255.252.0/Gerencia:255.255.254.0/Bodega:255.255.255.0",
+      "Finanzas:255.255.252.0/Ventas:255.255.254.0/Gerencia:255.255.255.0/Bodega:255.255.255.240"
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-17.webp"]
+  },
+  {
+    "id": "tcr-2022-18",
+    "y": 2022,
+    "n": 18,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 1,
+    "s": "Observe la siguiente imagen que representa una medición en un OTDR (traza a 850 nm, con varios eventos de atenuación destacados con flechas a lo largo del trazado, incluyendo algunos con pérdida moderada y un evento final de mayor magnitud).\n\n¿A qué tipo de atenuación corresponden los eventos destacados con las flechas?",
+    "o": ["Fantasmas.", "Conectores.", "Empalmes de fusión.", "Empalmes mecánicos."],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-18.webp"]
+  },
+  {
+    "id": "tcr-2022-19",
+    "y": 2022,
+    "n": 19,
+    "a": "instalacion",
+    "m": "t",
+    "c": 3,
+    "s": "Una empresa en formación necesita realizar el cableado interno de sus oficinas y tiene dudas acerca de cuál es la mejor opción para realizar este trabajo. El instalador a cargo de la obra les comenta que pueden usar cableado de cobre o fibra óptica.\n\n¿Cuál de las siguientes opciones es una ventaja de utilizar cableado de fibra óptica en lugar de cableado de cobre?",
+    "o": [
+      "Puede instalarse en torno a curvas pronunciadas.",
+      "Suele ser más económico que el cableado de cobre.",
+      "Es más fácil de terminar y de instalar que el cableado de cobre.",
+      "Puede transportar señales a mayor distancia que el cableado de cobre."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-19.webp"]
+  },
+  {
+    "id": "tcr-2022-20",
+    "y": 2022,
+    "n": 20,
+    "a": "instalacion",
+    "m": "t",
+    "c": 3,
+    "s": "Se debe actualizar la red inalámbrica de una oficina, considerando un punto de acceso inalámbrico que cumpla con las características necesarias para alcanzar velocidades de transmisión teóricas de aproximadamente 1 Gbps, y que además sea compatible con los dispositivos que utilizan frecuencias de 5 GHz.\n\n¿Qué estándar se debería considerar en el equipo a instalar?",
+    "o": ["IEEE 802.11b", "IEEE 802.11g", "IEEE 802.11n", "IEEE 802.11ac"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-20.webp"]
+  },
+  {
+    "id": "tcr-2022-21",
+    "y": 2022,
+    "n": 21,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 0,
+    "s": "Observe la siguiente imagen y responda (host inalámbrico con MAC 0009.7C98.0772, IP 192.168.1.107, máscara 255.255.255.0, Gateway por defecto 192.168.1.1, WEP ABC123DE45; router integrado con IP interna 192.168.1.1, WEP ABC123DE35).\n\nLa figura anterior presenta un caso en el que el host inalámbrico no puede tener acceso a internet, pero sí puede hacerlo el host con conexión por cable.\n\n¿Cuál es la configuración en el host inalámbrico que presenta el problema?",
+    "o": [
+      "La clave WEP del host es incorrecta.",
+      "La dirección IP del host es incorrecta.",
+      "La máscara de subred del host es incorrecta.",
+      "El Gateway por defecto del host es incorrecto."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-21.webp"]
+  },
+  {
+    "id": "tcr-2022-22",
+    "y": 2022,
+    "n": 22,
+    "a": "instalacion",
+    "m": "t",
+    "c": 3,
+    "s": "Se requiere conectar, mediante un enlace inalámbrico, un servidor que tiene una tasa de transferencia promedio de 300 Mbps. Los equipos inalámbricos funcionan en frecuencia de 5.500 GHz, tienen antenas de 25 dbm y se encuentran a 10 km de distancia sin elementos u otros equipos que produzcan interferencias o bloqueo de señal. De acuerdo con lo anterior, ¿qué ancho de canal se debe configurar en los dispositivos inalámbricos?",
+    "o": ["20 MHz", "30 MHz", "40 MHz", "80 MHz"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-22.webp"]
+  },
+  {
+    "id": "tcr-2022-23",
+    "y": 2022,
+    "n": 23,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 1,
+    "s": "Al realizar el montaje de una placa madre, ¿cuál de los siguientes elementos es fundamental para evitar introducir cargas eléctricas en los circuitos?",
+    "o": [
+      "Tapete antiestático.",
+      "Pulsera antiestática.",
+      "Alfombra antiestática.",
+      "Zapatos de seguridad dieléctricos."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-23.webp"]
+  },
+  {
+    "id": "tcr-2022-24",
+    "y": 2022,
+    "n": 24,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 1,
+    "s": "De las siguientes herramientas de administración en un servidor Unix/Linux, ¿cuál permite monitorear la red y verificar posibles intrusiones o accesos no autorizados?",
+    "o": ["df", "ss", "top", "uptime"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-24.webp"]
+  },
+  {
+    "id": "tcr-2022-25",
+    "y": 2022,
+    "n": 25,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 0,
+    "s": "¿Cuál de los siguientes sistemas de archivos de Microsoft permite dar formato a unidades que poseen volúmenes con tamaños superiores a 256TB?",
+    "o": ["ReFS.", "NTFS.", "exFAT.", "FAT32."],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-25.webp"]
+  },
+  {
+    "id": "tcr-2022-26",
+    "y": 2022,
+    "n": 26,
+    "a": "instalacion",
+    "m": "t",
+    "c": 1,
+    "s": "Observe el siguiente esquema de red (5 LAN conectadas por routers: LAN1 Ingeniería 30 hosts, LAN2 Recursos Humanos 23 hosts, LAN3 Ventas 40 hosts, LAN4 Ingeniería 30 hosts, LAN5 Dirección ejecutiva 10 hosts).\n\nConsiderando la red inicial 172.16.0.0/22, ¿qué rango de subredes completo se ajusta a los requerimientos de host de cada subred?",
+    "o": [
+      "172.16.0.0/26 – 172.16.1.0/26",
+      "172.16.0.0/26 – 172.16.3.192/26",
+      "172.16.0.0/27 – 172.16.0.128/27",
+      "172.16.0.0/28 – 172.16.0.128/28"
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-26.webp"]
+  },
+  {
+    "id": "tcr-2022-27",
+    "y": 2022,
+    "n": 27,
+    "a": "instalacion",
+    "m": "t",
+    "c": 1,
+    "s": "Observe la siguiente imagen (router R1 con interfaces G0/0 y G0/1 conectadas a Switch A y Switch B; Switch A conecta a LAN A, red 192.168.10.0/24, GW 192.168.10.1; Switch B conecta a LAN B, red 192.168.20.0/24, GW 192.168.20.1).\n\nSegún la información contenida en la topología anterior, ¿qué plan de direccionamiento en la interfaz de red G0/1 de R1 permite la comunicación con la red LAN B?",
+    "o": [
+      "IP: 192.168.20.1 / Mask: 255.255.0.0",
+      "IP: 192.168.20.1 / Mask: 255.255.255.0",
+      "IP: 192.168.20.0 / Mask: 255.255.255.0",
+      "IP: 192.168.20.255 / Mask: 255.255.255.0"
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-27.webp"]
+  },
+  {
+    "id": "tcr-2022-28",
+    "y": 2022,
+    "n": 28,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 2,
+    "s": "Observe la siguiente imagen (salida de comando mostrando License Info de un router CISCO1941/K9, con paquete tecnológico ipbase/ipbasek9 permanente, y Configuration register 0x2102, fuente Packet Tracer 7.0).\n\nConsiderando la información proporcionada en la imagen, ¿cuál de los siguientes comandos de Cisco IOS permite visualizar dicha información?",
+    "o": ["Show cdp", "Show history", "Show version", "Show running-config"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-28.webp"]
+  },
+  {
+    "id": "tcr-2022-29",
+    "y": 2022,
+    "n": 29,
+    "a": "instalacion",
+    "m": "t",
+    "c": 3,
+    "s": "Observe la siguiente imagen (topología con router R1 conectado por G0/0 a Switch A y LAN A, red 192.168.50.0/24, GW 192.168.50.254; R1 conectado por S0/0/0 a R2 en un enlace WAN 200.200.200.0/30; R2 conectado a Internet).\n\nSegún la imagen anterior, ¿qué procedimiento de configuración de comandos se debe realizar en el router R1 en la interfaz que conecta a la red LAN A?",
+    "o": [
+      "R1>\nR1>enable\nR1#configure terminal\nR1(config)#interface gigabitEthernet 0/0\nR1(config-if)#ip address 192.168.50.1 255.255.255.0\nR1(config-if)#no shutdown",
+      "R1>\nR1>enable\nR1#configure terminal\nR1(config)#interface Serial 0/0/0\nR1(config-if)#ip address 192.168.50.254 255.255.255.0\nR1(config-if)#no shutdown",
+      "R1>\nR1>enable\nR1#configure terminal\nR1(config)#interface gigabitEthernet 0/0\nR1(config-if)#ip address 192.168.50.254 255.255.0.0\nR1(config-if)#no shutdown",
+      "R1>\nR1>enable\nR1#configure terminal\nR1(config)#interface gigabitEthernet 0/0\nR1(config-if)#ip address 192.168.50.254 255.255.255.0\nR1(config-if)#no shutdown"
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-29.webp"]
+  },
+  {
+    "id": "tcr-2022-30",
+    "y": 2022,
+    "n": 30,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 1,
+    "s": "¿Qué prueba de certificación de cableado estructurado considera una longitud máxima de 100 m?",
+    "o": [
+      "Certificación de MPTL.",
+      "Certificación de canal.",
+      "Certificación de patch cord.",
+      "Certificación de enlace permanente."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-30.webp"]
+  },
+  {
+    "id": "tcr-2022-31",
+    "y": 2022,
+    "n": 31,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 0,
+    "s": "Observe las siguientes imágenes (gráficos NEXT vs frecuencia para Display Handset y Remote Handset, en certificación de enlace categoría 6; se observan varias curvas de diafonía cercanas al límite, con un marcador a 180 MHz mostrando valores de NEXT que superan levemente el límite normado de 37,3 dB en ciertos pares).\n\nSegún los datos obtenidos en la certificación de un enlace en categoría 6, ¿cuál de las siguientes acciones permitiría dar solución al problema diagnosticado en la medición?",
+    "o": [
+      "Repasar el ponchado y mantener el trenzado en los cables.",
+      "Cambiar la velocidad nominal de propagación en la certificadora.",
+      "Corregir la configuración de los pines en el módulo RJ-45 hembra.",
+      "Seleccionar una frecuencia de prueba inferior en la certificadora."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-31.webp"]
+  },
+  {
+    "id": "tcr-2022-32",
+    "y": 2022,
+    "n": 32,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 3,
+    "s": "Se requiere otorgar permisos de acceso sobre un directorio del sistema a tres tipos de usuario:\n• Al propietario del equipo, acceso al directorio de lectura, escritura y ejecución.\n• Al grupo, acceso a escritura y ejecución.\n• A otros usuarios, acceso solo a ejecución.\n\n¿Cuál es la sintaxis correcta de asignación de los permisos, utilizando el comando chmod?",
+    "o": ["chmod 137", "chmod 173", "chmod 713", "chmod 731"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-32.webp"]
+  },
+  {
+    "id": "tcr-2022-33",
+    "y": 2022,
+    "n": 33,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 3,
+    "s": "Observe la siguiente imagen (topología con PC1 192.168.0.2/24 conectado a router R1, R1 conectado a dispositivo NAT con red interna 172.16.1.0/24, NAT conectado a R2 con red 172.16.2.0/24 y a un HOST por red 20.0.0.0/28, y R2 conectado a PC2 192.168.0.2/24).\n\n¿Cuál es uno de los propósitos de NAT?",
+    "o": [
+      "Inspecciona el tráfico que podría ser perjudicial o que podría utilizarse en un ataque contra la red.",
+      "Traduce las direcciones IP en nombres de dominio fáciles de recordar.",
+      "Filtra el tráfico de la red según los rangos de direcciones IP.",
+      "Traduce direcciones IP privadas en direcciones IP públicas."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-33.webp"]
+  },
+  {
+    "id": "tcr-2022-34",
+    "y": 2022,
+    "n": 34,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 2,
+    "s": "¿Qué ACL utilizada en router Cisco permite tráfico solo al siguiente conjunto de redes: 192.168.24.0 / 192.168.25.0 / 192.168.26.0 / 192.168.27.0?",
+    "o": [
+      "access-list 30 permit 192.168.24.0 0.0.0.255",
+      "access-list 30 permit 192.168.0.0 0.0.15.255",
+      "access-list 30 permit 192.168.24.0 0.0.3.255",
+      "access-list 30 permit 192.168.24.0 0.0.15.255"
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-34.webp"]
+  },
+  {
+    "id": "tcr-2022-35",
+    "y": 2022,
+    "n": 35,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 3,
+    "s": "Un técnico de TI actualiza el conjunto microprocesador-disipador térmico y ventilador en la placa madre de un computador personal. Luego de reactivar el funcionamiento del equipo, este comienza a reiniciarse a intervalos de tiempo de cinco minutos aproximadamente.\n\n¿Cuál es la razón que provoca este comportamiento en el equipo intervenido por el técnico de TI?",
+    "o": [
+      "Déficit en la cantidad de memoria RAM existente.",
+      "Diferencias en los voltajes de trabajo del nuevo microprocesador.",
+      "Incompatibilidad entre chipset y nuevo microprocesador instalado.",
+      "Ausencia de pasta disipadora de calor entre el disipador y el microprocesador."
+    ],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-35.webp"]
+  },
+  {
+    "id": "tcr-2022-36",
+    "y": 2022,
+    "n": 36,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 2,
+    "s": "Se requiere usar el modificador /FIXBOOT para escribir un nuevo sector de arranque en un equipo con Windows 7. ¿Con qué comando funciona este modificador?",
+    "o": ["SFC", "BCDEDIT", "BOOTREC", "ROBOCOPY"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-36.webp"]
+  },
+  {
+    "id": "tcr-2022-37",
+    "y": 2022,
+    "n": 37,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 3,
+    "s": "Un técnico detecta lentitud en su computadora a causa de tener muchas aplicaciones abiertas para trabajar, por lo que ha decidido establecer la configuración manual de los valores de la memoria virtual para solucionar este problema.\n\n¿A qué propiedad del sistema deberá acceder para configurar la memoria virtual del computador?",
+    "o": ["Device manager.", "Remote settings.", "System protection.", "Advanced system settings."],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-37.webp"]
+  },
+  {
+    "id": "tcr-2022-38",
+    "y": 2022,
+    "n": 38,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 0,
+    "s": "Debido a un corte de energía, se requiere comprobar la integridad de los archivos del sistema Windows 10 por consola (CMD). ¿Qué comando se debe ingresar en la consola?",
+    "o": ["sfc /scannow", "chkdsk /f", "scanpst", "defrag"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-38.webp"]
+  },
+  {
+    "id": "tcr-2022-39",
+    "y": 2022,
+    "n": 39,
+    "a": "manejo-info",
+    "m": "t",
+    "c": 1,
+    "s": "Dentro de las aplicaciones gratuitas de análisis de redes, ¿cuál de los siguientes programas permite realizar escaneo de puertos?",
+    "o": ["WinSCP.", "Zenmap.", "Wireshark.", "Amanda Network."],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-39.webp"]
+  },
+  {
+    "id": "tcr-2022-40",
+    "y": 2022,
+    "n": 40,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 3,
+    "s": "¿Cuál de los siguientes roles de un sistema operativo servidor de Windows, permite crear y gestionar unidades organizativas, grupos y usuarios para un entorno corporativo?",
+    "o": ["DNS.", "DHCP.", "Escritorio remoto.", "Dominio de Active Directory."],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-40.webp"]
+  },
+  {
+    "id": "tcr-2022-41",
+    "y": 2022,
+    "n": 41,
+    "a": "respaldo",
+    "m": "t",
+    "c": 3,
+    "s": "Observe la siguiente imagen y responda (esquema RAID 0 que combina dos arreglos RAID 1: el primero formado por DISK1 y DISK2 con bloques 1,3,5,7; el segundo formado por DISK3 y DISK4 con bloques 2,4,6,8).\n\nSegún la imagen, ¿cuál es la configuración del RAID?",
+    "o": ["RAID 0", "RAID 1", "RAID 0 + 1", "RAID 1 + 0"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-41.webp"]
+  },
+  {
+    "id": "tcr-2022-42",
+    "y": 2022,
+    "n": 42,
+    "a": "respaldo",
+    "m": "t",
+    "c": 1,
+    "s": "Se requiere configurar Active Directory con el sistema de archivos ReFS, que es óptimo para el trabajo con máquinas virtuales. ¿Cuál es el tamaño máximo de volumen para el sistema de ficheros ReFS?",
+    "o": ["35TB", "35PB", "128TB", "256TB"],
+    "img": ["/ecep/eb-conectividad-redes-tp/q/2022-42.webp"]
   }
 ]
