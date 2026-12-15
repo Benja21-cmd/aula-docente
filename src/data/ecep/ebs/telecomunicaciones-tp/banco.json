@@ -2342,5 +2342,605 @@
     "c": 3,
     "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-60.webp"],
     "v": "ok"
+  },
+  {
+    "id": "tte-2020-01",
+    "y": 2020,
+    "n": 1,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-01.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-02",
+    "y": 2020,
+    "n": 2,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-02.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-03",
+    "y": 2020,
+    "n": 3,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-03.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-04",
+    "y": 2020,
+    "n": 4,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-04.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-05",
+    "y": 2020,
+    "n": 5,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-05.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-06",
+    "y": 2020,
+    "n": 6,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-06.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-07",
+    "y": 2020,
+    "n": 7,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-07.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-08",
+    "y": 2020,
+    "n": 8,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-08.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-09",
+    "y": 2020,
+    "n": 9,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-09.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-10",
+    "y": 2020,
+    "n": 10,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-10.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-11",
+    "y": 2020,
+    "n": 11,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-11.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-12",
+    "y": 2020,
+    "n": 12,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-12.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-13",
+    "y": 2020,
+    "n": 13,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-13.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-14",
+    "y": 2020,
+    "n": 14,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-14.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-15",
+    "y": 2020,
+    "n": 15,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-15.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-16",
+    "y": 2020,
+    "n": 16,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-16.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-17",
+    "y": 2020,
+    "n": 17,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-17.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-18",
+    "y": 2020,
+    "n": 18,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-18.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-19",
+    "y": 2020,
+    "n": 19,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-19.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-20",
+    "y": 2020,
+    "n": 20,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-20.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-21",
+    "y": 2020,
+    "n": 21,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-21.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-22",
+    "y": 2020,
+    "n": 22,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-22.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-23",
+    "y": 2020,
+    "n": 23,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-23.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-24",
+    "y": 2020,
+    "n": 24,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-24.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-25",
+    "y": 2020,
+    "n": 25,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-25.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-26",
+    "y": 2020,
+    "n": 26,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-26.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-27",
+    "y": 2020,
+    "n": 27,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-27.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-28",
+    "y": 2020,
+    "n": 28,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-28.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-29",
+    "y": 2020,
+    "n": 29,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-29.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-30",
+    "y": 2020,
+    "n": 30,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-30.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-31",
+    "y": 2020,
+    "n": 31,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-31.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-32",
+    "y": 2020,
+    "n": 32,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-32.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-33",
+    "y": 2020,
+    "n": 33,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-33.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-34",
+    "y": 2020,
+    "n": 34,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-34.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-35",
+    "y": 2020,
+    "n": 35,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-35.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-36",
+    "y": 2020,
+    "n": 36,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-36.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-37",
+    "y": 2020,
+    "n": 37,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-37.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-38",
+    "y": 2020,
+    "n": 38,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-38.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-39",
+    "y": 2020,
+    "n": 39,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-39.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-40",
+    "y": 2020,
+    "n": 40,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-40.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-41",
+    "y": 2020,
+    "n": 41,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-41.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-42",
+    "y": 2020,
+    "n": 42,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-42.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-43",
+    "y": 2020,
+    "n": 43,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-43.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-44",
+    "y": 2020,
+    "n": 44,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-44.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-45",
+    "y": 2020,
+    "n": 45,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-45.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-46",
+    "y": 2020,
+    "n": 46,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-46.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-47",
+    "y": 2020,
+    "n": 47,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-47.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-48",
+    "y": 2020,
+    "n": 48,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-48.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-49",
+    "y": 2020,
+    "n": 49,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-49.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-50",
+    "y": 2020,
+    "n": 50,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-50.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-51",
+    "y": 2020,
+    "n": 51,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-51.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-52",
+    "y": 2020,
+    "n": 52,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-52.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-53",
+    "y": 2020,
+    "n": 53,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-53.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-54",
+    "y": 2020,
+    "n": 54,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-54.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-55",
+    "y": 2020,
+    "n": 55,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-55.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-56",
+    "y": 2020,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-56.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-57",
+    "y": 2020,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-57.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-58",
+    "y": 2020,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-58.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-59",
+    "y": 2020,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-59.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2020-60",
+    "y": 2020,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2020-60.webp"],
+    "v": "ok"
   }
 ]
