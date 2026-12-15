@@ -99,7 +99,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
-    resumen: { preguntas: 240, desde: 2017, hasta: 2020, ejes: 6 },
+    resumen: { preguntas: 300, desde: 2017, hasta: 2021, ejes: 6 },
   },
   {
     id: "quimica-industrial-tp",
