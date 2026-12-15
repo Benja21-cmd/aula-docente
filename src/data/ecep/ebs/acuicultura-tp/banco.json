@@ -1343,11 +1343,12 @@
     "n": 32,
     "a": "crecimiento",
     "m": "t",
-    "c": 2,
+    "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2018-32.webp"],
     "s": "El control y prevención de enfermedades es de vital importancia para disminuir la prevalencia en los cultivos de especies hidrobiológicas. En la etapa de engorda, ¿cuál es el principal agente patógeno que afecta el cultivo de salmónidos Onchorynchus mykiss y Salmo salar?",
     "o": ["IPNv", "ISAv", "Exophiala salmonis", "Piscirickettsia salmonis"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el principal agente patógeno de la engorda de trucha arcoíris y salmón del Atlántico es la bacteria Piscirickettsia salmonis (la misma pregunta de 2017 tiene esa clave), por lo que la alternativa correcta es D, no la C de la planilla oficial."
   },
   {
     "id": "acui-2018-33",
@@ -1566,7 +1567,7 @@
     "n": 47,
     "a": "reproduccion",
     "m": "h",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2018-47.webp"],
     "s": "¿Cuál es el tipo de desechos que deben ser identificados con el símbolo anterior?",
     "o": [
@@ -1576,7 +1577,8 @@
       "Residuos radiactivos de baja intensidad."
     ],
     "ie": ["/ecep/eb-acuicultura-tp/f/2018-47.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el símbolo mostrado es el de riesgo biológico (biohazard), que identifica los residuos biológicos infecciosos, por lo que la alternativa correcta es C, no la D de la planilla oficial."
   },
   {
     "id": "acui-2018-48",
