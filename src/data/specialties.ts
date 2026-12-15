@@ -583,6 +583,6 @@ export const SPECIALTIES: Specialty[] = [
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
-    resumen: { preguntas: 120, desde: 2017, hasta: 2018, ejes: 7 },
+    resumen: { preguntas: 180, desde: 2017, hasta: 2019, ejes: 7 },
   },
 ];

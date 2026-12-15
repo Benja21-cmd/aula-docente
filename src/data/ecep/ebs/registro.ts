@@ -254,7 +254,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "ttn",
     explicaciones: true,
     avisoPruebas:
-      "Por ahora están cargadas y auditadas las pruebas 2017 y 2018. El resto de los años disponibles (2019, 2020 y 2021) se agregará más adelante.",
+      "Por ahora están cargadas y auditadas las pruebas 2017, 2018 y 2019. El resto de los años disponibles (2020 y 2021) se agregará más adelante.",
   },
 ];
 

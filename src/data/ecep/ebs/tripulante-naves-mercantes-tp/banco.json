@@ -1901,5 +1901,976 @@
       "El sector productivo.",
       "La competencia y sus dimensiones."
     ]
+  },
+  {
+    "id": "ttn-2019-01",
+    "y": 2019,
+    "n": 1,
+    "a": "comunicaciones",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-01.webp"],
+    "v": "ok",
+    "s": "Según los convenios internacionales, los llamados “mensajes de peligro” tienen prioridad absoluta sobre todas las otras comunicaciones y se debe mantener una guardia de escucha.\nAl respecto, ¿cuál de estas es la señal de urgencia que se trasmite por radiotelefonía?",
+    "o": [
+      "Mayday repetida dos veces.",
+      "Pan Pan repetida tres veces.",
+      "Interco repetida tres veces.",
+      "Securité repetida dos veces."
+    ]
+  },
+  {
+    "id": "ttn-2019-02",
+    "y": 2019,
+    "n": 2,
+    "a": "puente",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-02.webp"],
+    "v": "ok",
+    "s": "Para la investigación de un accidente, los datos retenidos en el Voyage Data Recorder (VDR) son muy relevantes y, en consecuencia, la tripulación de los buques debe saber retener estos datos, evitando que se sobrescriban o se pierdan. La especificación de rendimiento actual para VDR requiere que los datos se almacenen durante un tiempo acotado antes de ser sobrescritos.\nConsiderando lo anterior, ¿qué acción debe realizar el operador para retener, cautelar y verificar los datos sin que estos sufran modificación o pérdida, antes o durante la investigación?",
+    "o": [
+      "Almacenar los datos durante un mes.",
+      "Almacenar los datos durante una semana.",
+      "Mantener los datos vigentes durante 24 horas.",
+      "Mantener los datos vigentes durante 12 horas."
+    ]
+  },
+  {
+    "id": "ttn-2019-03",
+    "y": 2019,
+    "n": 3,
+    "a": "seguridad",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-03.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes técnicas de prevención tiene como objetivo evitar la caída de los tripulantes en una embarcación en condiciones de mal tiempo?",
+    "o": [
+      "Utilizar botas de goma.",
+      "Llevar consigo el mosquetón de seguridad.",
+      "Usar un cinturón de seguridad con cabo de vida.",
+      "Utilizar guantes de goma para asegurar la sujeción."
+    ]
+  },
+  {
+    "id": "ttn-2019-04",
+    "y": 2019,
+    "n": 4,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-04.webp"],
+    "v": "corregida",
+    "s": "En el trabajo de reparación piezas de metal de bajo espesor es necesario utilizar equipos y suministros que garanticen temperaturas que no causen daño a la estructura a soldar.\nEn relación con lo anterior, cuando se utiliza una soldadora TIG, ¿qué gas de protección de la soldadura es el de mejor desempeño para proteger el níquel?",
+    "o": ["Helio.", "Nitrógeno.", "Hidrógeno.", "Oxígeno."],
+    "obs": "DeProfe cambió esta respuesta: el hidrógeno no se emplea como gas de protección en soldadura TIG de níquel, pues este metal es altamente susceptible a la fragilización por hidrógeno; los gases de protección TIG son gases nobles (argón y helio), siendo el helio el de mejor desempeño para aleaciones de alta conductividad térmica como el níquel, por lo que la alternativa correcta es A, no la C de la planilla oficial."
+  },
+  {
+    "id": "ttn-2019-05",
+    "y": 2019,
+    "n": 5,
+    "a": "maniobra",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-05.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las disposiciones del Código IMDG, ¿a qué clase de mercancía peligrosa corresponde el signo anterior?",
+    "o": [
+      "Elementos explosivos.",
+      "Objetos sólidos inflamables.",
+      "Objetos líquidos inflamables.",
+      "Sustancias y objetos peligrosos varios."
+    ],
+    "pre": "Observe el siguiente símbolo y responda.",
+    "ie": ["/ecep/eb-tripulante-naves-mercantes-tp/f/2019-05.webp"]
+  },
+  {
+    "id": "ttn-2019-06",
+    "y": 2019,
+    "n": 6,
+    "a": "seguridad",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-06.webp"],
+    "v": "ok",
+    "s": "Durante un incendio a bordo de una embarcación, el método de extinción que se utiliza está determinado por la naturaleza del fuego. Al respecto, ¿cuál de las siguientes técnicas de mitigación de fuego se debe usar en un incendio en equipos eléctricos?",
+    "o": [
+      "Polvo ABC – espuma – hidrocarburos halogenados (HALON).",
+      "Dióxido de carbono – agua – hidrocarburos halogenados (HALON).",
+      "Dióxido de carbono – espuma – hidrocarburos halogenados (HALON).",
+      "Polvo ABC – dióxido de carbono – hidrocarburos halogenados (HALON)."
+    ]
+  },
+  {
+    "id": "ttn-2019-07",
+    "y": 2019,
+    "n": 7,
+    "a": "mantenimiento",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-07.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el nombre de la punta del atornillador que representa la figura anterior?",
+    "o": ["Torx.", "Estrella.", "Pozidriv.", "Frearson."],
+    "pre": "Observe el siguiente símbolo y responda.",
+    "ie": ["/ecep/eb-tripulante-naves-mercantes-tp/f/2019-07.webp"]
+  },
+  {
+    "id": "ttn-2019-08",
+    "y": 2019,
+    "n": 8,
+    "a": "comunicaciones",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-08.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nRespecto de la información contenida en un informe meteorológico relativa al estado de puerto, se informó:\n“Altura de las olas de 0,1 a 0,5 metros, olas cortas bien marcadas, rompen la cresta formando una espuma de aspecto vidrioso.”\n¿Cómo se denomina el estado del mar descrito en la información anterior?",
+    "o": ["Arbolada.", "Marejada.", "Mar rizada.", "Marejadilla."]
+  },
+  {
+    "id": "ttn-2019-09",
+    "y": 2019,
+    "n": 9,
+    "a": "comunicaciones",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-09.webp"],
+    "v": "ok",
+    "s": "En el caso de los buques nacionales con instalación radiotelefónica de VHF, ¿en qué canal deben mantener escucha permanente mientras se encuentren en el mar?",
+    "o": ["06", "12", "14", "16"]
+  },
+  {
+    "id": "ttn-2019-10",
+    "y": 2019,
+    "n": 10,
+    "a": "seguridad",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-10.webp"],
+    "v": "ok",
+    "s": "La reanimación cardiopulmonar (RCP) corresponde a una maniobra de reanimación que se efectúa cuando los latidos y/o respiración de una persona han cesado. Respecto de la aplicación de esta maniobra, ¿cuál de las siguientes afirmaciones es correcta?",
+    "o": [
+      "Se efectúan 10 compresiones en el esternón por minuto y cinco insuflaciones hasta que la persona se reestablezca, la velocidad de las compresiones debe ser alrededor de 100 por minuto.",
+      "Se efectúan 30 compresiones del esternón y dos insuflaciones hasta que la persona se reestablezca, la velocidad de las compresiones debe ser alrededor de 100 por minuto.",
+      "Se efectúan 45 compresiones del esternón y dos insuflaciones hasta que la persona se reestablezca, la velocidad de las compresiones debe ser alrededor de 50 por minuto.",
+      "Se efectúan 25 compresiones del esternón y cuatro insuflaciones hasta que la persona se reestablezca, la velocidad de las compresiones debe ser alrededor de 50 por minuto."
+    ]
+  },
+  {
+    "id": "ttn-2019-11",
+    "y": 2019,
+    "n": 11,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-11.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes procedimientos corresponde a un mantenimiento preventivo de piezas mecánicas de los equipos de cubierta?",
+    "o": [
+      "Mantención del cabrestante solo en los puertos del fabricante de la pieza.",
+      "Recambio de botella de filtros de aire al sistema aireación del motor.",
+      "Limpieza y revisión del acoplamiento de fricción.",
+      "Limpieza y chequeo de la sujeción de la bita."
+    ]
+  },
+  {
+    "id": "ttn-2019-12",
+    "y": 2019,
+    "n": 12,
+    "a": "seguridad",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-12.webp"],
+    "v": "ok",
+    "s": "Según la normativa nacional e internacional, en la administración de las embarcaciones los elementos de salvataje y contraincendios deberán mantenerse en estado de buen servicio y listos para su uso, con las certificaciones y mantenciones actualizadas.\nA bordo de una embarcación, ¿a qué cargo le corresponde la responsabilidad de la administración de dichos implementos?",
+    "o": ["Al primer oficial.", "Al tercer oficial.", "Al ingeniero jefe.", "Al contramaestre."]
+  },
+  {
+    "id": "ttn-2019-13",
+    "y": 2019,
+    "n": 13,
+    "a": "seguridad",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-13.webp"],
+    "v": "ok",
+    "s": "Al hundirse una nave, la zafa hidrostática de la EPIRB es activada por la presión del agua y libera la radiobaliza.\nAl respecto, ¿cada cuánto tiempo se debe renovar la zafa hidrostática de la radiobaliza EPIRB?",
+    "o": [
+      "Anualmente.",
+      "Semestralmente.",
+      "Después de dos años.",
+      "Cada vez que se arribe a puerto."
+    ]
+  },
+  {
+    "id": "ttn-2019-14",
+    "y": 2019,
+    "n": 14,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-14.webp"],
+    "v": "ok",
+    "s": "En ocasiones es necesario realizar cambios de partes o piezas de un sistema hidráulico en una nave mercante. En este procedimiento, ¿cuál de las siguientes secuencias de acciones se debe ejecutar antes de instalar los nuevos sellos de un cilindro hidráulico?",
+    "o": [
+      "Purgar el cilindro, extender el eje del pistón, quitar los sellos, retirar el eje.",
+      "Purgar el cilindro, extender el eje del pistón, retirar el eje, quitar los sellos.",
+      "Extender el eje del pistón, purgar el cilindro, retirar el eje, quitar los sellos.",
+      "Purgar el cilindro, desbloquear el eje, extender el eje del pistón, quitar los sellos."
+    ]
+  },
+  {
+    "id": "ttn-2019-15",
+    "y": 2019,
+    "n": 15,
+    "a": "seguridad",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-15.webp"],
+    "v": "ok",
+    "s": "En el caso de una quemadura grado A, ¿cuál de las siguientes alternativas es uno de los tratamientos a seguir?",
+    "o": [
+      "Usar un paño limpio, colocando vendaje encima de él.",
+      "Mantener limpia la herida lavando con agua y jabón.",
+      "Limpiar y tomar antibióticos para prevenir infección.",
+      "Aplicar gasa esterilizada y suero sobre la herida."
+    ]
+  },
+  {
+    "id": "ttn-2019-16",
+    "y": 2019,
+    "n": 16,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-16.webp"],
+    "v": "ok",
+    "s": "Después de descarbonizar un cilindro de un motor de dos tiempos de 8500 IHP, el motor debe funcionar principalmente a velocidad y potencia nominal. Sin embargo, es recomendable un aumento gradual de la velocidad del motor después de salir del puerto.\n¿Por qué es recomendable este aumento gradual de velocidad?",
+    "o": [
+      "Porque permite la subida paulatina de la presión en la caldera.",
+      "Porque evita los cambios bruscos de RPM del turbo sobrealimentador.",
+      "Porque aumenta la presión de lubricación de los descansos del eje cigüeñal.",
+      "Porque logra la lenta adaptación de los anillos del pistón a la forma de la camisa."
+    ]
+  },
+  {
+    "id": "ttn-2019-17",
+    "y": 2019,
+    "n": 17,
+    "a": "comunicaciones",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-17.webp"],
+    "v": "ok",
+    "s": "Para mejorar las comunicaciones marítimas la Organización Marítima Internacional (OMI) normalizó frases que se utilizan en diferentes contextos. De acuerdo con lo anterior, ¿cuál de las siguientes frases es utilizada para la comunicación al interior de una embarcación?",
+    "o": [
+      "Transit will begin at... UTC El tránsito comenzará a las... horas UTC. →",
+      "The assistance required El tipo de asistencia requerida. →",
+      "Hard-a-port/starboard Todo a babor/estribor. →",
+      "Meet her Venir aquí. →"
+    ]
+  },
+  {
+    "id": "ttn-2019-18",
+    "y": 2019,
+    "n": 18,
+    "a": "maniobra",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-18.webp"],
+    "v": "ok",
+    "s": "En los buques bunkering, dotados de una grúa con mangueras hidráulicas, la nave debe tener la capacidad de reemplazar aquellas defectuosas por repuestos.\n¿Cuál es el porcentaje mínimo de mangueras hidráulicas de repuesto que debe portar una nave bunkering?",
+    "o": ["50%", "65%", "75%", "100%"]
+  },
+  {
+    "id": "ttn-2019-19",
+    "y": 2019,
+    "n": 19,
+    "a": "puente",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-19.webp"],
+    "v": "ok",
+    "s": "Una vez que la embarcación ya se ha alejado del puerto y está libre de obstáculos, es posible pasar del gobierno manual al automático. ¿Cuál de las siguientes secuencias es la correcta para realizar este tipo de cambio de gobierno?",
+    "o": [
+      "Orden de cambiar gobierno, corroborar orden, apagar una de las bombas hidráulicas de trasmisión, ajuste indicador de piloto automático, conectar piloto automático.",
+      "Orden de cambiar gobierno, corroborar orden, ajuste indicador de piloto automático, apagar una de las bombas hidráulicas de trasmisión, conectar piloto automático.",
+      "Orden de cambiar gobierno, corroborar orden, ajuste indicador de piloto automático, disminuir velocidad a cero, conectar piloto automático.",
+      "Orden de cambiar gobierno, corroborar orden, ajuste indicador de piloto automático, apagar todas las bombas hidráulicas de trasmisión, conectar piloto automático."
+    ]
+  },
+  {
+    "id": "ttn-2019-20",
+    "y": 2019,
+    "n": 20,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-20.webp"],
+    "v": "ok",
+    "s": "Para hacer partir un motor auxiliar se requiere introducir aire de alta presión, es decir, a 25 bar o más. Este aire está almacenado en dos botellas, exigidas como requisito en la construcción de una nave, cuya capacidad sola o combinada permite que el motor arranque varias veces antes que los compresores partan nuevamente. Pueden ocurrir explosiones en las tuberías de aire de arranque, por lo que es importante realizar un mantenimiento, limpieza y drenaje cuidadoso.\nDe acuerdo con lo descrito, ¿cómo puede reducirse la ocurrencia de estas explosiones?",
+    "o": [
+      "Deteniendo el compresor rápidamente.",
+      "Mejorando la lubricación del compresor.",
+      "Disminuyendo enfriamiento del compresor.",
+      "Drenando regularmente las botellas de aire."
+    ]
+  },
+  {
+    "id": "ttn-2019-21",
+    "y": 2019,
+    "n": 21,
+    "a": "comunicaciones",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-21.webp"],
+    "v": "ok",
+    "s": "Para las comunicaciones marítimas, la Organización Marítima Internacional (OMI) ha determinado el Sistema de Frases Normalizadas escritas en idioma inglés, destinadas a la navegación en el mar, en los accesos a los puertos, en las vías navegables y en los puertos.\n¿Cuál de las siguientes frases normalizada corresponde a “mantener el rumbo”?",
+    "o": ["Steady as she goes.", "Stand by engines.", "Slow astern.", "Steady."]
+  },
+  {
+    "id": "ttn-2019-22",
+    "y": 2019,
+    "n": 22,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-22.webp"],
+    "v": "ok",
+    "s": "Para realizar el reemplazo de la junta de una culata de un motor se debe consultar el manual del fabricante. En este, ¿cuál es el significado de las líneas discontinuas regulares presentes en el plano de un equipo?",
+    "o": [
+      "Indican los bordes visibles de las formas representadas en el plano.",
+      "Delimitan los ejes de las circunferencias, agujeros y curvas del plano.",
+      "Identifican cortes, secciones y dimensionan las formas representadas.",
+      "Representan los bordes ocultos o invisibles de los objetos del plano."
+    ]
+  },
+  {
+    "id": "ttn-2019-23",
+    "y": 2019,
+    "n": 23,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-23.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes tareas de mantención es primordial para evitar el desgaste de la camisa del motor de una embarcación?",
+    "o": [
+      "Cambio de aceite.",
+      "Ajuste de inyectores.",
+      "Encamisado del motor.",
+      "Cambio oportuno de bujías."
+    ]
+  },
+  {
+    "id": "ttn-2019-24",
+    "y": 2019,
+    "n": 24,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-24.webp"],
+    "v": "ok",
+    "s": "Antes de poner en servicio el motor principal, se deben inspeccionar y preparar los sistemas.\n¿Cuál de los siguientes procedimientos describe correctamente el chequeo para evitar errores que afecten la operatividad del buque?",
+    "o": [
+      "Aire de partida – Combustible - Incendio - Lubricación.",
+      "Aire de partida - Combustible - Refrigeración - Alarmas.",
+      "Aire de partida - Combustible - Enfriamiento - Lubricación.",
+      "Aire de partida - Combustible - Refrigeración – Lubricación."
+    ]
+  },
+  {
+    "id": "ttn-2019-25",
+    "y": 2019,
+    "n": 25,
+    "a": "maniobra",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-25.webp"],
+    "v": "ok",
+    "s": "El numeral de equipo (NE) es un término que sirve para establecer el equipo de fondeo y la cantidad mínima de maniobra de amarre que debe tener una nave, para fondear o levar el ancla en todas las condiciones de servicio previsibles.\n¿Quién designa el numeral de equipo?",
+    "o": [
+      "La Organización Marítima Internacional.",
+      "La Sociedad Clasificadora.",
+      "La autoridad marítima.",
+      "El armador de la nave."
+    ]
+  },
+  {
+    "id": "ttn-2019-26",
+    "y": 2019,
+    "n": 26,
+    "a": "seguridad",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-26.webp"],
+    "v": "ok",
+    "s": "Durante la realización de trabajos nocturnos en cubierta, un tripulante ha sufrido una quemadura eléctrica.\nMientras se espera que el afectado reciba la atención médica, ¿cuál es la acción de primeros auxilios que se debe realizar?",
+    "o": [
+      "Evitar que la persona lesionada se enfríe.",
+      "Cubrir la quemadura con un paño húmedo limpio.",
+      "Aplicar ungüento para quemadura en el área afectada.",
+      "Mover al paciente inmediatamente del sector siniestrado."
+    ]
+  },
+  {
+    "id": "ttn-2019-27",
+    "y": 2019,
+    "n": 27,
+    "a": "comunicaciones",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-27.webp"],
+    "v": "ok",
+    "s": "En el transporte marítimo internacional hay tripulaciones de varias nacionalidades a bordo de las naves mercantes. Una efectiva comunicación entre departamentos es de vital importancia para evitar accidentes.\nEn el contexto de las comunicaciones a bordo, ¿cuál es el significado de “A rough wave is expected”?",
+    "o": [
+      "Mar muy pesado se espera.",
+      "Una ola anormal se espera.",
+      "Una ola agitada se espera.",
+      "Un alto oleaje se espera."
+    ]
+  },
+  {
+    "id": "ttn-2019-28",
+    "y": 2019,
+    "n": 28,
+    "a": "mantenimiento",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-28.webp"],
+    "v": "ok",
+    "s": "El diagrama anterior muestra la curva de compresión máxima al interior del cilindro en un motor de 2T.\nA partir del análisis de la figura, ¿qué significa que las líneas de expansión y compresión sean coincidentes?",
+    "o": [
+      "El indicador de diagramas está sincronizado con el motor.",
+      "El sistema de inyección está trabajando en óptimas condiciones.",
+      "Las luces de admisión de la camisa están demasiado obstruidas.",
+      "El turbo sobre alimentador está trabajando a su máxima eficiencia."
+    ],
+    "pre": "Observe la siguiente imagen y responda.",
+    "ie": ["/ecep/eb-tripulante-naves-mercantes-tp/f/2019-28.webp"]
+  },
+  {
+    "id": "ttn-2019-29",
+    "y": 2019,
+    "n": 29,
+    "a": "puente",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-29.webp"],
+    "v": "ok",
+    "s": "Durante una guardia de timonel, el tripulante está gobernando al rumbo 2-3-5. El oficial de guardia ordena lo siguiente: “gobierne al rumbo 2-3-0”.\n¿Cuál de las siguientes acciones deberá ejecutar el tripulante para cumplir esta orden?",
+    "o": [
+      "Caer rápidamente a estribor hasta alcanzar el nuevo rumbo.",
+      "Caer lentamente a estribor hasta alcanzar el nuevo rumbo.",
+      "Caer rápidamente a babor hasta alcanzar el nuevo rumbo.",
+      "Caer lentamente a babor hasta alcanzar el nuevo rumbo."
+    ]
+  },
+  {
+    "id": "ttn-2019-30",
+    "y": 2019,
+    "n": 30,
+    "a": "maniobra",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-30.webp"],
+    "v": "ok",
+    "s": "El moderno granelero Sabrina, de tamaño Handymax.\nLas grúas que posee la embarcación de la foto anterior son utilizadas para cargar grandes equipos de variadas dimensiones y pesos. Este tipo de grúas son inspeccionadas por la AAMM y la Sociedad de Clasificación.\nConsiderando lo anterior, ¿qué determina el rocking test en las grúas electrohidráulicas de una nave?",
+    "o": [
+      "El desgaste de la corona de giro.",
+      "El máximo ángulo de ronza de la grúa.",
+      "El máximo de carga que puede levantar.",
+      "El desgaste de las catalinas porta alambres."
+    ],
+    "pre": "Observe la siguiente imagen y responda.",
+    "ie": ["/ecep/eb-tripulante-naves-mercantes-tp/f/2019-30.webp"]
+  },
+  {
+    "id": "ttn-2019-31",
+    "y": 2019,
+    "n": 31,
+    "a": "comunicaciones",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-31.webp"],
+    "v": "ok",
+    "s": "Durante la guardia de navegación se debe probar el funcionamiento del sistema GMDSS (Global Maritime Distress and Safety System) y dejar registro en la bitácora de radio.\n¿Con qué frecuencia se debe realizar la prueba de este sistema?",
+    "o": ["Diariamente.", "Semanalmente.", "Semestralmente.", "Anualmente."]
+  },
+  {
+    "id": "ttn-2019-32",
+    "y": 2019,
+    "n": 32,
+    "a": "puente",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-32.webp"],
+    "v": "ok",
+    "s": "El equipo de radar debe contribuir a la seguridad de la navegación y a la prevención de abordajes indicando, con respecto al buque propio, la situación de otras embarcaciones de superficie, así como de diversos obstáculos, objetos de navegación y costas. Para ello, el radar debe permitir la integración y la presentación en pantalla del video del radar, la información sobre el seguimiento del blanco, los datos acerca de la situación del buque propio y los datos georreferenciados.\nAl respecto, ¿cuál de los siguientes factores ayuda al radar a lograr un mejor alcance máximo de detección de blancos?",
+    "o": [
+      "La sensibilidad del receptor.",
+      "La rotación de la antena.",
+      "El poder de cresta.",
+      "La frecuencia."
+    ]
+  },
+  {
+    "id": "ttn-2019-33",
+    "y": 2019,
+    "n": 33,
+    "a": "maniobra",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-33.webp"],
+    "v": "ok",
+    "s": "El sistema de fondeo permite inmovilizar el buque y evitar la acción de las corrientes y del viento mediante aparatos que, unidos a este, son capaces de fijarse en el fondo del agua. Una de las partes de este sistema es el estopor.\nRespecto del estopor, ¿cuál es su acción con relación al buque?",
+    "o": [
+      "Durante las maniobras, actúa sobre el ancla para reducir el tiempo de fondeo.",
+      "Durante el tiempo de fondeo, evita que la fuerza ejercida por la cadena dañe el bulbo.",
+      "Durante un amarre, actúa como limitación en el libre desplazamiento de la cadena del ancla.",
+      "Durante el desplazamiento del buque, retiene la cadena, impidiendo la tensión sobre el molinete."
+    ]
+  },
+  {
+    "id": "ttn-2019-34",
+    "y": 2019,
+    "n": 34,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-34.webp"],
+    "v": "ok",
+    "s": "En un motor de dos tiempos, a lo menos una vez al mes se toman diagramas al motor principal para determinar, entre otras cosas, la presión de compresión.\nAl respecto, ¿qué indica una baja presión de compresión en la toma de diagramas?",
+    "o": [
+      "Que el consumo específico de combustible ha disminuido.",
+      "Que el consumo específico de aceite del cilindro es insuficiente.",
+      "Que hay fuga excesiva, rotura de anillos o válvula de escape quemada.",
+      "Que el trabajo continuo de los inyectores del motor principal es adecuado."
+    ]
+  },
+  {
+    "id": "ttn-2019-35",
+    "y": 2019,
+    "n": 35,
+    "a": "maniobra",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-35.webp"],
+    "v": "ok",
+    "s": "El equipo de elevación de carga y otros equipos están debidamente marcados y son regularmente inspeccionados y probados. Otros equipos de elevación no están regulados, excepto como lo requiere generalmente la Sociedad Clasificadora, pero se deben probar y examinar bajo un régimen similar que el resto.\nEn este contexto, ¿cuál es el Safe Working Load mínimo para pruebas de equipos de levante?",
+    "o": ["0,2 toneladas.", "500 kilos.", "1000 kilos.", "2 toneladas."]
+  },
+  {
+    "id": "ttn-2019-36",
+    "y": 2019,
+    "n": 36,
+    "a": "puente",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-36.webp"],
+    "v": "ok",
+    "s": "En un buque de carga existen varios motores y sistemas que son auxiliares de las tareas de maniobras. ¿Cuál de los siguientes elementos permite que se mueva el sistema de gobierno a requerimiento del timonel, desde el puente de mando?",
+    "o": [
+      "La corriente eléctrica del excitador encargado de auxiliar el rotor principal.",
+      "Los cables instalados desde el puente de gobierno al servomotor.",
+      "El reóstato del puente de gobierno de manera electrónica.",
+      "El telemotor que controla el acceso del aceite a los émbolos."
+    ]
+  },
+  {
+    "id": "ttn-2019-37",
+    "y": 2019,
+    "n": 37,
+    "a": "seguridad",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-37.webp"],
+    "v": "ok",
+    "s": "Una de las causas que puede producir una urgencia cardiorrespiratoria es la asfixia por insuficiencia de oxígeno en el aire o en espacios cerrados de los buques como sentinas, estanques de doble fondo o tanques de lastre, entre otros.\nConsiderando lo anterior, ¿cuál de los siguientes procedimientos es el más adecuado para reanimar a una víctima de asfixia?",
+    "o": [
+      "Aflojar las ropas apretadas.",
+      "Reanimación cardiopulmonar.",
+      "Limpieza de cavidades nasales.",
+      "Eliminación de obstrucción traqueal."
+    ]
+  },
+  {
+    "id": "ttn-2019-38",
+    "y": 2019,
+    "n": 38,
+    "a": "puente",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-38.webp"],
+    "v": "ok",
+    "s": "Según la normativa vigente, los equipos ECDIS (Electronic Chart display and information System) son exigidos para naves mayores que realicen viajes internacionales. Si la nave cuenta solamente con una unidad ECDIS, es necesario que tenga otro sistema de apoyo.\nEn este caso, ¿cuál de las siguientes alternativas corresponde a un apoyo secundario de navegación para la nave?",
+    "o": [
+      "Dos radares certificados.",
+      "Dos giros compás certificados.",
+      "Un radar banda X y otra banda S.",
+      "Un folio de cartas actualizadas que cubra el viaje."
+    ]
+  },
+  {
+    "id": "ttn-2019-39",
+    "y": 2019,
+    "n": 39,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-39.webp"],
+    "v": "ok",
+    "s": "En un motor de dos tiempos que es usado como máquina principal de 8000 IHP, el interior de los pistones alcanza una elevada temperatura producto de la combustión del interior del cilindro y es necesario refrigerarlos por medio de un sistema independiente a través de una bomba de agua o de aceite según su diseño.\n¿Cómo se resuelve esta situación al interior de los pistones, si están en permanente movimiento?",
+    "o": [
+      "Por medios de tubos telescópicos.",
+      "Elevando la presión de las bombas.",
+      "Por medio de la lubricación de los descansos.",
+      "Aumentando la lubricación de aceite de las camisas."
+    ]
+  },
+  {
+    "id": "ttn-2019-40",
+    "y": 2019,
+    "n": 40,
+    "a": "comunicaciones",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-40.webp"],
+    "v": "ok",
+    "s": "La Organización Marítima Internacional (OMI) determina un conjunto de frases estandarizadas en las comunicaciones marítimas.\nDurante la llegada a puerto es posible que se necesite de la asistencia de una nave remolcadora. ¿Cuál de las siguientes frases en idioma inglés debe ser utilizada para solicitar un remolcador?",
+    "o": ["Tug request.", "I require tug.", "Wait for the tug.", "I must take tug."]
+  },
+  {
+    "id": "ttn-2019-41",
+    "y": 2019,
+    "n": 41,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-41.webp"],
+    "v": "ok",
+    "s": "Con la instalación de un turbo sobrealimentador en una máquina principal de 2 tiempos, es posible incrementar considerablemente la potencia en los cilindros.\nAl respecto, ¿cuál es la razón que explica este incremento de potencia?",
+    "o": [
+      "Por el aumento de densidad del aire, lo que permite quemar más combustible.",
+      "Por el gran volumen de aire fresco renovado, que permite una mejor combustión.",
+      "Porque enfría la cámara de combustión, por lo tanto, aumenta el rendimiento mecánico.",
+      "Porque logra aumentar la temperatura del combustible bajando la viscosidad e incrementando el consumo específico."
+    ]
+  },
+  {
+    "id": "ttn-2019-42",
+    "y": 2019,
+    "n": 42,
+    "a": "mantenimiento",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-42.webp"],
+    "v": "ok",
+    "s": "En las tareas de mantención de una nave se deben interpretar los manuales de fábrica de las diferentes partes y piezas de motores y sistemas auxiliares. En relación con esto, ¿cuál es el significado de los símbolos de la imagen adjunta, respectivamente?",
+    "o": [
+      "Límites de vistas o cortes parciales; interrupciones parciales; aristas vistas.",
+      "Trazas de plano de corte; líneas centro de gravedad; trayectorias.",
+      "Líneas de proyección; ejes cortos; ejes de revolución.",
+      "Contornos ocultos; aristas ocultas; línea de cota."
+    ],
+    "pre": "Observe la siguiente imagen y responda.",
+    "ie": ["/ecep/eb-tripulante-naves-mercantes-tp/f/2019-42.webp"]
+  },
+  {
+    "id": "ttn-2019-43",
+    "y": 2019,
+    "n": 43,
+    "a": "maniobra",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-43.webp"],
+    "v": "ok",
+    "s": "Si al momento de fondear, la cadena del ancla de la nave corre por el escobén en forma descontrolada, ¿cuál es la causa de este desperfecto?",
+    "o": [
+      "El desgaste de la cadena.",
+      "La obstrucción del escobén.",
+      "El rompimiento del barbotín.",
+      "Una falla hidráulica del ancla."
+    ]
+  },
+  {
+    "id": "ttn-2019-44",
+    "y": 2019,
+    "n": 44,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-44.webp"],
+    "v": "ok",
+    "s": "Los sistemas hidráulicos en la cubierta principal están sometidos a intensos trabajos que necesitan su máxima potencia. Esta se ve debilitada muchas veces por el tiempo continuo de trabajo, lo que origina un alza de temperatura del aceite hidráulico del sistema.\nDe acuerdo con el texto ¿cómo se elimina la probabilidad de alta temperatura del aceite?",
+    "o": [
+      "Cambiando el aceite por una viscosidad más alta.",
+      "Intercalando un intercambiador de calor en el circuito.",
+      "Instalando un ventilador eléctrico en la sala de bombas.",
+      "Instalando un estanque en cubierta para enfriar el aceite."
+    ]
+  },
+  {
+    "id": "ttn-2019-45",
+    "y": 2019,
+    "n": 45,
+    "a": "mantenimiento",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-45.webp"],
+    "v": "ok",
+    "s": "La bomba de lubricación es la primera maquinaria auxiliar que se pone en marcha cuando se prepara un motor principal para navegar, así las impurezas sólidas en el aceite se separan y se acumulan en los filtros antes de la partida del motor.\n¿Con cuántas horas de anticipación se pone en marcha la bomba de lubricación del motor principal de una nave antes de zarpar?",
+    "o": ["3", "4", "5", "6"]
+  },
+  {
+    "id": "ttn-2019-46",
+    "y": 2019,
+    "n": 46,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-46.webp"],
+    "v": "ok",
+    "s": "¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
+    "o": [
+      "Tiene una inversión inicial de bajo costo.",
+      "Tiene posibilidades de ser almacenada.",
+      "Se obtiene de fuentes naturales virtualmente inagotables.",
+      "Su implementación tiene un bajo impacto en la biodiversidad."
+    ]
+  },
+  {
+    "id": "ttn-2019-47",
+    "y": 2019,
+    "n": 47,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-47.webp"],
+    "v": "ok",
+    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
+    "o": [
+      "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
+      "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
+      "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
+      "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
+    ]
+  },
+  {
+    "id": "ttn-2019-48",
+    "y": 2019,
+    "n": 48,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-48.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes Objetivos de Aprendizaje responde en su formulación a un enfoque en competencias laborales?",
+    "o": [
+      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y semi- industriales para confeccionar prendas de vestir.",
+      "Aplicar técnicas de alimentación y pesaje en planteles pecuarios con fines productivos, según la especie, el sistema y el destino de la producción.",
+      "Realizar mantenimiento básico, limpieza, lubricado y reemplazo de elementos fungibles, a diferentes tipos de máquinas de impresión y postimpresión.",
+      "Mantener las condiciones higiénicas y de funcionamiento de la infraestructura, utensilios y equipos manuales, mecánicos, eléctricos y electrónicos utilizados en la elaboración gastronómica."
+    ]
+  },
+  {
+    "id": "ttn-2019-49",
+    "y": 2019,
+    "n": 49,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-49.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
+    "o": [
+      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
+      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
+      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
+      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
+    ]
+  },
+  {
+    "id": "ttn-2019-50",
+    "y": 2019,
+    "n": 50,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-50.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la Ley N° 16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
+    "o": [
+      "La Dirección del Trabajo.",
+      "La Mutual de Seguridad correspondiente.",
+      "La Superintendencia de Seguridad Social.",
+      "El Comité Paritario de Higiene y Seguridad de la empresa."
+    ]
+  },
+  {
+    "id": "ttn-2019-51",
+    "y": 2019,
+    "n": 51,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-51.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción:\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.\n¿A qué fuente de energía se refiere la descripción anterior?",
+    "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."]
+  },
+  {
+    "id": "ttn-2019-52",
+    "y": 2019,
+    "n": 52,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-52.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las bases curriculares de la Formación Diferenciada Técnico Profesional, ¿qué elemento deben contener los objetivos de aprendizaje que configuran el perfil de egreso de cada especialidad?",
+    "o": [
+      "Los criterios de evaluación para medir las competencias técnicas.",
+      "Las competencias genéricas requeridas para el mundo laboral y las técnicas propias de la especialidad.",
+      "Los procedimientos para lograr competencias y los medios de verificación que lo demuestran.",
+      "Los conocimientos y capacidades que debe tener un(a) estudiante de una determinada especialidad."
+    ]
+  },
+  {
+    "id": "ttn-2019-53",
+    "y": 2019,
+    "n": 53,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-53.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones presenta un beneficio de la contextualización didáctica para el proceso de aprendizaje de los estudiantes?",
+    "o": [
+      "Permite establecer un marco temporal mínimo necesario para el logro de los aprendizajes.",
+      "Permite transformar los programas de estudios a unidades significativas de los procesos de enseñanza-aprendizaje.",
+      "Permite complementar los programas de estudios de acuerdo al requerimiento del entorno del establecimiento educativo.",
+      "Permite adaptar aprendizajes esperados y criterios de evaluación en función de las características socioeducativas de los estudiantes."
+    ]
+  },
+  {
+    "id": "ttn-2019-54",
+    "y": 2019,
+    "n": 54,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-54.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción:\nMetodología en la que los estudiantes elaboran un diagnóstico de aquello que desconocen y buscan aprender; fomenta el trabajo colaborativo y permite construir conocimiento de diferentes áreas.\n¿A qué estrategia metodológica se refiere el texto anterior?",
+    "o": [
+      "Aprendizaje basado en problemas.",
+      "Estudio de casos para el aprendizaje.",
+      "Uso de texto guía para el aprendizaje.",
+      "Aprendizaje basado en simulación."
+    ]
+  },
+  {
+    "id": "ttn-2019-55",
+    "y": 2019,
+    "n": 55,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-55.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la Gestión e Implementación del Currículum de la Educación Media Técnico Profesional, el proceso de diseño de actividades de evaluación contempla varias etapas consecutivas.\n¿En qué momento del diseño se selecciona la estrategia de evaluación?",
+    "o": [
+      "Después de definir indicadores de evaluación.",
+      "Después de definir el objetivo de la evaluación.",
+      "Después de revisar la matriz de análisis didáctico.",
+      "Después de identificar los elementos de competencias clave."
+    ]
+  },
+  {
+    "id": "ttn-2019-56",
+    "y": 2019,
+    "n": 56,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-56.webp"],
+    "v": "ok",
+    "s": "En el año 2001 se instauró el Plan Integral de Seguridad Escolar.\n¿Cuáles fueron los elementos de mejora introducidos en el Plan Integral de Seguridad Escolar, respecto de planes anteriores?",
+    "o": [
+      "Otorga responsabilidad de los procedimientos a los profesores de Educación Física.",
+      "Entrega atribuciones a los directores de complejos educacionales para tomar decisiones en situaciones de crisis.",
+      "Permite formular planes y programas de prevención, de acuerdo a las distintas realidades de cada establecimiento educacional.",
+      "Se incluyen pautas y protocolos comunes a todos los establecimientos educacionales, independiente de las zonas geográficas en que se encuentren."
+    ]
+  },
+  {
+    "id": "ttn-2019-57",
+    "y": 2019,
+    "n": 57,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-57.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las recomendaciones que entrega la ONEMI, si un docente está trabajando en el taller con sus estudiantes, ¿qué acción debe realizar este docente durante un sismo fuerte?",
+    "o": [
+      "Bajar objetos peligrosos a nivel del suelo.",
+      "Evacuar a los estudiantes hacia una zona segura.",
+      "Contabilizar a los estudiantes que se encuentran en el lugar.",
+      "Cortar la energía de máquinas o equipos que se estén utilizando."
+    ]
+  },
+  {
+    "id": "ttn-2019-58",
+    "y": 2019,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-58.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las orientaciones para la gestión e implementación del currículum de la FDTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "o": [
+      "Ejecutar un diagnóstico escolar.",
+      "Efectuar una contextualización curricular.",
+      "Formalizar el proceso de gestión curricular.",
+      "Realizar un análisis comprensivo del currículum."
+    ]
+  },
+  {
+    "id": "ttn-2019-59",
+    "y": 2019,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-59.webp"],
+    "v": "ok",
+    "s": "En un establecimiento educacional se desarrollaron adecuaciones curriculares consistentes en incluir variables propias del contexto laboral de la especialidad.\n¿Qué principio curricular permite este tipo de decisiones?",
+    "o": [
+      "Relevancia Curricular.",
+      "Pertinencia Curricular.",
+      "Progresión Curricular.",
+      "Factibilidad Curricular."
+    ]
+  },
+  {
+    "id": "ttn-2019-60",
+    "y": 2019,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-60.webp"],
+    "v": "ok",
+    "s": "En un liceo, la profesora solicita a los estudiantes que realicen una investigación bibliográfica con fuentes digitales y actualizadas. Los y las estudiantes deben señalar la fuente, según las indicaciones de la profesora.\n¿Qué indicaciones debe dar la docente para que los y las estudiantes resguarden la validez de la fuente seleccionada?",
+    "o": [
+      "La fuente debe provenir de redes sociales con autor conocido.",
+      "La fuente debe ser de páginas web visitadas por un alto número de usuarios.",
+      "La fuente debe ser de páginas web internacionales y preferentemente en inglés.",
+      "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet."
+    ]
   }
 ]
