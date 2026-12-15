@@ -118,6 +118,10 @@ const explicacionesMontajeIndustrial = import.meta.glob<Record<string, string>>(
   "./ebs/montaje-industrial-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
+const explicacionesTripulanteNavesMercantes = import.meta.glob<Record<string, string>>(
+  "./ebs/tripulante-naves-mercantes-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 const explicacionesRrhh = import.meta.glob<Record<string, string>>("./rh/explicaciones/*.json", {
   eager: true,
   import: "default",
@@ -313,6 +317,11 @@ revisar(
   "Explicaciones Operaciones Portuarias TP",
   bancoOperacionesPortuarias as Banco,
   explicacionesOperacionesPortuarias,
+);
+revisar(
+  "Explicaciones Tripulante de Naves Mercantes TP",
+  bancoTripulanteNavesMercantes as Banco,
+  explicacionesTripulanteNavesMercantes,
 );
 revisar(
   "Explicaciones Mecánica Industrial TP",
@@ -828,6 +837,29 @@ describe("Cobertura Operaciones Portuarias TP", () => {
     Object.values(explicacionesOperacionesPortuarias).flatMap((m) => Object.keys(m)),
   );
   const preguntas = bancoOperacionesPortuarias as {
+    id: string;
+    m: string;
+    s?: string;
+    o?: string[];
+  }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+describe("Cobertura Tripulante de Naves Mercantes TP", () => {
+  const ids = new Set(
+    Object.values(explicacionesTripulanteNavesMercantes).flatMap((m) => Object.keys(m)),
+  );
+  const preguntas = bancoTripulanteNavesMercantes as {
     id: string;
     m: string;
     s?: string;
