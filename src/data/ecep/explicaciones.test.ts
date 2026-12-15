@@ -1255,7 +1255,7 @@ describe("Cobertura Agropecuaria mención Agricultura TP", () => {
     o?: string[];
   }[];
 
-  // Todavía no tiene explicaciones redactadas (ver registro.ts); pendiente de una próxima carga.
+  // Las explicaciones de todos los años ya están cargadas.
   it("enunciado y alternativas en texto salvo las de imagen completa", () => {
     const mal = preguntas.filter((q) =>
       q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
