@@ -51,8 +51,6 @@ export const EBS: EbsInfo[] = [
     slug: "atencion-parvulos-tp",
     prefijo: "tap",
     explicaciones: true,
-    avisoPruebas:
-      "Está cargada y auditada la prueba 2022. Falta 2023: el PDF de esa prueba no trae texto extraíble (preguntas renderizadas como imagen completa) y queda pendiente de una carga manual.",
   },
   { id: "electricidad-tp", slug: "electricidad-tp", prefijo: "tel", explicaciones: true },
   { id: "electronica-tp", slug: "electronica-tp", prefijo: "tec", explicaciones: true },

@@ -6860,5 +6860,642 @@
       "Solicitar al personal de servicios menores que elimine los desechos de la sala de muda.",
       "Retirar del mudador los desechos de la muda, eliminándolos dentro de una bolsa plástica en el basurero."
     ]
+  },
+  {
+    "id": "tap-2023-01",
+    "y": 2023,
+    "n": 1,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-01.webp"],
+    "s": "En un establecimiento Técnico Profesional se está realizando un concurso institucional de innovación. Los docentes de la especialidad Atención de Párvulos desafían a los estudiantes a crear propuestas, de bajo costo, relacionadas con el manejo de los desechos y residuos generados en el establecimiento educacional durante el año escolar.\n\n¿Cuál de las siguientes propuestas cumple con el desafío planteado por los docentes?",
+    "o": [
+      "Crear un proyecto de reutilización de residuos generados por los integrantes de la comunidad educativa, con el fin de elaborar material didáctico que será donado a jardines infantiles.",
+      "Desarrollar un proyecto de educación ambiental a través de talleres para la comunidad educativa, que permitan reconocer la importancia de reducir, reciclar y reutilizar residuos.",
+      "Elaborar un proyecto de reducción de residuos a través de normativas internas, que disminuyan el uso de elementos desechables por parte de todos los integrantes de la comunidad educativa.",
+      "Implementar un proyecto de sensibilización ecológica para la comunidad educativa, proponiendo la organización de brigadas que promuevan el reciclaje en el entorno cercano al establecimiento."
+    ]
+  },
+  {
+    "id": "tap-2023-02",
+    "y": 2023,
+    "n": 2,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-02.webp"],
+    "s": "Un docente de la especialidad plantea a sus estudiantes el siguiente caso para analizar en grupos y proponer una buena práctica en el manejo de desechos: En un Jardín infantil, el equipo educativo de un nivel Transición nota que, en el momento de la colación, los niños y niñas botan envoltorios, bolsas y bombillas en gran cantidad y buscan acciones que pueden promover para reducir estos desechos.\n\nConsiderando la situación descrita, ¿cuál de las siguientes acciones propuestas por las y los estudiantes corresponde a una buena práctica en la reducción de desechos?",
+    "o": [
+      "Que el equipo educativo implemente en el patio del jardín una zona de compostaje, utilizando los desechos generados que permitan su producción.",
+      "Que el equipo educativo solicite a las familias el retiro por turnos de desechos generados, para que los lleven una vez a la semana a un punto limpio cercano.",
+      "Que el equipo educativo promueva el uso de recipientes reusables como bolsas con cierre hermético o potes plásticos para las colaciones y botellas con bombilla.",
+      "Que el equipo educativo recolecte algunos desechos y los utilice en actividades como huerto con envases de yogur, pintura soplada con bombilla o decoraciones con Tetra Pak®."
+    ]
+  },
+  {
+    "id": "tap-2023-03",
+    "y": 2023,
+    "n": 3,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-03.webp"],
+    "s": "En una instancia de reflexión relacionada con la práctica, una estudiante comenta a la docente que durante el momento de entrega de los niños y niñas, se acercó una persona y preguntó sobre la enseñanza que imparte el establecimiento y los elementos que caracterizan a la institución educativa. Frente a ello, la estudiante no supo qué responder, por lo que la derivó a una de las educadoras del centro educativo.\n\n¿Qué orientación técnica puede entregar la docente a la estudiante para que esté preparada y pueda entregar una respuesta pertinente frente a una situación como la presentada?",
+    "o": [
+      "La docente debe recomendar a la estudiante que infiera esta información de las planificaciones didácticas de su nivel.",
+      "La docente debe sugerir a la estudiante que lea el proyecto educativo institucional para encontrar la información requerida.",
+      "La docente debe proponer a la estudiante que revise la información requerida en las directrices del reglamento interno institucional.",
+      "La docente debe orientar a la estudiante indicando que en el Marco para la Buena Enseñanza se encuentra la información solicitada."
+    ]
+  },
+  {
+    "id": "tap-2023-04",
+    "y": 2023,
+    "n": 4,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-04.webp"],
+    "s": "Un docente de la especialidad solicita a sus estudiantes en práctica laboral aplicar un cuestionario a las y los apoderados de su nivel en relación con los intereses, gustos y preferencias de sus hijos e hijas. Esta información la utilizarán para iniciar la próxima unidad de aprendizaje. El profesor les recomienda utilizar una herramienta tecnológica que les permita recoger la información de manera rápida y visualizar los resultados de manera gráfica.\n\n¿Cuál de las siguientes herramientas tecnológicas cumple con los requerimientos señalados por el docente?",
+    "o": ["Google Drive®.", "Google Forms®.", "Google Search®.", "Google Classroom®."]
+  },
+  {
+    "id": "tap-2023-05",
+    "y": 2023,
+    "n": 5,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-05.webp"],
+    "s": "Para planificar una jornada de juegos con los párvulos y sus familias, una estudiante de la especialidad junto con el equipo educativo de un jardín infantil recopilarán las preferencias de juegos de cada grupo familiar, durante una reunión de apoderados. Para ello, requieren de una herramienta tecnológica que le permita a cada participante responder desde su celular algunas preguntas y observar de forma inmediata una gráfica clara de los juegos más populares.\n\nConsiderando los requerimientos del equipo educativo, ¿qué herramienta tecnológica es pertinente usar en esta actividad?",
+    "o": ["Prezi®.", "Canva®.", "Padlet®.", "Mentimeter®."]
+  },
+  {
+    "id": "tap-2023-06",
+    "y": 2023,
+    "n": 6,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-06.webp"],
+    "s": "Una docente de la especialidad junto con sus estudiantes en práctica profesional se encuentran trabajando el siguiente objetivo de clase “Ofrecer instancias pedagógicas de fomento de la literatura con recursos pertinentes a niños y niñas de transición”. Las y los estudiantes han revisado las características estructurales y el propósito comunicativo de diferentes textos literarios y han confeccionado un cuento considerando las características e intereses de los párvulos.\n\n¿Cuál de las siguientes actividades le permite a la docente completar el trabajo de este objetivo de clase?",
+    "o": [
+      "Solicitar a sus estudiantes que dispongan de los cuentos elaborados en la biblioteca de aula de sus centros de práctica.",
+      "Invitar a sus estudiantes a ver un video de una narración de un cuento infantil y pedirles que analicen el contenido de este texto.",
+      "Solicitar a sus estudiantes que planifiquen y realicen una simulación de un cuenta cuento utilizando el recurso literario elaborado.",
+      "Invitar a sus estudiantes a visitar una biblioteca y pedirles que seleccionen textos literarios que cumplan con las características trabajadas."
+    ]
+  },
+  {
+    "id": "tap-2023-07",
+    "y": 2023,
+    "n": 7,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-07.webp"],
+    "s": "Un docente planifica iniciar con las estudiantes de la especialidad el trabajo con el siguiente objetivo de clase: “Ofrecer actividades recreativas con una intención pedagógica clara y pertinente para niños y niñas menores de seis años”.\n\n¿Cuál de las siguientes estrategias permite al docente abordar el objetivo planteado?",
+    "o": [
+      "Pedir a las estudiantes caracterizar a un grupo de párvulos, para definir actividades recreativas acordes a sus intereses y etapa de desarrollo.",
+      "Pedir a las estudiantes elaborar un set de actividades recreativas, especificando los materiales necesarios y la edad recomendada para su aplicación.",
+      "Solicitar a las estudiantes analizar videos con distintas actividades recreativas y seleccionar un conjunto de juegos considerando el material disponible.",
+      "Solicitar a las estudiantes revisar actividades recreativas, identificando las habilidades que se potencian y vincularlas con los objetivos de aprendizaje relacionados."
+    ]
+  },
+  {
+    "id": "tap-2023-08",
+    "y": 2023,
+    "n": 8,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-08.webp"],
+    "s": "Una docente de la especialidad se encuentra trabajando junto a sus estudiantes el objetivo de aprendizaje “Colabora en la evaluación de actividades educativas realizadas por las niñas y los niños, considerando aprendizajes esperados e indicadores establecidos en los instrumentos de evaluación”. Para ello, los y las estudiantes han desarrollado las conceptualizaciones básicas referidas a evaluación, realizando conversaciones grupales sobre los tipos e intencionalidades de esta, y han investigado y confeccionado mapas mentales sobre los diferentes instrumentos de evaluación.\n\n¿Cuál de las siguientes estrategias es pertinente para que la docente continúe favoreciendo este objetivo de aprendizaje?",
+    "o": [
+      "Solicitar a sus estudiantes observar el desempeño de un párvulo en un video y registrar en función de un indicador de logro dado.",
+      "Mostrar una presentación a sus estudiantes sobre criterios y recomendaciones para la construcción de instrumentos de evaluación.",
+      "Desafiar a sus estudiantes a diseñar un instrumento de evaluación a partir de un objetivo de aprendizaje y sus correspondientes indicadores.",
+      "Instar a sus estudiantes a leer registros realizados por diferentes educadoras y con ello hacer un informe de los aspectos a considerar al momento de registrar."
+    ]
+  },
+  {
+    "id": "tap-2023-09",
+    "y": 2023,
+    "n": 9,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-09.webp"],
+    "s": "Una docente de la especialidad planifica comenzar a trabajar el objetivo de clase “Ofrecer instancias pedagógicas de carácter integral de fomento de la literatura con recursos pertinentes a niños y niñas menores de seis años, aplicando metodología acorde a las características de los párvulos, según criterios acordados”. En la primera actividad, diseña una estrategia para rescatar los conocimientos previos de sus estudiantes.\n\nConsiderando la situación anterior, ¿qué conocimientos previos son esenciales para poder iniciar el trabajo con este objetivo de clase?",
+    "o": [
+      "Etapas y características del desarrollo evolutivo de niños y niñas.",
+      "Importancia del desarrollo de la expresión literaria y teatral a través del juego.",
+      "Características estructurales, gráficas y finalidades de diferentes textos literarios.",
+      "Estrategias metodológicas de lectura y narración de textos literarios para niños y niñas."
+    ]
+  },
+  {
+    "id": "tap-2023-10",
+    "y": 2023,
+    "n": 10,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-10.webp"],
+    "s": "En la unidad de aprendizaje “Salud del párvulo”, una docente de la especialidad aborda junto con sus estudiantes el contenido de control del peso y la talla de niños y niñas. Durante la unidad, ha explicado los procedimientos de control de peso y talla utilizando una presentación de Power Point®, ha entregado guías de aplicación y ha promovido la lectura individual del Manual de Salud del Párvulo.\n\nEn un ejercicio de simulación del control de talla, la docente nota que la mayoría de sus estudiantes comete el error de no prestar atención a la posición de los pies y las rodillas de los niños y las niñas, para corregir si fuese necesario. Solo confirman la correcta posición de sus cabezas.\n\nConsiderando la situación anterior, ¿cuál de las siguientes estrategias es la más adecuada para que las y los estudiantes superen la dificultad presentada?",
+    "o": [
+      "Mostrar a sus estudiantes la posición de los pies y las rodillas al momento de medición de la talla. Luego, solicitar repetir el ejercicio de simulación cambiando los equipos de trabajo. Finalizar recapitulando, a través de una lluvia de ideas, el paso a paso del procedimiento.",
+      "Realizar una demostración de control de talla utilizando a una misma estudiante, primero medirla corrigiendo solo la posición de la cabeza. Luego, medirla corrigiendo la postura completa. Finalizar comparando ambos resultados y reflexionando sobre la diferencia entre ellos.",
+      "Exponer, a sus estudiantes, el error detectado en el control de talla y la importancia de velar por la correcta postura de todo el cuerpo de los párvulos, al momento de realizar la medición. Luego, revisar el procedimiento en el Manual de salud. Finalizar haciendo un resumen del procedimiento.",
+      "Realizar una jornada de repaso de contenidos y procedimientos de la unidad, a través de una presentación, enfatizando en la importancia de cada paso en el control del peso y la talla. Luego, entregar una guía de aplicación con todas las temáticas trabajadas. Finalizar corrigiendo en conjunto la guía."
+    ]
+  },
+  {
+    "id": "tap-2023-11",
+    "y": 2023,
+    "n": 11,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-11.webp"],
+    "s": "Un docente requiere planificar una evaluación de cierre referida al siguiente objetivo de aprendizaje: “Fomentar la expresión creativa mediante actividades pertinentes a las características de los niños y niñas menores de seis años, relacionadas con la expresión musical”.\n\n¿Cuál de las siguientes actividades evaluativas permite al docente recoger evidencias del logro del objetivo señalado?",
+    "o": [
+      "Aplicar a sus estudiantes una prueba escrita sobre los principales conceptos relacionados con la expresión creativa musical en párvulos.",
+      "Pedir a sus estudiantes la selección y elaboración de un recurso educativo que permita la expresión creativa musical en los párvulos.",
+      "Solicitar a sus estudiantes el diseño e implementación de una experiencia de aprendizaje que promueva la expresión creativa musical en los párvulos.",
+      "Invitar a sus estudiantes a que elaboren un ensayo a partir de la observación de un vídeo en el que se trabaja la expresión creativa musical con párvulos."
+    ]
+  },
+  {
+    "id": "tap-2023-12",
+    "y": 2023,
+    "n": 12,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-12.webp"],
+    "s": "Un docente de la especialidad planifica evaluar a través de una rúbrica el logro del objetivo “Colaborar con el registro y la actualización de los antecedentes de las niñas, los niños y sus familias, utilizando procedimientos pertinentes y resguardando la confidencialidad y normativas de la institución”.\n\n¿Cuál de las siguientes estrategias es adecuada para evaluar el objetivo propuesto por el docente?",
+    "o": [
+      "Simulación: los y las estudiantes en duplas crean un registro de antecedentes de niños, niñas y sus familias, y simulan el procedimiento de aplicación frente a sus pares.",
+      "Informe: los y las estudiantes recopilan diferentes formatos de registro de antecedentes, los comparan y luego desarrollan un análisis sobre sus principales características.",
+      "Presentación oral: los y las estudiantes exponen las ventajas y desventajas de diferentes procedimientos de registro de antecedentes de niños, niñas y sus familias.",
+      "Evaluación escrita: los y las estudiantes responden preguntas relacionadas con las características del procedimiento de registro de los antecedentes de niños, niñas y sus familias."
+    ]
+  },
+  {
+    "id": "tap-2023-13",
+    "y": 2023,
+    "n": 13,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-13.webp"],
+    "s": "Una docente de la especialidad planifica evaluar el objetivo “Generar un ambiente grato y seguro, en el momento de recepción y despedida considerando la edad, grado de madurez y autonomía de los niños y niñas”. La profesora plantea los siguientes indicadores de evaluación:\n• Establece una comunicación fluida y oportuna con la familia.\n• Sostiene una relación afectiva y respetuosa con los párvulos y sus familias.\n• Transmite y recepciona información relevante desde el centro educativo a las familias y viceversa.\n\n¿Cuál de los siguientes indicadores permite completar la evaluación del objetivo señalado?",
+    "o": [
+      "Comunica detalladamente los logros de los párvulos en las actividades de la semana a la familia.",
+      "Verifica que en las mochilas contengan las pertenencias de los párvulos en los momentos de llegada y de salida.",
+      "Organiza el espacio educativo previamente a los momentos de llegada y salida de los párvulos de acuerdo con sus características.",
+      "Utiliza los cuadernos de comunicaciones para escribir durante el momento de recepción y salida, información relevante de los párvulos."
+    ]
+  },
+  {
+    "id": "tap-2023-14",
+    "y": 2023,
+    "n": 14,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-14.webp"],
+    "s": "Una docente realiza una evaluación formativa considerando el siguiente objetivo de aprendizaje: “Proponer experiencias de aprendizaje, considerando el nivel de desarrollo, características e intereses de los párvulos”. La evaluación consiste en que los y las estudiantes se reúnan en equipos de trabajo y creen una actividad para favorecer, en un nivel Medio, el objetivo de aprendizaje del núcleo Lenguaje Verbal: “Producir sus propios signos gráficos en situaciones lúdicas”.\n\nUno de los equipos describe una actividad que consiste en proporcionar a los párvulos fichas de trabajo para que repasen líneas punteadas con crayones.\n\nConsiderando la situación anterior, ¿cuál de las siguientes intervenciones de la docente le permite retroalimentar adecuadamente a este equipo de trabajo?",
+    "o": [
+      "Felicitar a los y las estudiantes e invitarlas a incluir, en el trabajo con la ficha, ejercicios previos de carácter lúdico para abordar de manera global el objetivo de aprendizaje.",
+      "Recomendar a los y las estudiantes cambiar el material propuesto, ya que actualmente existen otros recursos que cumplen el mismo objetivo y que pueden ser más atractivos para los párvulos.",
+      "Preguntar a los y las estudiantes ¿por qué es adecuado que los párvulos completen estas fichas? Luego, invitarlas a analizar el objetivo, reconociendo sus requerimientos y evaluando su coherencia con la actividad planteada.",
+      "Explicar a los y las estudiantes que la actividad debe mejorarse y pedirles que la rehagan, señalándoles que deben incorporar formatos más grandes, puesto que los párvulos de este nivel no están preparados para realizar fichas de trabajo."
+    ]
+  },
+  {
+    "id": "tap-2023-15",
+    "y": 2023,
+    "n": 15,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-15.webp"],
+    "s": "En el desarrollo motriz, a partir de determinada edad, los niños y niñas realizan acciones que requieren coordinación, equilibrio y control fino de sus movimientos, como saltar en un pie, caminar sobre una línea, dibujar figuras y letras.\n\n¿A partir de qué edad se espera que se alcancen estos hitos del desarrollo motriz?",
+    "o": [
+      "A partir de los 2 años.",
+      "A partir de los 3 años.",
+      "A partir de los 4 años.",
+      "A partir de los 6 años."
+    ]
+  },
+  {
+    "id": "tap-2023-16",
+    "y": 2023,
+    "n": 16,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-16.webp"],
+    "s": "De acuerdo con los hitos del desarrollo motor fino, ¿cuál de las siguientes imágenes muestra el tipo de prensión del lápiz esperable para un niño o niña entre 24 y 36 meses de edad? (se muestran 4 ilustraciones de distintas formas de sujetar un lápiz: A) prensión en puño con el lápiz hacia abajo; B) prensión trípode madura, con el lápiz apoyado entre el pulgar, índice y medio; C) prensión digital con dedos extendidos sobre el lápiz; D) prensión palmar con el lápiz atravesado en la palma)",
+    "o": [
+      "(ilustración A: prensión en puño, lápiz sujeto con todos los dedos cerrados y apuntando hacia abajo)",
+      "(ilustración B: prensión trípode, lápiz sostenido entre el pulgar, el índice y el dedo medio, con apoyo adecuado)",
+      "(ilustración C: prensión digital, lápiz sostenido con los dedos extendidos sin apoyo trípode)",
+      "(ilustración D: prensión palmar, lápiz sujeto de forma transversal dentro de la palma de la mano)"
+    ]
+  },
+  {
+    "id": "tap-2023-17",
+    "y": 2023,
+    "n": 17,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-17.webp"],
+    "s": "En un grupo de NT2, durante la hora de recreo el equipo educativo observa a niños y niñas que juegan a lanzarse una pelota. Mientras juegan, uno de los niños lanza la pelota arriba del techo de la sala. Ante esta situación, Emilia, que también juega, se pone a llorar y corre hacia su compañero, se para frente a él, coloca sus manos en la cintura, inhala aire, se seca las lágrimas y le dice: “Fue un accidente, a mí también me pasó la otra vez”. El equipo educativo se acerca y les ayudan para que continúen jugando.\n\nEn la situación descrita, ¿qué proceso de desarrollo socioemocional demuestra el actuar de Emilia?",
+    "o": ["Autoeficacia.", "Autoconcepto.", "Autoconciencia.", "Autorregulación."]
+  },
+  {
+    "id": "tap-2023-18",
+    "y": 2023,
+    "n": 18,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-18.webp"],
+    "s": "Juan Jacobo Rousseau fue escritor, filósofo, botánico, naturalista y músico de la Ilustración. Realizó importantes aportes como precursor de la educación parvularia.\n\n¿Cuál es el fundamento principal de su teoría?",
+    "o": [
+      "Se basa en un desarrollo holístico de todas las capacidades humanas innatas, esto es, de las habilidades intelectuales, religioso-emocionales y físicas.",
+      "Se centra en la delimitación de leyes psicológicas, diferenciando a niños y adultos en cuanto a su aprendizaje. La infancia tiene maneras de ver, de pensar, de sentir, que le son propias.",
+      "Se fundamenta en la educación como la posibilidad de promover la actividad creadora, espontánea y libre del niño, mediante el juego. Se enfatiza la importancia de una educación temprana.",
+      "Se basa en el descubrimiento de las necesidades del niño, que permite conocer sus intereses, los cuales atraerán y mantendrán su atención. Así, será el propio niño quien busque el conocimiento."
+    ]
+  },
+  {
+    "id": "tap-2023-19",
+    "y": 2023,
+    "n": 19,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-19.webp"],
+    "s": "Lea la siguiente descripción:\n\nEn su teoría, dignifica la educación de niños y niñas en los primeros años de vida, mencionando que sus características son la flexibilidad y el apoyo. Planteó dos principios específicos: por una parte, la importancia de una educación temprana que ofrezca estímulos adecuados y que favorezca tendencias y actitudes de curiosidad innatas y, por otra parte, el valor educativo del juego, es decir, su valorización como actividad propia del niño pequeño, lo que se traduce en cada experiencia de aprendizaje que debiese propiciar el juego como actividad fundamental.\n\n¿A quién o quiénes se hace referencia en la descripción anterior?",
+    "o": ["Ovide Decroly.", "Federico Froebel.", "Hermanas Agazzi.", "María Montessori."]
+  },
+  {
+    "id": "tap-2023-20",
+    "y": 2023,
+    "n": 20,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-20.webp"],
+    "s": "Un equipo técnico de un nivel Transición Menor quiere explicar a los párvulos de su grupo la función interactiva o relacional que poseen algunos textos, para ello elaboran como recurso pedagógico una gigantografía de un texto no literario.\n\n¿Qué texto no literario es el adecuado para trabajar este objetivo?",
+    "o": ["Un afiche.", "Una receta.", "Una noticia.", "Una invitación."]
+  },
+  {
+    "id": "tap-2023-21",
+    "y": 2023,
+    "n": 21,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-21.webp"],
+    "s": "Una educadora realiza patrones de aplausos con los niños y las niñas de su grupo, haciendo énfasis en que a medida que van repitiendo la misma secuencia deben ajustar la fuerza con la que ejecutan el movimiento, haciendo aplausos suaves y fuertes. La primera secuencia se realiza con un aplauso casi inaudible.\n\n¿Qué elemento del lenguaje musical se está trabajando en la situación anterior?",
+    "o": ["Timbre.", "Altura.", "Duración.", "Intensidad."]
+  },
+  {
+    "id": "tap-2023-22",
+    "y": 2023,
+    "n": 22,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-22.webp"],
+    "s": "Lea la siguiente descripción:\n\nDanza tradicional chilena de origen precolombino quechua-aymara. Se trata de un baile en pareja, donde los bailarines, tomados de las manos, van avanzando, retrocediendo y girando de un lado a otro. En la interpretación musical se tocan zampoñas, tarkas, lichiguayos, quenas, bombos y cajas.\n\n¿A qué danza tradicional chilena corresponde la descripción anterior?",
+    "o": ["Trote.", "Cachimbo.", "Cacharpaya.", "Cueca nortina."]
+  },
+  {
+    "id": "tap-2023-23",
+    "y": 2023,
+    "n": 23,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-23.webp"],
+    "s": "Un educador de un nivel Transición Menor trabajará el siguiente objetivo de aprendizaje del núcleo Lenguajes artísticos: “Expresar corporalmente emociones e ideas a través de la danza”.\n\nConsiderando el nivel educativo de los párvulos, ¿cuál de las siguientes estrategias educativas es coherente con el objetivo planteado?",
+    "o": [
+      "Invitar a los niños y niñas a ensayar los pasos de la coreografía de una canción para presentarla grupalmente a sus pares.",
+      "Mostrar a los niños y niñas videos de distintas danzas para que seleccionen la que representarán en un acto para las familias.",
+      "Presentar a los niños y niñas distintos tipos de música y ofrecerles accesorios como pañuelos y cintas para bailar libremente.",
+      "Ofrecer a los niños y niñas diferentes instrumentos de percusión para que sigan el ritmo de distintas canciones mientras se desplazan caminando."
+    ]
+  },
+  {
+    "id": "tap-2023-24",
+    "y": 2023,
+    "n": 24,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-24.webp"],
+    "s": "El equipo educativo de nivel Transición Menor busca trabajar el objetivo de aprendizaje de comunicar las propiedades básicas de los objetos que explora. Para ello, presenta a los niños y niñas dos colecciones de materiales:\n\n• Colección 1: Trozos de papel, esponja de cocina, alfombra de goma eva y algodón.\n• Colección 2: Bloques de madera, piedras, ladrillo y botella de vidrio.\n\nLos párvulos se dividirán en dos grupos, y de manera alternada, podrán explorar los materiales en cada colección.\n\nConsiderando la información entregada, ¿qué propiedades de la materia busca demostrar el equipo educativo al separar estos materiales en estas dos colecciones, respectivamente?",
+    "o": [
+      "Rugosidad y lisura.",
+      "Flexibilidad y rigidez.",
+      "Transparencia y opacidad.",
+      "Permeabilidad e impermeabilidad."
+    ]
+  },
+  {
+    "id": "tap-2023-25",
+    "y": 2023,
+    "n": 25,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-25.webp"],
+    "s": "Un equipo educativo planifica abordar en un nivel Sala Cuna Mayor el siguiente objetivo de aprendizaje específico del núcleo Pensamiento Matemático: Utilizar en situaciones lúdicas, nociones de ubicación en relación con su propio cuerpo.\n\n¿Cuál de las siguientes actividades es coherente con el objetivo planteado?",
+    "o": [
+      "Escoger diferentes animales plásticos para ubicarlos dentro o fuera de un contenedor según la instrucción de un adulto.",
+      "Observar acciones en imágenes proyectadas y describir los objetos que están ubicados arriba o abajo de otros elementos.",
+      "Describir las acciones que realiza el adulto a cargo, mostrando diferentes elementos que se ubican arriba o abajo de un recipiente.",
+      "Bailar libremente al ritmo de una canción y cuando esta se detenga, ubicarse dentro o fuera de un círculo demarcado en el suelo según la indicación de un adulto."
+    ]
+  },
+  {
+    "id": "tap-2023-26",
+    "y": 2023,
+    "n": 26,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-26.webp"],
+    "s": "Un educador de nivel Transición se encuentra trabajando con su grupo el objetivo de aprendizaje del núcleo Pensamiento Matemático “Emplear cuantificadores, tales como: más que, menos que, igual que, al comparar cantidades de objetos en situaciones cotidianas”. Para esto, el docente ha promovido que los párvulos jueguen con material concreto observando y estimando en qué grupos de objetos hay más y menos elementos y los ha desafiado a observar una cantidad de elementos para colocar más, menos o igual cantidad según una indicación dada.\n\nConsiderando la situación anterior, ¿cuál de las siguientes actividades es adecuada para continuar abordando el objetivo de aprendizaje?",
+    "o": [
+      "Invitar a los párvulos a que deslicen autos de juguetes por ramplas que posean diferentes pendientes y, luego solicitarles que respondan las siguientes preguntas: ¿qué auto llegó primero? ¿cuál llegó al final? ¿qué podemos decir en relación al auto que llegó primero?",
+      "Invitar a los párvulos a que realicen construcciones usando bloques de madera de dos colores, y luego que analicen la construcción de un compañero respondiendo las siguientes preguntas: ¿cuántos bloques fueron utilizados? ¿cuántos hay de color rojo? ¿cuántos de color azul?",
+      "Invitar a los párvulos a resolver desafíos con material concreto agregando o quitando elementos según instrucción y pedirles que respondan las siguientes preguntas: ¿qué resultado obtuviste al agregar elementos? ¿cuántos elementos quedan al quitar? ¿qué acciones tuviste que realizar?",
+      "Invitar a los párvulos a que completen un gráfico grupal de preferencias colocando un post-it, luego solicitarles que analicen el resultado respondiendo las siguientes preguntas: ¿qué me pueden decir de este gráfico? ¿cuál de estas columnas es más larga? ¿qué podemos decir a partir de esta información?"
+    ]
+  },
+  {
+    "id": "tap-2023-27",
+    "y": 2023,
+    "n": 27,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-27.webp"],
+    "s": "¿Cuál de las siguientes opciones describe las características centrales del diseño universal para el aprendizaje?",
+    "o": [
+      "Crea tecnologías y recursos destinados exclusivamente a los estudiantes con discapacidad o dificultad para aprender.",
+      "Focaliza su atención en las capacidades y habilidades del alumnado, para atender las posibles dificultades de acceso al aprendizaje.",
+      "Desarrolla un currículo flexible para atender las necesidades de todos los estudiantes, que les permitan progresar en sus aprendizajes.",
+      "Propone un marco teórico de acompañamiento y capacitación a los docentes sobre dificultades de aprendizaje, metodología y evaluación."
+    ]
+  },
+  {
+    "id": "tap-2023-28",
+    "y": 2023,
+    "n": 28,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-28.webp"],
+    "s": "Según el propósito de los distintos tipos de evaluación, ¿cuál es el objetivo de una evaluación sumativa?",
+    "o": [
+      "Entregar información sobre el logro obtenido por los y las estudiantes, al finalizar un proceso de enseñanza-aprendizaje, permitiendo certificar los aprendizajes logrados y comunicarlos a través de una calificación.",
+      "Entregar información sobre los avances de los y las estudiantes con relación a un objetivo de aprendizaje en el transcurso de una unidad de aprendizaje, permitiendo retroalimentar su desempeño para promover la mejora.",
+      "Entregar información sobre el lugar en que se encuentran los y las estudiantes con respecto a los objetivos de aprendizaje al inicio de un proceso de enseñanza-aprendizaje, para responder de mejor manera a sus intereses y necesidades.",
+      "Entregar información sobre el logro obtenido por los y las estudiantes durante el proceso de enseñanza-aprendizaje, permitiendo a los y las docentes tomar decisiones para que los estudiantes alcancen el logro de los objetivos de aprendizaje."
+    ]
+  },
+  {
+    "id": "tap-2023-29",
+    "y": 2023,
+    "n": 29,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-29.webp"],
+    "s": "Respecto del uso de rúbricas en los procesos de evaluación, ¿cuál es la principal diferencia entre una rúbrica holística y una rúbrica analítica?",
+    "o": [
+      "La holística evalúa aspectos actitudinales, mientras que la analítica conocimientos teóricos de la unidad de aprendizaje.",
+      "La holística evalúa aspectos transversales del proceso de aprendizaje, mientras que la analítica evalúa aspectos verticales.",
+      "La holística evalúa el progreso del estudiante, mientras que la analítica evalúa el desempeño final con respecto al objetivo.",
+      "La holística evalúa el producto o desempeño como un todo, mientras que la analítica evalúa por separado los componentes de una tarea."
+    ]
+  },
+  {
+    "id": "tap-2023-30",
+    "y": 2023,
+    "n": 30,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-30.webp"],
+    "s": "Considerando los tipos de evaluación según agente, ¿cuál de las siguientes características corresponde a la heteroevaluación?",
+    "o": [
+      "Los estudiantes evalúan a un par, describiendo el desempeño que observan en base a criterios dados por el docente.",
+      "Los estudiantes evalúan su propio desempeño, identificando fortalezas y aspectos por mejorar, según un criterio dado.",
+      "El docente evalúa el desempeño de sus estudiantes, recogiendo información que le permite retroalimentarlos y tomar decisiones.",
+      "El docente evalúa su propia práctica pedagógica, identificando las estrategias que no generaron aprendizajes y tomando acciones remediales."
+    ]
+  },
+  {
+    "id": "tap-2023-31",
+    "y": 2023,
+    "n": 31,
+    "a": "salud",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-31.webp"],
+    "s": "Un educador de un nivel Medio Menor sospecha que uno de los párvulos que asiste a su grupo puede tener el virus boca, mano, pie, ya que durante el almuerzo no comió mucho y, al momento de mudarlo, identificó algunas erupciones en la piel y puntos rojos, además de fiebre y malestar general.\n\nConsiderando las características de esta enfermedad, ¿qué protocolo debe aplicar el equipo educativo frente a este caso?",
+    "o": [
+      "Evaluar cómo evolucionan los síntomas del niño durante la jornada y pedirle que descanse, si así lo quiere, hasta lograr bajar la fiebre.",
+      "Administrar al niño un medicamento para bajar su temperatura y pedirle que se incorpore a las actividades hasta que sea retirado por sus padres.",
+      "Aislar al niño para evitar la propagación de la enfermedad y luego trasladarlo a un servicio de salud para que le realicen una evaluación médica.",
+      "Llamar al apoderado del niño para solicitarle que lo retire a la brevedad y que le realice una evaluación médica para confirmar la sospecha de enfermedad."
+    ]
+  },
+  {
+    "id": "tap-2023-32",
+    "y": 2023,
+    "n": 32,
+    "a": "salud",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-32.webp"],
+    "s": "Un equipo educativo tiene como tarea medir la talla de su grupo de párvulos. Para ello, utilizarán un tallímetro, ubicado en la pared, y una escuadra. Durante la medición, cada párvulo deberá ubicarse de pie apoyando la espalda en la pared.\n\n¿Cuál de las siguientes imágenes representa la posición correcta en la que se debe poner la escuadra para medir, de manera precisa, la talla de los párvulos? (se muestran 4 ilustraciones de un niño de perfil junto a una pared con tallímetro y una escuadra en distintas posiciones sobre la cabeza: A, B, C y D)",
+    "o": [
+      "(ilustración A: escuadra apoyada sobre el cabello, inclinada hacia adelante, sin contacto pleno con la pared)",
+      "(ilustración B: escuadra apoyada sobre el cabello, inclinada hacia atrás, sin formar un ángulo recto con la pared)",
+      "(ilustración C: escuadra apoyada sobre el cabello pero separada de la pared, en diagonal)",
+      "(ilustración D: escuadra apoyada horizontalmente sobre la coronilla, en ángulo recto y en contacto pleno con la pared)"
+    ]
+  },
+  {
+    "id": "tap-2023-33",
+    "y": 2023,
+    "n": 33,
+    "a": "salud",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-33.webp"],
+    "s": "Los párvulos de un nivel Medio Mayor estaban jugando en el patio, cuando dos de ellos que corrían en sentido contrario chocaron y cayeron al suelo. Uno de los niños resultó ileso, pero al otro, con el golpe, se le produjo una herida con sangrado profuso en un pómulo.\n\n¿Cuáles son los pasos de primeros auxilios que se deben dar al niño en esta situación?",
+    "o": [
+      "Limpiar la herida con agua potable para prevenir infección y, para detener el sangrado, presionarla con una tórula de algodón. Luego, evaluar la necesidad de trasladarlo a un centro de salud.",
+      "Limpiar la herida con suero fisiológico para evitar la infección y, para detener el sangrado, presionarla con toalla de papel o gasa. Luego, trasladarlo a un centro de salud y, posteriormente, avisar al apoderado.",
+      "Presionar la herida con una gasa para detener el sangrado y, para evitar la infección, limpiarla con una gasa realizando un movimiento de arrastre. Luego, comunicarse con el apoderado para coordinar el traslado.",
+      "Presionar la herida con un apósito para controlar el sangrado y, para prevenir la infección, limpiarla con suero fisiológico y cubrirla con un apósito. Luego, trasladarlo a un centro de salud avisando de forma paralela al apoderado."
+    ]
+  },
+  {
+    "id": "tap-2023-34",
+    "y": 2023,
+    "n": 34,
+    "a": "salud",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-34.webp"],
+    "s": "Una docente trabajará con sus estudiantes el siguiente objetivo: “Conocer e implementar el protocolo de primeros auxilios”. Para identificar el dominio del contenido, solicita describir el primer auxilio a realizar en la siguiente situación:\n\nUn niño de nivel Transición Mayor se introdujo una pequeña piedra en uno de los orificios de su nariz. Se acerca llorando a la técnico en párvulos y le solicita ayuda, ya que no puede sacarla.\n\n¿Cuál de los siguientes procedimientos corresponde a la primera acción que se debe realizar en el caso presentado?",
+    "o": [
+      "Tranquilizar al párvulo, solicitar que respire por la boca, acostarlo e iluminar su fosa nasal con una linterna para intentar extraer el objeto con una pinza.",
+      "Contener al párvulo y solicitar que exhale por la nariz enérgicamente para tratar de expulsar el objeto. Si no lo logra, trasladar al niño a un centro de salud.",
+      "Solicitar al párvulo que no se mueva y presionar suavemente con los dedos índice y pulgar desde el tabique hasta la punta de la nariz, hasta que el objeto sea expulsado.",
+      "Preguntar al párvulo qué ocurrió, observar su orificio nasal y, dependiendo del tamaño del objeto, trasladar al niño al centro de salud más cercano para que realicen la extracción."
+    ]
+  },
+  {
+    "id": "tap-2023-35",
+    "y": 2023,
+    "n": 35,
+    "a": "salud",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-35.webp"],
+    "s": "¿Cuál es el objetivo central del Programa Nacional de Inmunización (PNI)?",
+    "o": [
+      "Disminuir el contagio y el padecimiento de enfermedades inmunológicas específicas.",
+      "Controlar la propagación de enfermedades contagiosas que afectan el sistema inmune.",
+      "Prevenir la morbilidad, discapacidad y muertes secundarias a enfermedades inmunoprevenibles.",
+      "Asegurar la inoculación y protección de la población frente a enfermedades inmunológicas para prevenir pandemias."
+    ]
+  },
+  {
+    "id": "tap-2023-36",
+    "y": 2023,
+    "n": 36,
+    "a": "salud",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-36.webp"],
+    "s": "¿Cuál de los siguientes indicadores comportamentales de los padres, madres o cuidadores señala la sospecha de maltrato psicológico?",
+    "o": [
+      "Alimentación: entregar una alimentación inadecuada al párvulo, darle porciones insuficientes para satisfacer sus necesidades.",
+      "Supervisión: falta de vigilancia de un adulto hacia el párvulo, exponiéndolo a sufrir de manera constante accidentes domésticos.",
+      "Cuidados médicos: retraso o ausencia en la atención médica rutinaria o producidas por problemas físicos o enfermedades.",
+      "Aislamiento: privar al párvulo de establecer relaciones sociales, negarle la relación con otros mediante largos periodos de tiempo."
+    ]
+  },
+  {
+    "id": "tap-2023-37",
+    "y": 2023,
+    "n": 37,
+    "a": "salud",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-37.webp"],
+    "s": "Entre los 12 y 24 meses de edad, los párvulos deben transitar hacia una alimentación de mayor consistencia, primero molida con tenedor y luego picada en trozos.\n\n¿Cuál es el principal fundamento de dicha transición?",
+    "o": [
+      "Promover el consumo de alimentos sólidos que favorezcan la digestión.",
+      "Enriquecer el consumo de nutrientes al eliminar las papillas procesadas.",
+      "Favorecer la autonomía progresiva al ir complejizando el tipo de alimento.",
+      "Considerar la erupción dentaria y madurez de funciones bucales típicas de la edad."
+    ]
+  },
+  {
+    "id": "tap-2023-38",
+    "y": 2023,
+    "n": 38,
+    "a": "salud",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-38.webp"],
+    "s": "Una docente de la especialidad trabajó con sus estudiantes la unidad: Alimentación saludable para niños y niñas. Para finalizar este contenido, solicita simular una colación diaria para párvulos de entre 2 y 5 años, especificando el aporte nutricional que esta contiene, aplicando los conocimientos adquiridos durante la unidad.\n\nUna estudiante presenta la siguiente propuesta: Una taza de leche descremada acompañada de media marraqueta con 1 rebanada de queso blanco. Esta colación aporta calcio, vitaminas A y B, calorías, hidratos de carbono y fibra dietética.\n\n¿Qué aporte nutricional debe agregar la estudiante para que su descripción esté completa?",
+    "o": [
+      "El aporte de proteínas.",
+      "El aporte de vitamina C.",
+      "El aporte de hierro y zinc.",
+      "El aporte de antioxidantes."
+    ]
+  },
+  {
+    "id": "tap-2023-39",
+    "y": 2023,
+    "n": 39,
+    "a": "salud",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-39.webp"],
+    "s": "¿Qué características debería tener una sala de amamantamiento para promover los beneficios de la lactancia materna?",
+    "o": [
+      "Estar cerca de la sala de los y las lactantes para facilitar la cercanía entre familia y comunidad educativa.",
+      "Contar con un espacio amplio para que las madres puedan compartir experiencias sobre el amamantamiento.",
+      "Poseer recursos pedagógicos que desarrollen la estimulación temprana durante el período de amamantamiento.",
+      "Contar con un espacio privado, grato y exclusivo para ese fin, que proteja la intimidad y tranquilidad de las madres."
+    ]
+  },
+  {
+    "id": "tap-2023-40",
+    "y": 2023,
+    "n": 40,
+    "a": "cuidado",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-40.webp"],
+    "s": "Un equipo educativo de un nivel Medio Menor se encuentra preparando una escuela para padres que aborde el tema de control de esfínter, con el objetivo de entregar sugerencias y relevar la importancia de respetar el ritmo de cada niño y niña, puesto que es un proceso individual.\n\nConsiderando la situación anterior y las orientaciones entregadas por el programa Chile Crece Contigo, ¿qué sugerencia puede entregar el equipo educativo a los padres?",
+    "o": [
+      "Es un proceso de gran desafío para los niños y niñas, por lo que es necesario premiar constantemente los avances.",
+      "Es un proceso determinado por la maduración neurológica de cada niño o niña, por lo que se debe identificar las señales que permiten iniciarlo.",
+      "Es un proceso importante dentro del desarrollo de los niños y niñas, por lo que deben considerarlo como un hito a los tres años de edad.",
+      "Es un proceso progresivo de los niños y niñas que requiere constancia, por lo que, una vez iniciado, se recomienda no detenerlo a pesar de las dificultades."
+    ]
+  },
+  {
+    "id": "tap-2023-41",
+    "y": 2023,
+    "n": 41,
+    "a": "cuidado",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-41.webp"],
+    "s": "Una docente se encuentra trabajando con los y las estudiantes de la especialidad el siguiente contenido: estrategias que promuevan hábitos de orden y autocuidado en niños y niñas de nivel Sala Cuna Mayor, para aumentar progresivamente su autonomía.\n\n¿Cuál de las siguientes actividades le permite a la docente ejemplificar correctamente este contenido?",
+    "o": [
+      "Disponer en la zona de juegos un set de muñecos con accesorios y ropa para que los párvulos jueguen a vestir y desvestirlos.",
+      "Presentar un video de un personaje animado realizando una demostración de cómo vestirse y desvestirse con diferentes prendas.",
+      "Mostrar una secuencia de dibujos con niños y niñas vistiéndose, para que los párvulos las observen, describan y ordenen de manera lógica.",
+      "Implementar una zona de dramatización disponiendo diferentes prendas y accesorios para que los párvulos jueguen a personificarse con ellas."
+    ]
+  },
+  {
+    "id": "tap-2023-42",
+    "y": 2023,
+    "n": 42,
+    "a": "cuidado",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-42.webp"],
+    "s": "Según el Manual de Salud, ¿cuál es la forma correcta de asear al párvulo durante el proceso de muda?",
+    "o": [
+      "Lavar la piel de la zona glúteo-genital de atrás hacia adelante, pasando cada tórula húmeda una vez hasta que quede totalmente limpia.",
+      "Lavar la piel de la zona glúteo-genital de adelante hacia atrás, pasando cada tórula húmeda una vez hasta que quede totalmente limpia.",
+      "Lavar la piel de la zona glúteo-genital de atrás hacia adelante, pasando una tórula húmeda varias veces hasta que quede totalmente limpia.",
+      "Lavar la piel de la zona glúteo-genital de adelante hacia atrás, pasando una tórula húmeda varias veces hasta que quede totalmente limpia."
+    ]
   }
 ]

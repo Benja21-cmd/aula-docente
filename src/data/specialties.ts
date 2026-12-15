@@ -45,7 +45,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
-    resumen: { preguntas: 412, desde: 2017, hasta: 2024, ejes: 5 },
+    resumen: { preguntas: 454, desde: 2017, hasta: 2024, ejes: 5 },
   },
   {
     id: "conectividad-redes-tp",
