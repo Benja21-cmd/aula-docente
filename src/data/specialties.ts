@@ -57,6 +57,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 300, desde: 2017, hasta: 2024, ejes: 6 },
   },
   {
+    id: "construcciones-metalicas-tp",
+    name: "Construcciones Metálicas",
+    short: "Const. Metálicas",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 300, desde: 2017, hasta: 2024, ejes: 5 },
+  },
+  {
     id: "contabilidad-tp",
     name: "Contabilidad",
     short: "Contabilidad",

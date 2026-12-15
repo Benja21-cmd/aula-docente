@@ -17,6 +17,14 @@ export interface EbsInfo {
 
 export const EBS: EbsInfo[] = [
   {
+    id: "construcciones-metalicas-tp",
+    slug: "construcciones-metalicas-tp",
+    prefijo: "tcm",
+    explicaciones: false,
+    avisoPruebas:
+      "Faltan 2021, 2022 y 2023: 2021 no trae texto extraíble (preguntas renderizadas como imagen completa). Las pruebas de 2022 y 2023 son, según los PDF oficiales, exactamente la misma prueba repetida (mismo cuadernillo y misma planilla de claves), por lo que ambas quedan pendientes de una carga manual.",
+  },
+  {
     id: "conectividad-redes-tp",
     slug: "conectividad-redes-tp",
     prefijo: "tcr",
