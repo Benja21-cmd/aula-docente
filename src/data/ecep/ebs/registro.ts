@@ -131,7 +131,7 @@ export const EBS: EbsInfo[] = [
     id: "religion-evangelica-basica",
     slug: "religion-evangelica",
     prefijo: "ebv",
-    explicaciones: false,
+    explicaciones: true,
   },
   { id: "parvularia", slug: "parvularia", prefijo: "epp", explicaciones: true },
   {
