@@ -230,7 +230,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "tsh",
     explicaciones: true,
     avisoPruebas:
-      "Por ahora están cargadas las pruebas 2017, 2018, 2019 y 2020. El resto de los años se agregará más adelante.",
+      "Por ahora están cargadas las pruebas 2017, 2018, 2019, 2020 y 2021. El resto de los años se agregará más adelante.",
   },
   {
     id: "dibujo-tecnico-tp",
