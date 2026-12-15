@@ -3840,5 +3840,298 @@
       "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
       "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
     ]
+  },
+  {
+    "id": "ttn-2021-01",
+    "y": 2021,
+    "n": 1,
+    "a": "comunicaciones",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-01.webp"],
+    "v": "ok",
+    "s": "Para mejorar las comunicaciones marítimas la Organización Marítima Internacional (OMI) normalizó frases que se utilizan en diferentes contextos. De acuerdo con lo anterior, ¿cuál de las siguientes frases es utilizada para la comunicación al interior de una embarcación?",
+    "o": [
+      "Transit will begin at... UTC El tránsito comenzará a las... horas UTC. →",
+      "The assistance required El tipo de asistencia requerida. →",
+      "Hard-a-port/starboard Todo a babor/estribor. →",
+      "Meet her Venir aquí. →"
+    ]
+  },
+  {
+    "id": "ttn-2021-02",
+    "y": 2021,
+    "n": 2,
+    "a": "maniobra",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-02.webp"],
+    "v": "ok",
+    "s": "En los buques bunkering, dotados de una grúa con mangueras hidráulicas, la nave debe tener la capacidad de reemplazar aquellas defectuosas por repuestos.\n¿Cuál es el porcentaje mínimo de mangueras hidráulicas de repuesto que debe portar una nave bunkering?",
+    "o": ["50%", "65%", "75%", "100%"]
+  },
+  {
+    "id": "ttn-2021-03",
+    "y": 2021,
+    "n": 3,
+    "a": "maniobra",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-03.webp"],
+    "v": "ok",
+    "s": "Si al momento de fondear, la cadena del ancla de la nave corre por el escobén en forma descontrolada, ¿cuál es la causa de este desperfecto?",
+    "o": [
+      "El desgaste de la cadena.",
+      "La obstrucción del escobén.",
+      "El rompimiento del barbotín.",
+      "Una falla hidráulica del ancla."
+    ]
+  },
+  {
+    "id": "ttn-2021-04",
+    "y": 2021,
+    "n": 4,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-04.webp"],
+    "v": "ok",
+    "s": "Chile durante la última década se ha desafiado por incorporar las energías renovables a la matriz energética para lograr una mayor representatividad de ellas. Frente a este desafío, ¿cuál sería una desventaja de la energía geotérmica?",
+    "o": [
+      "Ocupa grandes extensiones de terreno.",
+      "Necesita de un lugar seguro para su almacenamiento.",
+      "Representa un peligro para la fauna de aves de la zona.",
+      "Tiene riesgo de contaminación de aguas con metales tóxicos."
+    ]
+  },
+  {
+    "id": "ttn-2021-05",
+    "y": 2021,
+    "n": 5,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-05.webp"],
+    "v": "ok",
+    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
+    "o": [
+      "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
+      "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
+      "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
+      "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
+    ]
+  },
+  {
+    "id": "ttn-2021-06",
+    "y": 2021,
+    "n": 6,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-06.webp"],
+    "v": "ok",
+    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, “La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación”.\nBasado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos.\nSegún la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
+    "o": [
+      "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
+      "Implementar un banco de préstamo de textos escolares para todos los niveles.",
+      "Asociarse con el servicio técnico de la ciudad para reparar los equipos del liceo.",
+      "Generar un banco de materiales que sea compartido por todo el curso, en vez de que se haga por estudiante."
+    ]
+  },
+  {
+    "id": "ttn-2021-07",
+    "y": 2021,
+    "n": 7,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-07.webp"],
+    "v": "ok",
+    "s": "Un docente sale en su hora de colación a pagar unas cuentas, y además aprovecha este tiempo para almorzar con un amigo. Cuando decide regresar al colegio, se da cuenta que está más de media hora atrasado. Por lo que se va corriendo y sufre un accidente en el trayecto; llama al jefe de UTP quien le indica que realice la denuncia y se dirija a la mutual más cercana. Se dirige directamente a la mutual, donde relata los hechos y es atendido, pero le informan que su seguro fue rechazado y que debe pagar la atención médica.\n¿Según lo establecido en la normativa sobre accidentes laborales, ¿cuál de las siguientes situaciones generó el rechazo del pago del seguro?",
+    "o": [
+      "Realizar trámites en horario de trabajo.",
+      "Duración del trayecto superior al habitual.",
+      "No contar con el parte policial del accidente.",
+      "Comer fuera de las dependencias de la empresa."
+    ]
+  },
+  {
+    "id": "ttn-2021-08",
+    "y": 2021,
+    "n": 8,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-08.webp"],
+    "v": "ok",
+    "s": "Luego de un sismo de alta magnitud, se informa alerta de tsunami en una localidad costera.\nSegún las recomendaciones de la ONEMI frente a una alerta de tsunami, ¿qué acción deben realizar los encargados de seguridad de un establecimiento educacional que esté ubicado en esta localidad?",
+    "o": [
+      "Instruir el retorno de los estudiantes a sus hogares.",
+      "Conducir a los estudiantes al punto de encuentro familiar.",
+      "Conducir a los estudiantes al área segura definida por la autoridad.",
+      "Dirigir a los estudiantes hacia un área en altura en el establecimiento."
+    ]
+  },
+  {
+    "id": "ttn-2021-09",
+    "y": 2021,
+    "n": 9,
+    "a": "genericas",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-09.webp"],
+    "v": "ok",
+    "pre": "Observe la siguiente señalética:",
+    "ie": ["/ecep/eb-tripulante-naves-mercantes-tp/f/2021-09.webp"],
+    "s": "Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
+    "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."]
+  },
+  {
+    "id": "ttn-2021-10",
+    "y": 2021,
+    "n": 10,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-10.webp"],
+    "v": "ok",
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "o": [
+      "Un tablero virtual para compartir enlaces como Symbaloo.",
+      "Una aplicación para hacer lluvias de ideas como Stormboard.",
+      "Un servicio de almacenamiento de datos en línea como Google Drive.",
+      "Un sitio para intercambiar opiniones de forma visual como Marqueed."
+    ]
+  },
+  {
+    "id": "ttn-2021-11",
+    "y": 2021,
+    "n": 11,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-11.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "o": [
+      "Ejecutar un diagnóstico escolar.",
+      "Efectuar una contextualización curricular.",
+      "Formalizar el proceso de gestión curricular.",
+      "Realizar un análisis comprensivo del currículum."
+    ]
+  },
+  {
+    "id": "ttn-2021-12",
+    "y": 2021,
+    "n": 12,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-12.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿qué acción de los docentes corresponde a un nivel micro de la gestión curricular?",
+    "o": [
+      "Realizar la contextualización didáctica.",
+      "Definir indicadores de calidad educativa.",
+      "Elaborar planes y programas propios del establecimiento.",
+      "Diseñar proyectos de mejoramiento educativo para el liceo."
+    ]
+  },
+  {
+    "id": "ttn-2021-13",
+    "y": 2021,
+    "n": 13,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-13.webp"],
+    "v": "ok",
+    "s": "Según lo establecido en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿en cuál de las siguientes acciones implementadas por un establecimiento se está aplicando el principio curricular de pertinencia?",
+    "o": [
+      "Priorización de la implementación de determinados módulos del programa siguiendo el PEI.",
+      "Organización de los módulos desde lo más introductorio a lo más cercano al mundo productivo.",
+      "Elaboración de un proyecto de articulación con un centro de formación técnica de nivel superior.",
+      "Análisis de la coherencia entre las demandas de los estudiantes y las necesidades del entorno productivo."
+    ]
+  },
+  {
+    "id": "ttn-2021-14",
+    "y": 2021,
+    "n": 14,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-14.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico</u>.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."]
+  },
+  {
+    "id": "ttn-2021-15",
+    "y": 2021,
+    "n": 15,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-15.webp"],
+    "v": "ok",
+    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
+    "o": [
+      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
+      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
+      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
+      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
+    ]
+  },
+  {
+    "id": "ttn-2021-16",
+    "y": 2021,
+    "n": 16,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-16.webp"],
+    "v": "ok",
+    "s": "El docente de una especialidad de EMTP decide trabajar un aprendizaje del módulo común de Emprendimiento y empleabilidad. En clase, comunica a los estudiantes que, reunidos en grupos, deberán elaborar una propuesta para crear una organización sindical. Les indica que será un proyecto que realizarán durante todo un mes, de manera que tendrán tiempo para revisar las normativas correspondientes, consultar a trabajadores sus experiencias al respecto y elaborar una propuesta acorde al contexto laboral que elijan.\nConsiderando el tipo de evidencia que tendrá que obtener el docente del proceso realizado por los estudiantes, ¿cuál sería el instrumento de evaluación más adecuado para aplicar?",
+    "o": [
+      "Entrevista oral.",
+      "Pauta de cotejo.",
+      "Cuestionario escrito.",
+      "Prueba de conocimientos."
+    ]
+  },
+  {
+    "id": "ttn-2021-17",
+    "y": 2021,
+    "n": 17,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-17.webp"],
+    "v": "ok",
+    "s": "Un liceo que imparte distintas especialidades de EMTP, decide realizar consultas al sector productivo local y regional para contextualizar los objetivos de aprendizaje que se plantean en las Bases Curriculares.\nRespecto de la contextualización, ¿cuál es la información que puede aportar el sector productivo en estas consultas?",
+    "o": [
+      "Sobre los recursos de enseñanza que ofrece el entorno productivo del establecimiento.",
+      "Sobre las habilidades que deben desarrollar los estudiantes para ingresar a trabajar en una empresa local.",
+      "Sobre los desafíos que enfrenta la comunidad y a los que los estudiantes pueden aportar con sus conocimientos.",
+      "Sobre el equipamiento que requiere el establecimiento para desarrollar sus procesos de enseñanza aprendizaje."
+    ]
+  },
+  {
+    "id": "ttn-2021-18",
+    "y": 2021,
+    "n": 18,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-18.webp"],
+    "v": "ok",
+    "s": "Según las sugerencias establecidas en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál de las siguientes acciones forma parte del análisis didáctico de los módulos?",
+    "o": [
+      "Seleccionar los objetivos genéricos que se vinculan con los aprendizajes esperados a trabajar.",
+      "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar.",
+      "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
+      "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
+    ]
   }
 ]

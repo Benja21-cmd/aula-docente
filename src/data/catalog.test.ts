@@ -56,11 +56,11 @@ describe("Specialty content", () => {
             : 2017,
       );
       // Tecnología de Media se rindió por última vez en 2023.
-      // Mecánica de Aeronaves solo cuenta con pruebas oficiales hasta el año 2021.
+      // Mecánica de Aeronaves y Tripulante de Naves Mercantes solo cuentan con pruebas oficiales hasta el año 2021.
       expect(c.anios.at(-1)).toBe(
         prefijo === "mte"
           ? 2022
-          : prefijo === "mae"
+          : prefijo === "mae" || prefijo === "ttn"
             ? 2021
             : prefijo === "tte"
               ? 2017
@@ -72,9 +72,7 @@ describe("Specialty content", () => {
                     ? 2021 // Montaje Industrial: años restantes en carga progresiva.
                     : prefijo === "tdt"
                       ? 2020 // Dibujo Técnico: años restantes en carga progresiva.
-                      : prefijo === "ttn"
-                        ? 2020 // Tripulante de Naves Mercantes: años restantes en carga progresiva.
-                        : 2024,
+                      : 2024,
       );
       expect(c.specialty?.resumen).toEqual({
         preguntas: c.puntuables.length,

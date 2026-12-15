@@ -252,7 +252,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "ttn",
     explicaciones: true,
     avisoPruebas:
-      "Por ahora están cargadas y auditadas las pruebas 2017, 2018, 2019 y 2020. El resto de los años disponibles (2021) se agregará más adelante.",
+      "Están cargadas y auditadas todas las pruebas disponibles de esta especialidad: 2017 a 2021 (la de 2021 tiene solo 18 preguntas, ya que así fue publicada la prueba oficial de ese año). No hay pruebas oficiales de años posteriores.",
   },
   {
     id: "pesqueria-tp",
