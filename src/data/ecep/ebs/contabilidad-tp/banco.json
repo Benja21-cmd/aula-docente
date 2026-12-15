@@ -2730,5 +2730,920 @@
       "La fuente debe ser de páginas web internacionales y preferentemente en inglés.",
       "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet."
     ]
+  },
+  {
+    "id": "tcn-2020-01",
+    "y": 2020,
+    "n": 1,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-01.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes afirmaciones corresponde a la aplicación de la dinámica de la ecuación contable y al principio de la partida doble?",
+    "o": [
+      "Cuando se produce un aumento de los activos, se debe provocar una disminución de los pasivos.",
+      "Cuando se produce una disminución de los pasivos, se debe provocar una disminución de los activos.",
+      "Cuando se produce una disminución del capital contable, se debe provocar un aumento de los activos.",
+      "Cuando se produce un aumento de los pasivos, se debe provocar un aumento del capital contable."
+    ]
+  },
+  {
+    "id": "tcn-2020-02",
+    "y": 2020,
+    "n": 2,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-02.webp"],
+    "v": "ok",
+    "s": "Una empresa que se dedica a la compraventa de automóviles, ha decidido poner en arriendo a terceros uno de sus puntos de venta. ¿Qué cuenta tendría que agregar al plan de cuentas para reflejar el cambio de uso de este activo?",
+    "o": [
+      "Propiedad de Inversión.",
+      "Propiedad, Planta y Equipo.",
+      "Activo por Derecho de Uso.",
+      "Activo no corriente Mantenido para la Venta."
+    ]
+  },
+  {
+    "id": "tcn-2020-03",
+    "y": 2020,
+    "n": 3,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-03.webp"],
+    "v": "ok",
+    "s": "Una empresa de responsabilidad limitada se transformará en una sociedad anónima que cotizará en la bolsa, para ello deberá adecuar el actual plan de cuentas a la normativa internacional. Según el contexto anterior, ¿qué NIC aplica para este caso y qué cuentas se modifican al pasar de una empresa de responsabilidad limitada a una sociedad anónima?",
+    "o": [
+      "Aplica la NIC 8, las cuentas que se modifican son Retiros de socios y Aportes de socios.",
+      "Aplica la NIC 1, las cuentas que se modifican son Distribución de utilidades y Costo de Venta de Derechos Sociales.",
+      "Aplica la NIC 34, las cuentas que se modifican son Dividendos percibidos y Reserva Revalorización Capital.",
+      "Aplica la NIC 27, las cuentas que se modifican son Pérdidas en Operaciones con instrumentos derivados y Costo Directo por venta de acciones (cuando son ventas del giro)."
+    ]
+  },
+  {
+    "id": "tcn-2020-04",
+    "y": 2020,
+    "n": 4,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-04.webp"],
+    "v": "ok",
+    "s": "Se requiere determinar los saldos de Activo, Pasivo y Patrimonio, a fin de validar la consistencia del estado de situación financiera al 31/03/2019. Los saldos en las cuentas de Mayor a la fecha de cierre del primer trimestre 2019, en unidades monetarias, son: Cuentas por cobrar $700 000, Cuentas por pagar $1 200 000, Maquinarias y equipos $3 000 000, Honorarios por pagar $400 000, Banco $500 000, Depreciación acumulada $1 800 000, Estimación deudores incobrables $200 000, Capital $3 000 000, Pérdida acumulada $1 600 000, Inventarios $800 000. De acuerdo con la información anterior, ¿cuál es el saldo del Activo, Pasivo y Patrimonio al cierre del 31/12/2019?",
+    "o": [
+      "Activo 3 000 000, Pasivo 1 600 000, Patrimonio 1 400 000.",
+      "Activo 3 200 000, Pasivo 1 800 000, Patrimonio 1 400 000.",
+      "Activo 4 800 000, Pasivo 1 600 000, Patrimonio 3 200 000.",
+      "Activo 5 000 000, Pasivo 1 800 000, Patrimonio 3 200 000."
+    ]
+  },
+  {
+    "id": "tcn-2020-05",
+    "y": 2020,
+    "n": 5,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-05.webp"],
+    "v": "ok",
+    "s": "¿Qué tipo de información contable están obligadas a entregar las entidades que, por disposición legal, están sometidas a la fiscalización y control de la CMF (ex SVS), aunque no sean emisoras de valores de oferta pública?",
+    "o": ["Tributaria.", "Financiera.", "De gestión.", "Administrativa."]
+  },
+  {
+    "id": "tcn-2020-06",
+    "y": 2020,
+    "n": 6,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-06.webp"],
+    "v": "ok",
+    "s": "Un mayorista rechaza una orden de compra emitida por una empresa, a causa de supuestas facturas impagas. ¿Qué información se debe solicitar al área contable para verificar la información entregada por el mayorista?",
+    "o": [
+      "La cuenta por pagar a acreedores.",
+      "La cuenta por pagar a proveedores.",
+      "El auxiliar de la cuenta del acreedor correspondiente.",
+      "El auxiliar de la cuenta del proveedor correspondiente."
+    ]
+  },
+  {
+    "id": "tcn-2020-07",
+    "y": 2020,
+    "n": 7,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-07.webp"],
+    "v": "ok",
+    "s": "Durante una auditoría Due Diligence realizada a una empresa que está en proceso de fusión por absorción con otra entidad, se solicita información contable para verificar ciertas partidas como: clientes, gastos varios, inventarios e ingresos. ¿Qué tipo de contabilidad debe aplicar la empresa para seleccionar la información requerida?",
+    "o": [
+      "Contabilidad Tributaria.",
+      "Contabilidad de Costos.",
+      "Contabilidad Financiera.",
+      "Contabilidad de Gestión."
+    ]
+  },
+  {
+    "id": "tcn-2020-08",
+    "y": 2020,
+    "n": 8,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-08.webp"],
+    "v": "ok",
+    "s": "Se compra una máquina el 01/01/2015 por un valor de $59 500 000 brutos, con un valor residual del 10% del valor de adquisición y una vida útil de 9 años. Considerando la información anterior, ¿cuál es el valor de la depreciación acumulada y del periodo, respectivamente, al 30/06/2018?",
+    "o": [
+      "$17 500 000 y $2 500 000",
+      "$19 444 444 y $2 777 777",
+      "$20 000 000 y $5 000 000",
+      "$22 222 222 y $5 555 555"
+    ]
+  },
+  {
+    "id": "tcn-2020-09",
+    "y": 2020,
+    "n": 9,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-09.webp"],
+    "v": "ok",
+    "s": "En un estado financiero, ¿qué significa que el resultado del ejercicio sea igual al resultado del balance?",
+    "o": [
+      "Que así se refleja la correcta aplicación del principio contable de la dualidad económica.",
+      "Que así se refleja el concepto de mantenimiento del capital financiero que señala el marco conceptual.",
+      "Que así se refleja la variación del patrimonio de la empresa en el ejercicio, producto del resultado de dicho ejercicio.",
+      "Que así se refleja la variación de los activos de la empresa en el ejercicio, producto del resultado de dicho ejercicio."
+    ]
+  },
+  {
+    "id": "tcn-2020-10",
+    "y": 2020,
+    "n": 10,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-10.webp"],
+    "v": "ok",
+    "s": "Observe los siguientes balances generales de las empresas A y B: Empresa A: Utilidad 100, Patrimonio 1000. Empresa B: Utilidad 60, Patrimonio 600. Considerando que ambas empresas tienen características similares, ¿qué se puede inferir de la situación financiera de estas dos empresas?",
+    "o": [
+      "La empresa B es más riesgosa que la empresa A.",
+      "La empresa B es más solvente que la empresa A.",
+      "La empresa B tiene más liquidez que la empresa A.",
+      "La empresa B es más atractiva para invertir que la empresa A."
+    ]
+  },
+  {
+    "id": "tcn-2020-11",
+    "y": 2020,
+    "n": 11,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-11.webp"],
+    "v": "ok",
+    "s": "Una empresa tiene los siguientes saldos en las cuentas del Libro Mayor: Maquinaria $45 000 000, Depreciación acumulada $15 000 000. De acuerdo con la NIC 1, ¿cómo se presentan e interpretan en el Estado de Situación dichas cuentas?",
+    "o": [
+      "Activos fijos por $45 000 000 a un valor neto.",
+      "Activo fijos por $30 000 000 valor justo o actual.",
+      "Activos corrientes $45 000 000 a un valor razonable.",
+      "Activos no corrientes por $30 000 000 a un valor libro."
+    ]
+  },
+  {
+    "id": "tcn-2020-12",
+    "y": 2020,
+    "n": 12,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-12.webp"],
+    "v": "ok",
+    "s": "Observe la siguiente tabla con partidas para confeccionar estados financieros: Saldo inicial Periodo actual 01/01/2019 $55 515 276, Resultado Integral Ganancia (pérdida) -$6 820 363, Otro resultado Integral $7 603 316, Gasto por impuesto a las ganancias $4 166 949, Emisión de Patrimonio $10 415 639, Impuestos a las ganancias reembolsados -$10 856, Dividendos -$578 022, Incremento (disminución) por transferencias y otros cargos -$903 775. Según la información entregada, se debe confeccionar un Estado de Cambios en el Patrimonio, basado en las NIIF, ¿a cuánto asciende el Total de Cambios en Patrimonio al 31/12/2019?",
+    "o": ["$9 716 795", "$13 872 888", "$65 232 071", "$69 388 164"]
+  },
+  {
+    "id": "tcn-2020-13",
+    "y": 2020,
+    "n": 13,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-13.webp"],
+    "v": "ok",
+    "s": "Observe el siguiente Estado de Resultado en USD: Ventas 2018 $2 000 000 / 2017 $3 500 000; Costos variables de producción 2018 $800 000 / 2017 $1 400 000; Costos variables de comercialización 2018 $100 000 / 2017 $175 000; Margen de contribución 2018 $1 100 000 / 2017 $1 925 000; Costos fijos 2018 $(1 500 000) / 2017 $(1 500 000); Resultados antes de impuestos 2018 $(400 000) / 2017 $425 000. De acuerdo con los estados de resultados presentados, ¿cuál es el factor más relevante para explicar la pérdida del ejercicio 2018?",
+    "o": [
+      "Ventas.",
+      "Costos fijos.",
+      "Costos variables de producción.",
+      "Costos variables de no producción."
+    ]
+  },
+  {
+    "id": "tcn-2020-14",
+    "y": 2020,
+    "n": 14,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-14.webp"],
+    "v": "ok",
+    "s": "Observe el balance de comprobación y saldos de una empresa (cuentas: Activos Intangibles, Activos por Instrumentos Financieros, Capital, Costo de Ventas, Cuentas por Pagar, Depreciaciones, Deudores por Ventas, Efectivo, Existencias, Gastos Diferidos, Gastos por Servicios Básicos, Ingresos Diferidos, Propiedad Planta y Equipo, Remuneraciones, Terrenos, Utilidades Acumuladas, Ventas). ¿Cuáles son las cuentas que se deben considerar para la preparación del estado de resultados?",
+    "o": [
+      "Capital, Utilidades acumuladas.",
+      "Cuentas por pagar, Ingresos diferidos.",
+      "Costo de ventas, Depreciaciones, Gastos por servicios básicos, Remuneraciones, Ventas.",
+      "Activos intangibles, Activos por instrumentos financieros, Deudores por ventas, Efectivo, Existencias, Gastos diferidos, Propiedad, planta y equipo, Terrenos."
+    ]
+  },
+  {
+    "id": "tcn-2020-15",
+    "y": 2020,
+    "n": 15,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-15.webp"],
+    "v": "ok",
+    "s": "El saldo de la cuenta por cobrar de una empresa al 28/02/2019 es $0, y las ventas del mes de marzo fueron $1 234 657 099. Se sabe que la empresa trabaja sus ventas 2/3 al contado y 1/3 al crédito simple con periodos de crédito de 360 días para sus clientes. Por otra parte, se sabe que los cargos fueron $783 098 678 y los abonos $589 675 673 entre el 01/04/2019 y el 31/12/2019 en la cuenta por cobrar. Con respecto a la información anterior, ¿cuánto es el saldo de la cuenta por cobrar de la empresa a presentar en el Estado de Situación Financiera al 31/12/2019?",
+    "o": [
+      "Saldo deudor por $218 129 361",
+      "Saldo deudor por $604 975 371",
+      "Saldo acreedor por $218 129 361",
+      "Saldo acreedor por $604 975 371"
+    ]
+  },
+  {
+    "id": "tcn-2020-16",
+    "y": 2020,
+    "n": 16,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-16.webp"],
+    "v": "ok",
+    "s": "El asiento de apertura del año contable 2018 de una empresa tiene la siguiente información. Cuentas de Cargo: Banco $100 000, Clientes $100 000, Activo fijo $50 000, Comunicaciones $10 000. Cuentas de Abono: Proveedores $100 000, Capital $100 000, Utilidades acumuladas $60 000. ¿Qué cuenta no debe ser parte del asiento de apertura?",
+    "o": ["Capital.", "Proveedores.", "Comunicaciones.", "Utilidades acumuladas."]
+  },
+  {
+    "id": "tcn-2020-17",
+    "y": 2020,
+    "n": 17,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-17.webp"],
+    "v": "ok",
+    "s": "Una empresa presenta el siguiente detalle de las partidas que le permiten determinar el patrimonio para su estado de situación financiera al 31/12/2018: Capital al 31/12/2017 $625 000, Utilidad acumulada al 01/01/2018 $64 061, Utilidad del ejercicio al 31/12/2017 $23 200, Pérdida del ejercicio al 31/12/2018 $15 311. Según los antecedentes presentados, ¿cuál es el saldo de apertura contable al 01/01/2019 en la cuenta de Patrimonio?",
+    "o": [
+      "Saldo deudor por $696 950",
+      "Saldo deudor por $673 750",
+      "Saldo acreedor por $696 950",
+      "Saldo acreedor por $673 750"
+    ]
+  },
+  {
+    "id": "tcn-2020-18",
+    "y": 2020,
+    "n": 18,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-18.webp"],
+    "v": "ok",
+    "s": "Una empresa adquiere en enero de 2018 un vehículo a un costo de $10 000 000 al que se le asigna un valor residual de $0 y una vida útil de 10 años, y se le aplicará el método de revalorización para presentarlo en los estados financieros. Al 31 de diciembre de 2018, el valor razonable del vehículo es de $9 450 000. Al 31 de diciembre de 2019, el valor razonable es de $8 100 000. ¿Cuál es el monto de la depreciación de este vehículo al año 2019?",
+    "o": ["$900 000", "$945 000", "$1 000 000", "$1 050 000"]
+  },
+  {
+    "id": "tcn-2020-19",
+    "y": 2020,
+    "n": 19,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-19.webp"],
+    "v": "ok",
+    "s": "Una empresa que se dedica a la compra y venta de vehículos, al 31 de diciembre de 2016, mantiene en su inventario 20 unidades de camionetas que fueron adquiridas a $8 000 000 cada una y que están a la venta a un valor de $9 000 000 cada una. Se sabe además que, al vender una camioneta, se incurre en gastos directos por $250 000 (considerando todos los valores netos de IVA). De acuerdo con la NIC, ¿a qué valor unitario se deben presentar las camionetas en el balance general?",
+    "o": [
+      "A $8 000 000 cada una.",
+      "A $9 000 000 cada una.",
+      "A $8 750 000 cada una.",
+      "A $9 440 000 cada una."
+    ]
+  },
+  {
+    "id": "tcn-2020-20",
+    "y": 2020,
+    "n": 20,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-20.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes grupos de activos debe ser considerado en el cálculo del capital de trabajo?",
+    "o": [
+      "Ventas, otros ingresos de operación.",
+      "Activos financieros, existencias, impuestos por recuperar corrientes.",
+      "Propiedad, planta y equipos, activos intangibles, activos por impuestos diferidos.",
+      "Inversiones en filiales, inversiones en asociadas, inversiones en negocios conjuntos."
+    ]
+  },
+  {
+    "id": "tcn-2020-21",
+    "y": 2020,
+    "n": 21,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-21.webp"],
+    "v": "ok",
+    "s": "Observe el estado de situación al 31/12/2017 de una empresa: Activos Corrientes (Efectivo $8 789 000, Activos financieros corrientes $6 121 000, Deudores comerciales $23 940 000, Existencias $13 050 000, Activos por impuestos corrientes $1 260 000); Activos No Corrientes (Activos intangibles $12 500 000, Propiedades, plantas y equipos $63 110 000); Pasivos Corrientes (Otros pasivos financieros corrientes $6 360 000, Cuentas por pagar comerciales $15 622 000, Otras provisiones corto plazo $1 280 000, Pasivos por impuestos corrientes $3 520 000); Pasivos No Corrientes (Otros pasivos financieros no corrientes $31 280 000); Patrimonio (Capital emitido $50 000 000, Ganancias del ejercicio $20 708 000). ¿Cuál es el capital de trabajo neto de la empresa?",
+    "o": ["$26 378 000", "$28 638 000", "$51 888 000", "$70 708 000"]
+  },
+  {
+    "id": "tcn-2020-22",
+    "y": 2020,
+    "n": 22,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-22.webp"],
+    "v": "ok",
+    "s": "Observe la siguiente lista de cuentas y saldos de una empresa: Anticipo de Sueldos $750 000, Arriendos pagados por anticipo $800 000, Banco $2 000 000, Caja $4 500 000, Clientes $12 000 000, Cuentas por Pagar $987 000, Depósito a plazo fijo $1 000 000, Dividendos por cobrar $950 000, Documentos por cobrar Corto Plazo $6 900 000, Impuesto Renta retenido $540 000, IVA Débito Fiscal $850 000, Mercaderías $6 400 000, Multas por pagar $1 200 000, Proveedores $20 600 000, Remuneraciones por pagar $3 100 000, Tarjeta de crédito Corto Plazo $800 000. ¿Cuánto es el valor del capital de trabajo neto de la empresa?",
+    "o": ["$7 223 000", "$28 077 000", "$35 300 000", "$63 377 000"]
+  },
+  {
+    "id": "tcn-2020-23",
+    "y": 2020,
+    "n": 23,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-23.webp"],
+    "v": "ok",
+    "s": "Observe la siguiente tabla de flujos de un proyecto: Periodo 0: -$621 000; Periodo 1: $8 608 488; Periodo 2: $9 988 719; Periodo 3: $11 522 194; Periodo 4: $12 868 654. Si la tasa exigida al proyecto es el 12%, ¿cuál es el monto del VAN del proyecto?",
+    "o": ["$31 407 628", "$32 028 628", "$38 382 192", "$42 367 055"]
+  },
+  {
+    "id": "tcn-2020-24",
+    "y": 2020,
+    "n": 24,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-24.webp"],
+    "v": "ok",
+    "s": "Un proyecto presenta los siguientes flujos: Año 1 $120 000, Año 2 $360 000, Año 3 $480 000, Año 4 $720 000, Año 5 $960 000. Inversión inicial -$1 500 000. El flujo acumulado es: periodo 0 -$1 500 000, periodo 1 -$1 380 000, periodo 2 -$1 020 000, periodo 3 -$540 000, periodo 4 $180 000, periodo 5 $1 140 000. De acuerdo con la información entregada, ¿cuál es el número de trimestres necesarios para recuperar la inversión (Payback)?",
+    "o": ["3,75", "4", "15", "16"]
+  },
+  {
+    "id": "tcn-2020-25",
+    "y": 2020,
+    "n": 25,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-25.webp"],
+    "v": "ok",
+    "s": "Una empresa ha definido la siguiente política de crédito para aplicarla a sus ventas, según monto de ventas (IVA incluido) y plazo solicitado, con porcentaje de pago al contado e interés mensual. Esta política se usa con clientes de mínimo un año de antigüedad; para clientes con menos de un año se agrega 0,1% a la tasa de interés mensual. Un cliente ha comprado $4 700 000 más IVA, es cliente de la empresa hace 4 meses, y ha solicitado pagar a 90 días. ¿Qué porcentaje debe pagar al contado y qué tasa de interés tendría que aplicársele a este cliente?",
+    "o": [
+      "15% de adelanto e interés del 0,55%",
+      "15% de adelanto e interés del 0,65%",
+      "20% de adelanto e interés del 0,75%",
+      "20% de adelanto e interés del 0,85%"
+    ]
+  },
+  {
+    "id": "tcn-2020-26",
+    "y": 2020,
+    "n": 26,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-26.webp"],
+    "v": "ok",
+    "s": "El deudor de una empresa no ha pagado una de las cuotas que le correspondía sobre una venta por $10 000 000 que se acordó pagar en 6 cuotas mensuales de $1 722 454, al 12% de interés anual. El cliente no pagó la cuota n°5, que se compone de una amortización de capital de $1 690 225 e interés de $32 229, por lo que al momento de ir a cancelar la 6° cuota, se le cobrará el interés penal de 2% mensual. ¿Cuál es el monto de los intereses penales por cobrar al cliente?",
+    "o": ["$32 229", "$33 804", "$34 449", "$68 898"]
+  },
+  {
+    "id": "tcn-2020-27",
+    "y": 2020,
+    "n": 27,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-27.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el documento emitido por el proveedor donde se pactan comercialmente las condiciones de compra?",
+    "o": ["Factura.", "Cotización.", "Nota de Venta.", "Orden de Pedido."]
+  },
+  {
+    "id": "tcn-2020-28",
+    "y": 2020,
+    "n": 28,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-28.webp"],
+    "v": "ok",
+    "s": "En una librería, se compra mercadería correspondiente a cuadernos, lápices de pasta y resmas de papel tamaño carta, con factura al crédito simple. ¿Cómo debe quedar registrada la transacción de dichos productos?",
+    "o": [
+      "Clientes, Ventas, IVA Débito fiscal.",
+      "Clientes, Mercaderías, IVA Débito fiscal.",
+      "Mercaderías, IVA Crédito fiscal, Proveedores.",
+      "Útiles de Oficina, IVA Débito fiscal, Proveedores."
+    ]
+  },
+  {
+    "id": "tcn-2020-29",
+    "y": 2020,
+    "n": 29,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-29.webp"],
+    "v": "ok",
+    "s": "Una empresa fabrica un producto único y utiliza 2 kg de materia prima por cada unidad. Debe entregar 2 000 unidades mensuales durante el segundo semestre de 2019. Actualmente compra la materia prima a $2 500 el kilo más $5 de transporte por kilo. Busca alternativas: comprar la mitad a otro proveedor a $2 200 la unidad con transporte total de $3 700 000 (la diferencia al proveedor actual); importar a $1 800 la unidad más 25% de internación y $6 200 000 de transporte total; o comprar el producto terminado a un distribuidor a $3 000 con 14,5% de descuento. ¿Cuál es la opción más conveniente para la empresa desde el punto de vista económico?",
+    "o": [
+      "Importar la materia prima.",
+      "Comprar al distribuidor mayorista.",
+      "Continuar exclusivamente con el proveedor actual.",
+      "Complementar el proveedor secundario con el actual."
+    ]
+  },
+  {
+    "id": "tcn-2020-30",
+    "y": 2020,
+    "n": 30,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-30.webp"],
+    "v": "ok",
+    "s": "Un supermercado debe suscribir un contrato con una empresa que le proveerá de personal para las cajas, en un fin de semana que se prevé con muchos clientes. El personal a cargo de las cajas será supervisado por jefes de caja del supermercado. De acuerdo con las características del trabajo que desarrollarán estos funcionarios, ¿qué tipo de contrato debe firmar el supermercado con la otra empresa?",
+    "o": [
+      "Contrato de servicios a honorarios.",
+      "Contrato de suministro de trabajadores.",
+      "Contrato de asesoría en recursos humanos.",
+      "Contrato de subcontratación de trabajadores."
+    ]
+  },
+  {
+    "id": "tcn-2020-31",
+    "y": 2020,
+    "n": 31,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-31.webp"],
+    "v": "ok",
+    "s": "Una persona presta servicios a una entidad de forma independiente; una vez finalizada la asesoría se le solicita firmar documentación para liberar el pago correspondiente. ¿Cuál es el documento que debe firmar?",
+    "o": [
+      "Orden de Compra.",
+      "Boleta de Honorarios.",
+      "Contrato de Honorarios.",
+      "Contrato de Confidencialidad."
+    ]
+  },
+  {
+    "id": "tcn-2020-32",
+    "y": 2020,
+    "n": 32,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-32.webp"],
+    "v": "ok",
+    "s": "El Código del Trabajo establece un límite para efectos de retenciones de sumas destinadas a pagos de cualquier naturaleza, ¿cuál es el tope que puede imputarse en una remuneración?",
+    "o": ["15%", "17%", "25%", "30%"]
+  },
+  {
+    "id": "tcn-2020-33",
+    "y": 2020,
+    "n": 33,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-33.webp"],
+    "v": "ok",
+    "s": "Una empresa requiere determinar la gratificación legal según el artículo 50 del Código del Trabajo. ¿Qué dato se necesita para calcular el máximo que señala esta norma?",
+    "o": ["Sueldo base.", "Sueldo mínimo.", "Tope imponible.", "Remuneración imponible."]
+  },
+  {
+    "id": "tcn-2020-34",
+    "y": 2020,
+    "n": 34,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-34.webp"],
+    "v": "ok",
+    "s": "Lea el extracto del siguiente finiquito que fue devuelto para revisión, por una inconsistencia en el monto de pago: trabajador prestó servicios desde el 15 de agosto de 2018 hasta el 15 de agosto de 2019, contrato terminado por Art. 159 N°4. Se declaró recibir $215 411 por Monto por Días Feriados, con Indemnización por despido sin Aviso Previo e Indemnización Mes por Año en $0. Si el trabajador fue contratado por una jornada de lunes a sábado, con un sueldo imponible de $430 821, y hasta la fecha de despido solo ha tomado 3 días de feriado legal, ¿cuál es el valor correcto total a pagar?",
+    "o": ["$172 328", "$201 050", "$229 771", "$258 493"]
+  },
+  {
+    "id": "tcn-2020-35",
+    "y": 2020,
+    "n": 35,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-35.webp"],
+    "v": "ok",
+    "s": "Un contador presenta el finiquito de un trabajador de casa particular, por la causal del artículo 159:1, Mutuo acuerdo de las partes. Los ítems del finiquito contemplan: Remuneración del mes, Cotizaciones previsionales del mes (AFP, AFC, FONASA, Indemnización Obligatoria 4,11%), Movilización, Vacaciones acumuladas pendientes, Horas extraordinarias del mes, Indemnización por años de servicio. ¿Cuál de los conceptos señalados no corresponde ser declarado en el finiquito del trabajador?",
+    "o": [
+      "Horas extraordinarias del mes.",
+      "Vacaciones acumuladas pendientes.",
+      "Indemnización por años de servicio.",
+      "Cotización de Indemnización Obligatoria (4,11%)."
+    ]
+  },
+  {
+    "id": "tcn-2020-36",
+    "y": 2020,
+    "n": 36,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-36.webp"],
+    "v": "ok",
+    "s": "Una empresa ha realizado la importación de un automóvil, cuyo valor FOB es USD 50 000. Adicionalmente, ha contratado los servicios de traslado y seguro internacional por USD 4 400. Considerando que existe un tratado que rebaja la tasa de ad-valorem a 6%, ¿cuánto debería pagar por concepto de tributos?",
+    "o": ["USD 3 000", "USD 3 264", "USD 13 600", "USD 14 220"]
+  },
+  {
+    "id": "tcn-2020-37",
+    "y": 2020,
+    "n": 37,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-37.webp"],
+    "v": "ok",
+    "s": "Una empresa realiza una importación desde Uruguay, amparada por el TLC con el Mercosur, entregando al despachante de aduanas: Invoice 254 CIF US$10 000, Póliza de seguros por US$350, CRT US$2 000. ¿Cuál es el valor de los gravámenes que se deben cancelar al ingresar a Chile?",
+    "o": ["US$1 900", "US$2 014", "US$2 280", "US$2 416"]
+  },
+  {
+    "id": "tcn-2020-38",
+    "y": 2020,
+    "n": 38,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-38.webp"],
+    "v": "ok",
+    "s": "Se interna un cargamento de fruta de 100 kg desde un país con el cual se ha firmado un tratado de libre comercio, cuyos antecedentes son: Valor FOB US$1 000, Seguro 2%, Flete US$200, Gastos de manipulación en el puerto de llegada US$80, Flete interno $30 000, US$1=$700. ¿Cuál es el costo por kilo de este cargamento?",
+    "o": ["$8 497", "$9 100", "$9 400", "$11 023"]
+  },
+  {
+    "id": "tcn-2020-39",
+    "y": 2020,
+    "n": 39,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-39.webp"],
+    "v": "ok",
+    "s": "Una empresa inicia actividades el 01 de julio de 2018, se acoge al régimen del artículo 14 TER de la Ley de Renta. Al cierre de julio de 2018 presenta: Ventas con boletas Neto $200 000 IVA $38 000; Ventas con factura nacional Neto $1 300 000 IVA $247 000; Compras Neto $350 000 IVA $66 500. ¿Cuánto es el valor total a pagar en Formulario 29?",
+    "o": ["$218 500", "$222 250", "$233 500", "$285 000"]
+  },
+  {
+    "id": "tcn-2020-40",
+    "y": 2020,
+    "n": 40,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-40.webp"],
+    "v": "ok",
+    "s": "Se revisa el formulario 29 presentado por una empresa al SII, encontrándose información errónea en el recuadro 3 Impuesto a la Renta DL 824/74: Línea 52 declarada $3 500 000, Línea 53 declarada $600 000. El registro contable de la empresa señala: Honorarios $20 000 000, Honorarios por pagar $31 500 000, Impuesto renta retenidos $4 100 000, Honorarios a directores y consejeros $15 000 000, Sueldos del mes $7 500 000. ¿Cuál es el monto correcto de las líneas N° 52 y 53 del formulario 29?",
+    "o": [
+      "Línea 52: $2 000 000, Línea 53: $1 100 000",
+      "Línea 52: $2 000 000, Línea 53: $1 500 000",
+      "Línea 52: $3 150 000, Línea 53: $0",
+      "Línea 52: $3 500 000, Línea 53: $0"
+    ]
+  },
+  {
+    "id": "tcn-2020-41",
+    "y": 2020,
+    "n": 41,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-41.webp"],
+    "v": "ok",
+    "s": "Un profesional recibirá un monto líquido de $12 000 000 anuales, para los años 2022 y 2023. ¿Cuánto será la retención por honorarios que deberá realizar la empresa a la que prestó servicios, en cada uno de los años respectivamente?",
+    "o": [
+      "Retención honorarios 2022, $1 333 333 y Retención honorarios 2023, $1 445 378",
+      "Retención honorarios 2022, $1 445 378 y Retención honorarios 2023, $1 559 322",
+      "Retención honorarios 2022, $1 559 322 y Retención honorarios 2023, $1 675 214",
+      "Retención honorarios 2022, $1 675 214 y Retención honorarios 2023, $1 793 103"
+    ]
+  },
+  {
+    "id": "tcn-2020-42",
+    "y": 2020,
+    "n": 42,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-42.webp"],
+    "v": "ok",
+    "s": "Un contribuyente declaró el Formulario 29 del periodo tributario junio 2018, pero no incluyó el remanente de IVA crédito fiscal determinado de $1 205 624 del mes de mayo. De acuerdo con la normativa vigente, ¿cuál es el monto que debería incluirse como Remanente Crédito Fiscal en el mes junio en el Formulario 29, considerando la tabla de UTM (abril $47 300, mayo $47 396, junio $47 538, julio $47 681)?",
+    "o": ["$1 205 624", "$1 209 251", "$1 209 367", "$1 211 665"]
+  },
+  {
+    "id": "tcn-2020-43",
+    "y": 2020,
+    "n": 43,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-43.webp"],
+    "v": "ok",
+    "s": "Un contribuyente que presentó término de giro el 30 de junio de 2015 (que en su momento fue recibido por el SII) es citado para una revisión, producto de que se detectó una inconsistencia en el uso de créditos de sus activos fijos, lo que no fue declarado a la hora de realizar el trámite. El contribuyente indica que no debe asistir, debido a que su obligación con el SII ha prescrito. Con respecto a lo anterior, ¿cuál es el plazo de prescripción para este caso?",
+    "o": ["3 años.", "5 años.", "6 años.", "10 años."]
+  },
+  {
+    "id": "tcn-2020-44",
+    "y": 2020,
+    "n": 44,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-44.webp"],
+    "v": "ok",
+    "s": "Según el flujo definido por el SII para la obtención de Rol Único Tributario de empresas, vía internet, ¿cuál es el paso posterior a Ingresar información de Escritura y Registro de Comercio?",
+    "o": [
+      "Ingresar Socios.",
+      "Obtención de RUT.",
+      "Ingresar las direcciones.",
+      "Ingresar los Representantes Legales."
+    ]
+  },
+  {
+    "id": "tcn-2020-45",
+    "y": 2020,
+    "n": 45,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-45.webp"],
+    "v": "ok",
+    "s": "Un gerente general ha decidido intentar aumentar los ingresos de la empresa que administra, a través de la incursión en cinco actividades distintas. Para esto, solicitará realizar una ampliación de giro. ¿Cuáles son los formularios necesarios para realizar esta presentación al SII de manera presencial?",
+    "o": ["3238 y 2667", "3238 y 3230", "3239 y 1816", "3239 y 4416"]
+  },
+  {
+    "id": "tcn-2020-46",
+    "y": 2020,
+    "n": 46,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-46.webp"],
+    "v": "ok",
+    "s": "Chile durante la última década se ha desafiado por incorporar las energías renovables a la matriz energética para lograr una mayor representatividad de ellas. Frente a este desafío, ¿cuál sería una desventaja de la energía geotérmica?",
+    "o": [
+      "Ocupa grandes extensiones de terreno.",
+      "Necesita de un lugar seguro para su almacenamiento.",
+      "Representa un peligro para la fauna de aves de la zona.",
+      "Tiene riesgo de contaminación de aguas con metales tóxicos."
+    ]
+  },
+  {
+    "id": "tcn-2020-47",
+    "y": 2020,
+    "n": 47,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-47.webp"],
+    "v": "ok",
+    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013). ¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
+    "o": [
+      "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
+      "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
+      "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
+      "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
+    ]
+  },
+  {
+    "id": "tcn-2020-48",
+    "y": 2020,
+    "n": 48,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-48.webp"],
+    "v": "ok",
+    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que la jerarquía en el manejo de los residuos es una pirámide invertida con cinco elecciones en orden: prevención en la generación de residuos, valorización (preparación para la reutilización), reciclaje, valorización energética, y eliminación. Basado en este principio, los estudiantes de un liceo técnico profesional han presentado cuatro prácticas. Según la pirámide invertida del manejo de residuos descrita, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
+    "o": [
+      "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
+      "Implementar un banco de préstamo de textos escolares para todos los niveles.",
+      "Asociarse con el servicio técnico de la ciudad para reparar los equipos del liceo.",
+      "Generar un banco de materiales que sea compartido por todo el curso, en vez de que se haga por estudiante."
+    ]
+  },
+  {
+    "id": "tcn-2020-49",
+    "y": 2020,
+    "n": 49,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-49.webp"],
+    "v": "ok",
+    "s": "Un docente sale en su hora de colación a pagar unas cuentas, y además aprovecha este tiempo para almorzar con un amigo. Cuando decide regresar al colegio, se da cuenta que está más de media hora atrasado. Por lo que se va corriendo y sufre un accidente en el trayecto; llama al jefe de UTP quien le indica que realice la denuncia y se dirija a la mutual más cercana. Se dirige directamente a la mutual, donde relata los hechos y es atendido, pero le informan que su seguro fue rechazado y que debe pagar la atención médica. Según lo establecido en la normativa sobre accidentes laborales, ¿cuál de las siguientes situaciones generó el rechazo del pago del seguro?",
+    "o": [
+      "Realizar trámites en horario de trabajo.",
+      "Duración del trayecto superior al habitual.",
+      "No contar con el parte policial del accidente.",
+      "Comer fuera de las dependencias de la empresa."
+    ]
+  },
+  {
+    "id": "tcn-2020-50",
+    "y": 2020,
+    "n": 50,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-50.webp"],
+    "v": "ok",
+    "s": "Luego de un sismo de alta magnitud, se informa alerta de tsunami en una localidad costera. Según las recomendaciones de la ONEMI frente a una alerta de tsunami, ¿qué acción deben realizar los encargados de seguridad de un establecimiento educacional que esté ubicado en esta localidad?",
+    "o": [
+      "Instruir el retorno de los estudiantes a sus hogares.",
+      "Conducir a los estudiantes al punto de encuentro familiar.",
+      "Conducir a los estudiantes al área segura definida por la autoridad.",
+      "Dirigir a los estudiantes hacia un área en altura en el establecimiento."
+    ]
+  },
+  {
+    "id": "tcn-2020-51",
+    "y": 2020,
+    "n": 51,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-51.webp"],
+    "v": "ok",
+    "s": "Observe la siguiente señalética: un ícono de puerta con persona saliendo, tachado con un círculo rojo/gris (señal de prohibición). Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
+    "o": [
+      "No ingresar.",
+      "Vía sin salida.",
+      "No correr en pasillos.",
+      "Salida de emergencia prohibida / no utilizar como salida."
+    ]
+  },
+  {
+    "id": "tcn-2020-52",
+    "y": 2020,
+    "n": 52,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-52.webp"],
+    "v": "ok",
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo. ¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "o": [
+      "Un tablero virtual para compartir enlaces como Symbaloo.",
+      "Una aplicación para hacer lluvias de ideas como Stormboard.",
+      "Un servicio de almacenamiento de datos en línea como Google Drive.",
+      "Un sitio para intercambiar opiniones de forma visual como Marqueed."
+    ]
+  },
+  {
+    "id": "tcn-2020-53",
+    "y": 2020,
+    "n": 53,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-53.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "o": [
+      "Ejecutar un diagnóstico escolar.",
+      "Efectuar una contextualización curricular.",
+      "Formalizar el proceso de gestión curricular.",
+      "Realizar un análisis comprensivo del currículum."
+    ]
+  },
+  {
+    "id": "tcn-2020-54",
+    "y": 2020,
+    "n": 54,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-54.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿qué acción de los docentes corresponde a un nivel micro de la gestión curricular?",
+    "o": [
+      "Realizar la contextualización didáctica.",
+      "Definir indicadores de calidad educativa.",
+      "Elaborar planes y programas propios del establecimiento.",
+      "Diseñar proyectos de mejoramiento educativo para el liceo."
+    ]
+  },
+  {
+    "id": "tcn-2020-55",
+    "y": 2020,
+    "n": 55,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-55.webp"],
+    "v": "ok",
+    "s": "Según lo establecido en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿en cuál de las siguientes acciones implementadas por un establecimiento se está aplicando el principio curricular de pertinencia?",
+    "o": [
+      "Priorización de la implementación de determinados módulos del programa siguiendo el PEI.",
+      "Organización de los módulos desde lo más introductorio a lo más cercano al mundo productivo.",
+      "Elaboración de un proyecto de articulación con un centro de formación técnica de nivel superior.",
+      "Análisis de la coherencia entre las demandas de los estudiantes y las necesidades del entorno productivo."
+    ]
+  },
+  {
+    "id": "tcn-2020-56",
+    "y": 2020,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-56.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente competencia laboral: 'Desarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.' ¿A qué dimensión de la competencia corresponde la parte subrayada ('adaptándose a un contexto cambiante, integral y sistémico')?",
+    "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."]
+  },
+  {
+    "id": "tcn-2020-57",
+    "y": 2020,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-57.webp"],
+    "v": "ok",
+    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
+    "o": [
+      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
+      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
+      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
+      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
+    ]
+  },
+  {
+    "id": "tcn-2020-58",
+    "y": 2020,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-58.webp"],
+    "v": "ok",
+    "s": "El docente de una especialidad de EMTP decide trabajar un aprendizaje del módulo común de Emprendimiento y empleabilidad. En clase, comunica a los estudiantes que, reunidos en grupos, deberán elaborar una propuesta para crear una organización sindical, en un proyecto de todo un mes, con tiempo para revisar normativas, consultar a trabajadores y elaborar una propuesta acorde al contexto laboral que elijan. Considerando el tipo de evidencia que tendrá que obtener el docente del proceso realizado por los estudiantes, ¿cuál sería el instrumento de evaluación más adecuado para aplicar?",
+    "o": [
+      "Entrevista oral.",
+      "Pauta de cotejo.",
+      "Cuestionario escrito.",
+      "Prueba de conocimientos."
+    ]
+  },
+  {
+    "id": "tcn-2020-59",
+    "y": 2020,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-59.webp"],
+    "v": "ok",
+    "s": "Un liceo que imparte distintas especialidades de EMTP decide realizar consultas al sector productivo local y regional para contextualizar los objetivos de aprendizaje que se plantean en las Bases Curriculares. Respecto de la contextualización, ¿cuál es la información que puede aportar el sector productivo en estas consultas?",
+    "o": [
+      "Sobre los recursos de enseñanza que ofrece el entorno productivo del establecimiento.",
+      "Sobre las habilidades que deben desarrollar los estudiantes para ingresar a trabajar en una empresa local.",
+      "Sobre los desafíos que enfrenta la comunidad y a los que los estudiantes pueden aportar con sus conocimientos.",
+      "Sobre el equipamiento que requiere el establecimiento para desarrollar sus procesos de enseñanza aprendizaje."
+    ]
+  },
+  {
+    "id": "tcn-2020-60",
+    "y": 2020,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2020-60.webp"],
+    "v": "ok",
+    "s": "Según las sugerencias establecidas en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál de las siguientes acciones forma parte del análisis didáctico de los módulos?",
+    "o": [
+      "Seleccionar los objetivos genéricos que se vinculan con los aprendizajes esperados a trabajar.",
+      "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar.",
+      "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
+      "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
+    ]
   }
 ]

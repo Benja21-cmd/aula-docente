@@ -55,7 +55,7 @@ describe("Specialty content", () => {
       // Mecánica de Aeronaves solo cuenta con pruebas oficiales hasta el año 2021.
       // Contabilidad: por ahora están cargadas las pruebas 2017 y 2018.
       expect(c.anios.at(-1)).toBe(
-        prefijo === "mte" ? 2022 : prefijo === "mae" ? 2021 : prefijo === "tcn" ? 2019 : 2024,
+        prefijo === "mte" ? 2022 : prefijo === "mae" ? 2021 : prefijo === "tcn" ? 2020 : 2024,
       );
       expect(c.specialty?.resumen).toEqual({
         preguntas: c.puntuables.length,
