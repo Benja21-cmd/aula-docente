@@ -17,8 +17,8 @@ total). Las pruebas de 2022 y 2023 tienen 42 preguntas oficiales cada una (no 60
 | 2023 | 42        | 0                           |
 | 2024 | 60        | 1                           |
 
-Las claves oficiales se mantienen tal cual figuran en la planilla/PDF del Ministerio; no se cambió
-ninguna.
+Las claves oficiales se mantienen tal cual figuran en la planilla/PDF del Ministerio, salvo la
+corrección de 2018-47 (ver Limitaciones).
 
 ## Cómo se cargó
 
@@ -57,14 +57,18 @@ Falta una auditoría pregunta por pregunta de esta clasificación.
 
 ## Limitaciones y pendientes
 
-- **Sin explicaciones todavía.** La especialidad queda con `explicaciones: false` en `registro.ts`:
-  las 444 preguntas tienen banco, imágenes y clave, pero no el desarrollo paso a paso. Se agregarán en
-  una carga posterior, específicalidad por sí sola, siguiendo el mismo proceso que las demás
-  especialidades ya explicadas.
+- **Explicaciones completadas (2026-12-15).** Los 8 años (2017–2024, 444 preguntas) tienen explicación
+  paso a paso y la especialidad quedó con `explicaciones: true` en `registro.ts`. Las pruebas de 2020 y
+  2021 son la misma prueba, y 2022 y 2023 comparten varias preguntas idénticas: en esos casos se reutilizó
+  la explicación de la pregunta equivalente.
+- **Corrección de clave:** `agag-2018-47` pasó de D a C. El símbolo del enunciado corresponde a residuos
+  biológicos infecciosos y no a radiactivos como indica la planilla; quedó anotado en `obs`.
+- **Preguntas "Marcadas para revisión"** (la explicación sigue la clave oficial pero la alternativa es
+  discutible): 2017-43, 2017-49, 2018-09, 2019-48, 2020-27, 2020-57 y 2024-45 (el calcio foliar figura
+  suficiente en la tabla; se explicó por el nitrógeno bajo).
 - Los ejes de `areas.ts` se definieron a partir del temario oficial 2026 del CPEIP, agrupando sus 11
   dominios en 7 ejes; esta agrupación es una propuesta razonable, no una clasificación oficial, y
   puede ajustarse.
 - 42 preguntas en modo imagen y 28 con alternativas posiblemente mezcladas quedan pendientes de
   transcripción/corrección manual (detalle arriba).
-- No se intentó resolver dudas de clave: se tomó siempre la clave oficial de la planilla/PDF/Excel
-  correspondiente.
+- Salvo la corrección de 2018-47, se tomó siempre la clave oficial de la planilla/PDF/Excel.
