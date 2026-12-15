@@ -4274,6 +4274,146 @@ AREAS_EBS["contabilidad-tp"] = [
   ENSENANZA("Contabilidad"),
 ];
 
+AREAS_EBS["muebles-terminaciones-madera-tp"] = [
+  {
+    id: "logistica-abastecimiento",
+    nombre: "Logística de abastecimiento, almacenaje y despacho",
+    corto: "Logística",
+    descripcion:
+      "Recepción, almacenaje y prevención de defectos en insumos madereros y no madereros, y control de productos y despacho.",
+    hue: 25,
+    icono: "truck",
+    temario: [
+      {
+        titulo: "Dominio 1.1 · Logística y prevención de defectos y daños en los insumos",
+        items: [
+          "Identificar técnicas y procedimientos de recepción y registro de almacenaje, manual o mediante software de control, según el tipo de insumo y proceso productivo.",
+          "Seleccionar métodos de almacenaje para distintos tipos de madera e insumos no madereros según sus características y normativa de seguridad.",
+          "Reconocer normativa de calidad y medioambiente vigente respecto a los procesos de almacenaje.",
+          "Identificar métodos de prevención de defectos en la madera.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.2 · Control de productos y despacho",
+        items: [
+          "Reconocer el contenido de una orden de entrega y características del control de inventario.",
+          "Distinguir tipos de embalaje, rotulado y etiquetado para productos despachados.",
+          "Identificar sistemas métricos de comercialización de madera para la fabricación de muebles y estructuras.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "caracteristicas-madera",
+    nombre: "Características constitutivas de la madera",
+    corto: "La madera",
+    descripcion:
+      "Características morfológicas, anisotropía, contenido de humedad y normativa vigente sobre madera aserrada.",
+    hue: 140,
+    icono: "flask",
+    temario: [
+      {
+        titulo: "Dominio 2.1 · Análisis de madera para la fabricación de muebles y estructuras",
+        items: [
+          "Identificar las características morfológicas de diferentes maderas comerciales.",
+          "Distinguir el comportamiento de piezas de madera con base en la anisotropía del material.",
+          "Identificar procedimientos e instrumentos para examinar el contenido de humedad de piezas de madera.",
+          "Identificar las normativas vigentes sobre madera aserrada relacionadas con la fabricación de muebles y estructuras.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "diseno-planos",
+    nombre: "Diseños y planos de carpintería, muebles y estructuras",
+    corto: "Planos",
+    descripcion:
+      "Lectura e interpretación de diseños y planos de muebles y estructuras de madera, escalas y software especializado.",
+    hue: 250,
+    icono: "compass",
+    temario: [
+      {
+        titulo: "Dominio 3.1 · Lectura e interpretación de diseños y planos",
+        items: [
+          "Interpretar diseños y planos, de forma manual o mediante software especializado, de diversas vistas de muebles y estructuras de madera.",
+          "Interpretar unidades de medida e intercambiar desde el sistema métrico decimal al anglosajón y viceversa.",
+          "Identificar la conversión de dimensiones a escala en medidas reales, según plano elaborado en software especializado.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "produccion-instalacion",
+    nombre: "Producción e instalación de muebles y estructuras",
+    corto: "Producción",
+    descripcion:
+      "Fabricación, armado e instalación y terminaciones de muebles y estructuras de madera, manejo de máquinas y herramientas, y cubicación.",
+    hue: 10,
+    icono: "clipboard",
+    temario: [
+      {
+        titulo: "Dominio 4.1 · Fabricación de muebles y estructuras de madera",
+        items: [
+          "Seleccionar piezas, insumos y herramientas para fabricar, armar e instalar muebles y estructuras de madera.",
+          "Identificar los procedimientos para la construcción, armado e instalación de muebles y estructuras de madera.",
+          "Identificar medidas de seguridad para el trabajador durante el proceso de fabricación.",
+          "Seleccionar elementos y herramientas para realizar terminaciones (pinturas, barniz, lijado, pulido, teñido, entre otros).",
+        ],
+      },
+      {
+        titulo: "Dominio 4.2 · Manejo de máquinas, equipos y herramientas para mueblería",
+        items: [
+          "Identificar máquinas, equipos y herramientas usadas en el proceso de producción, según su funcionalidad.",
+          "Identificar partes y piezas principales de máquinas y herramientas.",
+          "Identificar medidas de seguridad en la manipulación de maquinaria y herramientas.",
+          "Seleccionar técnicas de mantención y/o reparación de máquinas, equipos y herramientas.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.3 · Cubicación para la fabricación de muebles y estructuras",
+        items: [
+          "Cubicar el material para la producción de muebles y estructuras en madera.",
+          "Seleccionar instrumentos de medición según el tipo de producto a cubicar.",
+          "Identificar procedimientos de medición lineal y volumétrica conforme a diversos sistemas.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "sustentabilidad-tic",
+    nombre: "Sustentabilidad, seguridad y TIC",
+    corto: "Sustentabilidad",
+    descripcion:
+      "Sustentabilidad ambiental, seguridad y disposición al trabajo, y uso de tecnologías de la información en la especialidad de Muebles y Terminaciones en Madera.",
+    hue: 180,
+    icono: "shield",
+    temario: [
+      {
+        titulo: "Dominio 5.1 · Sustentabilidad ambiental en la especialidad",
+        items: [
+          "Identificar principios de eficiencia energética y uso eficiente de recursos y materias primas.",
+          "Identificar buenas prácticas en el manejo de desechos y residuos, y normativa ambiental.",
+        ],
+      },
+      {
+        titulo: "Dominio 5.2 · Disposición al trabajo en la especialidad",
+        items: [
+          "Seleccionar acciones para orientar tareas prolijas y cumplimiento de estándares de calidad.",
+          "Identificar oportunidades de trabajo en equipo y problemas en contextos laborales y productivos.",
+        ],
+      },
+      {
+        titulo: "Dominio 5.3 · Uso de TIC en la especialidad",
+        items: [
+          "Seleccionar herramientas tecnológicas pertinentes al objetivo de aprendizaje técnico.",
+          "Seleccionar herramientas de colaboración y comunicación en línea.",
+        ],
+      },
+    ],
+  },
+  ENSENANZA("Muebles y Terminaciones en Madera"),
+];
+
 for (const [id, temario] of Object.entries(TEMARIOS_ESPECIAL)) {
   AREAS_EBS[id] = ejesEspecial(temario);
 }
