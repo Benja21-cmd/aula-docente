@@ -3631,7 +3631,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-11.webp"],
-    "s": "Un cultivo de trigo candeal tuvo 335 espigas/m?, con 44 granos en promedio por espiga y el peso de mil granos de 55 g.\nSi el rendimiento estimado fue 77,99 qqm/ha, ¿cuál fue el porcentaje de granos llenos por espiga?",
+    "s": "Un cultivo de trigo candeal tuvo 335 espigas/m², con 44 granos en promedio por espiga y el peso de mil granos de 55 g.\nSi el rendimiento estimado fue 77,99 qqm/ha, ¿cuál fue el porcentaje de granos llenos por espiga?",
     "o": ["56,4%", "70,5%", "80,0%", "96,2%"],
     "v": "ok"
   },
@@ -4812,7 +4812,7 @@
       "Temperatura en rango de 25 a 33 *C, 3 dS/m de CE y riegos profundos.",
       "Temperatura en rango de 8 a 12 *C, 2,5 dS/m de CE y protegidos del sol.",
       "Temperatura en rango de 18 a 24 *C, 1,5 dS/m de CE y siembra en línea.",
-      "Temperatura en rango de 28 a 30 *C, 4 dS/m de CE y más de 20 g de semilla por m?."
+      "Temperatura en rango de 28 a 30 *C, 4 dS/m de CE y más de 20 g de semilla por m²."
     ],
     "v": "ok"
   },
@@ -5341,7 +5341,7 @@
       "Temperatura en rango de 25 a 33 *C; 3 dS/m de CE y riegos profundos.",
       "Temperatura en rango de 8 a 12 *C; 2,5 dS/m de CE y protegidos del sol.",
       "Temperatura en rango de 18 a 24 *C; 1,5 dS/m de CE y siembra en línea.",
-      "Temperatura en rango de 28 a 30 *C; 4 dS/m de CE y más de 20 g de semilla por m?."
+      "Temperatura en rango de 28 a 30 *C; 4 dS/m de CE y más de 20 g de semilla por m²."
     ],
     "v": "ok"
   },

@@ -4356,18 +4356,9 @@
     "y": 2022,
     "n": 31,
     "a": "diseno-patronaje",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-31.webp"],
-    "pre": "Observe las siguientes imágenes que corresponden a un requerimiento realizado y al molde de un producto:",
-    "s": "Detalle de correspondencia de las piezas y cortes a realizar:\nPieza 1: delantero, cortar 2 veces (encarados) y afinar el lado izquierdo.\nPieza 2: espalda, cortar 2 veces (encarados).\nPieza 3: cinturilla, cortar 2 veces de género y 2 de entretela (encarados).\nPieza 4: corte bolsillo, cortar 2 veces (encaradas).\nPieza 5: remate abertura bolsillo, cortar 2 veces de género y 2 de entretela (encarados).\nPieza 6: remate de la cremallera, cortar 1 vez.\nPieza 7: remate de bolsillo espalda, cortar 2 veces.\nPieza 8: fondo de bolsillo, cortar 2 veces de forro (encarados).\nPieza 9: vivo bolsillo espalda, cortar 2 veces de género y 2 de entretela (encarados).\nPieza 10: pasadores, cortar 1 vez.\n\nSegún la imagen presentada del pantalón, se deben hacer algunas adecuaciones y correcciones en el molde de acuerdo al despiece. ¿Cuál es la corrección que se debe realizar al molde base considerando el despiece del molde del pantalón?",
-    "o": [
-      "En la pieza 6 se debe colocar: cortar 2 veces.",
-      "Se debe cambiar el tipo de bolsillo a diagonal o argentino.",
-      "En piezas 1 y 2 se debe afinar el bajo desde el muslo, en sus costados.",
-      "En la pieza 2 se debe colocar: cortar 1 vez (ya que se debe afinar la entrepierna)."
-    ],
-    "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2022-31.webp"],
     "v": "ok"
   },
   {
@@ -4929,18 +4920,9 @@
     "y": 2023,
     "n": 31,
     "a": "diseno-patronaje",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-31.webp"],
-    "pre": "Observe las siguientes imágenes que corresponden a un requerimiento realizado y al molde de un producto:",
-    "s": "Detalle de correspondencia de las piezas y cortes a realizar:\nPieza 1: delantero, cortar 2 veces (encarados) y afinar el lado izquierdo.\nPieza 2: espalda, cortar 2 veces (encarados).\nPieza 3: cinturilla, cortar 2 veces de género y 2 de entretela (encarados).\nPieza 4: corte bolsillo, cortar 2 veces (encaradas).\nPieza 5: remate abertura bolsillo, cortar 2 veces de género y 2 de entretela (encarados).\nPieza 6: remate de la cremallera, cortar 1 vez.\nPieza 7: remate de bolsillo espalda, cortar 2 veces.\nPieza 8: fondo de bolsillo, cortar 2 veces de forro (encarados).\nPieza 9: vivo bolsillo espalda, cortar 2 veces de género y 2 de entretela (encarados).\nPieza 10: pasadores, cortar 1 vez.\n\nSegún la imagen presentada del pantalón, se deben hacer algunas adecuaciones y correcciones en el molde de acuerdo al despiece. ¿Cuál es la corrección que se debe realizar al molde base considerando el despiece del molde del pantalón?",
-    "o": [
-      "En la pieza 6 se debe colocar: cortar 2 veces.",
-      "Se debe cambiar el tipo de bolsillo a diagonal o argentino.",
-      "En piezas 1 y 2 se debe afinar el bajo desde el muslo, en sus costados.",
-      "En la pieza 2 se debe colocar: cortar 1 vez (ya que se debe afinar la entrepierna)."
-    ],
-    "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2023-31.webp"],
     "v": "ok"
   },
   {

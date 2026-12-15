@@ -5498,10 +5498,10 @@
     "v": "ok",
     "s": "Figura 1. Áreas circulares de una troza.\n¿Cuál es la secuencia correcta de los volúmenes determinados por las fórmulas de Smalian, Huber y Newton para la troza señalada?",
     "o": [
-      "0,247 m? - 0,237 m? - 0,243 m?",
-      "0,237 m? - 0,240 m? - 0,243 m³",
-      "0,247 m?” - 0,237 m? - 0,240 m?",
-      "0,240 m³ - 0,243 m? - 0,237 m2"
+      "0,247 m³ - 0,237 m³ - 0,243 m³",
+      "0,237 m³ - 0,240 m³ - 0,243 m³",
+      "0,247 m³” - 0,237 m³ - 0,240 m³",
+      "0,240 m³ - 0,243 m³ - 0,237 m2"
     ],
     "ie": ["/ecep/eb-forestal-tp/f/2022-17.webp"],
     "pre": "Para determinar el volumen de una troza existen diferentes métodos, los cuales utilizan como base del cálculo, variables dasométricas como el diámetro y el largo.\nConsiderando los siguientes datos dasométricos para una troza: diámetro extremo menor de 25 cm (C2), diámetro la mitad del largo de 27 cm (C,), diámetro extremo mayor de 30 cm (C1) y un largo de 4,15 m (L):",
@@ -6280,10 +6280,10 @@
     "v": "ok",
     "s": "Figura 1. Áreas circulares de una troza.\n¿Cuál es la secuencia correcta de los volúmenes determinados por las fórmulas de Smalian, Huber y Newton para la troza señalada?",
     "o": [
-      "0,247 m? - 0,237 m? - 0,243 m?",
-      "0,237 m? - 0,240 m? - 0,243 m³",
-      "0,247 m?” - 0,237 m? - 0,240 m?",
-      "0,240 m³ - 0,243 m? - 0,237 m2"
+      "0,247 m³ - 0,237 m³ - 0,243 m³",
+      "0,237 m³ - 0,240 m³ - 0,243 m³",
+      "0,247 m³” - 0,237 m³ - 0,240 m³",
+      "0,240 m³ - 0,243 m³ - 0,237 m2"
     ],
     "ie": ["/ecep/eb-forestal-tp/f/2023-17.webp"],
     "pre": "Para determinar el volumen de una troza existen diferentes métodos, los cuales utilizan como base del cálculo, variables dasométricas como el diámetro y el largo.\nConsiderando los siguientes datos dasométricos para una troza: diámetro extremo menor de 25 cm (C2), diámetro la mitad del largo de 27 cm (C,), diámetro extremo mayor de 30 cm (C1) y un largo de 4,15 m (L):",

@@ -4074,7 +4074,7 @@
     "c": 1,
     "img": ["/ecep/eb-construccion-tp/q/2021-16.webp"],
     "v": "ok",
-    "s": "Considerando un ladrillo de 6 cm x 14 cm x 29 cm y cantería de 2 cm, ¿cuántos litros de mortero de\npega son necesarios para 1 m? de muro con aparejo de pandereta?",
+    "s": "Considerando un ladrillo de 6 cm x 14 cm x 29 cm y cantería de 2 cm, ¿cuántos litros de mortero de\npega son necesarios para 1 m² de muro con aparejo de pandereta?",
     "o": ["0,54L", "11,34L", "42,48L", "100,80 L"]
   },
   {
@@ -4350,8 +4350,8 @@
     "c": 2,
     "img": ["/ecep/eb-construccion-tp/q/2021-35.webp"],
     "v": "ok",
-    "s": "Serequiere impermeabilizar dos terrazas de dimensiones 3,5 m x 20 m cada una. Las especificaciones\ntécnicas consideran usar rollos de membrana de dimensiones 1,2 m x 40 m, con un traslape de 20 cm\nen la instalación.\nSegún las especificaciones señaladas, ¿cuántos m? de membrana se requiere instalar?",
-    "o": ["140 m2?", "148 m?", "164 m?", "172m?"]
+    "s": "Serequiere impermeabilizar dos terrazas de dimensiones 3,5 m x 20 m cada una. Las especificaciones\ntécnicas consideran usar rollos de membrana de dimensiones 1,2 m x 40 m, con un traslape de 20 cm\nen la instalación.\nSegún las especificaciones señaladas, ¿cuántos m² de membrana se requiere instalar?",
+    "o": ["140 m2?", "148 m²", "164 m²", "172m²"]
   },
   {
     "id": "tco-2021-36",

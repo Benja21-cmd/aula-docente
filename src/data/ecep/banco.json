@@ -3771,7 +3771,7 @@
     "c": 2,
     "img": ["/ecep/q/2021-06.webp"],
     "v": "ok",
-    "s": "Una empresa de ventas al detalle recibe una importación directa consistente en 1 600 cajas ISO de 50 cm de alto; el vertical de la caja no se puede cambiar. La mercancía se recepcionará en pallets ISO cuya altura unitarizada es de 1,6 m (los 15 cm de alto del pa//let ya están incluidos en la altura). Considerando la descripción anterior, ¿cuántos m2 se requieren para recibir la mercancía en el andén?",
+    "s": "Una empresa de ventas al detalle recibe una importación directa consistente en 1 600 cajas ISO de 50 cm de alto; el vertical de la caja no se puede cambiar. La mercancía se recepcionará en pallets ISO cuya altura unitarizada es de 1,6 m (los 15 cm de alto del pallet ya están incluidos en la altura). Considerando la descripción anterior, ¿cuántos m2 se requieren para recibir la mercancía en el andén?",
     "o": ["128 m2", "160 m2", "192 m2", "240 m2"]
   },
   {
@@ -5291,7 +5291,7 @@
     "v": "ok",
     "s": "De acuerdo con el DS 43/2016, ¿qué características deben cumplir las estanterías donde se almacenen envases de vidrio o sustancias peligrosas en envases menores o iguales a 5 kg o L?",
     "o": [
-      "Deben ser capaces de soportar hasta 100 kg/m? de material ignífugo y estar certificadas por el ISP",
+      "Deben ser capaces de soportar hasta 100 kg/m² de material ignífugo y estar certificadas por el ISP",
       "Tienen que contar con un máximo de 5 niveles, control antivuelco y evitar la exposición directa a la luz solar.",
       "Deben ser de material no absorbente, liso y lavable, cerradas o con sistema antivuelco, con control de derrames y ventilación.",
       "Tienen que guardar una distancia de 5 metros entre sí, ser de material reciclable y permitir un apilamiento máximo de dos cajas en cada ubicación."

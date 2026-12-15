@@ -21,3 +21,10 @@ Siguiendo la indicación del cliente, ante una clave dudosa se decide y se deja 
 - Numeración con huecos por preguntas sin imagen o sin clave utilizable: Asistencia en Geología 2018 (7, 18, 42), Atención de Enfermería 2018 (5), Metalurgia Extractiva 2018 (45) y 2021 (1, 2, 37), Programación 2018 (16-18) y 2021 (32 preguntas).
 - Faltan los PDF de 2022 y 2023 de Refrigeración y Climatización, el de 2023 de Metalurgia Extractiva y la clave 2024 de Agropecuaria Pecuaria.
 - Preguntas sin explicación: ver `preguntas-tp-sin-explicacion.md`.
+
+## Segunda pasada (reportes antiguos)
+
+- Logística (2021-05, 2021-06, 2023-33): ya estaban con «m2» en el banco; además se corrigió «pa//let» en 2021-06.
+- Símbolos «m?» por m² o m³ corruptos: corregidos en Instalaciones Sanitarias (2021-05/06/08, 2022-19: m³), Forestal (2022-17 y 2023-17: m³), Construcción (2021-16 y 2021-35: m²), Agricultura (2021-11, 2022-35, 2023-28: m²), banco base (2023-42: kg/m²) y el enlace de mhi-2023-30.
+- RR.HH. 2024-03 y 2024-04: ya tenían la clave cambiada (C y A) con su nota «DeProfe cambió esta respuesta».
+- Vestuario 2022-31 y 2023-31: el enunciado mezclaba el detalle de piezas con las alternativas; pasaron a imagen. 2024-13 y 2021-60 ya estaban correctos.
