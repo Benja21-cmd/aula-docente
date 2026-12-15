@@ -35,6 +35,7 @@ import bancoMecanicaAutomotiz from "./ebs/mecanica-automotiz-tp/banco.json";
 import bancoInstalacionesSanitarias from "./ebs/instalaciones-sanitarias-tp/banco.json";
 import bancoGrafica from "./ebs/grafica-tp/banco.json";
 import bancoGastronomia from "./ebs/gastronomia-tp/banco.json";
+import bancoServiciosHoteleria from "./ebs/servicios-hoteleria-tp/banco.json";
 import bancoForestal from "./ebs/forestal-tp/banco.json";
 import bancoMinera from "./ebs/explotacion-minera-tp/banco.json";
 import bancoAlimentos from "./ebs/alimentos-tp/banco.json";
@@ -46,6 +47,8 @@ import bancoConectividadRedes from "./ebs/conectividad-redes-tp/banco.json";
 import bancoConstruccionesMetalicas from "./ebs/construcciones-metalicas-tp/banco.json";
 import bancoConstruccion from "./ebs/construccion-tp/banco.json";
 import bancoMuebles from "./ebs/muebles-terminaciones-madera-tp/banco.json";
+import bancoDibujoTecnico from "./ebs/dibujo-tecnico-tp/banco.json";
+import bancoMontajeIndustrial from "./ebs/montaje-industrial-tp/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -67,6 +70,10 @@ const explicacionesForestal = import.meta.glob<Record<string, string>>(
 );
 const explicacionesGastronomia = import.meta.glob<Record<string, string>>(
   "./ebs/gastronomia-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesServiciosHoteleria = import.meta.glob<Record<string, string>>(
+  "./ebs/servicios-hoteleria-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
 const explicacionesGrafica = import.meta.glob<Record<string, string>>(
@@ -99,6 +106,10 @@ const explicacionesContabilidad = import.meta.glob<Record<string, string>>(
 );
 const explicacionesQuimicaIndustrial = import.meta.glob<Record<string, string>>(
   "./ebs/quimica-industrial-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesMontajeIndustrial = import.meta.glob<Record<string, string>>(
+  "./ebs/montaje-industrial-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
 const explicacionesRrhh = import.meta.glob<Record<string, string>>("./rh/explicaciones/*.json", {
@@ -237,6 +248,10 @@ const explicacionesMuebles = import.meta.glob<Record<string, string>>(
   "./ebs/muebles-terminaciones-madera-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
+const explicacionesDibujoTecnico = import.meta.glob<Record<string, string>>(
+  "./ebs/dibujo-tecnico-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 
 const LETRAS = "ABCD";
 const SECCIONES = [
@@ -282,6 +297,12 @@ revisar(
   bancoMuebles as Banco,
   explicacionesMuebles,
 );
+revisar("Explicaciones Dibujo Técnico TP", bancoDibujoTecnico as Banco, explicacionesDibujoTecnico);
+revisar(
+  "Explicaciones Montaje Industrial TP",
+  bancoMontajeIndustrial as Banco,
+  explicacionesMontajeIndustrial,
+);
 revisar(
   "Explicaciones Mecánica Industrial TP",
   bancoMecanicaIndustrial as Banco,
@@ -304,6 +325,11 @@ revisar(
 );
 revisar("Explicaciones Gráfica TP", bancoGrafica as Banco, explicacionesGrafica);
 revisar("Explicaciones Gastronomía TP", bancoGastronomia as Banco, explicacionesGastronomia);
+revisar(
+  "Explicaciones Servicios de Hotelería TP",
+  bancoServiciosHoteleria as Banco,
+  explicacionesServiciosHoteleria,
+);
 revisar("Explicaciones Forestal TP", bancoForestal as Banco, explicacionesForestal);
 revisar("Explicaciones Explotación Minera TP", bancoMinera as Banco, explicacionesMinera);
 revisar(
@@ -683,6 +709,22 @@ describe("Cobertura Química Industrial TP", () => {
   });
 });
 
+describe("Cobertura Dibujo Técnico TP", () => {
+  const ids = new Set(Object.values(explicacionesDibujoTecnico).flatMap((m) => Object.keys(m)));
+  const preguntas = bancoDibujoTecnico as { id: string; m: string; s?: string; o?: string[] }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
 describe("Cobertura Muebles y Terminaciones en Madera TP", () => {
   const ids = new Set(Object.values(explicacionesMuebles).flatMap((m) => Object.keys(m)));
   const preguntas = bancoMuebles as { id: string; m: string; s?: string; o?: string[] }[];
@@ -853,6 +895,24 @@ describe("Cobertura Forestal TP", () => {
 describe("Cobertura Gastronomía TP", () => {
   const ids = new Set(Object.values(explicacionesGastronomia).flatMap((m) => Object.keys(m)));
   const preguntas = bancoGastronomia as { id: string; m: string; s?: string; o?: string[] }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+describe("Cobertura Servicios de Hotelería TP", () => {
+  const ids = new Set(
+    Object.values(explicacionesServiciosHoteleria).flatMap((m) => Object.keys(m)),
+  );
+  const preguntas = bancoServiciosHoteleria as { id: string; m: string; s?: string; o?: string[] }[];
 
   it("toda pregunta tiene su explicación pedagógica", () => {
     expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);

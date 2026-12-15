@@ -31,6 +31,14 @@ export const EBS: EbsInfo[] = [
       "Faltan 2021, 2022 y 2023: 2021 no trae texto extraíble (preguntas renderizadas como imagen completa). Las pruebas de 2022 y 2023 son, según los PDF oficiales, exactamente la misma prueba repetida (mismo cuadernillo y misma planilla de claves), por lo que ambas quedan pendientes de una carga manual.",
   },
   {
+    id: "montaje-industrial-tp",
+    slug: "montaje-industrial-tp",
+    prefijo: "tmo",
+    explicaciones: true,
+    avisoPruebas:
+      "Por ahora solo está cargado 2017. Faltan 2018, 2019, 2020, 2021, 2022 y 2023, en proceso de carga. No hay prueba 2024 de esta especialidad.",
+  },
+  {
     id: "conectividad-redes-tp",
     slug: "conectividad-redes-tp",
     prefijo: "tcr",
@@ -215,6 +223,22 @@ export const EBS: EbsInfo[] = [
     slug: "tea-especial",
     prefijo: "eds",
     explicaciones: false,
+  },
+  {
+    id: "servicios-hoteleria-tp",
+    slug: "servicios-hoteleria-tp",
+    prefijo: "tsh",
+    explicaciones: true,
+    avisoPruebas:
+      "Por ahora está cargada la prueba 2017. El resto de los años se agregará más adelante.",
+  },
+  {
+    id: "dibujo-tecnico-tp",
+    slug: "dibujo-tecnico-tp",
+    prefijo: "tdt",
+    explicaciones: true,
+    avisoPruebas:
+      "Por ahora está cargada y auditada la prueba 2017. El resto de los años se agregará más adelante.",
   },
 ];
 
