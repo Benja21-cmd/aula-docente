@@ -4,19 +4,10 @@
     "y": 2017,
     "n": 1,
     "a": "cosecha-maquinaria",
-    "m": "h",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-01.webp"],
-    "s": "Considerando las fechas de siembra y de cosecha de las hortalizas, ¿cuál sucesión de cultivos al aire libre es correcta realizar para la Zona Central?",
-    "o": [
-      "2 Tomate Sin Coliflor Zapallo italiano cultivo Año ENE FEB MAR ABR MAY JUN JUL AGO SEP OCT NOV DIC 1 Apio Tomate Haba",
-      "2 Lechuga Sin Coliflor Zapallo italiano cultivo Año ENE FEB MAR ABR MAY JUN JUL AGO SEP OCT NOV DIC 1 Apio Arveja Haba",
-      "2 Haba Lechuga Sin Pepino Zapallo italiano cultivo Año ENE FEB MAR ABR MAY JUN JUL AGO SEP OCT NOV DIC 1 Apio Poroto verde Sin Tomate",
-      "cultivo 2 Tomate Zapallo italiano Pimentón"
-    ],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2017-01.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2017-02",
@@ -76,8 +67,7 @@
       "Altas temperaturas.",
       "Periodo libre de heladas."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2017-06",
@@ -169,8 +159,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-12.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2017-13",
@@ -180,8 +169,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-13.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2017-14",
@@ -193,8 +181,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-14.webp"],
     "s": "Un contrato de producción futura destinado a la agroindustria implica establecer un cuartel de manzanos, variedad Granny Smith, que pueda llenar dos camiones con 24 bins cada uno, con un peso promedio por bins de 500 kg. Se debe considerar una pérdida de un 5% de fruta antes de llenar los bins. Si se sabe que cada árbol produce aproximadamente 140 frutos con un peso de 180 g cada uno, ¿cuántos árboles se deben plantar en este cuartel?",
     "o": ["476", "500", "953", "1 000"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2017-15",
@@ -223,8 +210,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-16.webp"],
     "s": "Para evitar daños en sandías tempranas por efectos de las heladas matinales de la Zona Central, ¿qué estructura se debe utilizar para protegerlas?",
     "o": ["Túnel.", "Mulch.", "Invernadero.", "Camas calientes."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2017-17",
@@ -292,8 +278,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-21.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2017-22",
@@ -346,8 +331,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-25.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2017-26",
@@ -517,8 +501,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-36.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2017-37",
@@ -528,8 +511,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-37.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2017-38",
@@ -546,8 +528,7 @@
       "Que el empobrecimiento de O2 en la atmósfera acelera la síntesis de etileno.",
       "Que el enriquecimiento de O2 en la atmósfera desacelera el metabolismo de los azúcares."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2017-39",
@@ -566,26 +547,17 @@
       "Degradación de hidratos de carbono y absorción de agua."
     ],
     "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2017-39.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2017-40",
     "y": 2017,
     "n": 40,
     "a": "cosecha-maquinaria",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-40.webp"],
-    "s": "¿Qué es la atmósfera modificada en un proceso de poscosecha de frutas?",
-    "o": [
-      "Es una técnica de control de concentración de oxígeno en cámaras de refrigeración que efectúa el barrido de atmósfera con nitrógeno.",
-      "Es un proceso de control de humedad relativa de la atmósfera al interior de los contenedores de exportación mediante el uso de humidificadores.",
-      "Es un sistema de regulación de temperatura de la atmósfera al interior de bodegas de almacenamiento que utiliza corrientes de aire forzado.",
-      "Es una técnica de conservación que altera la atmósfera en el interior de un envase realizando vacío y posterior reinyección de la mezcla adecuada de gases."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2017-41",
@@ -699,8 +671,7 @@
       "Al cambiar el camino habitual entre la casa y el trabajo, para realizar trámites personales.",
       "Al acudir a un centro asistencial privado, antes que al centro asistencial determinado por institución de seguridad."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2017-48",
@@ -719,18 +690,10 @@
     "y": 2017,
     "n": 49,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-49.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2017-50",
@@ -771,8 +734,7 @@
       "Son elementos inertes que no pueden ser desechados por el establecimiento industrial.",
       "Son elementos sólidos o líquidos que no se tratan en el mismo establecimiento industrial."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2017-53",
@@ -801,8 +763,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-54.webp"],
     "s": "Lea la siguiente descripción de una señal de seguridad:\nForma circular con fondo de color azul, los bordes y pictograma de color blanco.\n¿A qué tipo de señal de seguridad alude la descripción anterior?",
     "o": ["Peligro.", "Obligación.", "Prohibición.", "Advertencia."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2017-55",
@@ -814,26 +775,17 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-55.webp"],
     "s": "¿Qué alternativa indica una fuente primaria de información?",
     "o": ["Leychile.cl", "Blogspot.cl", "Wikipedia.org", "SlideShare.net"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2017-56",
     "y": 2017,
     "n": 56,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-56.webp"],
-    "s": "En los Planes y Programas de la Formación Diferenciada Técnico Profesional, ¿qué opción presenta correctamente los elementos que componen la estructura de un módulo de la especialidad?",
-    "o": [
-      "Introducción del módulo, objetivos de aprendizaje, criterios de evaluación, perfil de Egreso y bibliografía.",
-      "Introducción del módulo, contexto laboral de la especialidad, criterios de evaluación, perfil de egreso, y descripción de las menciones.",
-      "Introducción del módulo, proyecto curricular, criterios de evaluación, planificaciones de aula y estándares indicativos de desempeño.",
-      "Introducción del módulo, aprendizaje esperado, criterios de evaluación, actividades de aprendizaje, actividades de evaluación, bibliografía y sitios web."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2017-57",
@@ -891,19 +843,10 @@
     "y": 2017,
     "n": 60,
     "a": "ensenanza",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-60.webp"],
-    "s": "¿Cuál es el propósito principal de los “Concursos de Fortalecimiento y Articulación de la Educación Técnico Profesional”, organizados por el Ministerio de Educación?",
-    "o": [
-      "Limitar la oferta de especialidades de los liceos a las necesidades del contexto.",
-      "Regular la tasa de titulación en los liceos técnicos-profesionales, para ajustarse a la oferta laboral.",
-      "Vincular el currículum de las especialidades con las necesidades de capital humano del sector productivo.",
-      "Promover la continuidad de estudios de los egresados de liceos técnicos profesionales en instituciones de educación superior. RUT: Sexo: F M Sala: Agropecuaria mención Agricultura"
-    ],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2017-60.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2018-01",
@@ -942,27 +885,17 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-03.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-04",
     "y": 2018,
     "n": 4,
     "a": "cosecha-maquinaria",
-    "m": "h",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-04.webp"],
-    "s": "Considerando las fechas de siembra y de cosecha de las hortalizas, ¿cuál sucesión de cultivos al aire libre es correcta realizar para la Zona Central?",
-    "o": [
-      "2 Tomate Sin Coliflor Zapallo italiano cultivo Año ENE FEB MAR ABR MAY JUN JUL AGO SEP OCT NOV DIC 1 Apio Tomate Haba",
-      "2 Lechuga Sin Coliflor Zapallo italiano cultivo Año ENE FEB MAR ABR MAY JUN JUL AGO SEP OCT NOV DIC 1 Apio Arveja Haba",
-      "2 Haba Lechuga Sin Pepino Zapallo italiano cultivo Año ENE FEB MAR ABR MAY JUN JUL AGO SEP OCT NOV DIC 1 Apio Poroto verde Sin Tomate",
-      "cultivo 2 Tomate Zapallo italiano Pimentón"
-    ],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2018-04.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2018-05",
@@ -989,8 +922,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-06.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-07",
@@ -1007,8 +939,7 @@
       "Distancia sobre hilera 3 m , distancia entre hilera 5 m.",
       "Distancia sobre hilera 8 m, distancia entre hilera 6 m."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-08",
@@ -1060,8 +991,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-11.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-12",
@@ -1083,8 +1013,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-13.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-14",
@@ -1096,8 +1025,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-14.webp"],
     "s": "Si en un cultivo de trigo de 10 ha, se obtuvo una población de 300 plantas/m2, ¿cuál fue la dosis por hectárea de semilla usada? Considere que:\nEl peso de 1 000 semillas es de 47 g.\nEn la prueba de germinación no germinaron 5 semillas de 50.\nSolo existió un 7% de pérdidas por otros factores.",
     "o": ["141,0 kg/ha", "143,4 kg/ha", "156,5 kg/ha", "168,2 kg/ha"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-15",
@@ -1143,8 +1071,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-17.webp"],
     "s": "Considerando que en la etapa de macollaje del cultivo de trigo se produce una alta tasa de división celular, ¿qué tipo de fertilizante se debe utilizar en esta etapa para potenciarla?",
     "o": ["Potásico.", "Azufrado.", "Fosfatado.", "Nitrogenado."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-18",
@@ -1224,8 +1151,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-23.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-24",
@@ -1247,8 +1173,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-25.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-26",
@@ -1323,8 +1248,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-30.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-31",
@@ -1334,8 +1258,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-31.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-32",
@@ -1453,8 +1376,7 @@
       "Degradación de hidratos de carbono y absorción de agua."
     ],
     "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2018-38.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-39",
@@ -1519,8 +1441,7 @@
       "Tratamiento de fumigación con bromuro de metilo.",
       "Tratamiento de lavado con agua jabonosa y encerado."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-43",
@@ -1607,8 +1528,7 @@
       "Residuos radiactivos de baja intensidad."
     ],
     "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2018-47.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-48",
@@ -1625,26 +1545,17 @@
       "Para llamar la atención frente a peligros físicos.",
       "Para indicar que una vía de salida se encuentra libre."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-49",
     "y": 2018,
     "n": 49,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-49.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2018-50",
@@ -1661,8 +1572,7 @@
       "Adaptando el diseño del espacio de trabajo a la actividad desarrollada y a las características físicas de las personas.",
       "Mejorando las condiciones ambientales y equilibrando las demandas de las tareas, con las capacidades del trabajador."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-51",
@@ -1708,8 +1618,7 @@
       "Aplicación de una prueba escrita con preguntas de desarrollo.",
       "Realización de una interrogación oral sobre un caso de estudio."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-54",
@@ -1743,8 +1652,7 @@
       "Debe permitir visibilizar a toda la comunidad educativa.",
       "Debe contar con teléfonos u otros equipos de comunicación."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-56",
@@ -1756,8 +1664,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-56.webp"],
     "s": "La Norma Chilena N◦3322/2013 establece un código de colores para identificar diferentes fracciones\nde residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer papeles y plásticos, respectivamente?",
     "o": ["Café y rojo.", "Azul y amarillo.", "Beige y burdeo.", "Gris claro y verde."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2018-57",
@@ -1854,27 +1761,17 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-03.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2019-04",
     "y": 2019,
     "n": 4,
     "a": "cosecha-maquinaria",
-    "m": "h",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-04.webp"],
-    "s": "Considerando las fechas de siembra y de cosecha de las hortalizas, ¿cuál sucesión de cultivos al aire libre es correcta realizar para la Zona Central?",
-    "o": [
-      "2 Tomate Sin Coliflor Zapallo italiano cultivo Año ENE FEB MAR ABR MAY JUN JUL AGO SEP OCT NOV DIC 1 Apio Tomate Haba",
-      "2 Lechuga Sin Coliflor Zapallo italiano cultivo Año ENE FEB MAR ABR MAY JUN JUL AGO SEP OCT NOV DIC 1 Apio Arveja Haba",
-      "2 Haba Lechuga Sin Pepino Zapallo italiano cultivo Año ENE FEB MAR ABR MAY JUN JUL AGO SEP OCT NOV DIC 1 Apio Poroto verde Sin Tomate",
-      "cultivo 2 Tomate Zapallo italiano Pimentón"
-    ],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2019-04.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2019-05",
@@ -1901,8 +1798,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-06.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2019-07",
@@ -1957,8 +1853,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-10.webp"],
     "s": "Un cultivo de trigo candeal tuvo 335 espigas/m2, con 44 granos en promedio por espiga y el peso de mil granos de 55 g.\nSi el rendimiento estimado fue 77,99 qqm/ha, ¿cuál fue el porcentaje de granos llenos por espiga?",
     "o": ["56,4%", "70,5%", "80,0%", "96,2%"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2019-11",
@@ -1980,8 +1875,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-12.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2019-13",
@@ -1991,8 +1885,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-13.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2019-14",
@@ -2002,8 +1895,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-14.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2019-15",
@@ -2051,8 +1943,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-17.webp"],
     "s": "Se requiere evaluar y corregir la fertilización de un cultivo de uva de mesa, por lo que se decide efectuar un análisis foliar que permita conocer el estado nutricional de las plantas.\nPara efectuar dicho análisis, ¿en qué estado fenológico de la vid se debe realizar el muestreo?",
     "o": ["En floración.", "En baya madura.", "En brote de 20 cm.", "En baya de 6 a 5 cm."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2019-18",
@@ -2153,18 +2044,10 @@
     "y": 2019,
     "n": 24,
     "a": "suelos-riego",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-24.webp"],
-    "s": "En relación con la eficacia de los tratamientos de raleo químico, ¿en cuál de las siguientes situaciones se produce mayor caída de frutos?",
-    "o": [
-      "Cuando los árboles desarrollan la fruta en ramas sombreadas y ocurren altas temperaturas antes y después de la aplicación.",
-      "Cuando los árboles desarrollan los frutos en dardos bien iluminados y existe baja humedad relativa antes y después de la aplicación.",
-      "Cuando los árboles presentan ramas productivas horizontales y se producen heladas con daño foliar de hojas jóvenes antes de la aplicación.",
-      "Cuando los árboles presentan cuaja de frutos individuales en vez de racimos y el suelo se mantiene friable antes y después de la aplicación."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2019-25",
@@ -2239,8 +2122,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-29.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2019-30",
@@ -2367,8 +2249,7 @@
       "Degradación de hidratos de carbono y absorción de agua."
     ],
     "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2019-37.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2019-38",
@@ -2378,8 +2259,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-38.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2019-39",
@@ -2413,8 +2293,7 @@
       "Controlar el desarrollo de pardeamiento interno.",
       "Evitar el desarrollo de Pseudococcus calceolariae."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2019-41",
@@ -2426,8 +2305,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-41.webp"],
     "s": "En un campo destinado al cultivo de vid de mesa plantado a 3,5 m x 3,5 m, se pretende abonar en la sobre hilera con una máquina cuya capacidad es de 3 toneladas de abono. La velocidad de desplazamiento es de 12 km/h y el caudal o cantidad entregada es de 250 kg/min.\n¿Cuántas veces se deberá cargar el carro para abonar 4 hectáreas?",
     "o": ["3 veces.", "4 veces.", "5 veces.", "6 veces."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2019-42",
@@ -2456,8 +2334,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-43.webp"],
     "s": "El gasto o caudal de una boquilla es de 0,8 L/minuto y tienen un ancho de 0,6 m. Si se sabe que el pulverizador de barra debe abarcar 510 cm cada vez que pasa por un sector y que por cada boquilla se tienen 10 cm de traslape, ¿cuántas boquillas se debe tener en la barra?",
     "o": ["5 boquillas.", "10 boquillas.", "30 boquillas.", "50 boquillas."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2019-44",
@@ -2503,8 +2380,7 @@
       "Se obtiene de fuentes naturales virtualmente inagotables.",
       "Su implementación tiene un bajo impacto en la biodiversidad."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2019-47",
@@ -2528,36 +2404,20 @@
     "y": 2019,
     "n": 48,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-48.webp"],
-    "s": "¿Cuál de los siguientes Objetivos de Aprendizaje responde en su formulación a un enfoque en competencias laborales?",
-    "o": [
-      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y semi-industriales para confeccionar prendas de vestir.",
-      "Aplicar técnicas de alimentación y pesaje en planteles pecuarios con fines productivos, según la especie, el sistema y el destino de la producción.",
-      "Realizar mantenimiento básico, limpieza, lubricado y reemplazo de elementos fungibles, a diferentes tipos de máquinas de impresión y postimpresión.",
-      "Mantener las condiciones higiénicas y de funcionamiento de la infraestructura, utensilios y equipos manuales, mecánicos, eléctricos y electrónicos utilizados en la elaboración gastronómica."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2019-49",
     "y": 2019,
     "n": 49,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-49.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2019-50",
@@ -2574,8 +2434,7 @@
       "La Superintendencia de Seguridad Social.",
       "El Comité Paritario de Higiene y Seguridad de la empresa."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2019-51",
@@ -2611,18 +2470,10 @@
     "y": 2019,
     "n": 53,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-53.webp"],
-    "s": "¿Cuál de las siguientes opciones presenta un beneficio de la contextualización didáctica para el proceso de aprendizaje de los estudiantes?",
-    "o": [
-      "Permite establecer un marco temporal mínimo necesario para el logro de los aprendizajes.",
-      "Permite transformar los programas de estudios a unidades significativas de los procesos de enseñanza-aprendizaje.",
-      "Permite complementar los programas de estudios de acuerdo al requerimiento del entorno del establecimiento educativo.",
-      "Permite adaptar aprendizajes esperados y criterios de evaluación en función de las características socioeducativas de los estudiantes."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2019-54",
@@ -2663,18 +2514,10 @@
     "y": 2019,
     "n": 56,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-56.webp"],
-    "s": "En el año 2001 se instauró el Plan Integral de Seguridad Escolar.\n¿Cuáles fueron los elementos de mejora introducidos en el Plan Integral de Seguridad Escolar, respecto de planes anteriores?",
-    "o": [
-      "Otorga responsabilidad de los procedimientos a los profesores de Educación Física.",
-      "Entrega atribuciones a los directores de complejos educacionales para tomar decisiones en situaciones de crisis.",
-      "Permite formular planes y programas de prevención, de acuerdo a las distintas realidades de cada establecimiento educacional.",
-      "Se incluyen pautas y protocolos comunes a todos los establecimientos educacionales, independiente de las zonas geográficas en que se encuentren."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2019-57",
@@ -2725,8 +2568,7 @@
       "Progresión Curricular.",
       "Factibilidad Curricular."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2019-60",
@@ -2828,8 +2670,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-06.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-07",
@@ -2895,8 +2736,7 @@
       "249,0 kg de nitrógeno/ha"
     ],
     "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2020-10.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-11",
@@ -2908,8 +2748,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-11.webp"],
     "s": "Un cultivo de trigo candeal tuvo 335 espigas/m2, con 44 granos en promedio por espiga y el peso de mil granos de 55 g.\nSi el rendimiento estimado fue 77,99 qqm/ha, ¿cuál fue el porcentaje de granos llenos por espiga?",
     "o": ["56,4%", "70,5%", "80,0%", "96,2%"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-12",
@@ -2955,8 +2794,7 @@
       "En trigos invernales la floración es inducida por un periodo de vernalización.",
       "En trigos primaverales la floración es inducida por un periodo de temperaturas templadas."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-15",
@@ -2966,8 +2804,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-15.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-16",
@@ -3091,8 +2928,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-23.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-24",
@@ -3257,8 +3093,7 @@
       "Cuando el diámetro del sector de dientes es el 80% del diámetro ecuatorial del bulbo.",
       "Cuando los bulbos presentan de 2 a 3 catáfilas secas y en su conjunto miden 2 a 2,5 mm de grosor."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-34",
@@ -3288,8 +3123,7 @@
       "Regular la maduración, absorbiendo el etileno de la atmósfera que rodea la fruta.",
       "Modificar la permeabilidad de la piel de la fruta, controlando la transferencia del etileno."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-36",
@@ -3306,8 +3140,7 @@
       "Para disminuir la concentración de CO2 y aumentar la respiración.",
       "Para disminuir la concentración de etileno y aumentar la respiración."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-37",
@@ -3317,8 +3150,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-37.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-38",
@@ -3347,8 +3179,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-39.webp"],
     "s": "Durante el transporte de duraznos y nectarines, ¿qué desorden fisiológico se puede desarrollar, si la temperatura de almacenamiento disminuye bajo los 5 ◦C en gran parte del trayecto?",
     "o": ["Partidura.", "Entintado.", "Escaldado.", "Harinosidad."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-40",
@@ -3365,8 +3196,7 @@
       "Verificar si la condición de inocuidad del proceso se mantiene en el tiempo.",
       "Comprobar la efectividad de los procesos de limpieza y desinfección de los equipos."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-41",
@@ -3378,8 +3208,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-41.webp"],
     "s": "En un campo destinado al cultivo de vid de mesa plantado a 3,5 m x 3,5 m, se pretende abonar en la sobre hilera con una máquina cuya capacidad es de 3 toneladas de abono. La velocidad de desplazamiento es de 12 km/h y el caudal o cantidad entregada es de 250 kg/min.\n¿Cuántas veces se deberá cargar el carro para abonar 4 hectáreas?",
     "o": ["3 veces.", "4 veces.", "5 veces.", "6 veces."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-42",
@@ -3389,8 +3218,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-42.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-43",
@@ -3400,8 +3228,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-43.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-44",
@@ -3413,8 +3240,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-44.webp"],
     "s": "Se requiere utilizar una rastra de discos para trabajar 4 hectáreas en 2 horas. Si avanza a una velocidad constante de 5 km/h, ¿qué ancho debe tener esta rastra? (No considerar los tiempos de cada vuelta).",
     "o": ["2 m", "4 m", "8 m", "10 m"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-45",
@@ -3425,12 +3251,7 @@
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-45.webp"],
     "s": "Lea la siguiente descripción sobre un elemento de una maquinaria:\nEs utilizado en el acoplamiento al tractor y debe mantenerse cubierto sin dejar expuesto ningún perno o sistema de fijación, ya que puede enredarse con la vestimenta de los operarios, generando un gran riesgo de accidente por la fuerza de torque que generan sus partes móviles.\n¿A qué elemento se refiere la descripción anterior?",
-    "o": [
-      "Cardán.",
-      "Brazos hidráulicos.",
-      "Conexión hidráulica.",
-      "Pasador de barra de tiro. Preguntas Genéricas"
-    ],
+    "o": ["Cardán.", "Brazos hidráulicos.", "Conexión hidráulica.", "Pasador de barra de tiro."],
     "v": "ok"
   },
   {
@@ -3448,8 +3269,7 @@
       "Representa un peligro para la fauna de aves de la zona.",
       "Tiene riesgo de contaminación de aguas con metales tóxicos."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-47",
@@ -3531,8 +3351,7 @@
     "s": "Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
     "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."],
     "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2020-51.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-52",
@@ -3612,26 +3431,17 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-56.webp"],
     "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
     "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2020-57",
     "y": 2020,
     "n": 57,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-57.webp"],
-    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
-    "o": [
-      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
-      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
-      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
-      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2020-58",
@@ -3692,8 +3502,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-01.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-02",
@@ -3761,8 +3570,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-06.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-07",
@@ -3786,8 +3594,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-08.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-09",
@@ -3814,8 +3621,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-10.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-11",
@@ -3827,8 +3633,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-11.webp"],
     "s": "Un cultivo de trigo candeal tuvo 335 espigas/m?, con 44 granos en promedio por espiga y el peso de mil granos de 55 g.\nSi el rendimiento estimado fue 77,99 qqm/ha, ¿cuál fue el porcentaje de granos llenos por espiga?",
     "o": ["56,4%", "70,5%", "80,0%", "96,2%"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-12",
@@ -3838,8 +3643,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-12.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-13",
@@ -3866,8 +3670,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-14.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-15",
@@ -3877,8 +3680,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-15.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-16",
@@ -3905,8 +3707,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-17.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-18",
@@ -3933,8 +3734,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-19.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-20",
@@ -3978,8 +3778,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-22.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-23",
@@ -3989,8 +3788,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-23.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-24",
@@ -4051,8 +3849,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-27.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-28",
@@ -4079,8 +3876,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-29.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-30",
@@ -4107,8 +3903,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-31.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-32",
@@ -4142,8 +3937,7 @@
       "Cuando el diámetro del sector de dientes es el 80% del diámetro ecuatorial del bulbo.",
       "Cuando los bulbos presentan de 2 a 3 catáfilas secas y en su conjunto miden 2 a 2,5 mm de grosor."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-34",
@@ -4153,8 +3947,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-34.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-35",
@@ -4164,8 +3957,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-35.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-36",
@@ -4182,8 +3974,7 @@
       "Para disminuir la concentración de CO» y aumentar la respiración.",
       "Para disminuir la concentración de etileno y aumentar la respiración."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-37",
@@ -4193,8 +3984,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-37.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-38",
@@ -4204,8 +3994,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-38.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-39",
@@ -4217,8 +4006,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-39.webp"],
     "s": "Durante el transporte de duraznos y nectarines, ¿qué desorden fisiológico se puede desarrollar, si la temperatura de almacenamiento disminuye bajo los 5 *C en gran parte del trayecto?",
     "o": ["Partidura.", "Entintado.", "Escaldado.", "Harinosidad."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-40",
@@ -4235,8 +4023,7 @@
       "Verificar si la condición de inocuidad del proceso se mantiene en el tiempo.",
       "Comprobar la efectividad de los procesos de limpieza y desinfección de los equipos."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-41",
@@ -4246,8 +4033,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-41.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-42",
@@ -4257,8 +4043,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-42.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-43",
@@ -4268,8 +4053,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-43.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-44",
@@ -4279,8 +4063,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-44.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-45",
@@ -4291,12 +4074,7 @@
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-45.webp"],
     "s": "Lea la siguiente descripción sobre un elemento de una maquinaria:\nEs utilizado en el acoplamiento al tractor y debe mantenerse cubierto sin dejar expuesto ningún perno o sistema de fijación, ya que puede enredarse con la vestimenta de los operarios, generando un gran riesgo de accidente por la fuerza de torque que generan sus partes móviles.\n¿A qué elemento se refiere la descripción anterior?",
-    "o": [
-      "Cardán.",
-      "Brazos hidráulicos.",
-      "Conexión hidráulica.",
-      "Pasador de barra de tiro. Preguntas Genéricas"
-    ],
+    "o": ["Cardán.", "Brazos hidráulicos.", "Conexión hidráulica.", "Pasador de barra de tiro."],
     "v": "ok"
   },
   {
@@ -4314,8 +4092,7 @@
       "Representa un peligro para la fauna de aves de la zona.",
       "Tiene riesgo de contaminación de aguas con metales tóxicos."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-47",
@@ -4376,8 +4153,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-50.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-51",
@@ -4391,8 +4167,7 @@
     "s": "Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
     "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."],
     "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2021-51.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-52",
@@ -4453,8 +4228,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-55.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-56",
@@ -4466,8 +4240,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-56.webp"],
     "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
     "o": ["Ala actitud.", "Ala destreza.", "Ala habilidad.", "Al conocimiento."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-57",
@@ -4477,8 +4250,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-57.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-58",
@@ -4505,8 +4277,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-59.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2021-60",
@@ -4651,18 +4422,10 @@
     "y": 2022,
     "n": 9,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-09.webp"],
-    "s": "Durante una salida a terreno, los estudiantes deben revisar las diferentes instalaciones de un predio. Al llegar a la bodega de fitosanitarios, un estudiante pregunta a la docente qué corresponde hacer en caso de derrame de un producto.\n¿Qué explicación de la docente permite responder con precisión y rigor técnico a la consulta del estudiante?",
-    "o": [
-      "En caso de derrame de líquido, se debe diluir con agua y luego aplicar arena o tierra seca para absorber los líquidos.",
-      "Encaso de derrame de polvo, se debe utilizar un material como arena o tierra seca para mezclar, y recoger con pala y escobillón.",
-      "En caso de derrame de líquidos, se debe utilizar un material absorbente como arena o tierra seca, para luego recoger con pala y escobillón.",
-      "En caso de derrame de polvo, se debe asperjar y humedecer con agua, para luego recoger con material absorbente, como arena o tierra seca."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2022-10",
@@ -4686,36 +4449,20 @@
     "y": 2022,
     "n": 11,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-11.webp"],
-    "s": "Un docente ha detectado que sus estudiantes suelen confundir los conceptos de acidez y pH.\n¿Cuál de las siguientes estrategias metodológicas que el docente puede incluir en su planificación, le permitirá prevenir que esta dificultad se presente en sus estudiantes?",
-    "o": [
-      "Clase expositiva, en la cual el docente define pH como el potencial de hidrógeno y lo ejemplifica con un ejercicio del logaritmo negativo de la actividad de los ¡ones de hidrógeno.",
-      "Prácticas de laboratorio, en las cuales el docente muestra a los estudiantes la escala numérica que mide ph, y se realizan experimentos midiendo el pH del jugo de limón, agua pura, agua de mar e hipoclorito de sodio.",
-      "Salidas a terreno, en las cuales recorren un predio y el docente entrega pH-metros a los estudiantes para que realicen mediciones directamente en las fuentes de agua visitadas: canal, acequia, estero y embalse.",
-      "Organizar un debate, en el cual un grupo de estudiantes defiende el concepto de pH desde su definición de actividad de los iones hidrógeno y el otro grupo defiende el concepto de acidez como una escala graduada."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2022-12",
     "y": 2022,
     "n": 12,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-12.webp"],
-    "s": "Los estudiantes a cargo del invernadero del establecimiento, decidieron realizar compost. Al finalizar el proceso de su elaboración, se dieron cuenta de que el NMP de Escherichia Coli superó la norma establecida. Debido a esto, recurren a su docente para preguntarle a qué irregularidad en el proceso de elaboración del compost podría atribuirse la proliferación de esta bacteria.\n¿Qué respuesta permite al docente aclarar con rigurosidad técnica la duda de los estudiantes?",
-    "o": [
-      "Es posible que los desechos que seleccionaron para compostar hayan estado contaminados con Escherichia Coli.",
-      "Es posible que el compost producido tenga una baja relación Carbono/Nitrógeno, que propició el desarrollo de la Escherichia Coli.",
-      "Es posible que los desechos que seleccionaron para compostar tuvieran un pH alcalino que propició el desarrollo de la Escherichia Coli.",
-      "Es posible que durante el proceso de compostaje de los desechos no se hayan alcanzado las temperaturas suficientes para eliminar la Escherichia Coli."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2022-13",
@@ -4756,36 +4503,20 @@
     "y": 2022,
     "n": 15,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-15.webp"],
-    "s": "En la planificación de una clase, un docente está preparando una lista de cotejo para evaluar si los estudiantes realizan los procedimientos necesarios, y acorde a la norma, al aplicar productos agroquímicos utilizando mochila pulverizadora.\n¿Qué secuencia de acciones corresponde incluir en la lista de cotejo?",
-    "o": [
-      "Observa etiquetas de los productos; realiza la mezcla en un balde; limpia y calibra las boquillas; utiliza elementos de protección personal.",
-      "Limpia y calibra las boquillas; observa etiquetas de los productos; realiza la mezcla en un balde y utiliza elementos de protección personal.",
-      "Utiliza elementos de protección personal; observa etiquetas de los productos; limpia y calibra las boquillas y realiza la mezcla en un balde.",
-      "Limpia y calibra las boquillas; utiliza elementos de protección personal; realiza la mezcla en un balde y observa las etiquetas de los productos."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2022-16",
     "y": 2022,
     "n": 16,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-16.webp"],
-    "s": "Una docente, tras analizar el resultado de una evaluación sumativa, concluye que más del 50% de los estudiantes logra un nivel insuficiente en el criterio de evaluación“Registra los síntomas y signos presentes en la planta y los cultivos”.\nConsiderando lo anterior, ¿qué ajuste en la ejecución de las clases siguientes permitirá al docente abordar la dificultad detectada en el aprendizaje de sus estudiantes?",
-    "o": [
-      "Exponer un video en donde se presenten los principales métodos de control y prevención de las principales plagas y enfermedades de los cultivos.",
-      "Presentar una serie de fotografías donde se detallen las principales características morfológicas de los agentes causales de los problemas fitosanitarios.",
-      "Realizar una presentación acerca de cuáles son los fundamentos de la clasificación taxonómica de las plagas y enfermedades que afectan a los cultivos.",
-      "Indicar una lista de referencias bibliográficas a las cuáles el estudiante puede recurrir para investigar acerca de los problemas causados al cultivo por diversas plagas y enfermedades."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2022-17",
@@ -4812,8 +4543,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-18.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2022-19",
@@ -4939,8 +4669,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-26.webp"],
     "s": "¿En qué estructura de la planta de uva de mesa producen daño por ovipostura las hembras de trips (Frankiniella occidentalis)?",
     "o": ["Enla hoja.", "En la baya.", "En la madera.", "En la yema algodonosa."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2022-27",
@@ -4991,8 +4720,7 @@
       "Golpeando en el lomo a los animales rezagados para moverlos.",
       "Ubicando al arreador entre el punto ciego y el punto de equilibrio del último cerdo."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2022-30",
@@ -5026,8 +4754,7 @@
       "Raciones altas en concentrados favorecen el crecimiento de bacterias amilolíticas.",
       "Raciones altas en concentrados favorecen el crecimiento de bacterias amonificantes."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2022-32",
@@ -5039,8 +4766,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-32.webp"],
     "s": "En un trigo que tiene crecimiento inicial rastrero y largo periodo vegetativo, ¿qué proceso produce que el trigo termine la etapa vegetativa y emita espiga?",
     "o": ["Antesis.", "Imbibición.", "Dormancia.", "Vernalización."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2022-33",
@@ -5071,8 +4797,7 @@
     "s": "Considerando los datos presentados en la tabla, ¿cuál es el rendimiento aproximado esperable del cultivo?",
     "o": ["1.396 kg/ha", "1.452 kg/ha", "7.979 kg/ha", "8.295 kg/ha"],
     "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2022-34.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2022-35",
@@ -5101,8 +4826,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-36.webp"],
     "s": "¿La deficiencia de qué nutriente impacta directamente en la emisión de macollaje de trigo?",
     "o": ["Boro.", "Azufre.", "Potasio.", "Nitrógeno."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2022-37",
@@ -5119,8 +4843,7 @@
       "De sulfato de manganeso cuando las plantas presentan el síntoma.",
       "De quelato de hierro cuando las plantas muestran los primeros síntomas."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2022-38",
@@ -5226,18 +4949,10 @@
     "y": 2023,
     "n": 2,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2023-02.webp"],
-    "s": "Una docente se encuentra realizando una clase sobre cultivos hortícolas y explica a sus estudiantes que la eficiencia energética de los invernaderos depende de factores de distinta naturaleza, como: estructurales, de emplazamiento y proyección, los que se deben considerar para optimizar el uso de la energía que se acumula durante el día y disminuir el gasto en calefacción. Considerando el diseño e instalación de un invernadero, ¿cuál de los siguientes criterios técnicos le permite a la docente reforzar el concepto de uso eficiente de energía?",
-    "o": [
-      "Diseñar el invernadero teniendo en cuenta que la mayor eficiencia térmica se consigue con una mayor superficie expuesta.",
-      "Instalar el invernadero considerando que el emplazamiento en sentido norte-sur favorece la captación de radiación solar.",
-      "Construir el invernadero teniendo en cuenta que el emplazamiento perpendicular a la dirección del viento incrementa el balance térmico.",
-      "Proyectar el invernadero considerando que la menor dimensión periférica sobre una superficie de cobertura, optimiza la energía acumulada."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2023-03",
@@ -5319,36 +5034,20 @@
     "y": 2023,
     "n": 8,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2023-08.webp"],
-    "s": "Durante una salida a terreno, los y las estudiantes deben revisar las diferentes instalaciones de un predio. Al llegar a la bodega de fitosanitarios, un estudiante pregunta a la docente qué corresponde hacer en caso de derrame de un producto.\n¿Qué explicación de la docente permite responder con precisión y rigor técnico a la consulta del estudiante?",
-    "o": [
-      "En caso de derrame de líquido, se debe diluir con agua y luego aplicar arena o tierra seca para absorber los líquidos.",
-      "En caso de derrame de polvo, se debe utilizar un material como arena o tierra seca para mezclar, y recoger con pala y escobillón.",
-      "En caso de derrame de líquidos, se debe utilizar un material absorbente como arena o tierra seca, para luego recoger con pala y escobillón.",
-      "En caso de derrame de polvo, se debe asperjar y humedecer con agua, para luego recoger con material absorbente, como arena o tierra seca."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2023-09",
     "y": 2023,
     "n": 9,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2023-09.webp"],
-    "s": "Un docente ha detectado que sus estudiantes suelen confundir los conceptos de acidez y pH.\n¿Cuál de las siguientes estrategias metodológicas que el docente puede incluir en su planificación, le permitirá prevenir que esta dificultad se presente en sus estudiantes?",
-    "o": [
-      "Clase expositiva, en la cual el docente define pH como el potencial de hidrógeno y lo ejemplifica con un ejercicio del logaritmo negativo de la actividad de los iones de hidrógeno.",
-      "Prácticas de laboratorio, en las cuales el docente muestra a sus estudiantes la escala numérica que mide pH, y se realizan experimentos midiendo el pH del jugo de limón, agua pura, agua de mar e hipoclorito de sodio.",
-      "Salidas a terreno, en las cuales recorren un predio y el docente entrega pH-metros a sus estudiantes para que realicen mediciones directamente en las fuentes de agua visitadas: canal, acequia, estero y embalse.",
-      "Organizar un debate, en el cual un grupo de estudiantes defiende el concepto de pH desde su definición de actividad de los iones hidrógeno y el otro grupo defiende el concepto de acidez como una escala graduada."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2023-10",
@@ -5406,18 +5105,10 @@
     "y": 2023,
     "n": 13,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2023-13.webp"],
-    "s": "En la planificación de una clase, un docente está preparando una lista de cotejo para evaluar si sus estudiantes realizan los procedimientos necesarios, y acorde a la norma, al aplicar productos agroquímicos utilizando mochila pulverizadora.\n¿Qué secuencia de acciones corresponde incluir en la lista de cotejo?",
-    "o": [
-      "Observa etiquetas de los productos; realiza la mezcla en un balde; limpia y calibra las boquillas; utiliza elementos de protección personal.",
-      "Limpia y calibra las boquillas; observa etiquetas de los productos; realiza la mezcla en un balde y utiliza elementos de protección personal.",
-      "Utiliza elementos de protección personal; observa etiquetas de los productos; limpia y calibra las boquillas y realiza la mezcla en un balde.",
-      "Limpia y calibra las boquillas; utiliza elementos de protección personal; realiza la mezcla en un balde y observa las etiquetas de los productos."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2023-14",
@@ -5594,8 +5285,7 @@
       "Muescas en la oreja.",
       "Marcado con hierro caliente."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2023-25",
@@ -5612,8 +5302,7 @@
       "Distribuir los animales en un corral común la tarde anterior, con comida a libre disposición.",
       "Distribuir los 200 novillos en varios corrales la tarde anterior, con agua a libre disposición y comida."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2023-26",
@@ -5683,8 +5372,7 @@
       "Las hojas jóvenes presentan un color verde claro y lesiones amarillo blanquecinas en el tejido intervenal.",
       "Las hojas presentan un color verde claro y sus tallos delgados evidencian un retraso en su crecimiento."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2023-31",
@@ -5703,8 +5391,7 @@
       "Proporcionar un adecuado suministro de magnesio."
     ],
     "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2023-31.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2023-32",
@@ -5810,8 +5497,7 @@
       "Disminución de la incidencia de Botrytis.",
       "Disminución de la deshidratación de la baya."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2023-39",
@@ -5828,8 +5514,7 @@
       "Mantener una buena ventilación durante los dos primeros días.",
       "Limpiar las bodegas utilizando hipoclorito de sodio al 0,5% a pH neutro."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2023-40",
@@ -5846,8 +5531,7 @@
       "Con temperatura inferior a 0,5 *C y humedad relativa inferior al 90%.",
       "Con temperatura inferior a 0,5 *C y humedad relativa superior al 95%."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2023-41",
@@ -5876,8 +5560,7 @@
       "Deben ser utilizados por un máximo de 2 horas por el mismo operario.",
       "Deben ser certificados respecto de su seguridad una vez en la temporada."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2024-01",
@@ -5935,18 +5618,10 @@
     "y": 2024,
     "n": 4,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-04.webp"],
-    "s": "Un docente está realizando una actividad práctica sobre el protocolo de mezcla de productos fitosanitarios en el tanque de una pulverizadora. Dicha actividad consiste en agregar al tanque varios productos que tienen distintas formulaciones (polvo mojable, gránulos dispersables, aceite adyuvante, regulador de pH y secuestrante). Durante el trabajo práctico, el docente observa que un estudiante confunde el orden en que se deben agregar los productos a la mezcla, agregando un regulador de pH y un secuestrante después de un plaguicida en gránulos dispersables.\n¿Cuál de las siguientes indicaciones del docente posibilita que el estudiante reoriente su trabajo?",
-    "o": [
-      "Indicarle que agregar un regulador de pH y un secuestrante es incorrecto si se utilizan gránulos dispersables, porque limitaría la precipitación de los compuestos químicos.",
-      "Indicarle que agregar un regulador de pH y un secuestrante es correcto, pero que debe hacerlo después del polvo mojable, porque favorece la precipitación de compuestos químicos.",
-      "Indicarle que agregar un regulador de pH y un secuestrante es correcto, pero que debe hacerlo antes de todos los productos, porque así evitará la precipitación de compuestos químicos.",
-      "Indicarle que agregar un regulador de pH y un secuestrante es incorrecto, y que en su lugar debe agregar un aceite adyuvante, porque así aumenta la precipitación de compuestos químicos."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2024-05",
@@ -5999,18 +5674,10 @@
     "y": 2024,
     "n": 8,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-08.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un objetivo de aprendizaje genérico de la especialidad Agropecuaria?",
-    "o": [
-      "Manejar y disponer los residuos del proceso productivo, considerando el cuidado del ambiente, de acuerdo con la legislación vigente.",
-      "Emprender iniciativas útiles en los lugares de trabajo y/o proyectos propios, aplicando principios básicos de gestión financiera y administración para generarles viabilidad.",
-      "Registrar el manejo productivo y la producción del sistema en forma manual y digital, para el control de gestión de la producción agropecuaria, utilizando formatos establecidos en el sector.",
-      "Utilizar sistemas de información remota e instrumental analítico para obtener y transmitir información necesaria para la agricultura de precisión, aplicable a los manejos productivos del predio."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2024-09",
@@ -6068,18 +5735,10 @@
     "y": 2024,
     "n": 12,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-12.webp"],
-    "s": "Una docente está trabajando la unidad “Propagación vegetal” con sus estudiantes y abordará el tópico de micropropagación. Considerando la complejidad de este contenido, planificará una estrategia para abordar específicamente los fundamentos del cultivo de tejidos vegetales in vitro.\n¿Qué estrategia a utilizar por la docente facilita la comprensión de las bases fisiológicas del cultivo de células vegetales in vitro por parte de las y los estudiantes?",
-    "o": [
-      "Explicar verbalmente las etapas a seguir en el cultivo in vitro de tejidos vegetales.",
-      "Representar la fisiología de las distintas células vegetales en un diagrama de flujo.",
-      "Mostrar las instalaciones que se requieren para la propagación vegetal in vitro en un video.",
-      "Presentar el concepto de totipotencialidad de la célula vegetal, mediante imágenes de la desdiferenciación de células meristemáticas."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2024-13",
@@ -6132,18 +5791,10 @@
     "y": 2024,
     "n": 16,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-16.webp"],
-    "s": "Durante una clase de fertilización de cultivos, la docente observa que sus estudiantes presentan dificultades en el cálculo de las cantidades de fertilizantes necesarios para cubrir los requerimientos de varios nutrientes, mediante la combinación de productos.\n¿Cuál de los siguientes ajustes al proceso de enseñanza, realizado por la docente, se orienta a que las y los estudiantes logren superar la dificultad descrita?",
-    "o": [
-      "Realizar una clase teórica extra en la que se refuerce el efecto del uso de ciertos nutrientes en el desarrollo de las plantas.",
-      "Realizar una clase teórica extra en la que se refuercen las diferencias entre las distintas formulaciones de nutrientes.",
-      "Realizar un taller práctico extra en el que se refuercen las operaciones matemáticas de porcentaje y proporcionalidad.",
-      "Realizar un taller práctico extra en el que se revisen las etiquetas de los distintos productos utilizados para realizar la fertilización."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2024-17",
@@ -6167,18 +5818,10 @@
     "y": 2024,
     "n": 18,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-18.webp"],
-    "s": "Para cerrar una unidad, una docente evaluará el aprendizaje de las y los estudiantes respecto del siguiente objetivo: “Aplicar protocolos de seguridad en la utilización de maquinaria agrícola”.\n¿Cuál de los siguientes instrumentos de evaluación es apropiado para conocer el logro de las y los estudiantes en este aprendizaje?",
-    "o": [
-      "Rúbrica, con la cual evaluar las características de los protocolos que debe cumplir una o un estudiante.",
-      "Pauta de corrección, con la cual evaluar los conceptos fundamentales de los protocolos de seguridad.",
-      "Pauta de cotejo, con la cual evaluar el cumplimiento de los pasos descritos en el protocolo de seguridad.",
-      "Prueba con preguntas de selección múltiple, con la cual evaluar el nivel de acierto en el desarrollo de cada uno de los pasos del protocolo."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "agag-2024-19",
@@ -6328,8 +5971,7 @@
       "Recolección de estacas en invierno desde plantas vigorosas.",
       "Ejecución de un acodo aéreo en plantas que no muestren sintomatología."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2024-29",
@@ -6363,8 +6005,7 @@
       "Galerías en el mesófilo de las hojas.",
       "Hojas con manchas plateadas que luego se tornan necróticas."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2024-31",
@@ -6427,8 +6068,7 @@
       "Contención química, administrando un sedante intramuscular.",
       "Contención física, fijando una soga alrededor del hocico del cerdo."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2024-35",
@@ -6445,8 +6085,7 @@
       "Desde el día 10 hasta el día 30, siempre en el mismo horario.",
       "En cualquier momento y horario, sin considerar intervalo alguno de tiempo."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2024-36",
@@ -6459,8 +6098,7 @@
     "s": "Debido al déficit reportado en el stock de maíz, se requiere sustituir parte del maíz de la ración por el concentrado comercial. En una mezcla total de 100 kg de ración, ¿cuántos kilos de maíz se deberían sustituir para lograr el balance requerido?",
     "o": ["20 kg.", "25 kg.", "75 kg.", "80 kg."],
     "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2024-36.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2024-37",
@@ -6478,8 +6116,7 @@
       "Deficiencia de nutrientes indispensables para la brotación."
     ],
     "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2024-37.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2024-38",
@@ -6525,8 +6162,7 @@
       "Mayor retención de frutos posterior a la cuaja.",
       "Mayor susceptibilidad frente a heladas tardías."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2024-41",
@@ -6611,8 +6247,7 @@
       "Fosfato monoamónico."
     ],
     "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2024-45.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2024-46",
@@ -6646,8 +6281,7 @@
       "Remoción de brotes anticipados en primavera.",
       "Eliminación de los chupones a fines de invierno."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2024-48",
@@ -6673,8 +6307,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-49.webp"],
     "s": "Se quiere establecer un huerto moderno de manzanos, con expectativas de alcanzar el máximo rendimiento posible, producción homogénea, bajo requerimiento de mano de obra y pronta recuperación del capital.\n¿Qué marco de plantación es el indicado para alcanzar las expectativas señaladas?",
     "o": ["3,5 m x 3 m.", "4 m x 1,5 m.", "4 m x 3,5 m.", "4 m x 5 m."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2024-50",
@@ -6703,8 +6336,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-51.webp"],
     "s": "En una producción de uva de mesa de la variedad Sweet Sapphire de la Región del Libertador General Bernardo O‘Higgins, se ha presentado un problema de rendimiento en las dos últimas temporadas productivas. Esto ha sido causado principalmente por la frecuente ocurrencia de bayas de menor color y alta incidencia de Botrytis en los racimos.\n¿Qué tipo de manejo en verde se debe realizar para evitar que vuelva a suceder el problema señalado?",
     "o": ["Pellizco.", "Deshoje.", "Desbrote.", "Desyemado."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2024-52",
@@ -6731,8 +6363,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-53.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2024-54",
@@ -6749,8 +6380,7 @@
       "Regula la inocuidad de la fruta.",
       "Regula la comercialización de la fruta."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2024-55",
@@ -6777,8 +6407,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-56.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2024-57",
@@ -6802,8 +6431,7 @@
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-58.webp"],
     "s": "Un agricultor utiliza una sembradora cuyo ancho de trabajo es 20 m y su velocidad de desplazamiento es 5 km/h.\nSi se considera una eficiencia de 70%, ¿cuántas hectáreas puede sembrar en una hora?",
     "o": ["6 ha.", "7 ha.", "8 ha.", "9 ha."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "agag-2024-59",

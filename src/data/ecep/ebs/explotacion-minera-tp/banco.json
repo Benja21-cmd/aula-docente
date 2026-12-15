@@ -3791,12 +3791,7 @@
     "img": ["/ecep/eb-explotacion-minera-tp/q/2020-45.webp"],
     "v": "ok",
     "s": "¿Qué accesorio no está rotulado correctamente?",
-    "o": [
-      "Detonador corriente.",
-      "Guía conectora.",
-      "Amplificador.",
-      "Conector. Preguntas Genéricas"
-    ],
+    "o": ["Detonador corriente.", "Guía conectora.", "Amplificador.", "Conector."],
     "ie": ["/ecep/eb-explotacion-minera-tp/f/2020-45.webp"],
     "pre": "La siguiente figura muestra un esquema típico de la iniciación de una tronadura para la excavación de una galería horizontal.",
     "g": "tmi-r2019-44",
@@ -4861,12 +4856,7 @@
     "img": ["/ecep/eb-explotacion-minera-tp/q/2021-45.webp"],
     "v": "ok",
     "s": "¿Qué accesorio no está rotulado correctamente?",
-    "o": [
-      "Detonador corriente.",
-      "Guía conectora.",
-      "Amplificador.",
-      "Conector. Preguntas Genéricas"
-    ],
+    "o": ["Detonador corriente.", "Guía conectora.", "Amplificador.", "Conector."],
     "ie": ["/ecep/eb-explotacion-minera-tp/f/2021-45.webp"],
     "pre": "La siguiente figura muestra un esquema típico de la iniciación de una tronadura para la excavación de una galería horizontal.",
     "g": "tmi-r2019-44",

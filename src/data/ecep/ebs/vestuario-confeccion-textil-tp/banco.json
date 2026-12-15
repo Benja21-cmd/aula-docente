@@ -1011,8 +1011,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2018-09.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2018-10",
@@ -1086,8 +1085,7 @@
       "Ficha de ubicación de etiquetas."
     ],
     "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2018-13.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2018-14",
@@ -1133,8 +1131,7 @@
       "Agregar 0,5 cm en la parte baja de los laterales.",
       "Dejar paralela la altura de cadera delantera y espalda."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2018-17",
@@ -1172,8 +1169,7 @@
       "Cerrar la pinza de costado y de busto, y abrir la pinza de entalle."
     ],
     "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2018-18.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2018-19",
@@ -1298,8 +1294,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2018-27.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2018-28",
@@ -1309,8 +1304,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2018-28.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2018-29",
@@ -1503,8 +1497,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2018-40.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2018-41",
@@ -1632,26 +1625,17 @@
       "Para llamar la atención frente a peligros físicos.",
       "Para indicar que una vía de salida se encuentra libre."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2018-49",
     "y": 2018,
     "n": 49,
     "a": "materiales-maquinaria",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2018-49.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2018-50",
@@ -1668,8 +1652,7 @@
       "Adaptando el diseño del espacio de trabajo a la actividad desarrollada y a las características físicas de las personas.",
       "Mejorando las condiciones ambientales y equilibrando las demandas de las tareas, con las capacidades del trabajador."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2018-51",
@@ -1715,8 +1698,7 @@
       "Aplicación de una prueba escrita con preguntas de desarrollo.",
       "Realización de una interrogación oral sobre un caso de estudio."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2018-54",
@@ -1750,8 +1732,7 @@
       "Debe permitir visibilizar a toda la comunidad educativa.",
       "Debe contar con teléfonos u otros equipos de comunicación."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2018-56",
@@ -1862,8 +1843,7 @@
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2019-03.webp"],
     "s": "¿Qué tipo de jersey es el más apropiado para la aplicación de un estampado devoré?",
     "o": ["Algodón.", "Poliéster.", "Polynailon.", "Polycotton."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2019-04",
@@ -1922,8 +1902,7 @@
     "s": "¿Cuál es el nombre con el que se conoce este diseño textil?",
     "o": ["Tartán.", "Cuadrillé.", "Pied de poule.", "Príncipe de Gales."],
     "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2019-07.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2019-08",
@@ -1987,8 +1966,7 @@
     "s": "¿Con qué tipo de silueta se asocia el vestido de la imagen?",
     "o": ["Óvalo.", "Triángulo.", "Reloj de arena.", "Triángulo invertido."],
     "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2019-11.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2019-12",
@@ -2074,8 +2052,7 @@
       "El ancho caderas 7 cm sobre entrepierna."
     ],
     "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2019-16.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2019-17",
@@ -2113,8 +2090,7 @@
       "Cerrar la pinza de costado y de busto, y abrir la pinza de entalle."
     ],
     "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2019-18.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2019-19",
@@ -2124,8 +2100,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2019-19.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2019-20",
@@ -2261,8 +2236,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2019-29.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2019-30",
@@ -2314,20 +2288,10 @@
     "y": 2019,
     "n": 33,
     "a": "confeccion",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2019-33.webp"],
-    "pre": "Observe la siguiente imagen de un producto textil:",
-    "s": "¿Cuál es la secuencia de armado de este producto textil?",
-    "o": [
-      "Coser sesgo al pecho; montar bolsillo; coser sisa y costados, luego ruedo inferior, dejando libre para el ajuste de cintura y contorno de cuello.",
-      "Montar sesgo en la sisa y costados, luego ruedo inferior, dejando libre para el ajuste de cintura y contorno de cuello; coser sesgo al pecho y coser bolsillo.",
-      "Coser bolsillo; coser sisa dejando para ajuste de cintura y contorno de cuello, luego coser costados y ruedo inferior; y montar sesgo al pecho de la prenda.",
-      "Montar sesgo en los costados, ruedo inferior y pecho de la prenda; coser bolsillo, luego coser sesgo a la sisa, dejando libre para el ajuste de cintura y contorno de cuello."
-    ],
-    "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2019-33.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2019-34",
@@ -2417,8 +2381,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2019-39.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2019-40",
@@ -2428,8 +2391,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2019-40.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2019-41",
@@ -2528,8 +2490,7 @@
       "Se obtiene de fuentes naturales virtualmente inagotables.",
       "Su implementación tiene un bajo impacto en la biodiversidad."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2019-47",
@@ -2553,36 +2514,20 @@
     "y": 2019,
     "n": 48,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2019-48.webp"],
-    "s": "¿Cuál de los siguientes Objetivos de Aprendizaje responde en su formulación a un enfoque en competencias laborales?",
-    "o": [
-      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y semi-industriales para confeccionar prendas de vestir.",
-      "Aplicar técnicas de alimentación y pesaje en planteles pecuarios con fines productivos, según la especie, el sistema y el destino de la producción.",
-      "Realizar mantenimiento básico, limpieza, lubricado y reemplazo de elementos fungibles, a diferentes tipos de máquinas de impresión y postimpresión.",
-      "Mantener las condiciones higiénicas y de funcionamiento de la infraestructura, utensilios y equipos manuales, mecánicos, eléctricos y electrónicos utilizados en la elaboración gastronómica."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2019-49",
     "y": 2019,
     "n": 49,
     "a": "materiales-maquinaria",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2019-49.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2019-50",
@@ -2599,8 +2544,7 @@
       "La Superintendencia de Seguridad Social.",
       "El Comité Paritario de Higiene y Seguridad de la empresa."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2019-51",
@@ -2636,18 +2580,10 @@
     "y": 2019,
     "n": 53,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2019-53.webp"],
-    "s": "¿Cuál de las siguientes opciones presenta un beneficio de la contextualización didáctica para el proceso de aprendizaje de los estudiantes?",
-    "o": [
-      "Permite establecer un marco temporal mínimo necesario para el logro de los aprendizajes.",
-      "Permite transformar los programas de estudios a unidades significativas de los procesos de enseñanza-aprendizaje.",
-      "Permite complementar los programas de estudios de acuerdo al requerimiento del entorno del establecimiento educativo.",
-      "Permite adaptar aprendizajes esperados y criterios de evaluación en función de las características socioeducativas de los estudiantes."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2019-54",
@@ -2688,18 +2624,10 @@
     "y": 2019,
     "n": 56,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2019-56.webp"],
-    "s": "En el año 2001 se instauró el Plan Integral de Seguridad Escolar.\n¿Cuáles fueron los elementos de mejora introducidos en el Plan Integral de Seguridad Escolar, respecto de planes anteriores?",
-    "o": [
-      "Otorga responsabilidad de los procedimientos a los profesores de Educación Física.",
-      "Entrega atribuciones a los directores de complejos educacionales para tomar decisiones en situaciones de crisis.",
-      "Permite formular planes y programas de prevención, de acuerdo a las distintas realidades de cada establecimiento educacional.",
-      "Se incluyen pautas y protocolos comunes a todos los establecimientos educacionales, independiente de las zonas geográficas en que se encuentren."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2019-57",
@@ -2750,8 +2678,7 @@
       "Progresión Curricular.",
       "Factibilidad Curricular."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2019-60",
@@ -2778,8 +2705,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-01.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-02",
@@ -2789,8 +2715,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-02.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-03",
@@ -2800,8 +2725,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-03.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-04",
@@ -2811,8 +2735,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-04.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-05",
@@ -2822,27 +2745,17 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-05.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-06",
     "y": 2020,
     "n": 6,
     "a": "confeccion",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-06.webp"],
-    "s": "Considerando la simbología presentada, ¿cuál es la composición del textil?\nExterior: 100% poliamida.",
-    "o": [
-      "Interior: 90% pluma, 10% poliéster.",
-      "Exterior: 100% poliéster. Interior: 50% poliamida, 50% pluma. Exterior: 100% poliamida.",
-      "Interior: 90% poliéster, 10% pluma. Exterior: 100% poliéster.",
-      "Interior: 90% pluma, 10% poliéster."
-    ],
-    "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2020-06.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-07",
@@ -2852,8 +2765,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-07.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-08",
@@ -2863,8 +2775,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-08.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-09",
@@ -2874,8 +2785,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-09.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-10",
@@ -2885,8 +2795,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-10.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-11",
@@ -2896,8 +2805,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-11.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-12",
@@ -2907,8 +2815,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-12.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-13",
@@ -2918,8 +2825,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-13.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-14",
@@ -2929,8 +2835,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-14.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-15",
@@ -2940,8 +2845,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-15.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-16",
@@ -2951,8 +2855,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-16.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-17",
@@ -2962,8 +2865,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-17.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-18",
@@ -2973,8 +2875,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-18.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-19",
@@ -2984,8 +2885,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-19.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-20",
@@ -2995,8 +2895,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-20.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-21",
@@ -3006,8 +2905,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-21.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-22",
@@ -3017,8 +2915,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-22.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-23",
@@ -3028,8 +2925,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-23.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-24",
@@ -3039,8 +2935,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-24.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-25",
@@ -3050,8 +2945,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-25.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-26",
@@ -3061,8 +2955,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-26.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-27",
@@ -3072,8 +2965,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-27.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-28",
@@ -3083,8 +2975,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-28.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-29",
@@ -3094,8 +2985,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-29.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-30",
@@ -3105,8 +2995,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-30.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-31",
@@ -3116,8 +3005,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-31.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-32",
@@ -3127,28 +3015,17 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-32.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-33",
     "y": 2020,
     "n": 33,
     "a": "confeccion",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-33.webp"],
-    "pre": "Observe la siguiente imagen de un producto textil:",
-    "s": "¿Cuál es la secuencia de armado de este producto textil?\nCoser sesgo al pecho; montar bolsillo; coser sisa y costados, luego ruedo inferior, dejando",
-    "o": [
-      "libre para el ajuste de cintura y contorno de cuello. Montar sesgo en la sisa y costados, luego ruedo inferior, dejando libre para el ajuste de",
-      "cintura y contorno de cuello; coser sesgo al pecho y coser bolsillo. Coser bolsillo; coser sisa dejando para ajuste de cintura y contorno de cuello, luego coser",
-      "costados y ruedo inferior; y montar sesgo al pecho de la prenda. Montar sesgo en los costados, ruedo inferior y pecho de la prenda; coser bolsillo, luego",
-      "coser sesgo a la sisa, dejando libre para el ajuste de cintura y contorno de cuello."
-    ],
-    "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2020-33.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-34",
@@ -3158,8 +3035,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-34.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-35",
@@ -3169,8 +3045,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-35.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-36",
@@ -3180,8 +3055,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-36.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-37",
@@ -3191,8 +3065,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-37.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-38",
@@ -3202,8 +3075,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-38.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-39",
@@ -3213,8 +3085,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-39.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-40",
@@ -3224,8 +3095,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-40.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-41",
@@ -3235,8 +3105,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-41.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-42",
@@ -3246,8 +3115,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-42.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-43",
@@ -3257,8 +3125,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-43.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-44",
@@ -3268,8 +3135,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-44.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-45",
@@ -3279,8 +3145,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-45.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-46",
@@ -3290,24 +3155,16 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-46.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-47",
     "y": 2020,
     "n": 47,
     "a": "genericas",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-47.webp"],
-    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?\nLos residuos deben ser colocados en contenedores, diferenciados por colores según el tipo",
-    "o": [
-      "de residuo. Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de",
-      "recolección municipal de basura. Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos",
-      "y otro para residuos inorgánicos. Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de",
-      "contaminación para los estudiantes."
-    ],
     "v": "ok"
   },
   {
@@ -3315,18 +3172,10 @@
     "y": 2020,
     "n": 48,
     "a": "genericas",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-48.webp"],
-    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación\".\nBasado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos.\nSegún la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
-    "o": [
-      "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
-      "Implementar un banco de préstamo de textos escolares para todos los niveles. Asociarse con el servicio técnico de la ciudad para reparar los equipos del liceo.",
-      "Generar un banco de materiales que sea compartido por todo el curso, en vez de que se",
-      "haga por estudiante."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-49",
@@ -3336,8 +3185,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-49.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-50",
@@ -3347,8 +3195,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-50.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-51",
@@ -3358,8 +3205,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-51.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-52",
@@ -3369,8 +3215,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-52.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-53",
@@ -3380,8 +3225,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-53.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-54",
@@ -3391,26 +3235,17 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-54.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-55",
     "y": 2020,
     "n": 55,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-55.webp"],
-    "s": "Según lo establecido en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿en cuál de las siguientes acciones implementadas por un establecimiento se está aplicando el principio curricular de pertinencia?",
-    "o": [
-      "Priorización de la implementación de determinados módulos del programa siguiendo el PEI.",
-      "Organización de los módulos desde lo más introductorio a lo más cercano al mundo productivo. Elaboración de un proyecto de articulación con un centro de formación técnica de nivel",
-      "superior. Análisis de la coherencia entre las demandas de los estudiantes y las necesidades del",
-      "entorno productivo."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-56",
@@ -3420,26 +3255,17 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-56.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-57",
     "y": 2020,
     "n": 57,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-57.webp"],
-    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
-    "o": [
-      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
-      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte. Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada",
-      "contexto sociolaboral y disciplinar. Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando",
-      "elementos técnicos y de conocimiento general."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-58",
@@ -3449,24 +3275,16 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-58.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2020-59",
     "y": 2020,
     "n": 59,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-59.webp"],
-    "s": "Un liceo que imparte distintas especialidades de EMTP, decide realizar consultas al sector productivo local y regional para contextualizar los objetivos de aprendizaje que se plantean en las Bases Curriculares.\nRespecto de la contextualización, ¿cuál es la información que puede aportar el sector productivo en estas consultas?\nSobre los recursos de enseñanza que ofrece el entorno productivo del establecimiento.",
-    "o": [
-      "Sobre las habilidades que deben desarrollar los estudiantes para ingresar a trabajar en una",
-      "empresa local.",
-      "Sobre los desafíos que enfrenta la comunidad y a los que los estudiantes pueden aportar con sus conocimientos.",
-      "Sobre el equipamiento que requiere el establecimiento para desarrollar sus procesos de enseñanza aprendizaje."
-    ],
     "v": "ok"
   },
   {
@@ -3474,18 +3292,10 @@
     "y": 2020,
     "n": 60,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2020-60.webp"],
-    "s": "Según las sugerencias establecidas en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál de las siguientes acciones forma parte del análisis didáctico de los módulos?",
-    "o": [
-      "Seleccionar los objetivos genéricos que se vinculan con los aprendizajes esperados a trabajar.",
-      "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar.",
-      "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren. Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus",
-      "criterios de evaluación."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-01",
@@ -3495,8 +3305,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-01.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-02",
@@ -3506,8 +3315,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-02.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-03",
@@ -3517,8 +3325,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-03.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-04",
@@ -3528,8 +3335,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-04.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-05",
@@ -3539,8 +3345,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-05.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-06",
@@ -3550,8 +3355,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-06.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-07",
@@ -3561,8 +3365,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-07.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-08",
@@ -3572,8 +3375,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-08.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-09",
@@ -3583,8 +3385,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-09.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-10",
@@ -3594,8 +3395,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-10.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-11",
@@ -3605,8 +3405,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-11.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-12",
@@ -3616,8 +3415,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-12.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-13",
@@ -3644,8 +3442,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-14.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-15",
@@ -3655,8 +3452,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-15.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-16",
@@ -3666,8 +3462,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-16.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-17",
@@ -3677,8 +3472,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-17.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-18",
@@ -3688,8 +3482,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-18.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-19",
@@ -3699,8 +3492,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-19.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-20",
@@ -3710,8 +3502,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-20.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-21",
@@ -3721,8 +3512,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-21.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-22",
@@ -3732,8 +3522,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-22.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-23",
@@ -3743,8 +3532,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-23.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-24",
@@ -3754,8 +3542,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-24.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-25",
@@ -3765,8 +3552,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-25.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-26",
@@ -3776,8 +3562,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-26.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-27",
@@ -3787,8 +3572,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-27.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-28",
@@ -3798,8 +3582,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-28.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-29",
@@ -3809,8 +3592,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-29.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-30",
@@ -3820,8 +3602,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-30.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-31",
@@ -3845,28 +3626,17 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-32.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-33",
     "y": 2021,
     "n": 33,
     "a": "confeccion",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-33.webp"],
-    "pre": "| Observe la siguiente imagen de un producto textil:",
-    "s": "¿Cuál es la secuencia de armado de este producto textil?",
-    "o": [
-      "Coser sesgo al pecho; montar bolsillo; coser sisa y costados, luego ruedo inferior, dejando libre para el ajuste de cintura y contorno de cuello.",
-      "Montar sesgo en la sisa y costados, luego ruedo inferior, dejando libre para el ajuste de cintura y contorno de cuello; coser sesgo al pecho y coser bolsillo.",
-      "Coser bolsillo; coser sisa dejando para ajuste de cintura y contorno de cuello, luego coser costados y ruedo inferior; y montar sesgo al pecho de la prenda. Montar sesgo en los costados, ruedo inferior y pecho de la prenda; coser bolsillo, luego",
-      "coser sesgo a la sisa, dejando libre para el ajuste de cintura y contorno de cuello."
-    ],
-    "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2021-33.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-34",
@@ -3876,8 +3646,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-34.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-35",
@@ -3887,8 +3656,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-35.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-36",
@@ -3898,8 +3666,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-36.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-37",
@@ -3909,8 +3676,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-37.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-38",
@@ -3920,8 +3686,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-38.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-39",
@@ -3931,8 +3696,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-39.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-40",
@@ -3942,8 +3706,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-40.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-41",
@@ -3953,8 +3716,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-41.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-42",
@@ -3964,8 +3726,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-42.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-43",
@@ -3975,8 +3736,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-43.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-44",
@@ -4003,8 +3763,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-45.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-46",
@@ -4014,8 +3773,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-46.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-47",
@@ -4042,8 +3800,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-48.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-49",
@@ -4053,8 +3810,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-49.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-50",
@@ -4064,8 +3820,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-50.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-51",
@@ -4075,8 +3830,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-51.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-52",
@@ -4103,8 +3857,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-53.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-54",
@@ -4114,8 +3867,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-54.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-55",
@@ -4125,8 +3877,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-55.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-56",
@@ -4136,26 +3887,17 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-56.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-57",
     "y": 2021,
     "n": 57,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-57.webp"],
-    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
-    "o": [
-      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
-      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
-      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
-      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-58",
@@ -4182,8 +3924,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-59.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2021-60",
@@ -4265,54 +4006,30 @@
     "y": 2022,
     "n": 5,
     "a": "materiales-maquinaria",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-05.webp"],
-    "s": "Un docente solicita a los estudiantes que investiguen sobre una fibra técnica sintética, y que luego compartan sus resultados con todo su curso, en un archivo digital visible para trabajar en línea y a disposición cuando cualquier estudiante de ese curso lo necesite. Este se llamará “Fibras sintéticas técnicas”.\n¿Cuál de las siguientes secuencias realizada por los estudiantes permite responder a las condiciones solicitadas por el docente para ejecutar el trabajo?",
-    "o": [
-      "Utilizar Excel para sistematizar información, buscar información en Google, crear carpeta de contenidos “Fibras sintéticas técnicas” y compartir información en Drive.",
-      "Buscar información en Google, trabajar en Office creando el archivo “Fibras sintéticas técnicas”, crear archivo Word, compartir información por correo a sus compañeros.",
-      "Buscar información en Google Meet, trabajar en la plataforma Meet creando carpeta “Fibras sintéticas técnicas”, trabajar en línea y compartir información en Google Drive.",
-      "Investigar la información en buscador de internet Google, crear carpeta “Fibras sintéticas técnicas” en Drive, trabajar en línea y compartir información por enlace de la carpeta creada."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-06",
     "y": 2022,
     "n": 6,
     "a": "diseno-patronaje",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-06.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un Objetivo de Aprendizaje genérico de la especialidad?",
-    "o": [
-      "Marca la tela manualmente, según sus características, en un tendido al doblez, de manera prolija y conforme a los estándares de calidad.",
-      "Traspasa a la ficha información técnica de manera prolija y desarrolla dibujo plano de manera digital, de acuerdo con las especificaciones del programa.",
-      "Realizar tareas de manera prolija, cumpliendo plazos establecidos y estándares de calidad, y buscando alternativas y soluciones cuando se presentan problemas pertinentes a las funciones desempeñadas.",
-      "Realiza proceso de confección de artículos textiles para el hogar y vestuario, de acuerdo con la ficha técnica, considerando los estándares de calidad y la seguridad durante el proceso productivo industrial."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-07",
     "y": 2022,
     "n": 7,
     "a": "diseno-patronaje",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-07.webp"],
-    "s": "Un docente, en clases de Patronaje, solicita a los estudiantes que realicen el escalado de un top, considerando la progresión de la talla 40 a la 42. Durante la actividad, el docente observa que un grupo significativo de estudiantes hace la progresión en la sisa, la cual es la misma medida que se utiliza para la progresión del largo total del top.\nEl docente dice a los estudiantes que están cometiendo un error y sugiere hacer una pausa en el desarrollo del trabajo e introducir una nueva actividad que permita a los estudiantes advertir y corregir el error que están cometiendo.\n¿Cuál de las siguientes acciones pedagógicas permite cumplir el propósito del docente?",
-    "o": [
-      "La docente solicita a los estudiantes que revisen los apuntes sobre el escalado y lo apliquen en forma correcta.",
-      "La docente invita a los estudiantes a tomar las medidas de sus compañeros y compararlas con las de las tablas de medidas universales.",
-      "La docente analiza con los estudiantes el problema existente en el mercado con respecto a la variación de tallas entre una marca y otra.",
-      "La docente propone una actividad en la cual cada estudiante observa a su compañero en forma analítica, y luego hace una presentación indicando lo observado."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-08",
@@ -4353,72 +4070,40 @@
     "y": 2022,
     "n": 10,
     "a": "diseno-patronaje",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-10.webp"],
-    "s": "Una docente y sus estudiantes realizan una visita a terreno a un taller de confección, para ver cómo funciona particularmente el área de patronaje digital. De regreso en el aula, durante el desarrollo del módulo de patronaje, la profesora planteará una actividad que refuerza el objetivo de la visita.\n¿Cuál de las siguientes actividades permite a la docente reforzar el objetivo abordado?",
-    "o": [
-      "Entregar un texto guía con instrucciones y proporcionar direcciones de sitios web que permitan tomar ideas de diseños y elaborar un catálogo digital.",
-      "Entregar un documento de apoyo tipo cuestionario con preguntas cortas, para ejercitar la construcción de prendas a partir de modelos base digitales.",
-      "Realizar una demostración práctica del proceso de elaboración de los modelos de bases, explicando qué significa cada elemento y cómo verificar si las medidas corresponden a las de la talla trabajada.",
-      "Realizar una demostración del proceso (método analítico), explicando qué se va a hacer, cómo se va a hacer y por qué se debe hacer de una determinada manera, siguiendo el fichaje técnico y la secuencia de montaje de la prenda."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-11",
     "y": 2022,
     "n": 11,
     "a": "diseno-patronaje",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-11.webp"],
-    "s": "Una docente plantea un trabajo grupal, con el objetivo que sus estudiantes definan la curva de tallaje que se aplicará en un proceso productivo, correspondiente al corte de 250 pantalones de buzo deportivo.\n¿Cuál de las siguientes actividades propuestas por la docente, permite a los estudiantes cumplir con el objetivo del proyecto?",
-    "o": [
-      "La docente indica a los estudiantes que pongan los moldes sobre el tendido y traten de sacar la mayor cantidad de prendas de la tela.",
-      "La docente indica a los estudiantes que realicen una ficha size spec, en la cual incluyan todas las tallas que cortarán, basándose en el grupo objetivo.",
-      "La docente indica a los estudiantes que tomen las medidas al grupo objetivo y de acuerdo a estas determinen cuáles son las tallas más o menos usadas.",
-      "La docente indica a los estudiantes que apliquen una encuesta online dentro del grupo objetivo, al menos a 100 personas, desde la cual sea posible determinar cómo se distribuyen las diferentes tallas."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-12",
     "y": 2022,
     "n": 12,
     "a": "diseno-patronaje",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-12.webp"],
-    "s": "Una docente evaluó la elaboración de una ficha técnica descriptiva realizada por los estudiantes. La actividad evaluativa consistió en traspasar a la ficha de confección información técnica de manera prolija y detallada, además de desarrollar un dibujo plano de manera digital, de acuerdo con las especificaciones del programa. Los resultados no fueron los esperados, pues faltaron detalles clave al momento de traspasar la información descriptiva y gráfica necesaria de una prenda.\n¿Qué aspecto debe reforzar la docente para reorientar el aprendizaje de sus estudiantes?",
-    "o": [
-      "Reforzar aspectos relacionados con control de calidad de la ficha técnica, y revisar el error existente en el dibujo plano.",
-      "Reforzar los contenidos aplicables a las distintas fichas técnicas, incorporando la tabla de medidas para la correcta ejecución del dibujo plano.",
-      "Reforzar la descripción de máquinas y puntadas que se utilizan en el proceso de confección de una prenda, además de revisar proporciones y trazos del dibujo plano.",
-      "Reforzar el “método de detección de fallas” aplicable a los distintos tipos de fichas que componen el set, junto con observar posibles errores en el dibujo plano."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-13",
     "y": 2022,
     "n": 13,
     "a": "materiales-maquinaria",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-13.webp"],
-    "s": "Los estudiantes de una clase se encuentran trabajando en una actividad práctica consistente en clasificar las fibras según su origen, a partir de las características de su proceso de combustión. Durante la actividad, la docente observa que uno de los grupos clasifica todas las fibras como sintéticas, y no distingue aquellas que son mezclas, compuestas por fibras vegetales y sintéticas.\n¿Cuál de las siguientes opciones corresponde a una retroalimentación formativa que puede entregar la docente a los estudiantes para que mejoren su desempeño y logren el propósito de la actividad?",
-    "o": [
-      "La docente le señala al grupo que no lograron el resultado esperado. Les recomienda revisar sus apuntes y aplicar los contenidos al ejercicio realizado para hacer una correcta clasificación del textil.",
-      "La docente sugiere hacer de nuevo el ejercicio porque nota que se están equivocando. Los estudiantes preguntan cuál es el error y ella menciona que esa tela es una mezcla de fibras, por eso huele a papel quemado, pero el residuo es duro.",
-      "La docente señala a los estudiantes que tienen errores recurrentes en la clasificación de las fibras, y sugiere repetir la actividad, alentándolos a seguir, ya que aún queda tiempo.",
-      "La docente pregunta: ¿Por qué creen que esa tela es sintética?, ¿cómo queda el residuo después de la combustión?. Recuerden que también deben aplicar otros sentidos, como el olfato y la vista para el correcto desarrollo del proceso. Realicen nuevamente el proceso de combustión considerando lo conversado."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-14",
@@ -4459,8 +4144,7 @@
       "Ligamento tafetán. Composición 50% poliéster, 50% algodón.",
       "Ligamento jacquard. Composición 50% poliéster, 50% algodón."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-17",
@@ -4563,8 +4247,7 @@
       "La abotonadura de derecha a izquierda."
     ],
     "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2022-22.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-23",
@@ -4595,28 +4278,17 @@
       "Gerber, Kaledo Style y Marker Making.",
       "Kaledo Style, Adobe Illustrator y Adobe Photoshop."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-25",
     "y": 2022,
     "n": 25,
     "a": "diseno-patronaje",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-25.webp"],
-    "pre": "Observe el siguiente dibujo plano de una camisa de hombre que se realizó colocando las piezas de corte sobre una tela tipo modistería, es decir, tendiendo la tela doblada por la mitad:",
-    "s": "¿En cuál de las siguientes opciones se presenta el conjunto de piezas que componen este diseño con su correcta denominación y sus especificaciones de corte, sin contar la entretela?",
-    "o": [
-      "Bolsillo, cuello camisero x1, botonadura x2, puños x2, mangas x2, tajalí, cuerpo delantero y espalda x2.",
-      "Mangas x2, puños x2, tajalí x2, canesú espalda x2, cuello x2, pie de cuello x1, cuerpo delantero x1, bolsillo x1.",
-      "Cuerpo delantero x1, cuello camisero x2, botonadura x2, corte en los hombros pespuntados, mangas y puños x2, tajalí x4, bolsillo x2.",
-      "Cuello x2, pie de cuello x2, canesú espalda x2, cuerpo delantero x2, bolsillo x1, mangas x2, puños x4, tajalí x2, cuerpo espalda x1 ubicado en el doblez de tela."
-    ],
-    "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2022-25.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-26",
@@ -4626,8 +4298,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-26.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-27",
@@ -4649,8 +4320,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-28.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-29",
@@ -4679,8 +4349,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-30.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-31",
@@ -4709,8 +4378,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-32.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-33",
@@ -4720,8 +4388,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-33.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-34",
@@ -4745,8 +4412,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-35.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-36",
@@ -4773,8 +4439,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-37.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-38",
@@ -4803,8 +4468,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-39.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-40",
@@ -4833,8 +4497,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-41.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-42",
@@ -4916,54 +4579,30 @@
     "y": 2023,
     "n": 5,
     "a": "materiales-maquinaria",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-05.webp"],
-    "s": "Un docente solicita a los estudiantes que investiguen sobre una fibra técnica sintética, y que luego compartan sus resultados con todo su curso, en un archivo digital visible para trabajar en línea y a disposición cuando cualquier estudiante de ese curso lo necesite. Este se llamará “Fibras sintéticas técnicas”.\n¿Cuál de las siguientes secuencias realizada por los estudiantes permite responder a las condiciones solicitadas por el docente para ejecutar el trabajo?",
-    "o": [
-      "Utilizar Excel para sistematizar información, buscar información en Google, crear carpeta de contenidos “Fibras sintéticas técnicas” y compartir información en Drive.",
-      "Buscar información en Google, trabajar en Office creando el archivo “Fibras sintéticas técnicas”, crear archivo Word, compartir información por correo a sus compañeros.",
-      "Buscar información en Google Meet, trabajar en la plataforma Meet creando carpeta “Fibras sintéticas técnicas”, trabajar en línea y compartir información en Google Drive.",
-      "Investigar la información en buscador de internet Google, crear carpeta “Fibras sintéticas técnicas” en Drive, trabajar en línea y compartir información por enlace de la carpeta creada."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-06",
     "y": 2023,
     "n": 6,
     "a": "diseno-patronaje",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-06.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un Objetivo de Aprendizaje genérico de la especialidad?",
-    "o": [
-      "Marca la tela manualmente, según sus características, en un tendido al doblez, de manera prolija y conforme a los estándares de calidad.",
-      "Traspasa a la ficha información técnica de manera prolija y desarrolla dibujo plano de manera digital, de acuerdo con las especificaciones del programa.",
-      "Realizar tareas de manera prolija, cumpliendo plazos establecidos y estándares de calidad, y buscando alternativas y soluciones cuando se presentan problemas pertinentes a las funciones desempeñadas.",
-      "Realiza proceso de confección de artículos textiles para el hogar y vestuario, de acuerdo con la ficha técnica, considerando los estándares de calidad y la seguridad durante el proceso productivo industrial."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-07",
     "y": 2023,
     "n": 7,
     "a": "diseno-patronaje",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-07.webp"],
-    "s": "Un docente, en clases de Patronaje, solicita a los estudiantes que realicen el escalado de un top, considerando la progresión de la talla 40 a la 42. Durante la actividad, el docente observa que un grupo significativo de estudiantes hace la progresión en la sisa, la cual es la misma medida que se utiliza para la progresión del largo total del top.\nEl docente dice a los estudiantes que están cometiendo un error y sugiere hacer una pausa en el desarrollo del trabajo e introducir una nueva actividad que permita a los estudiantes advertir y corregir el error que están cometiendo.\n¿Cuál de las siguientes acciones pedagógicas permite cumplir el propósito del docente?",
-    "o": [
-      "La docente solicita a los estudiantes que revisen los apuntes sobre el escalado y lo apliquen en forma correcta.",
-      "La docente invita a los estudiantes a tomar las medidas de sus compañeros y compararlas con las de las tablas de medidas universales.",
-      "La docente analiza con los estudiantes el problema existente en el mercado con respecto a la variación de tallas entre una marca y otra.",
-      "La docente propone una actividad en la cual cada estudiante observa a su compañero en forma analítica, y luego hace una presentación indicando lo observado."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-08",
@@ -5004,72 +4643,40 @@
     "y": 2023,
     "n": 10,
     "a": "diseno-patronaje",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-10.webp"],
-    "s": "Una docente y sus estudiantes realizan una visita a terreno a un taller de confección, para ver cómo funciona particularmente el área de patronaje digital. De regreso en el aula, durante el desarrollo del módulo de patronaje, la profesora planteará una actividad que refuerza el objetivo de la visita.\n¿Cuál de las siguientes actividades permite a la docente reforzar el objetivo abordado?",
-    "o": [
-      "Entregar un texto guía con instrucciones y proporcionar direcciones de sitios web que permitan tomar ideas de diseños y elaborar un catálogo digital.",
-      "Entregar un documento de apoyo tipo cuestionario con preguntas cortas, para ejercitar la construcción de prendas a partir de modelos base digitales.",
-      "Realizar una demostración práctica del proceso de elaboración de los modelos de bases, explicando qué significa cada elemento y cómo verificar si las medidas corresponden a las de la talla trabajada.",
-      "Realizar una demostración del proceso (método analítico), explicando qué se va a hacer, cómo se va a hacer y por qué se debe hacer de una determinada manera, siguiendo el fichaje técnico y la secuencia de montaje de la prenda."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-11",
     "y": 2023,
     "n": 11,
     "a": "diseno-patronaje",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-11.webp"],
-    "s": "Una docente plantea un trabajo grupal, con el objetivo que sus estudiantes definan la curva de tallaje que se aplicará en un proceso productivo, correspondiente al corte de 250 pantalones de buzo deportivo.\n¿Cuál de las siguientes actividades propuestas por la docente, permite a los estudiantes cumplir con el objetivo del proyecto?",
-    "o": [
-      "La docente indica a los estudiantes que pongan los moldes sobre el tendido y traten de sacar la mayor cantidad de prendas de la tela.",
-      "La docente indica a los estudiantes que realicen una ficha size spec, en la cual incluyan todas las tallas que cortarán, basándose en el grupo objetivo.",
-      "La docente indica a los estudiantes que tomen las medidas al grupo objetivo y de acuerdo a estas determinen cuáles son las tallas más o menos usadas.",
-      "La docente indica a los estudiantes que apliquen una encuesta online dentro del grupo objetivo, al menos a 100 personas, desde la cual sea posible determinar cómo se distribuyen las diferentes tallas."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-12",
     "y": 2023,
     "n": 12,
     "a": "diseno-patronaje",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-12.webp"],
-    "s": "Una docente evaluó la elaboración de una ficha técnica descriptiva realizada por los estudiantes. La actividad evaluativa consistió en traspasar a la ficha de confección información técnica de manera prolija y detallada, además de desarrollar un dibujo plano de manera digital, de acuerdo con las especificaciones del programa. Los resultados no fueron los esperados, pues faltaron detalles clave al momento de traspasar la información descriptiva y gráfica necesaria de una prenda.\n¿Qué aspecto debe reforzar la docente para reorientar el aprendizaje de sus estudiantes?",
-    "o": [
-      "Reforzar aspectos relacionados con control de calidad de la ficha técnica, y revisar el error existente en el dibujo plano.",
-      "Reforzar los contenidos aplicables a las distintas fichas técnicas, incorporando la tabla de medidas para la correcta ejecución del dibujo plano.",
-      "Reforzar la descripción de máquinas y puntadas que se utilizan en el proceso de confección de una prenda, además de revisar proporciones y trazos del dibujo plano.",
-      "Reforzar el “método de detección de fallas” aplicable a los distintos tipos de fichas que componen el set, junto con observar posibles errores en el dibujo plano."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-13",
     "y": 2023,
     "n": 13,
     "a": "materiales-maquinaria",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-13.webp"],
-    "s": "Los estudiantes de una clase se encuentran trabajando en una actividad práctica consistente en clasificar las fibras según su origen, a partir de las características de su proceso de combustión. Durante la actividad, la docente observa que uno de los grupos clasifica todas las fibras como sintéticas, y no distingue aquellas que son mezclas, compuestas por fibras vegetales y sintéticas.\n¿Cuál de las siguientes opciones corresponde a una retroalimentación formativa que puede entregar la docente a los estudiantes para que mejoren su desempeño y logren el propósito de la actividad?",
-    "o": [
-      "La docente le señala al grupo que no lograron el resultado esperado. Les recomienda revisar sus apuntes y aplicar los contenidos al ejercicio realizado para hacer una correcta clasificación del textil.",
-      "La docente sugiere hacer de nuevo el ejercicio porque nota que se están equivocando. Los estudiantes preguntan cuál es el error y ella menciona que esa tela es una mezcla de fibras, por eso huele a papel quemado, pero el residuo es duro.",
-      "La docente señala a los estudiantes que tienen errores recurrentes en la clasificación de las fibras, y sugiere repetir la actividad, alentándolos a seguir, ya que aún queda tiempo.",
-      "La docente pregunta: ¿Por qué creen que esa tela es sintética?, ¿cómo queda el residuo después de la combustión?. Recuerden que también deben aplicar otros sentidos, como el olfato y la vista para el correcto desarrollo del proceso. Realicen nuevamente el proceso de combustión considerando lo conversado."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-14",
@@ -5110,8 +4717,7 @@
       "Ligamento tafetán. Composición 50% poliéster, 50% algodón.",
       "Ligamento jacquard. Composición 50% poliéster, 50% algodón."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-17",
@@ -5214,8 +4820,7 @@
       "La abotonadura de derecha a izquierda."
     ],
     "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2023-22.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-23",
@@ -5246,28 +4851,17 @@
       "Gerber, Kaledo Style y Marker Making.",
       "Kaledo Style, Adobe Illustrator y Adobe Photoshop."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-25",
     "y": 2023,
     "n": 25,
     "a": "diseno-patronaje",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-25.webp"],
-    "pre": "Observe el siguiente dibujo plano de una camisa de hombre que se realizó colocando las piezas de corte sobre una tela tipo modistería, es decir, tendiendo la tela doblada por la mitad:",
-    "s": "¿En cuál de las siguientes opciones se presenta el conjunto de piezas que componen este diseño con su correcta denominación y sus especificaciones de corte, sin contar la entretela?",
-    "o": [
-      "Bolsillo, cuello camisero x1, botonadura x2, puños x2, mangas x2, tajalí, cuerpo delantero y espalda x2.",
-      "Mangas x2, puños x2, tajalí x2, canesú espalda x2, cuello x2, pie de cuello x1, cuerpo delantero x1, bolsillo x1.",
-      "Cuerpo delantero x1, cuello camisero x2, botonadura x2, corte en los hombros pespuntados, mangas y puños x2, tajalí x4, bolsillo x2.",
-      "Cuello x2, pie de cuello x2, canesú espalda x2, cuerpo delantero x2, bolsillo x1, mangas x2, puños x4, tajalí x2, cuerpo espalda x1 ubicado en el doblez de tela."
-    ],
-    "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2023-25.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-26",
@@ -5277,8 +4871,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-26.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-27",
@@ -5300,8 +4893,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-28.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-29",
@@ -5330,8 +4922,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-30.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-31",
@@ -5360,8 +4951,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-32.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-33",
@@ -5371,8 +4961,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-33.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-34",
@@ -5396,8 +4985,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-35.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-36",
@@ -5424,8 +5012,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-37.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-38",
@@ -5454,8 +5041,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-39.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-40",
@@ -5484,8 +5070,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-41.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-42",
@@ -5555,18 +5140,10 @@
     "y": 2024,
     "n": 4,
     "a": "confeccion",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-04.webp"],
-    "s": "Un docente, en un taller de control de calidad con muestra física del producto, plantea a las y los estudiantes la siguiente tarea: Aplicar las normas de etiquetaje según el estándar de calidad, con el objetivo de verificar que la etiqueta de talla que aparece en la prenda sea la que corresponde según lo definido en la ficha size spec.\n¿Qué orientación del docente permite que sus estudiantes realicen el trabajo de forma prolija?",
-    "o": [
-      "Explicar a sus estudiantes que es importante colocar las características de la etiqueta de talla y el lugar en que podría colocarse para que sea fácilmente visible.",
-      "Indicar a sus estudiantes que la simbología aplicada en la etiqueta debe ser rigurosamente estudiada según las características del textil, para que este no se deteriore con los tratamientos aplicados.",
-      "Indicar a sus estudiantes que consideren el correcto etiquetado, corroborando las medidas, pues la prenda puede tener alteraciones de corte, confección y lavandería, entre otras, durante el proceso productivo.",
-      "Explicar a sus estudiantes que es importante que las etiquetas de talla se cosan firmemente al tejido por el lado interior de la prenda y que su ubicación sea, preferentemente, en el centro posterior. Así se asegurarán de que la talla siempre esté visible."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-05",
@@ -5648,70 +5225,39 @@
     "y": 2024,
     "n": 10,
     "a": "confeccion",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-10.webp"],
-    "s": "En la unidad de materiales textiles, una docente está revisando con sus estudiantes los acabados que son parte del proceso de tintorería en las telas. Un estudiante plantea la siguiente situación: “Profesora, en alguna oportunidad yo teñí telas sin pasar por el proceso de blanqueado y de igual forma se tiñeron. ¿Por qué es necesario blanquear siempre las telas antes de teñirlas?”\n¿Qué respuesta de la docente responde con precisión conceptual la inquietud del estudiante?",
-    "o": [
-      "Independientemente de que se tiñan o no, todas las telas deben ser blanqueadas antes de teñir, así se eliminan restos de grasa adquiridas en el proceso de tejido e impurezas adheridas en el proceso de revisado en tejeduría.",
-      "Muchas veces no es necesario blanquear telas, por ejemplo el polycotton, ya que viene directamente teñido, por lo que no requiere ese proceso ni el teñido a un color posterior en el textil, sino que directamente pasa a otros procesos de terminación.",
-      "Lo que ocurre es que solo se debe blanquear el textil cuando lo requiera el ligamento. Por lo general, los textiles de tejido de punto son tejidos con algodón, lo cual hace necesario que se blanquee la tela antes de teñirla, para lograr mayor suavidad en el resultado del textil.",
-      "No todas las telas deben ser blanqueadas antes de teñir, solo las que han sido tejidas con fibras de origen natural, ya que esta fibra al estar en contacto con el medio ambiente, está propensa a la contaminación de las impurezas existentes en el entorno, teniendo como resultado un hilado opaco."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-11",
     "y": 2024,
     "n": 11,
     "a": "materiales-maquinaria",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-11.webp"],
-    "s": "En una clase de textiles, un docente revisa con sus estudiantes las características de cada tela y cómo se construyen según su ligamento. Mientras avanza la clase, observa que las y los estudiantes presentan problemas para diferenciar los distintos ligamentos de telas planas, por lo que decide detener la exposición teórica y realizar un ejercicio práctico para abordar de otra forma el contenido.\n¿Cuál de los siguientes ejercicios permite al docente demostrar de mejor manera la construcción del tejido plano, y favorecer la comprensión del contenido?",
-    "o": [
-      "Tomar un trozo de tela y deshilacharlo, para que observen el recorrido de los hilos que conforman el textil.",
-      "Cortar tiras de papel, disponer algunas de manera vertical y luego entrelazar las otras en forma horizontal.",
-      "Tomar un trozo de tela, y hacer distintos movimientos con este para que las y los estudiantes puedan observar su caída y elasticidad.",
-      "Con las manos trabajar la construcción de ligamentos, entrelazando un trapillo, haciendo el recorrido para tomar la hebra y dejar caer el punto de la otra mano."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-12",
     "y": 2024,
     "n": 12,
     "a": "materiales-maquinaria",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-12.webp"],
-    "s": "Una docente se encuentra enseñando a sus estudiantes las distintas características de las fibras textiles. Para esto se propone realizar una actividad práctica donde desarrollen un procedimiento para verificar la estabilidad dimensional de un paño de 50 x 50 cm de un textil 100% algodón.\n¿Qué actividad es apropiada para que las y los estudiantes puedan determinar el comportamiento del textil?",
-    "o": [
-      "Las y los estudiantes lavan con agua caliente la tela. Una vez seca, deben volver a medirla para verificar si hubo variación en el tamaño del textil.",
-      "Las y los estudiantes provocan roce con una lija en la tela. Luego observan si se produce desgaste en el textil y si hay alguna modificación en su color.",
-      "Las y los estudiantes deben fijar el textil a un punto desde el cual se provoca tracción en sentido opuesto y revisar el porcentaje de elongación que se provoca.",
-      "Las y los estudiantes trazan una línea paralela a la urdimbre, luego lavan la tela y, una vez seca, verifican si la urdimbre se mantiene paralela a la línea o se produjo un viraje."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-13",
     "y": 2024,
     "n": 13,
     "a": "materiales-maquinaria",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-13.webp"],
-    "s": "Una profesora, en el taller de técnicas textiles, se encuentra realizando con sus estudiantes una actividad que consiste en la creación de tejidos aglomerados como por ejemplo, el fieltro. Una estudiante pregunta a la profesora: ¿Por qué no se puede utilizar material sintético que imite uno natural para hacer fieltro?\n¿Cuál de las siguientes explicaciones de la docente permite responder con rigor técnico la inquietud de la estudiante?",
-    "o": [
-      "Porque la viscosa es un material muy suave, el cual al frotarlo y exponerlo al agua se deshace con mucha facilidad, no logrando formar un paño de fieltro estable, como lo hace la fibra de lana.",
-      "Porque el material sintético siempre se presenta como filamento de fibra continua, por lo cual no cuenta con las fibras cortas que se encogen y entrelazan ante la fricción, como lo hace la fibra de lana.",
-      "Porque el acrílico, a pesar de ser una fibra sintética que busca imitar a la lana estando construida por fibras cortas, estas tienden a encogerse frente a la fricción, deformándose el paño que se logra formar.",
-      "Porque la fibra sintética, aún cuando se presente como fibra corta e imita las características físicas de la lana, no tiene las mismas propiedades ni comportamiento frente a la aplicación de calor y fricción. Para que las fibras sintéticas generen un paño no tejido, se deben adherir con la ayuda de un pegamento."
-    ],
     "v": "ok"
   },
   {
@@ -5736,18 +5282,10 @@
     "y": 2024,
     "n": 15,
     "a": "materiales-maquinaria",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-15.webp"],
-    "s": "Una docente solicita a sus estudiantes que realicen una actividad en la que deberán identificar las piezas y los pasos que se deben seguir en la lubricación de máquinas de coser. Previamente, entrega una guía que contiene información pertinente sobre lubricación de las máquinas, y de las piezas que se deben lubricar, así cada estudiante podrá identificarlas y aplicar dicha información de manera práctica.\nTras la actividad, la docente observa fallas en la ejecución del ejercicio, pues sus estudiantes no logran el orden de los pasos a seguir, confunden las piezas que se lubricarán, así como la frecuencia y cantidad.\nDebido a esto, la docente plantea una nueva actividad en la que las y los estudiantes deberán enfocarse solo en lubricar pistas de rodadura, barra de aguja y barra del pie prensatelas.\n¿Por qué esta nueva actividad permite a las y los estudiantes superar sus dificultades y realizar acertadamente la tarea asignada?",
-    "o": [
-      "Porque facilita la comprensión del procedimiento, y su ejecución en la maquinaria.",
-      "Porque facilita la comprensión en el manejo práctico de máquinas de coser industriales.",
-      "Porque facilita distinguir las partes que componen la maquinaria y las distintas posibilidades de uso que tienen.",
-      "Porque facilita la comprensión de conceptos del funcionamiento específicos respecto de la máquina, por medio de las guías realizadas."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-16",
@@ -5771,36 +5309,20 @@
     "y": 2024,
     "n": 17,
     "a": "materiales-maquinaria",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-17.webp"],
-    "s": "Una docente realiza una actividad evaluativa para medir la capacidad de las y los estudiantes de poner en práctica lo aprendido en clases de técnicas textiles, con relación al teñido shibori.\nLa actividad consiste en que cada estudiante debe realizar 10 muestras de telas aplicando los distintos tipos de amarras y luego teñirlas. Al momento de abrir las muestras trabajadas por sus estudiantes, la docente observa que muchas de estas tienen un colorido bajo y jaspeado. Debido a esto, planifica una nueva estrategia para reforzar la ejecución de la tarea solicitada.\n¿Cuál de las siguientes estrategias permite a la docente reorientar el aprendizaje de sus estudiantes?",
-    "o": [
-      "La docente indica a sus estudiantes que recurran a los apuntes tomados en las clases anteriores y realicen nuevamente las amarras del textil.",
-      "La docente sugiere a sus estudiantes que ordenen las muestras desde el color más intenso al más pastel. Luego, solicita hacer una reflexión frente al resultado.",
-      "La docente indica a sus estudiantes que revisen la composición del textil y luego revisen sus apuntes, para verificar si el trabajo fue desarrollado con el textil apropiado.",
-      "La docente indica a sus estudiantes que vuelvan a sumergir las telas en el agua con colorante agregando un poco más del producto, y esperando que en esta oportunidad el color se intensifique."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-18",
     "y": 2024,
     "n": 18,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-18.webp"],
-    "s": "Un docente realizará una evaluación de los dibujos técnicos de una colección desarrollada por sus estudiantes, los que serán exhibidos en la planimetría de esta.\n¿Cuál de los siguientes indicadores de evaluación corresponde considerar para juzgar el trabajo de las y los estudiantes?",
-    "o": [
-      "Realiza dibujo técnico asociando trazo limpio y color, logrando transmitir los colores principales de la colección.",
-      "Realiza dibujo técnico en maniquí estilizado, con trazo limpio y color, describiendo claramente la textura del textil asociado.",
-      "Realiza dibujo técnico, de manera proporcionada y equilibrada, de prendas superiores que forman parte de la colección.",
-      "Realiza dibujo técnico con un trazo limpio, guardando las proporciones reales y detalles de diseño de cada una de las propuestas presentadas."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-19",
@@ -5825,8 +5347,7 @@
     "s": "De acuerdo con esta información, ¿cuál es la composición de este textil?",
     "o": ["100% viscosa.", "100% acetato.", "100% algodón.", "100% poliéster."],
     "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2024-20.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-21",
@@ -5857,8 +5378,7 @@
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-22.webp"],
     "s": "¿Qué propiedad física tiene el algodón mercerizado que lo diferencia del algodón peinado?",
     "o": ["Mayor brillo.", "Mayor torsión.", "Mayor elongación.", "Menor formación de pilling."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-23",
@@ -5885,8 +5405,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-24.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-25",
@@ -5958,8 +5477,7 @@
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-29.webp"],
     "s": "En la actualidad, ¿qué programa digital facilita la representación de prendas en dibujos técnicos, permitiendo pintarlos, estamparlos y editarlos cuantas veces se requiera?",
     "o": ["Kaledo ®.", "Modaris ®.", "ProStyle ®.", "Diamino Fashion ®."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-30",
@@ -5977,8 +5495,7 @@
       "Pretina con rebeca multicorte y faldón en punta irregular cortado al sesgo."
     ],
     "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2024-30.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-31",
@@ -6039,18 +5556,10 @@
     "y": 2024,
     "n": 34,
     "a": "diseno-patronaje",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-34.webp"],
-    "s": "Se requiere construir una ficha técnica de flujo de confección, para describir la serie sistemática con que se elaborará una prenda.\n¿Cuál es el principal objetivo de esta ficha técnica?",
-    "o": [
-      "Calcular cuánto costará producir la prenda, sus costos fijos y variables, tiempos de producción y sistema de confección.",
-      "Abaratar los costos de compra de insumos y calcular los metrajes de tela y suministros necesarios para desarrollar la prenda.",
-      "Medir los tiempos de confección, ordenar la secuencia de armado y registrar qué máquinas intervendrán en determinadas partes del proceso.",
-      "Conocer las máquinas con las que se va a confeccionar la prenda, sus piezas y partes, su mantención y cuidados técnicos para evitar accidentes."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-35",
@@ -6109,8 +5618,7 @@
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-38.webp"],
     "s": "¿Qué programa digital permite realizar transformaciones en un modelo base?",
     "o": ["Modaris ®.", "Diamino ®.", "Illustrator ®.", "Kaledo style ®."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-39",
@@ -6172,26 +5680,17 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-42.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-43",
     "y": 2024,
     "n": 43,
     "a": "confeccion",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-43.webp"],
-    "s": "¿Qué medidas del cuerpo son necesarias para crear el patrón de una chaqueta sastre masculina?",
-    "o": [
-      "Largo total, largo de talle, largo de manga, ancho de espalda, contorno de cintura, contorno de caderas y profundidad de sisa.",
-      "Largo total, largo de talle, largo de manga, ancho de espalda, contorno de pecho, contorno de cintura, contorno de caderas y ancho de puño.",
-      "Largo total, largo de talle, largo de manga, ancho de espalda, contorno de pecho, contorno de cintura, contorno de caderas y profundidad de sisa.",
-      "Largo total, largo de talle, largo de manga, ancho de espalda, contorno de pecho, contorno de cuello, contorno de cintura, contorno de caderas y profundidad de sisa."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-44",
@@ -6204,8 +5703,7 @@
     "s": "¿Cómo se denomina este tipo de pantalón?",
     "o": ["Cargo.", "Baggy.", "Vaqueros.", "Bombacho."],
     "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2024-44.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-45",
@@ -6281,8 +5779,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-49.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-50",
@@ -6439,8 +5936,7 @@
       "Antes del pespunte de horcajadura."
     ],
     "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2024-59.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-60",

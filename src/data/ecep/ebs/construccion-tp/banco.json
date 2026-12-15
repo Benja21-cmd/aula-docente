@@ -1635,7 +1635,7 @@
     "img": ["/ecep/eb-construccion-tp/q/2018-45.webp"],
     "v": "ok",
     "s": "Observe el siguiente plano:\nConsiderando la información anterior, ¿cuántas ventanas de un paño tiene la vivienda?",
-    "o": ["1", "2", "3", "4 Preguntas Genéricas"]
+    "o": ["1", "2", "3", "4"]
   },
   {
     "id": "tco-2018-46",
@@ -2593,7 +2593,7 @@
     "img": ["/ecep/eb-construccion-tp/q/2019-45.webp"],
     "v": "ok",
     "s": "Se requiere cubicar la cantidad de silicona neutra necesaria para el sellado de 3 ventanas de 2 m x\n1,5 m cada una. La ﬁcha técnica del producto indica que tiene un rendimiento de 27,5 g/m.\nSegún la información anterior, ¿cuántos gramos de silicona neutra son necesarios para realizar la\nlabor?",
-    "o": ["96,3 g", "192,5 g", "288,8 g", "577,5 g Preguntas Genéricas"],
+    "o": ["96,3 g", "192,5 g", "288,8 g", "577,5 g"],
     "g": "tco-r2019-45",
     "rep": [2019, 2020]
   },
@@ -3552,7 +3552,7 @@
     "img": ["/ecep/eb-construccion-tp/q/2020-45.webp"],
     "v": "ok",
     "s": "Se requiere cubicar la cantidad de silicona neutra necesaria para el sellado de 3 ventanas de 2 m x\n1,5 m cada una. La ﬁcha técnica del producto indica que tiene un rendimiento de 27,5 g/m.\nSegún la información anterior, ¿cuántos gramos de silicona neutra son necesarios para realizar la\nlabor?",
-    "o": ["96,3 g", "192,5 g", "288,8 g", "577,5 g Preguntas Genéricas"],
+    "o": ["96,3 g", "192,5 g", "288,8 g", "577,5 g"],
     "g": "tco-r2019-45",
     "rep": [2019, 2020]
   },

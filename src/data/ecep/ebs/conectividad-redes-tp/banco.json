@@ -3525,7 +3525,7 @@
     "img": ["/ecep/eb-conectividad-redes-tp/q/2020-45.webp"],
     "v": "ok",
     "s": "Se requiere administrar de forma segura un servidor de dominio a través de una red corporativa.\n¿Cuál de los siguientes servicios permite que múltiples usuarios lo administren de manera simultánea?",
-    "o": ["FTP.", "Telnet.", "Terminal Server.", "Escritorio remoto. Preguntas Genéricas"],
+    "o": ["FTP.", "Telnet.", "Terminal Server.", "Escritorio remoto."],
     "g": "tcr-r2020-45",
     "rep": [2020, 2024]
   },

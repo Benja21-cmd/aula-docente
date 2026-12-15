@@ -9,8 +9,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-01.webp"],
     "s": "¿Cómo se denomina la cantidad de energía necesaria para que ocurra el cambio de estado de un fluido refrigerante?",
     "o": ["Calor total.", "Calor latente.", "Calor sensible.", "Calor específico."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-02",
@@ -20,8 +19,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-02.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-03",
@@ -38,8 +36,7 @@
       "Presión estática y velocidad.",
       "Presión dinámica y velocidad."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-04",
@@ -85,8 +82,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-06.webp"],
     "s": "En una instalación de aire acondicionado con ventilador centrífugo de baja a media presión estática, ¿cómo deben ser las aletas del ventilador centrífugo?",
     "o": ["Radiales.", "Aerodinámicas.", "Curvadas hacia atrás.", "Curvadas hacia adelante."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-07",
@@ -105,8 +101,7 @@
       "Reducción del flujo de aire."
     ],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2017-07.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-08",
@@ -147,8 +142,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-10.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-11",
@@ -158,8 +152,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-11.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-12",
@@ -207,8 +200,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-14.webp"],
     "s": "Durante la instalación de una unidad split comercial, se cortó con sierra un tubo de cobre para usarlo en el paso del refrigerante.\n¿Cuál de las siguientes acciones realizadas inmediatamente después del corte podría generar problemas en el sistema?",
     "o": ["Limar.", "Soldar.", "Limpiar.", "Escariar."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-15",
@@ -220,8 +212,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-15.webp"],
     "s": "Un técnico debe elegir un equipo de soldado para realizar una soldadura de plata al 35%.\n¿Cuál de los siguientes equipos debe seleccionar?",
     "o": ["MIG.", "TIG.", "Propano.", "Oxiacetileno."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-16",
@@ -238,8 +229,7 @@
       "Usar soldadura blanda y proteger de su sobrecalentamiento mediante un paño húmedo.",
       "Usar soldadura al 35% de plata y proteger de su sobrecalentamiento mediante un paño húmedo."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-17",
@@ -256,8 +246,7 @@
       "Con una escobilla de acero.",
       "Con un solvente en un recipiente."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-18",
@@ -286,8 +275,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-19.webp"],
     "s": "Para el cierre del emballetado simple de un ducto hecho con planchas metálicas, ¿qué herramienta se debe utilizar?",
     "o": ["Caimán.", "Martillo de peña.", "Alicate universal.", "Prensa de tornillo."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-20",
@@ -297,8 +285,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-20.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-21",
@@ -312,8 +299,7 @@
     "s": "¿Cuál de los refrigerantes de la tabla anterior se debe seleccionar por ser más amigable con el medioambiente?",
     "o": ["I", "II", "III", "IV"],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2017-21.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-22",
@@ -323,8 +309,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-22.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-23",
@@ -336,8 +321,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-23.webp"],
     "s": "Según las normas nacionales que regulan el transporte de refrigerantes, ¿cuál de las siguientes informaciones debe acompañar al distintivo de seguridad de la carga?",
     "o": ["Número NU.", "Procedencia.", "Color del envase.", "Fecha de vencimiento."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-24",
@@ -347,8 +331,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-24.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-25",
@@ -365,8 +348,7 @@
       "Manómetro, psicrómetro, termómetro.",
       "Anemómetro, termómetro, higrómetro."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-26",
@@ -383,8 +365,7 @@
       "Higrómetro, huincha de medir, manómetro.",
       "Anemómetro, huincha de medir, termómetro."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-27",
@@ -398,8 +379,7 @@
     "s": "¿Cuántos kilogramos de cañería pesarían los 70 m?",
     "o": ["10,65 kg", "20,65 kg", "103,25 kg", "206,5 kg"],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2017-27.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-28",
@@ -413,8 +393,7 @@
     "s": "¿Cuántos kilogramos de plancha se requieren para su construcción?",
     "o": ["9,46", "17,20", "18,92", "19,78"],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2017-28.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-29",
@@ -424,8 +403,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-29.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-30",
@@ -471,8 +449,7 @@
       "Cargando por consumo eléctrico.",
       "Cargando por presión y temperatura."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-33",
@@ -489,8 +466,7 @@
       "Aproximar una lámpara de haluro a los puntos de unión.",
       "Acercar un detector electrónico de refrigerantes a los puntos de unión."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-34",
@@ -507,8 +483,7 @@
       "Manteniendo el cilindro vertical y rellenando por línea de alta presión.",
       "Manteniendo el cilindro vertical y rellenando por línea de baja presión."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-35",
@@ -559,8 +534,7 @@
       "Contaminación por residuos sólidos.",
       "Presencia de gases no condensables."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-38",
@@ -592,8 +566,7 @@
       "Acumulación de aceite en la parte inferior."
     ],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2017-39.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-40",
@@ -675,8 +648,7 @@
       "Rotular los cilindros con refrigerante recuperado como “reutilizable”.",
       "Llenar el cilindro de recuperación con refrigerante y aceite, hasta el equivalente en peso de refrigerante."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-45",
@@ -722,8 +694,7 @@
       "Al cambiar el camino habitual entre la casa y el trabajo, para realizar trámites personales.",
       "Al acudir a un centro asistencial privado, antes que al centro asistencial determinado por institución de seguridad."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-48",
@@ -742,18 +713,10 @@
     "y": 2017,
     "n": 49,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-49.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2017-50",
@@ -794,8 +757,7 @@
       "Son elementos inertes que no pueden ser desechados por el establecimiento industrial.",
       "Son elementos sólidos o líquidos que no se tratan en el mismo establecimiento industrial."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-53",
@@ -824,8 +786,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-54.webp"],
     "s": "Lea la siguiente descripción de una señal de seguridad:\nForma circular con fondo de color azul, los bordes y pictograma de color blanco.\n¿A qué tipo de señal de seguridad alude la descripción anterior?",
     "o": ["Peligro.", "Obligación.", "Prohibición.", "Advertencia."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-55",
@@ -837,26 +798,17 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-55.webp"],
     "s": "¿Qué alternativa indica una fuente primaria de información?",
     "o": ["Leychile.cl", "Blogspot.cl", "Wikipedia.org", "SlideShare.net"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2017-56",
     "y": 2017,
     "n": 56,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-56.webp"],
-    "s": "En los Planes y Programas de la Formación Diferenciada Técnico Profesional, ¿qué opción presenta correctamente los elementos que componen la estructura de un módulo de la especialidad?",
-    "o": [
-      "Introducción del módulo, objetivos de aprendizaje, criterios de evaluación, perfil de Egreso y bibliografía.",
-      "Introducción del módulo, contexto laboral de la especialidad, criterios de evaluación, perfil de egreso, y descripción de las menciones.",
-      "Introducción del módulo, proyecto curricular, criterios de evaluación, planificaciones de aula y estándares indicativos de desempeño.",
-      "Introducción del módulo, aprendizaje esperado, criterios de evaluación, actividades de aprendizaje, actividades de evaluación, bibliografía y sitios web."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2017-57",
@@ -914,19 +866,10 @@
     "y": 2017,
     "n": 60,
     "a": "ensenanza",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2017-60.webp"],
-    "s": "¿Cuál es el propósito principal de los “Concursos de Fortalecimiento y Articulación de la Educación Técnico Profesional”, organizados por el Ministerio de Educación?",
-    "o": [
-      "Limitar la oferta de especialidades de los liceos a las necesidades del contexto.",
-      "Regular la tasa de titulación en los liceos técnicos-profesionales, para ajustarse a la oferta laboral.",
-      "Vincular el currículum de las especialidades con las necesidades de capital humano del sector productivo.",
-      "Promover la continuidad de estudios de los egresados de liceos técnicos profesionales en instituciones de educación superior. RUT: Sexo: F M Sala: Refrigeración y Climatización"
-    ],
-    "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2017-60.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2018-01",
@@ -938,8 +881,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-01.webp"],
     "s": "En un sistema de refrigeración por compresión, ¿qué le sucede al fluido refrigerante al interior de un intercambiador que cede calor?",
     "o": ["Ebulle.", "Se funde.", "Se evapora.", "Se condensa."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-02",
@@ -968,8 +910,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-03.webp"],
     "s": "¿Cómo se denomina la cantidad de energía necesaria para que ocurra el cambio de estado de un fluido refrigerante?",
     "o": ["Calor total.", "Calor latente.", "Calor sensible.", "Calor específico."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-04",
@@ -986,8 +927,7 @@
       "Presión dinámica negativa.",
       "Disminución de presión atmosférica."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-05",
@@ -1004,8 +944,7 @@
       "Presión estática y velocidad.",
       "Presión dinámica y velocidad."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-06",
@@ -1015,8 +954,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-06.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-07",
@@ -1076,8 +1014,7 @@
     "s": "¿Qué curva representa al ventilador axial?",
     "o": ["1", "2", "3", "4"],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2018-10.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-11",
@@ -1096,8 +1033,7 @@
       "Reducción del flujo de aire."
     ],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2018-11.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-12",
@@ -1114,8 +1050,7 @@
       "Caldera atmosférica de tiro forzado a gas natural.",
       "Caldera atmosférica de tiro natural a gas derivado del petróleo."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-13",
@@ -1127,8 +1062,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-13.webp"],
     "s": "En una instalación de aire acondicionado con ventilador centrífugo de baja a media presión estática, ¿cómo deben ser las aletas del ventilador centrífugo?",
     "o": ["Radiales.", "Aerodinámicas.", "Curvadas hacia atrás.", "Curvadas hacia adelante."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-14",
@@ -1193,8 +1127,7 @@
       "Aplicar fundente a las piezas.",
       "Calentar las piezas hasta una coloración rojiza."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-18",
@@ -1206,8 +1139,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-18.webp"],
     "s": "Un técnico debe elegir un equipo de soldado para realizar una soldadura de plata al 35%. ¿Cuál de los siguientes equipos debe seleccionar?",
     "o": ["TIG.", "MIG.", "Propano.", "Oxiacetileno."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-19",
@@ -1224,8 +1156,7 @@
       "Con una escobilla de acero.",
       "Con un solvente en un recipiente."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-20",
@@ -1239,8 +1170,7 @@
     "s": "Diámetro equivalente: e.\nDe acuerdo con la norma de ductos de DITAR del año 2015, ¿con qué información se puede determinar la distancia máxima entre los soportes del ducto rectangular a instalar?",
     "o": ["L", "e", "A + W", "S x L"],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2018-20.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-21",
@@ -1252,8 +1182,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-21.webp"],
     "s": "Para el cierre del emballetado simple de un ducto hecho con planchas metálicas, ¿qué herramienta se debe utilizar?",
     "o": ["Caimán.", "Martillo de peña.", "Alicate universal.", "Prensa de tornillo."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-22",
@@ -1267,8 +1196,7 @@
     "s": "¿Cuál de los refrigerantes de la tabla anterior se debe seleccionar por ser más amigable con el medioambiente?",
     "o": ["I", "II", "III", "IV"],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2018-22.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-23",
@@ -1280,8 +1208,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-23.webp"],
     "s": "Durante la instalación de una unidad split comercial, se cortó con sierra un tubo de cobre para usarlo en el paso del refrigerante.\n¿Cuál de las siguientes acciones realizadas inmediatamente después del corte podría generar problemas en el sistema?",
     "o": ["Limar.", "Soldar.", "Limpiar.", "Escariar."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-24",
@@ -1298,8 +1225,7 @@
       "12 cm de diámetro y 30 cm de longitud.",
       "15 cm de diámetro y 35 cm de longitud."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-25",
@@ -1316,8 +1242,7 @@
       "Cantidad o masa del refrigerante.",
       "Estado de contaminación o pureza."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-26",
@@ -1343,8 +1268,7 @@
     "s": "¿Cuántos kilogramos de cañería pesarían los 70 m?",
     "o": ["10,65 kg", "20,65 kg", "103,25 kg", "206,5 kg"],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2018-27.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-28",
@@ -1356,8 +1280,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-28.webp"],
     "s": "¿Cuál de las siguientes unidades dará como resultado un valor mayor a una unidad (1) al transformar 100 micrones de Hg?",
     "o": ["PSI.", "BAR.", "Pascal.", "Atmósfera."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-29",
@@ -1374,8 +1297,7 @@
       "Higrómetro, huincha de medir, manómetro.",
       "Anemómetro, huincha de medir, termómetro."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-30",
@@ -1392,8 +1314,7 @@
       "Al montar la aislación térmica en las líneas.",
       "Al conectar los cables al presostato de baja."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-31",
@@ -1403,8 +1324,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-31.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-32",
@@ -1418,8 +1338,7 @@
     "s": "Considerando que el tubo es de 5/8”, ¿en qué punto debe ubicarse el bulbo sensor?",
     "o": ["Punto I.", "Punto II.", "Punto III.", "Punto IV."],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2018-32.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-33",
@@ -1429,8 +1348,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-33.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-34",
@@ -1442,8 +1360,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-34.webp"],
     "s": "Un técnico realiza el procedimiento de vacío en un sistema térmico lubricado por aceite mineral.\n¿Cuál es la magnitud de vacío que se recomienda alcanzar una vez finalizado el proceso que realiza el técnico?",
     "o": ["100 micras.", "250 micras.", "500 micras.", "1 000 micras."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-35",
@@ -1455,8 +1372,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-35.webp"],
     "s": "¿Qué refrigerante puede ser detectado mediante tiras de papel de fenolftaleína?",
     "o": ["R 717", "R 728", "R 732", "R 744"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-36",
@@ -1551,8 +1467,7 @@
       "Acumulación de aceite en la parte inferior."
     ],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2018-41.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-42",
@@ -1564,8 +1479,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-42.webp"],
     "s": "De acuerdo con la NCh 3241:2011, ¿qué elemento se puede utilizar como gas inerte durante la calibración de un circuito frigorífico?",
     "o": ["Flúor.", "Argón.", "Oxígeno.", "Hidrógeno."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-43",
@@ -1594,8 +1508,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-44.webp"],
     "s": "De acuerdo con la NCh 3241:2011, ¿cuál de los siguientes procesos de reconversión de refrigerante requiere del cambio de tipo de aceite?",
     "o": ["CFC a HC", "CFC a HFC", "HCFC a HC", "CFC a HCFC"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-45",
@@ -1648,8 +1561,7 @@
       "Residuos radiactivos de baja intensidad."
     ],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2018-47.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-48",
@@ -1666,26 +1578,17 @@
       "Para llamar la atención frente a peligros físicos.",
       "Para indicar que una vía de salida se encuentra libre."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-49",
     "y": 2018,
     "n": 49,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-49.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2018-50",
@@ -1702,8 +1605,7 @@
       "Adaptando el diseño del espacio de trabajo a la actividad desarrollada y a las características físicas de las personas.",
       "Mejorando las condiciones ambientales y equilibrando las demandas de las tareas, con las capacidades del trabajador."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-51",
@@ -1749,8 +1651,7 @@
       "Aplicación de una prueba escrita con preguntas de desarrollo.",
       "Realización de una interrogación oral sobre un caso de estudio."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-54",
@@ -1784,8 +1685,7 @@
       "Debe permitir visibilizar a toda la comunidad educativa.",
       "Debe contar con teléfonos u otros equipos de comunicación."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-56",
@@ -1797,8 +1697,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-56.webp"],
     "s": "La Norma Chilena N◦3322/2013 establece un código de colores para identificar diferentes fracciones de residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer papeles y plásticos, respectivamente?",
     "o": ["Café y rojo.", "Azul y amarillo.", "Beige y burdeo.", "Gris claro y verde."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2018-57",
@@ -1873,8 +1772,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-01.webp"],
     "s": "Lea la siguiente descripción:\nProducción de frío basada en la capacidad de ciertas sustancias que, a baja temperatura, pueden disolver los vapores de un fluido refrigerante sin mezclarse.\n¿A qué tipo de fenómeno referente a los fluidos corresponde la descripción anterior?",
     "o": ["Ebullición.", "Absorción.", "Expansión.", "Compresión."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-02",
@@ -1891,8 +1789,7 @@
       "Aumento de tubos en intercambiador de calor y aumento de velocidad del aire.",
       "Disminución de tubos en intercambiador de calor y disminución de velocidad del aire."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-03",
@@ -1909,8 +1806,7 @@
       "Presión dinámica negativa.",
       "Disminución de presión atmosférica."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-04",
@@ -1941,8 +1837,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-05.webp"],
     "s": "Una instalación de refrigeración opera con R-134a. ¿Cuál es el tipo de desecante que se recomienda utilizar con el fin de absorber una considerable cantidad de partículas de ácido mezcladas con agua?",
     "o": ["Sílica gel.", "Alúmina activada.", "Tamiz molecular.", "Cloruro de calcio."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-06",
@@ -1956,8 +1851,7 @@
     "s": "Si el sistema trabaja normalmente a 70 ◦C, ¿qué elemento debe ser manipulado en primera instancia para intentar resolver esta situación?",
     "o": ["Bomba.", "Purgador.", "Separador hidráulico.", "Estanque de acumulación."],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2019-06.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-07",
@@ -1967,8 +1861,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-07.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-08",
@@ -1999,8 +1892,7 @@
     "s": "¿Qué curva representa al ventilador axial?",
     "o": ["1", "2", "3", "4"],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2019-09.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-10",
@@ -2012,8 +1904,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-10.webp"],
     "s": "Una técnico debe realizar una unión de dos tuberías rectas de cobre mediante una expansión recta y soldadura fuerte.\nDe acuerdo con la NCh 3241:2017, ¿cuánto sería la tolerancia máxima recomendada entre las dos piezas para facilitar la penetración del aporte?",
     "o": ["0,2 mm", "0,7 mm", "1,5 mm", "2,0 mm"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-11",
@@ -2023,8 +1914,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-11.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-12",
@@ -2038,8 +1928,7 @@
     "s": "¿Cuál de los aislantes cumple con el requerimiento y entrega las mejores prestaciones de aislación?",
     "o": ["I", "II", "III", "IV"],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2019-12.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-13",
@@ -2083,8 +1972,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-15.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-16",
@@ -2101,8 +1989,7 @@
       "Que se encuentre mezclado con otros refrigerantes.",
       "Que contenga aceite quemado del sistema de refrigeración."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-17",
@@ -2112,8 +1999,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-17.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-18",
@@ -2125,8 +2011,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-18.webp"],
     "s": "Un técnico debe elegir un equipo de soldado para realizar una soldadura de plata al 35%. ¿Cuál de los siguientes equipos debe seleccionar?",
     "o": ["TIG.", "MIG.", "Propano.", "Oxiacetileno."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-19",
@@ -2138,8 +2023,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-19.webp"],
     "s": "De acuerdo a la NCh 3241:2017, en un sistema tipo II, ¿qué valor mínimo de presión negativa, en pulgadas de mercurio, se debe alcanzar para su apertura por mantención?",
     "o": ["1", "5", "10", "15"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-20",
@@ -2153,8 +2037,7 @@
     "s": "Presión máxima = 2 500 psi\nSin considerar el agua en su interior, ¿cuánto pesa la tubería si cuenta con un tendido de 150 metros lineales?",
     "o": ["300 kg", "780 kg", "828 kg", "1 028 kg"],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2019-20.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-21",
@@ -2168,8 +2051,7 @@
     "s": "Diámetro equivalente: e\nDe acuerdo con la norma de ductos de DITAR Chile del año 2015, ¿con qué información se puede determinar la distancia máxima entre los soportes del ducto rectangular a instalar?",
     "o": ["L", "e", "A + W", "S x L"],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2019-21.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-22",
@@ -2207,8 +2089,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-24.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-25",
@@ -2230,8 +2111,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-26.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-27",
@@ -2243,8 +2123,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-27.webp"],
     "s": "¿Cuál de las siguientes unidades de medida dará como resultado un valor mayor a una unidad (1) al transformar 100 micrones de Hg?",
     "o": ["psi.", "Bar.", "Pascal.", "Atmósfera."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-28",
@@ -2261,8 +2140,7 @@
       "Higrómetro, huincha de medir, manómetro.",
       "Anemómetro, huincha de medir, termómetro."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-29",
@@ -2276,8 +2154,7 @@
     "s": "Posterior al procedimiento de vacío, ¿en cuál de los puntos indicados se debe realizar la carga de refrigerante líquido?",
     "o": ["I", "II", "III", "IV"],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2019-29.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-30",
@@ -2318,8 +2195,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-32.webp"],
     "s": "¿Qué refrigerante puede ser detectado mediante tiras de papel de fenolftaleína?",
     "o": ["R-717", "R-728", "R-732", "R-744"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-33",
@@ -2333,8 +2209,7 @@
     "s": "Considerando que el tubo es de 5/8”, ¿en qué punto debe ubicarse el bulbo sensor?",
     "o": ["Punto I.", "Punto II.", "Punto III.", "Punto IV."],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2019-33.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-34",
@@ -2344,8 +2219,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-34.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-35",
@@ -2396,8 +2270,7 @@
       "Carga insuficiente de refrigerante.",
       "Gases no condensables en el sistema."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-38",
@@ -2465,18 +2338,10 @@
     "y": 2019,
     "n": 42,
     "a": "conocimientos-tecnicos",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-42.webp"],
-    "s": "En un sistema de refrigeración destinado a la mantención de productos frescos que utiliza R-22, se detectó un problema de retorno de aceite, derivado de la selección incorrecta de la tubería de aspiración, dispuesta horizontalmente.\nConsiderando criterios técnicos de velocidad y caída de presión, ¿cuál de las siguientes tuberías soluciona el retorno de aceite?",
-    "o": [
-      "Tubería de diámetro 1 3/8”, que logra una velocidad de 5,18 m/s y una caída de presión equivalente en temperatura saturada de 0,1 K.",
-      "Tubería de diámetro 1 1/8”, que logra una velocidad de 7,86 m/s y una caída de presión equivalente en temperatura saturada de 0,2 K.",
-      "Tubería de diámetro 3/4”, que logra una velocidad de 18,8 m/s y una caída de presión equivalente en temperatura saturada de 1,6 K.",
-      "Tubería de diámetro 5/8”, que logra una velocidad de 31,73 m/s y una caída de presión equivalente en temperatura saturada de 4,7 K."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-43",
@@ -2512,20 +2377,10 @@
     "y": 2019,
     "n": 45,
     "a": "conocimientos-tecnicos",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-45.webp"],
-    "pre": "El siguiente esquema representa una instalación destinada a la mantención de productos congelados que utiliza R-507A. Se debe realizar la sustitución de la pieza señalada con una flecha:",
-    "s": "¿Cuál es la secuencia para acumular refrigerante en el depósito de líquido?",
-    "o": [
-      "Cerrar la válvula de servicio de aspiración y la válvula de servicio de descarga del compresor, desenergizar la pieza y cerrar la válvula de servicio del depósito de líquido.",
-      "Con la pieza energizada, cerrar la válvula de servicio del depósito de líquido y la válvula de servicio de descarga del compresor, esperar que el compresor se detenga por baja presión y desenergizarlo.",
-      "Con la pieza desenergizada, esperar que el compresor se detenga por baja presión mediante el presostato control de ciclos, cerrar la válvula de servicio de aspiración y descarga del compresor, y desenergizar el compresor.",
-      "Con la pieza energizada, cerrar la válvula de servicio del depósito de líquido, esperar que el compresor se detenga por baja presión mediante el presostato control de ciclos, cerrar la válvula de servicio de aspiración del compresor y desenergizar el compresor."
-    ],
-    "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2019-45.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2019-46",
@@ -2542,8 +2397,7 @@
       "Se obtiene de fuentes naturales virtualmente inagotables.",
       "Su implementación tiene un bajo impacto en la biodiversidad."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-47",
@@ -2567,36 +2421,20 @@
     "y": 2019,
     "n": 48,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-48.webp"],
-    "s": "¿Cuál de los siguientes Objetivos de Aprendizaje responde en su formulación a un enfoque en competencias laborales?",
-    "o": [
-      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y semi-industriales para confeccionar prendas de vestir.",
-      "Aplicar técnicas de alimentación y pesaje en planteles pecuarios con fines productivos, según la especie, el sistema y el destino de la producción.",
-      "Realizar mantenimiento básico, limpieza, lubricado y reemplazo de elementos fungibles, a diferentes tipos de máquinas de impresión y postimpresión.",
-      "Mantener las condiciones higiénicas y de funcionamiento de la infraestructura, utensilios y equipos manuales, mecánicos, eléctricos y electrónicos utilizados en la elaboración gastronómica."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2019-49",
     "y": 2019,
     "n": 49,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-49.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2019-50",
@@ -2613,8 +2451,7 @@
       "La Superintendencia de Seguridad Social.",
       "El Comité Paritario de Higiene y Seguridad de la empresa."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-51",
@@ -2650,18 +2487,10 @@
     "y": 2019,
     "n": 53,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-53.webp"],
-    "s": "¿Cuál de las siguientes opciones presenta un beneficio de la contextualización didáctica para el proceso de aprendizaje de los estudiantes?",
-    "o": [
-      "Permite establecer un marco temporal mínimo necesario para el logro de los aprendizajes.",
-      "Permite transformar los programas de estudios a unidades significativas de los procesos de enseñanza-aprendizaje.",
-      "Permite complementar los programas de estudios de acuerdo al requerimiento del entorno del establecimiento educativo.",
-      "Permite adaptar aprendizajes esperados y criterios de evaluación en función de las características socioeducativas de los estudiantes."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2019-54",
@@ -2702,18 +2531,10 @@
     "y": 2019,
     "n": 56,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-56.webp"],
-    "s": "En el año 2001 se instauró el Plan Integral de Seguridad Escolar.\n¿Cuáles fueron los elementos de mejora introducidos en el Plan Integral de Seguridad Escolar, respecto de planes anteriores?",
-    "o": [
-      "Otorga responsabilidad de los procedimientos a los profesores de Educación Física.",
-      "Entrega atribuciones a los directores de complejos educacionales para tomar decisiones en situaciones de crisis.",
-      "Permite formular planes y programas de prevención, de acuerdo a las distintas realidades de cada establecimiento educacional.",
-      "Se incluyen pautas y protocolos comunes a todos los establecimientos educacionales, independiente de las zonas geográficas en que se encuentren."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2019-57",
@@ -2764,8 +2585,7 @@
       "Progresión Curricular.",
       "Factibilidad Curricular."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2019-60",
@@ -2792,8 +2612,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-01.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-02",
@@ -2803,8 +2622,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-02.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-03",
@@ -2814,8 +2632,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-03.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-04",
@@ -2825,8 +2642,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-04.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-05",
@@ -2836,8 +2652,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-05.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-06",
@@ -2847,8 +2662,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-06.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-07",
@@ -2858,8 +2672,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-07.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-08",
@@ -2869,8 +2682,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-08.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-09",
@@ -2880,8 +2692,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-09.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-10",
@@ -2891,8 +2702,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-10.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-11",
@@ -2902,8 +2712,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-11.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-12",
@@ -2913,8 +2722,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-12.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-13",
@@ -2924,8 +2732,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-13.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-14",
@@ -2935,8 +2742,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-14.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-15",
@@ -2946,8 +2752,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-15.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-16",
@@ -2957,8 +2762,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-16.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-17",
@@ -2968,8 +2772,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-17.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-18",
@@ -2979,8 +2782,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-18.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-19",
@@ -2990,8 +2792,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-19.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-20",
@@ -3001,8 +2802,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-20.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-21",
@@ -3012,8 +2812,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-21.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-22",
@@ -3023,8 +2822,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-22.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-23",
@@ -3034,8 +2832,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-23.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-24",
@@ -3045,8 +2842,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-24.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-25",
@@ -3056,8 +2852,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-25.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-26",
@@ -3067,8 +2862,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-26.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-27",
@@ -3078,8 +2872,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-27.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-28",
@@ -3089,8 +2882,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-28.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-29",
@@ -3100,8 +2892,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-29.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-30",
@@ -3111,8 +2902,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-30.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-31",
@@ -3122,8 +2912,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-31.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-32",
@@ -3133,8 +2922,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-32.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-33",
@@ -3144,8 +2932,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-33.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-34",
@@ -3155,8 +2942,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-34.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-35",
@@ -3166,8 +2952,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-35.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-36",
@@ -3177,8 +2962,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-36.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-37",
@@ -3188,8 +2972,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-37.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-38",
@@ -3199,8 +2982,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-38.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-39",
@@ -3210,8 +2992,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-39.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-40",
@@ -3221,8 +3002,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-40.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-41",
@@ -3232,26 +3012,17 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-41.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-42",
     "y": 2020,
     "n": 42,
     "a": "conocimientos-tecnicos",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-42.webp"],
-    "s": "En un sistema de refrigeración destinado a la mantención de productos frescos que utiliza R-22, se detectó un problema de retorno de aceite, derivado de la selección incorrecta de la tubería de aspiración, dispuesta horizontalmente.\nConsiderando criterios técnicos de velocidad y caída de presión, ¿cuál de las siguientes tuberías soluciona el retorno de aceite?\nTubería de diámetro 13/8”, que logra una velocidad de 5,18 m/s y una caída de",
-    "o": [
-      "presión equivalente en temperatura saturada de 0,1 K.",
-      "Tubería de diámetro 11/8”, que logra una velocidad de 7,86 m/s y una caída de presión equivalente en temperatura saturada de 0,2 K. Tubería de diámetro 3/4”, que logra una velocidad de 18,8 m/s y una caída de",
-      "presión equivalente en temperatura saturada de 1,6 K. Tubería de diámetro 5/8”, que logra una velocidad de 31,73 m/s y una caída de",
-      "presión equivalente en temperatura saturada de 4,7 K."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-43",
@@ -3261,8 +3032,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-43.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-44",
@@ -3272,27 +3042,17 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-44.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-45",
     "y": 2020,
     "n": 45,
     "a": "conocimientos-tecnicos",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-45.webp"],
-    "s": "¿Cuál es la secuencia para acumular refrigerante en el depósito de líquido?\nCerrar la válvula de servicio de aspiración y la válvula de servicio de descarga del",
-    "o": [
-      "compresor, desenergizar la pieza y cerrar la válvula de servicio del depósito de líquido.",
-      "Con la pieza energizada, cerrar la válvula de servicio del depósito de líquido y la válvula de servicio de descarga del compresor, esperar que el compresor se detenga por baja presión y desenergizarlo. Con la pieza desenergizada, esperar que el compresor se detenga por baja presión",
-      "mediante el presostato control de ciclos, cerrar la válvula de servicio de aspiración y descarga del compresor, y desenergizar el compresor.",
-      "Con la pieza energizada, cerrar la válvula de servicio del depósito de líquido, esperar que el compresor se detenga por baja presión mediante el presostato control de ciclos, cerrar la válvula de servicio de aspiración del compresor y desenergizar el compresor. Preguntas Genéricas"
-    ],
-    "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2020-45.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2020-46",
@@ -3302,24 +3062,16 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-46.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-47",
     "y": 2020,
     "n": 47,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-47.webp"],
-    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?\nLos residuos deben ser colocados en contenedores, diferenciados por colores según el tipo",
-    "o": [
-      "de residuo. Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de",
-      "recolección municipal de basura. Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos",
-      "y otro para residuos inorgánicos. Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de",
-      "contaminación para los estudiantes."
-    ],
     "v": "ok"
   },
   {
@@ -3327,18 +3079,10 @@
     "y": 2020,
     "n": 48,
     "a": "diagnostico-mantenimiento",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-48.webp"],
-    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación\".\nBasado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos.\nSegún la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
-    "o": [
-      "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
-      "Implementar un banco de préstamo de textos escolares para todos los niveles. Asociarse con el servicio técnico de la ciudad para reparar los equipos del liceo.",
-      "Generar un banco de materiales que sea compartido por todo el curso, en vez de que se",
-      "haga por estudiante."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2020-49",
@@ -3348,8 +3092,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-49.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-50",
@@ -3359,8 +3102,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-50.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-51",
@@ -3370,8 +3112,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-51.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-52",
@@ -3381,8 +3122,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-52.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-53",
@@ -3392,8 +3132,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-53.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-54",
@@ -3403,26 +3142,17 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-54.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-55",
     "y": 2020,
     "n": 55,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-55.webp"],
-    "s": "Según lo establecido en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿en cuál de las siguientes acciones implementadas por un establecimiento se está aplicando el principio curricular de pertinencia?",
-    "o": [
-      "Priorización de la implementación de determinados módulos del programa siguiendo el PEI.",
-      "Organización de los módulos desde lo más introductorio a lo más cercano al mundo productivo. Elaboración de un proyecto de articulación con un centro de formación técnica de nivel",
-      "superior. Análisis de la coherencia entre las demandas de los estudiantes y las necesidades del",
-      "entorno productivo."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2020-56",
@@ -3432,26 +3162,17 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-56.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-57",
     "y": 2020,
     "n": 57,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-57.webp"],
-    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
-    "o": [
-      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
-      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte. Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada",
-      "contexto sociolaboral y disciplinar. Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando",
-      "elementos técnicos y de conocimiento general."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2020-58",
@@ -3461,24 +3182,16 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-58.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2020-59",
     "y": 2020,
     "n": 59,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-59.webp"],
-    "s": "Un liceo que imparte distintas especialidades de EMTP, decide realizar consultas al sector productivo local y regional para contextualizar los objetivos de aprendizaje que se plantean en las Bases Curriculares.\nRespecto de la contextualización, ¿cuál es la información que puede aportar el sector productivo en estas consultas?\nSobre los recursos de enseñanza que ofrece el entorno productivo del establecimiento.",
-    "o": [
-      "Sobre las habilidades que deben desarrollar los estudiantes para ingresar a trabajar en una",
-      "empresa local.",
-      "Sobre los desafíos que enfrenta la comunidad y a los que los estudiantes pueden aportar con sus conocimientos.",
-      "Sobre el equipamiento que requiere el establecimiento para desarrollar sus procesos de enseñanza aprendizaje."
-    ],
     "v": "ok"
   },
   {
@@ -3486,18 +3199,10 @@
     "y": 2020,
     "n": 60,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2020-60.webp"],
-    "s": "Según las sugerencias establecidas en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál de las siguientes acciones forma parte del análisis didáctico de los módulos?",
-    "o": [
-      "Seleccionar los objetivos genéricos que se vinculan con los aprendizajes esperados a trabajar.",
-      "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar.",
-      "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren. Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus",
-      "criterios de evaluación."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2021-01",
@@ -3509,8 +3214,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-01.webp"],
     "s": "Lea la siguiente descripción: Producción de frío basada en la capacidad de ciertas sustancias que, a baja temperatura, pueden disolver los vapores de un fluido refrigerante sin mezclarse. ¿A qué tipo de fenómeno referente a los fluidos corresponde la descripción anterior?",
     "o": ["Ebullición.", "Absorción.", "Expansión.", "Compresión."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-02",
@@ -3527,8 +3231,7 @@
       "Aumento de tubos en intercambiador de calor y aumento de velocidad del aire.",
       "Disminución de tubos en intercambiador de calor y disminución de velocidad del aire."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-03",
@@ -3545,8 +3248,7 @@
       "Presión dinámica negativa.",
       "Disminución de presión atmosférica."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-04",
@@ -3556,8 +3258,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-04.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-05",
@@ -3569,8 +3270,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-05.webp"],
     "s": "Una instalación de refrigeración opera con R-134a. ¿Cuál es el tipo de desecante que se recomienda utilizar con el fin de absorber una considerable cantidad de partículas de ácido mezcladas con agua?",
     "o": ["Sílica gel.", "Alúmina activada.", "Tamiz molecular.", "Cloruro de calcio."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-06",
@@ -3584,8 +3284,7 @@
     "s": "Si el sistema trabaja normalmente a 70 *C, ¿qué elemento debe ser manipulado en primera instancia para intentar resolver esta situación?",
     "o": ["Bomba.", "Purgador.", "Separador hidráulico.", "Estanque de acumulación."],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2021-06.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-07",
@@ -3595,8 +3294,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-07.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-08",
@@ -3623,8 +3321,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-09.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-10",
@@ -3636,8 +3333,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-10.webp"],
     "s": "Una técnico debe realizar una unión de dos tuberías rectas de cobre mediante una expansión recta y soldadura fuerte.\nDe acuerdo con la NCh 3241:2017, ¿cuánto sería la tolerancia máxima recomendada entre las dos piezas para facilitar la penetración del aporte?",
     "o": ["0,2 mm", "0,7 mm", "15mm", "2,0mm"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-11",
@@ -3649,8 +3345,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-11.webp"],
     "s": "En un sistema de ventilación se realiza un cambio de sección en la matriz de la red de ductos con flujo divergente. En la dirección del flujo aumenta la sección del ducto.\nSegún la norma de ductos de DITAR Chile del año 2015, ¿cuál es el ángulo máximo de variación que se puede realizar en el ducto?",
     "o": ["10*", "15”", "20”", "30”"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-12",
@@ -3660,8 +3355,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-12.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-13",
@@ -3705,8 +3399,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-15.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-16",
@@ -3723,8 +3416,7 @@
       "Que se encuentre mezclado con otros refrigerantes.",
       "Que contenga aceite quemado del sistema de refrigeración."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-17",
@@ -3736,8 +3428,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-17.webp"],
     "s": "Un técnico debe elegir un equipo de soldado para realizar una soldadura de plata al 35%. ¿Cuál de los siguientes equipos debe seleccionar?",
     "o": ["TIG.", "MIG.", "Propano.", "Oxiacetileno."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-18",
@@ -3747,8 +3438,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-18.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-19",
@@ -3760,8 +3450,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-19.webp"],
     "s": "Para los sistemas de climatización con enfriadores de agua, se utiliza tubería de acero ASTM A53 schedule 40, cuyos datos estructurales son los siguientes:\n+ Diámetro exterior = 69 mm + Diámetro nominal = 2” + Espesor de pared = 4 mm + Capacidad de agua = 2 l/m + Peso específico = 0,02 g/mm* + Presión máxima = 2 500 psi\nSin considerar el agua en su interior, ¿cuánto pesa la tubería si cuenta con un tendido de 150 metros lineales?",
     "o": ["300 kg", "780kg", "828 kg", "1028kg"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-20",
@@ -3773,8 +3462,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-20.webp"],
     "s": "Se requiere instalar un ducto rectangular tipo B1, en posición horizontal recta. Se han definido los puntos de fijaciones y tirantes a utilizar. Sus dimensiones son:\n+ Largo: L + Ancho: W + Alto: A » Área de la sección transversal: S + Diámetro equivalente: e\nDe acuerdo con la norma de ductos de DITAR Chile del año 2015, ¿con qué información se puede determinar la distancia máxima entre los soportes del ducto rectangular a instalar?",
     "o": ["L", "e", "A+W", "SxL"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-21",
@@ -3784,8 +3472,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-21.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-22",
@@ -3811,8 +3498,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-23.webp"],
     "s": "Para la instalación de un sistema de refrigeración con R-290 en una habitación cerrada de determinados m2, ¿cuánto es el límite inferior de inflamabilidad que permite calcular el máximo de refrigerante a utilizar?",
     "o": ["0,016 kg/m”", "0,038 kg/m”", "0,210 kg/m*", "0,110 kg/m”"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-24",
@@ -3834,8 +3520,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-25.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-26",
@@ -3847,8 +3532,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-26.webp"],
     "s": "¿Cuál de las siguientes unidades de medida dará como resultado un valor mayor a una unidad (1) al transformar 100 micrones de Hg?",
     "o": ["psi.", "Bar.", "Pascal.", "Atmósfera."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-27",
@@ -3865,8 +3549,7 @@
       "Higrómetro, huincha de medir, manómetro.",
       "Anemómetro, huincha de medir, termómetro."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-28",
@@ -3876,8 +3559,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-28.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-29",
@@ -3918,8 +3600,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-31.webp"],
     "s": "¿Qué refrigerante puede ser detectado mediante tiras de papel de fenolftaleína?",
     "o": ["R-717", "R-728", "R-732", "R-744"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-32",
@@ -3931,8 +3612,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-32.webp"],
     "s": "Observe el siguiente esquema, que representa un corte transversal del tubo donde se ubicará el bulbo sensor en un sistema de refrigeración: ON\nNa\nConsiderando que el tubo es de 5/8”, ¿en qué punto debe ubicarse el bulbo sensor?",
     "o": ["Punto l.", "Punto ll.", "Punto lll.", "Punto IV."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-33",
@@ -3942,8 +3622,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-33.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-34",
@@ -3994,8 +3673,7 @@
       "Carga insuficiente de refrigerante.",
       "Gases no condensables en el sistema."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-37",
@@ -4039,8 +3717,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-39.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-40",
@@ -4050,8 +3727,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-40.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-41",
@@ -4068,8 +3744,7 @@
       "Tubería de diámetro*”, que logra una velocidad de 18,8 m/s y una caída de presión equivalente en temperatura saturada de 1,6 K.",
       "Tubería de diámetro*”, que logra una velocidad de 31,73 m/s y una caída de presión equivalente en temperatura saturada de 4,7 K."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-42",
@@ -4105,20 +3780,10 @@
     "y": 2021,
     "n": 44,
     "a": "conocimientos-tecnicos",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-44.webp"],
-    "pre": "El siguiente esquema representa una instalación destinada a la mantención de productos congelados que utiliza R-507A. Se debe realizar la sustitución de la pieza señalada con una flecha:",
-    "s": "¿Cuál es la secuencia para acumular refrigerante en el depósito de líquido?",
-    "o": [
-      "Cerrar la válvula de servicio de aspiración y la válvula de servicio de descarga del compresor, desenergizar la pieza y cerrar la válvula de servicio del depósito de líquido.",
-      "Con la pieza energizada, cerrar la válvula de servicio del depósito de líquido y la válvula de servicio de descarga del compresor, esperar que el compresor se detenga por baja presión y desenergizarlo.",
-      "Con la pieza desenergizada, esperar que el compresor se detenga por baja presión mediante el presostato control de ciclos, cerrar la válvula de servicio de aspiración y descarga del compresor, y desenergizar el compresor.",
-      "Con la pieza energizada, cerrar la válvula de servicio del depósito de líquido, esperar que el compresor se detenga por baja presión mediante el presostato control de ciclos, cerrar la válvula de servicio de aspiración del compresor y desenergizar el compresor."
-    ],
-    "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2021-44.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2021-45",
@@ -4135,8 +3800,7 @@
       "Representa un peligro para la fauna de aves de la zona.",
       "Tiene riesgo de contaminación de aguas con metales tóxicos."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-46",
@@ -4197,8 +3861,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-49.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-50",
@@ -4212,8 +3875,7 @@
     "s": "Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
     "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2021-50.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-51",
@@ -4293,26 +3955,17 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-55.webp"],
     "s": "Lea la siguiente competencia laboral: Desarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico. ¿A qué dimensión de la competencia corresponde la parte subrayada?",
     "o": ["Ala actitud.", "Ala destreza.", "Ala habilidad.", "Al conocimiento,"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2021-56",
     "y": 2021,
     "n": 56,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-56.webp"],
-    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
-    "o": [
-      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
-      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
-      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
-      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2021-57",
@@ -4353,16 +4006,9 @@
     "y": 2021,
     "n": 59,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-59.webp"],
-    "s": "Según las sugerencias establecidas en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál de las siguientes acciones forma parte del análisis didáctico de los módulos?",
-    "o": [
-      "Seleccionar los objetivos genéricos que se vinculan con los aprendizajes esperados a trabajar.",
-      "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar,",
-      "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
-      "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
-    ],
     "v": "ok"
   },
   {
@@ -4387,54 +4033,30 @@
     "y": 2024,
     "n": 2,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-02.webp"],
-    "s": "Un docente realiza una demostración práctica sobre el proceso de recuperación y reciclaje de refrigerante, y explica las ventajas de la regeneración con respecto a la seguridad en la reutilización del refrigerante. Una vez terminada la experiencia, un alumno pregunta qué condición debe cumplir un refrigerante para poder ser regenerado.\n¿Qué respuesta del docente aclara con precisión la consulta del estudiante?",
-    "o": [
-      "No contener humedad, porque la máquina regeneradora es incapaz de eliminar la humedad del refrigerante, afectando la posibilidad de regeneración de éste.",
-      "No contener gases no condensables, porque si bien los gases no condensables no causan pérdidas de eficiencia en sistemas de refrigeración, su presencia afecta la posibilidad de regeneración del refrigerante.",
-      "No estar mezclado con aceite, porque si bien el proceso de destilación simple que utiliza la máquina regeneradora permite la separación de contaminantes, no puede separar el aceite del refrigerante, afectando su posibilidad de regeneración.",
-      "No estar mezclado con otros refrigerantes, porque el proceso de destilación simple que utiliza la máquina regeneradora no permite la separación de distintos tipos de refrigerantes que hayan sido mezclados, afectando su posibilidad de regeneración."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2024-03",
     "y": 2024,
     "n": 3,
     "a": "diagnostico-mantenimiento",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-03.webp"],
-    "s": "Un docente junto con sus estudiantes visitan una empresa prestadora de servicios técnicos en labores de instalación y mantenimiento de sistemas de refrigeración y climatización. Los estudiantes observan las distintas secciones de la empresa y los trabajos desarrollados en cada una de estas. Al finalizar la visita, una de las alumnas comenta que observó, en la sección de reparación de compresores, cinco depósitos llenos de aceite proveniente de los compresores dañados, y pregunta al profesor qué debería hacer la empresa con dicho aceite.\n¿Qué explicación del docente da respuesta a la consulta de la estudiante, con apego a la NCh3241:2017?",
-    "o": [
-      "La empresa tiene que entregar el aceite usado a un gestor de residuos autorizado para su disposición final.",
-      "La empresa tiene que filtrar el aceite mediante alúmina activada y tamiz molecular, con el objetivo de reutilizarlo en el mismo compresor.",
-      "La empresa tiene que enviar el aceite a un centro de regeneración, donde lo procesarán para su limpieza, pudiendo reutilizarlo en cualquier otro compresor.",
-      "La empresa tiene que verter el aceite al sistema de alcantarillado (dado que se trata de aceite mineral), previa autorización del SEREMI de Medio Ambiente."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2024-04",
     "y": 2024,
     "n": 4,
     "a": "diagnostico-mantenimiento",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-04.webp"],
-    "s": "Un docente está trabajando con su curso el objetivo de aprendizaje “Realiza mantenimiento correctivo en sistemas que utilizan R-290”. Luego de la explicación de los pasos necesarios para realizar el cambio de compresor, en particular el desmontaje del compresor dañado, uno de los alumnos levanta la mano y pregunta por qué se deben realizar los pasos en ese orden.\n¿Qué explicación del docente responde a la pregunta del estudiante y fundamenta la secuencia de este procedimiento, según la normativa?",
-    "o": [
-      "Porque el refrigerante R-290 es un refrigerante natural; por tanto, desoldando las tuberías, el compresor puede ser retirado inmediatamente.",
-      "Porque el refrigerante R-290 no puede ser liberado a la atmósfera por ser un gas de efecto invernadero, por ello, antes de cualquier trabajo, el refrigerante debe ser extraído mediante una máquina recuperadora regular.",
-      "Porque el refrigerante R-290 puede ser liberado a la atmósfera, pero dado que es altamente inflamable, antes de cualquier trabajo, debe ser extraído del sistema mediante una bomba de vacío o múltiples barridos con nitrógeno seco.",
-      "Porque el refrigerante R-290 es de alta toxicidad, por lo que antes de cualquier trabajo en un sistema, es obligatorio contar con un sistema de respiración autónomo, en caso de una concentración elevada de refrigerante en el aire."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2024-05",
@@ -4528,18 +4150,10 @@
     "y": 2024,
     "n": 11,
     "a": "diagnostico-mantenimiento",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-11.webp"],
-    "s": "Al inicio del año escolar, un docente planifica partir con el siguiente objetivo de aprendizaje: “Identificar el funcionamiento de una válvula de expansión termostática con ecualización externa”. Con este fin, diseña una actividad que consistirá en una visita al taller de refrigeración, utilizando un equipo didáctico. Previo a la visita, el docente realizará un repaso de los conocimientos previos necesarios para el objetivo.\n¿Qué contenidos debe incluir el docente en este repaso con los estudiantes para facilitar el abordaje del objetivo planteado?",
-    "o": [
-      "Diagnóstico de fallas según mediciones con instrumentos e inspección visual.",
-      "Procedimientos de mantenimiento correctivo, según especificaciones y manuales de funcionamiento y fabricación.",
-      "Instalación de componentes de flujo para el control de refrigerante, según especificaciones técnicas y normativa técnica y de seguridad.",
-      "Puesta en marcha de sistemas de refrigeración, según especificaciones técnicas y normativas técnica, medio ambiental y de seguridad."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2024-12",
@@ -4563,54 +4177,30 @@
     "y": 2024,
     "n": 13,
     "a": "conocimientos-tecnicos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-13.webp"],
-    "s": "En un análisis de las condiciones de funcionamiento de un sistema de refrigeración que utiliza una válvula de expansión termostática con ecualización externa, un docente entrega a los estudiantes un valor de presión, temperatura medida y refrigerante, para que realicen el cálculo del sobrecalentamiento. Posteriormente, al revisar los resultados del cálculo, observa que algunos alumnos obtuvieron un valor negativo de sobrecalentamiento. ¿Qué error cometieron los estudiantes, que los llevó a obtener ese resultado?",
-    "o": [
-      "Los estudiantes utilizaron en el cálculo un valor de presión menor al indicado por el docente.",
-      "Los estudiantes utilizaron en el cálculo un valor de temperatura medida mayor al indicado por el docente.",
-      "Los estudiantes consideraron para el cálculo el punto de burbuja para un refrigerante de mezcla zeotrópica.",
-      "Los estudiantes invirtieron el orden del minuendo y sustraendo en el cálculo de la diferencia entre la temperatura medida y la temperatura de saturación."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2024-14",
     "y": 2024,
     "n": 14,
     "a": "conocimientos-tecnicos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-14.webp"],
-    "s": "Un docente de 4 Medio se encuentra explicando la variación de las características del aire al circular por el evaporador. En el desarrollo de la exposición, un estudiante pregunta cómo se produce el agua que es drenada por el evaporador de un equipo de aire acondicionado del tipo Split.\n¿Qué explicación del docente responde de manera clara la inquietud del estudiante?",
-    "o": [
-      "Consideren que la condensación se produce cuando la humedad relativa al interior del recinto aumenta por sobre el 60% a una temperatura de bulbo seco de 25 ◦C.",
-      "Tengan presente que la condensación se produce cuando la humedad relativa al interior del recinto disminuye por debajo del 30% a una temperatura de bulbo seco de 20 ◦C.",
-      "Recuerden que el aire atmosférico contiene vapor de agua y, al estar en contacto con la superficie del serpentín que se encuentra a una temperatura mayor al punto de rocío del aire, produce un cambio de fase cambiando de vapor a líquido, produciendo la condensación.",
-      "No olviden que el aire atmosférico contiene vapor de agua, y al estar en contacto con la superficie del serpentín que se encuentra a una temperatura menor o igual al punto de rocío del aire, produce un cambio de fase cambiando de vapor a líquido, produciendo la condensación."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2024-15",
     "y": 2024,
     "n": 15,
     "a": "conocimientos-tecnicos",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-15.webp"],
-    "s": "Con el propósito de introducir los fundamentos para la incorporación de refrigerantes naturales en sistemas de refrigeración comercial, un docente planifica realizar una actividad evaluativa diagnóstica.\n¿Cuál de las siguientes tareas permite al docente evaluar los conocimientos previos que tienen sus estudiantes en relación con el tema tratado?",
-    "o": [
-      "Los estudiantes realizan un levantamiento de información acerca del costo de los refrigerantes naturales en el mercado local.",
-      "Los estudiantes identifican los distintos tipos de aceites utilizados en compresores de sistemas cargados con refrigerantes naturales.",
-      "Los estudiantes detallan el reconocimiento que han tenido en el medio ambiente los refrigerantes sintéticos y los acuerdos internacionales sobre su eliminación.",
-      "Los estudiantes reconocen las diferencias entre distintos tipos de refrigerantes naturales utilizados en la fabricación de sus sistemas para aplicaciones comerciales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2024-16",
@@ -4634,36 +4224,20 @@
     "y": 2024,
     "n": 17,
     "a": "diagnostico-mantenimiento",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-17.webp"],
-    "s": "En una clase práctica de diagnóstico de fallas en taller, los estudiantes están evaluando las condiciones de funcionamiento de un sistema de refrigeración con distintas cargas de refrigerante, calculando sobrecalentamiento y subenfriamiento en función de presiones y temperatura. En el desarrollo de la actividad, el docente observa que un grupo de estudiantes calcula el subenfriamiento como T ◦medida – T ◦saturación.\n¿Cuál de las siguientes posibles explicaciones del docente clarifica la confusión a la base del error de cálculo de los estudiantes?",
-    "o": [
-      "Consideren que el subenfriamiento se produce cuando el vapor se encuentra a una temperatura inferior a su temperatura de saturación, a una determinada presión.",
-      "Recuerden que el subenfriamiento se produce cuando el vapor se encuentra a una temperatura superior a su temperatura de saturación, a una determinada presión.",
-      "No olviden que el subenfriamiento se produce cuando el líquido se encuentra a una temperatura inferior a su temperatura de saturación, a una determinada presión.",
-      "Tengan presente que el subenfriamiento se produce cuando el líquido se encuentra a una temperatura superior a su temperatura de saturación, a una determinada presión."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2024-18",
     "y": 2024,
     "n": 18,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-18.webp"],
-    "s": "Un docente, trabajando con su curso el marco conceptual de un ciclo frigorífico, observa que muchos estudiantes tienen dificultad para relacionar los distintos procesos que tienen lugar en los componentes del sistema de refrigeración. Para realizar las aclaraciones pertinentes, propone una actividad grupal. Esta consiste en que los estudiantes deben reconocer, en un diagrama de flujo realizado por el docente, en qué parte del sistema se generan las condiciones de presión, temperatura y estado del refrigerante, y relacionar, además, los procesos del refrigerante con los componentes principales del sistema.\n¿Por qué la estrategia diseñada por el docente permite a sus estudiantes hacer frente a la dificultad que se advierte en su desempeño?",
-    "o": [
-      "Porque permite identificar claramente los componentes que integran un sistema de refrigeración.",
-      "Porque permite entender de qué manera se afectan mutuamente los procesos y los componentes del sistema.",
-      "Porque entrega las herramientas necesarias para hacer el cálculo de cada una de las condiciones para una situación dada.",
-      "Porque entrega las definiciones básicas necesarias para que los estudiantes puedan entender qué significa cada uno de los procesos."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2024-19",
@@ -4687,18 +4261,10 @@
     "y": 2024,
     "n": 20,
     "a": "conocimientos-tecnicos",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-20.webp"],
-    "s": "Se requiere mantener productos frescos en una cámara frigorífica a una temperatura interior de 3 ◦C con 90% de humedad relativa, para la cual inicialmente se considera una temperatura de evaporación de -2 ◦C. Suponiendo una modificación de las condiciones de diseño del sistema de refrigeración, disminuyendo a -7 ◦C la temperatura de evaporación, ¿cómo afectará esto a la humedad relativa en el interior de la cámara?",
-    "o": [
-      "La humedad relativa al interior de la cámara aumentará, producto de disminuir la diferencia entre la temperatura de cámara y la temperatura de evaporación.",
-      "La humedad relativa al interior de la cámara aumentará, producto de aumentar la diferencia entre la temperatura de cámara y la temperatura de evaporación.",
-      "La humedad relativa al interior de la cámara disminuirá, producto de aumentar la diferencia entre la temperatura de cámara y la temperatura de evaporación.",
-      "La humedad relativa al interior de la cámara disminuirá, producto de disminuir la diferencia entre la temperatura de cámara y la temperatura de evaporación."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-21",
@@ -4715,26 +4281,17 @@
       "Menor peso específico.",
       "Mayor volumen específico."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-22",
     "y": 2024,
     "n": 22,
     "a": "conocimientos-tecnicos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-22.webp"],
-    "s": "Las personas que trabajan en una tienda, durante la temporada de verano, le indican al técnico en climatización que sienten que la brisa que reciben del ventilador es muy calurosa. El técnico decide aumentar la velocidad del ventilador para resolver el problema. ¿Cuál de las siguientes explicaciones fundamenta la decisión de aumentar la velocidad del aire?",
-    "o": [
-      "El aire a mayor velocidad cede calor frente al aire quieto, formando un caudal de aire frío.",
-      "El aire a mayor velocidad concentra el vapor del recinto, humedeciendo las superficies que entren en contacto con el flujo.",
-      "El aire a mayor velocidad ejerce menos presión sobre las superficies que lo reciban, formando una capa de aire frío a su alrededor.",
-      "El aire a mayor velocidad favorece la evaporación de líquidos que se encuentren en las superficies que lo reciban, quitándole calor."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-23",
@@ -4744,8 +4301,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-23.webp"],
-    "v": "ok",
-    "obs": "Extracción automática: no se pudo separar el enunciado de la figura; pendiente de transcripción manual desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-24",
@@ -4774,8 +4330,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-25.webp"],
     "s": "¿Qué elemento se utiliza para modificar el caudal de aire que circula por los ramales de un ducto de ventilación?",
     "o": ["Templador.", "Anemómetro.", "Difusor de techo.", "Celosía gravitacional."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-26",
@@ -4787,8 +4342,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-26.webp"],
     "s": "Según la trayectoria del aire, los ventiladores se clasifican en 4 tipos, con diferentes comportamientos y características técnicas. ¿Qué tipo de ventilador es el que mueve mayor caudal de aire, a igual diámetro y velocidad de rotación?",
     "o": ["Centrífugo.", "Tangencial.", "Helicoidal.", "Helicocentrífugo."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-27",
@@ -4801,8 +4355,7 @@
     "s": "¿En qué ubicación se debe instalar el intercambiador para favorecer el confort y proceso de convección en la habitación?",
     "o": ["I", "II", "III", "IV"],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2024-27.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-28",
@@ -4812,8 +4365,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-28.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-29",
@@ -4823,8 +4375,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-29.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-30",
@@ -4854,8 +4405,7 @@
       "Oxígeno 45 psi y acetileno 5 psi.",
       "Oxígeno 55 psi y acetileno 20 psi."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-32",
@@ -4867,8 +4417,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-32.webp"],
     "s": "Para evitar la formación de óxido interno en un procedimiento de soldadura, ¿cuál de los siguientes caudales de nitrógeno no corresponde a la cantidad que debe circular por el interior de una tubería?",
     "o": ["0,5 L/s", "1,0 L/s", "1,5 L/s", "2,0 L/s"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-33",
@@ -4880,8 +4429,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-33.webp"],
     "s": "Según las buenas prácticas en refrigeración y climatización, ¿cuál es el material más recomendable para la aislación térmica de tuberías en líneas de refrigeración?",
     "o": ["Elastómeros.", "Lana de vidrio.", "Polietileno expandido.", "Poliestireno expandido."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-34",
@@ -4891,8 +4439,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-34.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-35",
@@ -4904,8 +4451,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-35.webp"],
     "s": "De acuerdo con la norma DITAR (2015), ¿qué variable se debe considerar para definir el espesor de una sección de un ducto rectangular de aire en plancha metálica?",
     "o": ["Área.", "Volumen.", "Perímetro.", "Lado mayor."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-36",
@@ -4924,8 +4470,7 @@
       "Marco de Fe ángulo 40x3 mm."
     ],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2024-36.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-37",
@@ -4935,8 +4480,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-37.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-38",
@@ -4948,8 +4492,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-38.webp"],
     "s": "De acuerdo con la NCh3241:2017, ¿durante cuántos minutos, como mínimo, se debe observar la presión de un sistema luego de extraer su refrigerante?",
     "o": ["10", "20", "30", "40"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-39",
@@ -4979,8 +4522,7 @@
     "s": "A partir de los datos de la tabla, ¿qué cantidad de material, en kilogramos, se necesita para la fabricación de un tramo de ducto de 450 mm de diámetro y 10 metros de longitud?",
     "o": ["32,45 kg", "53,59 kg", "64,90 kg", "87,53 kg"],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2024-40.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-41",
@@ -5004,8 +4546,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-42.webp"],
     "s": "Para un proyecto de refrigeración se requieren unidades de tornillo de 350 TR. ¿Cuántos kW debe tener una unidad para responder al requerimiento?",
     "o": ["100,3 kW", "850,6 kW", "1 230,9 kW", "2 450,9 kW"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-43",
@@ -5027,26 +4568,17 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-44.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-45",
     "y": 2024,
     "n": 45,
     "a": "conocimientos-tecnicos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-45.webp"],
-    "s": "Lea la siguiente situación:\nSe deben redactar especificaciones de instalación de un sistema de refrigeración destinado a la mantención de productos congelados, en el cual la unidad condensadora será instalada 6 m por sobre el evaporador.\nEn conjunto con una velocidad adecuada del refrigerante y de acuerdo con las recomendaciones de la NCh3241:2017, ¿qué configuración de la línea de aspiración asegura un correcto retorno de aceite al compresor?",
-    "o": [
-      "Tramo vertical ascendente sin sifones intermedios. Sifón en el punto más alto. Tramo horizontal con pendiente positiva de 1%.",
-      "Tramo vertical ascendente con sifones intermedios cada dos metros. Contrasifón en el punto más alto. Tramo horizontal con pendiente positiva de 5%.",
-      "Tramo vertical ascendente con sifones intermedios cada tres metros. Sifón en el punto más alto. Tramo horizontal con pendiente negativa de 5%.",
-      "Tramo vertical ascendente con sifones intermedios cada tres metros. Contrasifón en el punto más alto. Tramo horizontal con pendiente negativa de 1%."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "trc-2024-46",
@@ -5056,8 +4588,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-46.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-47",
@@ -5069,8 +4600,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-47.webp"],
     "s": "En un sistema que opera con HCFC-22 que tiene un valor de presión máximo admisible de 323 psig, se realizará una prueba de resistencia a la presión en tuberías de interconexión.\nDe acuerdo con las consideraciones de seguridad de la NCh3241:2017, ¿en qué porcentaje se debería elevar la presión para ejecutar la prueba?",
     "o": ["5%", "10%", "20%", "30%"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-48",
@@ -5087,8 +4617,7 @@
       "La exposición al refrigerante por su elevada toxicidad.",
       "Su alta presión de trabajo que puede generar escapes."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-49",
@@ -5113,8 +4642,7 @@
     "s": "El sistema utiliza una mezcla zeotrópica. ¿Cuál de los puntos indicados es el adecuado para la carga de refrigerante?",
     "o": ["I", "II", "III", "IV"],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2024-50.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-51",
@@ -5126,8 +4654,7 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-51.webp"],
     "s": "¿Cuál de los siguientes refrigerantes debe ser cargado en estado líquido al sistema para que funcione correctamente?",
     "o": ["HFC-134a", "HC-290", "R-507A", "R-407C"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-52",
@@ -5241,43 +4768,26 @@
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-58.webp"],
     "s": "De acuerdo con la NCh 3241:2017, en sistemas tipo III con una carga superior a 300 kg de refrigerante, ¿cada cuantos meses se debe realizar la revisión de fugas?",
     "o": ["4 meses.", "6 meses.", "8 meses.", "12 meses."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-59",
     "y": 2024,
     "n": 59,
     "a": "conocimientos-tecnicos",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-59.webp"],
-    "s": "¿Cuál es el procedimiento adecuado para limpiar un filtro de aire a base de nylon en un equipo Split?",
-    "o": [
-      "Restregar la superficie con una escobilla metálica usando solventes y enjuagar con agua a una temperatura entre los 15 ◦C y 35 ◦C.",
-      "Restregar la superficie con una escobilla metálica usando solventes y enjuagar con agua a una temperatura entre los 50 ◦C y 70 ◦C.",
-      "Frotar la superficie manualmente con una mezcla de agua y jabón suave y enjuagar con agua a una temperatura entre los 15 ◦C y 35 ◦C.",
-      "Frotar la superficie manualmente con una mezcla de agua y jabón suave y enjuagar con agua a una temperatura entre los 50 ◦C y 70 ◦C."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "trc-2024-60",
     "y": 2024,
     "n": 60,
     "a": "diagnostico-mantenimiento",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-60.webp"],
-    "s": "Para sustituir un compresor quemado cargado con aceite polioléster (POE) en un sistema que usa R-134a, ¿cuál es la secuencia correcta de pasos a seguir para realizar la reparación?",
-    "o": [
-      "Barrido con nitrógeno - instalación de filtro en la aspiración - vaciado del sistema - instalación del compresor - carga de refrigerante.",
-      "Barrido con nitrógeno - instalación de filtro en la aspiración - instalación del compresor - vaciado del sistema - carga de refrigerante.",
-      "Barrido con nitrógeno - instalación del compresor - instalación de filtro en la aspiración - vaciado del sistema - carga de refrigerante.",
-      "Barrido con nitrógeno - vaciado del sistema - instalación del compresor - instalación de filtro en la aspiración - carga de refrigerante."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   }
 ]

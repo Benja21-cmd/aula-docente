@@ -7,8 +7,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-01.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-02",
@@ -18,8 +17,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-02.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-03",
@@ -29,24 +27,16 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-03.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-04",
     "y": 2017,
     "n": 4,
     "a": "higiene-bioseguridad",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-04.webp"],
-    "s": "Lea el siguiente caso y responda. En la atención de aseo diario de cuatro pacientes hospitalizadas en una sala de Medicina Mujeres que posee lavamanos, el/la técnico en enfermería finalizó la atención a la tercera paciente, a quien le realizó aseo en cama partida. Luego procede a retirar y eliminar apropiadamente los guantes usados, para realizar las acciones posteriores.\nDe acuerdo a los protocolos del Ministerio de Salud, ¿qué acciones inmediatas debe realizar y qué elementos debe emplear en el procedimiento descrito?\nAplicación de alcohol gel y uso de guantes de procedimiento para continuar con el aseo de la pa-",
-    "o": [
-      "ciente final. Lavado de manos con jabón de Clorhexidina al 2% y uso de guantes estériles para atender a la",
-      "paciente. Lavado clínico de manos con jabón líquido y uso de guantes de procedimiento para seguir con la",
-      "atención de pacientes. Lavado de manos quirúrgico con jabón en barra y escobilla para usar guantes de látex y atender",
-      "a la última de las pacientes."
-    ],
     "v": "ok"
   },
   {
@@ -57,8 +47,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-05.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-06",
@@ -68,8 +57,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-06.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-07",
@@ -79,8 +67,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-07.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-08",
@@ -90,8 +77,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-08.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-09",
@@ -101,8 +87,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-09.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-10",
@@ -112,8 +97,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-10.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-11",
@@ -123,8 +107,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-11.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-12",
@@ -134,8 +117,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-12.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-13",
@@ -145,8 +127,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-13.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-14",
@@ -156,8 +137,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-14.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-15",
@@ -167,8 +147,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-15.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-16",
@@ -178,8 +157,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-16.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-17",
@@ -189,8 +167,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-17.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-18",
@@ -200,8 +177,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-18.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-19",
@@ -211,8 +187,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-19.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-20",
@@ -222,8 +197,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-20.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-21",
@@ -233,8 +207,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-21.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-22",
@@ -244,8 +217,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-22.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-23",
@@ -255,8 +227,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-23.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-24",
@@ -266,8 +237,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-24.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-25",
@@ -277,8 +247,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-25.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-26",
@@ -288,8 +257,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-26.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-27",
@@ -299,8 +267,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-27.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-28",
@@ -310,8 +277,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-28.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-29",
@@ -321,8 +287,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-29.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-30",
@@ -332,8 +297,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-30.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-31",
@@ -343,8 +307,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-31.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-32",
@@ -354,8 +317,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-32.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-33",
@@ -365,8 +327,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-33.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-34",
@@ -376,8 +337,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-34.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-35",
@@ -387,8 +347,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-35.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-36",
@@ -398,8 +357,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-36.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-37",
@@ -409,8 +367,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-37.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-38",
@@ -420,8 +377,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-38.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-39",
@@ -431,8 +387,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-39.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-40",
@@ -442,8 +397,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-40.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-41",
@@ -453,8 +407,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-41.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-42",
@@ -464,8 +417,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-42.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-43",
@@ -475,8 +427,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-43.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-44",
@@ -486,8 +437,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-44.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-45",
@@ -497,8 +447,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-45.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-46",
@@ -508,8 +457,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-46.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-47",
@@ -519,8 +467,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-47.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-48",
@@ -530,8 +477,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-48.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-49",
@@ -541,8 +487,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-49.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-50",
@@ -552,8 +497,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-50.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-51",
@@ -563,8 +507,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-51.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-52",
@@ -574,8 +517,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-52.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-53",
@@ -585,8 +527,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-53.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-54",
@@ -596,8 +537,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-54.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-55",
@@ -607,8 +547,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-55.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-56",
@@ -618,8 +557,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-56.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-57",
@@ -629,8 +567,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-57.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-58",
@@ -640,8 +577,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-58.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-59",
@@ -651,8 +587,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-59.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2017-60",
@@ -662,8 +597,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-60.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-01",
@@ -675,8 +609,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-01.webp"],
     "s": "En el funcionamiento del sistema respiratorio, ¿cuál es el músculo que se utiliza para el proceso de inhalación?",
     "o": ["Oblicuo interno.", "Diafragmático.", "Recto abdominal.", "Esternocleidomastoideo."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-02",
@@ -720,8 +653,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-04.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-06",
@@ -731,8 +663,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-06.webp"],
-    "v": "ok",
-    "obs": "Extracción automática: no se pudo separar el enunciado de la figura; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2018-07",
@@ -766,8 +697,7 @@
       "Contenedor rígido rojo.",
       "Contenedor rígido amarillo."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-09",
@@ -808,8 +738,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-11.webp"],
     "s": "En un paciente con limitación crónica del flujo aéreo descompensado, ¿cuál de los siguientes valores de oximetría es una evidencia para volver a evaluar su estado de salud inmediatamente?",
     "o": ["80%", "89%", "91%", "90%"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-12",
@@ -826,8 +755,7 @@
       "La región preóptica del hipotálamo provoca mayor gasto calórico.",
       "La región centro-posterior del hipotálamo genera aceleración del metabolismo."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-13",
@@ -856,8 +784,7 @@
       "Se deben usar guantes, mascarilla y eliminar los materiales en caja cortopunzante.",
       "Se deben usar guantes, mascarilla, pechera y eliminar los materiales en bolsa amarilla."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-15",
@@ -886,8 +813,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-16.webp"],
     "s": "De acuerdo a las Normas de Seguridad del Paciente y Calidad de Atención Respecto de Prevención Ulceras por Presión (UPP), del Ministerio de Salud, ¿cuál es la escala de riesgo que se debe aplicar a los pacientes, antes de 48 horas de hospitalización?",
     "o": ["Apgar", "Glasgow", "Norton", "AVDI"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-17",
@@ -1006,8 +932,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-24.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-25",
@@ -1024,8 +949,7 @@
       "Hipoclorito de sodio 5.000 pp.",
       "Solución de amonio cuaternario."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-26",
@@ -1035,8 +959,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-26.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-27",
@@ -1046,8 +969,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-27.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-28",
@@ -1071,18 +993,10 @@
     "y": 2018,
     "n": 29,
     "a": "parametros-salud",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-29.webp"],
-    "s": "Lea el siguiente caso y responda.",
-    "o": [
-      "un paciente pediátrico de cuatro años se le mide el pulso en reposo en su cama de hospitalización y este arroja riesgo vital por bradicardia. ¿Cuál de las siguientes alternativas corresponde a los indicadores que registró el paciente para que se realizara este diagnóstico? A 70 latidos por minuto.",
-      "60 latidos por minuto.",
-      "140 latidos por minuto.",
-      "120 latidos por minuto."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2018-30",
@@ -1104,8 +1018,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-31.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-32",
@@ -1134,8 +1047,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-33.webp"],
     "s": "Lea la siguiente definición y responda.\n“Es un conjunto de operaciones mediante las cuales los residuos son tratados o dispuestos finalmente mediante su depósito definitivo, incluyéndose en estas operaciones aquellas destinadas a su reutilización o reciclaje”.\nReglamento sobre manejo de residuos de establecimientos de atención en salud Decreto N°6 de 2009. Ministerio de Salud.\n¿A qué parte del proceso de gestión de residuos hospitalarios corresponde la definición anterior?",
     "o": ["Tratamiento.", "Minimización.", "Eliminación.", "Generador."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-34",
@@ -1259,8 +1171,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-41.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-42",
@@ -1277,8 +1188,7 @@
       "Aislar al paciente en sala en común con otros de similares síntomas.",
       "Implementar aislamiento de cohorte en la sala con precauciones de contacto."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-43",
@@ -1302,8 +1212,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-44.webp"],
     "s": "Los residuos generados en establecimientos de atención de salud se clasifican en diferentes categorías según su riesgo. ¿En cuál de las siguientes categorías clasificaría estos restos de una amigdalectomía?",
     "o": ["Residuos peligrosos.", "Residuos especiales.", "Residuos sólidos.", "Residuos nocivos."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-45",
@@ -1338,8 +1247,7 @@
       "Prevención en la generación–reciclaje–reutilización–eliminación."
     ],
     "ie": ["/ecep/eb-atencion-enfermeria-tp/f/2018-46.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-47",
@@ -1357,8 +1265,7 @@
       "Residuos radiactivos de baja intensidad."
     ],
     "ie": ["/ecep/eb-atencion-enfermeria-tp/f/2018-47.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-48",
@@ -1375,26 +1282,17 @@
       "Para llamar la atención frente a peligros físicos.",
       "Para indicar que una vía de salida se encuentra libre."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-49",
     "y": 2018,
     "n": 49,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-49.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento de acuerdo con requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2018-50",
@@ -1411,8 +1309,7 @@
       "Adaptando el diseño del espacio de trabajo a la actividad desarrollada y a las características físicas de las personas.",
       "Mejorando las condiciones ambientales y equilibrando las demandas de las tareas, con las capacidades del trabajador."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-51",
@@ -1458,8 +1355,7 @@
       "Aplicación de una prueba escrita con preguntas de desarrollo.",
       "Realización de una interrogación oral sobre un caso de estudio."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-54",
@@ -1493,8 +1389,7 @@
       "Debe permitir visibilizar a toda la comunidad educativa.",
       "Debe contar con teléfonos u otros equipos de comunicación."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-56",
@@ -1506,8 +1401,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-56.webp"],
     "s": "La Norma Chilena N° 3322/2013 establece un código de colores para identificar distintas fracciones de residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer de papeles y plásticos, respectivamente?",
     "o": ["Café y rojo.", "Azul y amarillo.", "Beige y burdeo.", "Gris claro y verde."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2018-57",
@@ -1568,7 +1462,7 @@
       "El perfil de egreso.",
       "El contexto laboral.",
       "El sector productivo.",
-      "La competencia y sus dimensiones. Preguntas Cerradas HOJA DE RESPUESTAS"
+      "La competencia y sus dimensiones."
     ],
     "v": "ok"
   },
@@ -1582,8 +1476,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-01.webp"],
     "s": "En el funcionamiento del sistema respiratorio, ¿cuál es el músculo que se utiliza para el proceso de inhalación?",
     "o": ["Oblicuo interno.", "Diafragmático.", "Recto abdominal.", "Esternocleidomastoideo."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-02",
@@ -1600,8 +1493,7 @@
       "Necesidad de oxigenación.",
       "Necesidad de reposo."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-03",
@@ -1628,8 +1520,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-04.webp"],
-    "v": "ok",
-    "obs": "Extracción automática: no se pudo separar el enunciado de la figura; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2019-05",
@@ -1641,8 +1532,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-05.webp"],
     "s": "De acuerdo con los procedimientos estándares de enfermería, ¿cuál de las siguientes posiciones anatómicas es la indicada para administrar nebulización a un/a paciente?",
     "o": ["Decúbito ventral.", "Posición de Fowler.", "Decúbito lateral.", "Posición de Sims."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-06",
@@ -1696,8 +1586,7 @@
       "Contenedor rígido rojo.",
       "Contenedor rígido amarillo."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-09",
@@ -1726,8 +1615,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-10.webp"],
     "s": "Lea el texto y responda.\nEl proceso de respiración es un complemento de partes anatómicas (pared torácica, músculos intercostales, cavidad torácica, vías aéreas superiores e inferiores). Existe una fase activa que se inicia con la contracción del diafragma y los músculos intercostales.\n¿Cuál de estas opciones corresponde a la fase aludida en el texto?",
     "o": ["Oxigenación.", "Inspiración.", "Espiración.", "Ventilación."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-11",
@@ -1739,8 +1627,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-11.webp"],
     "s": "En un paciente con limitación crónica del flujo aéreo descompensado, ¿cuál de los siguientes valores de oximetría es una evidencia para volver a evaluar su estado de salud inmediatamente?",
     "o": ["80%", "89%", "91%", "90%"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-12",
@@ -1786,8 +1673,7 @@
       "Inmovilizar columna, controlar respiración, controlar circulación, realizar AVDI, controlar temperatura.",
       "Realizar AVDI, controlar circulación, controlar temperatura, controlar respiración, inmovilizar columna."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-15",
@@ -1862,8 +1748,7 @@
       "Administrar corticoides por vía endovenosa.",
       "Evaluar la gravedad de la crisis (reconocer riesgo vital)."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-20",
@@ -1875,8 +1760,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-20.webp"],
     "s": "En relación con los procedimientos de enfermería asociados a satisfacer la necesidad de circulación, ¿cuál de las siguientes posiciones favorece el retorno venoso?",
     "o": ["Decúbito dorsal.", "Posición de Sims.", "Trendelenburg.", "Decúbito lateral."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-21",
@@ -1888,8 +1772,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-21.webp"],
     "s": "Se define como aquella fiebre que se presenta durante algunos días y luego la temperatura se normaliza, para volver a elevarse unos días después.\nDe los siguientes tipos de fiebre, ¿a cuál se refiere la descripción anterior?",
     "o": ["Fiebre intermitente.", "Fiebre remitente.", "Fiebre recurrente.", "Fiebre facticia."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-22",
@@ -1906,8 +1789,7 @@
       "Oxigenoterapia.",
       "Administración de corticoides."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-23",
@@ -1931,18 +1813,10 @@
     "y": 2019,
     "n": 24,
     "a": "adulto-mayor",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-24.webp"],
-    "s": "Lea el siguiente caso y responda.\nNiña de nueve años presenta una temperatura de 39,5°C con seis días de evolución, cefalea frontal intermitente que ha empeorado en las últimas 48 horas. Además, presenta fotofobia, dolor cervical y vómitos desde un día antes. No ha usado ningún tipo de antibiótico en este período.\nSegún los signos y síntomas del caso anterior, ¿qué tipo de alteración presenta la paciente?",
-    "o": [
-      "Hipertermia, ya que presenta una temperatura de 39,5°C y cefalea frontal intermitente.",
-      "Fiebre, ya que presenta una temperatura de 39,5°C y cefalea frontal intermitente",
-      "Febrícula, ya que presenta una temperatura de 39,5°C y cefalea frontal intermitente",
-      "Hiperpirexia, ya que presenta una temperatura de 39,5°C y cefalea frontal intermitente."
-    ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-25",
@@ -1959,8 +1833,7 @@
       "Hipoclorito de sodio 5.000 pp",
       "Solución de amonio cuaternario."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-26",
@@ -2052,8 +1925,7 @@
       "Poner guantes solo cuando el paciente se valore con inestabilidad de la condición de salud.",
       "Poner guantes cuando el paciente se valore con inestabilidad en horario matutino"
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-32",
@@ -2082,8 +1954,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-33.webp"],
     "s": "Lea la siguiente definición y responda.\n“Es un conjunto de operaciones mediante las cuales los residuos son tratados o dispuestos finalmente mediante su depósito definitivo, incluyéndose en estas operaciones aquellas destinadas a su reutilización o reciclaje”.\nFuente: Reglamento sobre manejo de residuos de establecimientos de atención en salud. Decreto N° 6 de 2009, Ministerio de Salud.\n¿A qué parte del proceso de gestión de residuos hospitalarios corresponde la definición anterior?",
     "o": ["Tratamiento.", "Minimización.", "Eliminación.", "Generador."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-34",
@@ -2118,8 +1989,7 @@
       "Residuos radioactivos.",
       "Residuos asimilables."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-36",
@@ -2153,8 +2023,7 @@
       "Se convierten en residuos peligrosos y se eliminan.",
       "Se separa la aguja y se elimina en su caja correcta, por separado de los desechos asimilables."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-38",
@@ -2212,18 +2081,10 @@
     "y": 2019,
     "n": 41,
     "a": "adulto-mayor",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-41.webp"],
-    "s": "De acuerdo con lo establecido en la Norma Técnica de los Programas y Control de las Infecciones Asociadas en la Atención de Salud (IAAS) del Ministerio de Salud, ¿qué se entiende por vigilancia activa?",
-    "o": [
-      "Método por el cual el personal del equipo de vigilancia identifica, en forma automática, a los pacientes de riesgo en los establecimientos de salud.",
-      "Método por el cual el personal del equipo de vigilancia identifica, en forma sistemática, a los pacientes de riesgo en los establecimientos de salud.",
-      "Notificación de infecciones por parte del personal clínico que las detecta durante la atención y envío de formularios al equipo de vigilancia.",
-      "Notificación de enfermedades por parte del personal clínico que las detecta durante la atención y envío de formularios al equipo de vigilancia."
-    ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión. Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2019-42",
@@ -2252,8 +2113,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-43.webp"],
     "s": "¿Qué tipo de solución se debe utilizar para humedecer las partículas de oxígeno antes de entrar en contacto con las vías aéreas?",
     "o": ["Agua oxigenada.", "Suero fisiológico.", "Agua bidestilada.", "Suero glucosado."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-44",
@@ -2265,8 +2125,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-44.webp"],
     "s": "Los residuos generados en establecimientos de atención de salud se clasifican en diferentes categorías según su riesgo. ¿En cuál de las siguientes categorías clasificaría estos restos de una amigdalectomía?",
     "o": ["Residuos peligrosos.", "Residuos especiales.", "Residuos sólidos.", "Residuos nocivos."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-45",
@@ -2283,8 +2142,7 @@
       "Utilización de dispositivo transparente.",
       "Utilización de faja de compresión suave. Preguntas genéricas"
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-46",
@@ -2301,8 +2159,7 @@
       "Se obtiene de fuentes naturales virtualmente inagotables.",
       "Su implementación tiene un bajo impacto en la biodiversidad."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-47",
@@ -2326,36 +2183,20 @@
     "y": 2019,
     "n": 48,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-48.webp"],
-    "s": "¿Cuál de los siguientes Objetivos de Aprendizaje responde en su formulación a un enfoque en competencias laborales?",
-    "o": [
-      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y semi- industriales para confeccionar prendas de vestir.",
-      "Aplicar técnicas de alimentación y pesaje en planteles pecuarios con fines productivos, según la especie, el sistema y el destino de la producción.",
-      "Realizar mantenimiento básico, limpieza, lubricado y reemplazo de elementos fungibles, a diferentes tipos de máquinas de impresión y postimpresión.",
-      "Mantener las condiciones higiénicas y de funcionamiento de la infraestructura, utensilios y equipos manuales, mecánicos, eléctricos y electrónicos utilizados en la elaboración gastronómica."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2019-49",
     "y": 2019,
     "n": 49,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-49.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2019-50",
@@ -2408,18 +2249,10 @@
     "y": 2019,
     "n": 53,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-53.webp"],
-    "s": "¿Cuál de las siguientes opciones presenta un beneficio de la contextualización didáctica para el proceso de aprendizaje de los estudiantes?",
-    "o": [
-      "Permite establecer un marco temporal mínimo necesario para el logro de los aprendizajes.",
-      "Permite transformar los programas de estudios a unidades significativas de los procesos de enseñanza-aprendizaje.",
-      "Permite complementar los programas de estudios de acuerdo al requerimiento del entorno del establecimiento educativo.",
-      "Permite adaptar aprendizajes esperados y criterios de evaluación en función de las características socioeducativas de los estudiantes."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2019-54",
@@ -2460,18 +2293,10 @@
     "y": 2019,
     "n": 56,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-56.webp"],
-    "s": "En el año 2001 se instauró el Plan Integral de Seguridad Escolar.\n¿Cuáles fueron los elementos de mejora introducidos en el Plan Integral de Seguridad Escolar, respecto de planes anteriores?",
-    "o": [
-      "Otorga responsabilidad de los procedimientos a los profesores de Educación Física.",
-      "Entrega atribuciones a los directores de complejos educacionales para tomar decisiones en situaciones de crisis.",
-      "Permite formular planes y programas de prevención, de acuerdo a las distintas realidades de cada establecimiento educacional.",
-      "Se incluyen pautas y protocolos comunes a todos los establecimientos educacionales, independiente de las zonas geográficas en que se encuentren."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2019-57",
@@ -2522,8 +2347,7 @@
       "Progresión Curricular.",
       "Factibilidad Curricular."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2019-60",
@@ -2538,10 +2362,9 @@
       "La fuente debe provenir de redes sociales con autor conocido.",
       "La fuente debe ser de páginas web visitadas por un alto número de usuarios.",
       "La fuente debe ser de páginas web internacionales y preferentemente en inglés.",
-      "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet. Preguntas Cerradas HOJA DE RESPUESTAS"
+      "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet."
     ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2020-01",
@@ -2558,8 +2381,7 @@
       "Estado gozoso ante la vida y aceptación alegre de las responsabilidades del individuo.",
       "Integración de los elementos somáticos emocionales, intelectuales y sociales de la persona."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-02",
@@ -2576,8 +2398,7 @@
       "Trastorno causados por organismos como bacterias, virus, hongos o parásitos.",
       "Alteración fisiológica de una o varias partes del cuerpo, en general de causa conocida."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-03",
@@ -2594,8 +2415,7 @@
       "Mujer con insuficiencia cardiaca congestiva (estadio IV) realiza ejercicios moderados diarios.",
       "Hombre con diabetes mellitus, adherente a tratamiento farmacológico, bebe una copa de vino tinto al día."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-04",
@@ -2624,8 +2444,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-05.webp"],
     "s": "De acuerdo con los procedimientos estándares de enfermería, ¿cuál de las siguientes posiciones anatómicas es la indicada para administrar nebulización a un/a paciente?",
     "o": ["Decúbito ventral.", "Posición de Fowler.", "Decúbito lateral.", "Posición de Sims."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-06",
@@ -2643,8 +2462,7 @@
       "Relajación auricular."
     ],
     "ie": ["/ecep/eb-atencion-enfermeria-tp/f/2020-06.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-07",
@@ -2707,8 +2525,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-10.webp"],
     "s": "Lea el texto y responda:\nEl proceso de respiración es un complemento de partes anatómicas (pared torácica, músculos intercostales, cavidad torácica, vías aéreas superiores e inferiores). Existe una fase activa que se inicia con la contracción del diafragma y los músculos intercostales.\n¿Cuál de estas opciones corresponde a la fase aludida en el texto?",
     "o": ["Oxigenación.", "Inspiración.", "Espiración.", "Ventilación."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-11",
@@ -2725,8 +2542,7 @@
       "Hematuria, disuria, polaquiuria, nicturia.",
       "Distensión vesical, agitación, hipogastralgia."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-12",
@@ -2755,8 +2571,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-13.webp"],
     "s": "Al someter a un paciente adulto a una aspiración con tubo endotraqueal utilizando el sistema cerrado, ¿cuántos centímetros se debe introducir la sonda desde el extremo del tubo?",
     "o": ["Entre 10 a 15 cm.", "Entre 15 a 20 cm.", "Entre 25 a 35 cm.", "Entre 35 a 40 cm."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-14",
@@ -2773,8 +2588,7 @@
       "Inmovilizar columna, controlar respiración, controlar circulación, realizar AVDI, controlar temperatura.",
       "Realizar AVDI, controlar circulación, controlar temperatura, controlar respiración, inmovilizar columna."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-15",
@@ -2784,8 +2598,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-15.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-16",
@@ -2802,8 +2615,7 @@
       "Mascarilla Venturi con adaptador verde.",
       "Mascarilla Venturi con adaptador blanco."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-17",
@@ -2832,8 +2644,7 @@
       "Sibilancias, opresión torácica, tos seca.",
       "Taquipnea, ansiedad, dolor torácico pleurítico."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-19",
@@ -2862,8 +2673,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-20.webp"],
     "s": "En relación con los procedimientos de enfermería asociados a satisfacer la necesidad de circulación, ¿cuál de las siguientes posiciones favorece el retorno venoso?",
     "o": ["Decúbito dorsal.", "Posición de Sims.", "Trendelenburg.", "Decúbito lateral."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-21",
@@ -2916,8 +2726,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-24.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-25",
@@ -3016,8 +2825,7 @@
       "Bolsa amarilla con letras rojas.",
       "Contenedor rojo con letras negras."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-31",
@@ -3034,8 +2842,7 @@
       "Poner guantes solo cuando la paciente se valore con inestabilidad de la condición de salud.",
       "Poner guantes cuando la paciente se valore con inestabilidad en horario matutino."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-32",
@@ -3052,8 +2859,7 @@
       "Radiactivo de baja intensidad.",
       "Sólido asimilable a domiciliarios."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-33",
@@ -3104,8 +2910,7 @@
       "Residuos radioactivos.",
       "Residuos asimilables."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-36",
@@ -3139,8 +2944,7 @@
       "Se convierten en residuos peligrosos y se eliminan.",
       "Se separa la aguja y se elimina en su caja correcta, por separado de los desechos asimilables."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-38",
@@ -3278,8 +3082,7 @@
       "Utilización de dispositivo transparente.",
       "Utilización de faja de compresión suave."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-46",
@@ -3296,8 +3099,7 @@
       "Representa un peligro para la fauna de aves de la zona.",
       "Tiene riesgo de contaminación de aguas con metales tóxicos."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-47",
@@ -3378,8 +3180,7 @@
     "s": "Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
     "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."],
     "ie": ["/ecep/eb-atencion-enfermeria-tp/f/2020-51.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-52",
@@ -3459,26 +3260,17 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-56.webp"],
     "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
     "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2020-57",
     "y": 2020,
     "n": 57,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-57.webp"],
-    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
-    "o": [
-      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
-      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
-      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
-      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2020-58",
@@ -3539,8 +3331,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-01.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-02",
@@ -3557,8 +3348,7 @@
       "Trastorno causados por organismos como bacterias, virus, hongos o parásitos.",
       "Alteración fisiológica de una o varias partes del cuerpo, en general de causa conocida."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-03",
@@ -3575,8 +3365,7 @@
       "Mujer con insuficiencia cardiaca congestiva (estadio IV) realiza ejercicios moderados diarios.",
       "Hombre con diabetes mellitus, adherente a tratamiento farmacológico, bebe una copa de vino tinto al día."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-04",
@@ -3586,8 +3375,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-04.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-05",
@@ -3599,8 +3387,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-05.webp"],
     "s": "De acuerdo con los procedimientos estándares de enfermería, ¿cuál de las siguientes posiciones anatómicas es la indicada para administrar nebulización a un/a paciente?",
     "o": ["Decúbito ventral.", "Posición de Fowler.", "Decúbito lateral.", "Posición de Sims."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-06",
@@ -3610,8 +3397,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-06.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-07",
@@ -3674,8 +3460,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-10.webp"],
     "s": "Lea el texto y responda:\nEl proceso de respiración es un complemento de partes anatómicas (pared torácica, músculos intercostales, cavidad torácica, vías aéreas superiores e inferiores). Existe una fase activa que se inicia con la contracción del diafragma y los músculos intercostales.\n¿Cuál de estas opciones corresponde a la fase aludida en el texto?",
     "o": ["Oxigenación.", "Inspiración.", "Espiración.", "Ventilación."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-11",
@@ -3685,8 +3470,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-11.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-12",
@@ -3715,8 +3499,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-13.webp"],
     "s": "Al someter a un paciente adulto a una aspiración con tubo endotraqueal utilizando el sistema cerrado, ¿cuántos centímetros se debe introducir la sonda desde el extremo del tubo?",
     "o": ["Entre 10a15 cm.", "Entre 15 a 20 cm.", "Entre 25 a 35 cm.", "Entre 35 a 40 cm."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-14",
@@ -3733,8 +3516,7 @@
       "Inmovilizar columna, controlar respiración, controlar circulación, realizar AVDI, controlar temperatura.",
       "Realizar AVDI, controlar circulación, controlar temperatura, controlar respiración, inmovilizar columna."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-15",
@@ -3768,8 +3550,7 @@
       "Mascarilla Venturi con adaptador verde.",
       "Mascarilla Venturi con adaptador blanco."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-17",
@@ -3791,8 +3572,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-18.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-19",
@@ -3821,8 +3601,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-20.webp"],
     "s": "En relación con los procedimientos de enfermería asociados a satisfacer la necesidad de circulación, ¿cuál de las siguientes posiciones favorece el retorno venoso?",
     "o": ["Decúbito dorsal.", "Posición de Sims.", "Trendelenburg.", "Decúbito lateral."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-21",
@@ -3832,8 +3611,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-21.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-22",
@@ -3860,8 +3638,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-23.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-24",
@@ -3878,8 +3655,7 @@
       "Febrícula, ya que presenta una temperatura de 39,5”C y cefalea frontal intermitente.",
       "Hiperpirexia, ya que presenta una temperatura de 39,5”C y cefalea frontal intermitente."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-25",
@@ -3889,8 +3665,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-25.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-26",
@@ -3963,8 +3738,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-30.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-31",
@@ -3981,8 +3755,7 @@
       "Poner guantes solo cuando la paciente se valore con inestabilidad de la condición de salud.",
       "Poner guantes cuando la paciente se valore con inestabilidad en horario matutino."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-32",
@@ -3999,8 +3772,7 @@
       "Radiactivo de baja intensidad.",
       "Sólido asimilable a domiciliarios."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-33",
@@ -4010,8 +3782,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-33.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-34",
@@ -4045,8 +3816,7 @@
       "Residuos radioactivos.",
       "Residuos asimilables."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-36",
@@ -4056,8 +3826,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-36.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-37",
@@ -4074,8 +3843,7 @@
       "Se convierten en residuos peligrosos y se eliminan.",
       "Se separa la aguja y se elimina en su caja correcta, por separado de los desechos asimilables."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-38",
@@ -4085,8 +3853,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-38.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-39",
@@ -4130,8 +3897,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-41.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-42",
@@ -4160,8 +3926,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-43.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-44",
@@ -4188,8 +3953,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-45.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-46",
@@ -4206,8 +3970,7 @@
       "Representa un peligro para la fauna de aves de la zona.",
       "Tiene riesgo de contaminación de aguas con metales tóxicos."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-47",
@@ -4217,8 +3980,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-47.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-48",
@@ -4245,8 +4007,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-49.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-50",
@@ -4273,8 +4034,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-51.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-52",
@@ -4301,8 +4061,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-53.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-54",
@@ -4346,26 +4105,17 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-56.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-57",
     "y": 2021,
     "n": 57,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-57.webp"],
-    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
-    "o": [
-      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
-      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
-      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
-      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2021-58",
@@ -4375,8 +4125,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-58.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2021-59",
@@ -4403,8 +4152,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-60.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2022-01",
@@ -4428,36 +4176,20 @@
     "y": 2022,
     "n": 2,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2022-02.webp"],
-    "s": "Un docente observa que sus estudiantes aún no dominan la aplicación del reglamento REAS en distintos contextos de la disciplina, por lo que decide abordar y reforzar la aplicación de esta normativa en alguna de las simulaciones clínicas que indicará durante el transcurso del semestre.\n¿En cuál de los siguientes procedimientos prácticos es posible evaluar el manejo de REAS según la normativa vigente?",
-    "o": [
-      "Los estudiantes realizan baño en cama y lavado de pelo a pacientes, eliminando los desechos de acuerdo con la normativa.",
-      "Los estudiantes asisten a la enfermera en la instalación de una sonda Foley, eliminando los desechos de acuerdo con la normativa.",
-      "Los estudiantes administran alimentación por sonda nasogástrica a pacientes, eliminando los desechos de acuerdo con la normativa.",
-      "Los estudiantes aplican cuidados para la prevención de lesiones por presión a pacientes, eliminando los desechos de acuerdo con la normativa."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2022-03",
     "y": 2022,
     "n": 3,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2022-03.webp"],
-    "s": "Un docente observa que sus estudiantes aún no dominan la aplicación del reglamento REAS en distintos contextos de la disciplina, por lo que decide abordar y reforzar la aplicación de esta normativa en alguna de las simulaciones clínicas que indicará durante el transcurso del semestre.\n¿En cuál de los siguientes procedimientos prácticos es posible evaluar el manejo de REAS según la normativa vigente?",
-    "o": [
-      "Los estudiantes realizan baño en cama y lavado de pelo a pacientes, eliminando los desechos de acuerdo con la normativa.",
-      "Los estudiantes asisten a la enfermera en la instalación de una sonda Foley, eliminando los desechos de acuerdo con la normativa.",
-      "Los estudiantes administran alimentación por sonda nasogástrica a pacientes, eliminando los desechos de acuerdo con la normativa.",
-      "Los estudiantes aplican cuidados para la prevención de lesiones por presión a pacientes, eliminando los desechos de acuerdo con la normativa."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2022-04",
@@ -4551,18 +4283,10 @@
     "y": 2022,
     "n": 10,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2022-10.webp"],
-    "s": "Un docente está planificando una clase que aborde el contenido de manejo de residuos en establecimientos de atención en salud (REAS. El objetivo de la clase es que los estudiantes puedan “Reconocer diferentes tipos de residuos y su correcto procedimiento de eliminación”.\n¿Cuál de las siguientes estrategias le permite al docente abordar el objetivo propuesto?",
-    "o": [
-      "Exponer en una presentación digital los diferentes tipos de residuos y sus respectivos contenedores.",
-      "Reproducir un video que muestre un procedimiento en pabellón, a partir del cual los estudiantes deben tomar nota de los procedimientos de eliminación de residuos.",
-      "Analizar un caso escrito de procedimiento en urgencias, donde los estudiantes resuelvan cómo eliminar los diferentes tipos de residuos y sus respectivos contenedores.",
-      "Proponer un trabajo grupal en que los distintos grupos investiguen y presenten brevemente uno de los diferentes tipos de contenedores, los residuos que allí se depositan y el procedimiento adecuado para ello."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2022-11",
@@ -4603,18 +4327,10 @@
     "y": 2022,
     "n": 13,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2022-13.webp"],
-    "s": "Un docente evaluará si los estudiantes aplican correctamente pautas de entrevistas para conocer la realidad familiar y personal de un paciente.\n¿Cuál de las siguientes actividades permite evaluar el aprendizaje esperado?",
-    "o": [
-      "Examen oral, donde los estudiantes expliquen los objetivos principales de una entrevista cognitiva a un paciente.",
-      "Simulación de contexto laboral, donde los estudiantes identifiquen las fortalezas y debilidades de una entrevista a partir de la observación de la misma.",
-      "Juego de roles, donde los estudiantes demuestren sus habilidades para realizar entrevistas mientras se turnan en los roles de entrevistador y entrevistado.",
-      "Investigación bibliográfica, donde los estudiantes detallen los distintos procedimientos y objetivos de las entrevistas que se realizan a adultos mayores en el servicio público."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2022-14",
@@ -4638,54 +4354,30 @@
     "y": 2022,
     "n": 15,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2022-15.webp"],
-    "s": "Un docente está planificando una actividad evaluativa de simulación clínica para el siguiente objetivo de aprendizaje: “Contribuir a la prevención y control de infección en las personas bajo su cuidado, aplicando normas de asepsia y antisepsia”.\n¿Cuál de los siguientes indicadores da cuenta del objetivo evaluado?",
-    "o": [
-      "Completa los formularios de ingreso y egreso de cada paciente según las normas vigentes.",
-      "Utiliza las barreras protectoras en la atención, de acuerdo al diagnóstico de cada paciente.",
-      "Ejecuta un programa de detección de los riesgos para la salud de las personas asociados a los factores medioambientales.",
-      "Ejecuta las técnicas de limpieza y desinfección de la unidad de paciente de acuerdo a las normas sanitarias y a estándares del establecimiento."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2022-16",
     "y": 2022,
     "n": 16,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2022-16.webp"],
-    "s": "Un docente se encuentra revisando una evaluación escrita aplicada a sus estudiantes sobre cuidado y manejo de pacientes hospitalizados. Una de las preguntas dice: “Describa los pasos para la instalación de una sonda Foley.” Frente a la tarea evaluativa, un estudiante responde: “Realizar un aseo genital. Comprobar el funcionamiento del cuff, insuflándolo con aire. Lubricar la punta de la sonda con vaselina estéril. Introducir la sonda por el meato urinario hasta que salga orina por la sonda. Finalmente, insuflar el cuff con suero fisiológico, con la cantidad indicada por el proveedor de la sonda”.\n¿Qué error se advierte en el procedimiento descrito por el estudiante en su respuesta?",
-    "o": [
-      "El entorno aséptico no es el adecuado, por lo que se debe cambiar la vaselina estéril por endogel.",
-      "La fijación de la sonda Foley no es la adecuada, ya que el cuff se debe insuflar siempre con 10cc.",
-      "La indemnidad del cuff se ve comprometida, por lo que luego de introducir la sonda se debe insuflar el cuff con agua bidestilada.",
-      "La comprobación del funcionamiento del cuff no es adecuada, ya que antes de introducir la sonda se debe insuflar siempre con suero fisiológico."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2022-17",
     "y": 2022,
     "n": 17,
     "a": "adulto-mayor",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2022-17.webp"],
-    "s": "Según la Organización Mundial de la Salud (OMS), ¿cuál es el concepto de enfermedad?",
-    "o": [
-      "Conjunto de síntomas que definen o caracterizan una condición que se manifiesta en un sujeto y que puede tener o no causas conocidas.",
-      "Pérdida de la salud, es decir, una desviación del estado fisiológico de etiología generalmente conocida, que se presenta a través de síntomas puntuales y cuya maduración es predecible.",
-      "Alteración o desviación del estado fisiológico en una o varias partes del cuerpo, por causas en general conocidas, manifestada por síntomas y signos característicos, y cuya evolución es más o menos previsible.",
-      "Conjunto de alteraciones morfológicas estructurales que se producen en el organismo como consecuencia de un agente morbígeno interno o externo, contra el cual no tiene la capacidad de oponerse o no consigue enfrentar con la suficiente fuerza."
-    ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión. Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2022-18",
@@ -4702,8 +4394,7 @@
       "Recomendar a las madres que eviten llevar a los lactantes a salas cunas en invierno.",
       "Educar para que haya filtración de aire dentro del hogar, acompañado de vaporizaciones intermitentes."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2022-19",
@@ -4720,8 +4411,7 @@
       "Respetar la decisión del cónyuge.",
       "Respetar la decisión del paciente."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2022-20",
@@ -4738,8 +4428,7 @@
       "Fecha, hora y procedimiento realizado.",
       "Hora, procedimiento e insumos utilizados."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2022-21",
@@ -4802,8 +4491,7 @@
       "Probar el balón distal e insuflarlo una vez introducida la sonda.",
       "Presentar insumos estériles y dejarlos en la bandeja de cateterismo."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2022-25",
@@ -4844,18 +4532,10 @@
     "y": 2022,
     "n": 27,
     "a": "adulto-mayor",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2022-27.webp"],
-    "s": "Según la norma técnica del Programa Nacional de Salud de la Infancia, ¿cómo se debe realizar la medición del perímetro de cintura a un niño de 6 años, que está de pie, en un control de salud?",
-    "o": [
-      "Se debe colocar la cinta métrica alrededor de la cintura, en la cresta iliaca, tomando la medición al inicio de la inspiración.",
-      "Se debe colocar la cinta métrica alrededor de la cintura sobre la cresta iliaca, tomando la medición al final de la exhalación con el abdomen tenso.",
-      "Se debe colocar la cinta métrica alrededor de la cintura pasando bajo el ombligo, usando como referencia la cresta iliaca, tomando la medición al final de la exhalación con el abdomen relajado.",
-      "Se debe colocar la cinta métrica alrededor de la cintura y ubicarla por sobre la cresta iliaca, pasando por encima del ombligo, tomando la medición al final de la exhalación con el abdomen relajado."
-    ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión. Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2022-28",
@@ -4940,8 +4620,7 @@
       "En sala con separación de 1 metro entre camas y puerta cerrada.",
       "En sala de paredes desinfectadas con alcohol 70* y visitas restringidas."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2022-33",
@@ -4958,8 +4637,7 @@
       "Conservación de un sistema cerrado.",
       "Catéter impregnado con antimicrobiano."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2022-34",
@@ -5112,8 +4790,7 @@
       "Varicela, hepatitis A.",
       "Hepatitis C, fiebre amarilla."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-01",
@@ -5195,18 +4872,10 @@
     "y": 2023,
     "n": 6,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-06.webp"],
-    "s": "Según el Currículum Nacional de Atención de Enfermería, ¿cuál de los siguientes enunciados corresponde a un objetivo de aprendizaje específico de la especialidad?",
-    "o": [
-      "Detecta alteraciones de los parámetros controlados según edad y condición.",
-      "Manejar tecnologías de la información y comunicación para obtener, procesar y comunicar información.",
-      "Atiende y aplica cuidados de enfermería cumpliendo principios de asepsia y antisepsia y respetando los derechos del paciente.",
-      "Aplicar cuidados básicos de enfermería, higiene y confort a personas según la etapa del ciclo vital, considerando protocolos y los derechos y deberes del paciente."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2023-07",
@@ -5264,36 +4933,20 @@
     "y": 2023,
     "n": 10,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-10.webp"],
-    "s": "Una docente planifica una clase para una nueva unidad de “Prevención y control de infecciones intrahospitalarias, asociadas a la atención de salud”. Espera introducir los contenidos de esta unidad con una actividad que le permita conectarlos con los aprendizajes previos de la unidad anterior “Higiene y bioseguridad del ambiente”. ¿Cuál de las siguientes actividades le permite a la docente activar los aprendizajes previos necesarios para la nueva unidad?",
-    "o": [
-      "Realizar un repaso sobre los procedimientos de eliminación de residuos de riesgo biológico.",
-      "Elaborar un mapa conceptual sobre los cuatro tipos de aislamiento y sus respectivas medidas de protección.",
-      "Realizar un repaso sobre vectores de transmisión en distintos contextos de atención domiciliaria y hospitalaria.",
-      "Identificar y describir en una guía de trabajo los elementos de protección personal asociados a las precauciones estándares a partir de una serie de imágenes."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2023-11",
     "y": 2023,
     "n": 11,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-11.webp"],
-    "s": "Un docente solicita a sus estudiantes que analicen los siguientes valores de signos vitales de un paciente:\n= Presión Arterial: 146/92 mm Hg\n= Frecuencia Cardiaca: 78 Ipm\n= Frecuencia Respiratoria: 15 rpm\n= Temperatura: 36,2 *C\nA partir del análisis hecho por las y los estudiantes, ¿cuál de las siguientes conclusiones es incorrecta y qué estrategia podría usar el docente para corregir el error?",
-    "o": [
-      "El estudiante señala que el paciente presenta taquicardia, por lo que el docente debería realizar un taller de control de signos vitales.",
-      "El estudiante señala que el paciente se encuentra febril, por lo que el docente debería realizar una actividad de análisis de casos de signos vitales alterados.",
-      "El estudiante señala que el paciente presenta taquipnea, por lo que el docente debería describir la tipología correcta de los rangos de frecuencia respiratoria.",
-      "El estudiante señala que el paciente presenta hipotensión, por lo que el docente debería entregar como recurso bibliográfico la “Guía clínica de hipertensión arterial” del MINSAL."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2023-12",
@@ -5303,26 +4956,17 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-12.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-13",
     "y": 2023,
     "n": 13,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-13.webp"],
-    "s": "Un docente está planificando una actividad evaluativa de simulación clínica para el siguiente objetivo de aprendizaje: “Contribuir a la prevención y control de infección en las personas bajo su cuidado, aplicando normas de asepsia y antisepsia”. ¿Cuál de los siguientes indicadores da cuenta del objetivo evaluado?",
-    "o": [
-      "Completa los formularios de ingreso y egreso de cada paciente según las normas vigentes.",
-      "Utiliza las barreras protectoras en la atención, de acuerdo al diagnóstico de cada paciente.",
-      "Ejecuta un programa de detección de los riesgos para la salud de las personas asociados a los factores medioambientales.",
-      "Ejecuta las técnicas de limpieza y desinfección de la unidad de paciente de acuerdo a las normas sanitarias y a estándares del establecimiento."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2023-14",
@@ -5332,26 +4976,17 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-14.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-15",
     "y": 2023,
     "n": 15,
     "a": "adulto-mayor",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-15.webp"],
-    "s": "Según la Organización Mundial de la Salud (OMS), ¿cuál es el concepto de enfermedad?",
-    "o": [
-      "Conjunto de sintomas que definen o caracterizan una condición que se manifiesta en un sujeto y que puede tener o no causas conocidas.",
-      "Pérdida de la salud, es decir, una desviación del estado fisiológico de etiología generalmente conocida, que se presenta a través de síntomas puntuales y cuya maduración es predecible.",
-      "Alteración o desviación del estado fisiológico en una o varias partes del cuerpo, por causas en general conocidas, manifestada por sintomas y signos característicos, y cuya evolución es más o menos previsible.",
-      "Conjunto de alteraciones morfológicas estructurales que se producen en el organismo como consecuencia de un agente morbigeno interno o externo, contra el cual no tiene la capacidad de oponerse o no consigue enfrentar con la suficiente fuerza."
-    ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión. Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2023-16",
@@ -5361,26 +4996,17 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-16.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-17",
     "y": 2023,
     "n": 17,
     "a": "parametros-salud",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-17.webp"],
-    "s": "Un paciente de sexo masculino, 46 años, presenta taquicardia, taquipnea, está desorientado, presenta uso de musculatura accesoria, cianosis peribucal, edema (++), ingurgitación yugular, extremidades inferiores pálidas y frias. Al control de signos vitales presenta:\n= PA: 90/85 mmHg \" Sat 07: 88% = T”: 36,60 = FC: 130/min",
-    "o": [
-      "FR: 25/min = EVA: 2/10 El paciente no presenta antecedentes quirúrgicos ni mórbidos. Diagnóstico: insuficiencia cardiaca congestiva descompensada. Según la tipología de Henderson, ¿qué necesidad estaría predominantemente alterada? A Necesidad fisiológica.",
-      "Necesidad de eliminación.",
-      "Necesidad de respiración/circulación.",
-      "Necesidad de evitar peligros del entorno."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2023-18",
@@ -5404,18 +5030,10 @@
     "y": 2023,
     "n": 19,
     "a": "adulto-mayor",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-19.webp"],
-    "s": "Un paciente adulto mayor, hospitalizado por diagnóstico de enfermedad pulmonar obstructiva crónica descompensada, presenta los siguientes resultados en su control de signos vitales:\n= Presión arterial: 138/86 mmHg = Pulso: 74 por minuto",
-    "o": [
-      "Saturación O: 84% = Temperatura: 36,5 *C a Disnea en reposo A partir de estos datos, ¿cuál de las siguientes medidas debe realizar el técnico en enfermería? A  Posicionar al paciente en Sims.",
-      "Posicionar al paciente en Fowler.",
-      "Posicionar al paciente en supina.",
-      "Posicionar al paciente en Trendelenburg."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2023-20",
@@ -5442,8 +5060,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-21.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-22",
@@ -5453,8 +5070,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-22.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-23",
@@ -5464,8 +5080,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-23.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-24",
@@ -5475,8 +5090,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-24.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-25",
@@ -5493,8 +5107,7 @@
       "Conservación de un sistema cerrado.",
       "Catéter impregnado con antimicrobiano."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-26",
@@ -5504,8 +5117,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-26.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-27",
@@ -5527,8 +5139,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-28.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-29",
@@ -5545,8 +5156,7 @@
       "Proteger al paciente frente a daño físico.",
       "Tomar muestra de sangre para evaluar niveles de calcio."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-30",
@@ -5573,8 +5183,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-31.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-32",
@@ -5591,8 +5200,7 @@
       "Varicela, hepatitis A.",
       "Hepatitis C, fiebre amarilla."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-33",
@@ -5609,8 +5217,7 @@
       "Espuma hidrofílica.",
       "Transparente adhesivo."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-34",
@@ -5620,8 +5227,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-34.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-35",
@@ -5718,8 +5324,7 @@
       "Se levanta de una silla, camina tres metros y se vuelve a sentar en un tiempo de 15 segundos.",
       "5e agacha y recoge un objeto desde el suelo sin ayuda de terceros; luego de realizar esta acción debe sentarse."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-41",
@@ -5729,8 +5334,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-41.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2023-42",
@@ -5960,18 +5564,10 @@
     "y": 2024,
     "n": 14,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2024-14.webp"],
-    "s": "Durante una clase sobre prevención y control de Infecciones Asociadas a la Atención de Salud (IAAS), una estudiante consulta por la diferencia entre aislamiento por gotitas y aislamiento respiratorio.\n¿Cuál de las siguientes explicaciones del docente aclara con precisión la consulta de la estudiante?",
-    "o": [
-      "Si bien hay diferencias en el tipo de enfermedades que se pueden transmitir en pacientes que requieren cada tipo de aislamiento, no existe diferencia entre los distintos protocolos.",
-      "El aislamiento respiratorio se da para enfermedades que se transmiten a menos de un metro, a diferencia del aislamiento por gotitas, que se puede transmitir a más de un metro.",
-      "El aislamiento por gotitas se utiliza en enfermedades que se transmiten por las gotitas de Pflügge, como el virus de la varicela, en tanto que el aislamiento respiratorio se utiliza para enfermedades que se transmiten a mayor distancia, como la influenza.",
-      "El aislamiento por gotitas se utiliza en enfermedades que se transmiten por las gotitas de Pflügge, como el adenovirus, en tanto que el aislamiento respiratorio se utiliza para pacientes con enfermedades que se transmiten a mayor distancia, como el sarampión."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2024-15",
@@ -6059,18 +5655,10 @@
     "y": 2024,
     "n": 20,
     "a": "adulto-mayor",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2024-20.webp"],
-    "s": "En el contexto de atención de salud primaria, ¿a qué corresponden los determinantes sociales de la salud?",
-    "o": [
-      "Corresponden a la calidad de la vivienda y del vecindario, las posibilidades de consumo económico y el entorno físico de trabajo.",
-      "Corresponden a los factores que afectan al entorno de las personas y que influyen decisivamente en su salud y ambiente natural.",
-      "Corresponden a los comportamientos y hábitos de vida que condicionan negativamente la salud, que se forman por decisiones personales e influencias del entorno.",
-      "Corresponden a las circunstancias en que las personas nacen, crecen, trabajan, viven y envejecen, como un conjunto de fuerzas y sistemas que influyen sobre las condiciones de la vida cotidiana."
-    ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión. Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2024-21",
@@ -6111,18 +5699,10 @@
     "y": 2024,
     "n": 23,
     "a": "parametros-salud",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2024-23.webp"],
-    "s": "¿Cuál es el procedimiento para realizar el control de presión arterial a niños y niñas mayores de 3 años?",
-    "o": [
-      "Ubicar al menor en posición sentado, con un descanso de 3 minutos. Luego, realizar dos tomas diferenciadas por 15 segundos, cautelando que el manguito de presión cubra 2/3 del brazo.",
-      "Ubicar al menor en posición sentado, con un descanso de 5 minutos. Luego, realizar dos tomas diferenciadas por 30 segundos, cautelando que el manguito de presión cubra 2/3 del brazo.",
-      "Ubicar al menor en posición decúbito supino, con un descanso de 5 minutos. Luego, realizar dos tomas diferenciadas por 15 segundos, cautelando que el manguito de presión cubra 1/3 del brazo.",
-      "Ubicar al menor en posición decúbito supino, con un descanso de 3 minutos. Luego, realizar dos tomas diferenciadas por 30 segundos, cautelando que el manguito de presión cubra 2/3 del brazo."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2024-24",
@@ -6190,8 +5770,7 @@
       "Prevención de incontinencia vesical.",
       "Prevención de deterioro de la movilidad física."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2024-28",
@@ -6208,8 +5787,7 @@
       "Ventrículo izquierdo – Arteria pulmonar – Capilares tisulares – Venas pulmonares – Aurícula derecha.",
       "Ventrículo derecho – Arteria pulmonar – Capilares pulmonares – Venas pulmonares – Aurícula izquierda."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2024-29",
@@ -6251,18 +5829,10 @@
     "y": 2024,
     "n": 31,
     "a": "parametros-salud",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2024-31.webp"],
-    "s": "Durante el control de salud de un preescolar de 3 años, se pesquisa presión arterial elevada. Frente a esta situación, ¿qué procedimiento corresponde realizar a continuación y de manera inmediata?",
-    "o": [
-      "Se deben realizar dos nuevas mediciones por método auscultatorio en el brazo, promediarlas y comparar con la tabla. Esperar al menos 3 minutos entre cada toma.",
-      "Se deben realizar dos nuevas mediciones por método auscultatorio en el brazo, promediarlas y compararla con la tabla. Esperar al menos 30 minutos entre cada toma.",
-      "Se deben realizar cinco nuevas mediciones por método auscultatorio en el brazo, promediarlas y compararla con la tabla. Esperar al menos 10 minutos entre cada toma.",
-      "Se debe realizar una nueva medición por método auscultatorio en el brazo, promediar y comparar con la tabla. Esperar al menos 5 minutos antes de la nueva toma."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2024-32",
@@ -6291,8 +5861,7 @@
       "Uso de mascarilla quirúrgica.",
       "Habitación con presión negativa."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2024-34",
@@ -6309,8 +5878,7 @@
       "Guantes, delantal y mascarilla quirúrgica.",
       "Delantal, mascarilla quirúrgica y antiparras."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2024-35",
@@ -6322,8 +5890,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2024-35.webp"],
     "s": "Luego de una cirugía, una técnico en enfermería debe clasificar los instrumentos que se deben desinfectar y esterilizar.\nDe acuerdo con la clasificación de Spaulding, ¿cuál de los siguientes instrumentos se debe esterilizar?",
     "o": ["Endoscopio.", "Porta agujas.", "Laringoscopio.", "Bolsa de ventilación manual."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2024-36",
@@ -6393,18 +5960,10 @@
     "y": 2024,
     "n": 40,
     "a": "atencion-enfermeria",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2024-40.webp"],
-    "s": "En un lactante de seis meses que presenta obstrucción de la vía por un cuerpo extraño, ¿qué técnica de primeros auxilios se debe aplicar?",
-    "o": [
-      "Ubicarse detrás del lactante, rodear con sus brazos el tórax y luego poner el puño en la zona epigástrica ejerciendo presión.",
-      "Ubicar al lactante en el antebrazo en prono y horizontal, luego dar 5 golpes con el talón de la mano en la zona intraescapular.",
-      "Ubicar al lactante en el antebrazo en prono y trendelenburg, luego dar 5 golpes con el talón de la mano en la zona intraescapular.",
-      "Ubicarse detrás del lactante, rodear con sus brazos el tórax y luego poner el puño en la zona del apéndice xifoides ejerciendo presión."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2024-41",
@@ -6416,8 +5975,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2024-41.webp"],
     "s": "Al vaciar la bolsa recolectora de orina de un catéter urinario, un técnico en enfermería observa que esta se encuentra con presencia de sangre. ¿Cómo se denomina este signo?",
     "o": ["Piuria.", "Anuria.", "Coluria.", "Hematuria."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2024-42",
@@ -6463,8 +6021,7 @@
       "Con una velocidad de flujo de oxígeno de 10 a 12 L/min y una duración de 15 a 25 min.",
       "Con una velocidad de flujo de oxígeno de 15 L/min y una duración de 30 a 35 min."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2024-45",
@@ -6476,8 +6033,7 @@
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2024-45.webp"],
     "s": "Un técnico en enfermería asiste a la curación de una úlcera venosa de un paciente ambulatorio que acude a un CESFAM. El enfermero a cargo del procedimiento le solicita un apósito de tipo interactivo al técnico en enfermería. ¿Qué apósito debe entregar el técnico al enfermero?",
     "o": ["Hidrogel.", "Alginato de calcio.", "Espuma hidrofílica.", "Carboximetilcelulosa."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2024-46",
@@ -6494,8 +6050,7 @@
       "15 de marzo y 29 de marzo.",
       "1 de abril y 1 de octubre."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2024-47",
@@ -6512,8 +6067,7 @@
       "De anestesia; la unidad debe tener porta sueros y soporte para la bolsa recolectora.",
       "Partida; la unidad debe tener soporte para la bolsa recolectora y soporte para bomba de infusión."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2024-48",
@@ -6564,8 +6118,7 @@
       "Programa Escuela de Dirigentes.",
       "Fondo Nacional de Adultos Mayores."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2024-51",
@@ -6652,26 +6205,17 @@
       "Infección de transmisión sexual.",
       "Dermatitis asociada a incontinencia."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2024-56",
     "y": 2024,
     "n": 56,
     "a": "adulto-mayor",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2024-56.webp"],
-    "s": "Según el Examen de Medicina Preventiva del Adulto Mayor (EMPAM), ¿en cuál de los siguientes casos se puede determinar que se trata de un adulto mayor autovalente con riesgo?",
-    "o": [
-      "Adulto mayor con secuelas de accidente vascular, utiliza silla de ruedas.",
-      "Adulto mayor con capacidad cognitiva conservada y diabético controlado.",
-      "Adulto mayor con diagnóstico de demencia senil, que no requiere asistencia para vestirse o deambular.",
-      "Adulto mayor que realiza sus actividades de la vida diaria, hipertenso y diabético controlado, con antecedentes de angustia y desánimo."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "aten-2024-57",
@@ -6688,8 +6232,7 @@
       "Pérdida involuntaria de orina, debido a que no alcanza a llegar al baño.",
       "Pérdida involuntaria de orina, por no poder identificar la necesidad de orinar."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "aten-2024-58",

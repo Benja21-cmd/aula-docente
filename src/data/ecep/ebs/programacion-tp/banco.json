@@ -956,18 +956,10 @@
     "y": 2018,
     "n": 4,
     "a": "algoritmos-poo",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2018-04.webp"],
-    "s": "En la red 192.168.100.0/24, ¿cuáles son los pasos para configurar una IP en un computador con Windows?",
-    "o": [
-      "Entrar a centro de redes y recursos compartidos. Entrar a cambiar configuración del adaptador. Escribir IP 192.168.100.0 Escribir Mascara 192.168.100.255",
-      "Entrar a centro de redes y recursos compartidos. Entrar a cambiar configuración del adaptador. Escribir IP 192.168.100.24 Escribir mascara 255.255.255.0",
-      "Entrar a centro de redes y recursos compartidos. Entrar a cambiar configuración de uso compartido avanzado. Escribir IP 192.168.100.1 Escribir el DNS 192.168.100.2",
-      "Entrar a centro de redes y recursos compartidos. Entrar a propiedades de conexión inalámbrica. Escribir IP 192.168.100.255 Escribir Mascara 255.255.0.0"
-    ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión. Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2018-05",
@@ -1009,8 +1001,7 @@
       "Una estructura si (“if”)."
     ],
     "ie": ["/ecep/eb-programacion-tp/f/2018-07.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2018-08",
@@ -1144,8 +1135,7 @@
       "Agregar ; en Línea 2."
     ],
     "ie": ["/ecep/eb-programacion-tp/f/2018-15.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2018-19",
@@ -1155,8 +1145,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2018-19.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2018-20",
@@ -1233,26 +1222,17 @@
     "s": "Las cardinalidades indican el número de entidades que se pueden relacionar. Según la imagen presentada, ¿cuál es la relación que existe entre estas dos entidades?",
     "o": ["Uno a uno.", "Uno a muchos.", "Muchos a uno.", "Muchos a muchos."],
     "ie": ["/ecep/eb-programacion-tp/f/2018-24.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2018-25",
     "y": 2018,
     "n": 25,
     "a": "bd-web",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2018-25.webp"],
-    "s": "Lea el siguiente caso y responda.\nUna empresa de auditoría necesita respaldar los registros de cada cliente eliminado de su base de datos de la tabla “clientes”. Para ello, el administrador de la base de datos debe programar una rutina que realice un respaldo de los clientes, en una nueva tabla llamada “respaldoclientes”, antes de que estos sean borrados. ¿Cuál de las siguientes rutinas debe crear el administrador para asegurar el respaldo de los datos?",
-    "o": [
-      "CREATE TRIGGERS respaldoclientes AFTER  DELETE ON clientes FOR EACH ROM BEGIN INSERT INTO respaldoclientes SELECT  * FROM  clientes WHERE  emp_on = old.emp_no; END $$ DELIMITER;",
-      "CREATE TRIGGERS respaldoclientes  BEFORE  DELETE ON clientes FOR EACH ROM BEGIN INSERT INTO respaldoclientes SELECT  * FROM  clientes WHERE  emp_on = old.emp_no; END $$ DELIMITER;",
-      "CREATE  DROP TRIGGERS respaldoclientes BEFORE DELETE ON clientes FOR EACH ROM BEGIN INSERT INTO respaldoclientes SELECT  * FROM  clientes WHERE  emp_on = old.emp_no; END $$ DELIMITER;",
-      "CREATE  DROP TRIGGERS respaldoclientes AFTER DELETE ON clientes FOR EACH ROM BEGIN INSERT INTO respaldoclientes SELECT  * FROM  clientes WHERE  emp_on = old.emp_no; END $$ DELIMITER;"
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2018-26",
@@ -1380,8 +1360,7 @@
     "s": "¿Cuál es el tipo de topología de red representada en la imagen anterior?",
     "o": ["Bus.", "Anillo.", "Malla.", "Estrella."],
     "ie": ["/ecep/eb-programacion-tp/f/2018-33.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2018-34",
@@ -1416,8 +1395,7 @@
       "INICIO->EJECUTAR-> REGEDIT",
       "INICIO->EJECUTAR-> MSCONFIG"
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2018-36",
@@ -1515,8 +1493,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2018-42.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2018-43",
@@ -1587,8 +1564,7 @@
       "Prevención en la generación–reciclaje–reutilización–eliminación."
     ],
     "ie": ["/ecep/eb-programacion-tp/f/2018-46.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2018-47",
@@ -1606,8 +1582,7 @@
       "Residuos radiactivos de baja intensidad."
     ],
     "ie": ["/ecep/eb-programacion-tp/f/2018-47.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2018-48",
@@ -1631,18 +1606,10 @@
     "y": 2018,
     "n": 49,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-programacion-tp/q/2018-49.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento de acuerdo con requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2018-50",
@@ -1659,8 +1626,7 @@
       "Adaptando el diseño del espacio de trabajo a la actividad desarrollada y a las características físicas de las personas.",
       "Mejorando las condiciones ambientales y equilibrando las demandas de las tareas, con las capacidades del trabajador."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2018-51",
@@ -1706,8 +1672,7 @@
       "Aplicación de una prueba escrita con preguntas de desarrollo.",
       "Realización de una interrogación oral sobre un caso de estudio."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2018-54",
@@ -1741,8 +1706,7 @@
       "Debe permitir visibilizar a toda la comunidad educativa.",
       "Debe contar con teléfonos u otros equipos de comunicación."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2018-56",
@@ -1754,8 +1718,7 @@
     "img": ["/ecep/eb-programacion-tp/q/2018-56.webp"],
     "s": "La Norma Chilena N° 3322/2013 establece un código de colores para identificar distintas fracciones de residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer de papeles y plásticos, respectivamente?",
     "o": ["Café y rojo.", "Azul y amarillo.", "Beige y burdeo.", "Gris claro y verde."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2018-57",
@@ -1816,7 +1779,7 @@
       "El perfil de egreso.",
       "El contexto laboral.",
       "El sector productivo.",
-      "La competencia y sus dimensiones. Preguntas Cerradas HOJA DE RESPUESTAS"
+      "La competencia y sus dimensiones."
     ],
     "v": "ok"
   },
@@ -1861,18 +1824,10 @@
     "y": 2019,
     "n": 4,
     "a": "algoritmos-poo",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2019-04.webp"],
-    "s": "En la red 192.168.100.0/24, ¿cuáles son los pasos para configurar una IP en un computador con Windows?",
-    "o": [
-      "Entrar al centro de redes y recursos compartidos. Entrar a cambiar configuración del adaptador. Escribir IP 192.168.100.0 Escribir Mascara 192.168.100.255",
-      "Entrar al centro de redes y recursos compartidos. Entrar a cambiar configuración del adaptador. Escribir IP 192.168.100.24 Escribir Mascara 255.255.255.0",
-      "Entrar al centro de redes y recursos compartidos. Entrar a cambiar configuración de uso compartido avanzado. Escribir IP 192.168.100.1 Escribir el DNS 192.168.100.2",
-      "Entrar al centro de redes y recursos compartidos. Entrar a propiedades de conexión inalámbrica. Escribir IP 192.168.100.255 Escribir Mascara 255.255.0.0"
-    ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión. Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-05",
@@ -1901,28 +1856,17 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2019-06.webp"],
-    "v": "ok",
-    "obs": "Extracción automática: no se pudo separar el enunciado de la figura; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-07",
     "y": 2019,
     "n": 7,
     "a": "bd-web",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2019-07.webp"],
-    "pre": "Observe las tablas y responda.",
-    "s": "¿Qué procedimiento se utiliza para representar el flujo de información entre ambas tablas en una base de datos relacional?",
-    "o": [
-      "Se deben vincular ambas tablas trasladando la clave principal de la tabla “Alumno” como clave foránea a la tabla “Asignatura”, debido a que su relación es uno a muchos.",
-      "Se debe vincular ambas tablas trasladando las claves principales de cada una como clave foránea en la otra tabla, debido a que su relación es mucho a mucho.",
-      "Se debe vincular la tabla “Asignatura” trasladando su clave principal como clave foránea a la tabla “Alumno”, debido a que su relación es mucho a uno.",
-      "Se debe crear una tabla nueva que contenga las claves principales de ambas tablas como claves foráneas, debido a que su relación es mucho a mucho."
-    ],
-    "ie": ["/ecep/eb-programacion-tp/f/2019-07.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-08",
@@ -1970,8 +1914,7 @@
     "s": "Dado lo anterior y para continuar con el proceso, ¿qué opción se debe seleccionar en la sección marcada con una X?",
     "o": ["Non bootable", "Usb bootable", "FreeONE", "FreeDOS"],
     "ie": ["/ecep/eb-programacion-tp/f/2019-10.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-11",
@@ -2046,18 +1989,10 @@
     "y": 2019,
     "n": 16,
     "a": "algoritmos-poo",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2019-16.webp"],
-    "s": "La siguiente descripción que corresponde a la instalación de macOS 10.14 Mojave:\nComprobar compatibilidad. Disponer de un ______________ con el instalador de macOS Mojave. Conectar dispositivo al computador, ________________________. Al comenzar el arranque del sistema, se debe mantener presionada la tecla_______________ hasta que se visualiza una ventana que permite localizar el medio de instalación. Luego el configurador de macOS Mojave 10.14, permite seleccionar la ________________, en la cual se debe escoger entre disco SSD o HDD principal para borrarlo. En la pantalla principal debe iniciar el instalador de Mojave y seguir los pasos hasta completar la instalación.\n¿Cuál de estas opciones contiene los conceptos o acciones para completar de manera correcta esta descripción?",
-    "o": [
-      "Disco extraíble - reiniciar o encender el equipo – Option o Alt - Utilidad de discos",
-      "USB booteable - reiniciar o encender el equipo – Option o Alt - Utilidad de discos",
-      "USB booteable - reiniciar o encender el equipo - Option - Utilidad de discos.",
-      "USB - encender el equipo –  Option - Utilidad de discos."
-    ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-17",
@@ -2087,8 +2022,7 @@
       "No se cerró bloque de ciclo."
     ],
     "ie": ["/ecep/eb-programacion-tp/f/2019-18.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-19",
@@ -2105,24 +2039,16 @@
       "Agrupa los datos del registro TRABAJADOR, ordenándolos por nombre y sueldo mayor a $250.000.",
       "Muestra agrupados los nombres de las tablas donde exista un TRABAJADOR cuyo sueldo sea mayor a $250.000."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-20",
     "y": 2019,
     "n": 20,
     "a": "bd-web",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2019-20.webp"],
-    "s": "Lea el caso y responda.\nUn cliente requiere permisos de control total para el usuario GteGral a su tabla Produccion, alojada en la nube mediante Azure SQL Database.\nPara asignar a este usuario los privilegios de control en una base de datos en Microsoft Azure SQL Database, ¿qué procedimiento de seguridad se debe utilizar?",
-    "o": [
-      "REVOKE GRANT CONTROL USER: :GteGral TO Produccion PUBLIC AT ALL LOCATIONS; GO",
-      "REVOKE GRANT CONTROL ON Produccion TO GteGral WITH GRANT OPTION; GO",
-      "GRANT ROLE: :CONTROL ON Produccion TO GteGral WITH ALL LOCATIONS; GO",
-      "GRANT CONTROL ON Produccion TO GteGral WITH GRANT OPTION; GO"
-    ],
     "v": "ok"
   },
   {
@@ -2188,18 +2114,10 @@
     "y": 2019,
     "n": 25,
     "a": "bd-web",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2019-25.webp"],
-    "s": "Lea el siguiente caso y responda.\nUna empresa de auditoría necesita respaldar los registros de cada cliente eliminado de su base de datos de la tabla “clientes”. Para ello, el administrador de la base de datos debe programar una rutina que realice un respaldo de los clientes, en una nueva tabla llamada “respaldoclientes”, antes de que estos sean borrados. ¿Cuál de las siguientes rutinas debe crear el administrador para asegurar el respaldo de los datos?",
-    "o": [
-      "CREATE TRIGGERS respaldoclientes AFTER DELETE ON clientes FOR EACH ROM BEGIN INSERT INTO respaldoclientes SELECT * FROM clientes WHERE emp_on = old.emp_no; END $$ DELIMITER;",
-      "CREATE TRIGGERS respaldoclientes BEFORE DELETE ON clientes FOR EACH ROM BEGIN INSERT INTO respaldoclientes SELECT * FROM clientes WHERE emp_on = old.emp_no; END $$ DELIMITER;",
-      "CREATE DROP TRIGGERS respaldoclientes BEFORE DELETE ON clientes FOR EACH ROM BEGIN INSERT INTO respaldoclientes SELECT * FROM clientes WHERE emp_on = old.emp_no; END $$ DELIMITER;",
-      "CREATE DROP TRIGGERS respaldoclientes AFTER DELETE ON clientes FOR EACH ROM BEGIN INSERT INTO respaldoclientes SELECT * FROM clientes WHERE emp_on = old.emp_no; END $$ DELIMITER;"
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-26",
@@ -2228,8 +2146,7 @@
     "img": ["/ecep/eb-programacion-tp/q/2019-27.webp"],
     "s": "Para realizar un seguimiento de los paquetes enviados entre los distintos dispositivos de red, determinando distancias entre los puntos y la latencia de comunicación, ¿cuál de los siguientes comandos, de los sistemas operativos Windows, puede utilizar?",
     "o": ["ARP", "PING", "NETSTAT", "TRACERT"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-28",
@@ -2256,8 +2173,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-programacion-tp/q/2019-29.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-30",
@@ -2267,8 +2183,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2019-30.webp"],
-    "v": "ok",
-    "obs": "Extracción automática: no se pudo separar el enunciado de la figura; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-31",
@@ -2285,8 +2200,7 @@
       "Utilizar los protocolos de seguridad SSL",
       "Almacenar la información en otro sitio web."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-32",
@@ -2355,8 +2269,7 @@
       "INICIO->EJECUTAR-> REGEDIT",
       "INICIO->EJECUTAR-> MSCONFIG"
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-36",
@@ -2409,35 +2322,19 @@
     "y": 2019,
     "n": 39,
     "a": "bd-web",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2019-39.webp"],
-    "s": "¿Qué opción responde correctamente a estas tres interrogantes?",
-    "o": [
-      "Se debe trabajar con cursores para agregar más formularios, la sintaxis corresponde al lenguaje ASP y el motor corresponde a MySQL.",
-      "Se debe trabajar con procedimientos almacenados, la sintaxis corresponde al lenguaje PHP y el motor corresponde a SQL Server.",
-      "Se debe trabajar con procedimientos almacenados, la sintaxis corresponde al lenguaje PHP y el motor corresponde a MySQL.",
-      "Se debe utilizar sentencias CALLS para agregar formularios, la sintaxis corresponde al lenguaje Javascript, y el motor corresponde a ORACLE."
-    ],
-    "ie": ["/ecep/eb-programacion-tp/f/2019-39.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-40",
     "y": 2019,
     "n": 40,
     "a": "equipos-so",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-programacion-tp/q/2019-40.webp"],
-    "s": "Un usuario reporta que no puede acceder a la página de configuración del BIOS. ¿Qué tipo de asistencia requiere?",
-    "o": [
-      "Asistencia presencial para reiniciar la batería de la CMOS",
-      "Asistencia presencial para cambiar de posición el jumper del disco duro.",
-      "Asistencia remota para desconectar el computador de la toma de corriente.",
-      "Asistencia remota para actualizar los parches de seguridad de Windows Update."
-    ],
     "v": "ok"
   },
   {
@@ -2517,8 +2414,7 @@
       "string FormatearRut = rut(“111111111”); Preguntas genéricas"
     ],
     "ie": ["/ecep/eb-programacion-tp/f/2019-45.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-46",
@@ -2535,8 +2431,7 @@
       "Se obtiene de fuentes naturales virtualmente inagotables.",
       "Su implementación tiene un bajo impacto en la biodiversidad."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-47",
@@ -2560,36 +2455,20 @@
     "y": 2019,
     "n": 48,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2019-48.webp"],
-    "s": "¿Cuál de los siguientes Objetivos de Aprendizaje responde en su formulación a un enfoque en competencias laborales?",
-    "o": [
-      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y semi- industriales para confeccionar prendas de vestir.",
-      "Aplicar técnicas de alimentación y pesaje en planteles pecuarios con fines productivos, según la especie, el sistema y el destino de la producción.",
-      "Realizar mantenimiento básico, limpieza, lubricado y reemplazo de elementos fungibles, a diferentes tipos de máquinas de impresión y postimpresión.",
-      "Mantener las condiciones higiénicas y de funcionamiento de la infraestructura, utensilios y equipos manuales, mecánicos, eléctricos y electrónicos utilizados en la elaboración gastronómica."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-49",
     "y": 2019,
     "n": 49,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-programacion-tp/q/2019-49.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-50",
@@ -2606,8 +2485,7 @@
       "La Superintendencia de Seguridad Social.",
       "El Comité Paritario de Higiene y Seguridad de la empresa."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-51",
@@ -2643,18 +2521,10 @@
     "y": 2019,
     "n": 53,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2019-53.webp"],
-    "s": "¿Cuál de las siguientes opciones presenta un beneficio de la contextualización didáctica para el proceso de aprendizaje de los estudiantes?",
-    "o": [
-      "Permite establecer un marco temporal mínimo necesario para el logro de los aprendizajes.",
-      "Permite transformar los programas de estudios a unidades significativas de los procesos de enseñanza-aprendizaje.",
-      "Permite complementar los programas de estudios de acuerdo al requerimiento del entorno del establecimiento educativo.",
-      "Permite adaptar aprendizajes esperados y criterios de evaluación en función de las características socioeducativas de los estudiantes."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-54",
@@ -2695,18 +2565,10 @@
     "y": 2019,
     "n": 56,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2019-56.webp"],
-    "s": "En el año 2001 se instauró el Plan Integral de Seguridad Escolar.\n¿Cuáles fueron los elementos de mejora introducidos en el Plan Integral de Seguridad Escolar, respecto de planes anteriores?",
-    "o": [
-      "Otorga responsabilidad de los procedimientos a los profesores de Educación Física.",
-      "Entrega atribuciones a los directores de complejos educacionales para tomar decisiones en situaciones de crisis.",
-      "Permite formular planes y programas de prevención, de acuerdo a las distintas realidades de cada establecimiento educacional.",
-      "Se incluyen pautas y protocolos comunes a todos los establecimientos educacionales, independiente de las zonas geográficas en que se encuentren."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2019-57",
@@ -2772,10 +2634,9 @@
       "La fuente debe provenir de redes sociales con autor conocido.",
       "La fuente debe ser de páginas web visitadas por un alto número de usuarios.",
       "La fuente debe ser de páginas web internacionales y preferentemente en inglés.",
-      "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet. Preguntas Cerradas HOJA DE RESPUESTAS"
+      "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet."
     ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-01",
@@ -2785,8 +2646,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2020-01.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-02",
@@ -2796,8 +2656,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2020-02.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-03",
@@ -2809,8 +2668,7 @@
     "img": ["/ecep/eb-programacion-tp/q/2020-03.webp"],
     "s": "Observe el siguiente código:\nexpresion 1;\nwhile (expresion 2)\n{\nInstruccion 1;\nexpresion 3;\n}\n¿A qué tipo de estructura de control corresponde?",
     "o": ["Doble.", "Múltiple.", "Selectiva.", "Repetitiva."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-04",
@@ -2844,27 +2702,17 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2020-06.webp"],
-    "v": "ok",
-    "obs": "Extracción automática: no se pudo separar el enunciado de la figura; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-07",
     "y": 2020,
     "n": 7,
     "a": "bd-web",
-    "m": "h",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2020-07.webp"],
-    "s": "¿Qué procedimiento se utiliza para representar el flujo de información entre ambas tablas en una base de datos relacional?",
-    "o": [
-      "Se deben vincular ambas tablas trasladando la clave principal de la tabla “Alumno” como clave foránea a la tabla “Asignatura”, debido a que su relación es uno a muchos.",
-      "Se debe vincular ambas tablas trasladando las claves principales de cada una como clave foránea en la otra tabla, debido a que su relación es mucho a mucho.",
-      "Se debe vincular la tabla “Asignatura” trasladando su clave principal como clave foránea a la tabla “Alumno”, debido a que su relación es mucho a uno.",
-      "Se debe crear una tabla nueva que contenga las claves principales de ambas tablas como claves foráneas, debido a que su relación es mucho a mucho."
-    ],
-    "ie": ["/ecep/eb-programacion-tp/f/2020-07.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-08",
@@ -2874,8 +2722,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2020-08.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-09",
@@ -2885,8 +2732,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2020-09.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-10",
@@ -2899,8 +2745,7 @@
     "s": "Dado lo anterior y para continuar con el proceso, ¿qué opción se debe seleccionar en la sección marcada con una X?",
     "o": ["Non bootable", "Usb bootable", "FreeONE", "FreeDOS"],
     "ie": ["/ecep/eb-programacion-tp/f/2020-10.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-11",
@@ -2912,8 +2757,7 @@
     "img": ["/ecep/eb-programacion-tp/q/2020-11.webp"],
     "s": "Lea la siguiente definición:\nPropiedad de los objetos que permite representar las características esenciales de estos, sin preocuparse de las restantes características. Se centra en la vista externa, de modo que sirve para separar el comportamiento esencial de un objeto de la implementación.\n¿Qué cualidad de la orientación a objetos está definida en el párrafo anterior?",
     "o": ["Jerarquía.", "Abstracción.", "Modularidad.", "Encapsulamiento."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-12",
@@ -2961,8 +2805,7 @@
       "Restricción de integridad referencial.",
       "Restricción genérica adicional o aserción."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-15",
@@ -2975,8 +2818,7 @@
     "s": "Las tablas se encuentran relacionadas entre sí, pudiendo con ello saber qué productos han sido vendidos, a un cliente específico, por cada empleado. Las claves utilizadas en cada tabla corresponden a: rut_empleado, rut_cliente, cod_producto, cod_producto_vendido, encontrándose esta última conformada por el rut del empleado.\nConforme a lo anterior, ¿a qué tipo de clave corresponde cod_producto_vendido?",
     "o": ["Superclave.", "Clave foránea.", "Clave primaria.", "Clave candidata."],
     "ie": ["/ecep/eb-programacion-tp/f/2020-15.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-16",
@@ -2993,8 +2835,7 @@
       "USB booteable - reiniciar o encender el equipo - Option - Utilidad de discos.",
       "USB - encender el equipo – Option - Utilidad de discos."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-17",
@@ -3036,24 +2877,16 @@
       "Producto (SKU, nombre, peso_del_producto)"
     ],
     "ie": ["/ecep/eb-programacion-tp/f/2020-19.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-20",
     "y": 2020,
     "n": 20,
     "a": "bd-web",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2020-20.webp"],
-    "s": "Lea el caso y responda:\nUn cliente requiere permisos de control total para el usuario GteGral a su tabla Produccion, alojada en la nube mediante Azure SQL Database.\nPara asignar a este usuario los privilegios de control en una base de datos en Microsoft Azure SQL Database, ¿qué procedimiento de seguridad se debe utilizar?",
-    "o": [
-      "REVOKE GRANT CONTROL USER: :GteGral TO Produccion PUBLIC AT ALL LOCATIONS; GO",
-      "REVOKE GRANT CONTROL ON Produccion TO GteGral WITH GRANT OPTION; GO",
-      "GRANT ROLE: :CONTROL ON Produccion TO GteGral WITH ALL LOCATIONS; GO",
-      "GRANT CONTROL ON Produccion TO GteGral WITH GRANT OPTION; GO"
-    ],
     "v": "ok"
   },
   {
@@ -3131,8 +2964,7 @@
       "Ir a la opción Resolución de pantalla y configurar como Pantalla 1 la del monitor.",
       "Ir a la opción Resolución de pantalla y configurar como Pantalla 2 la del monitor."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-26",
@@ -3161,8 +2993,7 @@
     "img": ["/ecep/eb-programacion-tp/q/2020-27.webp"],
     "s": "Para realizar un seguimiento de los paquetes enviados entre los distintos dispositivos de red, determinando distancias entre los puntos y la latencia de comunicación, ¿cuál de los siguientes comandos, de los sistemas operativos Windows, puede utilizar?",
     "o": ["ARP", "PING", "NETSTAT", "TRACERT"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-28",
@@ -3206,8 +3037,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2020-30.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-31",
@@ -3224,8 +3054,7 @@
       "Utilizar los protocolos de seguridad SSL.",
       "Almacenar la información en otro sitio web."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-32",
@@ -3259,8 +3088,7 @@
       "Dominio, Subdominio, Dirección IP, switch, servidor DNS.",
       "Dominio, Record SOA, Records NS, Records MX, Subdominio."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-34",
@@ -3273,8 +3101,7 @@
     "s": "¿Qué instrucción en la consola de Símbolo de Sistema (CMD) se debe utilizar para obtener este resultado?",
     "o": ["Netstat", "ARP -A:", "IPCONFIG", "Router -f:"],
     "ie": ["/ecep/eb-programacion-tp/f/2020-34.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-35",
@@ -3342,8 +3169,7 @@
       "Si se instala Windows 10 en un PC sin lector de DVD.",
       "Si se desea actualizar el equipo a Windows 10, desde Windows 7 o Windows 8.1."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-39",
@@ -3389,8 +3215,7 @@
       "Aumentar el número de núcleos.",
       "Conectar el computador a una UPS."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-42",
@@ -3420,8 +3245,7 @@
     "img": ["/ecep/eb-programacion-tp/q/2020-43.webp"],
     "s": "Un programador experto en ABAP necesita conectar sus desarrollos y mejoras del ERP por una VPN a los servidores que se encuentran en la nube. Después de varios intentos, decide levantar un ticket a la marca SAP, dado que el soporte de apoyo contratado no le prestó solución. SAP revisa el problema con un grupo de ingenieros y determina que necesita contactar a los expertos de India.\n¿A qué nivel de soporte corresponde la solución planteada?",
     "o": ["Nivel 1.", "Nivel 2.", "Nivel 3.", "Nivel 4."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-44",
@@ -3440,8 +3264,7 @@
       "La asistencia remota no permite acceso completo al ordenador."
     ],
     "ie": ["/ecep/eb-programacion-tp/f/2020-44.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-45",
@@ -3456,11 +3279,10 @@
       "string rut = FormatearRut(“111111111”);",
       "string rut = FormatearRut(111111111);",
       "string rut = FormatearRut(‘111111111’);",
-      "string FormatearRut = rut(“111111111”); Preguntas Genéricas"
+      "string FormatearRut = rut(“111111111”);"
     ],
     "ie": ["/ecep/eb-programacion-tp/f/2020-45.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-46",
@@ -3477,8 +3299,7 @@
       "Representa un peligro para la fauna de aves de la zona.",
       "Tiene riesgo de contaminación de aguas con metales tóxicos."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-47",
@@ -3560,8 +3381,7 @@
     "s": "Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
     "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."],
     "ie": ["/ecep/eb-programacion-tp/f/2020-51.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-52",
@@ -3641,26 +3461,17 @@
     "img": ["/ecep/eb-programacion-tp/q/2020-56.webp"],
     "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
     "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-57",
     "y": 2020,
     "n": 57,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2020-57.webp"],
-    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
-    "o": [
-      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
-      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
-      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
-      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2020-58",
@@ -3721,8 +3532,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2021-01.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2021-02",
@@ -3732,21 +3542,17 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2021-02.webp"],
-    "v": "ok",
-    "obs": "Extracción automática: no se pudo separar el enunciado de la figura; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2021-34",
     "y": 2021,
     "n": 34,
     "a": "algoritmos-poo",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-programacion-tp/q/2021-34.webp"],
-    "s": "Observe la siguiente pantalla:\nConexiones activas Proto Dirección local Dirección remota Estado TCP 127.0.0.1:49875 gat118:49876 ESTABLISHED TCP 127.0.0.1:49876 gat118:49875 ESTABLISHED TCP 127.0.0.1:49877 gat118:49878 ESTABLISHED TCP 127.0.0.1:49878 gat118:49877 ESTABLISHED TCP 192.168.1.126:58108 a173-222-112-38:https CLOSE_WAIT a173-222-112-38:https CLOSE_WAIT TCP 192.168.1.126:58109 TCP 192.168.1.126:58110 a173-222-112-38:https CLOSE_WAIT TCP 192.168.1.126:58111 a173-222-112-38:https CLOSE_WAIT TCP 192.168.1.126:58115 a173-222-112-38:https CLOSE_WAIT TCP 192.168.1.126:58413 relay-dbede8d2:http ESTABLISHED 52.113.207.3:https TCP 192.168.1.126:58414 ESTABLISHED TCP 192.168.1.126:58726 52.179.224.121:https  ESTABLISHED TCP 192.168.1.126:58729 52.177.165.30:https ESTABLISHED TCP 192.168.1.126:58877 52.179.224.121:https  ESTABLISHED TCP 192.168.1.126:58908 192.168.1.108:8009 ESTABLISHED ce-in-f188:5228 TCP 192.168.1.126:58933 ESTABLISHED TCP 192.168.1.126:58981 52.114.159.8:https ESTABLISHED TCP 192.168.1.126:59843 52.114.133.73:https ESTABLISHED TCP 192.168.1.126:59844 40.126.17.37:https ESTABLISHED TCP 192.168.1.126:59845 52.138.119.21:https ESTABLISHED i-by3p-cor881:https TCP 192.168.1.126:59846 ESTABLISHED TCP 192.168.1.126:59847 172.217.192.94:https  TIME_WAIT TCP 192.168.1.126:59848 52.239.151.138:https  ESTABLISHED\n¿Qué instrucción en la consola de Símbolo de Sistema (CMD) se debe utilizar para obtener este resultado?",
-    "o": ["Netstat", "ARP-A:", "IPCONFIG", "Router -f:"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2021-35",
@@ -3756,8 +3562,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2021-35.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2021-36",
@@ -3801,8 +3606,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2021-38.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2021-39",
@@ -3841,8 +3645,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2021-41.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2021-43",
@@ -3852,8 +3655,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2021-43.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2021-44",
@@ -3885,11 +3687,10 @@
       "string rut = FormatearRut(“111111111”);",
       "string rut = FormatearRut(111111111);",
       "string rut = FormatearRut('111111111');",
-      "string FormatearRut = rut(“111111111”); Preguntas Genéricas"
+      "string FormatearRut = rut(“111111111”);"
     ],
     "ie": ["/ecep/eb-programacion-tp/f/2021-45.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2021-46",
@@ -3906,8 +3707,7 @@
       "Representa un peligro para la fauna de aves de la zona.",
       "Tiene riesgo de contaminación de aguas con metales tóxicos."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2021-47",
@@ -3968,8 +3768,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2021-50.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2021-51",
@@ -3983,8 +3782,7 @@
     "s": "Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
     "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."],
     "ie": ["/ecep/eb-programacion-tp/f/2021-51.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2021-52",
@@ -4045,8 +3843,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2021-55.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2021-56",
@@ -4058,8 +3855,7 @@
     "img": ["/ecep/eb-programacion-tp/q/2021-56.webp"],
     "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
     "o": ["Ala actitud.", "Ala destreza.", "Ala habilidad.", "Al conocimiento."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2021-57",
@@ -4069,8 +3865,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2021-57.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2021-58",
@@ -4097,8 +3892,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2021-59.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2021-60",
@@ -4122,18 +3916,10 @@
     "y": 2022,
     "n": 1,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2022-01.webp"],
-    "s": "Un docente, luego de trabajar en clases el tema transversal de sustentabilidad ambiental, solicita a sus estudiantes que reunidos en grupos propongan medidas de eficiencia energética para implementar en el colegio.\n¿Cuál de las siguientes medidas presentadas por los estudiantes responde al principio de eficiencia energética?",
-    "o": [
-      "Programar con Arduino los horarios y cantidad de agua para regar las áreas verdes del colegio.",
-      "Implementar un sistema automatizado en las duchas del colegio que permita controlar el tiempo de uso, independientemente de la temperatura.",
-      "Programar la temperatura de los refrigeradores del casino del colegio a 6 *C en el compartimiento de refrigeración y -18 *C en el de congelación.",
-      "Programar el encendido, periodo de uso y apagado de las luces de las salas de clases, para evitar que se encuentren encendidas en periodos que no son utilizadas."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2022-02",
@@ -4157,18 +3943,10 @@
     "y": 2022,
     "n": 3,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2022-03.webp"],
-    "s": "Un docente realiza una visita de supervisión a los estudiantes que hacen su práctica en una empresa de desarrollo de software. Al consultar sobre sus trabajos, un estudiante plantea que durante la extracción de data de una base de datos, al llegar a cierta línea de extracción el programa se cae, sin mostrar ningún mensaje de error, y no comprende por qué ocurre esta situación.\n¿Qué orientación técnica entregada por el docente al estudiante permite que este comprenda el origen del problema y pueda realizar la extracción de data?",
-    "o": [
-      "Es posible que se trate de un problema de capacidad de lectura del PC, principalmente con la RAM, por lo que se debe ejecutar la tarea en otro PC.",
-      "Se debe revisar si existe una diferencia en el lenguaje de programación utilizado al momento de la definición y de la extracción de los datos.",
-      "Se debe revisar la extensión del archivo, dado que existen más datos de lo que puede leer la sentencia de extracción o del lenguaje que este permite.",
-      "Es posible que exista un error en la definición de los campos y, en consecuencia, se debe revisar si los campos leídos corresponden a los definidos originalmente."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2022-04",
@@ -4219,8 +3997,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-programacion-tp/q/2022-07.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2022-08",
@@ -4261,16 +4038,9 @@
     "y": 2022,
     "n": 10,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2022-10.webp"],
-    "s": "Una docente está planificando una clase cuyo objetivo es: verificar el uso correcto de las variables numéricas y la asignación de un valor de inicialización en C++, para lo cual utiliza, dentro de una línea de código, la siguiente inicialización de la variable x: int x=12.5;\n¿Qué conocimiento previo requieren, necesariamente, los estudiantes para abordar este objetivo?",
-    "o": [
-      "Conocer los errores que arroja el compilador de C++",
-      "Conocer los tipos de variables y los errores que arroja el compilador C++",
-      "Conocer cómo se realiza una inicialización y el correcto uso del compilador de C++",
-      "Conocer los tipos de variables que existen y cómo se realiza su inicialización en el lenguaje C++"
-    ],
     "v": "ok"
   },
   {
@@ -4278,18 +4048,10 @@
     "y": 2022,
     "n": 11,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2022-11.webp"],
-    "s": "Un docente explica a sus estudiantes que un archivo que contiene un programa desarrollado en lenguaje C, puede contener cualquier combinación de directrices para el compilador, declaraciones y definiciones. Ante este planteamiento, una estudiante consulta cómo es posible realizar la ejecución de un programa que esté dividido en dos archivos distintos, que contienen funciones o variables definidas por separado, ya que siempre han desarrollado programas que contienen todas las funciones, variables y declaraciones en un solo archivo.\n¿Cuál de las siguientes explicaciones permite responder con rigurosidad conceptual la duda de la estudiante, favoreciendo su comprensión del contenido?",
-    "o": [
-      "Para ejecutar un programa dividido en dos archivos distintos, un archivo debe contener, además de la función main, otras declaraciones, y el siguiente archivo debe contener la función que se desea utilizar en la primera, realizando la compilación de los ficheros por separado.",
-      "Para poder ejecutar un programa dividido en dos archivos distintos, un archivo debe contener, además de la función main, otras declaraciones, y el siguiente archivo debe contener la función que se desea utilizar, realizar la compilación de los ficheros por separado, y luego ejecutarlos de forma separada.",
-      "Para poder ejecutar un programa dividido en dos archivos distintos, uno de los archivos debe contener la función main y otras declaraciones, y el otro debe contener la función que se desea utilizar en el primero. Esto permite realizar la compilación de los ficheros por separado, para luego enlazarlos y ejecutar el programa.",
-      "Para ejecutar un programa dividido en dos archivos distintos, recuerda que un archivo debe contener, además de la función main, otras declaraciones, y el siguiente debe contener la función que se desea utilizar en la primera, realizando la compilación de los ficheros por separado, para ejecutar un módulo primero y el otro a continuación."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2022-12",
@@ -4354,8 +4116,7 @@
     "s": "¿A qué estructura de repetición corresponde?",
     "o": ["While", "For- next", "Do- while", "Repeat - until"],
     "ie": ["/ecep/eb-programacion-tp/f/2022-15.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2022-16",
@@ -4427,24 +4188,16 @@
     "img": ["/ecep/eb-programacion-tp/q/2022-20.webp"],
     "s": "Un municipio requiere desarrollar un software para el siguiente proceso: Cuando la autoridad define una política pública de asignación de subsidios que modifican el presupuesto de la comuna, esta medida debe aplicarse a todas las Unidades Vecinales que la integran y luego a todas las Juntas de Vecinos de cada Unidad Vecinal. ¿Qué patrón de diseño de software es adecuado a la situación planteada?",
     "o": ["MVC.", "Proxy.", "Fachada.", "Compuesto."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2022-21",
     "y": 2022,
     "n": 21,
     "a": "algoritmos-poo",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2022-21.webp"],
-    "s": "Para calcular con lenguaje Java el área de un triángulo, se ha utilizado el siguiente código:\nimport java.util.*; public class Main 4 public static void main( String[] args ) throws Exception t Scanner input = new Scanner (System. in); double b = 0; int h=0; System.out.print(\"base: ”); b = input.nextDouble(); System.out.print(\"Altura: ”); h = input.nextDouble(); System.out.println(””); System.out.println(\"Area = \" + (b * h));\n¿Qué error en la formulación del código no permite calcular el área del triángulo?",
-    "o": [
-      "No se importa la biblioteca para ejecutar el código.",
-      "No se puede ejecutar una sentencia de multiplicación dentro de System.out.printin",
-      "Se define como entera la variable altura, pero ocupa métodos de una variable double.",
-      "Nose asignan los valores de base ingresados por teclado a las variables declaradas en el código."
-    ],
     "v": "ok"
   },
   {
@@ -4500,8 +4253,7 @@
       "Adjetivo: atributo de una relación.",
       "Sustantivo común: tipo de entidad."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2022-25",
@@ -4511,8 +4263,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-programacion-tp/q/2022-25.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2022-26",
@@ -4646,8 +4397,7 @@
     "s": "¿Cuál de las siguientes herramientas de administración de red arroja este tipo de reportes, y permiten diagnosticar problemas como el descrito?",
     "o": ["Nagios.", "Zenmap.", "Wireshark.", "SolarWinds."],
     "ie": ["/ecep/eb-programacion-tp/f/2022-34.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2022-35",
@@ -4676,8 +4426,7 @@
     "img": ["/ecep/eb-programacion-tp/q/2022-36.webp"],
     "s": "Los sistemas de firewall ayudan a evitar el acceso no autorizado a los recursos de los equipos informáticos.\n¿Cuál de las siguientes instrucciones permite dar acceso a una instancia de SqlServer sobre Windows utilizando comando de PowerShell?",
     "o": ["firewall-cmd", "firewall set", "firewall add", "New-NetFirewallRule"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2022-37",
@@ -4778,18 +4527,10 @@
     "y": 2023,
     "n": 1,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2023-01.webp"],
-    "s": "Un docente, luego de trabajar en clases el tema transversal de sustentabilidad ambiental, solicita a sus estudiantes que reunidos en grupos propongan medidas de eficiencia energética para implementar en el colegio. ¿Cuál de las siguientes medidas presentadas por los estudiantes responde al principio de eficiencia energética?",
-    "o": [
-      "Programar con Arduino los horarios y cantidad de agua para regar las áreas verdes del colegio.",
-      "Implementar un sistema automatizado en las duchas del colegio que permita controlar el tiempo de uso, independientemente de la temperatura.",
-      "Programar la temperatura de los refrigeradores del casino del colegio a 6 *C en el compartimiento de refrigeración y -18 *C en el de congelación.",
-      "Programar el encendido, periodo de uso y apagado de las luces de las salas de clases, para evitar que se encuentren encendidas en periodos que no son utilizadas."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2023-02",
@@ -4813,18 +4554,10 @@
     "y": 2023,
     "n": 3,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2023-03.webp"],
-    "s": "Un docente realiza una visita de supervisión a los estudiantes que hacen su práctica en una empresa de desarrollo de software. Al consultar sobre sus trabajos, un estudiante plantea que durante la extracción de data de una base de datos, al llegar a cierta línea de extracción el programa se cae, sin mostrar ningún mensaje de error, y no comprende por qué ocurre esta situación.\n¿Qué orientación técnica entregada por el docente al estudiante permite que este comprenda el origen del problema y pueda realizar la extracción de data?",
-    "o": [
-      "Es posible que se trate de un problema de capacidad de lectura del PC, principalmente con la RAM, por lo que se debe ejecutar la tarea en otro PC.",
-      "Se debe revisar si existe una diferencia en el lenguaje de programación utilizado al momento de la definición y de la extracción de los datos.",
-      "Se debe revisar la extensión del archivo, dado que existen más datos de lo que puede leer la sentencia de extracción o del lenguaje que este permite.",
-      "Es posible que exista un error en la definición de los campos y, en consecuencia, se debe revisar si los campos leídos corresponden a los definidos originalmente."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2023-04",
@@ -4875,8 +4608,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-programacion-tp/q/2023-07.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2023-08",
@@ -4917,16 +4649,9 @@
     "y": 2023,
     "n": 10,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2023-10.webp"],
-    "s": "Una docente está planificando una clase cuyo objetivo es: verificar el uso correcto de las variables numéricas y la asignación de un valor de inicialización en C++, para lo cual utiliza, dentro de una línea de código, la siguiente inicialización de la variable x: int x=12.5; ¿Qué conocimiento previo requieren, necesariamente, los estudiantes para abordar este objetivo?",
-    "o": [
-      "Conocer los errores que arroja el compilador de C++",
-      "Conocer los tipos de variables y los errores que arroja el compilador C++",
-      "Conocer cómo se realiza una inicialización y el correcto uso del compilador de C++",
-      "Conocer los tipos de variables que existen y cómo se realiza su inicialización en el lenguaje C++"
-    ],
     "v": "ok"
   },
   {
@@ -4934,18 +4659,10 @@
     "y": 2023,
     "n": 11,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2023-11.webp"],
-    "s": "Un docente explica a sus estudiantes que un archivo que contiene un programa desarrollado en lenguaje C, puede contener cualquier combinación de directrices para el compilador, declaraciones y definiciones. Ante este planteamiento, una estudiante consulta cómo es posible realizar la ejecución de un programa que esté dividido en dos archivos distintos, que contienen funciones o variables definidas por separado, ya que siempre han desarrollado programas que contienen todas las funciones, variables y declaraciones en un solo archivo. ¿Cuál de las siguientes explicaciones permite responder con rigurosidad conceptual la duda de la estudiante, favoreciendo su comprensión del contenido?",
-    "o": [
-      "Para ejecutar un programa dividido en dos archivos distintos, un archivo debe contener, además de la función main, otras declaraciones, y el siguiente archivo debe contener la función que se desea utilizar en la primera, realizando la compilación de los ficheros por separado.",
-      "Para poder ejecutar un programa dividido en dos archivos distintos, un archivo debe contener, además de la función main, otras declaraciones, y el siguiente archivo debe contener la función que se desea utilizar, realizar la compilación de los ficheros por separado, y luego ejecutarlos de forma separada.",
-      "Para poder ejecutar un programa dividido en dos archivos distintos, uno de los archivos debe contener la función main y otras declaraciones, y el otro debe contener la función que se desea utilizar en el primero. Esto permite realizar la compilación de los ficheros por separado, para luego enlazarlos y ejecutar el programa.",
-      "Para ejecutar un programa dividido en dos archivos distintos, recuerda que un archivo debe contener, además de la función main, otras declaraciones, y el siguiente debe contener la función que se desea utilizar en la primera, realizando la compilación de los ficheros por separado, para ejecutar un módulo primero y el otro a continuación."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2023-12",
@@ -5010,8 +4727,7 @@
     "s": "¿A qué estructura de repetición corresponde?",
     "o": ["While", "For- next", "Do- while", "Repeat - until"],
     "ie": ["/ecep/eb-programacion-tp/f/2023-15.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2023-16",
@@ -5083,24 +4799,16 @@
     "img": ["/ecep/eb-programacion-tp/q/2023-20.webp"],
     "s": "Un municipio requiere desarrollar un software para el siguiente proceso: Cuando la autoridad define una política pública de asignación de subsidios que modifican el presupuesto de la comuna, esta medida debe aplicarse a todas las Unidades Vecinales que la integran y luego a todas las Juntas de Vecinos de cada Unidad Vecinal. ¿Qué patrón de diseño de software es adecuado a la situación planteada?",
     "o": ["MVC.", "Proxy.", "Fachada.", "Compuesto."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2023-21",
     "y": 2023,
     "n": 21,
     "a": "algoritmos-poo",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2023-21.webp"],
-    "s": "Para calcular con lenguaje Java el área de un triángulo, se ha utilizado el siguiente código: import java.util.*; public class Main 4 public static void main( String[] args ) throws Exception t Scanner input = new Scanner (System. in); double b = 0; int h=0; System.out.print(\"base: ”); b = input.nextDouble(); System.out.print(\"Altura: ”); h = input.nextDouble(); System.out.println(””); System.out.println(\"Area = \" + (b * h));\n¿Qué error en la formulación del código no permite calcular el área del triángulo?",
-    "o": [
-      "No se importa la biblioteca para ejecutar el código.",
-      "No se puede ejecutar una sentencia de multiplicación dentro de System.out.printin",
-      "Se define como entera la variable altura, pero ocupa métodos de una variable double.",
-      "Nose asignan los valores de base ingresados por teclado a las variables declaradas en el código."
-    ],
     "v": "ok"
   },
   {
@@ -5156,8 +4864,7 @@
       "Adjetivo: atributo de una relación.",
       "Sustantivo común: tipo de entidad."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2023-25",
@@ -5167,8 +4874,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-programacion-tp/q/2023-25.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2023-26",
@@ -5302,8 +5008,7 @@
     "s": "¿Cuál de las siguientes herramientas de administración de red arroja este tipo de reportes, y permiten diagnosticar problemas como el descrito?",
     "o": ["Nagios.", "Zenmap.", "Wireshark.", "SolarWinds."],
     "ie": ["/ecep/eb-programacion-tp/f/2023-34.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2023-35",
@@ -5332,8 +5037,7 @@
     "img": ["/ecep/eb-programacion-tp/q/2023-36.webp"],
     "s": "Los sistemas de firewall ayudan a evitar el acceso no autorizado a los recursos de los equipos informáticos.\n¿Cuál de las siguientes instrucciones permite dar acceso a una instancia de SqlServer sobre Windows utilizando comando de PowerShell?",
     "o": ["firewall-cmd", "firewall set", "firewall add", "New-NetFirewallRule"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2023-37",
@@ -5451,54 +5155,30 @@
     "y": 2024,
     "n": 2,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2024-02.webp"],
-    "s": "Un docente aborda en una clase un contenido referido a las medidas orientadas al cuidado del medio ambiente, específicamente aquella para reducir el volumen de residuos o basura generada. En este contexto, explica la regla y significado de las 3R (reducir, reutilizar y reciclar).\nSi el docente busca ejemplificar alguna de estas medidas, ¿cuál de las siguientes prácticas representa la aplicación del concepto reutilizar?",
-    "o": [
-      "Convertir desechos en fuentes de energía mediante procesos biológicos y térmicos.",
-      "Extraer el material aislante de cables eléctricos, para ser reprocesado y empleado en nuevos productos.",
-      "Desmontar el vidrio de una impresora en desuso para emplearlo como protección sobre la superficie de una pequeña mesa.",
-      "Separar y clasificar los componentes de los aparatos eléctricos y electrónicos para disponerlos en los contenedores de color burdeo."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-03",
     "y": 2024,
     "n": 3,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2024-03.webp"],
-    "s": "Un docente advierte que en el taller de la especialidad suelen quedar computadoras encendidas después de clases, lo que significa no solo un costo económico, sino principalmente un alto consumo de energía.\n¿Cuál de las siguientes acciones permite disminuir el consumo y hacer un uso sustentable de energía?",
-    "o": [
-      "Programar una tarea en las computadoras para dejar los equipos en reposo después de cierto horario.",
-      "Programar una tarea en las computadoras para dejar los equipos hibernando después de cierto horario.",
-      "Automatizar el corte de energía desde el disyuntor o interruptor automático que mantiene energizadas a las computadoras.",
-      "Desenergizar el equipo conmutador (Switch) para que las computadoras, una vez apagadas, no sigan consumiendo energía a través de conexión Ethernet."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-04",
     "y": 2024,
     "n": 4,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2024-04.webp"],
-    "s": "Un estudiante plantea al docente que durante su práctica necesitaba recuperar archivos de una base de datos que fue eliminada accidentalmente por otro programador, y al intentar recuperarlos desde la copia de seguridad esta no estaba disponible.\n¿Qué orientación técnica entregada por el docente permite que el estudiante comprenda el origen del problema y pueda recuperar los archivos perdidos?",
-    "o": [
-      "Lo más probable es que hubo archivos que no fueron monitoreados y que se perdieron. Te recomiendo usar la herramienta Cacti ®, la cual proporciona un monitor de base de datos capaz de detectar una falla y corregirla.",
-      "Lo más probable es que sea un problema de copias de archivo. Te recomiendo utilizar el comando mysqldump Windows ® para hacer copias de seguridad y restaurar la base de datos con problemas y recuperar los archivos perdidos.",
-      "Lo más probable es que exista un error en el disco duro del servidor donde se borró la base de datos. Te recomiendo copiar los archivos existentes, ejecutarlos desde otro servidor y respaldar los datos para buscar los archivos perdidos.",
-      "Lo más probable es que la base de datos se haya movido sin ser detectada. Te recomiendo usar Windows ® File Recovery, que es una herramienta de línea de comandos disponible en Microsoft Store ® que permite recuperar archivos dañados o perdidos."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-05",
@@ -5556,8 +5236,7 @@
       "Bases Curriculares FDTP.",
       "Estándares Indicativos de Desempeño."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-09",
@@ -5567,80 +5246,47 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-programacion-tp/q/2024-09.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-10",
     "y": 2024,
     "n": 10,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2024-10.webp"],
-    "s": "Una docente está planificando una clase cuyo objetivo es que sus estudiantes aprendan a identificar la lógica de construcción de algoritmos y su estructura.\n¿Cuál de las siguientes actividades favorece el desarrollo del objetivo planteado por la docente?",
-    "o": [
-      "Enfrentar a sus estudiantes a un desafío matemático donde deban explicar qué razonamiento utilizaron para resolverlo.",
-      "Solicitar a sus estudiantes que listen todas las actividades que realizaron el día anterior y las comparen con un compañero.",
-      "Presentar una situación problema para que sus estudiantes determinen y listen las causas posibles hasta identificar el origen del problema.",
-      "Mostrar un conjunto de secuencias ordenadas y finitas de operaciones que se deben realizar para desarrollar exitosamente una tarea o resolver un problema."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-11",
     "y": 2024,
     "n": 11,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2024-11.webp"],
-    "s": "Un docente ha observado que en las clases prácticas de mantenimiento del hardware de computadores personales, las y los estudiantes demuestran un gran interés por el desarrollo de las tareas de armado, pero frecuentemente olvidan la aplicación de las normas de higiene y seguridad durante el proceso.\n¿Cuál de las siguientes actividades, a implementar por el docente, permite de forma más directa que sus estudiantes evidencien su error y apliquen la normativa?",
-    "o": [
-      "Entregar a sus estudiantes una guía con preguntas referidas a las normas aplicables durante el mantenimiento del hardware, para que la resuelvan individualmente. Luego, proyectar una a una las respuestas y discutir en conjunto los conocimientos menos logrados.",
-      "Realizar una demostración paso a paso de la aplicación de las normas durante el mantenimiento del hardware. Las y los estudiantes tomarán nota de lo observado siguiendo una guía de trabajo. Luego, deberán reflexionar sobre su desempeño en el taller y compararlo con la demostración del docente.",
-      "Mostrar un vídeo en el que se expliquen las normas aplicables durante el mantenimiento de un hardware. Las y los estudiantes deberán tomar nota de lo observado siguiendo una guía de trabajo. Luego, el docente les preguntará si consideran que en su práctica han cumplido con las normas y de qué manera pueden mejorar su aplicación.",
-      "Grabar el desarrollo de la actividad de mantenimiento del hardware realizada por sus estudiantes. Luego, en un plenario, mostrar el vídeo para que evalúen su propio desempeño y el de sus compañeros utilizando una pauta referida a la aplicación de las normas, y solicitarles que identifiquen los principales aspectos a reforzar y entreguen propuestas de mejora."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-12",
     "y": 2024,
     "n": 12,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-programacion-tp/q/2024-12.webp"],
-    "s": "En una clase de Programación orientada a objetos (POO), una docente explica el concepto de encapsulación. Un estudiante pregunta cuál es la diferencia entre dicho concepto y el de abstracción, que también oculta datos en POO.\n¿Qué respuesta entregada con rigor técnico por la docente permite aclarar la diferencia entre estos dos conceptos?",
-    "o": [
-      "La diferencia está en la intención: la abstracción sirve para ocultar detalles a nivel de diseño, en tanto que la encapsulación se usa para ocultar detalles a nivel de implementación.",
-      "La diferencia es que con la abstracción se busca solo mostrar detalles no deseados, mientras que con la encapsulación se busca ocultar el código y los datos dentro de varias unidades.",
-      "La diferencia radica en que la abstracción está centrada en los detalles ocultos de cómo se llevó a cabo un proceso; la encapsulación se centra en la idea del proceso.",
-      "La diferencia radica en que la abstracción permite centrarse en lo que el objeto hace en lugar de cómo lo hace; la encapsulación permite solo mostrar los detalles internos o formas de trabajar de un objeto."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-13",
     "y": 2024,
     "n": 13,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2024-13.webp"],
-    "s": "Un docente se encuentra enseñando a sus estudiantes los procedimientos de mantenimiento preventivo del hardware de un equipo computacional. Una estudiante le comenta que en su casa al encender su PC apareció un repentino pantallazo azul con un código de error 0x0000007B, y no sabe si corresponde a un problema de mantenimiento del sistema o de configuración.\n¿Cuál de las siguientes explicaciones del docente entrega información precisa para aclarar la duda de la estudiante?",
-    "o": [
-      "El código 0x0000007B es un error relacionado con la memoria física o virtual del sistema, asociado a problemas del hardware de la RAM o problemas de software. Debes examinar el tipo y capacidad de la RAM, y evaluar un cambio del mismo.",
-      "El código 0x0000007B es un error de detención de Windows ® que se produce cuando el sistema operativo no puede acceder al dispositivo de arranque. Para solucionarlo debes examinar el disco duro y evaluar una reparación o cambio del mismo.",
-      "El código 0x0000007B indica que se ha producido una excepción de servicio del sistema. Se debe a un problema relacionado con controladores de dispositivo, software o hardware. Para solucionarlo se deben revisar los controladores del equipo y actualizar.",
-      "El código 0x0000007B es error de detención en sistemas operativos Windows ®. Indica un problema relacionado con la administración de interrupciones en el sistema. Para solucionarlo se deben revisar los permisos otorgados a los programas, por lo que se recomienda actualizar el sistema."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-14",
@@ -5680,8 +5326,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2024-16.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-17",
@@ -5733,8 +5378,7 @@
       "La acción “¿Más productos por comprar?”."
     ],
     "ie": ["/ecep/eb-programacion-tp/f/2024-19.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-20",
@@ -5803,8 +5447,7 @@
     "s": "¿Después de qué paso debería agregarse?",
     "o": ["1", "2", "3", "4"],
     "ie": ["/ecep/eb-programacion-tp/f/2024-24.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-25",
@@ -5852,8 +5495,7 @@
       "Diagramas de interacción.",
       "Diagramas de comunicación."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-28",
@@ -5947,16 +5589,9 @@
     "y": 2024,
     "n": 34,
     "a": "bd-web",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2024-34.webp"],
-    "s": "Se necesita crear una tabla bajo el modelo relacional para almacenar información de usuario en una aplicación Web.\nConsiderando los estándares de diseño de bases de datos, ¿en cuál de las opciones se muestran correctamente incluidos los atributos y tipos de datos?",
-    "o": [
-      "Tabla Usuarios: ID: Texto Nombre: Entero Correo electrónico: Texto Fecha de registro: Fecha Contraseña: Texto",
-      "Tabla Usuarios: ID: Entero Nombre: Texto Correo electrónico: Texto Fecha de registro: Fecha Contraseña: Texto",
-      "Tabla Usuarios: ID: Booleano Nombre: Texto Correo electrónico: Entero Fecha de registro: Fecha Contraseña: Entero",
-      "Tabla Usuarios: ID: Booleano Nombre: Texto Correo electrónico: Texto Fecha de registro: Entero Contraseña: Texto"
-    ],
     "v": "ok"
   },
   {
@@ -5964,19 +5599,10 @@
     "y": 2024,
     "n": 35,
     "a": "algoritmos-poo",
-    "m": "h",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-programacion-tp/q/2024-35.webp"],
-    "s": "Si cada empleado pertenece a un solo departamento y se necesita establecer la relación con la tabla Departamento, incluyendo una clave foránea, ¿cuál de las opciones muestra la creación de la tabla “Empleados” correctamente?",
-    "o": [
-      "CREATE TABLE Empleados ( EmpleadoID INT PRIMARY KEY, Nombre VARCHAR(100), DeptID INT, FOREIGN KEY (DeptID) REFERENCES Departamentos(DeptID) );",
-      "CREATE TABLE Empleados ( EmpleadoID INT PRIMARY KEY, Nombre VARCHAR(100), FOREIGN KEY (DeptID) REFERENCES Departamentos(DeptID) );",
-      "CREATE TABLE Empleados ( EmpleadoID INT PRIMARY KEY, Nombre VARCHAR(100), DeptID INT, FOREIGN KEY (DeptID) FOREIGN KEY REFERENCES Departamentos(DeptID) );",
-      "CREATE TABLE Empleados ( EmpleadoID INT PRIMARY KEY, Nombre VARCHAR(100), DeptID INT, FOREIGN KEY (DeptID) FOREIGN KEY REFERENCES DeptID(Departamentos) );"
-    ],
-    "ie": ["/ecep/eb-programacion-tp/f/2024-35.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión. Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-36",
@@ -6000,18 +5626,10 @@
     "y": 2024,
     "n": 37,
     "a": "algoritmos-poo",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2024-37.webp"],
-    "s": "Se requiere un informe que dé cuenta del sueldo promedio por área para aquellas áreas cuyo sueldo máximo es inferior al sueldo medio de todos los empleados.\n¿Cuál es la query que responde al requisito?",
-    "o": [
-      "SELECT t.id_área, t.nombre_área, AVG(t.sueldo) FROM temporal t WHERE MAX(t.sueldo) <(SELECT AVG(t.sueldo) FROM temporal t);",
-      "SELECT t.id_área, t.nombre_área, AVG(t.sueldo) FROM temporal t HAVING MAX(t.sueldo) <(SELECT AVG(t.sueldo) FROM temporal t);",
-      "SELECT t.id_área, t.nombre_área, AVG(t.sueldo) FROM temporal t GROUP BY t.id_área HAVING MAX(t.sueldo) <(SELECT AVG(t.sueldo) FROM temporal t);",
-      "SELECT t.id_área, t.nombre_área FROM temporal t GROUP BY t.id_área HAVING MAX(t.sueldo) <(SELECT AVG(t.sueldo) FROM temporal t) ORDER BY t.nombre_área;"
-    ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión. Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-38",
@@ -6047,18 +5665,10 @@
     "y": 2024,
     "n": 40,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2024-40.webp"],
-    "s": "¿Cuál es el propósito fundamental de la creación de clases y objetos en los lenguajes de programación, y cómo contribuyen a la estructura y funcionalidad de las aplicaciones webs?",
-    "o": [
-      "Optimizar el rendimiento de la aplicación, realizando la eliminación de las redundancias en el código HTML ® y CSS ®.",
-      "Facilitar la comunicación con servidores y bases de datos, permitiendo la transferencia de datos entre el cliente y el servidor.",
-      "Establecer la interfaz gráfica y la presentación visual de las aplicaciones webs, definiendo la distribución y diseño de elementos en pantalla.",
-      "Definir la estructura y el comportamiento de los objetos, encapsulando datos y funciones relacionados para lograr modularidad y reutilización de código."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-41",
@@ -6082,17 +5692,9 @@
     "y": 2024,
     "n": 42,
     "a": "ensenanza",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2024-42.webp"],
-    "s": "Para ello es necesario importar objetos en el API JDBC. ¿Cuál de las siguientes clases permite conectar e insertar datos en la base de datos?",
-    "o": [
-      "java.sql.Connection java.sql.Statement",
-      "java.sql.Connection java.sql.CallableStatement",
-      "java.sql.DriverManager java.sql.Connection java.sql.Statement",
-      "java.sql.DriverManager java.sql.Connection java.sql.CallableStatement"
-    ],
-    "ie": ["/ecep/eb-programacion-tp/f/2024-42.webp"],
     "v": "ok"
   },
   {
@@ -6105,8 +5707,7 @@
     "img": ["/ecep/eb-programacion-tp/q/2024-43.webp"],
     "s": "¿Qué tipo de interfaz se utiliza en discos duros que necesitan tasas de transferencia de datos de 22,5 Gb/s?",
     "o": ["ATA", "SAS", "SATA", "SCSI"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-44",
@@ -6118,26 +5719,17 @@
     "img": ["/ecep/eb-programacion-tp/q/2024-44.webp"],
     "s": "Para la instalación de Windows ® 10, ¿qué comando se debe ejecutar para que el símbolo del sistema esté disponible durante su instalación?",
     "o": ["/EMSPort", "/WDSServer", "/TempDrive", "/DiagnosticPrompt"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-45",
     "y": 2024,
     "n": 45,
     "a": "equipos-so",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-programacion-tp/q/2024-45.webp"],
-    "s": "En un PC con una placa madre de 244 x 244mm, se necesita reemplazar su fuente de poder de 300W sin certificación por una fuente que soporte 600W con certificación 80 Plus.\n¿Cuál de las siguientes secuencias de acciones se debe realizar al momento del reemplazo?",
-    "o": [
-      "1. Colocar pulsera antiestática y elemento de protección. 2. Desconectar todos los cables de la fuente de 300W. 3. Seleccionar una fuente de poder modular Micro ATX. 4. Montar una fuente de 750W.",
-      "1. Desconectar todos los cables de la fuente de 300W. 2. Colocar pulsera antiestática y elemento de protección. 3. Seleccionar una fuente de poder modular ATX. 4. Montar una fuente de 600W.",
-      "1. Colocar pulsera antiestática y elemento de protección. 2. Desconectar todos los cables de la fuente de 300W. 3. Seleccionar una fuente de poder no modular Mini ITX. 4. Montar una fuente de 850W.",
-      "1. Seleccionar una fuente de poder no modular Micro ATX."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-46",
@@ -6163,8 +5755,7 @@
     "s": "Recuperado de: https://www.cisco.com\nEn un Access Point Cisco ® serie CBW150 se necesita configurar la banda 5Ghz que muestra la imagen, con la finalidad de aislar frecuencias y asignar un canal que monitoree dicha banda, desactivando los canales si detecta interferencias de radares meteorológicos, militares y comunicaciones por satélite.\n¿Qué tecnología dentro del Access Point permite realizar esta configuración?",
     "o": ["DFS", "BSS", "MIMO", "OFDMA"],
     "ie": ["/ecep/eb-programacion-tp/f/2024-47.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-48",
@@ -6176,8 +5767,7 @@
     "img": ["/ecep/eb-programacion-tp/q/2024-48.webp"],
     "s": "Debido a una sobrecarga inusual en un servidor, una empresa ha implementado una herramienta de gestión de red bajo licencia, que puede ser administrada desde la nube o en un entorno local. Esta herramienta puede levantar alertas de incidentes en tiempo real usando sensores y permite analizar el tráfico de red con una herramienta llamada packet sniffer.\n¿Qué herramienta de gestión de red está utilizando la empresa?",
     "o": ["PRTG", "Meraki.", "Nagios.", "Wireshark."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-49",
@@ -6194,8 +5784,7 @@
       "Listar zonas horarias definidas en el equipo.",
       "Actualizar la hora del equipo computacional."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-50",
@@ -6212,8 +5801,7 @@
       "Configurar el protocolo HSRP.",
       "Configurar el protocolo EIGRP."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-51",
@@ -6249,18 +5837,10 @@
     "y": 2024,
     "n": 53,
     "a": "equipos-so",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2024-53.webp"],
-    "s": "En la gestión de usuarios, grupos de usuarios e impresoras, ¿cuál de los siguientes procedimientos se debe realizar para instalar Active Directory en Windows ® 2019?",
-    "o": [
-      "Configurar una dirección IP automática vía DHCP. Eliminar el nombre por defecto del servidor. En roles, seleccionar: Servicio de federación de Active Directory. Configurar el servicio DNS. Promover el servidor a controlador de dominio.",
-      "Configurar una dirección IP fija y puerta de enlace predeterminada. Asignar un nombre al servidor. En roles, seleccionar: Servicio de domino de Active Directory. Promover el servidor a controlador de dominio. Configurar el servicio DNS.",
-      "Configurar una dirección IP automática vía DHCP. Asignar un nombre al servidor. En roles, seleccionar: Servicio de certificados de Active Directory. Configurar el servicio DNS. Promover el servidor a controlador de dominio.",
-      "Configurar una dirección IP fija y puerta de enlace predeterminada. Asignar un nombre al servidor. En roles, seleccionar: Servicios de gestión de derecho de Active Directory. Promover el servidor a controlador de dominio. Configurar el servicio DNS."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-54",
@@ -6301,18 +5881,10 @@
     "y": 2024,
     "n": 56,
     "a": "algoritmos-poo",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2024-56.webp"],
-    "s": "En el contexto de la instalación de Windows Server ® 2019, ¿en qué consiste el paso Activación automática de la máquina virtual (AVMA)?",
-    "o": [
-      "Permite instalar Windows Server ® 2019 sin necesidad de detener las máquinas virtuales que estén ejecutándose en Hyper-V.",
-      "Permite hacer funcionar varias instancias de Windows Server ® con una clave de producto, cuando se dispone de licencias por volumen.",
-      "Permite instalar la versión de prueba de 180 días de Windows Server ® 2019, usando una imagen ISO que se instala en una máquina virtual.",
-      "Permite tener varias máquinas virtuales en un servidor que ejecutará Windows ® 2019, sin necesidad de administrar las claves del producto en cada máquina virtual."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-57",
@@ -6331,36 +5903,20 @@
     "y": 2024,
     "n": 58,
     "a": "equipos-so",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2024-58.webp"],
-    "s": "Para cambiar la tarjeta de red inalámbrica de un notebook, ¿qué procedimiento se debe realizar si se quiere evitar la saturación de la señal, mejorar la seguridad y resguardar que soporte conexiones de 1.2 Gbps?",
-    "o": [
-      "Seleccionar una tarjeta del estándar 802.11ac. Montar un adaptador de red versión PCI-e. Configurar la tarjeta con protocolo WPA2/PSK. Configurar la tarjeta en: preferencia de banda 2,4Ghz.",
-      "Seleccionar una tarjeta del estándar 802.11ax. Montar un adaptador de red versión M2 PCI-e. Configurar la tarjeta con protocolo WPA2/PSK. Configurar la tarjeta en: preferencia de banda 5Ghz.",
-      "Seleccionar una tarjeta del estándar 802.11g. Montar un adaptador de red versión PCI. Configurar la tarjeta con protocolo WPA/PSK. Configurar la tarjeta en: preferencia de banda 5Ghz.",
-      "Seleccionar una tarjeta del estándar 802.11n. Montar un adaptador de red versión M2 PCI-e. Configurar la tarjeta con protocolo WEP/PSK. Configurar la tarjeta en modo: sin preferencias."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-59",
     "y": 2024,
     "n": 59,
     "a": "algoritmos-poo",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2024-59.webp"],
-    "s": "En el registro de eventos de Windows ® FRS se ha identificado el error ID 13522 en estado Warning.\n¿Cuál de las siguientes acciones permite solucionar esta falla?",
-    "o": [
-      "1. Presione Win + R, escriba regedit en el cuadro Ejecutar y presione Entrar. 2. Vaya a HKEY_LOCAL_ MACHINE\\System\\CurrentControlSet\\Services\\NtFrs\\Parameters 3. Haga doble clic en el nombre Partner Clock Skew In Minutes del valor y actualice el valor.",
-      "1. Presione Win + R, escriba regedit en el cuadro Ejecutar y presione Entrar. 2. Expanda HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\NtFrs\\Parameters\\Access Checks. 3. Cambie%1 y%2 cadenas a Habilitado.",
-      "1. Presione Win + R, escriba regedit en el cuadro Ejecutar y presione Entrar. 2. Expanda HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\NtFrs\\Parameters\\Access Checks. 3. Haga clic con el botón derecho en%1 y, a continuación, haga clic en Permisos.",
-      "1. Presione Win + R, escriba regedit en el cuadro Ejecutar y presione Entrar. 2. Expanda el archivo HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\NtFrs\\ Parameters 3. Cambie el valor Límite de espacio de almacenamiento provisional en KB."
-    ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión. Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tpr-2024-60",
@@ -6373,7 +5929,6 @@
     "s": "¿Cuál de los siguientes softwares cumple con el requerimiento?",
     "o": ["AnyDesk ®.", "Splashtop ®.", "Zoho Assist ®.", "AeroAdmin ®."],
     "ie": ["/ecep/eb-programacion-tp/f/2024-60.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   }
 ]

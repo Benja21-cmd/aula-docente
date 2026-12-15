@@ -101,8 +101,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2017-07.webp"],
     "s": "Los muestreos de peso son fundamentales para proyectar el peso de toda la población de peces, por lo cual deben ser representativos. En el caso de una jaula con 36.000 ejemplares, ¿cuál es el número mínimo que debe ser muestreado?",
     "o": ["1.080 peces.", "720 peces.", "360 peces.", "36 peces."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2017-08",
@@ -332,8 +331,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2017-22.webp"],
     "s": "En faenas de acuicultura y según la reglamentación marítima vigente, ¿cuál es la edad mínima para postular a la matrícula de buzo mariscador?",
     "o": ["18 años.", "19 años.", "21 años.", "25 años."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2017-23",
@@ -669,8 +667,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2017-45.webp"],
     "s": "La presión absoluta es aquella a la cual están sometidos los cuerpos bajo el agua. ¿Cuál es la presión absoluta a la que está sometido un buzo que realiza una inspección de tensores a 20 metros de profundidad?",
     "o": ["40 atmósferas.", "30 atmósferas.", "20 atmósferas.", "10 atmósferas."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2017-46",
@@ -718,18 +715,10 @@
     "y": 2017,
     "n": 49,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2017-49.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con maquina recta industrial y máquinas industriales especiales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2017-50",
@@ -770,8 +759,7 @@
       "Son elementos inertes que no pueden ser desechados por el establecimiento industrial.",
       "Son elementos sólidos o líquidos que no se tratan en el mismo establecimiento industrial."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2017-53",
@@ -812,26 +800,17 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2017-55.webp"],
     "s": "¿Qué alternativa indica una fuente primaria de información?",
     "o": ["Leychile.cl", "Blogspot.cl", "Wikipedia.org", "SlideShare.net"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2017-56",
     "y": 2017,
     "n": 56,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2017-56.webp"],
-    "s": "En los Planes y Programas de la Formación Diferenciada Técnico Profesional, ¿qué opción presenta correctamente los elementos que componen la estructura de un módulo de la especialidad?",
-    "o": [
-      "Introducción del módulo, objetivos de aprendizaje, criterios de evaluación, perfil de egreso y bibliografía.",
-      "Introducción del módulo, contexto laboral de la especialidad, criterios de evaluación, perfil de egreso, y descripción de las menciones.",
-      "Introducción del módulo, proyecto curricular, criterios de evaluación, planificaciones de aula y estándares indicativos de desempeño.",
-      "Introducción del módulo, aprendizaje esperado, criterios de evaluación, actividades de aprendizaje, actividades de evaluación, bibliografía y sitios web."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2017-57",
@@ -969,8 +948,7 @@
       "El gasto de energía.",
       "La intensidad de luz."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2018-06",
@@ -999,8 +977,7 @@
       "Una inhibición del cortisol.",
       "Un aumento del cortisol."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2018-08",
@@ -1017,8 +994,7 @@
       "Examinar índice gonadosomático en la población completa.",
       "Examinar por medio de palpaje ventral a la población completa."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2018-09",
@@ -1144,8 +1120,7 @@
       "Sexualidad consecutiva.",
       "Sexualidad rítmica consecutiva."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2018-17",
@@ -1157,8 +1132,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2018-17.webp"],
     "s": "En una piscicultura se realizan baños preventivos con cloramina 80% a 12 ppm, para el control de flavobacteriosis en peces de 100 gr. En este contexto, ¿cuál es la cantidad de fármaco que se deberá aplicar en un estanque, cuyo diámetro es de 12 metros y tiene una altura de 2,5 metros?",
     "o": ["1 kg", "4,2 kg", "8 kg", "16 kg"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2018-18",
@@ -1182,8 +1156,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2018-19.webp"],
     "s": "Los animales acuáticos requieren de diferentes nutrientes para su desarrollo. De las siguientes opciones, ¿cuál corresponde al nutriente que aporta mayor cantidad de energía metabólica a las dietas?",
     "o": ["Lípidos.", "Proteínas.", "Vitaminas.", "Carbohidratos."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2018-20",
@@ -1321,8 +1294,7 @@
       "Secador por convección.",
       "Secador por conducción."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2018-29",
@@ -1363,8 +1335,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2018-31.webp"],
     "s": "Hay factores que aceleran el proceso de degradación en pescados, lo que provoca un deterioro en la calidad de la carne. ¿Cuál es el proceso metabólico que degrada los ácidos grasos?",
     "o": ["Autolítico.", "Oxidativo.", "Proteolítico.", "Microbiológico."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2018-32",
@@ -1393,26 +1364,17 @@
       "Ahumado electroestático.",
       "Ahumado con humo líquido."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2018-34",
     "y": 2018,
     "n": 34,
     "a": "crecimiento",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2018-34.webp"],
-    "s": "El escape de salmónidos puede provocar gran impacto ambiental en un centro de engorda. Según el Reglamento Ambiental para la Acuicultura (RAMA), ¿cuáles serían las acciones a seguir en este caso?",
-    "o": [
-      "Realizar acciones de recaptura, solo hasta los 10 primeros kilómetros desde el módulo siniestrado e informar a la autoridad competente.",
-      "Realizar acciones de recaptura, pudiendo modificarse el área y el plazo, pero sin extenderse más allá de 60 días ni a un área superior a 20 km.",
-      "Realizar acciones de recaptura, pero siempre informar a la Capitanía de Puerto correspondiente y al Servicio Nacional de Pesca y Acuicultura para adoptar las medidas necesarias.",
-      "Realizar acciones de recaptura hasta máximo un área de 15 km e informar a la autoridad, con un plazo máximo de 12 horas desde ocurrido el accidente."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2018-35",
@@ -1596,8 +1558,7 @@
       "Prevención en la generación–eliminación–reciclaje–reutilización.",
       "Prevención en la generación–reciclaje–reutilización–eliminación."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2018-47",
@@ -1615,8 +1576,7 @@
       "Residuos radiactivos de baja intensidad."
     ],
     "ie": ["/ecep/eb-acuicultura-tp/f/2018-47.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2018-48",
@@ -1640,18 +1600,10 @@
     "y": 2018,
     "n": 49,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2018-49.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento de acuerdo con requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2018-50",
@@ -1668,8 +1620,7 @@
       "Adaptando el diseño del espacio de trabajo a la actividad desarrollada y a las características físicas de las personas.",
       "Mejorando las condiciones ambientales y equilibrando las demandas de las tareas, con las capacidades del trabajador."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2018-51",
@@ -1822,7 +1773,7 @@
       "El perfil de egreso.",
       "El contexto laboral.",
       "El sector productivo.",
-      "La competencia y sus dimensiones. Preguntas Cerradas HOJA DE RESPUESTAS"
+      "La competencia y sus dimensiones."
     ],
     "v": "ok"
   },
@@ -1928,24 +1879,16 @@
       "Una inhibición del cortisol.",
       "Un aumento del cortisol."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2019-08",
     "y": 2019,
     "n": 8,
     "a": "reproduccion",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2019-08.webp"],
-    "s": "La incubación de las ovas de salmón se realiza en agua dulce, donde estas completan su desarrollo hasta la eclosión. El buen desarrollo en los embriones depende en gran parte del control de parámetros ambientales, ya que si la especie está expuesta a cambios muy bruscos en estos parámetros se generan principalmente malformaciones en la columna.\nEn este contexto, ¿cuál de las siguientes acciones permite mantener las condiciones apropiadas para evitar que se produzcan malformaciones durante el desarrollo?",
-    "o": [
-      "Controlar que la temperatura no supere los 12°C",
-      "Controlar que la dureza del agua sea menor a 200 mg/l",
-      "Controlar que el CO2 no suba de 20 mg/l",
-      "Controlar que el pH esté entre 6,8 y 7,2"
-    ],
     "v": "ok"
   },
   {
@@ -2103,8 +2046,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2019-19.webp"],
     "s": "Los animales acuáticos requieren de diferentes nutrientes para su desarrollo. De las siguientes opciones, ¿cuál corresponde al nutriente que aporta mayor cantidad de energía metabólica a las dietas?",
     "o": ["Lípidos.", "Proteínas.", "Vitaminas.", "Carbohidratos."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2019-20",
@@ -2121,8 +2063,7 @@
       "Bancos naturales, surgencia, salinidad.",
       "Corrientes, materia orgánica, luz."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2019-21",
@@ -2180,18 +2121,10 @@
     "y": 2019,
     "n": 24,
     "a": "crecimiento",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2019-24.webp"],
-    "s": "Un centro de cultivo de engorda se encuentra aplicando el antiparasitario Deltametrina al 2% a ejemplares de Salmo salar (salmón del Atlántico), debido a la presencia de Caligus rogercresseyi. Durante el desarrollo de esta faena, las condiciones meteorológicas cambian rápidamente, generando una situación de puerto cerrado.\nEn este contexto, ¿qué acción inmediata se debe realizar para reducir el riesgo de un daño ambiental asociado al uso del fármaco?",
-    "o": [
-      "Evitar la aplicación del fármaco y, en condiciones normales, utilizar otro antiparasitario para impedir la resistencia al producto.",
-      "Detener la aplicación del fármaco y cuando mejoren las condiciones meteorológicas continuar con las jaulas restantes.",
-      "Suspender la terapia y comenzar una nueva aplicación a todas las jaulas, una vez que mejoren las condiciones meteorológicas.",
-      "Interrumpir la aplicación del antiparasitario e informar a la Subsecretaría de Pesca (Subpesca) para que autorice nuevamente su aplicación."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2019-25",
@@ -2295,8 +2228,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2019-31.webp"],
     "s": "Hay factores que aceleran el proceso de degradación en pescados, lo que provoca un deterioro en la calidad de la carne. ¿Cuál es el proceso metabólico que degrada los ácidos grasos?",
     "o": ["Autolítico.", "Oxidativo.", "Proteolítico.", "Microbiológico."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2019-32",
@@ -2320,8 +2252,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2019-33.webp"],
     "s": "Según las estadísticas del Servicio Nacional de Pesca, los mayores porcentajes de mortalidad durante el año 2018 se asociaron a infecciones producidas por Piscirrickettsia salmonis (SRS).\n¿En qué medio se desarrolla la bacteria que produce esta patología?",
     "o": ["Río y lago.", "Lago y mar.", "Mar y estuario.", "Estuario y lago."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2019-34",
@@ -2350,8 +2281,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2019-35.webp"],
     "s": "Las exportaciones acuícolas deben ser conservadas a bordo de una embarcación durante varios días, para esto es necesario habilitar medios adecuados para conseguir la conservación y el almacenamiento en frío.\nEn este contexto, ¿qué tipo de hielo se debe utilizar para conservar el producto?",
     "o": ["Hielo en escamas.", "Hielo en bloques.", "Hielo en cubos.", "Hielo en placas."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2019-36",
@@ -2503,8 +2433,7 @@
       "Se obtiene de fuentes naturales virtualmente inagotables.",
       "Su implementación tiene un bajo impacto en la biodiversidad."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2019-47",
@@ -2528,36 +2457,20 @@
     "y": 2019,
     "n": 48,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2019-48.webp"],
-    "s": "¿Cuál de los siguientes Objetivos de Aprendizaje responde en su formulación a un enfoque en competencias laborales?",
-    "o": [
-      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y semi- industriales para confeccionar prendas de vestir.",
-      "Aplicar técnicas de alimentación y pesaje en planteles pecuarios con fines productivos, según la especie, el sistema y el destino de la producción.",
-      "Realizar mantenimiento básico, limpieza, lubricado y reemplazo de elementos fungibles, a diferentes tipos de máquinas de impresión y postimpresión.",
-      "Mantener las condiciones higiénicas y de funcionamiento de la infraestructura, utensilios y equipos manuales, mecánicos, eléctricos y electrónicos utilizados en la elaboración gastronómica."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2019-49",
     "y": 2019,
     "n": 49,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2019-49.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2019-50",
@@ -2610,18 +2523,10 @@
     "y": 2019,
     "n": 53,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2019-53.webp"],
-    "s": "¿Cuál de las siguientes opciones presenta un beneficio de la contextualización didáctica para el proceso de aprendizaje de los estudiantes?",
-    "o": [
-      "Permite establecer un marco temporal mínimo necesario para el logro de los aprendizajes.",
-      "Permite transformar los programas de estudios a unidades significativas de los procesos de enseñanza-aprendizaje.",
-      "Permite complementar los programas de estudios de acuerdo al requerimiento del entorno del establecimiento educativo.",
-      "Permite adaptar aprendizajes esperados y criterios de evaluación en función de las características socioeducativas de los estudiantes."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2019-54",
@@ -2662,18 +2567,10 @@
     "y": 2019,
     "n": 56,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2019-56.webp"],
-    "s": "En el año 2001 se instauró el Plan Integral de Seguridad Escolar.\n¿Cuáles fueron los elementos de mejora introducidos en el Plan Integral de Seguridad Escolar, respecto de planes anteriores?",
-    "o": [
-      "Otorga responsabilidad de los procedimientos a los profesores de Educación Física.",
-      "Entrega atribuciones a los directores de complejos educacionales para tomar decisiones en situaciones de crisis.",
-      "Permite formular planes y programas de prevención, de acuerdo a las distintas realidades de cada establecimiento educacional.",
-      "Se incluyen pautas y protocolos comunes a todos los establecimientos educacionales, independiente de las zonas geográficas en que se encuentren."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2019-57",
@@ -2724,8 +2621,7 @@
       "Progresión Curricular.",
       "Factibilidad Curricular."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2019-60",
@@ -2740,10 +2636,9 @@
       "La fuente debe provenir de redes sociales con autor conocido.",
       "La fuente debe ser de páginas web visitadas por un alto número de usuarios.",
       "La fuente debe ser de páginas web internacionales y preferentemente en inglés.",
-      "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet. Preguntas Cerradas HOJA DE RESPUESTAS"
+      "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet."
     ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2020-01",
@@ -2777,8 +2672,7 @@
       "Mediante placas de polietileno.",
       "Mediante conchas de moluscos."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2020-03",
@@ -2795,8 +2689,7 @@
       "Veliger y presenta un rostro desproporcionado.",
       "Pediveliger y presenta segregación de la concha y el pie."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2020-04",
@@ -2837,8 +2730,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2020-06.webp"],
     "s": "Para alcanzar la fase de ova con ojo y realizar el manejo de shocking en Salmón del Atlántico (Salmo salar), ¿qué cantidad de unidades térmicas acumuladas (UTA) se requiere?",
     "o": ["120 UTA", "280 UTA", "300 UTA", "350 UTA"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2020-07",
@@ -2848,8 +2740,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2020-07.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2020-08",
@@ -2859,8 +2750,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2020-08.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2020-09",
@@ -2877,8 +2767,7 @@
       "Dióxido de carbono.",
       "Temperatura superficial del mar."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2020-10",
@@ -2888,8 +2777,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2020-10.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2020-11",
@@ -2979,8 +2867,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2020-16.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2020-17",
@@ -3021,8 +2908,7 @@
       "Bancos naturales, surgencia, salinidad.",
       "Corrientes, materia orgánica, luz."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2020-20",
@@ -3075,18 +2961,10 @@
     "y": 2020,
     "n": 23,
     "a": "crecimiento",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2020-23.webp"],
-    "s": "Un centro de cultivo de engorda se encuentra aplicando el antiparasitario Deltametrina al 2% a ejemplares de Salmo salar (Salmón del Atlántico), debido a la presencia de Caligus rogercresseyi. Durante el desarrollo de esta faena, las condiciones meteorológicas cambian rápidamente, generando una situación de puerto cerrado.\nEn este contexto, ¿qué acción inmediata se debe realizar para reducir el riesgo de un daño ambiental asociado al uso del fármaco?",
-    "o": [
-      "Evitar la aplicación del fármaco y, en condiciones normales, utilizar otro antiparasitario para impedir la resistencia al producto.",
-      "Detener la aplicación del fármaco y cuando mejoren las condiciones meteorológicas continuar con las jaulas restantes.",
-      "Suspender la terapia y comenzar una nueva aplicación a todas las jaulas, una vez que mejoren las condiciones meteorológicas.",
-      "Interrumpir la aplicación del antiparasitario e informar a la Subsecretaría de Pesca (Subpesca) para que autorice nuevamente su aplicación."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2020-24",
@@ -3098,8 +2976,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2020-24.webp"],
     "s": "Para la fijación de las semillas de Ostra del Pacífico (Crassostrea gigas) se utilizan conchas como sustrato, las que deben estar desinfectadas.\nSi se necesita realizar un tratamiento de desinfección contra Polidora sp., ¿cuánto producto se necesitaría para un estanque de 1 000 litros efectivos y utilizando una dosis del 10% de hipoclorito de sodio?",
     "o": ["0,1 L", "8 L", "10 L", "100 L"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2020-25",
@@ -3191,8 +3068,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2020-30.webp"],
     "s": "Según las estadísticas del Servicio Nacional de Pesca, los mayores porcentajes de mortalidad durante el año 2018 se asociaron a infecciones producidas por Piscirrickettsia salmonis (SRS).\n¿En qué medio se desarrolla la bacteria que produce esta patología?",
     "o": ["Río y lago.", "Lago y mar.", "Mar y estuario.", "Estuario y lago."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2020-31",
@@ -3250,8 +3126,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2020-34.webp"],
     "s": "¿Qué certificación requieren tener las plantas de procesamiento de alimentos para asegurar la calidad del producto?",
     "o": ["HACCP", "ISO 27 001", "ISO 14 001", "OSHAS 18 001"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2020-35",
@@ -3343,8 +3218,7 @@
       "36 m de profundidad.",
       "40 m de profundidad."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2020-41",
@@ -3413,7 +3287,7 @@
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2020-45.webp"],
     "s": "¿En qué etapa del cultivo de pectínidos la sustitución del 50% o más de la ración de microalgas vivas por algas secas produce una pérdida de crecimiento y altas mortalidades?",
-    "o": ["En postlarvas.", "En juveniles.", "En engorda.", "En larvas. Preguntas Genéricas"],
+    "o": ["En postlarvas.", "En juveniles.", "En engorda.", "En larvas."],
     "v": "ok"
   },
   {
@@ -3431,8 +3305,7 @@
       "Representa un peligro para la fauna de aves de la zona.",
       "Tiene riesgo de contaminación de aguas con metales tóxicos."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2020-47",
@@ -3594,26 +3467,17 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2020-56.webp"],
     "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
     "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2020-57",
     "y": 2020,
     "n": 57,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2020-57.webp"],
-    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
-    "o": [
-      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
-      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
-      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
-      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2020-58",
@@ -3674,8 +3538,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-01.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-02",
@@ -3692,8 +3555,7 @@
       "Mediante placas de polietileno.",
       "Mediante conchas de moluscos."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-03",
@@ -3710,8 +3572,7 @@
       "Veliger y presenta un rostro desproporcionado.",
       "Pediveliger y presenta segregación de la concha y el pie."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-04",
@@ -3721,8 +3582,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-04.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-05",
@@ -3749,8 +3609,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-06.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-07",
@@ -3777,8 +3636,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-08.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-09",
@@ -3795,8 +3653,7 @@
       "Dióxido de carbono.",
       "Temperatura superficial del mar."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-10",
@@ -3806,8 +3663,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-10.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-11",
@@ -3834,8 +3690,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-12.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-13",
@@ -3862,8 +3717,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-14.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-15",
@@ -3921,8 +3775,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-19.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-20",
@@ -3932,8 +3785,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-20.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-21",
@@ -3943,8 +3795,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-21.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión. La imagen recortada automáticamente quedó incompleta (solo muestra las alternativas C y D); falta volver a recortarla desde el PDF original."
+    "v": "ok"
   },
   {
     "id": "acui-2021-22",
@@ -3971,8 +3822,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-23.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-24",
@@ -3984,8 +3834,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2021-24.webp"],
     "s": "Para la fijación de las semillas de Ostra del Pacífico (Crassostrea gigas) se utilizan conchas como sustrato, las que deben estar desinfectadas.\nSi se necesita realizar un tratamiento de desinfección contra Polidora sp., ¿cuánto producto se necesitaría para un estanque de 1 000 litros efectivos y utilizando una dosis del 10% de hipoclorito de sodio?",
     "o": ["01L", "8L", "10L", "100L"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-25",
@@ -3995,8 +3844,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-25.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-26",
@@ -4069,8 +3917,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-30.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-31",
@@ -4097,8 +3944,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-32.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-33",
@@ -4125,8 +3971,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-34.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-35",
@@ -4136,8 +3981,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-35.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-36",
@@ -4193,8 +4037,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-39.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-40",
@@ -4211,8 +4054,7 @@
       "36 m de profundidad.",
       "40 m de profundidad."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-41",
@@ -4222,8 +4064,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-41.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-42",
@@ -4262,8 +4103,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-44.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-45",
@@ -4274,7 +4114,7 @@
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-45.webp"],
     "s": "¿En qué etapa del cultivo de pectínidos la sustitución del 50% o más de la ración de microalgas vivas por algas secas produce una pérdida de crecimiento y altas mortalidades?",
-    "o": ["En postlarvas.", "Enjuveniles.", "En engorda.", "Enlarvas. Preguntas Genéricas"],
+    "o": ["En postlarvas.", "Enjuveniles.", "En engorda.", "Enlarvas."],
     "v": "ok"
   },
   {
@@ -4292,8 +4132,7 @@
       "Representa un peligro para la fauna de aves de la zona.",
       "Tiene riesgo de contaminación de aguas con metales tóxicos."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-47",
@@ -4354,8 +4193,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-50.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-51",
@@ -4430,8 +4268,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-55.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-56",
@@ -4443,8 +4280,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2021-56.webp"],
     "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
     "o": ["Ala actitud.", "Ala destreza.", "Ala habilidad.", "Al conocimiento."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-57",
@@ -4454,8 +4290,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-57.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-58",
@@ -4482,8 +4317,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-59.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2021-60",
@@ -4638,18 +4472,10 @@
     "y": 2022,
     "n": 9,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-09.webp"],
-    "s": "Un docente está organizando la clase de la unidad Bienestar animal, cuyo objetivo es que los estudiantes, como protagonistas de su aprendizaje, dominen el concepto de bienestar animal, comprendan los alcances y puedan diseñar medidas a aplicar en un centro de cultivo de peces mediante trabajo colaborativo.\n¿Cuál de las siguientes actividades permite al docente abordar de manera integral el objetivo propuesto?",
-    "o": [
-      "Organizar un juego de roles en que los mismos estudiantes efectúen las prácticas asociadas al cuidado de los peces.",
-      "Efectuar una clase expositiva para presentar a los estudiantes las principales problemáticas del bienestar animal en peces.",
-      "Realizar una demostración a los estudiantes sobre los procedimientos a aplicar para resguardar el bienestar de los peces en un centro.",
-      "Solicitar a los estudiantes que, en grupos, puedan elaborar un proyecto enfocado en dar respuesta a un tema relacionado con el bienestar animal."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2022-10",
@@ -4659,8 +4485,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-10.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-11",
@@ -4684,18 +4509,10 @@
     "y": 2022,
     "n": 12,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-12.webp"],
-    "s": "Un docente ha trabajado con sus estudiantes el tema Seguridad, prevención de riesgos y cuidado del medio ambiente. A continuación realizará una evaluación formativa, para verificar el aprendizaje logrado y la capacidad de los estudiantes para fundamentar sus respuestas y denotar pensamiento crítico.\n¿Cuál de las siguientes actividades, solicitadas a los estudiantes, permite al docente abordar en forma completa los distintos aspectos que se propone evaluar?",
-    "o": [
-      "Un'trabajo de investigación grupal, para el cual el docente entregará criterios y puntos a indagar.",
-      "Elaboración de un vídeo en forma grupal, siguiendo una pauta temática entregada por el docente.",
-      "Un debate argumentativo por grupos, donde el docente tendrá el papel de hacer preguntas y observaciones.",
-      "Presentación de un ensayo en forma individual, considerando la estructura y puntos críticos sobre la unidad, señalados por el docente."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2022-13",
@@ -4705,8 +4522,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-13.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-14",
@@ -4716,8 +4532,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-14.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-15",
@@ -4744,8 +4559,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-16.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-17",
@@ -4789,8 +4603,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-19.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-20",
@@ -4829,8 +4642,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-22.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-23",
@@ -4908,8 +4720,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-27.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-28",
@@ -4936,8 +4747,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-29.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-30",
@@ -4949,8 +4759,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2022-30.webp"],
     "s": "En una piscicultura, donde se utiliza como desgasificador una torre de aireación por goteo, se detecta una avería en la bomba de agua del desgasificador y esta deja de funcionar.\nSi en la piscicultura no se realiza una pronta reparación de la bomba, ¿qué condición se presentará primero en los peces?",
     "o": ["Hipoxia.", "Hiperoxia.", "Hipocapnia.", "Hipercapnia."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-31",
@@ -4960,8 +4769,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-31.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-32",
@@ -4971,8 +4779,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-32.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-33",
@@ -4982,8 +4789,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-33.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-34",
@@ -4993,8 +4799,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-34.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-35",
@@ -5004,8 +4809,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-35.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-36",
@@ -5027,8 +4831,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-37.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-38",
@@ -5038,8 +4841,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-38.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-39",
@@ -5066,8 +4868,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-40.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-41",
@@ -5077,8 +4878,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2022-41.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2022-42",
@@ -5090,8 +4890,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2022-42.webp"],
     "s": "Si un sindicato de pescadores tiene una AMERB (Áreas de Manejo y Explotación de Recursos Bentónicos) y quiere iniciar actividades de acuicultura, ¿a cuál institución debe presentar la solicitud?",
     "o": ["IFOR", "SUBPESCA.", "DIRECTEMAR.", "SERNAPESCA."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-01",
@@ -5229,18 +5028,10 @@
     "y": 2023,
     "n": 9,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-09.webp"],
-    "s": "Un docente está organizando la clase de la unidad Bienestar animal, cuyo objetivo es que los estudiantes, como protagonistas de su aprendizaje, dominen el concepto de bienestar animal, comprendan los alcances y puedan diseñar medidas a aplicar en un centro de cultivo de peces mediante trabajo colaborativo.\n¿Cuál de las siguientes actividades permite al docente abordar de manera integral el objetivo propuesto?",
-    "o": [
-      "Organizar un juego de roles en que los mismos estudiantes efectúen las prácticas asociadas al cuidado de los peces.",
-      "Efectuar una clase expositiva para presentar a los estudiantes las principales problemáticas del bienestar animal en peces.",
-      "Realizar una demostración a los estudiantes sobre los procedimientos a aplicar para resguardar el bienestar de los peces en un centro.",
-      "Solicitar a los estudiantes que, en grupos, puedan elaborar un proyecto enfocado en dar respuesta a un tema relacionado con el bienestar animal."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2023-10",
@@ -5250,8 +5041,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-10.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-11",
@@ -5275,18 +5065,10 @@
     "y": 2023,
     "n": 12,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-12.webp"],
-    "s": "Un docente ha trabajado con sus estudiantes el tema Seguridad, prevención de riesgos y cuidado del medio ambiente. A continuación realizará una evaluación formativa, para verificar el aprendizaje logrado y la capacidad de los estudiantes para fundamentar sus respuestas y denotar pensamiento crítico.\n¿Cuál de las siguientes actividades, solicitadas a los estudiantes, permite al docente abordar en forma completa los distintos aspectos que se propone evaluar?",
-    "o": [
-      "Un'trabajo de investigación grupal, para el cual el docente entregará criterios y puntos a indagar.",
-      "Elaboración de un vídeo en forma grupal, siguiendo una pauta temática entregada por el docente.",
-      "Un debate argumentativo por grupos, donde el docente tendrá el papel de hacer preguntas y observaciones.",
-      "Presentación de un ensayo en forma individual, considerando la estructura y puntos críticos sobre la unidad, señalados por el docente."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2023-13",
@@ -5296,8 +5078,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-13.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-14",
@@ -5307,8 +5088,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-14.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-15",
@@ -5335,8 +5115,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-16.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-17",
@@ -5380,8 +5159,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-19.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-20",
@@ -5420,8 +5198,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-22.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-23",
@@ -5499,8 +5276,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-27.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-28",
@@ -5527,8 +5303,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-29.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-30",
@@ -5540,8 +5315,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2023-30.webp"],
     "s": "En una piscicultura, donde se utiliza como desgasificador una torre de aireación por goteo, se detecta una avería en la bomba de agua del desgasificador y esta deja de funcionar.\nSi en la piscicultura no se realiza una pronta reparación de la bomba, ¿qué condición se presentará primero en los peces?",
     "o": ["Hipoxia.", "Hiperoxia.", "Hipocapnia.", "Hipercapnia."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-31",
@@ -5551,8 +5325,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-31.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-32",
@@ -5562,8 +5335,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-32.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-33",
@@ -5573,8 +5345,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-33.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-34",
@@ -5584,8 +5355,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-34.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-35",
@@ -5595,8 +5365,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-35.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-36",
@@ -5618,8 +5387,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-37.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-38",
@@ -5629,8 +5397,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-38.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-39",
@@ -5657,8 +5424,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-40.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-41",
@@ -5668,8 +5434,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2023-41.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2023-42",
@@ -5681,8 +5446,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2023-42.webp"],
     "s": "Si un sindicato de pescadores tiene una AMERB (Áreas de Manejo y Explotación de Recursos Bentónicos) y quiere iniciar actividades de acuicultura, ¿a cuál institución debe presentar la solicitud?",
     "o": ["IFOR", "SUBPESCA.", "DIRECTEMAR.", "SERNAPESCA."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2024-01",
@@ -6012,8 +5776,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2024-20.webp"],
     "s": "Una alternativa a la propagación vegetativa de Agarophyton chilense (pelillo) es producir nuevos talos a partir de plantas reproductivas en un hatchery. Se requiere seleccionar un estímulo que tenga mayor eficiencia y que por sí solo provoque la esporulación de esta alga en el hatchery.\nPara cumplir con estas condiciones, ¿qué estímulo se debe utilizar?",
     "o": ["La salinidad.", "La desecación.", "La luminosidad.", "La temperatura."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2024-21",
@@ -6040,8 +5803,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-acuicultura-tp/q/2024-22.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2024-23",
@@ -6099,8 +5861,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2024-26.webp"],
     "s": "El acondicionamiento de reproductores de Ostión del Norte (Argopecten purpuratus) consiste en acelerar y/o controlar el proceso de maduración de la gónada.\n¿Cuál de los siguientes parámetros abióticos del agua es el que tiene mayor importancia y se relaciona directamente con el proceso de acondicionamiento?",
     "o": ["pH.", "Salinidad.", "Temperatura.", "Oxígeno disuelto."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2024-27",
@@ -6187,18 +5948,10 @@
     "y": 2024,
     "n": 32,
     "a": "crecimiento",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2024-32.webp"],
-    "s": "Una empresa dedicada al cultivo de bivalvos requiere realizar la captación de semillas de ostión (Argopecten purpuratus) para posteriormente efectuar el proceso de engorda.\n¿Cuál de los siguientes métodos se utiliza en la captación de semillas de dicha especie?",
-    "o": [
-      "Colectores suspendidos formados con cuerdas y conchas en desuso.",
-      "Pearls nets, con diversas aberturas de malla según sea el tamaño de los ejemplares.",
-      "Colectores compuestos de netlon, colocando en su interior una bolsa de malla con una abertura menor al netlon.",
-      "Linternas con pisos recubiertos en una red plástica con varios tamaños de abertura de malla, según sea la longitud de los ejemplares."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2024-33",
@@ -6319,8 +6072,7 @@
       "Muestrear dos jaulas al azar entre 24 a 48 horas antes de la terapia y dos jaulas al azar un día después de la terapia.",
       "Muestrear cuatro jaulas al azar un día antes de la terapia y cuatro jaulas al azar entre 24 a 48 horas después de la terapia."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2024-41",
@@ -6414,18 +6166,10 @@
     "y": 2024,
     "n": 47,
     "a": "crecimiento",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-acuicultura-tp/q/2024-47.webp"],
-    "s": "En un centro de cultivo, los salmones han alcanzado la talla comercial, por lo que se deben iniciar las operaciones de cosecha. En este centro solo se realiza cosecha viva.\n¿Cuál es el procedimiento operacional correcto para realizar dicha actividad?",
-    "o": [
-      "Preparar jaulas a cosechar, alimentar, trasladar peces a centro de acopio en wellboat, trasladar a planta de proceso.",
-      "Preparar las jaulas a cosechar, bombear peces al wellboat, trasladar a centro de acopio, trasladar a planta de proceso.",
-      "Instalar plataforma de cosecha, preparar jaulas a cosechar, cortar branquias, noquear, llenar bins y trasladar a planta de proceso.",
-      "Instalar plataforma de cosecha, preparar las jaulas a cosechar, bombear peces, noquear, cortar branquias, llenar bins y trasladar a planta de proceso."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "acui-2024-48",
@@ -6454,8 +6198,7 @@
       "Conserva, congelado y enfriado-refrigerado.",
       "Congelado, enfriado-refrigerado y deshidratado."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2024-50",
@@ -6467,8 +6210,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2024-50.webp"],
     "s": "El procesamiento de Agarophyton chilense (pelillo) requiere de una etapa de secado, para su posterior comercialización.\nSi se cuenta con condiciones óptimas de temperatura, viento y radiación lumínica del sector, ¿qué tiempo de secado permite obtener una deshidratación suficiente del alga y evitar su descomposición?",
     "o": ["5 horas.", "De 2 a 4 días.", "De 5 a 10 días.", "De 20 a 30 días."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2024-51",
@@ -6478,8 +6220,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2024-51.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2024-52",
@@ -6513,8 +6254,7 @@
       "La liberación de desinfectantes al agua.",
       "La modificación de las corrientes marinas."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "acui-2024-54",

@@ -3579,7 +3579,7 @@
       "Después de un tiempo programado.",
       "Una vez alcanzada la tensión de red.",
       "En caso de que no inicie el partidor suave.",
-      "Al mismo tiempo que alimenta el partidor suave. Preguntas Genéricas"
+      "Al mismo tiempo que alimenta el partidor suave."
     ],
     "ie": ["/ecep/eb-electricidad-tp/f/2020-45.webp"],
     "pre": "Observe el siguiente diagrama de conexión de un partidor suave:",
@@ -4615,7 +4615,7 @@
       "Después de un tiempo programado.",
       "Una vez alcanzada la tensión de red.",
       "En caso de que no inicie el partidor suave.",
-      "Al mismo tiempo que alimenta el partidor suave. Preguntas Genéricas"
+      "Al mismo tiempo que alimenta el partidor suave."
     ],
     "ie": ["/ecep/eb-electricidad-tp/f/2021-45.webp"],
     "pre": "Observe el siguiente diagrama de conexión de un partidor suave:",
@@ -6403,7 +6403,8 @@
       "Dos entradas análogas y tres digitales.",
       "Tres entradas análogas y dos digitales.",
       "Una entrada análoga y cuatro digitales."
-    ]
+    ],
+    "obs": "En la prueba original las alternativas A y D tienen exactamente el mismo texto; la clave oficial es A, por lo que DeProfe la mantiene."
   },
   {
     "id": "tel-2024-57",

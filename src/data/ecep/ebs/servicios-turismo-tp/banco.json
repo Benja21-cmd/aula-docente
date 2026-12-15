@@ -970,54 +970,30 @@
     "y": 2018,
     "n": 2,
     "a": "genericas",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-02.webp"],
-    "s": "Uno de los principios que se identifican en el Plan Nacional de Desarrollo Turístico Sustentable (2015-2018) es el de sustentabilidad. ¿Cuál de las siguientes explicaciones abarca exclusivamente todos los aspectos centrales de este principio?",
-    "o": [
-      "El principio de sustentabilidad respeta la autenticidad ambiental y sociocultural de las comunidades anfitrionas, conservando sus activos ecológicos, culturales, arquitectónicos y tradiciones, en sintonía con la biodiversidad de la zona.",
-      "El principio de sustentabilidad implica un equilibrio entre el desarrollo económico, social y de los ecosistemas, integrando a las comunidades locales con sus valores y tradiciones, respetando la biodiversidad y entregando oportunidades económicas.",
-      "El principio de sustentabilidad guía el uso óptimo de los recursos medioambientales y económicos como elementos fundamentales del desarrollo turístico, manteniendo los procesos económicos eficientes para el mínimo impacto ecológico.",
-      "El principio de sustentabilidad se enfoca en la relación entre turismo y medioambiente, asegurando el bienestar del visitante actual, con apoyo de actores gremiales y sectoriales, considerando la vulnerabilidad de sus ecosistemas para prolongar su existencia y evitar su deterioro."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2018-03",
     "y": 2018,
     "n": 3,
     "a": "institucionalidad-turistica",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-03.webp"],
-    "s": "En la Estrategia Nacional de Turismo 2012-2020 se presentan características del posicionamiento del país en los mercados internacionales. ¿Cuál de estas características es presentada como una brecha?",
-    "o": [
-      "El país se ha promocionado diversificando la oferta de atractivos, lo que ha perdido efectividad.",
-      "El país se ha mostrado con pocas características distintivas que lo hagan reconocible e identificable, provocando poco interés como destino.",
-      "El país se ha promocionado focalizándose en el consumidor final, presentando experiencias que no destacan adecuadamente los atractivos naturales.",
-      "El país se ha dado a conocer entre los turistas mediante canales formales de promoción, pero débilmente mediante la comunicación directa entre personas, que aumentan la credibilidad de su experiencia."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2018-04",
     "y": 2018,
     "n": 4,
     "a": "institucionalidad-turistica",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-04.webp"],
-    "s": "Según lo descrito en la Estrategia Nacional de Turismo 2012–2020, ¿cuál es la relación entre el ingreso de divisas durante la última década y el flujo de turistas y su gasto promedio individual?",
-    "o": [
-      "El ingreso de divisas ha tenido una tendencia al alza gracias a que el gasto promedio individual de los turistas ha subido.",
-      "El ingreso de divisas se ha mantenido estable, a pesar de la disminución de turistas, gracias a que el gasto promedio individual ha subido.",
-      "El ingreso de divisas ha tenido una tendencia al alza debido al aumento de turistas, ya que el gasto promedio individual se ha mantenido.",
-      "El ingreso de divisas se ha mantenido estable debido a un flujo constante de turistas, ya que el gasto promedio individual se ha mantenido."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2018-05",
@@ -1046,44 +1022,27 @@
       "Policía de Investigaciones.",
       "Extranjería del Ministerio de Relaciones Exteriores."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-07",
     "y": 2018,
     "n": 7,
     "a": "atencion-turistica",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-07.webp"],
-    "s": "Lea la siguiente situación:\nDurante un ascenso en montaña, algunos de los turistas rodaron por la ladera de la montaña unos metros debido a que el piso vegetal se encontraba suelto. Al evaluar lo sucedido, solo se observaron algunas contusiones en las personas que rodaron. Sin embargo, uno de los clientes tuvo una fuerte reacción emocional: agitado y lloroso, dijo que lo sucedido muestra que el lugar es muy peligroso y recriminó por haber tomado el tour. Angustiado, culpó al guía por lo que pasó. El cliente iba solo en el grupo, sin personas conocidas.\nSegún las recomendaciones de la Guía para el Primer Apoyo Psicológico de la ONEMI, ¿cuál de las siguientes expresiones debería dar como respuesta el guía ante la crisis del turista?",
-    "o": [
-      "“El accidente ya sucedió y estamos todos seguros ahora. Le pido que me ponga atención y respire de forma larga y profunda.”",
-      "“Piense en lo que dice. Este lugar no es peligroso, llevamos muchas horas de trayecto y no ha pasado nada. Es solo un accidente de mala suerte. Le mostraré mi mapa para que sepa qué viene.”",
-      "“Usted tiene una reacción normal frente a algo que le dio mucho miedo. Su cuerpo seguirá reaccionando, sentirá probablemente frío, cansancio o le tiritará el cuerpo. Tome esto y abríguese.”",
-      "“Usted está teniendo una crisis de pánico en este momento. Es una reacción que tienen algunas personas frente a situaciones de peligro, en que sienten que pierden el control y que cosas terribles sucederán. Le pido que camine conmigo.”"
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2018-08",
     "y": 2018,
     "n": 8,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-08.webp"],
-    "s": "Lea la siguiente situación:\nDurante un fin de semana, un grupo de turistas de nacionalidad británica viaja a la Zona Central para realizar una cabalgata en la precordillera de los Andes, en una zona caracterizada por suaves laderas cruzadas por quebradas. Para ese fin de semana se pronostica lluvia entre 3 y 7 mm con intermitencia en la zona.\nLuego de informar de las condiciones climáticas y considerando lo que tiene permitido realizar un tour operador, ¿cuál es la decisión más adecuada que debería tomar el guía, atendiendo a la seguridad y satisfacción del grupo de turistas?",
-    "o": [
-      "Cancelar la cabalgata y ofrecer otra fecha para su realización o un reembolso por la actividad.",
-      "Realizar la cabalgata agregando como medidas de seguridad ponchos impermeables y un guía adicional.",
-      "Solicitar la firma de un documento que excluya de responsabilidad al operador en caso de accidente y realizar la actividad.",
-      "Informar que por las condiciones climáticas se suspende la actividad, ofreciendo a cambio una caminata en otro sector precordillerano durante el mismo día."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2018-09",
@@ -1100,8 +1059,7 @@
       "Verificar colocación correcta de montura.",
       "Colocar monturas diferenciadas según el peso del turista."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-10",
@@ -1120,18 +1078,10 @@
     "y": 2018,
     "n": 11,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-11.webp"],
-    "s": "¿Cuál de las siguientes opciones señala un requisito de organización para la certificación de tour operador de acuerdo con la Norma de calidad turística NCh 3067:2013?",
-    "o": [
-      "Tener un procedimiento escrito para seleccionar y evaluar a sus proveedores.",
-      "Disponer de una línea telefónica destinada a las actividades propias del tour operador.",
-      "Contar con un sistema de medición de la satisfacción de los clientes respecto del paquete, producto o servicio turístico ofrecido.",
-      "Contar con procedimientos escritos para cada una de las áreas definidas que permitan garantizar la calidad de los servicios ofrecidos."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2018-12",
@@ -1226,8 +1176,7 @@
     "s": "¿Cuánto es el valor mínimo a pagar por el grupo familiar por la totalidad de los servicios solicitados?",
     "o": ["3 240 USD", "3 690 USD", "3 860 USD", "3 900 USD"],
     "ie": ["/ecep/eb-servicios-turismo-tp/f/2018-17.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-18",
@@ -1282,8 +1231,7 @@
       "Ampliar la oferta de actividades asociadas a la producción vitivinícola."
     ],
     "ie": ["/ecep/eb-servicios-turismo-tp/f/2018-20.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-21",
@@ -1353,8 +1301,7 @@
       "Trekking, formaciones geológicas y restaurantes."
     ],
     "ie": ["/ecep/eb-servicios-turismo-tp/f/2018-24.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-25",
@@ -1424,18 +1371,10 @@
     "y": 2018,
     "n": 29,
     "a": "acompanamiento-turistico",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-29.webp"],
-    "s": "Lea la siguiente situación:\nDos pasajeros tomaron un vuelo desde Arica a Santiago para asistir como expositores a un importante congreso académico. Dado el horario de arribo, deben salir de inmediato del aeropuerto para llegar a la hora a su reunión. Al retirar su equipaje, se dan cuenta de que una de sus maletas viene dañada. Junto a la cinta se encuentran con una persona de la aerolínea a quien le plantean su molestia por esta situación, recalcando el apuro que tienen para llegar al congreso a tiempo.\n¿Qué debe responder el funcionario de la aerolínea para orientar de mejor forma a los pasajeros?",
-    "o": [
-      "Plantearles que para no demorar su salida del aeropuerto se retiren y hagan un reclamo posterior, ya que tienen hasta siete días para realizarlo.",
-      "Sugerirles que lo mejor es no demorarse llenando el formulario de daño de equipaje y que evalúen posteriormente hacer el reclamo, ya que el monto de compensación no es elevado.",
-      "Ofrecerles que dejen el equipaje en custodia para que lleguen a tiempo al congreso y que luego realicen su reclamo, ya que al sacar la maleta del aeropuerto, la aerolínea ya no es responsable.",
-      "Indicarles que llenen un formulario de daño de equipaje antes de salir, advirtiendo que esto puede tomar un tiempo considerable, ya que la aerolínea no recibe reclamos con posterioridad."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2018-30",
@@ -1459,18 +1398,10 @@
     "y": 2018,
     "n": 31,
     "a": "atencion-turistica",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-31.webp"],
-    "s": "Lea la siguiente situación:\nUna familia compuesta por una pareja y sus tres niños, uno de ellos menor de seis meses, reservó una habitación con dos camas single y una matrimonial para un fin de semana largo en un resort que estará funcionando al tope de su capacidad. Las políticas del resort permiten solicitar, junto con la reserva, una cuna. Al llegar al resort, los padres se dan cuenta de que no pidieron la cuna, por lo que se acercan a la recepción y plantean al recepcionista que con el apuro del viaje olvidaron reservar cuna, por lo que piden que por favor les consiga una.\nEl recepcionista no es la persona encargada de administrar las cunas, el encargado no se encuentra en ese momento y no hay cunas disponibles.\n¿Cuál es la respuesta más adecuada del recepcionista a la demanda de los padres, considerando criterios de atención al cliente propios de las industrias de servicios?",
-    "o": [
-      "“Lamentablemente no hay cunas disponibles. Al no pedirla al momento de la reserva, las tomaron otros de nuestros huéspedes.”",
-      "“Por el día de hoy no puedo conseguirles una cuna, pero dejaré registrada la situación. De esta forma mañana tendremos una cuna a su disposición.”",
-      "“La persona encargada de asignar las cunas no se encuentra en este momento, pero lo pueden ubicar en una hora más para plantearle su situación, quien gustoso los atenderá.”",
-      "“Por el día de hoy no puedo conseguirles una cuna, pero dejaré registrada la situación. Por ahora, les puedo ofrecer que alguien del resort vaya más tarde y apegue las camas para que sus niños duerman juntos.”"
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2018-32",
@@ -1523,8 +1454,7 @@
       "Fiesta de la Virgen de la Candelaria.",
       "Fiesta de la Virgen del Rosario de Las Peñas."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-35",
@@ -1536,8 +1466,7 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-35.webp"],
     "s": "Lea la siguiente descripción de un parque nacional:\nParque nacional que tiene como objetivo principal proteger la región ecológica desértica litoral, con presencia de especies vegetales propias del clima desértico costero. Es el primer parque de la macrozona norte en formar parte del nuevo mecanismo de otorgamiento de concesiones para el desarrollo turístico sustentable, incluyendo en su plan maestro cinco áreas potenciales de desarrollo, dentro de las cuales están el área Cabo Falso, área Alto Las Tapias y área Quinchihue.\n¿A qué parque nacional corresponde la descripción anterior?",
     "o": ["Lauca.", "Llullaillaco.", "Pan de Azúcar.", "Llanos de Challe."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-36",
@@ -1549,8 +1478,7 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-36.webp"],
     "s": "Lea la siguiente descripción:\nZona de interés turístico que contiene los siguientes atractivos turísticos: rutas termales, corredores turísticos, balnearios como Coñaripe y el volcán Mocho-Choshuenco. La marca que utiliza este destino es “Los Siete Lagos”.\n¿Cuál de las siguientes zonas de interés turístico corresponde a la descripción anterior?",
     "o": ["Valdivia.", "Panguipulli.", "Lago Ranco.", "Salto del Laja."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-37",
@@ -1579,8 +1507,7 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-38.webp"],
     "s": "Un turista extranjero amante de los vinos desea visitar viñas que se especialicen en los Chardonnay. ¿Qué valle productor de vino debería visitar?",
     "o": ["Valle del Itata.", "Valle del Maipo.", "Valle del Maule.", "Valle de Casablanca."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-39",
@@ -1604,18 +1531,10 @@
     "y": 2018,
     "n": 40,
     "a": "acompanamiento-turistico",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-40.webp"],
-    "s": "Lea la siguiente situación:\nUn pasajero de habla inglesa consulta por una excursión por el día que incluya una visita a una viña y degustar una copa de vino, deportes de aventura y comida típica.\n¿Qué descripción se adapta mejor a los requerimientos que plantea el pasajero en la situación?",
-    "o": [
-      "Our first stop will be Cajon del Maipo, where we’ll do some trekking and bird sighting. There’s spaghetti with clam sauce and a mote con huesillos for lunch, and we will finish with a wine store visit in Santiago, where you can get a glimpse into the wine-making process.",
-      "We pick you up and take you to visit the El Plomo hill, where you can go hiking and canopy. After that we’ll have a box lunch with traditional Chacarero sandwich, cup of wine, juice and fruit. In the afternoon there’s a country tour driving past beautiful vineyard.",
-      "First we’ll take you to visit the Maipo’s valley, which includes a tour through the full production process of wine and try two of their own varieties. Then we’ll go to Coastal Range to do trekking or some canopy, before going to a city tour in Santiago. Several options of chilean cousine are included for lunch.",
-      "First we will visit a near vineyard for explore state of the art processes. For lunch we’ll have several options of chilean fusion cousine with traditional ingredients and a glass of wine. We will finish the day with a visit to an adventure park where you can choose between trekking, canopy and climbing."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2018-41",
@@ -1632,28 +1551,17 @@
       "The train from Chillán departures from the station at 19:58.",
       "The train from Chillán gets five hours to get to Santiago, arriving at 19:58."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-42",
     "y": 2018,
     "n": 42,
     "a": "acompanamiento-turistico",
-    "m": "h",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-42.webp"],
-    "pre": "Vea el siguiente mapa:",
-    "s": "Un turista de habla inglesa solicita que se le indique cómo llegar en auto desde su actual ubicación, marcada con un triángulo, a una agencia, marcada con una estrella. ¿Qué instrucción indica correctamente cómo llegar a la agencia?",
-    "o": [
-      "Carry your car to calle 9 Oriente and fold right. Then fold left twice, in calle Dos Sur, and calle Diez Oriente. The agency is situated next the crossroad, in calle Diez Oriente 1123.",
-      "Go right at calle 9 Oriente. Then make a left in calle Dos Sur, and make a left again in calle Diez Oriente. The agency is placed right after the next crossroad, in calle Diez Oriente 1123.",
-      "Drive straight to calle 9 Oriente and turn right. Then turn left in calle Dos Sur, and left again in calle Diez Oriente. The agency is located right after the next crossroad, in calle Diez Oriente 1123.",
-      "Conduct straight to calle 9 Oriente and turn right. Then turn left in Calle Dos Sur, and do the same again in calle Diez Oriente. The agency is finded next to the first crossroad, in calle Diez Oriente 1123."
-    ],
-    "ie": ["/ecep/eb-servicios-turismo-tp/f/2018-42.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2018-43",
@@ -1670,8 +1578,7 @@
       "Disponibilidad de servicio de comida para niños y su valor.",
       "Disponibilidad de servicio de entretención para niños y su valor."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-44",
@@ -1688,8 +1595,7 @@
       "Put your luggage above the scales, please.",
       "Have you seen the list of prohibited items for hand luggage?"
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-45",
@@ -1706,8 +1612,7 @@
       "Tomorrow we take you to your the city tour at 9 a. m.",
       "The pickup time for your city tour is tomorrow at 9 a. m."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-46",
@@ -1743,8 +1648,7 @@
       "Residuos radiactivos de baja intensidad."
     ],
     "ie": ["/ecep/eb-servicios-turismo-tp/f/2018-47.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-48",
@@ -1761,26 +1665,17 @@
       "Para llamar la atención frente a peligros físicos.",
       "Para indicar que una vía de salida se encuentra libre."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-49",
     "y": 2018,
     "n": 49,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-49.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2018-50",
@@ -1797,8 +1692,7 @@
       "Adaptando el diseño del espacio de trabajo a la actividad desarrollada y a las características físicas de las personas.",
       "Mejorando las condiciones ambientales y equilibrando las demandas de las tareas, con las capacidades del trabajador."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-51",
@@ -1878,8 +1772,7 @@
       "Debe permitir visibilizar a toda la comunidad educativa.",
       "Debe contar con teléfonos u otros equipos de comunicación."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-56",
@@ -1891,8 +1784,7 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-56.webp"],
     "s": "La Norma Chilena N◦3322/2013 establece un código de colores para identificar diferentes fracciones de residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer papeles y plásticos, respectivamente?",
     "o": ["Café y rojo.", "Azul y amarillo.", "Beige y burdeo.", "Gris claro y verde."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2018-57",
@@ -2013,18 +1905,10 @@
     "y": 2019,
     "n": 4,
     "a": "institucionalidad-turistica",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-04.webp"],
-    "s": "Según lo descrito en la Estrategia Nacional de Turismo 2012–2020, ¿cuál es la relación entre el ingreso de divisas durante la última década y el flujo de turistas y su gasto promedio individual?",
-    "o": [
-      "El ingreso de divisas ha tenido una tendencia al alza gracias a que el gasto promedio individual de los turistas ha subido.",
-      "El ingreso de divisas se ha mantenido estable, a pesar de la disminución de turistas, gracias a que el gasto promedio individual ha subido.",
-      "El ingreso de divisas ha tenido una tendencia al alza debido al aumento de turistas, ya que el gasto promedio individual se ha mantenido.",
-      "El ingreso de divisas se ha mantenido estable debido a un flujo constante de turistas, ya que el gasto promedio individual se ha mantenido."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2019-05",
@@ -2058,62 +1942,37 @@
       "Policía de Investigaciones.",
       "Extranjería del Ministerio de Relaciones Exteriores."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2019-07",
     "y": 2019,
     "n": 7,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-07.webp"],
-    "s": "Se presenta un cliente en una agencia de viajes solicitando una reserva para un vuelo a Sídney durante las vacaciones de verano, que están a un par de semanas de comenzar. El cliente informa que ha estado en otras agencias y le han ofrecido mejores tarifas que las publicadas en la web, así como algunos beneficios extras. El cliente se describe a sí mismo como un viajero constante, y comenta que “sé que puedo obtener mejores precios en temporada alta”.\nDada la situación, ¿cómo debería abordar el agente al cliente para aumentar las posibilidades de concretar la venta del pasaje?",
-    "o": [
-      "Mostrarse con mucha seguridad y manejo de la información al describir las ofertas de vuelo.",
-      "Exponer las ventajas de las tarifas en cuanto a los servicios e itinerarios más recomendables, según distintos rangos de precios.",
-      "Ofrecer las tarifas disponibles con gentileza, respondiendo a las consultas del cliente y manteniendo el rango de precios existente.",
-      "Mostrar los itinerarios disponibles, sin contradecir los comentarios del cliente ni afirmar datos de los vuelos que no estén publicados oficialmente."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2019-08",
     "y": 2019,
     "n": 8,
     "a": "atencion-turistica",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-08.webp"],
-    "s": "Un cliente que se alojó en un hotel, dejó el siguiente comentario, el cual lleva más de cinco días en la página web del hotel:\nMi nombre es Juan Pablo Valdés, y me alojé con ustedes entre el 06 y 16 de enero del verano pasado. Desde un principio me sentí muy a gusto. La recepción, el servicio a la habitación y la limpieza fueron impecables, nada negativo que decir al respecto. El problema ocurrió el último día, al momento del check-out. Es ahí cuando me cobraron un consumo de bar que no realicé, le pedí al recepcionista que revisara y me respondió que la cuenta estaba lista desde la noche anterior. Fue muy molesta la situación, le solicité conversar con su superior, quien al parecer no se encontraba. Finalmente le pedí el libro de reclamos, el que me entregó de inmediato. Llamé cinco días después para saber qué había ocurrido, me dijeron que aún no tenían respuesta de la situación. La persona de atención al cliente que me atendió durante el llamado, me indicó que no tenían registro y que si hay problemas con los cobros, esto debe ser reclamado en un formulario específico. Es lamentable, pasaron de ser recomendables durante mi estadía a tener un pésimo servicio una vez que tuvieron mi dinero.\nAtendiendo al comentario anterior, ¿qué modificación permite una mejora más directa en la gestión de este tipo de reclamos por parte del hotel?",
-    "o": [
-      "Contar con personal de atención al cliente disponible, para recibir los reclamos al momento en que son planteados en recepción.",
-      "La gestión de la página web, eliminando los comentarios negativos y contáctandose internamente con el reclamente.",
-      "Alinear al personal de frontdesk con el personal de atención al cliente en los procedimientos de gestión de reclamos.",
-      "Disponer de libros de reclamo diferenciados en recepción, para gestionarlos adecuadamente según el tipo de solución buscada por el cliente."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2019-09",
     "y": 2019,
     "n": 9,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-09.webp"],
-    "s": "Un cliente de una agencia de viajes minoristas se acerca a un agente para presentar una queja por lo que califica como mal servicio entregado por el guía turístico en el destino.\nLuego de escuchar con atención el problema que ha planteado el cliente, ¿cuál es el primer paso que debe seguir el agente en la conversación, según los estándares generales de atención al cliente?",
-    "o": [
-      "Responder al cliente de forma empática cuál será la compensación a entregar.",
-      "Hacer preguntas o comentarios parafraseando lo dicho por el cliente, para confirmar si se ha comprendido la queja.",
-      "Informar al cliente el grado de importancia que se le da a la queja según los protocolos de la empresa e informar al supervisor.",
-      "Solicitar amablemente que registre de forma detallada su queja en el sistema de registro de reclamos de la empresa para que sea gestionado."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2019-10",
@@ -2159,8 +2018,7 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-12.webp"],
     "s": "AV097 Y 02JAN MDESCL 0418 1431\nUn pasajero que compra un paquete turístico para 2 personas a un valor de CLP 100 000 por cada una, solicita al personal de la agencia pagar el total en dólares. ¿Qué codificación debe ingresar el personal de la agencia en el sistema de reserva para transformar de pesos chilenos a dólares estadounidenses?",
     "o": ["FQC200000CLP/USD", "FQD200000CLP/USD", "FQP200000CLP/USD", "FQR200000CLP/USD"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2019-13",
@@ -2226,8 +2084,7 @@
       "Ampliar la oferta de actividades asociadas a la producción vitivinícola."
     ],
     "ie": ["/ecep/eb-servicios-turismo-tp/f/2019-16.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2019-17",
@@ -2280,18 +2137,10 @@
     "y": 2019,
     "n": 20,
     "a": "acompanamiento-turistico",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-20.webp"],
-    "s": "Durante un trekking por el Parque Nacional Fray Jorge, el guía turístico se detiene a mitad de camino en un punto estratégico del recorrido desde donde se ven las distintas características geográficas del parque. Un turista extranjero consulta por el efecto del océano sobre el desarrollo de la vegetación en este parque.\n¿Qué debería responder el guía a la consulta del turista?",
-    "o": [
-      "La alta humedad costera combinada con especies que han sabido aprovechar al máximo la poca humedad que hay en estas zonas produce una alta proliferación de vegetación endémica.",
-      "La acción del anticiclón del Pacífico unido a las corrientes frías producen una copiosa neblina que satura el aire de agua, lo que se condensa en las laderas tierra adentro y favorece el crecimiento de la vegetación.",
-      "La flora de las planicies atrapa la humedad del océano, humedeciendo y protegiendo la tierra donde se asientan, permitiendo el crecimiento de especies que no suelen verse en estas latitudes.",
-      "El río Limarí tiene su desembocadura en este parque, formando un estuario que favorece la evaporación del agua semidulce en su encuentro con el mar, el cual es llevado tierra adentro y mantiene húmeda la zona, favoreciendo el crecimiento de la vegetación."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2019-21",
@@ -2308,8 +2157,7 @@
       "Región del Biobío y Región de Valparaíso.",
       "Región de Valparaíso y Región de Coquimbo."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2019-22",
@@ -2338,8 +2186,7 @@
       "Reserva Nacional Las Guaitecas.",
       "Reserva Nacional Bernardo O’Higgins."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2019-24",
@@ -2358,54 +2205,30 @@
     "y": 2019,
     "n": 25,
     "a": "acompanamiento-turistico",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-25.webp"],
-    "s": "Dos pasajeros tomaron un vuelo desde Arica a Santiago para asistir como expositores a un importante congreso académico. Dado el horario de arribo, deben salir de inmediato del aeropuerto para llegar a la hora a su reunión. Al retirar su equipaje, se dan cuenta de que una de sus maletas viene dañada. Junto a la cinta se encuentran con una persona de la aerolínea a quien le plantean su molestia por esta situación, recalcando el apuro que tienen para llegar al congreso a tiempo.\n¿Qué debe responder el funcionario de la aerolínea para orientar de mejor forma a los pasajeros?",
-    "o": [
-      "Plantearles que para no demorar su salida del aeropuerto se retiren y hagan un reclamo posterior, ya que tienen hasta siete días para realizarlo.",
-      "Sugerirles que lo mejor es no demorarse llenando el formulario de daño de equipaje y que evalúen posteriormente hacer el reclamo, ya que el monto de compensación no es elevado.",
-      "Ofrecerles que dejen el equipaje en custodia para que lleguen a tiempo al congreso y que luego realicen su reclamo, ya que al sacar la maleta del aeropuerto, la aerolínea ya no es responsable.",
-      "Indicarles que llenen un formulario de daño de equipaje antes de salir, advirtiendo que esto puede tomar un tiempo considerable, ya que la aerolínea no recibe reclamos con posterioridad."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2019-26",
     "y": 2019,
     "n": 26,
     "a": "atencion-turistica",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-26.webp"],
-    "s": "Una familia compuesta por una pareja y sus tres niños, uno de ellos menor de seis meses, reservó una habitación con dos camas single y una matrimonial para un fin de semana largo en un resort que estará funcionando al tope de su capacidad. Las políticas del resort permiten solicitar, junto con la reserva, una cuna. Al llegar al resort, los padres se dan cuenta de que no pidieron la cuna, por lo que se acercan a la recepción y plantean al recepcionista que con el apuro del viaje olvidaron reservar cuna, por lo que piden que por favor les consiga una.\nEl recepcionista no es la persona encargada de administrar las cunas, el encargado no se encuentra en ese momento y no hay cunas disponibles.\n¿Cuál es la respuesta más adecuada del recepcionista a la demanda de los padres, considerando criterios de atención al cliente propios de las industrias de servicios?",
-    "o": [
-      "Lamentablemente no hay cunas disponibles. Al no pedirla al momento de la reserva, las tomaron otros de nuestros huéspedes.",
-      "Por el día de hoy no puedo conseguirles una cuna, pero dejaré registrada la situación. De esta forma mañana tendremos una cuna a su disposición.",
-      "La persona encargada de asignar las cunas no se encuentra en este momento, pero lo pueden ubicar en una hora más para plantearle su situación, quien gustoso los atenderá.",
-      "Por el día de hoy no puedo conseguirles una cuna, pero dejaré registrada la situación. Por ahora, les puedo ofrecer que alguien del resort vaya más tarde y apegue las camas para que sus niños duerman juntos."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2019-27",
     "y": 2019,
     "n": 27,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-27.webp"],
-    "s": "Lea la siguiente descripción:\nUn tour operador realizará su proceso de certificación por primera vez. Sus gestores han definido tres áreas principales hacia los cliente en su organigrama: área de desarrollo de productos, área de ventas y un área de marketing y contacto con clientes. Junto a estas, se ha incluido un área de apoyo interno, que entrega servicios a los integrantes de la organización, como aseo, soporte computacional y otros. A cargo de todas las áreas se encuentra la gerencia, que además integrará funciones en recursos humanos y administrativas.\nSegún la NCh 3067:2013, ¿qué requisito del apartado Organización debe cumplir este tour operador?",
-    "o": [
-      "Contar con la implementación de un sistema de medición de la satisfacción de las áreas apoyadas por el área de apoyo interno.",
-      "Señalar el domicilio destinado al funcionamiento de cada una de las áreas, el que ha de cumplir con todos los requisitos de la reglamentación vigente.",
-      "Contar con procedimientos escritos para medir la calidad de los recursos, instalaciones y medios técnicos de los proveedores de las tres áreas hacia clientes.",
-      "Definir los requisitos de selección del personal para cada una de las áreas, que considere, entre otras, la formación, competencias, habilidades y experiencia que debe poseer el personal."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2019-28",
@@ -2429,18 +2252,10 @@
     "y": 2019,
     "n": 29,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-29.webp"],
-    "s": "Un tour operador que se dedica a crear paquetes turísticos quiere potenciar un pueblo rural de su región. La comunidad acuerda entregar propuestas de actividades al tour operador para su evaluación, con el fin de renovar los paquetes ofrecidos. Las actividades tienen como requisito que se realicen tres veces al día para grupos de 15 a 20 personas y que el turista participe de las costumbres con personas de la localidad.\n¿Cuál de la siguientes actividades es más probable que sea rechazada por el tour operador, por entrar en conflicto con lo establecido en el Código Ético del Turismo de la OMT?",
-    "o": [
-      "Presentación de bailes y trajes típicos de la localidad, invitando a los turistas a participar con grupos de mujeres y niños de la localidad.",
-      "Ferias permanentes para los turistas, en donde las artesanas de las localidades ofrezcan sus artesanías, gastronomía local y souvenirs.",
-      "Recorrido por lugares específicos de la localidad, donde se muestren las labores tradicionales que eran realizadas por hombres, para la crianza y faenado de animales.",
-      "Recorrido por las casas de lugareños que ofrezcan servicio de alimentación, guiados por mujeres jóvenes, con posibilidad de aprender de la gastronomía tradicional y el modo de vida al interior del hogar."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2019-30",
@@ -2484,8 +2299,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-32.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2019-33",
@@ -2567,8 +2381,7 @@
       "Fiesta de la Virgen de la Candelaria.",
       "Fiesta de la Virgen del Rosario de Las Peñas."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2019-38",
@@ -2592,36 +2405,20 @@
     "y": 2019,
     "n": 39,
     "a": "acompanamiento-turistico",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-39.webp"],
-    "s": "Un pasajero de habla inglesa consulta por una excursión por el día que incluya una visita a una viña y degustar una copa de vino, deportes de aventura y comida típica.\n¿Qué descripción se adapta mejor a los requerimientos que plantea el pasajero en la situación?",
-    "o": [
-      "Our first stop will be Cajon del Maipo, where we’ll do some trekking and bird sighting. There’s spaghetti with clam sauce and a mote con huesillos for lunch, and we will finish with a wine store visit in Santiago, where you can get a glimpse into the wine-making process.",
-      "We pick you up and take you to visit the El Plomo hill, where you can go hiking and canopy. After that we’ll have a box lunch with traditional Chacarero sandwich, cup of wine, juice and fruit. In the afternoon there’s a country tour driving past beautiful vineyard.",
-      "First we’ll take you to visit the Maipo’s valley, which includes a tour through the full production process of wine and try two of their own varieties. Then we’ll go to Coastal Range to do trekking or some canopy, before going to a city tour in Santiago. Several options of chilean cousine are included for lunch.",
-      "First we will visit a near vineyard for explore state of the art processes. For lunch we’ll have several options of chilean fusion cousine with traditional ingredients and a glass of wine. We will finish the day with a visit to an adventure park where you can choose between trekking, canopy and climbing."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2019-40",
     "y": 2019,
     "n": 40,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-40.webp"],
-    "s": "En un hotel el recepcionista se da cuenta de que han sobrevendido alojamientos. ¿De qué forma se debe comunicar esta situación a un turista de habla inglesa?",
-    "o": [
-      "We so sorry to inform that the hotel is overbook. We can try to get you another room in the hotel near here. The hotel have similar services like us.",
-      "We are sorry to inform you that we are overbooked. Due to the situation, we must proceed to change you to another hotel, with similar services to ours.",
-      "We sorry to informing you that we are overbooked. For that reason, we must cancel the reservation and offer you a full refunding. Also we could changing you to another hotel, with the same services.",
-      "We are sorry to informed you that we are overbooked. As you can imagine we can’t receive any guest until we have a room in disposition. You can choose to change you to another hotel, or change the reservation for another day."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2019-41",
@@ -2672,8 +2469,7 @@
       "Put your luggage above the scales, please.",
       "Have you seen the list of prohibited items for hand luggage?"
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2019-44",
@@ -2690,8 +2486,7 @@
       "If you’re looking for a nice restaurant, there’s a neighborhood full of good places to eat just two blocks away.",
       "Do you need a fancy restaurant? To the next corner you found a famous neighborhood, with different kind of meals."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2019-45",
@@ -2708,8 +2503,7 @@
       "Tomorrow we take you to your the city tour at 9 a.m.",
       "The pickup time for your city tour is tomorrow at 9 a.m."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2019-46",
@@ -2726,8 +2520,7 @@
       "Se obtiene de fuentes naturales virtualmente inagotables.",
       "Su implementación tiene un bajo impacto en la biodiversidad."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2019-47",
@@ -2751,36 +2544,20 @@
     "y": 2019,
     "n": 48,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-48.webp"],
-    "s": "¿Cuál de los siguientes Objetivos de Aprendizaje responde en su formulación a un enfoque en competencias laborales?",
-    "o": [
-      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y semi-industriales para confeccionar prendas de vestir.",
-      "Aplicar técnicas de alimentación y pesaje en planteles pecuarios con fines productivos, según la especie, el sistema y el destino de la producción.",
-      "Realizar mantenimiento básico, limpieza, lubricado y reemplazo de elementos fungibles, a diferentes tipos de máquinas de impresión y postimpresión.",
-      "Mantener las condiciones higiénicas y de funcionamiento de la infraestructura, utensilios y equipos manuales, mecánicos, eléctricos y electrónicos utilizados en la elaboración gastronómica."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2019-49",
     "y": 2019,
     "n": 49,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-49.webp"],
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2019-50",
@@ -2797,8 +2574,7 @@
       "La Superintendencia de Seguridad Social.",
       "El Comité Paritario de Higiene y Seguridad de la empresa."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2019-51",
@@ -2834,18 +2610,10 @@
     "y": 2019,
     "n": 53,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-53.webp"],
-    "s": "¿Cuál de las siguientes opciones presenta un beneficio de la contextualización didáctica para el proceso de aprendizaje de los estudiantes?",
-    "o": [
-      "Permite establecer un marco temporal mínimo necesario para el logro de los aprendizajes.",
-      "Permite transformar los programas de estudios a unidades significativas de los procesos de enseñanza-aprendizaje.",
-      "Permite complementar los programas de estudios de acuerdo al requerimiento del entorno del establecimiento educativo.",
-      "Permite adaptar aprendizajes esperados y criterios de evaluación en función de las características socioeducativas de los estudiantes."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2019-54",
@@ -2886,18 +2654,10 @@
     "y": 2019,
     "n": 56,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-56.webp"],
-    "s": "En el año 2001 se instauró el Plan Integral de Seguridad Escolar.\n¿Cuáles fueron los elementos de mejora introducidos en el Plan Integral de Seguridad Escolar, respecto de planes anteriores?",
-    "o": [
-      "Otorga responsabilidad de los procedimientos a los profesores de Educación Física.",
-      "Entrega atribuciones a los directores de complejos educacionales para tomar decisiones en situaciones de crisis.",
-      "Permite formular planes y programas de prevención, de acuerdo a las distintas realidades de cada establecimiento educacional.",
-      "Se incluyen pautas y protocolos comunes a todos los establecimientos educacionales, independiente de las zonas geográficas en que se encuentren."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2019-57",
@@ -2948,8 +2708,7 @@
       "Progresión Curricular.",
       "Factibilidad Curricular."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2019-60",
@@ -3058,18 +2817,10 @@
     "y": 2020,
     "n": 6,
     "a": "sistemas-reserva",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-06.webp"],
-    "s": "Un pasajero llega al Aeropuerto Internacional de Santiago para realizar su viaje con destino final Ottawa, Canadá, a través de una aerolínea nacional. El viaje incluye una conexión en uno de los aeropuertos de Nueva York, Estados Unidos. Al llegar al counter de la aerolínea, el agente le informa que no puede embarcar al vuelo, ya que no cuenta con la visa de tránsito para pasar por Estados Unidos. Luego de confirmar que el precio de los pasajes se mantiene, el agente de Servicio al Pasajero le ofrece viajar desde Santiago a Ciudad de México para conectar a Ottawa sin costo adicional.\n¿Por qué el agente de Servicio al Pasajero realiza esta acción?",
-    "o": [
-      "Porque el sistema permite cambiar los boletos si la tarifa se mantiene, fidelizando así al pasajero con la aerolínea.",
-      "Porque la Ley del Consumidor obliga a las aerolíneas nacionales a hacerse cargo de los pasajeros nacionales que pierdan sus vuelos por motivos de fuerza mayor.",
-      "Porque es un problema común entre las aerolíneas que realizan conexiones en Estados Unidos, razón por la cual cuentan con protocolos internos que permiten el cambio de ruta.",
-      "Porque la Resolución IATA 735d indica que en caso de que el pasajero no cuente con la documentación necesaria para transitar por Estados Unidos, la aerolínea debe hacerse cargo de cambiar la ruta."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2020-07",
@@ -3093,54 +2844,30 @@
     "y": 2020,
     "n": 8,
     "a": "atencion-turistica",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-08.webp"],
-    "s": "Un cliente que se alojó en un hotel, dejó el siguiente comentario, el cual lleva más de cinco días en la página web del hotel:\nMi nombre es Juan Pablo Valdés, y me alojé con ustedes entre el 06 y 16 de enero del verano pasado. Desde un principio me sentí muy a gusto. La recepción, el servicio a la habitación y la limpieza fueron impecables, nada negativo que decir al respecto. El problema ocurrió el último día, al momento del check-out. Es ahí cuando me cobraron un consumo de bar que no realicé, le pedí al recepcionista que revisara y me respondió que la cuenta estaba lista desde la noche anterior. Fue muy molesta la situación, le solicité conversar con su superior, quien al parecer no se encontraba. Finalmente le pedí el libro de reclamos, el que me entregó de inmediato. Llamé cinco días después para saber qué había ocurrido, me dijeron que aún no tenían respuesta de la situación. La persona de atención al cliente que me atendió durante el llamado, me indicó que no tenían registro y que si hay problemas con los cobros, esto debe ser reclamado en un formulario específico. Es lamentable, pasaron de ser recomendables durante mi estadía a tener un pésimo servicio una vez que tuvieron mi dinero. Atendiendo al comentario anterior, ¿qué modificación permite una mejora más directa en la gestión de este tipo de reclamos por parte del hotel?",
-    "o": [
-      "Contar con personal de atención al cliente disponible, para recibir los reclamos al momento en que son planteados en recepción.",
-      "La gestión de la página web, eliminando los comentarios negativos y contáctandose internamente con el reclamente.",
-      "Alinear al personal de frontdesk con el personal de atención al cliente en los procedimientos de gestión de reclamos.",
-      "Disponer de libros de reclamo diferenciados en recepción, para gestionarlos adecuadamente según el tipo de solución buscada por el cliente."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2020-09",
     "y": 2020,
     "n": 9,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-09.webp"],
-    "s": "Un cliente de una agencia de viajes minoristas se acerca a un agente para presentar una queja por lo que califica como mal servicio entregado por el guía turístico en el destino.\nLuego de escuchar con atención el problema que ha planteado el cliente, ¿cuál es el primer paso que debe seguir el agente en la conversación, según los estándares generales de atención al cliente?",
-    "o": [
-      "Responder al cliente de forma empática cuál será la compensación a entregar.",
-      "Hacer preguntas o comentarios parafraseando lo dicho por el cliente, para confirmar si se ha comprendido la queja.",
-      "Informar al cliente el grado de importancia que se le da a la queja según los protocolos de la empresa e informar al supervisor.",
-      "Solicitar amablemente que registre de forma detallada su queja en el sistema de registro de reclamos de la empresa para que sea gestionado."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2020-10",
     "y": 2020,
     "n": 10,
     "a": "acompanamiento-turistico",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-10.webp"],
-    "s": "Lea la siguiente descripción:\nUna clienta envía un correo electrónico para presentar un reclamo a un hotel en Cruz Verde que le vendió un programa de fin de semana para ella y su pareja. En el mail explica que estando en el destino, les fue negado el ingreso a una de las viñas dado que, según explicó personal del lugar, las entradas no eran válidas para las fechas en las que querían ingresar. En el correo la clienta reconoce que el personal fue muy amable durante la estadía.\n¿Cuál de las siguientes opciones contiene la acción que abordaría de manera adecuada el reclamo?",
-    "o": [
-      "Solicitar a la viña que envíe un cupón de descuento en compensación a la clienta.",
-      "Responder el correo informando que será reembolsado el servicio que no fue entregado.",
-      "Enviar a la clienta una carta de disculpas firmada por la gerencia del hotel reconociendo el error.",
-      "Informar a la clienta que se ha registrado la situación en su ficha y que se le entregará una respuesta dentro de los plazos definidos por los protocolos del hotel."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2020-11",
@@ -3256,8 +2983,7 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-18.webp"],
     "s": "¿En qué parque nacional se encuentran los Saltos del Petrohué?",
     "o": ["Puyehue.", "Hornopirén.", "Alerce Andino.", "Vicente Pérez Rosales."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2020-19",
@@ -3281,18 +3007,10 @@
     "y": 2020,
     "n": 20,
     "a": "acompanamiento-turistico",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-20.webp"],
-    "s": "Durante un trekking por el Parque Nacional Fray Jorge, el guía turístico se detiene a mitad de camino en un punto estratégico del recorrido desde donde se ven las distintas características geográficas del parque. Un turista extranjero consulta por el efecto del océano sobre el desarrollo de la vegetación en este parque.\n¿Qué debería responder el guía a la consulta del turista?",
-    "o": [
-      "La alta humedad costera combinada con especies que han sabido aprovechar al máximo la poca humedad que hay en estas zonas produce una alta proliferación de vegetación endémica.",
-      "La acción del anticiclón del Pacífico unido a las corrientes frías producen una copiosa neblina que satura el aire de agua, lo que se condensa en las laderas tierra adentro y favorece el crecimiento de la vegetación.",
-      "La flora de las planicies atrapa la humedad del océano, humedeciendo y protegiendo la tierra donde se asientan, permitiendo el crecimiento de especies que no suelen verse en estas latitudes.",
-      "El río Limarí tiene su desembocadura en este parque, formando un estuario que favorece la evaporación del agua semidulce en su encuentro con el mar, el cual es llevado tierra adentro y mantiene húmeda la zona, favoreciendo el crecimiento de la vegetación."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2020-21",
@@ -3316,8 +3034,7 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-22.webp"],
     "s": "Lea la siguiente descripción:\nParque Nacional que alberga 14 especies de flora endémica, entre las que se encuentran la garra de león y la napina, ambas en peligro de extinción. Además, uno de los principales objetos de conservación de este parque es el guanaco, que es capaz de adaptarse a la condiciones climáticas extremas como las que encuentra en esta zona semidesértica.\n¿A qué Parque Nacional corresponde la descripción anterior?",
     "o": ["Fray Jorge.", "Pan de Azúcar.", "Las Chinchillas.", "Llanos de Challe."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2020-23",
@@ -3358,18 +3075,10 @@
     "y": 2020,
     "n": 25,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-25.webp"],
-    "s": "Lea la siguiente descripción:\nUn tour operador realizará su proceso de certificación por primera vez. Sus gestores han definido tres áreas principales hacia los cliente en su organigrama: área de desarrollo de productos, área de ventas y un área de marketing y contacto con clientes. Junto a estas, se ha incluido un área de apoyo interno, que entrega servicios a los integrantes de la organización, como aseo, soporte computacional y otros. A cargo de todas las áreas se encuentra la gerencia, que además integrará funciones en recursos humanos y administrativas.\nSegún la NCh 3067:2013, ¿qué requisito del apartado Organización debe cumplir este tour operador?",
-    "o": [
-      "Contar con la implementación de un sistema de medición de la satisfacción de las áreas apoyadas por el área de apoyo interno.",
-      "Señalar el domicilio destinado al funcionamiento de cada una de las áreas, el que ha de cumplir con todos los requisitos de la reglamentación vigente.",
-      "Contar con procedimientos escritos para medir la calidad de los recursos, instalaciones y medios técnicos de los proveedores de las tres áreas hacia clientes.",
-      "Definir los requisitos de selección del personal para cada una de las áreas, que considere, entre otras, la formación, competencias, habilidades y experiencia que debe poseer el personal."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2020-26",
@@ -3381,8 +3090,7 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-26.webp"],
     "s": "Lea la siguiente definición:\nConjunto de estrategias comerciales implementadas por un negocio para llevar sus productos y/o servicios al consumidor final, en el contexto de su ámbito doméstico, en lugar del ámbito profesional.\n¿Qué concepto de marketing turístico se define en el texto anterior?",
     "o": ["Geek chic.", "Marketing B2C.", "Street marketing.", "Sharing economy."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2020-27",
@@ -3418,18 +3126,10 @@
     "y": 2020,
     "n": 29,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-29.webp"],
-    "s": "Un tour operador que se dedica a crear paquetes turísticos quiere potenciar un pueblo rural de su región. La comunidad acuerda entregar propuestas de actividades al tour operador para su evaluación, con el fin de renovar los paquetes ofrecidos. Las actividades tienen como requisito que se realicen tres veces al día para grupos de 15 a 20 personas y que el turista participe de las costumbres con personas de la localidad.\n¿Cuál de la siguientes actividades es más probable que sea rechazada por el tour operador, por entrar en conflicto con lo establecido en el Código Ético del Turismo de la OMT?",
-    "o": [
-      "Presentación de bailes y trajes típicos de la localidad, invitando a los turistas a participar con grupos de mujeres y niños de la localidad.",
-      "Ferias permanentes para los turistas, en donde las artesanas de las localidades ofrezcan sus artesanías, gastronomía local y souvenirs.",
-      "Recorrido por lugares específicos de la localidad, donde se muestren las labores tradicionales que eran realizadas por hombres, para la crianza y faenado de animales.",
-      "Recorrido por las casas de lugareños que ofrezcan servicio de alimentación, guiados por mujeres jóvenes, con posibilidad de aprender de la gastronomía tradicional y el modo de vida al interior del hogar."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2020-30",
@@ -3477,8 +3177,7 @@
     "s": "¿Qué actividad representa el pictograma anterior?",
     "o": ["Rappel.", "Montañismo.", "Escalamiento.", "Excursión-Trekking."],
     "ie": ["/ecep/eb-servicios-turismo-tp/f/2020-32.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2020-33",
@@ -3554,18 +3253,10 @@
     "y": 2020,
     "n": 37,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-37.webp"],
-    "s": "Un turista estadounidense desea cruzar por el sur de Chile hacia Bariloche. Para esto, está en una oficina de un tour operador, que le ofrece un paquete turístico con alojamiento en ambos lados y arriendo de un vehículo. Al buscar sus documentos para contratar el paquete se da cuenta de que ha extraviado su pasaporte pero no su tarjeta de turismo.\n¿Qué orientación se le debe dar al turista para obtener nuevamente los documentos extraviados?",
-    "o": [
-      "Que pida un nuevo documento en su consulado.",
-      "Que informe en Carabineros y luego solicite un nuevo documento en su consulado.",
-      "Que informe a la Policía de Investigaciones y luego solicite un nuevo documento en su consulado.",
-      "Que se dirija a Carabineros, luego al Servicio de Registro Civil e Identificación y por último, que pida un nuevo documento en su consulado."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2020-38",
@@ -3577,8 +3268,7 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-38.webp"],
     "s": "¿Cuál de los siguientes signos es el más relevante de observar en una persona antes de realizar Reanimación Cardiopulmonar (RCP)?",
     "o": ["Labios morados.", "Pupilas dilatadas.", "Ausencia de pulso.", "Hinchazón del pecho."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2020-39",
@@ -3595,26 +3285,17 @@
       "La hija de la Sra. Smith también es alérgica, pero no saben a qué.",
       "La situación de salud de la familia Smith ha cambiado, pero no saben por qué."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2020-40",
     "y": 2020,
     "n": 40,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-40.webp"],
-    "s": "En un hotel el recepcionista se da cuenta de que han sobrevendido alojamientos. ¿De qué forma se debe comunicar esta situación a un turista de habla inglesa?",
-    "o": [
-      "We so sorry to inform that the hotel is overbook. We can try to get you another room in the hotel near here. The hotel have similar services like us.",
-      "We are sorry to inform you that we are overbooked. Due to the situation, we must proceed to change you to another hotel, with similar services to ours.",
-      "We sorry to informing you that we are overbooked. For that reason, we must cancel the reservation and offer you a full refunding. Also we could changing you to another hotel, with the same services.",
-      "We are sorry to informed you that we are overbooked. As you can imagine we can’t receive any guest until we have a room in disposition. You can choose to change you to another hotel, or change the reservation for another day."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2020-41",
@@ -3638,18 +3319,10 @@
     "y": 2020,
     "n": 42,
     "a": "acompanamiento-turistico",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-42.webp"],
-    "s": "Un agente de viajes revisa la información de un grupo de turistas dos días antes de que tomen el avión con destino a Santiago. Se percata de que faltan los datos del seguro de viaje de Mr. Rourke.\n¿Qué frase solicita correctamente los datos del seguro de viaje a Mr. Rourke?",
-    "o": [
-      "Mr. Rourke, to be clear about your travel security, please send us your security deposit number.",
-      "Mr. Rourke, to be sure that your travel insurance arrangements are in place, please provide us your travel insurance policy number.",
-      "Mr. Rourke, we need your travel safety number in our registers. Please provide us your travel agent name and number to clear the situation.",
-      "Mr. Rourke, we are missing your health care service information for the time you’ll be in our country. Please send us your policy number as soon as possible."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2020-43",
@@ -3666,8 +3339,7 @@
       "Walk down the street and then take south walking three blocks to left the hostel.",
       "Turn right outside the hostel and walk down Pedro Montt avenue about two blocks and then take left."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2020-44",
@@ -3684,8 +3356,7 @@
       "If you’re looking for a nice restaurant, there’s a neighborhood full of good places to eat just two blocks away.",
       "Do you need a fancy restaurant? To the next corner you found a famous neighborhood, with different kind of meals."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2020-45",
@@ -3696,7 +3367,7 @@
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-45.webp"],
     "s": "Un agente de viajes ha recibido información sobre un destino turístico para uno de sus clientes. El cliente le ha comunicado al agente que desea conocer alguna de las islas, pero que no quiere encontrarse con una muchedumbre. El texto se presenta a continuación:\nWhy choose an Island in Garden? Because every island in the Garden is different and unique. Depending on your interest and what you want to do, you should choose an island. Blue, in Bird island along with its satellite Parrot island, are the most popular in Garden. These are touristy islands where you get great nightlife: restaurants, bars and miscelaneous entertainment. There’s also lavish resorts with great beaches, popular boat rides, and snorkel tours. If you like a secluded island and want to enjoy the sun on a beach almost all to yourself, do some excellent snorkeling in crystal clear water, and explore unique village style life where golf carts are the main transport to get around, then you need to visit Dog Cay. Finally, if you are a scuba diving freak, then you have to experience the vast solitude of one of the most colorful marine life in the world, diving at a Great Hole in Cat Cay’s Rainbow Great Hole.\nSegún el requerimiento del cliente, ¿qué lugar debe sugerir el agente a partir del texto?",
-    "o": ["Bird.", "Cat Cay.", "Dog Cay.", "Rainbow. Preguntas Genéricas"],
+    "o": ["Bird.", "Cat Cay.", "Dog Cay.", "Rainbow."],
     "v": "ok"
   },
   {
@@ -3714,8 +3385,7 @@
       "Representa un peligro para la fauna de aves de la zona.",
       "Tiene riesgo de contaminación de aguas con metales tóxicos."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2020-47",
@@ -3797,8 +3467,7 @@
     "s": "Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
     "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."],
     "ie": ["/ecep/eb-servicios-turismo-tp/f/2020-51.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2020-52",
@@ -3878,26 +3547,17 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-56.webp"],
     "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
     "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2020-57",
     "y": 2020,
     "n": 57,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-57.webp"],
-    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
-    "o": [
-      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
-      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
-      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
-      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2020-58",
@@ -3958,8 +3618,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-01.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-02",
@@ -3986,8 +3645,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-03.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-04",
@@ -4031,8 +3689,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-06.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-07",
@@ -4059,8 +3716,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-08.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-09",
@@ -4070,26 +3726,17 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-09.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-10",
     "y": 2021,
     "n": 10,
     "a": "acompanamiento-turistico",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-10.webp"],
-    "s": "Lea la siguiente descripción:\nUna clienta envía un correo electrónico para presentar un reclamo a un hotel en Cruz Verde que le vendió un programa de fin de semana para ella y su pareja. En el mail explica que estando en el destino, les fue negado el ingreso a una de las viñas dado que, según explicó personal del lugar, las entradas no eran válidas para las fechas en las que querían ingresar. En el correo la clienta reconoce que el personal fue muy amable durante la estadía.\n¿Cuál de las siguientes opciones contiene la acción que abordaría de manera adecuada el reclamo?",
-    "o": [
-      "Solicitar a la viña que envíe un cupón de descuento en compensación a la clienta.",
-      "Responder el correo informando que será reembolsado el servicio que no fue entregado.",
-      "Enviar a la clienta una carta de disculpas firmada por la gerencia del hotel reconociendo el error.",
-      "Informar a la clienta que se ha registrado la situación en su ficha y que se le entregará una respuesta dentro de los plazos definidos por los protocolos del hotel."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2021-11",
@@ -4128,8 +3775,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-13.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-14",
@@ -4156,8 +3802,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-15.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-16",
@@ -4184,8 +3829,7 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-17.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-18",
@@ -4197,8 +3841,7 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-18.webp"],
     "s": "¿En qué parque nacional se encuentran los Saltos del Petrohué?",
     "o": ["Puyehue.", "Hornopirén.", "Alerce Andino.", "Vicente Pérez Rosales."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-19",
@@ -4225,8 +3868,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-20.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-21",
@@ -4250,8 +3892,7 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-22.webp"],
     "s": "Lea la siguiente descripción:\nParque Nacional que alberga 14 especies de flora endémica, entre las que se encuentran la garra de león y la napina, ambas en peligro de extinción. Además, uno de los principales objetos de conservación de este parque es el guanaco, que es capaz de adaptarse a la condiciones climáticas extremas como las que encuentra en esta zona semidesértica.\n¿A qué Parque Nacional corresponde la descripción anterior?",
     "o": ["Fray Jorge.", "Pan de Azúcar.", "Las Chinchillas.", "Llanos de Challe."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-23",
@@ -4292,18 +3933,10 @@
     "y": 2021,
     "n": 25,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-25.webp"],
-    "s": "Lea la siguiente descripción:\nUn tour operador realizará su proceso de certificación por primera vez. Sus gestores han definido tres áreas principales hacia los clientes en su organigrama: área de desarrollo de productos, área de ventas y un área de marketing y contacto con clientes. Junto a estas, se ha incluido un área de apoyo interno, que entrega servicios a los integrantes de la organización, como aseo, soporte computacional y otros. A cargo de todas las áreas se encuentra la gerencia, que además integrará funciones en recursos humanos y administrativas.\nSegún la NCh 3067:2013, ¿qué requisito del apartado Organización debe cumplir este tour operador?",
-    "o": [
-      "Contar con la implementación de un sistema de medición de la satisfacción de las áreas apoyadas por el área de apoyo interno.",
-      "Señalar el domicilio destinado al funcionamiento de cada una de las áreas, el que ha de cumplir con todos los requisitos de la reglamentación vigente.",
-      "Contar con procedimientos escritos para medir la calidad de los recursos, instalaciones y medios técnicos de los proveedores de las tres áreas hacia clientes.",
-      "Definir los requisitos de selección del personal para cada una de las áreas, que considere, entre otras, la formación, competencias, habilidades y experiencia que debe poseer el personal."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2021-26",
@@ -4315,8 +3948,7 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-26.webp"],
     "s": "Lea la siguiente definición:\nConjunto de estrategias comerciales implementadas por un negocio para llevar sus productos y/o servicios al consumidor final, en el contexto de su ámbito doméstico, en lugar del ámbito profesional.\n¿Qué concepto de marketing turístico se define en el texto anterior?",
     "o": ["Geek chic.", "Marketing B2C.", "Street marketing.", "Sharing economy."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-27",
@@ -4326,8 +3958,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-27.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-28",
@@ -4337,26 +3968,17 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-28.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-29",
     "y": 2021,
     "n": 29,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-29.webp"],
-    "s": "Un tour operador que se dedica a crear paquetes turísticos quiere potenciar un pueblo rural de su región. La comunidad acuerda entregar propuestas de actividades al tour operador para su evaluación, con el fin de renovar los paquetes ofrecidos. Las actividades tienen como requisito que se realicen tres veces al día para grupos de 15 a 20 personas y que el turista participe de las costumbres con personas de la localidad.\n¿Cuál de las siguientes actividades es más probable que sea rechazada por el touroperador, por entrar en conflicto con lo establecido en el Código Ético del Turismo de la OMT?",
-    "o": [
-      "Presentación de bailes y trajes típicos de la localidad, invitando a los turistas a participar con grupos de mujeres y niños de la localidad.",
-      "Ferias permanentes para los turistas, en donde las artesanas de las localidades ofrezcan sus artesanías, gastronomía local y souvenirs.",
-      "Recorrido por lugares específicos de la localidad, donde se muestren las labores tradicionales que eran realizadas por hombres, para la crianza y faenado de animales.",
-      "Recorrido por las casas de lugareños que ofrezcan servicio de alimentación, guiados por mujeres jóvenes, con posibilidad de aprender de la gastronomía tradicional y el modo de vida al interior del hogar."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2021-30",
@@ -4383,8 +4005,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-31.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-32",
@@ -4398,8 +4019,7 @@
     "s": "¿Qué actividad representa el pictograma anterior?",
     "o": ["Rappel.", "Montañismo.", "Escalamiento.", "Excursión-Trekking."],
     "ie": ["/ecep/eb-servicios-turismo-tp/f/2021-32.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-33",
@@ -4409,8 +4029,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-33.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-34",
@@ -4437,8 +4056,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-35.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-36",
@@ -4448,26 +4066,17 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-36.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-37",
     "y": 2021,
     "n": 37,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-37.webp"],
-    "s": "Un turista estadounidense desea cruzar por el sur de Chile hacia Bariloche. Para esto, está en una oficina de un tour operador, que le ofrece un paquete turístico con alojamiento en ambos lados y arriendo de un vehículo. Al buscar sus documentos para contratar el paquete se da cuenta de que ha extraviado su pasaporte pero no su tarjeta de turismo.\n¿Qué orientación se le debe dar al turista para obtener nuevamente los documentos extraviados?",
-    "o": [
-      "Que pida un nuevo documento en su consulado.",
-      "Que informe en Carabineros y luego solicite un nuevo documento en su consulado.",
-      "Que informe a la Policía de Investigaciones y luego solicite un nuevo documento en su consulado.",
-      "Que se dirija a Carabineros, luego al Servicio de Registro Civil e Identificación y por último, que pida un nuevo documento en su consulado."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2021-38",
@@ -4477,8 +4086,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-38.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-39",
@@ -4495,8 +4103,7 @@
       "La hija de la Sra. Smith también es alérgica, pero no saben a qué.",
       "La situación de salud de la familia Smith ha cambiado, pero no saben por qué."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-40",
@@ -4506,8 +4113,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-40.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-41",
@@ -4517,8 +4123,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-41.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-42",
@@ -4528,8 +4133,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-42.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-43",
@@ -4548,8 +4152,7 @@
       "Turn right outside the hostel and walk down Pedro Montt avenue about two blocks and then take left."
     ],
     "ie": ["/ecep/eb-servicios-turismo-tp/f/2021-43.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-44",
@@ -4566,8 +4169,7 @@
       "Ifyou're looking for a nice restaurant, there's a neighborhood full of good places to eat just two blocks away.",
       "Do you need a fancy restaurant? To the next corner you found a famous neighborhood, with different kind of meals."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-45",
@@ -4577,8 +4179,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-45.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-46",
@@ -4595,8 +4196,7 @@
       "Representa un peligro para la fauna de aves de la zona.",
       "Tiene riesgo de contaminación de aguas con metales tóxicos."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-47",
@@ -4657,8 +4257,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-50.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-51",
@@ -4672,8 +4271,7 @@
     "s": "Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
     "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."],
     "ie": ["/ecep/eb-servicios-turismo-tp/f/2021-51.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-52",
@@ -4734,8 +4332,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-55.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-56",
@@ -4747,8 +4344,7 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-56.webp"],
     "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
     "o": ["Ala actitud.", "Ala destreza.", "Ala habilidad.", "Al conocimiento."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-57",
@@ -4758,8 +4354,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-57.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-58",
@@ -4786,8 +4381,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2021-59.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2021-60",
@@ -4848,26 +4442,17 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2022-03.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2022-04",
     "y": 2022,
     "n": 4,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2022-04.webp"],
-    "s": "Un profesor realiza una simulación de trabajo en equipo en un tour operador, en el cual el departamento de reservas y el departamento de promoción, conjuntamente, deben dar a conocer un producto turístico nuevo.\n¿Qué tareas debe desarrollar el equipo de trabajo para generar una articulación de manera tal que se logre el objetivo?",
-    "o": [
-      "Crear equipos de trabajo multidisciplinario para crear la campaña de promoción del programa turístico nuevo.",
-      "Crear equipos de trabajo con miembros de ventas y promoción para capacitarse sobre el nuevo producto turístico.",
-      "Generar esquemas de trabajo colaborativo para aprender sobre el nuevo producto turístico desde una visión multidisciplinaria.",
-      "Generar capacitaciones dentro del equipo para conocer las características del producto nuevo y generar equipos para visitar las agencias de viajes del pool del tour operador."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2022-05",
@@ -4964,8 +4549,7 @@
       "Demostración guiada y estudio de casos.",
       "Método de proyectos y demostración guiada."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2022-11",
@@ -5006,36 +4590,20 @@
     "y": 2022,
     "n": 13,
     "a": "atencion-turistica",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2022-13.webp"],
-    "s": "Luego de una ronda de visitas a los lugares de práctica de los estudiantes, un docente realiza una reunión con ellos para hacer en conjunto un análisis respecto del proceso que están realizando, compartir experiencias, aclarar dudas, etc. Algunos estudiantes preguntan qué significa upgrade, ya que en sus respectivas empresas de prácticas es un término que se menciona constantemente.\nFrente a esta inquietud de los estudiantes, ¿cuál es la respuesta apropiada que debe dar el profesor?",
-    "o": [
-      "La definición de upgrade es “mejora de categoría”, y es aplicada por los hoteles a clientes de categoría frecuente que pagando una diferencia pueden cambiar de habitación estándar a ejecutiva o suite.",
-      "La definición de upgrade es “mejora de cambio” en un servicio turístico. Por ejemplo, en caso de un vuelo cambiar de una línea aérea a otra compañía, y en hotelería cambiar de un hotel a otro. Puede ser gratis o pagando una diferencia.",
-      "La definición de upgrade es “mejora de categoría”, y es aplicada por líneas aéreas a clientes de categoría frecuente que pagando una diferencia pueden cambiar de cabina económica a ejecutiva o primera clase y duplicar las millas obtenidas en la compra.",
-      "La definición de upgrade es “mejora o ascender de categoría” en un servicio turístico. Por ejemplo, en un vuelo cambiar de cabina económica a ejecutiva, y en hotel cambiar de habitación estándar a una suite. Puede ser gratis o pagando una diferencia."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2022-14",
     "y": 2022,
     "n": 14,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2022-14.webp"],
-    "s": "Con el propósito de introducir la unidad de Atención turística al cliente, una docente realizará una actividad evaluativa diagnóstica. ¿Cuál de las siguientes actividades le permitirá a la docente diagnosticar los conocimientos que tienen sus estudiantes y que se relacionan con la unidad?",
-    "o": [
-      "Los estudiantes seleccionan técnicas de guiado apropiadas al tipo de programa turístico y al tipo de cliente para una óptima prestación del servicio.",
-      "Los estudiantes explican por escrito cuáles son los servicios turísticos que se pueden incluir en un programa de viaje.",
-      "Los estudiantes seleccionan actividades de animación turística de acuerdo con las características de un grupo de clientes.",
-      "Los estudiantes responden correos electrónicos con información sobre aspectos históricos, sociales, culturales y económicos de un destino turístico."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2022-15",
@@ -5180,18 +4748,10 @@
     "y": 2022,
     "n": 24,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2022-24.webp"],
-    "s": "Un turista santiaguino compró un paquete turístico todo incluido para visitar Iquique y sus alrededores, a través de una agencia de viajes. Al llegar al hotel para registrar su ingreso, le informan que su reserva nunca fue solicitada, ni confirmada por la agencia de viajes, y que no quedan habitaciones disponibles.\n¿Quién debe resolver esta situación y de qué manera?",
-    "o": [
-      "El cliente, solicitando al personal del hotel que liberen una habitación para hacer uso de ella.",
-      "El representante de la agencia de viajes, pidiendo disculpas y devolviendo el 100% del paquete turístico por el problema causado.",
-      "El representante del hotel, ofreciendo al cliente una alternativa de alojamiento de mejores características para compensar el problema causado.",
-      "El representante de la agencia de viajes, contactándose con el cliente para disculparse y ofreciendo una alternativa de alojamiento de igual o mejor categoría."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2022-25",
@@ -5218,8 +4778,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2022-26.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2022-27",
@@ -5246,8 +4805,7 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2022-28.webp"],
-    "v": "ok",
-    "obs": "Pendiente de revisión: extracción automática no encontró las alternativas en el PDF original; falta transcribir desde la imagen. Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2022-29",
@@ -5259,26 +4817,17 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2022-29.webp"],
     "s": "Un agente de viajes tiene un porcentaje de comisión del 20% en la emisión de tickets aéreos. Desea vender un pasaje one way a SCL-LSC que tiene un valor publicado de 100 USD.\nConsiderando que 1 USD = 800 CLP, ¿a qué precio en CLP debe venderlo si desea obtener un markup del 10%?",
     "o": ["58 400 CLP", "70400CLP", "72800 CLP", "105 600 CLP"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2022-30",
     "y": 2022,
     "n": 30,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2022-30.webp"],
-    "s": "Una agencia de viajes está postulando al Sello Q.\nDe acuerdo con lo que establece la NCh3068:2013 en el apartado de servicios, ¿qué requiere la agencia para cumplir con lo solicitado en el punto de atención al cliente?",
-    "o": [
-      "Tener definido al menos un producto a ofrecer a todos sus clientes, que consista en un seguro frente a emergencias médicas o por accidentes.",
-      "Haber establecido el procedimiento de venta, anulaciones, no presentación (no show), devoluciones, confirmaciones u otros, de todos los servicios que ofrece.",
-      "Contar con un procedimiento para realizar el seguimiento de postventa, antes y después de que el cliente haga uso de los servicios contratados que incluya la evaluación de la satisfacción del cliente frente al producto y atención.",
-      "Disponer de información escrita o respaldada en sistemas informáticos u otros, sobre los servicios ofrecidos, precios y características, la que es entregada al cliente mediante los procedimientos establecidos para ello."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2022-31",
@@ -5312,8 +4861,7 @@
       "Reserva Nacional Los Flamencos.",
       "Reserva Nacional Pampa del Tamarugal."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2022-33",
@@ -5330,8 +4878,7 @@
       "Sostiene que fue declarado monumento histórico en 1983.",
       "Menciona que Pedro de Valdivia fundó Santiago en este lugar."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2022-34",
@@ -5343,8 +4890,7 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2022-34.webp"],
     "s": "Durante un tour, el guía señala una casa y comenta:\nPablo Neruda adquirió esta casa en 1959. Fue realmente difícil encontrarla, ya que el poeta preguntó a sus amigos por una casa de tipo muy específico en la ciudad que amaba. Él quería un lugar “que pareciera flotar en el aire, pero que estuviera bien asentado en la tierra”.\n¿A qué casa de Pablo Neruda hace referencia la descripción anterior?",
     "o": ["Isla Negra.", "La Chascona.", "La Sebastiana.", "Palacio Edwards."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2022-35",
@@ -5361,26 +4907,17 @@
       "Parque Nacional Torres del Paine.",
       "Parque Nacional Laguna San Rafael."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2022-36",
     "y": 2022,
     "n": 36,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2022-36.webp"],
-    "s": "Una agencia de viajes desea promocionar recorridos rurales por las viñas de la Zona Central. Para ello ha establecido una serie de convenios con diferentes tours operadores receptivos de la zona.\nSegún la normativa turística Nch 3068:2013, ¿qué requisito se debe considerar para esta promoción?",
-    "o": [
-      "Aceptar e informar dos medios de pago como mínimo para el total de los servicios ofrecidos.",
-      "Definir los protocolos de reserva para los distintos proveedores de servicios que están incluidos en los recorridos.",
-      "Definir los procedimientos de venta, anulación, no presentación, devolución y confirmación de los servicios turísticos que ofrece.",
-      "Publicar y difundir las tarifas de los servicios ofrecidos, expresadas en moneda local y su equivalente en una moneda extranjera de uso frecuente."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2022-37",
@@ -5472,18 +5009,10 @@
     "y": 2022,
     "n": 42,
     "a": "acompanamiento-turistico",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2022-42.webp"],
-    "s": "La NCh 2950:2005 establece requisitos de desempeño de un guía especializado, ¿qué protocolos de servicio debe realizar un guía especializado de acuerdo con esta norma?",
-    "o": [
-      "Desarrollar la actividad o programa de acuerdo con lo establecido.",
-      "Revisar el correcto funcionamiento y estado operativo del equipo de los clientes que participen de la actividad o programa.",
-      "Utilizar diversas técnicas de orientación, de manera tal de mantener al grupo en una adecuada ubicación espacio-temporal.",
-      "Asegurar que los clientes cumplan con los requerimientos, capacidades y equipamiento mínimo para la actividad dentro de los parámetros de seguridad."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2023-01",
@@ -5577,18 +5106,10 @@
     "y": 2023,
     "n": 7,
     "a": "sistemas-reserva",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2023-07.webp"],
-    "s": "Durante la unidad de “Sistemas de Reservas” una docente trabaja junto con sus estudiantes en torno al objetivo “Realizar cotizaciones de vuelos incluyendo distintas condiciones (vuelos abiertos/cerrados, con/sin equipaje, u otras condiciones especiales)”Ánalizan el caso de un pasajero en un vuelo internacional, que al recoger su maleta, verifica que esta se ha roto y no sabe cómo proceder.\n¿Cuál de las siguientes explicaciones, dada por la docente, responde con rigor técnico a la pregunta planteada por la estudiante?",
-    "o": [
-      "Debe dar aviso a la línea aérea inmediatamente por escrito, o dentro de un plazo de 7 días. La línea aérea deberá pagar una indemnización, en un plazo y monto establecido por ley.",
-      "Debe dar aviso a la línea aérea inmediatamente en el counter, o dentro de un plazo de 10 días. La línea aérea deberá pagar una indemnización, en un plazo y monto establecido por ley.",
-      "Debe dar aviso a la línea aérea inmediatamente por escrito, o dentro de un plazo de 7 días. La línea aérea deberá pagar una indemnización, en un plazo y monto establecido por la compañía.",
-      "Debe dar aviso a la línea aérea inmediatamente en el counter, o dentro de un plazo de 10 días. La línea aérea deberá pagar una indemnización, en un plazo y monto establecido por la compañía."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2023-08",
@@ -5675,18 +5196,10 @@
     "y": 2023,
     "n": 13,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2023-13.webp"],
-    "s": "Un docente está trabajando con sus estudiantes cómo crear una hoja de ruta y timing de un programa turístico basado en los estándares de la industria, considerando las distancias por recorrer entre cada sitio de interés visitado. ¿Cuál de los siguientes indicadores da cuenta del logro del aprendizaje?",
-    "o": [
-      "Considera los atractivos turísticos a visitar, las detenciones técnicas y el cálculo de tiempos de desplazamiento entre punto de inicio y final, y viceversa.",
-      "Considera los recursos a utilizar, las detenciones técnicas de la ruta y el cálculo de tiempos de desplazamiento entre cada punto y el de las detenciones.",
-      "Considerar los recursos a utilizar, las detenciones técnicas de la ruta y el cálculo de tiempos de desplazamiento entre el punto de inicio y final y viceversa.",
-      "Considera los atractivos turísticos a visitar, las detenciones técnicas de la ruta y el cálculo de tiempos de desplazamiento entre cada punto y el de las detenciones."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2023-14",
@@ -5739,18 +5252,10 @@
     "y": 2023,
     "n": 17,
     "a": "genericas",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2023-17.webp"],
-    "s": "¿Cuál de las siguientes descripciones corresponde a componentes del “Turismo Rural”?",
-    "o": [
-      "Modalidad de turismo donde se da a conocer la forma de vida, cultura y costumbres de los pueblos originarios.",
-      "Modalidad de turismo donde se buscar aprender las costumbres de pueblos extranjeros así como conocer monumentos artísticos o históricos y asistencia a eventos de folclore, entre otros.",
-      "Modalidad de turismo donde la población residente se beneficia de diferentes tipos de turismo, como el agroturismo, de manera complementaria a sus actividades productivas tradicionales.",
-      "Modalidad de turismo ambientalmente responsable, de bajo impacto, que promueve la conservación del medio ambiente y propicia la inclusión activa y socioeconómicamente benéfica de las poblaciones locales."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2023-18",
@@ -5779,26 +5284,17 @@
       "Dirección Municipal de Tránsito.",
       "Comisión Nacional de Seguridad de Tránsito."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2023-20",
     "y": 2023,
     "n": 20,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2023-20.webp"],
-    "s": "Un cliente que se encuentra visiblemente molesto, se acerca a la recepción de un tour operador reclamando con vehemencia por el incumplimiento parcial en la prestación de los servicios que tenía contratados. Ante lo sucedido, ¿cuál es la primera acción que debe realizar quien recibe la queja para responder ante la situación presentada?",
-    "o": [
-      "Entregar al cliente el Formulario de Reclamos y Sugerencias para que deje la queja por escrito.",
-      "Comunicarse rápidamente con el jefe inmediato superior para que se encargue de resolver el reclamo lo antes posible.",
-      "Escuchar atentamente la queja, evitando interrumpir al cliente para conocer el caso en profundidad y entregar alternativas de solución.",
-      "Explicar al cliente que la empresa se compone de varios departamentos y que el de Recepción no está en conocimiento de lo que le sucedió, por lo que deberá esperar mientras averigua dónde se produjo el error."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2023-21",
@@ -5885,8 +5381,7 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2023-26.webp"],
     "s": "El Parque Nacional Lauca, creado en el año 1970, comprende una superficie de 137.883 hectáreas y abarca zonas de precordillera y altiplano. ¿En qué región de Chile se encuentra ubicado este parque nacional?",
     "o": ["En Arica y Parinacota.", "En Tarapacá.", "En Antofagasta.", "En Atacama."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2023-27",
@@ -5898,8 +5393,7 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2023-27.webp"],
     "s": "En nuestro país existe una reserva marina, declarada como tal en julio de 2005, que es considerada la versión chilena de las Galápagos debido a la rica biodiversidad que reúne: pingúinos de Humboldt, ballenas jorobadas, delfines y otras especies en peligro de extinción. ¿Cuál es la reserva marina descrita anteriormente?",
     "o": ["Isla Chañaral.", "Desventuradas.", "Francisco Coloane.", "Isla Grande de Atacama."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2023-28",
@@ -5916,8 +5410,7 @@
       "Región del Bío-Bío.",
       "Región de Aysén del G. Carlos Ibáñez del Campo."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2023-29",
@@ -5929,26 +5422,17 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2023-29.webp"],
     "s": "Lea la siguiente descripción: Nuestro país es privilegiado al contar con diversos valles para el cultivo de la uva y producción vitivinícola. Uno de ellos tiene más hectáreas plantadas que todos los demás en el país y se extiende entre las cordilleras de los Andes y de la Costa. Como otros valles, este lugar comenzó a sembrarse en la época de la Colonia (siglo XVI). (Guía de valles y vinos, Ruta de Chile) ¿A qué valle corresponde la descripción anterior?",
     "o": ["Valle del Maule.", "Valle del Maipo.", "Valle de Colchagua.", "Valle de Casablanca."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2023-30",
     "y": 2023,
     "n": 30,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2023-30.webp"],
-    "s": "Una agencia de viajes desea promocionar recorridos rurales por las viñas de la Zona Central. Para ello ha establecido una serie de convenios con diferentes tours operadores receptivos de la zona. Según la normativa turística Nch 3068/2013, ¿qué requisito se debe considerar para esta promoción?",
-    "o": [
-      "Aceptar e informar dos medios de pago como mínimo para el total de los servicios ofrecidos.",
-      "Definir los protocolos de reserva para los distintos proveedores de servicios que están incluidos en los recorridos.",
-      "Definir los procedimientos de venta, anulación, no presentación, devolución y confirmación de los servicios turísticos que ofrece.",
-      "Publicar y difundir las tarifas de los servicios ofrecidos, expresadas en moneda local y su equivalente en una moneda extranjera de uso frecuente."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2023-31",
@@ -6010,26 +5494,17 @@
     "s": "¿Cómo se interpreta el último de los pictogramas presentes?",
     "o": ["Trekking.", "Escalada.", "Cascadas.", "Montañismo."],
     "ie": ["/ecep/eb-servicios-turismo-tp/f/2023-34.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2023-35",
     "y": 2023,
     "n": 35,
     "a": "acompanamiento-turistico",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2023-35.webp"],
-    "s": "Un guía de turismo local realiza habitualmente recorridos urbanos en una ciudad típica del sur del país. Para realizar su trabajo de mejor manera, ha elaborado la siguiente lista de chequeo para recordar todos los pasos a seguir durante los tours que desarrolla:\n= Saludo de bienvenida y presentación del guía. = Presentación de la actividad y charla informativa donde se describen las características y condiciones del recorrido en cuanto a duración, lugares a visitar, accesibilidad y clima esperado. = Charla de seguridad donde se indican medidas preventivas para evitar situaciones de riesgo o posibles accidentes que se podrían presentar durante el recorrido. = Charla sobre el cuidado del patrimonio cultural y natural de la localidad, indicando que se debe evitar la recolección de especies, animales, vegetales o minerales. = Espacio para resolver dudas o consultas de los turistas. = Desarrollo de la actividad, entregando información acerca de los lugares visitados y resolviendo dudas o consultas de los turistas al respecto. = Manejo del grupo manteniendo contacto visual y auditivo en todo momento. = Finalización de la actividad y despedida a los turistas.\nSegún la NCh 2950/2005 y manuales vigentes, ¿qué acción importante se ha omitido en la lista de chequeo?",
-    "o": [
-      "Evaluación final de la actividad con los turistas para conocer su opinión acerca de la realización del tour.",
-      "Verificación del estado del equipamiento a utilizar por cada turista en cuanto a funcionamiento y operatividad.",
-      "Revisión de la firma de cada uno de los turistas que integran el grupo en las fichas de inscripción y aceptación del riesgo de la actividad.",
-      "Verificación de los documentos de los clientes al inicio de la actividad para ver si existen menores de edad en el grupo y que estén debidamente autorizados por los padres o tutor."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2023-36",
@@ -6070,18 +5545,10 @@
     "y": 2023,
     "n": 38,
     "a": "acompanamiento-turistico",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2023-38.webp"],
-    "s": "Durante un tour en una zona costera, un turista se accidenta, producto de lo cual presenta una herida abrasiva y sangrante que abarca toda su rodilla izquierda. La persona, que tiene entre 35 y 40 años, sin enfermedades, señala que siente dolor en la herida, pero que la puede mover sin gran dificultad y sin que aumente el dolor. La herida se ve sucia, con restos de tierra y arena.\nDe acuerdo con la situación descrita, ¿cuál de las siguientes acciones de primeros auxilios es la adecuada para tratar la herida?",
-    "o": [
-      "Lavar la rodilla con una solución de alcohol y agua en partes iguales limpiando con gasa estéril.",
-      "Lavar la herida con agua oxigenada, mediante toques con algodón estéril. Luego cubrir con algodón estéril.",
-      "Lavar contorno de la herida con agua hervida fría y jabón. Luego aplicar povidona yodada sobre la herida con algodón estéril.",
-      "Lavar el contorno de la herida con agua potable y jabón. Luego lavar la herida con suero fisiológico limpiando con una tela limpia."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2023-39",
@@ -6115,8 +5582,7 @@
       "Chile posee ciudades con murales coloridos, cercanas a las viñas de vino.",
       "Las tarjetas de crédito generalmente se aceptan, y se cuenta con algunos cajeros automáticos."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2023-41",
@@ -6133,8 +5599,7 @@
       "Se menciona el viaje al Valle Marciano como la mejor excursión que tiene Cactus Seco.",
       "Se señala que se puede llegar al Valle Marciano solamente haciendo algún tour o en bicicleta."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2023-42",
@@ -6151,8 +5616,7 @@
       "We ask you to please remain seated with your seatbelts fastened.",
       "We will serve beverages and food before we reach our cruising altitude."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2024-01",
@@ -6193,18 +5657,10 @@
     "y": 2024,
     "n": 3,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2024-03.webp"],
-    "s": "Al abordar los tipos de alojamientos, un docente introduce los hoteles domóticos, los cuales, con la incorporación de tecnología dan respuesta a una serie de necesidades y facilitan procesos.\n¿Con cuál de las siguientes posibilidades que ofrece este tipo de hotel, el docente puede ejemplificar la aplicación de un criterio de eficiencia energética?",
-    "o": [
-      "Acceder de forma autónoma a la habitación o en las zonas comunes a través de una aplicación móvil.",
-      "Activar los dispositivos de la habitación, como el cierre de persianas o llamar al personal, a través de una aplicación móvil.",
-      "Monitorear el sistema del hotel en tiempo real, almacenar eventos y permitir que sean controlados desde ubicaciones remotas.",
-      "Programar el uso del aire acondicionado, suspendiéndolo en caso de apertura de las ventanas o limitándolo en la ausencia del huésped."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2024-04",
@@ -6269,18 +5725,10 @@
     "y": 2024,
     "n": 8,
     "a": "atencion-turistica",
-    "m": "t",
+    "m": "i",
     "c": 0,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2024-08.webp"],
-    "s": "Según el Currículum Nacional, ¿cuál de los siguientes enunciados corresponde a un objetivo de aprendizaje específico de la especialidad?",
-    "o": [
-      "Comunicarse en inglés básico con los turistas, atendiendo sus necesidades y requerimientos.",
-      "Tratar con respeto a subordinados, superiores, colegas, clientes, personas con discapacidades, sin hacer distinciones de género, de clase social, de etnias u otras.",
-      "Comunicarse oralmente y por escrito con claridad, utilizando registros de habla y de escritura pertinentes a la situación laboral y a la relación con los interlocutores.",
-      "Trabajar eficazmente en equipo, coordinando acciones con otros in situ o a distancia, solicitando y prestando cooperación para el buen cumplimiento de sus tareas habituales o emergentes."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2024-09",
@@ -6355,18 +5803,10 @@
     "y": 2024,
     "n": 13,
     "a": "acompanamiento-turistico",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2024-13.webp"],
-    "s": "En una clase, un docente muestra y explica los diferentes documentos que se requieren para viajar fuera del país y los permisos respectivos. Un estudiante pregunta al docente: ¿Qué ocurre si en un viaje un pasajero pierde el pasaporte? ¿Cómo puede regresar a Chile?\n¿Qué aclaración por parte del docente responde la consulta del estudiante?",
-    "o": [
-      "Dependiendo del destino de viaje, los pasajeros chilenos deben realizar una denuncia en la policía local, bloquear el pasaporte e ir a la oficina de extranjería del país para solicitar la entrega de un pasaporte de emergencia.",
-      "Dependiendo del destino de viaje, el cliente debe realizar una denuncia policial por la pérdida de su documento, bloquear el pasaporte y contactar con el consulado de Chile en el país para solicitar la entrega de un pasaporte de emergencia.",
-      "Dependiendo del destino de viaje, el cliente chileno debe realizar una denuncia policial por la pérdida del documento, bloquear el pasaporte y luego contactar con el Ministerio de Relaciones Exteriores de Chile para que emita un pasaporte de emergencia.",
-      "Dependiendo del destino de viaje, podrían ser diferentes procedimientos, pero en general el cliente debe realizar la denuncia por la pérdida del documento, bloquear el pasaporte, contactar con el Registro Civil e Identificaciones de Chile de forma online y solicitar que se emita un pasaporte de emergencia."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2024-14",
@@ -6424,18 +5864,10 @@
     "y": 2024,
     "n": 17,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2024-17.webp"],
-    "s": "Un docente diseña una actividad práctica de investigación en la Web, en la cual las y los estudiantes deben identificar los atractivos turísticos de una región, clasificados según su tipo. Durante el monitoreo de la actividad, el docente se da cuenta de que algunos estudiantes no distinguen con claridad los distintos tipos de atractivos turísticos.\n¿Cuál de las siguientes acciones implementadas por el docente permite que las y los estudiantes reorienten su trabajo?",
-    "o": [
-      "Motiva a sus estudiantes a reflexionar acerca del concepto o significado de atractivos turísticos.",
-      "Solicita a sus estudiantes que diseñen una presentación con información turística de una región.",
-      "Solicita a sus estudiantes que elaboren un programa turístico de destino seleccionado incluyendo sus principales atractivos turísticos.",
-      "Explica el concepto de atractivos turísticos naturales y culturales, y luego las y los estudiantes observan y clasifican imágenes de estos."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2024-18",
@@ -6520,8 +5952,7 @@
       "Río Puelo, Cochamó y Hualaihué.",
       "Salar de Maricunga-Volcán Ojos del Salado."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2024-23",
@@ -6555,26 +5986,17 @@
       "En compartir conocimientos e información de forma comprensible para el receptor, de forma clara y empática.",
       "En concentrarse, distinguir e interpretar la voz del receptor a pesar de la coexistencia de otros sonidos en el mismo espacio."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2024-25",
     "y": 2024,
     "n": 25,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2024-25.webp"],
-    "s": "Un turista llega al mesón de recepción de una agencia de viajes y desea ser atendido de forma inmediata, a pesar de que la atención se realiza por turnos de llegada y existen varios clientes esperando antes que él. El enfado y la prepotencia del cliente crean un clima tenso entre todos los presentes.\nEn esta situación, ¿cuál es la primera acción que se debe tomar para solucionar de la mejor manera esta situación?",
-    "o": [
-      "Indicarle de manera cortés que debe volver en otro momento, ya que el tiempo de espera es largo y podría aprovecharlo en realizar otras actividades.",
-      "Conversar con él en un espacio apartado del resto de clientes para conocer los motivos de su actitud, evaluar las posibles alternativas de solución y comunicárselas.",
-      "Explicarle con amabilidad y sinceridad la situación financiera que atraviesa la empresa, que no permite contar con más personal, por lo que no es posible ofrecer otras alternativas.",
-      "Decirle de manera amable pero firme que debe esperar su turno para ser atendido, ya que todos los clientes son importantes y en ese momento no es posible brindar otras alternativas."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2024-26",
@@ -6635,8 +6057,7 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2024-29.webp"],
-    "v": "ok",
-    "obs": "Extracción automática: no se pudo separar el enunciado de la figura; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2024-30",
@@ -6649,8 +6070,7 @@
     "s": "¿A cuánto asciende el importe total que debe ser devuelto por la aerolínea?",
     "o": ["A USD 61,41.", "A USD 68,82.", "A USD 172,41.", "A USD 179,82."],
     "ie": ["/ecep/eb-servicios-turismo-tp/f/2024-30.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2024-31",
@@ -6667,8 +6087,7 @@
       "Asistencia de silla de ruedas hasta las escaleras.",
       "Asistencia de silla de ruedas hasta la puerta del avión."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2024-32",
@@ -6692,18 +6111,10 @@
     "y": 2024,
     "n": 33,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2024-33.webp"],
-    "s": "Una agencia de viajes que está en proceso de certificación, elaboró un manual en el que se describen los procedimientos para aprobar la sección de Reservas. El manual contiene lo siguiente:\n1. Procedimientos de creación, modificación, verificación y anulación de reservas.\n2. Protocolos de reserva con proveedores para su activación e información.\n3. Procedimiento de información de reserva y condiciones a clientes.\nSegún lo establecido en la NCh 3068/2013 para la sección “Reservas”, ¿qué contenido falta incluir en el manual para lograr la certificación?",
-    "o": [
-      "Procedimiento para reservas en más de un idioma (como mínimo inglés y otro).",
-      "Procedimiento para el cumplimiento de servicios ofrecidos en la reserva realizada.",
-      "Procedimiento que defina los medios por los cuales se realizarán las reservas de todos los servicios que ofrece la agencia de viajes.",
-      "Procedimiento que defina el manejo de los datos de los clientes que han reservado y que son entregados a los proveedores de servicios."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2024-34",
@@ -6761,8 +6172,7 @@
       "Observatorio Cerro El Roble.",
       "Observatorio Interamericano de Cerro Tololo."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2024-38",
@@ -6774,8 +6184,7 @@
     "img": ["/ecep/eb-servicios-turismo-tp/q/2024-38.webp"],
     "s": "¿En cuál de las siguientes localidades de la Región de Coquimbo se encuentra el Monumento Histórico Casa Escuela Rural, donde vivió Gabriela Mistral, la poetisa premio Nobel de Literatura?",
     "o": ["Vicuña.", "Salamanca.", "Monte Patria.", "Montegrande."],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2024-39",
@@ -6792,8 +6201,7 @@
       "La Sebastiana y Las Cruces.",
       "La Chascona y La Sebastiana."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2024-40",
@@ -6810,8 +6218,7 @@
       "Parque Torres del Paine.",
       "Parque Bernardo O’Higgins."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2024-41",
@@ -6828,8 +6235,7 @@
       "Cueva de Las Manos.",
       "Parque Nacional Los Glaciares."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2024-42",
@@ -6936,8 +6342,7 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2024-48.webp"],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2024-49",
@@ -6961,18 +6366,10 @@
     "y": 2024,
     "n": 50,
     "a": "acompanamiento-turistico",
-    "m": "t",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2024-50.webp"],
-    "s": "Según la NCh 2950 Of. 2005, ¿qué condición se menciona para los protocolos de turismo especializado en la prestación de servicios a menores de edad?",
-    "o": [
-      "Que los participantes estén por sobre los doce años y que cuenten con autorización notarial de ambos padres o tutor.",
-      "Que los participantes estén por sobre los cinco años y que cuenten con autorización simple de uno de los padres o tutor.",
-      "Que los participantes estén por sobre los dos años y que cuenten con autorización simple de cada uno de los padres o tutor.",
-      "Que los participantes estén por sobre la edad mínima requerida para la actividad y que cuenten con autorización simple de uno de los padres o tutor."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2024-51",
@@ -7030,18 +6427,10 @@
     "y": 2024,
     "n": 54,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2024-54.webp"],
-    "s": "Una gira de estudios incluye clases de surf para turistas como parte de su programa, el cual está pagado en su totalidad con anterioridad. El día que está programada la clase hay grandes olas en la costa producto del viento, por lo que la playa no es apta para el baño. ¿Qué medida debe tomar el guía turístico frente a esta situación?",
-    "o": [
-      "Considerar dentro de la actividad un vehículo/embarcación de apoyo para brindar más seguridad.",
-      "Suspender la actividad a la espera de condiciones apropiadas para una instrucción de un principiante.",
-      "Proveer y revisar minuciosamente el equipo y la vestimenta específica de los alumnos para realizar la actividad.",
-      "Solicitar al profesor la firma de conocimiento y aceptación de los riesgos que involucra la actividad para comenzar con la instrucción."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2024-55",
@@ -7058,26 +6447,17 @@
       "Taste the typical food, teach them about myth and legend and visit the wool churches of the seventeenth century.",
       "Enjoy the gastronomic offer, learn about myth and legend, and visit the wooden churches of the seventeenth century."
     ],
-    "v": "ok",
-    "obs": "Eje asignado por defecto, pendiente de revisión."
+    "v": "ok"
   },
   {
     "id": "tst-2024-56",
     "y": 2024,
     "n": 56,
     "a": "productos-turisticos",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2024-56.webp"],
-    "s": "Un tour operador recibe la siguiente solicitud de parte de un cliente:\nPlease, reserve two adjoining double rooms for my husband, me and my two children from May 1st to May 3rd. We require half board.\n¿Cuál es la traducción correcta de dicha solicitud?",
-    "o": [
-      "Por favor, reserve dos habitaciones con literas para mi marido, yo y mis dos hijos del 1 al 3 de mayo. Requerimos media pensión.",
-      "Por favor, reserve dos habitaciones dobles contiguas para mi marido, yo y mis dos hijos del 1 al 3 de mayo. Requerimos media pensión.",
-      "Por favor, reserve dos habitaciones simples contiguas para mi marido, yo y mis dos hijos del 1 al 3 de mayo. Requerimos media pensión.",
-      "Por favor, reserve dos habitaciones dobles en diferentes pisos para mi marido, yo y mis dos hijos del 1 al 3 de mayo. Requerimos pensión completa."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2024-57",
@@ -7101,18 +6481,10 @@
     "y": 2024,
     "n": 58,
     "a": "acompanamiento-turistico",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2024-58.webp"],
-    "s": "La oficina de información turística de una ciudad recibe un correo electrónico de un turista que realiza la siguiente consulta:\nI am looking for information about the Valdivia International Film Festival, when does it take place and from what date can I buy tickets?\n¿Cuál de las siguientes respuestas a la consulta de este turista está correctamente formulada?",
-    "o": [
-      "The festival taking places every year in October, the start date is ticket for announce are the website www.ficvaldivia.cl.",
-      "The festival takes place every year in October, the starting date for ticket sales is announced on the website www.ficvaldivia.cl.",
-      "The festival will took place this year in October, the starting date for ticket sailing is announced on the website www.ficvaldivia.cl.",
-      "The festival took place each other year in October, the starting date for ticket sales was announcing on the website www.ficvaldivia.cl."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tst-2024-59",
@@ -7136,17 +6508,9 @@
     "y": 2024,
     "n": 60,
     "a": "acompanamiento-turistico",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2024-60.webp"],
-    "s": "Un turista recién llegado a Chile, en el aeropuerto de Santiago se acerca a la Oficina de Información Turística y realiza la siguiente consulta:\nI have my connecting flight to Temuco in 6 hours and I would like to visit the most important tourist places in Santiago, what is the best way to do it?\n¿Cuál de las siguientes oraciones responde de manera directa a la solicitud realizada por el turista?",
-    "o": [
-      "You can get to the domestic terminal to board the flight to Temuco by walking, it will take you about 5 minutes.",
-      "You can take the Tourist Bus, the complete tour takes about 2 hours and you will visit the main tourist attractions of the city.",
-      "You can get to Temuco by plane mainly if you only have 6 hours to do it, you could also go by bus but it will take you about 8 hours to get there.",
-      "You can get to the airport by cab, even if it’s more expensive than bus it is also safer, but you should take an official one to avoid being charged excessive fares."
-    ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   }
 ]
