@@ -42,7 +42,7 @@ export const EBS: EbsInfo[] = [
     id: "atencion-parvulos-tp",
     slug: "atencion-parvulos-tp",
     prefijo: "tap",
-    explicaciones: false,
+    explicaciones: true,
     avisoPruebas:
       "Faltan 2022 y 2023: los PDF de esas pruebas no traen texto extraíble (preguntas renderizadas como imagen completa) y quedan pendientes de una carga manual.",
   },
