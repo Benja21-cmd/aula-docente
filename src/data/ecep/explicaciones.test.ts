@@ -29,6 +29,8 @@ import bancoInglesBasica from "./ebs/ingles/banco.json";
 import bancoIngles from "./ebs/ingles-media/banco.json";
 import bancoMusica from "./ebs/musica-media/banco.json";
 import bancoElectricidad from "./ebs/electricidad-tp/banco.json";
+import bancoAcuicultura from "./ebs/acuicultura-tp/banco.json";
+import bancoAgropecuariaAgricultura from "./ebs/agropecuaria-agricultura-tp/banco.json";
 import bancoMecanicaIndustrial from "./ebs/mecanica-industrial-tp/banco.json";
 import bancomecanicaDeAeronavesTp from "./ebs/mecanica-de-aeronaves-tp/banco.json";
 import bancoMecanicaAutomotiz from "./ebs/mecanica-automotiz-tp/banco.json";
@@ -100,6 +102,14 @@ const explicacionesmecanicaDeAeronavesTp = import.meta.glob<Record<string, strin
 );
 const explicacionesMecanicaIndustrial = import.meta.glob<Record<string, string>>(
   "./ebs/mecanica-industrial-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesAgropecuariaAgricultura = import.meta.glob<Record<string, string>>(
+  "./ebs/agropecuaria-agricultura-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesAcuicultura = import.meta.glob<Record<string, string>>(
+  "./ebs/acuicultura-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
 const explicacionesElectricidad = import.meta.glob<Record<string, string>>(
@@ -292,6 +302,7 @@ const SECCIONES = [
 ];
 
 function revisar(nombre: string, banco: Banco, archivos: Record<string, Record<string, string>>) {
+  if (Object.keys(archivos).length === 0) return; // sin explicaciones todavía
   const porId = new Map(banco.map((q) => [q.id, q]));
   describe(nombre, () => {
     for (const [ruta, datos] of Object.entries(archivos)) {
@@ -316,6 +327,12 @@ function revisar(nombre: string, banco: Banco, archivos: Record<string, Record<s
 }
 
 revisar("Explicaciones Electricidad TP", bancoElectricidad as Banco, explicacionesElectricidad);
+revisar("Explicaciones Acuicultura TP", bancoAcuicultura as Banco, explicacionesAcuicultura);
+revisar(
+  "Explicaciones Agropecuaria mención Agricultura TP",
+  bancoAgropecuariaAgricultura as Banco,
+  explicacionesAgropecuariaAgricultura,
+);
 revisar("Explicaciones Contabilidad TP", bancoContabilidad as Banco, explicacionesContabilidad);
 revisar(
   "Explicaciones Química Industrial TP",
@@ -1170,6 +1187,35 @@ describe("Cobertura Mecánica Industrial TP", () => {
     expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
   });
 
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+describe("Cobertura Agropecuaria mención Agricultura TP", () => {
+  const preguntas = bancoAgropecuariaAgricultura as {
+    id: string;
+    m: string;
+    s?: string;
+    o?: string[];
+  }[];
+
+  // Todavía no tiene explicaciones redactadas (ver registro.ts); pendiente de una próxima carga.
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+describe("Cobertura Acuicultura TP", () => {
+  const preguntas = bancoAcuicultura as { id: string; m: string; s?: string; o?: string[] }[];
+
+  // Todavía no tiene explicaciones redactadas (ver registro.ts); pendiente de una próxima carga.
   it("enunciado y alternativas en texto salvo las de imagen completa", () => {
     const mal = preguntas.filter((q) =>
       q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),

@@ -104,6 +104,22 @@ export const EBS: EbsInfo[] = [
     prefijo: "tqi",
     explicaciones: true,
   },
+  {
+    id: "agropecuaria-agricultura-tp",
+    slug: "agropecuaria-agricultura-tp",
+    prefijo: "agag",
+    explicaciones: false,
+    avisoPruebas:
+      "Están cargadas todas las pruebas disponibles de esta especialidad: 2017 a 2024. Las pruebas de 2022 y 2023 tienen solo 42 preguntas oficiales (no 60). Faltan las explicaciones paso a paso, que se agregarán más adelante.",
+  },
+  {
+    id: "acuicultura-tp",
+    slug: "acuicultura-tp",
+    prefijo: "acui",
+    explicaciones: false,
+    avisoPruebas:
+      "Están cargadas todas las pruebas disponibles de esta especialidad: 2017 a 2024. Las pruebas de 2022 y 2023 son exactamente la misma prueba repetida (mismo cuadernillo y misma planilla de claves) y tienen solo 42 preguntas oficiales (no 60). Faltan las explicaciones paso a paso, que se agregarán más adelante.",
+  },
   { id: "lenguaje-basica", slug: "lenguaje", prefijo: "ebl", explicaciones: true },
   { id: "matematica-basica", slug: "matematica", prefijo: "ebm", explicaciones: true },
   { id: "ciencias-basica", slug: "ciencias", prefijo: "ebc", explicaciones: true },

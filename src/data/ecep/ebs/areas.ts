@@ -4336,6 +4336,498 @@ AREAS_EBS["mecanica-industrial-tp"] = [
   },
 ];
 
+/** Ejes de Agropecuaria mención Agricultura (Educación Media Técnico Profesional): dominios del temario oficial 2026 del CPEIP. */
+AREAS_EBS["agropecuaria-agricultura-tp"] = [
+  {
+    id: "suelos-riego",
+    nombre: "Suelos y riego",
+    corto: "Suelos y riego",
+    descripcion:
+      "Diagnóstico y preparación de suelos para la producción de cultivos, requerimientos hídricos y técnicas de riego y drenaje.",
+    hue: 30,
+    icono: "flask",
+    temario: [
+      {
+        titulo: "Dominio 1.1 · Diagnósticos y usos de suelo",
+        items: [
+          "Interpretar resultados de análisis de suelo para determinar el tipo de suelo, sus características y posibles usos productivos.",
+          "Seleccionar el procedimiento adecuado de toma de muestras del suelo, para determinar sus características y posibles usos productivos.",
+          "Identificar las distintas propiedades del suelo (físicas, químicas y biológicas) y sus características principales.",
+          "Relacionar las propiedades del suelo (físicas, químicas y/o biológicas) con el efecto sobre el desarrollo y producción de cultivos y frutales.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.2 · Preparación de suelos para la producción de cultivos",
+        items: [
+          "Seleccionar el tipo de enmienda, abono o fertilizante y/o sus procedimientos y técnicas de aplicación, para preparar el suelo, considerando sus características y su uso productivo.",
+          "Identificar los procedimientos y técnicas de aplicación de enmienda, abono o fertilizante en el suelo, de acuerdo con los requerimientos detectados.",
+          "Seleccionar prácticas de conservación o de mejoramiento de la calidad del suelo a utilizar durante la preparación de suelos, según condiciones edafoclimáticas.",
+          "Seleccionar el tipo de maquinaria a utilizar para la preparación del suelo, de acuerdo con el procedimiento a realizar (ej. arado, rastra, subsolador, etc.).",
+          "Reconocer las consecuencias que tienen las distintas configuraciones de terreno en el establecimiento de especies vegetales (suelo plano, camellones, curvas de nivel, terrazas) sobre la conservación del recurso suelo.",
+        ],
+      },
+      {
+        titulo: "Dominio 2.1 · Requerimientos hídricos",
+        items: [
+          "Determinar requerimientos hídricos de un cultivo, considerando características edafoclimáticas.",
+          "Identificar instrumentos, técnicas y procedimientos para medir los requerimientos hídricos de la especie vegetal (bandejas de evapotranspiración, tensiómetro, entre otros).",
+        ],
+      },
+      {
+        titulo: "Dominio 2.2 · Técnicas de riego y drenaje",
+        items: [
+          "Identificar las condicionantes que justifican la elección de un determinado tipo de riego (gravitacional o tecnificado).",
+          "Reconocer los procedimientos y técnicas para efectuar riego gravitacional o riego tecnificado, de acuerdo con los requerimientos de la especie vegetal.",
+          "Identificar características del terreno que justifican la implementación de obras de drenaje.",
+          "Determinar frecuencias de riego de acuerdo con las características edafoclimáticas y especies a cultivar.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "cultivo-reproduccion",
+    nombre: "Reproducción y manejo de cultivos",
+    corto: "Cultivos",
+    descripcion:
+      "Reproducción de especies vegetales, manejo de frutales, hortalizas y cereales, y regulación de carga frutal mediante conducción, poda y raleo.",
+    hue: 100,
+    icono: "compass",
+    temario: [
+      {
+        titulo: "Dominio 3.1 · Procedimientos y técnicas de reproducción",
+        items: [
+          "Seleccionar el material y/o técnica de reproducción, considerando la especie vegetal, variedad, las condiciones edafoclimáticas y los objetivos de producción.",
+          "Distinguir las condiciones y manejos que debe cumplir el material vegetal para su recolección, propagación y/o almacenaje, según técnica a utilizar, el tipo de especie y uso productivo.",
+          "Identificar las características que deben tener los sustratos y contenedores para la propagación de especies vegetales, según técnicas utilizadas.",
+          "Seleccionar los procedimientos señalados por la normativa vigente (por ejemplo, SAG) a aplicar en el proceso de reproducción vegetal.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 6.1 · Manejo de especies vegetales (frutales, hortalizas, cereales, entre otros)",
+        items: [
+          "Reconocer el efecto de las condiciones edafoclimáticas sobre el desarrollo y producción de especies vegetales (características del suelo, régimen hídrico, temperatura, fotoperiodo, horas frío, entre otras).",
+          "Reconocer técnicas de establecimiento de especies vegetales de acuerdo con el tipo de cultivo.",
+          "Planificar el uso del suelo para el cultivo de especies vegetales en un corto, mediano o largo plazo, de acuerdo con las condiciones edafoclimáticas, tipo de cultivo, productividad, sustentabilidad, entre otros.",
+          "Calcular la cantidad de semillas o plantas necesarias para establecer un cultivo o un huerto, considerando la población esperada, calidad de la semilla, condiciones del suelo, sistema de siembra a utilizar, distancias HE y DSH o marcos de plantación.",
+          "Determinar la configuración que debe tener el terreno para el establecimiento de cultivos o un huerto, de acuerdo con las condiciones edafoclimáticas y los requerimientos de la especie en cuestión (plantación en camellón, en terrazas, curvas de nivel, suelo plano, pedregosidad, presencia de napa freática superficial, etc.).",
+          "Calcular la producción esperada de un cultivo o frutal utilizando componentes de rendimiento.",
+          "Identificar la influencia de factores del medio y de manejo, sobre el resultado del proceso de siembra de hortalizas o cereales (tipo de suelo, precipitaciones postsiembra y preemergencia del cultivo, humedad de siembra, grado de mullimiento, profundidad de siembra, entre otros).",
+          "Seleccionar infraestructura para efectuar el cultivo de hortalizas de acuerdo con la especie y condiciones ambientales (ej. invernaderos, túneles, camas calientes, estercoleros).",
+          "Seleccionar las prácticas culturales a realizar al cultivo de especies vegetales, según estado de desarrollo, condiciones ambientales, destino de la producción u otra particularidad (por ejemplo, aporca, escarda, raleo, poda).",
+          "Relacionar los síntomas de un trastorno (nutricional o fisiológico) en especies vegetales con la causa u origen que corresponde (ej. deficiencia de fósforo, de potasio, de nitrógeno; toxicidad por cloruros, boro u otros, o problemas en la translocación de elementos como calcio u otros).",
+          "Seleccionar los manejos para solucionar trastornos nutricionales en especies vegetales (deficiencia o toxicidad), en un contexto determinado y considerando la etapa de desarrollo de la especie vegetal.",
+          "Calcular la cantidad de herbicida en una superficie determinada para el control de malezas, de acuerdo con las indicaciones de la etiqueta.",
+          "Identificar el tipo de plaguicida de acuerdo con su modo de acción (sistémico, contacto, translaminar), para el control de plagas.",
+          "Identificar los periodos críticos de riego para cada especie vegetal, considerando el rendimiento a obtener y los efectos en el estado de desarrollo de la especie.",
+        ],
+      },
+      {
+        titulo: "Dominio 7.1 · Conducción, poda y raleo de frutales",
+        items: [
+          "Reconocer los distintos tipos de poda o manejos, según el efecto esperado (poda de formación, producción, raíces, anillado, deshoje, etc.).",
+          "Seleccionar el tipo de corte en la poda (ej. despunte, raleo de ramas o ramillas, deshoje, entre otros), considerando los efectos esperados sobre los frutales (ej.: sombreamiento, estructura, entre otros).",
+          "Determinar el o los momentos y la intensidad del raleo de frutales, considerando factores como especie, variedad, edad, vigor u otros para conseguir un propósito de producción (rendimiento, carga, tamaño del fruto, otros).",
+          "Seleccionar la maquinaria y/o productos químicos a utilizar para realizar el raleo de frutales, según tipo de raleo y estado de desarrollo del frutal.",
+          "Determinar los sistemas de conducción que se utilizan para la producción de distintas especies frutales, de acuerdo con la variedad, destino de producción, entre otros.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "fitosanitario",
+    nombre: "Control fitosanitario",
+    corto: "Fitosanitario",
+    descripcion:
+      "Enfermedades, plagas y malezas de las especies vegetales, y sus manejos y tratamientos en los cultivos.",
+    hue: 150,
+    icono: "shield",
+    temario: [
+      {
+        titulo: "Dominio 4.1 · Enfermedades, plagas y malezas",
+        items: [
+          "Relacionar síntomas, signos o daños en las especies vegetales con una determinada enfermedad, plaga y/o agente causal.",
+          "Reconocer los principales grupos de malezas que afectan a los cultivos o frutales (por ejemplo: anuales, bianuales, perennes, herbáceas, leñosas) y sus formas de reproducción.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 4.2 · Control y tratamiento de plagas, enfermedades y malezas en los cultivos de especies vegetales",
+        items: [
+          "Identificar estrategias de prevención de enfermedades de especies vegetales, según causas posibles, ciclo de la enfermedad y objetivo productivo.",
+          "Seleccionar el manejo de una plaga o enfermedad en especies vegetales, considerando su ciclo de vida (de la especie vegetal y del agente causal) y el nivel de daño económico para la producción (evitar, excluir, erradicar, proteger, MIP, entre otros).",
+          "Seleccionar métodos de control (ej. mecánico, químico), tipo de herbicidas (sistémicos, de contacto, suelo activo, presiembra, preemergencia, postemergencia, etc.) y equipos utilizados en el control de malezas.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "manejo-animal",
+    nombre: "Manejo y alimentación animal",
+    corto: "Manejo animal",
+    descripcion: "Aspectos básicos de manejos ganaderos y de nutrición y alimentación animal.",
+    hue: 20,
+    icono: "truck",
+    temario: [
+      {
+        titulo: "Dominio 5.1 · Manejos ganaderos",
+        items: [
+          "Seleccionar técnicas de contención o sujeción de acuerdo con la especie y con el manejo a realizar.",
+          "Identificar métodos de marcaje animal de acuerdo con la especie e interés productivo.",
+          "Reconocer tipos de arreo, carga y traslado animal de acuerdo con especie y sistema de producción animal.",
+        ],
+      },
+      {
+        titulo: "Dominio 5.2 · Nutrición y alimentación",
+        items: [
+          "Identificar aspectos relevantes de la anatomía y fisiología digestiva de acuerdo con la especie (rumiantes, no rumiantes y aves) y su objetivo de producción.",
+          "Identificar el cálculo para la formulación de raciones de acuerdo con requerimientos proteicos y/o energéticos con base en insumos disponibles.",
+          "Reconocer el manejo de control y evolución del peso en especies animales de interés productivo.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "cosecha-maquinaria",
+    nombre: "Cosecha, postcosecha y maquinaria",
+    corto: "Cosecha",
+    descripcion:
+      "Fundamentos y manejos para la cosecha y la postcosecha, y características, usos y seguridad de maquinarias y equipos agrícolas.",
+    hue: 210,
+    icono: "warehouse",
+    temario: [
+      {
+        titulo: "Dominio 8.1 · Fundamentos, criterios y manejos para la cosecha",
+        items: [
+          "Identificar criterios e índices de cosecha según especie y objetivo (destino) de la producción (azúcar, acidez, color, presión, madurez fisiológica, entre otros).",
+          "Reconocer daños, defectos de calidad y condición de la especie a cosechar considerando estándares y destino de la producción (tales como: color, daño físico, daños de insectos, heridas abiertas, signos de enfermedades, entre otros).",
+          "Identificar técnicas, maquinaria e implementos agrícolas a utilizar en labores de cosecha (ej. distintos tipos de cosechadoras, recipiente de cosecha, baldes, mallas raschel, escaleras, etc.), según especie y objetivo de la producción.",
+        ],
+      },
+      {
+        titulo: "Dominio 8.2 · Manejos postcosecha",
+        items: [
+          "Relacionar aspectos fisiológicos que controlan y/o aceleran la maduración de productos cosechados con el manejo de postcosecha y las tecnologías de almacenaje (ej. regulación de temperatura, humedad, gases, entre otros).",
+          "Identificar los principales aspectos regulados por las normativas asociadas a la exportación (ej.: BPA, Global-GAP, HACCP, entre otras) según mercado de destino.",
+          "Relacionar los tipos de embalaje a utilizar con los procesos para mantener la calidad de la cosecha durante su traslado.",
+          "Identificar medidas de control fitosanitario a aplicar durante el almacenamiento de los productos cosechados.",
+          "Identificar las principales consecuencias derivadas de malas condiciones de almacenamiento o postcosecha en los productos cosechados (deshidratación, desorden fisiológico, problemas patológicos, entre otros).",
+          "Distinguir las características de diversos sistemas de conservación de productos almacenados, de acuerdo con el producto y el mercado de destino.",
+          "Identificar las operaciones que se realizan durante el proceso de packing y su secuencia.",
+        ],
+      },
+      {
+        titulo: "Dominio 9.1 · Características generales y usos de maquinarias y equipos agrícolas",
+        items: [
+          "Identificar los diferentes tipos de maquinarias y equipos según sus funciones en el proceso productivo.",
+          "Calcular rendimiento (capacidad de trabajo) de una maquinaria específica al realizar una labor agrícola, considerando tiempos, distancia, área de trabajo y funcionamiento.",
+          "Calcular la calibración de maquinarias agrícolas aplicadoras de productos (fertilizantes, plaguicidas), acorde con el tipo de cultivo, dosis y área de trabajo.",
+          "Identificar los mantenimientos básicos que requiere la maquinaria agrícola, según manual del fabricante, frecuencia de uso, desgaste, entre otros.",
+        ],
+      },
+      {
+        titulo: "Dominio 9.2 · Seguridad en el uso de maquinarias y equipos agrícolas",
+        items: [
+          "Identificar causas frecuentes de accidentes en el uso de maquinaria agrícola.",
+          "Identificar medidas de seguridad para utilizar maquinarias y equipos para la aplicación de agroquímicos.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "genericas",
+    nombre: "Competencias genéricas",
+    corto: "Genéricas",
+    descripcion:
+      "Sustentabilidad ambiental, disposición al trabajo y uso de TIC en la especialidad de Agropecuaria mención Agricultura.",
+    hue: 60,
+    icono: "clipboard",
+    temario: [
+      {
+        titulo:
+          "Dominio 10.1 · Sustentabilidad ambiental en la especialidad de Agropecuaria mención Agricultura",
+        items: [
+          "Identificar principios y conceptos relativos a eficiencia energética y su aplicación en contextos laborales de su especialidad.",
+          "Identificar ejemplos de uso eficiente de recursos y materias primas en situaciones laborales de su especialidad.",
+          "Identificar buenas prácticas en el manejo de desechos y residuos en contextos laborales, evaluando el cumplimiento de protocolos y normativa ambiental, en la especialidad.",
+          "Reconocer prácticas sustentables en el contexto laboral de su especialidad y el impacto de su trabajo en el ámbito social y económico de su localidad.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 10.2 · Disposición al trabajo en la especialidad de Agropecuaria mención Agricultura",
+        items: [
+          "Seleccionar acciones para orientar a sus estudiantes en el desarrollo de tareas prolijas y el cumplimiento de estándares de calidad en procesos propios de contextos laborales de la especialidad, de acuerdo con manuales, protocolos, orientaciones, normativas, legislación y otras fuentes pertinentes.",
+          "Identificar oportunidades de trabajo en equipo en contextos laborales que favorecen tareas, procesos, procedimientos o productos de su especialidad.",
+          "Identificar problemas que pueden tener sus estudiantes, en contextos laborales y productivos pertinentes a las funciones de la especialidad, orientando la búsqueda de alternativas o soluciones para resolverlos.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 10.3 · Uso de tecnologías de la Información y Comunicación-TIC en la especialidad de Agropecuaria mención Agricultura",
+        items: [
+          "Seleccionar diversas herramientas tecnológicas pertinentes al objetivo de aprendizaje técnico en contextos laborales de su especialidad.",
+          "Seleccionar herramientas de colaboración y comunicación en línea, de acuerdo con el propósito definido, como coordinar el trabajo en equipo, intercambiar ideas, ejercitar, modelar actividades propias de contextos laborales, en la enseñanza-aprendizaje de su especialidad.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "ensenanza",
+    nombre: "Enseñanza-aprendizaje y currículum EMTP",
+    corto: "Enseñanza",
+    descripcion:
+      "Currículum de la EMTP, estrategias de enseñanza-aprendizaje y evaluación para el aprendizaje en la especialidad.",
+    hue: 320,
+    icono: "graduation",
+    temario: [
+      {
+        titulo:
+          "Dominio 11.1 · Currículum de EMTP en la especialidad de Agropecuaria mención Agricultura",
+        items: [
+          "Identificar en los instrumentos curriculares de la EMTP (Bases y Programas), sus fundamentos, conceptos básicos, estructura, componentes y funciones, en el marco de la enseñanza-aprendizaje de la especialidad.",
+          "Reconocer componentes del currículum a considerar en el diseño de la enseñanza (análisis didáctico) de los módulos de la especialidad.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 11.2 · Estrategias para la Enseñanza-Aprendizaje de la especialidad de Agropecuaria mención Agricultura",
+        items: [
+          "Seleccionar variadas estrategias para representar, modelar, organizar y explicar conocimientos y procedimientos en la enseñanza-aprendizaje de la especialidad, que favorezcan el desarrollo de competencias de los y las estudiantes.",
+          "Seleccionar estrategias metodológicas, actividades y/o procedimientos pertinentes a aprendizajes esperados de la especialidad.",
+          "Identificar conocimientos y habilidades previas para el logro de objetivos de aprendizaje de la especialidad.",
+          "Seleccionar estrategias pertinentes para que sus estudiantes conecten lo aprendido (conocimientos y habilidades) con nuevos aprendizajes de la especialidad.",
+          "Identificar errores comunes y dificultades recurrentes de sus estudiantes en el logro de aprendizajes específicos de la especialidad y seleccionar estrategias para abordarlas.",
+          "Reconocer en diversas interacciones pedagógicas, formas precisas y rigurosas de responder consultas, presentar conocimientos y procedimientos, utilizando los conceptos técnicos de la especialidad, de manera pertinente.",
+          "Seleccionar recursos pertinentes al logro de determinados objetivos de aprendizaje de la especialidad, para el desarrollo de competencias en sus estudiantes.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 11.3 · Evaluación para el aprendizaje EMTP en la especialidad de Agropecuaria mención Agricultura",
+        items: [
+          "Seleccionar actividades e instrumentos de evaluación para un determinado propósito y momento del proceso de enseñanza-aprendizaje de la especialidad.",
+          "Identificar criterios e indicadores de evaluación pertinentes para monitorear el logro de aprendizajes y retroalimentar a estudiantes de la especialidad.",
+          "Reconocer prácticas de retroalimentación pertinentes para el logro de aprendizajes específicos, de acuerdo con criterios y sus indicadores, en el marco de desarrollo de competencias en la especialidad.",
+          "Identificar, a partir de evidencia de evaluaciones, logros o aspectos por lograr de estudiantes frente a un determinado aprendizaje.",
+          "Seleccionar propuestas de ajustes al proceso de enseñanza-aprendizaje, coherentes con las evidencias de aprendizaje o resultados de evaluaciones en la especialidad.",
+          "Fundamentar ajustes al proceso de enseñanza-aprendizaje, en función de su pertinencia con las evidencias de resultados de evaluaciones, en un contexto específico de la especialidad.",
+        ],
+      },
+    ],
+  },
+];
+
+/** Ejes de Acuicultura (Educación Media Técnico Profesional): dominios del temario oficial 2026 del CPEIP. */
+AREAS_EBS["acuicultura-tp"] = [
+  {
+    id: "reproduccion",
+    nombre: "Reproducción de especies hidrobiológicas",
+    corto: "Reproducción",
+    descripcion:
+      "Tipos de especies hidrobiológicas cultivadas y técnicas de reproducción empleadas en acuicultura.",
+    hue: 200,
+    icono: "compass",
+    temario: [
+      {
+        titulo: "Dominio 1.1 · Tipos de especies",
+        items: [
+          "Reconocer características de los ciclos reproductivos de diferentes especies hidrobiológicas.",
+          "Identificar etapas de reproducción artificial para las distintas especies hidrobiológicas, considerando características biológicas y manejo asociado.",
+          "Seleccionar acciones para mantener las condiciones ambientales óptimas para los reproductores de distintas especies, considerando las funciones orgánicas y parámetros de cada especie.",
+          "Clasificar estadios larvales según criterios biológicos y de cultivo.",
+          "Seleccionar manejos asociados a los factores endógenos y exógenos que gatillan el proceso reproductivo en especies hidrobiológicas.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.2 · Técnicas de reproducción",
+        items: [
+          "Seleccionar técnicas que aseguran prolijidad y eficiencia en la cría de embriones y larvas, considerando puntos críticos en el desarrollo larval de las especies hidrobiológicas.",
+          "Explicar tareas de manejo (obtención y fecundación de gametos) en reproductores de especies hidrobiológicas considerando necesidades productivas.",
+          "Identificar técnicas de manejo (obtención y fecundación de gametos) en reproductores de especies hidrobiológicas considerando condiciones sanitarias (higiene-profilaxis).",
+          "Relacionar técnicas empleadas en la captación de semillas con una determinada especie, considerando ubicación geográfica y plan de manejo.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "crecimiento",
+    nombre: "Crecimiento y sanidad del cultivo",
+    corto: "Crecimiento",
+    descripcion:
+      "Operaciones de mantenimiento de cultivos, control sanitario y alimentación de especies hidrobiológicas durante su crecimiento.",
+    hue: 150,
+    icono: "flask",
+    temario: [
+      {
+        titulo: "Dominio 2.1 · Operaciones de mantenimiento de cultivos",
+        items: [
+          "Seleccionar técnicas de flotabilidad, anclaje y nudaje para la captación de semillas y fondeo de acuerdo con las especificaciones técnicas.",
+          "Identificar labores de mantenimiento primario de equipos de captación de semillas para diferentes especies hidrobiológicas.",
+          "Seleccionar materiales para la construcción de sistemas de captación de semillas y de fondeo de acuerdo con las especificaciones técnicas.",
+          "Describir componentes y equipos de instalaciones básicas de captación de semillas de diferentes especies hidrobiológicas según su funcionalidad.",
+          "Identificar tareas de mantenimiento de equipos y embarcaciones utilizadas en explotaciones acuícolas.",
+          "Identificar las funciones que permiten la operación de los equipos de telecomunicaciones más frecuentemente utilizados en las embarcaciones de cultivo.",
+          "Reconocer maniobras de navegación adecuadas para embarcaciones utilizadas en unidades de cultivo.",
+          "Seleccionar sistemas, equipos y maquinarias para la realización de labores de cultivo de especies hidrobiológicas considerando la normativa vigente.",
+          "Distinguir técnicas de desplazamiento superficial y subacuático de las labores de cultivo aplicadas en la extracción, instalación y mantenimiento de una producción acuícola, siguiendo las normas de seguridad y estándares de calidad vigentes.",
+        ],
+      },
+      {
+        titulo: "Dominio 2.2 · Control sanitario",
+        items: [
+          "Analizar protocolos de higiene y profilaxis en centros de cultivos según normativa vigente.",
+          "Relacionar características fisicoquímicas del agua con la prevalencia de enfermedades.",
+          "Identificar procedimientos para el tratamiento de enfermedades en distintas especies hidrobiológicas.",
+          "Evaluar la sintomatología de enfermedades que afectan a diversas especies hidrobiológicas.",
+          "Identificar las principales enfermedades que afectan al desarrollo de las especies hidrobiológicas en las distintas etapas de crecimiento.",
+          "Seleccionar prácticas de manejo que permiten minimizar o prevenir la ocurrencia de enfermedades en sistemas de cultivos.",
+        ],
+      },
+      {
+        titulo: "Dominio 2.3 · Alimentación",
+        items: [
+          "Identificar los requerimientos nutricionales de las distintas especies hidrobiológicas.",
+          "Seleccionar los ingredientes para la elaboración de dietas (vivas y/o inertes) de modo de suplir los requerimientos nutricionales de las distintas especies según etapa de desarrollo, sistema de cultivo y condiciones medioambientales.",
+          "Calcular la cantidad de alimento a suministrar de acuerdo con un factor de conversión establecido.",
+          "Determinar labores de manejo para la fase de engorda (selección, técnicas de alimentación, desdoble, tratamiento y muestreo) utilizando información disponible.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "cosecha",
+    nombre: "Cosecha de especies hidrobiológicas",
+    corto: "Cosecha",
+    descripcion: "Técnicas de cosecha de especies hidrobiológicas cultivadas.",
+    hue: 30,
+    icono: "warehouse",
+    temario: [
+      {
+        titulo: "Dominio 3.1 · Técnicas de cosecha",
+        items: [
+          "Identificar técnicas de preservación, embalaje, almacenamiento y despacho de productos cosechados.",
+          "Identificar labores de cosecha de distintas especies hidrobiológicas de acuerdo con un plan de manejo y normativa vigente.",
+          "Seleccionar el procedimiento de cosecha viva, según tipo de especie y normativa vigente.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "seguridad",
+    nombre: "Seguridad y medio ambiente",
+    corto: "Seguridad",
+    descripcion:
+      "Relación de la actividad acuícola con el medio ambiente, faenas de buceo y trámites asociados a la acuicultura.",
+    hue: 220,
+    icono: "shield",
+    temario: [
+      {
+        titulo: "Dominio 4.1 · Actividades de acuicultura y su relación con el medio",
+        items: [
+          "Comparar situaciones propias del contexto sociolaboral y productivo de la especialidad con la legislación ambiental vigente.",
+          "Reconocer el material fungible y dado de baja, aplicando la normativa ambiental vigente (RAMA).",
+          "Analizar impactos ambientales de la actividad acuícola, considerando su alcance territorial (local, ecoregional).",
+        ],
+      },
+      {
+        titulo: "Dominio 4.2 · Faena de buceo",
+        items: [
+          "Identificar los componentes de un equipo de buceo para labores de cultivo acuícola.",
+          "Reconocer técnicas de inmersión y descompresión propias de las actividades de buceo, de acuerdo con las especificaciones técnicas, criterios de seguridad (respecto de inmersión, mezclas de gases y tablas de descompresión, entre otras) y normativa vigente.",
+          "Distinguir tareas subacuáticas a desarrollar en profundidad de hasta 20 metros (extraer mortalidad, instalar y mantener redes y estructuras subacuáticas, etc.) de acuerdo con el plan de prevención de riesgos de la unidad de cultivo y las normas de la Autoridad Marítima.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.3 · Trámites asociados a la Acuicultura",
+        items: [
+          "Identificar instituciones y trámites para solicitar concesiones en acuicultura, según normativa vigente.",
+          "Reconocer factores que influyen en la selección de sitios adecuados para labores de Acuicultura para las diferentes especies hidrobiológicas. .",
+        ],
+      },
+    ],
+  },
+  {
+    id: "genericas",
+    nombre: "Competencias genéricas",
+    corto: "Genéricas",
+    descripcion:
+      "Sustentabilidad ambiental, disposición al trabajo y uso de TIC en la especialidad de Acuicultura.",
+    hue: 60,
+    icono: "clipboard",
+    temario: [
+      {
+        titulo: "Dominio 5.1 · Sustentabilidad ambiental en la especialidad de Acuicultura",
+        items: [
+          "Identificar principios y conceptos relativos a eficiencia energética y su aplicación en contextos laborales de su especialidad.",
+          "Identificar ejemplos de uso eficiente de recursos y materias primas en situaciones laborales de su especialidad.",
+          "Identificar buenas prácticas en el manejo de desechos y residuos en contextos laborales, evaluando el cumplimiento de protocolos y normativa ambiental, en la especialidad.",
+          "Reconocer prácticas sustentables en el contexto laboral de su especialidad y el impacto de su trabajo en el ámbito social y económico de su localidad.",
+        ],
+      },
+      {
+        titulo: "Dominio 5.2 · Disposición al trabajo en la especialidad de Acuicultura",
+        items: [
+          "Seleccionar acciones para orientar a sus estudiantes en el desarrollo de tareas prolijas y el cumplimiento de estándares de calidad en procesos propios de contextos laborales de la especialidad, de acuerdo con manuales, protocolos, orientaciones, normativas, legislación y otras fuentes pertinentes.",
+          "Identificar oportunidades de trabajo en equipo en contextos laborales que favorecen tareas, procesos, procedimientos o productos de su especialidad.",
+          "Identificar problemas que pueden tener sus estudiantes, en contextos laborales y productivos pertinentes a las funciones de la especialidad, orientando la búsqueda de alternativas o soluciones para resolverlos.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 5.3 · Uso de tecnologías de la Información y Comunicación-TIC en la especialidad de Acuicultura",
+        items: [
+          "Seleccionar diversas herramientas tecnológicas pertinentes al objetivo de aprendizaje técnico en contextos laborales de su especialidad.",
+          "Seleccionar herramientas de colaboración y comunicación en línea, de acuerdo con el propósito definido, como coordinar el trabajo en equipo, intercambiar ideas, ejercitar, modelar actividades propias de contextos laborales, en la enseñanza-aprendizaje de su especialidad.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "ensenanza",
+    nombre: "Enseñanza-aprendizaje y currículum EMTP",
+    corto: "Enseñanza",
+    descripcion:
+      "Currículum de la EMTP, estrategias de enseñanza-aprendizaje y evaluación para el aprendizaje en la especialidad.",
+    hue: 320,
+    icono: "graduation",
+    temario: [
+      {
+        titulo: "Dominio 6.1 · Currículum de EMTP en la especialidad de Acuicultura",
+        items: [
+          "Identificar en los instrumentos curriculares de la EMTP (Bases y Programas), sus fundamentos, conceptos básicos, estructura, componentes y funciones, en el marco de la enseñanza-aprendizaje de la especialidad.",
+          "Reconocer componentes del currículum a considerar en el diseño de la enseñanza (análisis didáctico) de los módulos de la especialidad.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 6.2 · Estrategias para la Enseñanza-Aprendizaje de la especialidad de Acuicultura",
+        items: [
+          "Seleccionar variadas estrategias para representar, modelar, organizar y explicar conocimientos y procedimientos en la enseñanza-aprendizaje de la especialidad, que favorezcan el desarrollo de competencias de los y las estudiantes.",
+          "Seleccionar estrategias metodológicas, actividades y/o procedimientos pertinentes a aprendizajes esperados de la especialidad.",
+          "Identificar conocimientos y habilidades previas para el logro de objetivos de aprendizaje de la especialidad.",
+          "Seleccionar estrategias pertinentes para que sus estudiantes conecten lo aprendido (conocimientos y habilidades) con nuevos aprendizajes de la especialidad.",
+          "Identificar errores comunes y dificultades recurrentes de sus estudiantes en el logro de aprendizajes específicos de la especialidad y seleccionar estrategias para abordarlas.",
+          "Reconocer en diversas interacciones pedagógicas, formas precisas y rigurosas de responder consultas, presentar conocimientos y procedimientos, utilizando los conceptos técnicos de la especialidad, de manera pertinente.",
+          "Seleccionar recursos pertinentes al logro de determinados objetivos de aprendizaje de la especialidad, para el desarrollo de competencias en sus estudiantes.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 6.3 · Evaluación para el aprendizaje EMTP en la especialidad de Acuicultura",
+        items: [
+          "Seleccionar actividades e instrumentos de evaluación para un determinado propósito y momento del proceso de enseñanza-aprendizaje de la especialidad.",
+          "Identificar criterios e indicadores de evaluación pertinentes para monitorear el logro de aprendizajes y retroalimentar a estudiantes de la especialidad.",
+          "Reconocer prácticas de retroalimentación pertinentes para el logro de aprendizajes específicos, de acuerdo con criterios y sus indicadores, en el marco de desarrollo de competencias en la especialidad.",
+          "Identificar, a partir de evidencia de evaluaciones, logros o aspectos por lograr de estudiantes frente a un determinado aprendizaje.",
+          "Seleccionar propuestas de ajustes al proceso de enseñanza-aprendizaje, coherentes con las evidencias de aprendizaje o resultados de evaluaciones en la especialidad.",
+          "Fundamentar ajustes al proceso de enseñanza-aprendizaje, en función de su pertinencia con las evidencias de resultados de evaluaciones, en un contexto específico de la especialidad.",
+        ],
+      },
+    ],
+  },
+];
+
 /**
  * Ejes de las pruebas de Educación Especial. Siguen los cuatro subdominios del temario oficial 2026 del
  * CPEIP, que son los mismos para las siete especialidades: fundamentos, normativa, caracterización y
