@@ -64,15 +64,13 @@ describe("Specialty content", () => {
                 ? 2021 // Química Industrial: años restantes en carga progresiva.
                 : prefijo === "tsh"
                   ? 2019 // Servicios de Hotelería: años restantes en carga progresiva.
-                  : prefijo === "top"
-                    ? 2020 // Operaciones Portuarias: años restantes en carga progresiva.
-                    : prefijo === "tmo"
-                      ? 2021 // Montaje Industrial: años restantes en carga progresiva.
-                      : prefijo === "tdt"
-                        ? 2020 // Dibujo Técnico: años restantes en carga progresiva.
-                        : prefijo === "ttn"
-                          ? 2020 // Tripulante de Naves Mercantes: años restantes en carga progresiva.
-                          : 2024,
+                  : prefijo === "tmo"
+                    ? 2021 // Montaje Industrial: años restantes en carga progresiva.
+                    : prefijo === "tdt"
+                      ? 2020 // Dibujo Técnico: años restantes en carga progresiva.
+                      : prefijo === "ttn"
+                        ? 2020 // Tripulante de Naves Mercantes: años restantes en carga progresiva.
+                        : 2024,
       );
       expect(c.specialty?.resumen).toEqual({
         preguntas: c.puntuables.length,
