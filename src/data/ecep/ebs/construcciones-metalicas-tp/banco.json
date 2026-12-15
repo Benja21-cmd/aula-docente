@@ -4614,5 +4614,755 @@
       "742,50 kg.",
       "1.605 kg. Construcciones Metálicas Educación Media Técnico Profesional Nombres y apellidos: Código Forma: de sala:"
     ]
+  },
+  {
+    "id": "tcm-2021-01",
+    "y": 2021,
+    "a": "soldadura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-01.webp"],
+    "s": "Observe la siguiente imagen de una placa soldada. ¿A qué tipo de unión corresponde la soldadura presentada?",
+    "o": ["A tope.", "Esquina.", "Traslape.", "De canto."]
+  },
+  {
+    "id": "tcm-2021-02",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-02.webp"],
+    "s": "Observe el siguiente detalle de plancha de anclaje. Según la imagen anterior, ¿cuál es el detalle del corte 3-3?",
+    "o": ["Alternativa A.", "Alternativa B.", "Alternativa C.", "Alternativa D."]
+  },
+  {
+    "id": "tcm-2021-03",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-03.webp"],
+    "s": "Observe la siguiente imagen de un detalle estructural (unión de dos vigas TS120x100x3/8 con planchas de unión perforadas y conectores metálicos). ¿A qué corresponde la representación planimétrica de este detalle estructural?",
+    "o": [
+      "Encuentro de pilares en unión losa.",
+      "Encuentro entre vigas con conectores metálicos.",
+      "Encuentro de costaneras con conectores metálicos.",
+      "Encuentro de pilares de amarre con conectores metálicos."
+    ]
+  },
+  {
+    "id": "tcm-2021-04",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-04.webp"],
+    "s": "Observe la siguiente vista de una estructura: una placa PL 400x350x12 con 8 perforaciones de 3/4\" de diámetro. ¿A qué vista corresponde la imagen anterior?",
+    "o": [
+      "Detalle pilar P1.",
+      "Placa base pilar.",
+      "Detalle de montaje.",
+      "Placa de anclaje diagonal."
+    ]
+  },
+  {
+    "id": "tcm-2021-05",
+    "y": 2021,
+    "a": "soldadura",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-05.webp"],
+    "s": "Observe la siguiente imagen: una línea con un quiebre a 45° que termina en una flecha, y a la derecha una línea horizontal cruzada por una vertical con un arco (semicírculo) dibujado sobre ella. ¿A qué técnica de unión de soldadura corresponde la nomenclatura anterior?",
+    "o": [
+      "Unión tipo filete.",
+      "Unión a tope–sin bisel.",
+      "Unión a tope–doble bisel.",
+      "Unión de un elemento plano y otro cilíndrico."
+    ]
+  },
+  {
+    "id": "tcm-2021-06",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-06.webp"],
+    "s": "Observe la siguiente figura: una placa rectangular con una perforación de 5 mm de diámetro marcada en su centro. Para perforar la placa que se muestra en la figura anterior, ¿cuál es la primera herramienta que se debe utilizar?",
+    "o": ["El granete.", "El escariador.", "La broca metálica.", "La punta de trazar."]
+  },
+  {
+    "id": "tcm-2021-07",
+    "y": 2021,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-07.webp"],
+    "s": "Para cortar placas de acero de 200 x 500 x 6 mm, con la mayor precisión y sin dañar el material, ¿cuál es la herramienta de corte más recomendada?",
+    "o": ["Plasma.", "Oxicorte.", "Guillotina.", "Esmeril angular."]
+  },
+  {
+    "id": "tcm-2021-08",
+    "y": 2021,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-08.webp"],
+    "s": "En el ejercicio práctico asociado a soldaduras es indispensable prevenir accidentes inherentes a “quemaduras”. ¿Cuál es el principal EPP para salvaguardar los pies?",
+    "o": [
+      "Rodilleras recubiertas.",
+      "Zapatos de seguridad.",
+      "Aislación térmica.",
+      "Polainas cuero."
+    ]
+  },
+  {
+    "id": "tcm-2021-09",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-09.webp"],
+    "s": "Observe el siguiente cuadro de especificaciones: Cuadro Perfiles — Designación: Perfil IPE 100, Cantidad: 20, Material: A 37-24 ES. ¿Qué perfil se indica en el cuadro anterior?",
+    "o": ["Perfil canal.", "Perfil ángulo.", "Perfil doble T.", "Perfil costanera."]
+  },
+  {
+    "id": "tcm-2021-10",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-10.webp"],
+    "s": "La norma para aceros estructurales American Society Testing and Materials (ASTM) determina la aplicación o ámbito de empleo. ¿A qué especificación corresponde la nomenclatura A36?",
+    "o": [
+      "Especificación para pernos estructurales.",
+      "Especificación para acero estructural al carbono.",
+      "Especificación para planchas de aceros templados.",
+      "Especificación para acero al carbono de baja resistencia."
+    ]
+  },
+  {
+    "id": "tcm-2021-11",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-11.webp"],
+    "s": "En una planta de tratamientos de agua, se debe mejorar un circuito de 2\" de diámetro que se ha corroído por productos químicos. El cliente quiere mejorar definitivamente el problema. ¿Cuál de los siguientes materiales propuestos es el más adecuado para lograr la mejora?",
+    "o": [
+      "Tubo o cañería de acero dulce.",
+      "Tubo o cañería de acero inoxidable.",
+      "Tubo o cañería de acero al carbono.",
+      "Tubo o cañería de acero galvanizado."
+    ]
+  },
+  {
+    "id": "tcm-2021-12",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-12.webp"],
+    "s": "Observe la siguiente figura: una placa con dos perforaciones alineadas verticalmente, indicadas con hilo M24x3. Para fabricar roscas métricas de 24 mm de diámetro y paso de 3 mm, ¿qué diámetro de agujero se debe realizar?",
+    "o": ["17,5 mm", "19,5 mm", "20 mm", "21 mm"]
+  },
+  {
+    "id": "tcm-2021-13",
+    "y": 2021,
+    "a": "soldadura",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-13.webp"],
+    "s": "Para optimizar tiempos, ¿cuál de los siguientes procedimientos de corte debe ser utilizado para segmentar una plancha de 20 mm de espesor?",
+    "o": ["Esmeril angular.", "Sierra manual.", "Guillotina.", "Plasma."]
+  },
+  {
+    "id": "tcm-2021-14",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-14.webp"],
+    "s": "Observe la siguiente figura: dos perforaciones 2-Ø18 separadas por 40 mm cada una, marcadas p31 y 2-p88, con líneas de contorno visibles y una línea segmentada que representa el perfil tubular oculto detrás. ¿Qué especificación se grafica en la línea segmentada?",
+    "o": ["Contornos ocultos.", "Contorno vistoso.", "Línea de cota.", "Límite."]
+  },
+  {
+    "id": "tcm-2021-15",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-15.webp"],
+    "s": "Observe el siguiente cuadro de especificaciones técnicas de un plano con cajetín que incluye un símbolo de proyección (cono truncado dentro de un círculo). Según estas especificaciones técnicas, ¿a qué sistema de representación corresponde el plano?",
+    "o": ["De cuarto diedro.", "De tercer diedro.", "De primer diedro.", "De segundo diedro."]
+  },
+  {
+    "id": "tcm-2021-16",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-16.webp"],
+    "s": "¿Qué acción de mantenimiento se debe realizar a una soldadora de plasma?",
+    "o": [
+      "Revisión de la fuente de poder.",
+      "Revisión del sistema electrónico.",
+      "Revisión del sistema de gas en mangueras.",
+      "Revisión del terminal del refrigerante y la antorcha."
+    ]
+  },
+  {
+    "id": "tcm-2021-17",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-17.webp"],
+    "s": "La representación en corte de partes y piezas en el dibujo técnico es muy utilizada en los planos de proyectos normalizados. ¿Para qué serán útiles estas representaciones durante la ejecución del proyecto?",
+    "o": [
+      "Para destacar las vistas de la estructura.",
+      "Para proyectar la sección de los materiales.",
+      "Para ajustar la representación en el formato.",
+      "Para mostrar y aclarar detalles que no son visibles."
+    ]
+  },
+  {
+    "id": "tcm-2021-18",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-18.webp"],
+    "s": "Un mantenimiento planificado mejora la productividad, reduce los costos de mantenimiento en un 30% y alarga la vida de la maquinaria y equipos hasta en un 50%. ¿Cuál es el porcentaje asociado al indicador “mejora la productividad”?",
+    "o": ["50%", "25%", "75%", "45%"]
+  },
+  {
+    "id": "tcm-2021-19",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-19.webp"],
+    "s": "¿Qué procedimiento se debe ejecutar para realizar una revisión preventiva a las Bancadas de un torno paralelo?",
+    "o": ["Medir planitud.", "Medir vibraciones.", "Medir aislamiento.", "Medir excentricidad."]
+  },
+  {
+    "id": "tcm-2021-20",
+    "y": 2021,
+    "a": "soldadura",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-20.webp"],
+    "s": "Los golpes de ariete que se producen en una caldera o máquina de vapor al iniciar el suministro pueden crear fracturas en los circuitos, especialmente, en las soldaduras de las tuberías. ¿Qué elementos son imprescindibles de considerar en la construcción del sistema para evitar lo anterior?",
+    "o": [
+      "Soportes anclados.",
+      "Juntas de dilatación.",
+      "Descansos de tuberías.",
+      "Revestimientos externos."
+    ]
+  },
+  {
+    "id": "tcm-2021-21",
+    "y": 2021,
+    "a": "soldadura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-21.webp"],
+    "s": "Observe la siguiente figura: un símbolo de soldadura con línea de referencia marcada T hacia la izquierda, L-P sobre la línea, una bandera (indicador de soldadura en terreno) y un círculo (indicador de soldadura a todo alrededor) en la cola de la flecha. En la figura anterior, ¿cuál es el significado de la letra T?",
+    "o": [
+      "Indica un proceso u otra referencia indicada en el plano.",
+      "Número de puntos, distancia entre puntos en una recta.",
+      "Específica la longitud del cordón de soldadura.",
+      "Indica la medida de la soldadura en chaflán."
+    ]
+  },
+  {
+    "id": "tcm-2021-22",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-22.webp"],
+    "s": "Si un esmeril angular presenta ruidos y vibraciones, ¿qué tipo de falla presenta esta herramienta?",
+    "o": [
+      "Desgaste del inducido.",
+      "Desgaste de rodamientos.",
+      "Desgaste de los carbones.",
+      "Desgaste del botón del trabador de disco."
+    ]
+  },
+  {
+    "id": "tcm-2021-23",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-23.webp"],
+    "s": "Observe la siguiente imagen de un eje estructural con un diámetro de Ø25 (tolerancia +0,00/-0,01) en una longitud de 55 mm (tolerancia 0,00/-2,00), vista lateral. ¿Cuál es el instrumento más adecuado para medir el eje?",
+    "o": ["Alesómetro.", "Micrómetro.", "Comparador.", "Pie de metro."]
+  },
+  {
+    "id": "tcm-2021-24",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-24.webp"],
+    "s": "Una vez que dos piezas estructurales estén soldadas a tope con SMAW y con aporte 6011, ¿a cuál de los siguientes mecanizados debe ser sometida la soldadura en terreno, para aplanar la superficie del cordón?",
+    "o": ["Pulido.", "Fresado.", "Desbaste.", "Refrentado."]
+  },
+  {
+    "id": "tcm-2021-25",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-25.webp"],
+    "s": "Se requiere fabricar ángulos de 50 x 50 x 2 mm en una plegadora. ¿Cuál de las siguientes opciones corresponde al desarrollo de la plancha a doblar en la plegadora?",
+    "o": ["96 mm.", "98 mm.", "100 mm.", "102 mm."]
+  },
+  {
+    "id": "tcm-2021-26",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-26.webp"],
+    "s": "Se mide el diámetro de las perforaciones de placas de anclaje que llevarán pernos de 24 mm de diámetro. Según norma de tolerancia, ¿cuál es el diámetro correcto que deben tener las perforaciones?",
+    "o": ["34 mm", "39 mm", "45 mm", "48 mm"]
+  },
+  {
+    "id": "tcm-2021-27",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-27.webp"],
+    "s": "¿Cuál es la dimensión en pulgadas de una perforación de 13 mm?",
+    "o": ["3/4 in", "1/2 in", "0,511 in", "13 in"]
+  },
+  {
+    "id": "tcm-2021-28",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-28.webp"],
+    "s": "Observe la siguiente imagen que corresponde a un anillo estructural con cotas ØB 50,10 (+0,02/-0,00), ØA 43,70 (+0,05/-0,00), C 5,50 (±0,13). ¿Cuál es la medición aceptable para la dimensión A que se muestra en la imagen anterior?",
+    "o": ["43,65.", "43,71.", "43,80.", "44,20."]
+  },
+  {
+    "id": "tcm-2021-29",
+    "y": 2021,
+    "a": "soldadura",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-29.webp"],
+    "s": "Se requiere cortar placas de acero de 300 x 300 mm con una tolerancia permitida de +/- 5 mm. ¿Cuál de las siguientes opciones cumple con dicha especificación?",
+    "o": ["295 x 307 mm", "297 x 302 mm", "300 x 294 mm", "306 x 300 mm"]
+  },
+  {
+    "id": "tcm-2021-30",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-30.webp"],
+    "s": "En el plano de una estructura metálica fabricada en USA se especifican las cotas del perímetro requerido para un montaje. El terreno debe tener 65'-7\" x 60'-8\". ¿Cuál de las siguientes opciones corresponde a las cotas en metros?",
+    "o": ["20 m x 18,5 m", "21 m x 18,1 m", "19,5 m x 17 m", "18,3 m x 15,5 m"]
+  },
+  {
+    "id": "tcm-2021-31",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-31.webp"],
+    "s": "Observe la siguiente imagen de un soporte estructural (perfil en L de 300x500x10 mm con soldadura 6011 filete 5x5). ¿Cuál es el proceso de corte y soldadura más adecuado para fabricar esta pieza?",
+    "o": [
+      "Oxicorte y soldadura MIG.",
+      "Oxicorte y soldadura SMAW.",
+      "Esmeril angular y soldadura TIG.",
+      "Esmeril angular y soldadura MIG."
+    ]
+  },
+  {
+    "id": "tcm-2021-32",
+    "y": 2021,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-32.webp"],
+    "s": "Para nivelar la estructura de una máquina envasadora de alimentos se requiere fabricar 20 arandelas de acero inoxidable AISI-304 de 8\" exterior x 2\" interior x 1/4\" de espesor y tolerancia de ± 1/16\". Dadas las características, se ha decidido cortar desde trozo de plancha. ¿Cuál es la opción correcta para ejecutar el corte según las especificaciones?",
+    "o": ["Esmeril.", "Oxígeno.", "Plasma.", "Arco."]
+  },
+  {
+    "id": "tcm-2021-33",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-33.webp"],
+    "s": "Observe la siguiente figura: un pasador con un chavetero de 20x20 mm a 50 mm del extremo, con un radio de acuerdo de 10 r. Se requiere fabricar el pasador que se muestra en la figura. ¿Qué proceso de mecanizado se debe realizar para la fabricación del chavetero?",
+    "o": ["Fresado.", "Torneado.", "Taladrado.", "Brochado."]
+  },
+  {
+    "id": "tcm-2021-34",
+    "y": 2021,
+    "a": "cubicacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-34.webp"],
+    "s": "Observe la siguiente figura: una placa de unión 5 Pl 200*300*5 soldada entre dos perfiles. Según la NCh 353, para cubicar la cantidad de material necesario en la fabricación de las placas de unión de la figura anterior, ¿cuántos kilos de plancha de acero se necesitan?",
+    "o": ["2,355 kg", "11,775 kg", "12 kg", "15 kg"]
+  },
+  {
+    "id": "tcm-2021-35",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-35.webp"],
+    "s": "Se debe remplazar un tramo de cañería de Ø5\" x 150\" de largo. La orden de trabajo especifica el material exigido para efectuar la reparación como: ASTM A106 SCH-40. ¿Cuál de las siguientes lecturas es correcta?",
+    "o": [
+      "Cañería de acero soldada-espesor de pared.",
+      "Cañería de acero sin costura-espesor de pared.",
+      "Cañería de acero galvanizada-espesor de pared.",
+      "Cañería de acero con costura-espesor de pared."
+    ]
+  },
+  {
+    "id": "tcm-2021-36",
+    "y": 2021,
+    "a": "diseno",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-36.webp"],
+    "s": "Para verificar la precisión en el diámetro nominal de una partida de remaches cuya tolerancia es de ± 0,1 mm, ¿cuál de los siguientes instrumentos de medición debe utilizarse?",
+    "o": ["Goniómetro.", "Flexómetro.", "Pie de metro.", "Circómetro."]
+  },
+  {
+    "id": "tcm-2021-37",
+    "y": 2021,
+    "a": "soldadura",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-37.webp"],
+    "s": "Observe la siguiente imagen: un símbolo de soldadura con bandera (soldadura en terreno) y círculo (soldadura a todo alrededor) en la unión de un perfil vertical achurado con una placa base achurada. ¿A qué corresponde la simbología de la imagen anterior?",
+    "o": [
+      "Soldadura a todo alrededor.",
+      "Soldadura ejecutada en terreno.",
+      "Soldadura ejecutada en terreno y en solo bisel.",
+      "Soldadura ejecutada en terreno y a todo alrededor."
+    ]
+  },
+  {
+    "id": "tcm-2021-38",
+    "y": 2021,
+    "a": "soldadura",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-38.webp"],
+    "s": "Se requiere realizar una unión soldada entre dos piezas de acero con soldadura MIG. ¿Qué gas de protección se necesita para realizar dicha soldadura?",
+    "o": ["Argón.", "Oxígeno.", "Acetileno.", "Dióxido de carbono."]
+  },
+  {
+    "id": "tcm-2021-39",
+    "y": 2021,
+    "a": "soldadura",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-39.webp"],
+    "s": "Los trabajos de preparación de tratamientos superficiales están normalizados por varias asociaciones internacionales, siendo una de las más difundidas la norma americana SSPC, la que define en cada categoría los distintos procedimientos requeridos para realizar un correcto tratamiento y limpieza de la superficie. De acuerdo a lo anterior, ¿qué significa SSPC – SP2?",
+    "o": [
+      "Decapado químico.",
+      "Granallado industrial.",
+      "Limpieza con chorro abrasivo.",
+      "Limpieza con herramientas manuales, raspado y cepillado."
+    ]
+  },
+  {
+    "id": "tcm-2021-40",
+    "y": 2021,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-40.webp"],
+    "s": "La Ley N° 16 744 orientada a la prevención de riesgos y accidentes laborales indica el tipo de condiciones que debemos tener para la ejecución de un trabajo. ¿Qué tipo de insumo o material proporciona un peligro inminente en un taller metalmecánico?",
+    "o": ["Solventes.", "Guaipe.", "Discos.", "Lijas."]
+  },
+  {
+    "id": "tcm-2021-41",
+    "y": 2021,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-41.webp"],
+    "s": "¿En qué consiste el procedimiento de galvanizado que recubre piezas de acero?",
+    "o": [
+      "Pintar la pieza metálica con zinc fundido.",
+      "Realizar una aleación metálica de acero y zinc.",
+      "Sumergir la pieza metálica en zinc fundido.",
+      "Recubrir la pieza metálica en una plancha de zinc."
+    ]
+  },
+  {
+    "id": "tcm-2021-42",
+    "y": 2021,
+    "a": "soldadura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-42.webp"],
+    "s": "Durante el diseño de una estructura es muy importante detallar y especificar el tipo de unión y de ajuste de los elementos que se emplearán para las conexiones de sus módulos. Si es apernada se refiere al diámetro de los pernos. De acuerdo con la norma chilena (NCh 428), ¿cuál es la tolerancia admisible, si se requieren pernos calibrados?",
+    "o": ["± 0,5 mm", "±1 mm", "±1,5 mm", "±0,8 mm"]
+  },
+  {
+    "id": "tcm-2021-43",
+    "y": 2021,
+    "a": "soldadura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-43.webp"],
+    "s": "Se requiere realizar un tratamiento de pintura a una estructura metálica, considerando anticorrosivo y pintura de acabado. ¿Qué método de medición de espesor se debe utilizar para la pintura en seco?",
+    "o": [
+      "Método de medición con sonda.",
+      "Método de medición con rulina.",
+      "Método de medición con rayador.",
+      "Método de medición con psicrómetro."
+    ]
+  },
+  {
+    "id": "tcm-2021-44",
+    "y": 2021,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-44.webp"],
+    "s": "Según la Norma Americana, para cumplir con la exigencia de acabado superficial, ¿qué sigla especifica metal blanco en un acero al carbono?",
+    "o": ["SSPC-SP 2", "SSPC-SP 1", "SSPC-SP 5", "SSPC-SP 3"]
+  },
+  {
+    "id": "tcm-2021-45",
+    "y": 2021,
+    "a": "cubicacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-45.webp"],
+    "s": "Según especificaciones técnicas, se necesita cubrir una techumbre de 10 m de largo con una pendiente de 30% y una luz total de 6 m, con planchas de zinc ondulado de 0,35 x 851 x 2 000 mm con traslape de 8,9 cm. ¿Cuántas planchas se requieren para cumplir con este objetivo?",
+    "o": ["40", "48", "56", "60"]
+  },
+  {
+    "id": "tcm-2021-46",
+    "y": 2021,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-46.webp"],
+    "s": "Chile durante la última década se ha desafiado por incorporar las energías renovables a la matriz energética para lograr una mayor representatividad de ellas. Frente a este desafío, ¿cuál sería una desventaja de la energía geotérmica?",
+    "o": [
+      "Ocupa grandes extensiones de terreno.",
+      "Necesita de un lugar seguro para su almacenamiento.",
+      "Representa un peligro para la fauna de aves de la zona.",
+      "Tiene riesgo de contaminación de aguas con metales tóxicos."
+    ]
+  },
+  {
+    "id": "tcm-2021-47",
+    "y": 2021,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-47.webp"],
+    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013). ¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
+    "o": [
+      "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
+      "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
+      "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
+      "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
+    ]
+  },
+  {
+    "id": "tcm-2021-48",
+    "y": 2021,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-48.webp"],
+    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación\". Basado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos. Según la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
+    "o": [
+      "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
+      "Implementar un banco de préstamo de textos escolares para todos los niveles.",
+      "Asociarse con el servicio técnico de la ciudad para reparar los equipos del liceo.",
+      "Generar un banco de materiales que sea compartido por todo el curso, en vez de que se haga por estudiante."
+    ]
+  },
+  {
+    "id": "tcm-2021-49",
+    "y": 2021,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-49.webp"],
+    "s": "Un docente sale en su hora de colación a pagar unas cuentas, y además aprovecha este tiempo para almorzar con un amigo. Cuando decide regresar al colegio, se da cuenta que está más de media hora atrasado. Por lo que se va corriendo y sufre un accidente en el trayecto; llama al jefe de UTP quien le indica que realice la denuncia y se dirija a la mutual más cercana. Se dirige directamente a la mutual, donde relata los hechos y es atendido, pero le informan que su seguro fue rechazado y que debe pagar la atención médica. Según lo establecido en la normativa sobre accidentes laborales, ¿cuál de las siguientes situaciones generó el rechazo del pago del seguro?",
+    "o": [
+      "Realizar trámites en horario de trabajo.",
+      "Duración del trayecto superior al habitual.",
+      "No contar con el parte policial del accidente.",
+      "Comer fuera de las dependencias de la empresa."
+    ]
+  },
+  {
+    "id": "tcm-2021-50",
+    "y": 2021,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-50.webp"],
+    "s": "Luego de un sismo de alta magnitud, se informa alerta de tsunami en una localidad costera. Según las recomendaciones de la ONEMI frente a una alerta de tsunami, ¿qué acción deben realizar los encargados de seguridad de un establecimiento educacional que esté ubicado en esta localidad?",
+    "o": [
+      "Instruir el retorno de los estudiantes a sus hogares.",
+      "Conducir a los estudiantes al punto de encuentro familiar.",
+      "Conducir a los estudiantes al área segura definida por la autoridad.",
+      "Dirigir a los estudiantes hacia un área en altura en el establecimiento."
+    ]
+  },
+  {
+    "id": "tcm-2021-51",
+    "y": 2021,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-51.webp"],
+    "s": "Observe la siguiente señalética: un círculo con una barra diagonal (prohibición) sobre el pictograma de una persona corriendo hacia una puerta de salida. Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
+    "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."]
+  },
+  {
+    "id": "tcm-2021-52",
+    "y": 2021,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-52.webp"],
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo. ¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "o": [
+      "Un tablero virtual para compartir enlaces como Symbaloo.",
+      "Una aplicación para hacer lluvias de ideas como Stormboard.",
+      "Un servicio de almacenamiento de datos en línea como Google Drive.",
+      "Un sitio para intercambiar opiniones de forma visual como Marqueed."
+    ]
+  },
+  {
+    "id": "tcm-2021-53",
+    "y": 2021,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-53.webp"],
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "o": [
+      "Ejecutar un diagnóstico escolar.",
+      "Efectuar una contextualización curricular.",
+      "Formalizar el proceso de gestión curricular.",
+      "Realizar un análisis comprensivo del currículum."
+    ]
+  },
+  {
+    "id": "tcm-2021-54",
+    "y": 2021,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-54.webp"],
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿qué acción de los docentes corresponde a un nivel micro de la gestión curricular?",
+    "o": [
+      "Realizar la contextualización didáctica.",
+      "Definir indicadores de calidad educativa.",
+      "Elaborar planes y programas propios del establecimiento.",
+      "Diseñar proyectos de mejoramiento educativo para el liceo."
+    ]
+  },
+  {
+    "id": "tcm-2021-55",
+    "y": 2021,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-55.webp"],
+    "s": "Según lo establecido en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿en cuál de las siguientes acciones implementadas por un establecimiento se está aplicando el principio curricular de pertinencia?",
+    "o": [
+      "Priorización de la implementación de determinados módulos del programa siguiendo el PEI.",
+      "Organización de los módulos desde lo más introductorio a lo más cercano al mundo productivo.",
+      "Elaboración de un proyecto de articulación con un centro de formación técnica de nivel superior.",
+      "Análisis de la coherencia entre las demandas de los estudiantes y las necesidades del entorno productivo."
+    ]
+  },
+  {
+    "id": "tcm-2021-56",
+    "y": 2021,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-56.webp"],
+    "s": "Lea la siguiente competencia laboral: Desarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico. ¿A qué dimensión de la competencia corresponde la parte subrayada (\"adaptándose a un contexto cambiante, integral y sistémico\")?",
+    "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."]
+  },
+  {
+    "id": "tcm-2021-57",
+    "y": 2021,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-57.webp"],
+    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
+    "o": [
+      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
+      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
+      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
+      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
+    ]
+  },
+  {
+    "id": "tcm-2021-58",
+    "y": 2021,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-58.webp"],
+    "s": "El docente de una especialidad de EMTP decide trabajar un aprendizaje del módulo común de Emprendimiento y empleabilidad. En clase, comunica a los estudiantes que, reunidos en grupos, deberán elaborar una propuesta para crear una organización sindical. Les indica que será un proyecto que realizarán durante todo un mes, de manera que tendrán tiempo para revisar las normativas correspondientes, consultar a trabajadores sus experiencias al respecto y elaborar una propuesta acorde al contexto laboral que elijan. Considerando el tipo de evidencia que tendrá que obtener el docente del proceso realizado por los estudiantes, ¿cuál sería el instrumento de evaluación más adecuado para aplicar?",
+    "o": [
+      "Entrevista oral.",
+      "Pauta de cotejo.",
+      "Cuestionario escrito.",
+      "Prueba de conocimientos."
+    ]
+  },
+  {
+    "id": "tcm-2021-59",
+    "y": 2021,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-59.webp"],
+    "s": "Un liceo que imparte distintas especialidades de EMTP, decide realizar consultas al sector productivo local y regional para contextualizar los objetivos de aprendizaje que se plantean en las Bases Curriculares. Respecto de la contextualización, ¿cuál es la información que puede aportar el sector productivo en estas consultas?",
+    "o": [
+      "Sobre los recursos de enseñanza que ofrece el entorno productivo del establecimiento.",
+      "Sobre las habilidades que deben desarrollar los estudiantes para ingresar a trabajar en una empresa local.",
+      "Sobre los desafíos que enfrenta la comunidad y a los que los estudiantes pueden aportar con sus conocimientos.",
+      "Sobre el equipamiento que requiere el establecimiento para desarrollar sus procesos de enseñanza aprendizaje."
+    ]
+  },
+  {
+    "id": "tcm-2021-60",
+    "y": 2021,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2021-60.webp"],
+    "s": "Según las sugerencias establecidas en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál de las siguientes acciones forma parte del análisis didáctico de los módulos?",
+    "o": [
+      "Seleccionar los objetivos genéricos que se vinculan con los aprendizajes esperados a trabajar.",
+      "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar.",
+      "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
+      "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
+    ]
   }
 ]
