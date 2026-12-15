@@ -39,6 +39,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 338, desde: 2018, hasta: 2024, ejes: 9 },
   },
   {
+    id: "atencion-parvulos-tp",
+    name: "Atención de Párvulos",
+    short: "At. Párvulos",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 360, desde: 2017, hasta: 2024, ejes: 5 },
+  },
+  {
     id: "contabilidad-tp",
     name: "Contabilidad",
     short: "Contabilidad",

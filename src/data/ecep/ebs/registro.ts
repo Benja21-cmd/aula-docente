@@ -16,6 +16,14 @@ export interface EbsInfo {
 }
 
 export const EBS: EbsInfo[] = [
+  {
+    id: "atencion-parvulos-tp",
+    slug: "atencion-parvulos-tp",
+    prefijo: "tap",
+    explicaciones: false,
+    avisoPruebas:
+      "Faltan 2022 y 2023: los PDF de esas pruebas no traen texto extraíble (preguntas renderizadas como imagen completa) y quedan pendientes de una carga manual.",
+  },
   { id: "electricidad-tp", slug: "electricidad-tp", prefijo: "tel", explicaciones: true },
   { id: "electronica-tp", slug: "electronica-tp", prefijo: "tec", explicaciones: true },
   { id: "alimentos-tp", slug: "alimentos-tp", prefijo: "tal", explicaciones: true },
@@ -58,7 +66,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "tcn",
     explicaciones: true,
     avisoPruebas:
-      "Por ahora solo está cargada la prueba 2017. El resto de los años se agregará más adelante.",
+      "Por ahora están cargadas las pruebas 2017 y 2018. El resto de los años se agregará más adelante.",
   },
   { id: "lenguaje-basica", slug: "lenguaje", prefijo: "ebl", explicaciones: true },
   { id: "matematica-basica", slug: "matematica", prefijo: "ebm", explicaciones: true },
