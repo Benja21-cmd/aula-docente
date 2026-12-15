@@ -264,7 +264,7 @@ export const EBS: EbsInfo[] = [
     id: "discapacidad-visual",
     slug: "discapacidad-visual",
     prefijo: "edv",
-    explicaciones: false,
+    explicaciones: true,
   },
   {
     id: "discapacidad-multiple",
