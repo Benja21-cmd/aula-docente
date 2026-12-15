@@ -4383,5 +4383,659 @@
       "Contar con remanente de crédito fiscal por dos periodos como mínimo originado por la compra de activo fijo de acuerdo al artículo 27 bis DL 825; el plazo que tiene el SII para pronunciarse es de 20 días."
     ],
     "v": "ok"
+  },
+  {
+    "id": "tcn-2023-01",
+    "y": 2023,
+    "n": 1,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-01.webp"],
+    "s": "Un docente en clases conversa con sus estudiantes sobre el manejo de residuos de papel en la oficina, destacando la importancia del reciclaje y reutilización del papel y cartón para reducir la huella de carbono de la organización.\n\n¿Cuál de las siguientes acciones corresponde a una práctica correcta de reciclaje del papel, según la norma NCh 3322:2013?",
+    "o": [
+      "Trizar el papel acumulado para ser enviado a empresas de reciclaje.",
+      "Reunir el papel de cocina, servilletas usadas o cajas de comida en contenedor de color café.",
+      "Acopiar el papel y cajas de cartón en un contenedor claramente rotulado de color azul.",
+      "Separar y acopiar en contenedor de color amarillo, papel y cajas de cartón de acuerdo con tipos de usos, por ejemplo caja de embalaje o tamaño de papel."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-02",
+    "y": 2023,
+    "n": 2,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-02.webp"],
+    "s": "Un docente trabaja con sus estudiantes un conjunto de medidas tendientes a mejorar la eficiencia energética en oficinas, con el fin de reducir el consumo de energía en los recintos.\n\n¿Cuál de las siguientes medidas aplicables en este contexto contribuye a la eficiencia energética?",
+    "o": [
+      "Cambiar pantallas y monitores de OLED a QLED.",
+      "Utilizar artefactos electrónicos de oficina con certificación SEC.",
+      "Ventilar las oficinas mediante la apertura de ventana ante altas temperaturas.",
+      "Mantener encendido el aire acondicionado a una temperatura constante de 21°C."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-03",
+    "y": 2023,
+    "n": 3,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-03.webp"],
+    "s": "Para explicar el concepto de eficiencia energética y su aplicación en el mundo laboral, una docente decide presentar a sus estudiantes ejemplos de acciones y/o configuraciones que se puedan aplicar en el uso de los equipos computacionales durante la jornada de trabajo.\n\n¿Cuál de las siguientes acciones permite a la docente ejemplificar una contribución a la eficiencia energética al usar equipos computacionales?",
+    "o": [
+      "Utilizar protector de pantalla.",
+      "Posicionar el equipo donde haya buena ventilación.",
+      "Disminuir el uso de aplicaciones mientras se trabaja.",
+      "Ajustar el equipo para suspender la pantalla si se mantiene inactivo."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-04",
+    "y": 2023,
+    "n": 4,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-04.webp"],
+    "s": "Una docente tiene planificado ejercitar con su curso el cálculo del seguro de cesantía. Para eso, organiza grupos y les entrega casos de trabajadores con distintas características en la contratación, diferentes años de antigüedad y diversos tipos de contratos. Cuando sus estudiantes presentan los resultados obtenidos, la docente verifica que realizan el mismo cálculo para todos los trabajadores.\n\n¿Qué recomendación les puede entregar la docente para que realicen correctamente el procedimiento?",
+    "o": [
+      "Les pido que intercambien sus casos, revisen los ítemes que consideraron los demás grupos y comenten sobre los resultados obtenidos y el procedimiento realizado.",
+      "Les sugiero que revisen nuevamente los casos entregados en la clase, en particular respecto de la antigüedad de cada trabajador, y luego verifiquen los cálculos que realizaron.",
+      "Previo a la resolución del ejercicio, les sugiero mirar los porcentajes que corresponde pagar tanto al empleador como al trabajador para el seguro de cesantía, y verifiquen si los aplicaron en el ejercicio.",
+      "Antes de continuar con el ejercicio, les recomiendo que revisen lo que estipula la normativa laboral sobre las consideraciones para calcular el seguro de cesantía y lo comparen con el procedimiento que hicieron."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-05",
+    "y": 2023,
+    "n": 5,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-05.webp"],
+    "s": "Una docente diseña una actividad para que sea desarrollada por sus estudiantes íntegramente en línea y en grupos de cuatro. La actividad tiene como objetivo realizar la contabilidad de una empresa basándose en hechos económicos previamente dados, los que incluyen temas de activo fijo, compra y venta de existencias, remuneraciones y otros ajustes contables.\n\n¿Cuál de los siguientes pares de herramientas tecnológicas permite a sus estudiantes realizar esta actividad?",
+    "o": [
+      "Meet® y Power BI®.",
+      "Zoom® y Google Drive®.",
+      "Skype® y Google Forms®.",
+      "Google Duo® y KSpread®."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-06",
+    "y": 2023,
+    "n": 6,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-06.webp"],
+    "s": "En la especialidad de Contabilidad, ¿qué objetivo tiene el perfil de egreso, de acuerdo con lo señalado en las Bases Curriculares?",
+    "o": [
+      "Determinar los aprendizajes esperados que se abordan en cada módulo.",
+      "Definir los límites de contenido y la estructura para el desarrollo de los módulos.",
+      "Informar sobre los aprendizajes mínimos y fundamentales a lograr por cada estudiante.",
+      "Diferenciar los objetivos de la especialidad de los genéricos para enfatizar el enfoque de competencias laborales."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-07",
+    "y": 2023,
+    "n": 7,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-07.webp"],
+    "s": "Una docente plantea como objetivo de clase que sus estudiantes actualicen conocimientos adquiridos previamente, producto de un cambio que generó la promulgación de la Ley N° 21.210/2020, en los artículos 66, 68 y 69 del Código Tributario asociados al ciclo de vida de un contribuyente.\n\n¿Qué actividad le permite a la docente activar los conocimientos previos y poner al día a sus estudiantes respecto de las actualizaciones del Código Tributario?",
+    "o": [
+      "Recapitular con sus estudiantes los requisitos aprendidos para el inicio de actividades y luego, realizar un cuadro comparativo con las reformas actuales.",
+      "Revisar con sus estudiantes la Ley N° 21.210/2020 que Moderniza la Legislación Tributaria, con respecto al Impuesto al Valor Agregado (IVA) y al Ciclo de Vida del Contribuyente.",
+      "Recordar junto a sus estudiantes los procedimientos que se deben llevar a cabo al momento de inicio de actividades y término de giro, y luego, realizar un cuadro comparativo.",
+      "Solicitar a sus estudiantes que busquen información sobre las modificaciones correspondientes al Código Tributario, Ley de Impuesto a la Renta (DL 824/2020) y Ley sobre Impuesto a las Ventas y Servicios (DL 825/1974)."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-08",
+    "y": 2023,
+    "n": 8,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-08.webp"],
+    "s": "Una docente solicita a sus estudiantes realizar un ejercicio de cálculo del ámbito de RRHH. Al revisar el sueldo líquido, la docente observa que los resultados obtenidos por las y los estudiantes difieren unos de otros y se da cuenta de que el error se produce desde la obtención del sueldo imponible.\n\nAnte esta evidencia, ¿qué contenido debe reforzar la docente para reorientar el desempeño de sus estudiantes y lograr que realicen un cálculo correcto desde el imponible en adelante?",
+    "o": [
+      "El cálculo del sueldo bruto.",
+      "La diferencia entre haberes y descuentos.",
+      "El cálculo de descuentos previsionales y de cesantía.",
+      "Los ingresos considerados remuneraciones y no remuneraciones."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-09",
+    "y": 2023,
+    "n": 9,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-09.webp"],
+    "s": "Una docente tiene planificado abordar el proceso de confección de asientos contables para que sus estudiantes aprendan con claridad los rubros que intervienen y cómo se deben registrar contablemente.\n\nPara lograr este objetivo, ¿cuál de los siguientes aprendizajes requieren haber aprendido previamente sus estudiantes?",
+    "o": [
+      "Confección del libro mayor.",
+      "Confección del balance de 8 columnas.",
+      "Determinar saldos de cuentas de acuerdo a la normativa.",
+      "Clasificación de cuentas y tratamiento del debe y haber."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-10",
+    "y": 2023,
+    "n": 10,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-10.webp"],
+    "s": "Un docente está trabajando con sus estudiantes los distintos tipos de activos que son destinados a la operación de una empresa. Al final de la clase les informa que en la próxima sesión revisarán ejercicios acerca de la forma de reconocer el desgaste o consumo de vida útil de este tipo de activos, para lo que les pide que previamente repasen el contenido relacionado.\n\nPara llegar a la siguiente clase con los conceptos básicos acerca de la depreciación revisados, ¿qué recurso bibliográfico puede recomendar el docente a las y los estudiantes?",
+    "o": [
+      "Norma Internacional de Contabilidad (NIC N°16).",
+      "Norma Internacional de Contabilidad (NIC N°28).",
+      "Norma Internacional de Contabilidad (NIC N°32).",
+      "Norma Internacional de Contabilidad (NIC N°41)."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-11",
+    "y": 2023,
+    "n": 11,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-11.webp"],
+    "s": "Un docente evaluará la unidad \"Procesamiento de Información Contable Financiera\", cuyo foco es que las y los estudiantes puedan realizar el proceso completo de contabilización, abordada durante el semestre.\n\n¿Cuál de las siguientes actividades permite al docente evaluar los aprendizajes de dicha unidad?",
+    "o": [
+      "Proporcionar a los estudiantes un caso de una empresa, en donde se cuente con el estado de situación financiera, para que sus estudiantes discriminen entre pasivos, activos y patrimonio, aplicando ratios y generando conclusiones.",
+      "Proporcionar a sus estudiantes un listado de cuentas para que determinen la naturaleza de estas, estimen los saldos correspondientes, y puedan confeccionar el balance utilizando esta información.",
+      "Proporcionar a sus estudiantes un caso de una empresa que ha realizado diferentes transacciones y un balance general de esta empresa, solicitando que analicen los conceptos de liquidez y endeudamiento.",
+      "Proporcionar un listado de transacciones en un periodo determinado, saldos iniciales y finales de cuentas en periodos pasados, solicitando a sus estudiantes que elaboren el libro diario, libro mayor, balance y ratios, para luego generar conclusiones."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-12",
+    "y": 2023,
+    "n": 12,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-12.webp"],
+    "s": "Un docente realiza en su clase un ejercicio de aplicación de ratios sobre el balance, puntualmente el ratio de liquidez, para que sus estudiantes analicen la capacidad que tiene la empresa para pagar sus deudas a corto plazo.\n\nAl revisar los resultados, verifica que la mayoría del grupo no comprende la diferencia entre el ratio de liquidez y la solvencia, pues al utilizarse una fórmula similar, llegan a cálculos incorrectos.\n\nConsiderando el error detectado, ¿qué actividad puede proponer el docente para que sus estudiantes comprendan con claridad la diferencia y analicen ambos ratios?",
+    "o": [
+      "Solicitar a sus estudiantes que realicen nuevamente el ejercicio, comenten los pasos que realizaron y cómo llegaron a sus resultados.",
+      "Realizar un ejercicio práctico, entregando ambas fórmulas, solicitando a sus estudiantes que verifiquen cuáles indicadores y cuentas deben revisarse.",
+      "Organizar grupos y pedir a sus estudiantes que revisen las fórmulas utilizadas, realizando los cálculos grupalmente y que, al finalizar, analicen los resultados obtenidos.",
+      "Entregar una guía de apoyo con las definiciones de los componentes del balance, indicando qué significa cada uno y solicitar a sus estudiantes que analicen el ejercicio efectuado."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-13",
+    "y": 2023,
+    "n": 13,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-13.webp"],
+    "s": "Una docente, como parte de una evaluación, ha solicitado al curso elaborar un plan de cuentas para una empresa que fabrica y vende barquillos a minoristas. Al revisar el desarrollo de la actividad, observa que un grupo de estudiantes comete errores, pues no distinguen la diferencia entre cuentas de pasivo y cuentas de gasto. Ante esto, la docente decide diseñar una actividad para reforzar y corregir los errores observados.\n\n¿Cuál de las siguientes actividades favorece la comprensión del contenido en que sus estudiantes presentan dificultades?",
+    "o": [
+      "Un ejercicio en clases a partir de un balance general y un estado de resultados en el que las y los estudiantes puedan diferenciar entre cuentas activo, pasivo, gastos e ingresos.",
+      "Un ejercicio en clases, en el que se trabajen los conceptos de ingresos, gastos y resultados del ejercicio, y en el que, posteriormente, se deba identificar entre un set de cuentas de gastos o ingresos.",
+      "Un ejercicio en clases en el que las y los estudiantes, con el apoyo de la docente, revisen cómo reconocer los componentes de los estados financieros, dónde se clasifican cada uno de estos componentes y cómo se relacionan entre sí.",
+      "Un ejercicio en clases, en el que se entreguen cuentas de: clientes, sueldos y salarios, intereses de deudas con bancos, deudas por préstamos, ingresos bancarios, entre otras; y se les solicite identificar los diferentes rubros."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-14",
+    "y": 2023,
+    "n": 14,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-14.webp"],
+    "s": "Una docente solicita al curso que realicen el registro de los hechos económicos que les ha entregado, y que traspasen estos registros del libro diario al libro mayor. Luego, deben realizar el estado de situación financiera y el estado de resultados. La docente observa que la mayoría del grupo, al desarrollar la actividad, no logra alcanzar el objetivo de dejar balanceado el estado de situación financiera.\n\n¿Cuál de las siguientes tareas puede sugerir la docente a sus estudiantes para que puedan corregir sus errores y realizar correctamente la actividad?",
+    "o": [
+      "Revisar las contabilizaciones del libro diario, y luego validar cuentas y montos.",
+      "Revisar la realización del balance tabular, y la validación de saldos y clasificación de las cuentas.",
+      "Revisar las cuentas incorporadas al estado de situación financiera y luego clasificarlas.",
+      "Revisar las partidas incorporadas al estado de resultados, clasificarlas y colocar los montos correspondientes."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-15",
+    "y": 2023,
+    "n": 15,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-15.webp"],
+    "s": "De acuerdo con lo señalado en las Normas Internacionales de Información Financiera (NIIF), ¿cuál de los siguientes grupos de cuentas debe ser clasificado como activos, pasivos y patrimonio, respectivamente?",
+    "o": [
+      "Banco, capital y existencias.",
+      "Disponible, créditos largo plazo y gastos de ventas.",
+      "Contrato leasing largo plazo, acreedores y capital pagado.",
+      "Bienes raíces, inversión en empresa relacionada y desembolsos de explotación."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-16",
+    "y": 2023,
+    "n": 16,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-16.webp"],
+    "s": "Una fábrica de dulces, que sufrió la pérdida del 70% de sus máquinas en un incendio, recibirá el monto total asegurado por parte de la compañía.\n\nLa empresa, dentro de su plan de cuentas, tiene la cuenta Banco asociada al dinero que recibirá de la compañía, pero no presenta la contrapartida que cuadrará el asiento asociado al monto por recibir.\n\nDe acuerdo con el capítulo 4 del Marco Conceptual para la Información Financiera, ¿cómo debe clasificar la empresa la contracuenta para generar la partida doble y con qué nombre?",
+    "o": [
+      "Se debe clasificar en Seguros por pagar y nominar como Cuenta de ingreso.",
+      "Se debe clasificar en Prima por percibir y nominar como Cuenta de ingreso.",
+      "Se debe clasificar en Prima por percibir y nominar como Cuenta de patrimonio.",
+      "Se debe clasificar en Seguros por percibir y nominar como Cuenta de patrimonio."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-17",
+    "y": 2023,
+    "n": 17,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-17.webp"],
+    "s": "Una empresa está realizando el cierre contable del año 2021, para posteriormente efectuar la apertura del año 2022 e iniciar el ejercicio contable.\n\nPara cumplir con lo anterior, ¿cuál es el tratamiento que se debe dar a las cuentas de activos, pasivos y patrimonio al realizar el cierre contable del 2021?",
+    "o": [
+      "Se deben cargar las cuentas que tenían saldo deudor y abonar las cuentas que tenían saldo acreedor, hasta antes del cierre contable.",
+      "Se deben debitar las cuentas que tenían saldo deudor y cargar las cuentas que tenían saldo acreedor, hasta antes del cierre contable.",
+      "Se deben acreditar las cuentas que tenían saldo deudor y debitar las cuentas que tenían saldo acreedor, hasta antes del cierre contable.",
+      "Se deben acreditar las cuentas que tenían saldo deudor y abonar las cuentas que tenían saldo acreedor, hasta antes del cierre contable."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-18",
+    "y": 2023,
+    "n": 18,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-18.webp"],
+    "s": "Una empresa presenta el siguiente asiento de centralización del libro de remuneraciones y antecedentes adicionales correspondientes a la operación:\n\nCentralización del libro de remuneraciones del mes (Debe): Remuneraciones $8.295.684; Gratificaciones $1.609.875; Otros haberes $1.986.000; Cargas familiares $45.194; Seguro accidentes Ley 16.774/1968 $102.997; Administradora de Fondos de Cesantía (AFC) $237.685; Seguro de Invalidez y Sobrevivencia (SIS) $144.592.\n(Haber, por determinar): Leyes sociales; Impuesto único $65.582; Anticipos $950.000; Remuneraciones por pagar.\n\nAntecedentes generales: todos los trabajadores poseen un plan de salud equivalente al 7% de su remuneración imponible; todos tienen cotización obligatoria, 11,16%; ninguno sobrepasa el máximo imponible; existen APV totales por $750.000; existen ahorros en cuentas 2 de AFP por $480.000.\n\nConsiderando la información anterior, ¿cuánto es el saldo de las cuentas de Anticipos, Leyes Sociales y Remuneraciones por pagar, respectivamente?",
+    "o": [
+      "Anticipos: Saldo Deudor $950.000. Leyes sociales: Saldo Deudor $2.736.496. Remuneraciones por pagar: Saldo Acreedor $8.669.949.",
+      "Anticipos: Saldo Deudor $950.000. Leyes sociales: Saldo Acreedor $3.028.849. Remuneraciones por pagar: Saldo Acreedor $8.377.596.",
+      "Anticipos: Saldo Acreedor $950.000. Leyes sociales: Saldo Deudor $2.736.496. Remuneraciones por pagar: Saldo Acreedor $8.669.949.",
+      "Anticipos: Saldo Acreedor $950.000. Leyes sociales: Saldo Acreedor $3.028.849. Remuneraciones por pagar: Saldo Acreedor $8.377.596."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-19",
+    "y": 2023,
+    "n": 19,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-19.webp"],
+    "s": "En una empresa, el día 24/09 un cliente realizó la devolución de una venta por $5.500.000 neto recibiendo el reembolso en efectivo. El costo de venta se afectó por esta devolución por el 50% de lo devuelto.\n\nConsiderando la información anterior, ¿cómo debe ser registrado este hecho económico?",
+    "o": [
+      "Aumenta la cuenta caja por $6.545.000. Disminuyen las cuentas ingreso por venta en $5.500.000 e IVA débito fiscal en $1.045.000. Se incrementa la cuenta de mercaderías en $5.500.000. Disminuye la cuenta costo de ventas en $2.750.000.",
+      "Disminuye la cuenta caja por $6.545.000. Aumentan las cuentas ingreso por venta en $5.500.000 e IVA débito fiscal en $1.045.000. Aumenta la cuenta de mercaderías en $2.750.000. Aumenta la cuenta costo de ventas en $2.750.000.",
+      "Disminuye la cuenta caja por $6.545.000. Disminuyen las cuentas ingreso por venta en $5.500.000 e IVA débito fiscal en $1.045.000. Se incrementa la cuenta de mercaderías en $2.750.000. Disminuye la cuenta costo de ventas en $2.750.000.",
+      "Aumenta la cuenta caja por $6.545.000. Aumentan las cuentas ingreso por venta en $5.500.000 e IVA crédito fiscal en $1.045.000. Se incrementa la cuenta de mercaderías en $2.750.000. Disminuye la cuenta costo de ventas en $2.750.000."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-20",
+    "y": 2023,
+    "n": 20,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-20.webp"],
+    "s": "Cuando una empresa realiza una venta al crédito simple de 60 días, debe registrar el hecho económico del crédito otorgado y debe asociarlo a un rubro en el estado de situación financiera.\n\nDe acuerdo con las NIC, además de registrar el hecho en la cuenta contable clientes, ¿a qué rubro debe asociarse dicha información?",
+    "o": [
+      "Al rubro deudores comerciales y efectivo.",
+      "Al rubro efectivo y equivalentes al efectivo.",
+      "Al rubro cuentas por cobrar a entidades relacionadas y corrientes.",
+      "Al rubro deudores comerciales y otras cuentas por cobrar corrientes."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-21",
+    "y": 2023,
+    "n": 21,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-21.webp"],
+    "s": "En una compañía se realizan todas las operaciones con crédito a 180 días. Para ejecutar el cobro de sus facturas la política de la empresa es emplear solo documentos mercantiles que tengan el menor costo administrativo y gasto extra para la empresa en una posterior ejecución.\n\nDe acuerdo con los requerimientos descritos, ¿qué documento mercantil debe utilizar la empresa para facturar esas operaciones?",
+    "o": [
+      "Pagaré firmado por el cliente.",
+      "Cheque al día por parte del cliente.",
+      "Letra de cambio aceptada por el cliente.",
+      "Cuarta copia cedible aceptada por el cliente."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-22",
+    "y": 2023,
+    "n": 22,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-22.webp"],
+    "s": "Una empresa realiza una venta al crédito a 90 días a través de factura electrónica N° 4.587 por un valor neto de $5.023.400. Luego de 30 días se solicita al cliente la posibilidad de anticipar el pago de la factura ofreciendo el 2% de descuento sobre la venta. El cliente acepta realizando transferencia electrónica por el total de la factura.\n\nDe acuerdo con la información entregada, ¿qué documento tributario debe emitir la empresa para evidenciar la transacción y a cuánto asciende el descuento?",
+    "o": [
+      "Nota de débito por un valor neto de $100.468.",
+      "Nota de crédito por un valor bruto de $100.468.",
+      "Nota de débito por un valor bruto de $119.557.",
+      "Nota de crédito por un valor bruto de $119.557."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-23",
+    "y": 2023,
+    "n": 23,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-23.webp"],
+    "s": "Una empresa realiza compras de mercaderías con factura por un monto de $156.000.000 IVA incluido. Un 22% será pagado al contado, un 16% con cheque y el resto a crédito simple. En el asiento contable solo se registran los siguientes montos en el haber: Caja $34.320.000; Bancos $24.960.000.\n\nConsiderando la información anterior, ¿qué cuentas faltan por registrar para realizar la contabilización de la compra?",
+    "o": [
+      "Debe: Clientes por $131.092.437 e IVA Débito Fiscal por $24.907.563. Haber: Proveedores por $71.812.437.",
+      "Debe: Mercadería por $131.092.437 e IVA Crédito Fiscal por $24.907.563. Haber: Proveedores por $96.720.000.",
+      "Debe: Clientes por $156.000.000 e IVA Débito Fiscal por $29.640.000. Haber: Proveedores por $126.360.000.",
+      "Debe: Mercadería por $185.640.000 e IVA Crédito Fiscal por $29.640.000. Haber: Proveedores por $126.360.000."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-24",
+    "y": 2023,
+    "n": 24,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-24.webp"],
+    "s": "De acuerdo con la Ley de Impuesto a la Renta DL 824/1974, ¿cuál de los siguientes antecedentes se debe agregar a la renta líquida imponible de una empresa comercial?",
+    "o": [
+      "Gastos por donaciones.",
+      "Ingresos no renta del artículo 17.",
+      "Depreciación financiera del ejercicio.",
+      "Rentas tributables no reconocidas financieramente."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-25",
+    "y": 2023,
+    "n": 25,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-25.webp"],
+    "s": "Una empresa que se dedica al transporte necesita hacer declaración mensual y pago de impuesto específico de diésel. ¿Qué formulario se debe completar para la realización del trámite de declaración mensual y pago de impuesto de dicho producto?",
+    "o": ["Formulario 22.", "Formulario 29.", "Formulario 50.", "Formulario 3264."],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-26",
+    "y": 2023,
+    "n": 26,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-26.webp"],
+    "s": "En una transacción de comercio internacional, una mercadería paga una tasa arancelaria del 6%, su valor FOB es de US$1.000, el costo del seguro es del 2% y el flete es de USD 500. El tipo de cambio es US$1 = $700.\n\n¿Cuál es el monto del IVA y de los derechos de aduana, sumados?",
+    "o": ["$182.980", "$186.640", "$266.000", "$278.130"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-27",
+    "y": 2023,
+    "n": 27,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-27.webp"],
+    "s": "La importación de mercadería para una empresa tiene los siguientes costos: Valor neto de la mercadería US$100.000; Fletes US$5.000; Seguros US$1.000.\n\nSi la tasa del derecho ad valorem es de 6%, el IVA de 19%, el valor del dólar está en US$940 y considerando que la mercadería no está afecta a impuestos especiales por tratados internacionales u otros, ¿cuánto es el IVA de la operación?",
+    "o": ["$17.860.000", "$18.931.600", "$20.067.496", "$26.045.896"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-28",
+    "y": 2023,
+    "n": 28,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-28.webp"],
+    "s": "Lea la siguiente liquidación de sueldo de un trabajador con contrato indefinido: Sueldo base $850.000; Gratificación $158.333; Movilización $50.000; Colación $50.000; Total haberes $1.108.333; Monto líquido a pagar $867.074.\n\nSe paga por concepto de AFP 11,44% y un plan de salud de UF 3,5 (Valor UF $34.244,61).\n\nConsiderando la información de la liquidación de sueldo, ¿qué monto se debe pagar a la AFP?",
+    "o": ["$97.240", "$103.913", "$115.353", "$126.793"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-29",
+    "y": 2023,
+    "n": 29,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-29.webp"],
+    "s": "Una colaboradora que cuenta con contrato de trabajo por obra o faena, iniciado el día 01/06/2021, es desvinculada el día 16/02/2022. Su finiquito de trabajo presenta un total de 0 días de indemnización, pues al haber trabajado por un periodo inferior a un año, no tiene derecho a indemnizaciones por años de servicio.\n\nLa trabajadora apela, señalando que existe un error en el cálculo de los días de su finiquito.\n\nConsiderando la situación descrita, ¿cuántos días se le deben pagar a la trabajadora para cumplir con la Ley N° 21.122/2018?",
+    "o": ["13,5 días.", "18 días.", "18,5 días.", "22,5 días."],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-30",
+    "y": 2023,
+    "n": 30,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-30.webp"],
+    "s": "Se requiere contabilizar la centralización de las boletas de honorarios recibidas a la fecha 30 de septiembre del 2022. Solo se tiene como antecedente la retención de las boletas recibidas en el mes, cuyo valor asciende a $6.125.000.\n\nConsiderando la normativa vigente a esa fecha, ¿cuál debe ser el monto bruto de las boletas de honorarios?",
+    "o": ["$47.115.385", "$50.000.000", "$53.260.870", "$56.976.744"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-31",
+    "y": 2023,
+    "n": 31,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-31.webp"],
+    "s": "Una empresa principal exige a una empresa contratista, con la cual ha tercerizado algunas tareas en una faena, que presente el Certificado de Cumplimiento de Obligaciones Laborales y Previsionales (F-30) actualizado, para validar que está todo en regla con los cuatro trabajadores de la contratista y con el fin de poder realizar el pago correspondiente al avance de la obra.\n\nA partir de lo anterior, ¿cuál de los siguientes documentos no debe ser considerado en materia laboral, por parte de la Dirección del Trabajo, para la obtención del certificado mencionado?",
+    "o": [
+      "Libro auxiliar de remuneraciones.",
+      "Planilla de cotizaciones distintas AFP.",
+      "Comprobantes de pago de las remuneraciones.",
+      "Todos los finiquitos de trabajo, ratificados ante un Ministro de Fe."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-32",
+    "y": 2023,
+    "n": 32,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-32.webp"],
+    "s": "Observe la siguiente información del estado de flujo de efectivo:\n\nTransacciones que afectan el efectivo: Inversión inicial 650.000; Préstamo Banco 125.000; Compras en efectivo de inventarios -200.000; Compras en efectivo de máquinas para la fábrica -8.500; Pago a los acreedores comerciales -5.000; Venta de máquina de la fábrica 1.250; Pago de remuneraciones en efectivo -12.000.\n\n¿Cuánto es el saldo del estado de flujo de efectivo?",
+    "o": ["$548.250", "$550.750", "$574.750", "$984.750"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-33",
+    "y": 2023,
+    "n": 33,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-33.webp"],
+    "s": "Observe la siguiente información de un balance al 31/12/2022 (cifras en MM$): Activos: Caja $220.000; Materia Prima $96.000; Productos Terminados $40.000; Máquinas $850.000; Depreciación Acumulada $34.000. Pasivos + Patrimonio: Proveedores $44.000; Créditos Largo Plazo $72.000; Capital ?; Utilidades Acumuladas $95.000; Utilidades Ejercicio ?.\n\nAdicionalmente, se sabe que el resultado del ejercicio para el año 2023 fue 10% mayor al periodo anterior y totalizó $730.620.\n\nSegún la información que se detalla, ¿cuánto es el monto del capital de la empresa al 31/12/2022?",
+    "o": ["$296.800", "$303.442", "$364.800", "$371.442"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-34",
+    "y": 2023,
+    "n": 34,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-34.webp"],
+    "s": "Una empresa presenta los siguientes componentes del Estado de Resultados: Utilidad bruta $4.000.000; Utilidad operacional $1.500.000; Utilidad antes de impuestos $1.300.000; Utilidad del ejercicio $975.000.\n\nConsiderando la información presentada, ¿en cuánto variará el patrimonio del Estado de Situación Financiera, producto de la interacción de ingresos y gastos representados en el Estado de Resultados?",
+    "o": ["$975.000", "$1.300.000", "$1.500.000", "$4.000.000"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-35",
+    "y": 2023,
+    "n": 35,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-35.webp"],
+    "s": "Observe el siguiente balance general y estado de resultados de una empresa:\n\nActivos: Efectivo 84.320; Activos financieros 107.260; Existencias 89.710; Deudores comerciales 43.890; Activos intangibles 102.290; Propiedad, planta y equipo 247.210; Depreciación acumulada PPE -17.950; Total activo 656.730.\nPasivos: Pasivos financieros 73.440; Cuentas por pagar comerciales 22.080; Provisiones 20.055; Capital 250.000; Utilidades acumuladas 112.285; Otros ingresos 11.800; Resultado del ejercicio 167.070; Total pasivo 656.730.\nEstado de Resultados: Ventas 487.620; Costo de ventas -281.300; Gastos de Administración -3.840; Depreciación -18.030; Ingresos financieros 8.630; Gastos financieros -9.630; Otros egresos -16.380; Resultado del ejercicio 167.070.\n\n¿Qué inconsistencia se observa entre el balance general y el estado de resultados?",
+    "o": [
+      "La cuenta depreciación acumulada PPE fue clasificada como activo y corresponde presentarla en el estado de resultados.",
+      "La cuenta Depreciación se presenta en el estado de resultados y debe ser presentada dentro de los activos de la empresa.",
+      "La cuenta Otros Ingresos fue clasificada dentro del patrimonio de la empresa y corresponde presentarla en el estado de resultados.",
+      "La cuenta Utilidades Acumuladas fue clasificada dentro del patrimonio de la empresa y corresponde presentarla en el estado de resultados."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-36",
+    "y": 2023,
+    "n": 36,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-36.webp"],
+    "s": "Una empresa que comercializa alimentos no perecibles, inició actividades hace un mes y necesita comenzar a emitir facturas para generar ingresos por venta. El Servicio de Impuestos Internos (SII) le indicó que aún no lo puede hacer, pues le falta realizar un procedimiento con el giro y actividad comercial antes de centralizar el certificado digital que le permitirá emitir facturas electrónicas.\n\nDe acuerdo con la Ley N° 21.210/2020, ¿cuál es el procedimiento que le falta realizar a la empresa?",
+    "o": [
+      "Verificación positiva de actividades.",
+      "Verificación de calidad de primera categoría de renta.",
+      "Calificación como empresa comercial en sus actividades.",
+      "Calificación como contribuyente de primera categoría de renta."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-37",
+    "y": 2023,
+    "n": 37,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-37.webp"],
+    "s": "Dos personas deciden comprar un Food Truck para instalarlo durante el próximo verano en distintas playas del país.\n\n¿Con cuáles de los siguientes permisos deben contar para poder funcionar?",
+    "o": [
+      "Resolución sanitaria y seguro de responsabilidad civil.",
+      "Disposición final de residuos industriales y declaración interior de gas.",
+      "Recepción definitiva de la instalación y certificado municipal de zonificación.",
+      "Plano de la planta del sitio de almacenamiento y procedimiento de manejo de los residuos."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-38",
+    "y": 2023,
+    "n": 38,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-38.webp"],
+    "s": "Una empresa dedicada a la venta de artículos no perecibles presenta los siguientes saldos de los rubros en su estado de situación financiera al año 2022: Efectivo y equivalente $100.000.000; Deudores por venta $500.000; Inventarios $15.000.000; Impuestos por recuperar $100.000; Propiedad, planta y equipo $50.000.000; Propiedades de inversión $40.000.000; Activos intangibles $80.000.000; Acreedores comerciales $8.000.000; Obligaciones por título de deuda corrientes $4.000.000; Provisiones corrientes $10.500.000; Otros pasivos financieros no corrientes $65.000.000; Capital pagado $100.000.000; Resultados acumulados $69.100.000.\n\nConsiderando la información presentada, ¿cuál es el monto del capital de trabajo neto de la empresa al año 2022?",
+    "o": ["$93.100.000", "$98.100.000", "$105.000.000", "$198.100.000"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-39",
+    "y": 2023,
+    "n": 39,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-39.webp"],
+    "s": "Una empresa tiene la siguiente información con respecto a su situación financiera al 31/12/2022: Activo no corriente 30.000; Activo corriente 25.000; Total Activo 55.000. Total Patrimonio Neto 32.000; Pasivo no corriente 8.000; Pasivo corriente 15.000; Total Pasivo 23.000.\n\n¿Cuáles son los resultados de Ratio Financiero de Endeudamiento, Ratio de Endeudamiento de corto plazo y Ratio de Endeudamiento de largo plazo, respectivamente?",
+    "o": ["0,42; 0,27 y 0,15.", "0,72; 0,47 y 0,25.", "1,39; 2,13 y 4.", "2,39; 3,67 y 6,88."],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-40",
+    "y": 2023,
+    "n": 40,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-40.webp"],
+    "s": "Una empresa cuenta con la siguiente información para determinar el valor actual neto (VAN) de su proyecto: Inversión inicial $100.000; Tasa de descuento 8% anual. Flujos de efectivo: Año 1 $39.369; Año 2 $19.696; Año 3 $120.000.\n\nConsiderando la información anterior, ¿cuál es el VAN del proyecto?",
+    "o": ["-46.661", "48.599", "148.599", "248.599"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-41",
+    "y": 2023,
+    "n": 41,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-41.webp"],
+    "s": "La encargada de la contabilidad de una empresa requiere contabilizar la revaluación de la propiedad, planta y equipo, por lo cual necesita comparar el importe en libros con el valor razonable. El importe en libros lo obtiene de los libros contables, pero tiene dudas de dónde puede obtener el valor razonable para hacer los análisis.\n\nSegún la NIC N°16, una vez contabilizados los elementos de propiedades, planta y equipo por sus valores revaluados, ¿de qué información debería disponer la encargada de contabilidad para acceder a los valores de revalorización de un elemento de Activo Fijo?",
+    "o": [
+      "Informe del avalúo fiscal del SII.",
+      "Informes de mercados emitidos por un banco.",
+      "Informes de la industria realizados por expertos.",
+      "Informe de valores de tasación por perito independiente."
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2023-42",
+    "y": 2023,
+    "n": 42,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2023-42.webp"],
+    "s": "Un inversionista está evaluando entregar financiamiento a una empresa comercial, para lo que le solicita datos relacionados con los pagos de impuestos, los pagos por compras de activo fijo, intangibles, cobranza a clientes y pago a proveedores; de manera de conocer las políticas organizacionales.\n\nConsiderando la NIC N°7, ¿qué estado financiero permite obtener toda la información que requiere el inversionista?",
+    "o": [
+      "Balance de situación.",
+      "Estado de flujos de efectivo.",
+      "Estado integral de resultado.",
+      "Estado de cambios en el patrimonio."
+    ],
+    "v": "ok"
   }
 ]
