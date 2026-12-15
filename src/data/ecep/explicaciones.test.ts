@@ -53,6 +53,7 @@ import bancoOperacionesPortuarias from "./ebs/operaciones-portuarias-tp/banco.js
 import bancoTripulanteNavesMercantes from "./ebs/tripulante-naves-mercantes-tp/banco.json";
 import bancoPesqueria from "./ebs/pesqueria-tp/banco.json";
 import bancoServiciosTurismo from "./ebs/servicios-turismo-tp/banco.json";
+import bancoProgramacion from "./ebs/programacion-tp/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -272,6 +273,10 @@ const explicacionesServiciosTurismo = import.meta.glob<Record<string, string>>(
   "./ebs/servicios-turismo-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
+const explicacionesProgramacion = import.meta.glob<Record<string, string>>(
+  "./ebs/programacion-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 
 const LETRAS = "ABCD";
 const SECCIONES = [
@@ -328,6 +333,7 @@ revisar(
   bancoOperacionesPortuarias as Banco,
   explicacionesOperacionesPortuarias,
 );
+revisar("Explicaciones Programación TP", bancoProgramacion as Banco, explicacionesProgramacion);
 revisar(
   "Explicaciones Tripulante de Naves Mercantes TP",
   bancoTripulanteNavesMercantes as Banco,
@@ -748,6 +754,22 @@ describe("Cobertura Química Industrial TP", () => {
 describe("Cobertura Dibujo Técnico TP", () => {
   const ids = new Set(Object.values(explicacionesDibujoTecnico).flatMap((m) => Object.keys(m)));
   const preguntas = bancoDibujoTecnico as { id: string; m: string; s?: string; o?: string[] }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+describe("Cobertura Programación TP", () => {
+  const ids = new Set(Object.values(explicacionesProgramacion).flatMap((m) => Object.keys(m)));
+  const preguntas = bancoProgramacion as { id: string; m: string; s?: string; o?: string[] }[];
 
   it("toda pregunta tiene su explicación pedagógica", () => {
     expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);

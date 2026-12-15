@@ -5583,6 +5583,189 @@ AREAS_EBS["montaje-industrial-tp"] = [
   ENSENANZA("Montaje Industrial"),
 ];
 
+/** Ejes de Programación (Educación Media Técnico Profesional): dominios del temario oficial 2026 del CPEIP. */
+AREAS_EBS["programacion-tp"] = [
+  {
+    id: "algoritmos-poo",
+    nombre: "Algoritmos y programación orientada a objetos",
+    corto: "Algoritmos y POO",
+    descripcion:
+      "Estructuras algorítmicas y diagramas de flujo, programación estructurada y modular, depuración y programación orientada a objetos (UML, clases, herencia, polimorfismo).",
+    hue: 250,
+    icono: "sigma",
+    temario: [
+      {
+        titulo: "Dominio 1.1 · Algoritmos y diagramas de flujo",
+        items: [
+          "Distinguir estructuras algorítmicas considerando las reglas de representación simbólica.",
+          "Aplicar lógica de programación para analizar estructuras algorítmicas, según el contexto de desarrollo o los requerimientos del usuario.",
+          "Distinguir relaciones e interacciones secuenciales en la programación de algoritmos y diagramas de flujo, considerando la normativa ANSI.",
+          "Inferir normas de diagramación aplicadas al diseño de un diagrama de flujo.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.2 · Programación estructurada y modular",
+        items: [
+          "Identificar las estructuras de control de la programación estructurada, considerando la función que cumplen en el entorno de programación.",
+          "Relacionar variables con tipos de datos según su declaración en un entorno de desarrollo y lenguaje de programación.",
+          "Distinguir el lenguaje de programación apropiado en función del área de aplicación del programa.",
+          "Identificar errores en la programación mediante el uso de compiladores y depuradores.",
+          "Inferir secuencias de programación en distintos lenguajes (C++ y Java).",
+          "Aplicar estrategias de programación modular en el desarrollo de subprogramas.",
+          "Identificar procedimientos de validación mediante el uso de depuradores y compiladores (C++ y Java).",
+        ],
+      },
+      {
+        titulo: "Dominio 1.3 · Programación orientada a objetos",
+        items: [
+          "Identificar los elementos que se utilizan para la diagramación UML en programas orientados a objetos.",
+          "Aplicar componentes reutilizables asociados a un lenguaje orientado a objetos en un entorno de desarrollo.",
+          "Aplicar componentes predefinidos básicos para el proceso de construcción de aplicaciones usando herramientas de lenguaje de programación orientado a objetos.",
+          "Reconocer los conceptos que conforman el paradigma de la programación orientada a objetos.",
+          "Inferir errores de codificación según el análisis del código de programación orientada a objetos.",
+          "Analizar cómo se construyen las unidades de prueba para verificar el correcto funcionamiento de una codificación de programación orientada a objetos.",
+          "Aplicar la programación orientada a objetos para relacionar un programa con estructuras y bases de datos.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "bd-web",
+    nombre: "Bases de datos y aplicaciones web",
+    corto: "BD y web",
+    descripcion:
+      "Modelo relacional, SQL, administración de bases de datos y diseño de aplicaciones web dinámicas con HTML, lenguajes de cliente y de servidor.",
+    hue: 205,
+    icono: "network",
+    temario: [
+      {
+        titulo: "Dominio 1.4 · Bases de datos",
+        items: [
+          "Interpretar los atributos y valores requeridos para crear una base de datos aplicando el modelo relacional.",
+          "Distinguir cómo se construyen tablas de datos para representar la estructura de la información, bajo el modelo relacional.",
+          "Analizar la implementación de modelos de representación gráfica para una base de datos.",
+          "Seleccionar instrucciones o comandos del lenguaje de consulta estructurada (SQL) para la manipulación de una base de datos, según requerimientos de usuario.",
+          "Identificar herramientas informáticas para la gestión, optimización y manipulación de datos y consultas en base de datos, según estándar de la industria.",
+          "Seleccionar técnicas y procedimientos para la administración de una base de datos considerando tareas de mantenimiento, control y protección de datos.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.5 · Aplicaciones web",
+        items: [
+          "Seleccionar acciones adecuadas para el diseño de aplicaciones web en lenguaje estándar según requerimientos específicos.",
+          "Aplicar criterios de funcionamiento de una aplicación web según los requerimientos dados.",
+          "Identificar elementos propios del lenguaje de programación orientada a objetos en el diseño de páginas web dinámicas.",
+          "Identificar elementos básicos de un lenguaje estándar (HTML) para crear aplicaciones web, integrando estándares relativos a seguridad de la información.",
+          "Inferir los requerimientos propios de la base de datos en ambiente web, según protocolos de la Programación Orientada a Objetos.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "equipos-so",
+    nombre: "Equipos informáticos y sistemas operativos",
+    corto: "Equipos y SO",
+    descripcion:
+      "Instalación y configuración de hardware, dispositivos de red y sistemas operativos de estaciones de trabajo y de servidores de red.",
+    hue: 170,
+    icono: "wrench",
+    temario: [
+      {
+        titulo:
+          "Dominio 2.1 · Instalación y configuración de hardware computacional en estaciones de trabajo",
+        items: [
+          "Identificar los componentes internos de hardware necesarios para el funcionamiento de un equipo computacional.",
+          "Identificar los protocolos técnicos para instalar, conectar y configurar los componentes internos y dispositivos de entrada y salida en un equipo computacional de escritorio, empleando normas y protocolos de seguridad estandarizados.",
+          "Seleccionar acciones o procedimientos de instalación de hardware y software necesarios para potenciar el rendimiento del equipo, de acuerdo con el tipo de trabajo.",
+        ],
+      },
+      {
+        titulo: "Dominio 2.2 · Instalación y configuración de dispositivos de red",
+        items: [
+          "Identificar topologías de redes computacionales utilizadas en entornos de oficina típicos.",
+          "Identificar procedimientos de configuración de red Ethernet o WiFi en dispositivos de red con sistemas administrables, aplicando estándares de calidad y seguridad establecidos.",
+          "Seleccionar herramientas de administración de redes para detectar y corregir problemas de conexiones a la red de área local.",
+        ],
+      },
+      {
+        titulo: "Dominio 3.1 · Instalación y configuración de sistemas operativos en computadoras",
+        items: [
+          "Identificar los pasos de instalación y configuración de sistemas operativos, con o sin licencia, considerando el manual de instalación según la versión utilizada y sus requerimientos técnicos.",
+          "Aplicar la instalación y configuración de sistemas operativos con línea de comando en computadores personales a nivel local según perfil de usuario.",
+          "Aplicar los procedimientos para la instalación y configuración de múltiples sistemas operativos en una máquina virtual.",
+        ],
+      },
+      {
+        titulo: "Dominio 3.2 · Instalación de sistemas operativos de red en equipos informáticos",
+        items: [
+          "Identificar los pasos de instalación y configuración de sistemas operativos de servidores red, con o sin licencia, considerando su manual de instalación según la versión utilizada.",
+          "Aplicar el procedimiento para la instalación y configuración de sistemas operativos con línea de comando o gráfico para servidores de red, según perfil de multiusuario.",
+          "Aplicar la configuración de servicios propios de sistemas operativos con línea de comando o gráfico para mantener la integridad, actualización y seguridad de los componentes de un equipo en red.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "asistencia",
+    nombre: "Asistencia técnica computacional",
+    corto: "Asistencia técnica",
+    descripcion:
+      "Soporte técnico a usuarios: mantenimiento preventivo y correctivo de hardware y software, diagnóstico de fallas y soporte remoto.",
+    hue: 40,
+    icono: "clipboard",
+    temario: [
+      {
+        titulo: "Dominio 4.1 · Soporte técnico a usuarios",
+        items: [
+          "Seleccionar acciones o procedimientos de mantenimiento preventivo o correctivo de hardware o software de un equipo computacional.",
+          "Analizar reportes extraídos de herramientas específicas para aplicar la optimización de recursos de hardware y software, considerando los manuales de uso.",
+          "Inferir tipo de mantenimiento a usar según reporte de diagnóstico extraído de herramientas de optimización de hardware y software.",
+          "Identificar el nivel de soporte a aplicar en la asistencia al determinar la naturaleza de la falla reportada por el usuario.",
+          "Seleccionar acciones o procedimientos técnicos de corrección de fallas a nivel del hardware o software considerando criterios de calidad.",
+          "Aplicar herramientas informáticas para dar soporte técnico remotamente a los usuarios, aplicando protocolos de servicio al cliente.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "genericas",
+    nombre: "Competencias genéricas",
+    corto: "Genéricas",
+    descripcion:
+      "Sustentabilidad ambiental, disposición al trabajo y uso de tecnologías de la información y comunicación en la especialidad de Programación.",
+    hue: 95,
+    icono: "shield",
+    temario: [
+      {
+        titulo: "Dominio 5.1 · Sustentabilidad ambiental en la especialidad de Programación",
+        items: [
+          "Identificar principios y conceptos relativos a eficiencia energética y su aplicación en contextos laborales de su especialidad.",
+          "Identificar ejemplos de uso eficiente de recursos y materias primas en situaciones laborales de su especialidad.",
+          "Identificar buenas prácticas en el manejo de desechos y residuos en contextos laborales, evaluando el cumplimiento de protocolos y normativa ambiental, en la especialidad.",
+          "Reconocer prácticas sustentables en el contexto laboral de su especialidad y el impacto de su trabajo en el ámbito social y económico de su localidad.",
+        ],
+      },
+      {
+        titulo: "Dominio 5.2 · Disposición al trabajo en la especialidad de Programación",
+        items: [
+          "Seleccionar acciones para orientar a sus estudiantes en el desarrollo de tareas prolijas y el cumplimiento de estándares de calidad en procesos propios de contextos laborales de la especialidad, de acuerdo con manuales, protocolos, orientaciones, normativas, legislación y otras fuentes pertinentes.",
+          "Identificar oportunidades de trabajo en equipo en contextos laborales que favorecen tareas, procesos, procedimientos o productos de su especialidad.",
+          "Identificar problemas que pueden tener sus estudiantes, en contextos laborales y productivos pertinentes a las funciones de la especialidad, orientando la búsqueda de alternativas o soluciones para resolverlos.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 5.3 · Uso de tecnologías de la Información y Comunicación-TIC en la especialidad de Programación",
+        items: [
+          "Seleccionar diversas herramientas tecnológicas pertinentes al objetivo de aprendizaje técnico en contextos laborales de su especialidad.",
+          "Seleccionar herramientas de colaboración y comunicación en línea, de acuerdo con el propósito definido, como coordinar el trabajo en equipo, intercambiar ideas, ejercitar, modelar actividades propias de contextos laborales, en la enseñanza-aprendizaje de su especialidad.",
+        ],
+      },
+    ],
+  },
+  ENSENANZA("Programación"),
+];
+
 for (const [id, temario] of Object.entries(TEMARIOS_ESPECIAL)) {
   AREAS_EBS[id] = ejesEspecial(temario);
 }

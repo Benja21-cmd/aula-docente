@@ -270,6 +270,14 @@ export const EBS: EbsInfo[] = [
     avisoPruebas:
       "Por ahora está cargada y auditada la prueba 2017. El resto de los años (2018 a 2024) se agregará más adelante.",
   },
+  {
+    id: "programacion-tp",
+    slug: "programacion-tp",
+    prefijo: "tpr",
+    explicaciones: true,
+    avisoPruebas:
+      "Por ahora está cargada y auditada la prueba 2017. El resto de los años se agregará más adelante.",
+  },
 ];
 
 export const ebsPorId = (id: string): EbsInfo | undefined => EBS.find((e) => e.id === id);

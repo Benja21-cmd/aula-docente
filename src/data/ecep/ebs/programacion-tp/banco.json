@@ -1,0 +1,918 @@
+[
+  {
+    "id": "tpr-2017-01",
+    "y": 2017,
+    "n": 1,
+    "a": "bd-web",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-programacion-tp/q/2017-01.webp"],
+    "v": "ok",
+    "s": "Se requiere recuperar los datos de una o varias tablas que cumplan ciertas condiciones determinadas por el usuario y modificar sus datos.\n¿Qué objeto de una base de datos permite realizar esta acción?",
+    "o": ["Procedimiento relacionado.", "Relación de dato.", "Formulario.", "Consultas."]
+  },
+  {
+    "id": "tpr-2017-02",
+    "y": 2017,
+    "n": 2,
+    "a": "bd-web",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-programacion-tp/q/2017-02.webp"],
+    "v": "ok",
+    "s": "SQL (Structured Query Languaje) es un lenguaje de base de datos normalizado, que da acceso a un sistema de gestión de bases de datos relacionales que permite especificar diversos tipos de operaciones en ellos.\nSegún la norma mencionada, ¿qué tipo de comando permite crear y definir nuevas bases de datos, campos e índices utilizando CREATE – ALTER – DROP?",
+    "o": ["DML", "DLL", "QUERY", "FUNCIONES"]
+  },
+  {
+    "id": "tpr-2017-03",
+    "y": 2017,
+    "n": 3,
+    "a": "bd-web",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-programacion-tp/q/2017-03.webp"],
+    "v": "ok",
+    "s": "Analice la siguiente sentencia en SQL y responda.\nSALARIES (\nTrabajador_Name (TEXT),\nDepartament (TEXT),\nSalary (INT)\n)\n¿Cuál QUERY regresa el nombre y salario del trabajador con el monto más alto?",
+    "o": [
+      "SELECT MAX(Salary) FROM SALARIES, GET (Trabajador_Name);",
+      "SELECT Trabajador_Name, FROM Departament MAX(Salary);",
+      "SELECT Trabajador_Name, MAX(Salary) FROM SALARIES;",
+      "SELECT Trabajador_name. GET(Salary) FROM SALARIES;"
+    ]
+  },
+  {
+    "id": "tpr-2017-04",
+    "y": 2017,
+    "n": 4,
+    "a": "bd-web",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-programacion-tp/q/2017-04.webp"],
+    "v": "ok",
+    "s": "Un modelo de base de datos muestra la estructura lógica de la base, incluidas las relaciones y limitaciones que determinan cómo se almacenan los datos y cómo se accede a ellos.\n¿Cuál de las siguientes opciones corresponde exclusivamente a <u>tipos de modelos de bases de datos</u>?",
+    "o": [
+      "Relacional – jerárquico – de estrella – de red.",
+      "Individual – de entidad/relación – dependiente.",
+      "Orientado a objetos – de sistemas múltiples.",
+      "De consulta – de documentos – de objetos."
+    ]
+  },
+  {
+    "id": "tpr-2017-05",
+    "y": 2017,
+    "n": 5,
+    "a": "bd-web",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-programacion-tp/q/2017-05.webp"],
+    "v": "ok",
+    "s": "¿A qué tipo de modelo de base de datos corresponde la imagen anterior?",
+    "o": ["De red.", "Relacional.", "De entidad.", "Orientado a objetos."],
+    "ie": ["/ecep/eb-programacion-tp/f/2017-05.webp"],
+    "pre": "Analice la siguiente imagen y responda."
+  },
+  {
+    "id": "tpr-2017-06",
+    "y": 2017,
+    "n": 6,
+    "a": "bd-web",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-programacion-tp/q/2017-06.webp"],
+    "v": "ok",
+    "s": "En el diseño de bases de datos relacionales, existe un campo o una combinación de campo que permite identificar de forma única cada fila de una tabla, quedando de esta manera una columna o un conjunto de columnas en donde el registro es irrepetible y según el estándar ANSI SQL, dicho registro queda implícitamente definido como NOT NULL.\n¿A qué norma se refiere la descripción anterior?",
+    "o": ["Secundaria.", "Relacional.", "Primaria.", "Implícita."]
+  },
+  {
+    "id": "tpr-2017-07",
+    "y": 2017,
+    "n": 7,
+    "a": "bd-web",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-programacion-tp/q/2017-07.webp"],
+    "v": "ok",
+    "s": "En la estación de buses ubicada en el centro de Santiago, hay múltiples llegadas y salidas a distintas localidades del país. Todos los carriles de tráfico se encuentran activos, es decir, están habilitados para tener alguna llegada o salida de un bus durante el horario de funcionamiento de la estación.\nSegún esta información, ¿qué tipo de relación existe entre el flujo de los buses y la estación mencionada?",
+    "o": ["Uno a uno.", "Uno a muchos.", "Muchos a uno.", "Muchos a muchos."]
+  },
+  {
+    "id": "tpr-2017-08",
+    "y": 2017,
+    "n": 8,
+    "a": "bd-web",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-programacion-tp/q/2017-08.webp"],
+    "v": "ok",
+    "s": "¿Qué tipo de función describe la sintaxis señalada?",
+    "o": ["Escalar.", "En línea.", "Relacional.", "En línea de múltiples sentencias."],
+    "ie": ["/ecep/eb-programacion-tp/f/2017-08.webp"],
+    "pre": "Observe la sintaxis de la siguiente imagen y responda."
+  },
+  {
+    "id": "tpr-2017-09",
+    "y": 2017,
+    "n": 9,
+    "a": "bd-web",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-programacion-tp/q/2017-09.webp"],
+    "v": "ok",
+    "s": "¿Qué instrucción debe ir en los espacios subrayados en el código anterior?",
+    "o": [
+      "INSERT   AFTER   ON",
+      "AFTER   INSERT   ON",
+      "BEFORE   INSERT   ON",
+      "INSERT   BEFORE   ON"
+    ],
+    "ie": ["/ecep/eb-programacion-tp/f/2017-09.webp"],
+    "pre": "Analice la siguiente imagen que muestra la sentencia para insertar datos, utilizando un disparador y luego responda."
+  },
+  {
+    "id": "tpr-2017-10",
+    "y": 2017,
+    "n": 10,
+    "a": "bd-web",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-programacion-tp/q/2017-10.webp"],
+    "v": "ok",
+    "s": "¿Cuál listado contiene únicamente programas utilizados para la administración de bases de datos?",
+    "o": [
+      "IBM DB2 – INFORMIX – FIREBIRD – SQL SERVER – SYBASE",
+      "ORACLE – POSTGRESQL – PYTHON – ACCES – EXCEL",
+      "LAMP – HYPER SQL – FRONTBASE – SQLITE – POSFIT",
+      "MYSQL – TERRADATA – DBASE – NEXUS DB – PERL"
+    ]
+  },
+  {
+    "id": "tpr-2017-11",
+    "y": 2017,
+    "n": 11,
+    "a": "equipos-so",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-programacion-tp/q/2017-11.webp"],
+    "v": "ok",
+    "s": "Una empresa requiere la necesidad de implementar una base de datos que contenga la información de las existencias, los clientes y las transacciones realizadas en determinado periodo. El dueño ha comprado el Sistema de Gestión de Base de Datos SQL Server 2008 r2 enterprise 64x y dispone de cuatro computadores de diversas características para la implementación del sistema.\nSegún las características que requiere el software adquirido, ¿qué equipo cumple con las características necesarias para implementar el sistema de gestión de datos, antes descrito?",
+    "o": [
+      "Equipo 1: Procesador Intel Pentium IV 2.5GHz, RAM 4GB, disco duro 500GB, sistema operativo Windows 7, SDK de .Net Framework 3.5, Windows Installer 4.5 y antivirus NOD32 licenciado.",
+      "Equipo 2: Procesador AMD Opteron 64x 3.1GHz, RAM 8GB, disco duro 1TB, sistema operativo Linux Red Hat Enterprise, RHN Proxy Server 5.1, controladores JDBC y Apache Jackrabbit.",
+      "Equipo 3: Procesador Intel Xeon 4 2,5GHz, RAM 4GiB, disco duro 500GiB, sistema operativo Mac OS Server 10.4, PHP, Servicio NAT, servidor Samba con WINS y servidor de aplicaciones Web JAVA J2SE.",
+      "Equipo 4: Procesador Itanium 1.73GHz, RAM 2GB, disco duro 500GB, sistema operativo Windows Server 2003 SP2 Datacenter, SDK de .Net Framework 3.5 y Windows Installer 4.5."
+    ]
+  },
+  {
+    "id": "tpr-2017-12",
+    "y": 2017,
+    "n": 12,
+    "a": "bd-web",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-programacion-tp/q/2017-12.webp"],
+    "v": "ok",
+    "s": "¿Qué sentencias corresponden exclusivamente a cláusulas dentro del lenguaje de programación SQL?",
+    "o": [
+      "AND, OR, NOT, DO WHILE",
+      "MAX, MIN, SUM, AVG, COUNT",
+      "FROM, IF, FOR, WHERE, COUNT",
+      "FROM, WHERE, GROUP BY, HAVING, ORDER BY"
+    ]
+  },
+  {
+    "id": "tpr-2017-13",
+    "y": 2017,
+    "n": 13,
+    "a": "algoritmos-poo",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-programacion-tp/q/2017-13.webp"],
+    "v": "ok",
+    "s": "¿Qué cambio realiza el código qué presenta la imagen?",
+    "o": [
+      "Todo el texto por asteriscos.",
+      "Todas las vocales por asteriscos.",
+      "Todas las letras 'a' por asteriscos.",
+      "Todas las consonantes por asteriscos."
+    ],
+    "ie": ["/ecep/eb-programacion-tp/f/2017-13.webp"],
+    "pre": "Analice la siguiente imagen y responda."
+  },
+  {
+    "id": "tpr-2017-14",
+    "y": 2017,
+    "n": 14,
+    "a": "algoritmos-poo",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-programacion-tp/q/2017-14.webp"],
+    "v": "ok",
+    "s": "En el ejemplo anterior, ¿qué acción se debe realizar para lograr una depuración exitosa?",
+    "o": [
+      "Crear una segunda clase.",
+      "Cambiar la clase a privada.",
+      "Agregar una variable auxiliar.",
+      "Verificar los valores asignados."
+    ],
+    "ie": ["/ecep/eb-programacion-tp/f/2017-14.webp"],
+    "pre": "Observe el siguiente ejemplo de programación Java, en donde se encuentra declarada una clase y sus objetos, luego responda."
+  },
+  {
+    "id": "tpr-2017-15",
+    "y": 2017,
+    "n": 15,
+    "a": "algoritmos-poo",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-programacion-tp/q/2017-15.webp"],
+    "v": "ok",
+    "s": "En el lenguaje Java se define la clase String como \"una clase que maneja cadenas de caracteres de longitud finita\".\n¿Con cuál de los siguientes comandos, se puede ingresar un dato de texto a una variable de tipo String?",
+    "o": [
+      "String Variable as string = “valor asignado”;",
+      "String nombre_variable = “Valor asignado”",
+      "String “valor_asignado” to nombre_variable",
+      "“nombre_variable” = valor_asignado as String;"
+    ]
+  },
+  {
+    "id": "tpr-2017-16",
+    "y": 2017,
+    "n": 16,
+    "a": "algoritmos-poo",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-programacion-tp/q/2017-16.webp"],
+    "v": "ok",
+    "s": "¿Cuál es la instrucción que falta para que la aplicación se ejecute correctamente?",
+    "o": ["getDatos();", "getMain(String);", "getprocesardatos();", "get ClaseAnidada();"],
+    "ie": ["/ecep/eb-programacion-tp/f/2017-16.webp"],
+    "pre": "Analice el siguiente código de la imagen escrito en Java y responda."
+  },
+  {
+    "id": "tpr-2017-17",
+    "y": 2017,
+    "n": 17,
+    "a": "algoritmos-poo",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-programacion-tp/q/2017-17.webp"],
+    "v": "ok",
+    "s": "En el lenguaje de programación Java, ¿a qué se refiere el término <u>paquete reutilizable</u> (package)?",
+    "o": [
+      "Archivos creados por un grupo de programadores expertos.",
+      "Grupo de instrucciones que tienen un gran tamaño de datos.",
+      "Conjunto de clases que son creadas cuando desarrollamos una aplicación.",
+      "Archivos con clases y códigos que pueden usarse en más de una aplicación."
+    ]
+  },
+  {
+    "id": "tpr-2017-18",
+    "y": 2017,
+    "n": 18,
+    "a": "algoritmos-poo",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-programacion-tp/q/2017-18.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el procedimiento que se está realizando, en las funciones polimórficas del código anterior?",
+    "o": [
+      "Ingresa dos números por teclado y realiza en orden las siguientes operaciones: suma, resta, multiplicación y división.",
+      "Ingresa dos números, valida que cada número ingresado no tenga valor en cero y luego los suma imprimiéndolos en papel.",
+      "Ingresa dos números cualquiera, luego realiza una operación matemática y el cálculo en la función correspondiente mostrándola por pantalla.",
+      "Ingresa una operación matemática escrita en palabras, agrega dos números y luego mediante un proceso recursivo, muestra el resultado por pantalla."
+    ],
+    "ie": ["/ecep/eb-programacion-tp/f/2017-18.webp"],
+    "pre": "Examine el siguiente código Java y responda."
+  },
+  {
+    "id": "tpr-2017-19",
+    "y": 2017,
+    "n": 19,
+    "a": "bd-web",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-programacion-tp/q/2017-19.webp"],
+    "v": "ok",
+    "s": "En una página web básica escrita en HTML, se requiere poner una imagen de fondo llamada “fondo.jpg”.\n¿Qué acción se debe realizar para que la página web cumpla con lo requerido?",
+    "o": [
+      "Agregar un código nuevo '<p background=”fondo.jpg>Fondo</p>'.",
+      "Reemplazar la etiqueta '<body>' por '<body background=”fondo.jpg”>'.",
+      "Agregar bajo la etiqueta '<body>' la instrucción '<img src=”fondo.jpg”>'.",
+      "Reemplazar en la etiqueta '<head>' por '<head background=”fondo.jpg”>'."
+    ]
+  },
+  {
+    "id": "tpr-2017-20",
+    "y": 2017,
+    "n": 20,
+    "a": "bd-web",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-programacion-tp/q/2017-20.webp"],
+    "v": "ok",
+    "s": "El código anterior necesita validar el campo input nombre, para que solo acepte letras y espacios.\n¿Cuál es una instrucción válida de HTML5 para que se cumpla este requerimiento, sin recurrir a otros lenguajes web compatibles?",
+    "o": [
+      "Sololetras(A a la Z)",
+      "pattern=”[A-Za-z ]{1,30}”",
+      "function solo_letras($nombre);",
+      "<script>function soloLetras(e) </script>"
+    ],
+    "ie": ["/ecep/eb-programacion-tp/f/2017-20.webp"],
+    "pre": "Analice la siguiente imagen y responda."
+  },
+  {
+    "id": "tpr-2017-21",
+    "y": 2017,
+    "n": 21,
+    "a": "bd-web",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-programacion-tp/q/2017-21.webp"],
+    "v": "ok",
+    "s": "Existen aplicaciones web que se ejecutan a nivel de cliente y otras a nivel de servidor. ¿Cuál de estos lenguajes de programación se ejecuta de manera exclusiva a nivel de cliente?",
+    "o": ["ASP.NET", "JavaScript", "PHP", "JSP"]
+  },
+  {
+    "id": "tpr-2017-22",
+    "y": 2017,
+    "n": 22,
+    "a": "bd-web",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-programacion-tp/q/2017-22.webp"],
+    "v": "ok",
+    "s": "En una página web PHP se requiere crear una validación de inicio de sesión. ¿Cuál es la instrucción necesaria para que la sesión se mantenga activa?",
+    "o": [
+      "session_start();",
+      "if (!isset($_POST['usuario']))",
+      "unset($_SESSION[”conectado”]);",
+      "if($_SESSION[”autorizacion”]==”si”)"
+    ]
+  },
+  {
+    "id": "tpr-2017-23",
+    "y": 2017,
+    "n": 23,
+    "a": "algoritmos-poo",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-programacion-tp/q/2017-23.webp"],
+    "v": "ok",
+    "s": "“Es una representación gráfica de un proceso. Cada paso está representado por un símbolo diferente que contiene una breve descripción de cada etapa”\nCon relación al desarrollo de programas, ¿a qué se refiere la definición anterior?",
+    "o": ["Modelamiento.", "Programación.", "Diagrama de flujo.", "Diagrama secuencial."]
+  },
+  {
+    "id": "tpr-2017-24",
+    "y": 2017,
+    "n": 24,
+    "a": "bd-web",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-programacion-tp/q/2017-24.webp"],
+    "v": "ok",
+    "s": "En SQL, se requiere ordenar los registros de clientes de una base de datos llamada clientes según su identificación, su razón social y si el cliente tiene su cuenta habilitada o ha sido eliminado.\n¿Qué comando reemplaza las XXXXXX según los requerimientos del usuario?",
+    "o": ["FOR", "FROM", "WHILE", "GROUP BY"],
+    "ie": ["/ecep/eb-programacion-tp/f/2017-24.webp"],
+    "pre": "Analice la siguiente sentencia:"
+  },
+  {
+    "id": "tpr-2017-25",
+    "y": 2017,
+    "n": 25,
+    "a": "algoritmos-poo",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-programacion-tp/q/2017-25.webp"],
+    "v": "ok",
+    "s": "Module ejemplo1\nSub main ()\nConst iva as double = 0,19\nConsole.writeline (“ingresa el valor de un producto”)\nDim producto as double = console.readline\nConsole.writeline (“el iva del product ingresado es” &product*iva& “pesos. El valor final es” &producto + (producto*iva)& “pesos”)\nConsole.readline()\nEnd sub\nEnd module\nA partir del lenguaje de programación en el que fue escrita la rutina anterior, ¿qué producto se puede desarrollar?",
+    "o": [
+      "Estructura de una página web: texto, imágenes y material multimedia.",
+      "Software de bajo nivel como drivers y componentes de sistemas operativos.",
+      "Aplicaciones para diversas plataformas, así como librerías dinámicas (DLL), active de forma nativa.",
+      "Applets para insertar en páginas web, así como aplicaciones que se ejecutan de modo independiente."
+    ]
+  },
+  {
+    "id": "tpr-2017-26",
+    "y": 2017,
+    "n": 26,
+    "a": "algoritmos-poo",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-programacion-tp/q/2017-26.webp"],
+    "v": "ok",
+    "s": "¿Qué elemento cumple la función de responder al mismo mensaje o evento, en función de los parámetros utilizados durante su invocación?",
+    "o": ["Abstracción.", "Modularidad.", "Polimorfismo.", "Encapsulamiento."],
+    "ie": ["/ecep/eb-programacion-tp/f/2017-26.webp"],
+    "pre": "Observe el esquema que muestra elementos para diagramar en POO y responda."
+  },
+  {
+    "id": "tpr-2017-27",
+    "y": 2017,
+    "n": 27,
+    "a": "asistencia",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-programacion-tp/q/2017-27.webp"],
+    "v": "ok",
+    "s": "El servicio técnico realiza una visita en terreno luego de que un usuario ha reportado una incidencia a la semana de uso de su computador. El técnico, al llegar se encuentra con que al encender el computador no arranca el monitor. El indicador de encendido parpadea en color naranja, la fuente enciende, pero no muestra que esté activado el disco duro y tampoco se oye el bit de arranque del BIOS.\n¿Cuál de las siguientes acciones debe realizar el técnico para solucionar los problemas que presenta este computador?",
+    "o": [
+      "Sustituir la placa madre.",
+      "Ajustar la memoria RAM.",
+      "Remover la pila del BIOS.",
+      "Revisar la fuente de alimentación."
+    ]
+  },
+  {
+    "id": "tpr-2017-28",
+    "y": 2017,
+    "n": 28,
+    "a": "algoritmos-poo",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-programacion-tp/q/2017-28.webp"],
+    "v": "ok",
+    "s": "Observe las siguientes tablas que hacen referencia a una programación orientada a objetos (POO) y responda.\nTabla 1\nstring nombre;\n-string apellido;\n-int edad;\n\n+Persona(string n,string a,int e);\n+hablar();\n+caminar();\n+corer();\nTabla 2\n-string nombre= “    “\n-string apellido= “    “\n-int edad= nn\n\n+Persona(string n,string a,int e);\n+hablar();\n+caminar();\n+corer();\n¿Cuál es la asociación para la tabla 1 y 2, respectivamente?",
+    "o": ["Objeto – Clase", "Clase – Objeto", "Atributo – Clase", "Clase – Atributo"]
+  },
+  {
+    "id": "tpr-2017-29",
+    "y": 2017,
+    "n": 29,
+    "a": "equipos-so",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-programacion-tp/q/2017-29.webp"],
+    "v": "ok",
+    "s": "¿Cuál es la memoria RAM mínima solicitada por el fabricante, para el funcionamiento de un sistema operativo Windows 10 Home de 32 Bit?",
+    "o": ["32 MB", "64 MB", "1 GB", "2 GB"]
+  },
+  {
+    "id": "tpr-2017-30",
+    "y": 2017,
+    "n": 30,
+    "a": "equipos-so",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-programacion-tp/q/2017-30.webp"],
+    "v": "ok",
+    "s": "Al finalizar la instalación de un sistema operativo Windows Server 2008, se debe preparar el hardware y las configuraciones correspondientes para que el servidor forme parte de la red local.\n¿Cuál es la configuración que debe tener el dispositivo este fin?",
+    "o": ["IP fija.", "IP dinámica.", "IP fija y puerta de enlace.", "IP dinámica y DNS dinámico."]
+  },
+  {
+    "id": "tpr-2017-31",
+    "y": 2017,
+    "n": 31,
+    "a": "equipos-so",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-programacion-tp/q/2017-31.webp"],
+    "v": "ok",
+    "s": "El área de contabilidad de una empresa solicita al área de informática habilitar el nuevo computador adquirido para el encargado de remuneraciones. Este debe tener acceso a todas las carpetas compartidas del área de contabilidad que están alojadas en el Windows Server 2008.\n¿Cuál es la configuración que debe tener este computador para que pueda cumplir estos requerimientos?",
+    "o": [
+      "El dominio y DNS.",
+      "El grupo de trabajo.",
+      "El segmento de red y dominio.",
+      "El cable de red y segmento de red."
+    ]
+  },
+  {
+    "id": "tpr-2017-32",
+    "y": 2017,
+    "n": 32,
+    "a": "equipos-so",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-programacion-tp/q/2017-32.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el comando que se utiliza para verificar la conectividad con sitios web de los ordenadores?",
+    "o": ["PING", "NETSH", "IFCONFIG", "IPCONFIG"]
+  },
+  {
+    "id": "tpr-2017-33",
+    "y": 2017,
+    "n": 33,
+    "a": "algoritmos-poo",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-programacion-tp/q/2017-33.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tpr-2017-34",
+    "y": 2017,
+    "n": 34,
+    "a": "algoritmos-poo",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-programacion-tp/q/2017-34.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el resultado del procedimiento que realiza el algoritmo?",
+    "o": [
+      "Sumará los 100 números pares.",
+      "Sumará los 100 números impares.",
+      "Sumará los 100 números desde 1 a 100.",
+      "Sumará los 100 números ingresados por teclado."
+    ],
+    "ie": ["/ecep/eb-programacion-tp/f/2017-34.webp"],
+    "pre": "Analice el siguiente algoritmo y responda."
+  },
+  {
+    "id": "tpr-2017-35",
+    "y": 2017,
+    "n": 35,
+    "a": "equipos-so",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-programacion-tp/q/2017-35.webp"],
+    "v": "ok",
+    "s": "Uno de los grandes problemas de los usuarios de sistemas operativos Windows 7 es que el computador se tarda en iniciar, ya que se debe esperar que este cargue todos los servicios y las aplicaciones instaladas.\n¿Cuál es el comando que se debe aplicar para desactivar los programas de inicio de Windows 7?",
+    "o": [
+      "INICIO->EJECUTAR-> WUAPP",
+      "INICIO->EJECUTAR-> CHKDSK",
+      "INICIO->EJECUTAR-> REGEDIT",
+      "INICIO->EJECUTAR-> MSCONFIG"
+    ]
+  },
+  {
+    "id": "tpr-2017-36",
+    "y": 2017,
+    "n": 36,
+    "a": "equipos-so",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-programacion-tp/q/2017-36.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el sistema operativo más afectado por el virus que se observa en la imagen y que apareció el año 2017?",
+    "o": ["Apple.", "Linux.", "Windows.", "Androide."],
+    "ie": ["/ecep/eb-programacion-tp/f/2017-36.webp"],
+    "pre": "Observe la imagen y responda."
+  },
+  {
+    "id": "tpr-2017-37",
+    "y": 2017,
+    "n": 37,
+    "a": "equipos-so",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-programacion-tp/q/2017-37.webp"],
+    "v": "ok",
+    "s": "Una vez instalados los sistemas operativos Linux se puede cambiar de pantallas desde un modo gráfico a consola y viceversa.\n¿Cuál es la combinación de teclas que se utiliza para pasar de un modo de consola a un modo gráfico?",
+    "o": ["Ctr+Alt+F1", "Ctr+Alt+F7", "Ctr+Alt+F8", "Ctr+Alt+F11"]
+  },
+  {
+    "id": "tpr-2017-38",
+    "y": 2017,
+    "n": 38,
+    "a": "equipos-so",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-programacion-tp/q/2017-38.webp"],
+    "v": "ok",
+    "s": "Se requiere instalar una tarjeta gráfica en un computador para ejecutar una aplicación de diseño gráfico.\n¿Qué aspecto técnico se debe considerar para garantizar un alto rendimiento, antes de elegir la tarjeta gráfica adecuada?",
+    "o": [
+      "Tamaño e interfaz de la tarjeta.",
+      "Fabricante y modelo de la tarjeta.",
+      "Núcleos del GPU y puertos de la tarjeta.",
+      "Reloj y cantidad de memoria de la tarjeta."
+    ]
+  },
+  {
+    "id": "tpr-2017-39",
+    "y": 2017,
+    "n": 39,
+    "a": "bd-web",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-programacion-tp/q/2017-39.webp"],
+    "v": "ok",
+    "s": "En una hoja de estilos llamada 'style.css', ¿qué código se debe agregar para que todas las etiquetas “h1” de una página web queden con color?",
+    "o": [
+      "h1{color: blue;}",
+      "Títulos.h1{color=red;}",
+      "<h1 style=”color: #eee;”>Este es un título</h1>",
+      "<div class=”titulo”><h1>Este es un título</h1></div>"
+    ],
+    "ie": ["/ecep/eb-programacion-tp/f/2017-39.webp"],
+    "pre": "Analice la siguiente imagen y responda."
+  },
+  {
+    "id": "tpr-2017-40",
+    "y": 2017,
+    "n": 40,
+    "a": "equipos-so",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-programacion-tp/q/2017-40.webp"],
+    "v": "ok",
+    "s": "Si se requiere transmitir información confidencial de manera segura a través de una red inalámbrica, ¿qué acción se debe realizar para garantizar una transmisión segura?",
+    "o": [
+      "Usar una VPN para la conexión.",
+      "Cambiar el canal de transmisión de datos.",
+      "Instalar la última versión disponible del sistema operativo.",
+      "Realizar una copia de seguridad de todos los datos para luego enviarlos."
+    ]
+  },
+  {
+    "id": "tpr-2017-41",
+    "y": 2017,
+    "n": 41,
+    "a": "equipos-so",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-programacion-tp/q/2017-41.webp"],
+    "v": "ok",
+    "s": "¿Cuál es la partición de intercambio que se debe asignar en la instalación de los sistemas operativos Linux?",
+    "o": ["Ext4.", "Ntfs.", "Ext3.", "Swap."]
+  },
+  {
+    "id": "tpr-2017-42",
+    "y": 2017,
+    "n": 42,
+    "a": "equipos-so",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-programacion-tp/q/2017-42.webp"],
+    "v": "ok",
+    "s": "Si se requiere conectar dos computadores entre sí para la transmisión de datos, ¿qué se debe utilizar para garantizar la velocidad y confiabilidad en la transmisión?",
+    "o": [
+      "Conexión wifi.",
+      "Cable RJ-45 directo.",
+      "Cable RJ-45 cruzado.",
+      "Servidor para interconectar los dos computadores."
+    ]
+  },
+  {
+    "id": "tpr-2017-43",
+    "y": 2017,
+    "n": 43,
+    "a": "equipos-so",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-programacion-tp/q/2017-43.webp"],
+    "v": "ok",
+    "s": "Si se requiere optimizar la red LAN de una oficina, ¿qué acción mejora el tráfico de los computadores conectados a esta red?",
+    "o": [
+      "Instalar cable ethernet RJ-45 cat 6, en toda la oficina.",
+      "Instalar un servidor con Windows Server que administre los servicios de la red.",
+      "Actualizar todos los computadores de la oficina a la última versión del sistema operativo.",
+      "Instalar tarjetas ethernet de 1GB en todos los computadores, además de remplazar el switch central."
+    ]
+  },
+  {
+    "id": "tpr-2017-44",
+    "y": 2017,
+    "n": 44,
+    "a": "algoritmos-poo",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-programacion-tp/q/2017-44.webp"],
+    "v": "ok",
+    "s": "Se requiere realizar una prueba de una unidad de software para medir de forma consistente la probabilidad de fallo.\n¿A qué nivel se debe realizar dicha prueba?",
+    "o": ["Clases.", "Objetos.", "Métodos.", "Atributos."]
+  },
+  {
+    "id": "tpr-2017-45",
+    "y": 2017,
+    "n": 45,
+    "a": "algoritmos-poo",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-programacion-tp/q/2017-45.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el error en la depuración y la solución al código anterior?",
+    "o": [
+      "La sentencia if debería ser if(n1=n2).",
+      "La sentencia else debería ser if_else.",
+      "Las variables n1 y n2 deberían ser del tipo private.",
+      "El tipo de variable n1 y n2 deberían ser de tipo int."
+    ],
+    "ie": ["/ecep/eb-programacion-tp/f/2017-45.webp"],
+    "pre": "Observe el siguiente código que solicita verificar si dos números son iguales y responda."
+  },
+  {
+    "id": "tpr-2017-46",
+    "y": 2017,
+    "n": 46,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-programacion-tp/q/2017-46.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes enfermedades corresponde a una enfermedad profesional propia del trabajo de los/as docentes?",
+    "o": ["Silicosis.", "Disfonía.", "Dermatitis.", "Osteoartritis."]
+  },
+  {
+    "id": "tpr-2017-47",
+    "y": 2017,
+    "n": 47,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-programacion-tp/q/2017-47.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la Norma 16.744, ¿en cuál de los siguientes casos un accidente de trayecto deja de considerarse como tal?",
+    "o": [
+      "Al circular en auto u otro medio de transporte particular.",
+      "Al tropezar o tener una caída al salir del domicilio rumbo al trabajo.",
+      "Al cambiar el camino habitual entre la casa y el trabajo, para realizar trámites personales.",
+      "Al acudir a un centro asistencial privado, antes que al centro asistencial determinado por institución de seguridad."
+    ]
+  },
+  {
+    "id": "tpr-2017-48",
+    "y": 2017,
+    "n": 48,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-programacion-tp/q/2017-48.webp"],
+    "v": "ok",
+    "s": "Un docente necesita crear un espacio virtual para interactuar con sus estudiantes y publicar materiales de manera inmediata, que les permita acceder a información o a recursos necesarios para realizar proyectos y actividades de aula; en el cual puedan intervenir enriqueciéndolo con elementos multimediales como videos, sonido, imágenes u otros.\n¿Cuál de las siguientes herramientas tecnológicas debería utilizar el docente para este propósito?",
+    "o": ["Blogs", "Cloud", "Flickr", "My Space"]
+  },
+  {
+    "id": "tpr-2017-49",
+    "y": 2017,
+    "n": 49,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-programacion-tp/q/2017-49.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
+    "o": [
+      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
+      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
+      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
+      "Reconoce diferentes tipos de costura, con maquina recta industrial y máquinas industriales especiales."
+    ]
+  },
+  {
+    "id": "tpr-2017-50",
+    "y": 2017,
+    "n": 50,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-programacion-tp/q/2017-50.webp"],
+    "v": "ok",
+    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es más apropiado para evaluar el desempeño de los estudiantes?",
+    "o": ["Rúbrica.", "Pauta de cotejo.", "Escala de apreciación.", "Portafolio de evidencias."]
+  },
+  {
+    "id": "tpr-2017-51",
+    "y": 2017,
+    "n": 51,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-programacion-tp/q/2017-51.webp"],
+    "v": "ok",
+    "s": "“Es una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento”.\n¿A qué fuente de energía se refiere la descripción anterior?",
+    "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."]
+  },
+  {
+    "id": "tpr-2017-52",
+    "y": 2017,
+    "n": 52,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-programacion-tp/q/2017-52.webp"],
+    "v": "ok",
+    "s": "¿Qué opción refiere correctamente a la naturaleza y destino de residuos industriales?",
+    "o": [
+      "Son elementos tóxicos que no pueden ser eliminados o valorizados.",
+      "Son elementos inorgánicos que no permiten ser tratados por la propia industria.",
+      "Son elementos inertes que no pueden ser desechados por el establecimiento industrial.",
+      "Son elementos sólidos o líquidos que no se tratan en el mismo establecimiento industrial."
+    ]
+  },
+  {
+    "id": "tpr-2017-53",
+    "y": 2017,
+    "n": 53,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-programacion-tp/q/2017-53.webp"],
+    "v": "ok",
+    "s": "Con el fin de evitar riesgos eléctricos, ¿qué medida preventiva es factible de considerar, antes de utilizar un proyector en clases?",
+    "o": [
+      "Realizar limpieza de enchufes en cada clase.",
+      "Evitar usar el equipo en presencia de agua y humedad.",
+      "Ordenar los materiales como alargadores clasificados en armarios o estanterías.",
+      "Comprobar que los interruptores automáticos estén en buen estado en el tablero."
+    ]
+  },
+  {
+    "id": "tpr-2017-54",
+    "y": 2017,
+    "n": 54,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-programacion-tp/q/2017-54.webp"],
+    "v": "ok",
+    "s": "“Forma circular con fondo de color azul, los bordes y pictograma de color blanco”.\n¿A qué tipo de señal de seguridad alude la descripción anterior?",
+    "o": ["Peligro.", "Obligación.", "Prohibición.", "Advertencia."]
+  },
+  {
+    "id": "tpr-2017-55",
+    "y": 2017,
+    "n": 55,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-programacion-tp/q/2017-55.webp"],
+    "v": "ok",
+    "s": "¿Qué alternativa indica una fuente primaria de información?",
+    "o": ["Leychile.cl", "Blogspot.cl", "Wikipedia.org", "SlideShare.net"]
+  },
+  {
+    "id": "tpr-2017-56",
+    "y": 2017,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-programacion-tp/q/2017-56.webp"],
+    "v": "ok",
+    "s": "En los Planes y Programas de la Formación Diferenciada Técnico Profesional, ¿qué opción presenta correctamente los elementos que componen la estructura de un módulo de la especialidad?",
+    "o": [
+      "Introducción del módulo, objetivos de aprendizaje, criterios de evaluación, perfil de egreso y bibliografía.",
+      "Introducción del módulo, contexto laboral de la especialidad, criterios de evaluación, perfil de egreso, y descripción de las menciones.",
+      "Introducción del módulo, proyecto curricular, criterios de evaluación, planificaciones de aula y estándares indicativos de desempeño.",
+      "Introducción del módulo, aprendizaje esperado, criterios de evaluación, actividades de aprendizaje, actividades de evaluación, bibliografía y sitios web."
+    ]
+  },
+  {
+    "id": "tpr-2017-57",
+    "y": 2017,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-programacion-tp/q/2017-57.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la Gestión e Implementación del currículum del Mineduc, ¿cuál de las siguientes acciones, realizadas por el/ la docente, ocurre a un nivel micro de desarrollo curricular?",
+    "o": [
+      "Implementación del PME.",
+      "Contextualización didáctica.",
+      "Diseño de módulos de aprendizaje.",
+      "Colaboración en definiciones del PEI."
+    ]
+  },
+  {
+    "id": "tpr-2017-58",
+    "y": 2017,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-programacion-tp/q/2017-58.webp"],
+    "v": "ok",
+    "s": "En la educación técnica profesional, ¿cuál de las siguientes estrategias metodológicas permite abordar de manera más directa objetivos de aprendizaje procedimentales?",
+    "o": [
+      "Juegos de roles.",
+      "Salida a terreno.",
+      "Demostración guiada.",
+      "Resolución de problemas."
+    ]
+  },
+  {
+    "id": "tpr-2017-59",
+    "y": 2017,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-programacion-tp/q/2017-59.webp"],
+    "v": "ok",
+    "s": "Un docente técnico profesional ha terminado con el diseño de las actividades de una unidad de aprendizaje. A continuación, para el diseño de la actividad de evaluación, ha determinado cuáles son los criterios de evaluación del aprendizaje que va a evaluar. De acuerdo con las Orientaciones para la Gestión e Implementación del currículum del Mineduc, ¿qué debería realizar a continuación?",
+    "o": [
+      "Definir la actividad.",
+      "Elaborar los indicadores.",
+      "Seleccionar el instrumento.",
+      "Seleccionar la estrategia o técnica."
+    ]
+  },
+  {
+    "id": "tpr-2017-60",
+    "y": 2017,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-programacion-tp/q/2017-60.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el propósito principal de los “Concursos de Fortalecimiento y Articulación de la Educación Técnico Profesional”, organizados por el Ministerio de Educación?",
+    "o": [
+      "Limitar la oferta de especialidades de los liceos a las necesidades del contexto.",
+      "Regular la tasa de titulación en los liceos técnicos-profesionales, para ajustarse a la oferta laboral.",
+      "Vincular el currículum de las especialidades con las necesidades de capital humano del sector productivo.",
+      "Promover la continuidad de estudios de los egresados de liceos técnicos profesionales en instituciones de educación superior."
+    ]
+  }
+]

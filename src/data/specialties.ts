@@ -603,4 +603,13 @@ export const SPECIALTIES: Specialty[] = [
     active: true,
     resumen: { preguntas: 60, desde: 2017, hasta: 2017, ejes: 8 },
   },
+  {
+    id: "programacion-tp",
+    name: "Programación",
+    short: "Programación",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 60, desde: 2017, hasta: 2017, ejes: 6 },
+  },
 ];
