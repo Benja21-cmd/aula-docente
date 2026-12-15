@@ -41,6 +41,7 @@ import bancoAlimentos from "./ebs/alimentos-tp/banco.json";
 import bancoElectronica from "./ebs/electronica-tp/banco.json";
 import bancoContabilidad from "./ebs/contabilidad-tp/banco.json";
 import bancoAtencionParvulos from "./ebs/atencion-parvulos-tp/banco.json";
+import bancoConectividadRedes from "./ebs/conectividad-redes-tp/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -212,6 +213,10 @@ const explicacionesAtencionParvulos = import.meta.glob<Record<string, string>>(
   "./ebs/atencion-parvulos-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
+const explicacionesConectividadRedes = import.meta.glob<Record<string, string>>(
+  "./ebs/conectividad-redes-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 
 const LETRAS = "ABCD";
 const SECCIONES = [
@@ -281,6 +286,11 @@ revisar(
   "Explicaciones Atención de Párvulos TP",
   bancoAtencionParvulos as Banco,
   explicacionesAtencionParvulos,
+);
+revisar(
+  "Explicaciones Conectividad y Redes TP",
+  bancoConectividadRedes as Banco,
+  explicacionesConectividadRedes,
 );
 
 revisar("Explicaciones RRHH", bancoRrhh as Banco, explicacionesRrhh);
@@ -626,6 +636,24 @@ describe("Cobertura Atención de Párvulos TP", () => {
     Object.values(explicacionesAtencionParvulos).flatMap((m) => Object.keys(m)),
   );
   const preguntas = bancoAtencionParvulos as { id: string; m: string; s?: string; o?: string[] }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+describe("Cobertura Conectividad y Redes TP", () => {
+  const ids = new Set(
+    Object.values(explicacionesConectividadRedes).flatMap((m) => Object.keys(m)),
+  );
+  const preguntas = bancoConectividadRedes as { id: string; m: string; s?: string; o?: string[] }[];
 
   it("toda pregunta tiene su explicación pedagógica", () => {
     expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);

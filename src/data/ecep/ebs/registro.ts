@@ -34,7 +34,7 @@ export const EBS: EbsInfo[] = [
     id: "conectividad-redes-tp",
     slug: "conectividad-redes-tp",
     prefijo: "tcr",
-    explicaciones: false,
+    explicaciones: true,
     avisoPruebas:
       "Faltan 2021 y 2022: los PDF de esas pruebas no traen texto extraíble (preguntas renderizadas como imagen completa) y quedan pendientes de una carga manual. No hay prueba 2023 de esta especialidad.",
   },
