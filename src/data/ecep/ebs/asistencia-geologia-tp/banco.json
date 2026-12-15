@@ -1206,7 +1206,7 @@
     "n": 47,
     "a": "campamentos-exploracion",
     "m": "h",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-asistencia-geologia-tp/q/2018-47.webp"],
     "s": "¿Cuál es el tipo de desechos que deben ser identificados con el símbolo anterior?",
     "o": [
@@ -1216,7 +1216,8 @@
       "Residuos radiactivos de baja intensidad."
     ],
     "ie": ["/ecep/eb-asistencia-geologia-tp/f/2018-47.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el símbolo mostrado es el de riesgo biológico (tres arcos abiertos), que identifica residuos biológicos infecciosos, por lo que la alternativa correcta es la C, no la D de la planilla oficial."
   },
   {
     "id": "asge-2018-48",
