@@ -928,7 +928,7 @@
     "y": 2017,
     "n": 60,
     "a": "ensenanza",
-    "m": "h",
+    "m": "t",
     "c": 2,
     "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-60.webp"],
     "v": "ok",
@@ -938,8 +938,7 @@
       "Regular la tasa de titulación en los liceos técnicos-profesionales, para ajustarse a la oferta laboral.",
       "Vincular el currículum de las especialidades con las necesidades de capital humano del sector productivo.",
       "Promover la continuidad de estudios de los egresados de liceos técnicos profesionales en institu- ciones de educación superior."
-    ],
-    "ie": ["/ecep/eb-mecanica-automotiz-tp/f/2017-60.webp"]
+    ]
   },
   {
     "id": "mau-2018-01",
@@ -1954,7 +1953,7 @@
       "El perfil de egreso.",
       "El contexto laboral.",
       "El sector productivo.",
-      "La competencia y sus dimensiones. HOJA DE RESPUESTAS Preguntas Cerradas"
+      "La competencia y sus dimensiones."
     ]
   },
   {
@@ -2175,12 +2174,7 @@
     "img": ["/ecep/eb-mecanica-automotiz-tp/q/2019-13.webp"],
     "v": "ok",
     "s": "Lea el siguiente caso y responda.\nEn un taller se analiza la válvula EGR de un vehículo, cuya señal de control medida con un multímetro indica 9,8 volts. Al respecto:\n- El técnico A indica que la válvula se encuentra prácticamente abierta.\n- El técnico B dice que se encuentra casi cerrada.\n- El técnico C indica que no se puede saber el estado de apertura de la válvula con ese dato.\n- El técnico D dice que este dato solo se puede verificar con un scanner.\n¿Cuál de los técnicos está en lo correcto sobre el funcionamiento de la válvula EGR?",
-    "o": [
-      "El técnico A.",
-      "El técnico B.",
-      "El técnico C.",
-      "El técnico D. Observe la siguiente figura y responda."
-    ]
+    "o": ["El técnico A.", "El técnico B.", "El técnico C.", "El técnico D."]
   },
   {
     "id": "mau-2019-14",
@@ -5450,7 +5444,7 @@
     "img": ["/ecep/eb-mecanica-automotiz-tp/q/2022-18.webp"],
     "v": "ok",
     "s": "¿En cuál de los siguientes sistemas de distribución los árboles de levas trabajan directamente sobre las válvulas que se encuentran montadas en la culata?",
-    "o": ["sv", "OHV", "€. SOHC", "DOHC"],
+    "o": ["SV", "OHV", "SOHC", "DOHC"],
     "g": "mau-r2022-17",
     "rep": [2022]
   },
@@ -6505,10 +6499,10 @@
     "v": "ok",
     "s": "Según la pauta de mantenimiento del sistema de frenos, ¿qué procedimiento de mantenimiento se debe realizar a las pastillas de un vehículo semi pesado? A Se biselan los extremos de la pastilla para mejorar el rozamiento al disco. B” Seaplica grasa en la placa metálica para mejorar la conducción de calor hacia el exterior.",
     "o": [
-      "CC Se reemplazan en cada mantenimiento para aumentar la eficacia del frenado que disminuye",
-      "por el efecto Fading.",
-      "Se mide el espesor del ferodo con un pie de metro para compararlo con la norma y si es inferior",
-      "ella, reemplazar los componentes por unos Nuevos."
+      "Se biselan los extremos de la pastilla para mejorar el rozamiento al disco.",
+      "Se aplica grasa en la placa metálica para mejorar la conducción de calor hacia el exterior.",
+      "Se reemplazan en cada mantenimiento para aumentar la eficacia del frenado que disminuye por el efecto Fading.",
+      "Se mide el espesor del ferodo con un pie de metro para compararlo con la norma y si es inferior a ella, reemplazar los componentes por unos nuevos."
     ]
   },
   {

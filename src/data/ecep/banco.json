@@ -4723,9 +4723,9 @@
     "c": 3,
     "img": ["/ecep/q/2023-04.webp"],
     "v": "ok",
-    "s": "Un estudiante comenta en una clase la siguiente situación ocurrida en su centro de práctica:",
+    "s": "Un estudiante comenta en una clase la siguiente situación ocurrida en su centro de práctica: un compañero de trabajo le entregaron su primer sueldo, pero le surgió una duda respecto del monto que le fue depositado. Había acordado con el jefe un sueldo base determinado para recibir una cantidad definida como sueldo líquido, pero cuando calculó los descuentos previsionales que se informan en su liquidación, obtuvo un líquido totalmente distinto. Por esta razón, no sabe si hubo un error en el pago o en el cálculo realizado. El estudiante le consulta al docente qué podría sugerir a su compañero para resolver esta diferencia. ¿Qué orientación respecto del procedimiento de cálculo puede sugerir el docente al estudiante, para cuadrar correctamente el monto del sueldo del trabajador?",
     "o": [
-      "un compañero de trabajo le entregaron su primer sueldo, pero le surgió una duda respecto del monto que le fue depositado. Había acordado con el jefe un sueldo base determinado para recibir una cantidad definida como sueldo líquido, pero cuando calculó los descuentos previsionales que se informan en su liquidación, obtuvo un líquido totalmente distinto. Por esta razón, no sabe si hubo un error en el pago o en el cálculo realizado. El estudiante le consulta al docente qué podría sugerir a su compañero para resolver esta diferencia. ¿Qué orientación respecto del procedimiento de cálculo puede sugerir el docente al estudiante, para cuadrar correctamente el monto del sueldo del trabajador? A Puede verificar si el cálculo de los descuentos previsionales está relacionado con el sueldo base.",
+      "Puede verificar si el cálculo de los descuentos previsionales está relacionado con el sueldo base.",
       "Puede revisar si el cálculo de los descuentos previsionales está relacionado con el sueldo bruto.",
       "Puede determinar si los cálculos de los descuentos previsionales se vincularon con el sueldo tributable.",
       "Puede comprobar si los cálculos de los descuentos previsionales se hicieron respecto del sueldo imponible."
