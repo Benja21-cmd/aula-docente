@@ -485,10 +485,9 @@
     "n": 49,
     "a": "adulto-mayor",
     "m": "i",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2017-49.webp"],
-    "v": "ok",
-    "obs": "DeProfe cambió esta respuesta: el aprendizaje esperado de la especialidad con enfoque de competencia laboral es el de bioseguridad y esterilización propios de la atención clínica, por lo que la alternativa correcta es la B, no la A de la planilla oficial."
+    "v": "ok"
   },
   {
     "id": "aten-2017-50",
@@ -1279,7 +1278,7 @@
     "n": 48,
     "a": "adulto-mayor",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-48.webp"],
     "s": "De acuerdo a la norma NCh 1410 Of 78, ¿frente a qué situación se debe usar el color amarillo en un letrero de seguridad?",
     "o": [
@@ -1288,7 +1287,8 @@
       "Para llamar la atención frente a peligros físicos.",
       "Para indicar que una vía de salida se encuentra libre."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el amarillo se usa para llamar la atención frente a peligros físicos, por lo que la alternativa correcta es la C, no la A de la planilla oficial."
   },
   {
     "id": "aten-2018-49",
@@ -1296,9 +1296,10 @@
     "n": 49,
     "a": "ensenanza",
     "m": "i",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-49.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el aprendizaje esperado con enfoque de competencia laboral es el que incluye acción, objeto y criterios de desempeño, como el de la estación monousuario, por lo que la alternativa correcta es la A, no la D de la planilla oficial."
   },
   {
     "id": "aten-2018-50",
@@ -1306,7 +1307,7 @@
     "n": 50,
     "a": "adulto-mayor",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-50.webp"],
     "s": "Considerando los principios de la ergonomía, ¿de qué manera se puede obtener una mayor producción y cuidar la salud de trabajadores y trabajadoras?",
     "o": [
@@ -1315,7 +1316,8 @@
       "Adaptando el diseño del espacio de trabajo a la actividad desarrollada y a las características físicas de las personas.",
       "Mejorando las condiciones ambientales y equilibrando las demandas de las tareas, con las capacidades del trabajador."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la ergonomía adapta el diseño del espacio de trabajo a la actividad y a las características físicas de las personas, por lo que la alternativa correcta es la C, no la A de la planilla oficial."
   },
   {
     "id": "aten-2018-51",
@@ -2173,7 +2175,7 @@
     "n": 47,
     "a": "ensenanza",
     "m": "t",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-47.webp"],
     "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
     "o": [
@@ -2182,7 +2184,8 @@
       "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
       "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: las normas de clasificación de residuos indican contenedores diferenciados por colores, por lo que la alternativa correcta es la A, no la B de la planilla oficial."
   },
   {
     "id": "aten-2019-48",
@@ -2190,9 +2193,10 @@
     "n": 48,
     "a": "ensenanza",
     "m": "i",
-    "c": 0,
+    "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-48.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la clave de esta pregunta en las demás especialidades es la alternativa B, por lo que la alternativa correcta es la B, no la A de la planilla oficial."
   },
   {
     "id": "aten-2019-49",
@@ -2210,7 +2214,7 @@
     "n": 50,
     "a": "higiene-bioseguridad",
     "m": "t",
-    "c": 2,
+    "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-50.webp"],
     "s": "De acuerdo con la Ley N° 16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
     "o": [
@@ -2219,7 +2223,8 @@
       "La Superintendencia de Seguridad Social.",
       "El Comité Paritario de Higiene y Seguridad de la empresa."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el Comité Paritario de Higiene y Seguridad es quien califica la negligencia inexcusable, por lo que la alternativa correcta es la D, no la C de la planilla oficial."
   },
   {
     "id": "aten-2019-51",
@@ -2227,11 +2232,12 @@
     "n": 51,
     "a": "genericas",
     "m": "t",
-    "c": 3,
+    "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-51.webp"],
     "s": "Lea la siguiente descripción:\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.\n¿A qué fuente de energía se refiere la descripción anterior?",
     "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la fuente de energía inagotable, de producción no constante y difícil almacenamiento es la eólica, por lo que la alternativa correcta es la B, no la D de la planilla oficial."
   },
   {
     "id": "aten-2019-52",
@@ -2239,7 +2245,7 @@
     "n": 52,
     "a": "ensenanza",
     "m": "t",
-    "c": 3,
+    "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-52.webp"],
     "s": "De acuerdo con las bases curriculares de la Formación Diferenciada Técnico Profesional, ¿qué elemento deben contener los objetivos de aprendizaje que configuran el perfil de egreso de cada especialidad?",
     "o": [
@@ -2248,7 +2254,8 @@
       "Los procedimientos para lograr competencias y los medios de verificación que lo demuestran.",
       "Los conocimientos y capacidades que debe tener un(a) estudiante de una determinada especialidad."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: los objetivos del perfil de egreso contienen competencias genéricas y técnicas propias de la especialidad, por lo que la alternativa correcta es la B, no la D de la planilla oficial."
   },
   {
     "id": "aten-2019-53",
