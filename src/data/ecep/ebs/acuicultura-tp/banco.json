@@ -3797,7 +3797,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-21.webp"],
-    "v": "ok"
+    "v": "ok",
+    "x": 1,
+    "obs": "Pregunta sin puntaje: la imagen original quedó cortada (solo se ve el final de la pregunta anterior) y no se puede reconstruir el enunciado de esta pregunta."
   },
   {
     "id": "acui-2021-22",

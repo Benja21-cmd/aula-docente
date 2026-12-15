@@ -261,7 +261,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
-    resumen: { preguntas: 444, desde: 2017, hasta: 2024, ejes: 6 },
+    resumen: { preguntas: 443, desde: 2017, hasta: 2024, ejes: 6 },
   },
   {
     id: "agropecuaria-vitivinicola-tp",

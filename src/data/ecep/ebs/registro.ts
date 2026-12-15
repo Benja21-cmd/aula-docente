@@ -120,9 +120,9 @@ export const EBS: EbsInfo[] = [
     id: "acuicultura-tp",
     slug: "acuicultura-tp",
     prefijo: "acui",
-    explicaciones: false,
+    explicaciones: true,
     avisoPruebas:
-      "Están cargadas todas las pruebas disponibles de esta especialidad: 2017 a 2024. Las pruebas de 2022 y 2023 son exactamente la misma prueba repetida (mismo cuadernillo y misma planilla de claves) y tienen solo 42 preguntas oficiales (no 60). Faltan las explicaciones paso a paso, que se agregarán más adelante.",
+      "Están cargadas todas las pruebas disponibles de esta especialidad: 2017 a 2024. Las pruebas de 2022 y 2023 son exactamente la misma prueba repetida (mismo cuadernillo y misma planilla de claves) y tienen solo 42 preguntas oficiales (no 60). La pregunta 21 de 2021 no tiene puntaje porque su imagen original quedó incompleta.",
   },
   {
     id: "agropecuaria-vitivinicola-tp",
