@@ -2049,7 +2049,9 @@
       "El interesado solicitará el almacén antes del vencimiento de plazo de almacenamiento, el que será autorizado mediante la legalización de la declaración de ingreso."
     ],
     "pre": "Lea el siguiente caso y responda.\n\nLuego de atracar una nave en puerto, el importador requiere almacenar la carga cuyo valor aduanero es de US$10.000, por un plazo de 90 días. El Servicio Nacional de Aduana ha señalado que existe un tipo de recinto aduanero de almacenaje para este efecto.",
-    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2019-01.webp"]
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2019-01.webp"],
+    "g": "top-r2019-01",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-02",
@@ -2089,7 +2091,9 @@
       "Mascarilla con filtros de protección respiratoria, tapones auditivos, buzo de papel desechable y antiparras."
     ],
     "pre": "Lea el siguiente caso y responda.\n\nEn una nave se requiere desplazar de una bodega a otra un conjunto de unidades de carga que, a pesar de no encontrarse clasificadas como «cargas peligrosas», igualmente han requerido fumigación.",
-    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2019-03.webp"]
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2019-03.webp"],
+    "g": "top-r2019-03",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-04",
@@ -2146,7 +2150,9 @@
       "Depositar la carga directamente en vagones de ferrocarril o vehículos adecuados."
     ],
     "pre": "Lea el siguiente caso y responda.\n\nEl jefe de nave ha planificado un desembarque de explosivos especiales. El supervisor que dirige la faena instruye a la cuadrilla acerca del desembarque e indica que la carga debe ser apilada en columnas de 5 metros de altura a un costado de la nave.",
-    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2019-06.webp"]
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2019-06.webp"],
+    "g": "top-r2019-06",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-07",
@@ -2283,7 +2289,9 @@
     "img": ["/ecep/eb-operaciones-portuarias-tp/q/2019-14.webp"],
     "v": "ok",
     "s": "En el lenguaje intermodal existen siglas que determinan unidades de medidas.\n¿Cuál es la unidad de medida que corresponde a un contenedor de FEU?",
-    "o": ["20 pies de largo.", "10 pies de largo.", "40 pies de largo.", "30 pies de largo."]
+    "o": ["20 pies de largo.", "10 pies de largo.", "40 pies de largo.", "30 pies de largo."],
+    "g": "top-r2019-14",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-15",
@@ -2333,7 +2341,9 @@
       "Enzunchar en el muelle 12 atados de 6 tubos c/u y entregar al almacén.",
       "Enzunchar en el almacén 6 atados de 8 tubos c/u y 6 atados de 4 tubos c/u.",
       "Enzunchar en el almacén y entregar 12 atados de 6 tubos c/u."
-    ]
+    ],
+    "g": "top-r2019-17",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-18",
@@ -2403,7 +2413,9 @@
       "Líquidos inflamables.",
       "Sustancias tóxicas.",
       "Materiales radiactivos."
-    ]
+    ],
+    "g": "top-r2019-21",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-22",
@@ -2436,7 +2448,9 @@
       "Un recipiente primario, un embalaje secundario rígido y un embalaje exterior."
     ],
     "pre": "Lea el siguiente caso y responda.\n\nUsted es el encargado de verificar el embalaje de mercancías almacenadas en el puerto de San Antonio. En la declaración de carga, se indica que la mercancía corresponde a sustancias infecciosas, cuyo rotulado señala: «sustancia biológica, categoría b». Cuando realiza la inspección, constata que la carga presenta riesgos para la salud, dadas las características de su embalaje. Para que el embalaje cumpla con las medidas de seguridad en las operaciones, de acuerdo con la normativa nacional e internacional vigente, decide reparar el embalaje.",
-    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2019-23.webp"]
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2019-23.webp"],
+    "g": "top-r2019-23",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-24",
@@ -2486,7 +2500,9 @@
       "El tipo de embalaje.",
       "La rotulación de la carga.",
       "Las condiciones de la carga."
-    ]
+    ],
+    "g": "top-r2019-26",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-27",
@@ -2503,7 +2519,9 @@
       "Servicio Agrícola y Ganadero.",
       "Servicio de Impuestos Internos.",
       "Tesorería General de la República."
-    ]
+    ],
+    "g": "top-r2019-27",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-28",
@@ -2558,7 +2576,9 @@
       "Manifiesto de mercancías peligrosas.",
       "Ficha de datos de seguridad de acuerdo a la NCh2245.",
       "Formulario para el transporte multimodal de mercancías."
-    ]
+    ],
+    "g": "top-r2019-30",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-31",
@@ -2570,7 +2590,9 @@
     "img": ["/ecep/eb-operaciones-portuarias-tp/q/2019-31.webp"],
     "v": "ok",
     "s": "Cuando se termina de consolidar un contenedor, se emite un documento que certifica las marcas, cantidades, kilos, tipo de carga, condiciones de la carga, tipo de contenedor, tara, nave, viaje, puerto de embarque y de destino.\nDe acuerdo con las normas internacionales de estiba, ¿cuál es el documento oficial que se emite para respaldar la consolidación?",
-    "o": ["Tarja.", "Lista de Empaque.", "Inventario de Carga.", "Relación de Hechos."]
+    "o": ["Tarja.", "Lista de Empaque.", "Inventario de Carga.", "Relación de Hechos."],
+    "g": "top-r2019-31",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-32",
@@ -2608,7 +2630,9 @@
       "Dejar al costado de la nave asegurando el área.",
       "Trasladar a una zona segura dentro del terminal.",
       "Cargar en un camión a la zona de almacenamiento."
-    ]
+    ],
+    "g": "top-r2019-33",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-34",
@@ -2625,7 +2649,9 @@
       "Si el valor es inferior o igual a los US$ 1.000 valor FOB, el importador puede personalmente realizar la tramitación.",
       "Si el valor es superior a los US$ 1.000 valor FOB, se deberá seguir un procedimiento simplificado para su importación rápida.",
       "Si el valor es inferior o igual a los US$ 1.000 valor FOB, el interesado deberá contratar a un agente de aduanas."
-    ]
+    ],
+    "g": "top-r2019-34",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-35",
@@ -2699,7 +2725,9 @@
       "Mover a la persona para abandonar la bodega de la nave."
     ],
     "pre": "Lea el siguiente caso y responda.\n\nUsted con su ayudante se encuentran inspeccionando una de las bodegas de la nave donde se encuentra mercancía Clase 5.1. De pronto se percata de que en la bodega aledaña se produce un incendio. Usted analiza rápidamente su entorno de trabajo y detecta extintores portátiles en su bodega, los cuales podría utilizar para controlar el incendio. Al comunicarle al ayudante que podrían utilizar este mecanismo para apagar el fuego, se da cuenta de que este se encuentra desmayado.",
-    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2019-38.webp"]
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2019-38.webp"],
+    "g": "top-r2019-38",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-39",
@@ -2807,7 +2835,9 @@
       "Los desechos industriales tóxicos son de importación prohibida y únicamente el alcohol se encuentra sometido a un control previo a su importación por el Servicio Agrícola Ganadero.",
       "Los desechos industriales tóxicos, el alcohol y el vinagre se encuentran sometidos a un control previo a su importación por el Ministerio de Salud.",
       "El vinagre y el alcohol se encuentran sometidos a un control previo a su importación por el Servicio Agrícola Ganadero y los desechos industriales tóxicos son de importación prohibida."
-    ]
+    ],
+    "g": "top-r2019-44",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-45",
@@ -2826,7 +2856,9 @@
       "50 contenedores en 12 horas."
     ],
     "pre": "Lea el siguiente caso y responda.\n\nSe deben consolidar 1.000 toneladas de paquetes de cobre con un peso promedio de 2 toneladas (t) cada uno en contenedores de 20' con una tara de 2.2 t y un Max gross de 24 t c/u, con un rendimiento por hora de 132 t.",
-    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2019-45.webp"]
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2019-45.webp"],
+    "g": "top-r2019-45",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-46",
@@ -2860,7 +2892,9 @@
       "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
       "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
       "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
-    ]
+    ],
+    "g": "top-r2019-47",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-48",
@@ -3050,7 +3084,9 @@
       "Efectuar una contextualización curricular.",
       "Formalizar el proceso de gestión curricular.",
       "Realizar un análisis comprensivo del currículum."
-    ]
+    ],
+    "g": "top-r2019-58",
+    "rep": [2019, 2020]
   },
   {
     "id": "top-2019-59",
@@ -3084,6 +3120,1043 @@
       "La fuente debe ser de páginas web visitadas por un alto número de usuarios.",
       "La fuente debe ser de páginas web internacionales y preferentemente en inglés.",
       "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet."
+    ]
+  },
+  {
+    "id": "top-2020-01",
+    "y": 2020,
+    "n": 1,
+    "a": "documentacion-aduanera",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-01.webp"],
+    "v": "ok",
+    "s": "Considerando este contexto, ¿cuál de las siguientes opciones describe el procedimiento que se debe aplicar para conseguir el otorgamiento del almacenaje?",
+    "o": [
+      "El director nacional de Aduanas otorgará de oficio el almacén para el depósito de mercancía, sin necesidad de declaración alguna por parte del consignatario y sin previo pago de impuestos.",
+      "El interesado solicitará el almacén antes del vencimiento de plazo de almacenamiento, el que será autorizado una vez pagados los derechos e impuestos de importación.",
+      "El director nacional de Aduanas otorgará de oficio el almacén para el depósito de mercancía, requiriendo el pago de los derechos de importación previo al otorgamiento del recinto.",
+      "El interesado solicitará el almacén antes del vencimiento de plazo de almacenamiento, el que será autorizado mediante la legalización de la declaración de ingreso."
+    ],
+    "pre": "Lea el siguiente caso y responda.\n\nLuego de atracar una nave en puerto, el importador requiere almacenar la carga cuyo valor aduanero es de US$10.000, por un plazo de 90 días. El Servicio Nacional de Aduana ha señalado que existe un tipo de recinto aduanero de almacenaje para este efecto.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-01.webp"],
+    "g": "top-r2019-01",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-02",
+    "y": 2020,
+    "n": 2,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-02.webp"],
+    "v": "ok",
+    "s": "En un buque mercante se transportarán mercancías peligrosas de Clase 3 y de Clase 6.2.\n¿Qué disposición se debe considerar para la segregación de las cargas en el buque?",
+    "o": [
+      "Las mercancías deberán tener una separación de 3 metros de distancia como mínimo.",
+      "Las mercancías deberán tener una separación de 12 metros de distancia como mínimo.",
+      "Las mercancías deberán estar separadas por todo un compartimiento o toda una bodega.",
+      "Las mercancías deberán estar separadas longitudinalmente por todo un compartimiento intermedio o toda una bodega intermedia."
+    ]
+  },
+  {
+    "id": "top-2020-03",
+    "y": 2020,
+    "n": 3,
+    "a": "seguridad-prevencion",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-03.webp"],
+    "v": "ok",
+    "s": "En este contexto, ¿cuáles son los elementos de protección personal complementarios que deberán utilizarse para llevar a cabo esta tarea?",
+    "o": [
+      "Antiparras, mascarilla con filtros de protección respiratoria, traje de neopreno y guantes protectores.",
+      "Traje de neopreno, botas de seguridad, lentes con filtro UV y tapones auditivos.",
+      "Lentes con filtro UV, tapones auditivos, guantes protectores y botas de seguridad.",
+      "Mascarilla con filtros de protección respiratoria, tapones auditivos, buzo de papel desechable y antiparras."
+    ],
+    "pre": "Lea el siguiente caso y responda.\n\nEn una nave se requiere desplazar de una bodega a otra un conjunto de unidades de carga que, a pesar de no encontrarse clasificadas como «cargas peligrosas», igualmente han requerido fumigación.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-03.webp"],
+    "g": "top-r2019-03",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-04",
+    "y": 2020,
+    "n": 4,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-04.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes procedimientos representa una estiba que preserva el estado de las mercancías y proporciona seguridad para su transporte?",
+    "o": [
+      "Utilizar bolsas y sacos para evitar que se muevan durante el transporte, creando presión sobre las paredes laterales y puertas del contenedor.",
+      "Consolidar la carga en contenedores bajo régimen LCL/LCL, ubicando los artículos pesados en un lado y los voluminosos en otro lado del contenedor.",
+      "Consolidar la carga en los contenedores en régimen FCL/FCL, ubicando las mercancías de mayor valor comercial en el piso y las de menor valor comercial sobre ellas.",
+      "Poner material de madera o cartón entre las capas para distribuir los pesos de manera uniforme y evitar que los productos frágiles puedan dañarse al colocar una carga sobre otra."
+    ]
+  },
+  {
+    "id": "top-2020-05",
+    "y": 2020,
+    "n": 5,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-05.webp"],
+    "v": "ok",
+    "s": "Un departamento de fruta solicita la consolidación de carga paletizada con kiwis de exportación. Considerando las características de esta carga, ¿cuál es el equipo más adecuado que se debe utilizar para la consolidación de esta?",
+    "o": ["Grúa RPG.", "Transpaleta.", "Grúa horquilla a gas.", "Grúa horquilla eléctrica."]
+  },
+  {
+    "id": "top-2020-06",
+    "y": 2020,
+    "n": 6,
+    "a": "seguridad-prevencion",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-06.webp"],
+    "v": "ok",
+    "s": "A partir del proceso de manipulación de mercancías peligrosas descrito y considerando la normativa vigente para la correcta manipulación de mercancía peligrosa y para la realización de un trabajo seguro, ¿cuál es la instrucción que el jefe de nave debe dar al supervisor?",
+    "o": [
+      "Solicitar un permiso del capitán del puerto para almacenar estas mercaderías en los recintos indicados.",
+      "Requerir un permiso permanente para realizar la descarga de mercadería peligrosa especial.",
+      "Almacenar la carga en columnas de más de 4 y menos de 5 metros de altura.",
+      "Depositar la carga directamente en vagones de ferrocarril o vehículos adecuados."
+    ],
+    "pre": "Lea el siguiente caso y responda.\n\nEl jefe de nave ha planificado un desembarque de explosivos especiales. El supervisor que dirige la faena instruye a la cuadrilla acerca del desembarque e indica que la carga debe ser apilada en columnas de 5 metros de altura a un costado de la nave.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-06.webp"],
+    "g": "top-r2019-06",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-07",
+    "y": 2020,
+    "n": 7,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-07.webp"],
+    "v": "ok",
+    "s": "En faenas programadas para el turno, se solicita la consolidación de mercancías en cajas de cartón en un contenedor de 20'.\n¿Qué información se debe considerar para cubicar la carga en forma eficiente dentro de este contenedor?",
+    "o": [
+      "Considerar el peso de la carga y su puerto de destino.",
+      "Considerar la documentación y el tipo de carga que se consolidará.",
+      "Considerar el tipo de carga, cantidad, dimensiones y peso de la carga.",
+      "Considerar la cantidad de carga, la documentación y su puerto de destino."
+    ]
+  },
+  {
+    "id": "top-2020-08",
+    "y": 2020,
+    "n": 8,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-08.webp"],
+    "v": "ok",
+    "s": "Se está consolidando una carga de pallets de fruta que será enviada a países de Asia.\n¿En qué documento debe quedar registrada la información al momento de consolidar la carga?",
+    "o": ["EIRs.", "Tarja.", "Orden de Embarque.", "Conocimiento de Embarque."]
+  },
+  {
+    "id": "top-2020-09",
+    "y": 2020,
+    "n": 9,
+    "a": "operacion-portuaria",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-09.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el método de posicionamiento de pallets que se debe utilizar para optimizar el espacio?",
+    "o": [
+      "Dos filas con los pallets en posición de punta a lo largo del contenedor.",
+      "Dos filas con los pallets en posición de espejo a lo largo del contenedor.",
+      "Dos filas con los pallets en posición de punta y espejo a lo largo del contenedor.",
+      "Dos filas con los pallets superpuestos, en posición de punta y espejo a lo largo del contenedor."
+    ],
+    "pre": "Se requiere realizar la consolidación de un contenedor FEU STD, cuyas medidas interiores son 12,03 m de largo, 2,35 m de ancho y 2,39 m de alto. Para ello, es necesario determinar cuál es el método de posicionamiento de pallets de tipo universal, también conocidos como pallet americano, cuyas medidas son 1,20 m de largo, 1,00 m de ancho y 1,20 m de altura. El requerimiento busca el mayor número de pallets consolidados por contenedor, según las normas de seguridad para el transporte y la carga.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-09.webp"]
+  },
+  {
+    "id": "top-2020-10",
+    "y": 2020,
+    "n": 10,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-10.webp"],
+    "v": "ok",
+    "s": "Según la clasificación de las mercancías, ¿a qué tipo de mercancía corresponde la cal viva?",
+    "o": [
+      "Mercancía peligrosa.",
+      "Mercancía refrigerada.",
+      "Mercancía a granel sólida.",
+      "Mercancía a granel líquida."
+    ]
+  },
+  {
+    "id": "top-2020-11",
+    "y": 2020,
+    "n": 11,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-11.webp"],
+    "v": "ok",
+    "s": "Se recibe una carga automotora con un máximo de un litro de combustible en su estanque y con los bornes de la batería desconectados. Al momento de recibir la carga en el depósito portuario, ¿cómo la debe clasificar el almacenista?",
+    "o": ["Carga general.", "Carga especial.", "Carga peligrosa.", "Carga unitarizada."]
+  },
+  {
+    "id": "top-2020-12",
+    "y": 2020,
+    "n": 12,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-12.webp"],
+    "v": "ok",
+    "s": "Cuando se planifica la entrega de cargas de un desconsolidado, ¿cómo se debe separar la carga para su despacho desde los recintos portuarios?",
+    "o": ["Por color.", "Por cajas.", "Por dimensiones.", "Por marcas y contramarcas."]
+  },
+  {
+    "id": "top-2020-13",
+    "y": 2020,
+    "n": 13,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-13.webp"],
+    "v": "ok",
+    "s": "Durante la descarga de contenedores llenos desde una nave atracada a un muelle del puerto, en una secuencia continua, se trasladan los mismos hacia una zona de depósito ubicado en la zona portuaria. Según la normativa portuaria y resguardando la integridad de la carga, ¿cuál es el equipo idóneo para efectuar el proceso de traslado en forma segura?",
+    "o": ["Montacargas.", "Tracto camiones.", "Camiones rampla.", "Tractores con vagonetas."]
+  },
+  {
+    "id": "top-2020-14",
+    "y": 2020,
+    "n": 14,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-14.webp"],
+    "v": "ok",
+    "s": "En el lenguaje intermodal existen siglas que determinan unidades de medidas.\n¿Cuál es la unidad de medida que corresponde a un contenedor de FEU?",
+    "o": ["20 pies de largo.", "10 pies de largo.", "40 pies de largo.", "30 pies de largo."],
+    "g": "top-r2019-14",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-15",
+    "y": 2020,
+    "n": 15,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-15.webp"],
+    "v": "ok",
+    "s": "Se va a desembarcar una carga de insecticida gaseoso tóxico. ¿En qué clase de peligrosidad se clasifica este tipo de mercancía?",
+    "o": ["Clase 1.", "Clase 2.", "Clase 4.", "Clase 8."]
+  },
+  {
+    "id": "top-2020-16",
+    "y": 2020,
+    "n": 16,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-16.webp"],
+    "v": "ok",
+    "s": "¿Cuál de estos equipos es el más eficiente para la descarga y apilamiento de contenedores desde camión a patio?",
+    "o": ["Grúa STS.", "Grúa RTG.", "Grúa Horquilla.", "Grúa Sidelifter."]
+  },
+  {
+    "id": "top-2020-17",
+    "y": 2020,
+    "n": 17,
+    "a": "operacion-portuaria",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-17.webp"],
+    "v": "ok",
+    "s": "En este contexto y considerando las disposiciones aduaneras y de seguridad vigentes, ¿qué debe instruir el encargado de muelle para que se realice una correcta reparación y entrega de la carga que se desarmó?",
+    "o": [
+      "Trasladar al almacén y entregar 72 tubos individualmente.",
+      "Enzunchar en el muelle 12 atados de 6 tubos c/u y entregar al almacén.",
+      "Enzunchar en el almacén 6 atados de 8 tubos c/u y 6 atados de 4 tubos c/u.",
+      "Enzunchar en el almacén y entregar 12 atados de 6 tubos c/u."
+    ],
+    "pre": "Una partida manifestada como 12 atados con la misma cantidad de tubos se ha desarmado, porque en el proceso de descarga se cortaron los zunchos. Ahora se tienen 72 tubos sueltos en el muelle.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-17.webp"],
+    "g": "top-r2019-17",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-18",
+    "y": 2020,
+    "n": 18,
+    "a": "seguridad-prevencion",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-18.webp"],
+    "v": "ok",
+    "s": "De acuerdo con el código IMDG, ¿qué significa la simbología anterior?",
+    "o": [
+      "Oxidante.",
+      "Peligro extremo.",
+      "Seriamente inflamable.",
+      "Se puede volver inestable con el calor."
+    ],
+    "pre": "Observe la siguiente simbología:",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/f/2020-18.webp"]
+  },
+  {
+    "id": "top-2020-19",
+    "y": 2020,
+    "n": 19,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-19.webp"],
+    "v": "ok",
+    "s": "Durante el despacho de carga del directo diferido, se detecta un contenedor con numeración diferente en sus sellos. ¿A qué funcionario se debe informar sobre este problema?",
+    "o": [
+      "Funcionario de Empresa Portuaria.",
+      "Funcionario del Terminal Portuario.",
+      "Funcionario de Agencia de Aduana.",
+      "Funcionario del Almacén Extraportuario."
+    ]
+  },
+  {
+    "id": "top-2020-20",
+    "y": 2020,
+    "n": 20,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-20.webp"],
+    "v": "ok",
+    "s": "¿Qué implica para el Servicio de Aduanas el valor CIF de las mercancías?",
+    "o": [
+      "Corresponde a los costos tanto de las mercancías como de los servicios que estas recibieron en el extranjero, incluidos el flete marítimo y el seguro sobre la carga.",
+      "El exportador asume los riesgos y responsabilidades del despacho de las mercancías ante la aduana de destino de estas.",
+      "El importador asume los costos de las mercancías, incluidos los gastos portuarios en el puerto de embarque, además del seguro.",
+      "El exportador es responsable de los costos hasta que las mercancías están estibadas y trincadas en el buque en el puerto de embarque convenido."
+    ]
+  },
+  {
+    "id": "top-2020-21",
+    "y": 2020,
+    "n": 21,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-21.webp"],
+    "v": "ok",
+    "s": "El Código Marítimo Internacional de Mercancías Peligrosas (IMDG) clasifica las sustancias, mezclas y soluciones que tienen la potencialidad de generar múltiples riesgos.\nDe acuerdo con la clasificación realizada en el IMDG, ¿qué tipo de mercancías corresponden a Clase 3?",
+    "o": [
+      "Peróxidos orgánicos.",
+      "Líquidos inflamables.",
+      "Sustancias tóxicas.",
+      "Materiales radiactivos."
+    ],
+    "g": "top-r2019-21",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-22",
+    "y": 2020,
+    "n": 22,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-22.webp"],
+    "v": "ok",
+    "s": "Según la normativa vigente, en el caso de declaraciones aduaneras para el ingreso de mercancías, ¿qué medidas se deben tomar si la documentación no permite efectuar una declaración segura y clara?",
+    "o": [
+      "Realizar la declaración de acuerdo con el reconocimiento de las mercancías que los Despachadores de Aduana pueden efectuar.",
+      "Informar al dueño, consignante o consignatario de la mercancía sobre las irregularidades presentes en los documentos para que haga corrección de estos.",
+      "Informar las irregularidades de la declaración al Superintendente de Aduanas para que este tome medidas ajustadas a las normas legales y reglamentarias.",
+      "Interponer una reclamación en el Servicio de Aduanas que será fallada por el Administrador de la Aduana respectiva, dentro del plazo de quince días hábiles contados desde la fecha de su formalización."
+    ]
+  },
+  {
+    "id": "top-2020-23",
+    "y": 2020,
+    "n": 23,
+    "a": "seguridad-prevencion",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-23.webp"],
+    "v": "ok",
+    "s": "Considerando el proceso de embalaje P6250, ¿cuáles son las características que debe tener la reparación del embalaje para que cumpla con las medidas de seguridad en las operaciones?",
+    "o": [
+      "Un recipiente primario y un embalaje secundario.",
+      "Un recipiente primario, un embalaje secundario y un embalaje exterior.",
+      "Un recipiente primario rígido, un embalaje secundario y un embalaje exterior.",
+      "Un recipiente primario, un embalaje secundario rígido y un embalaje exterior."
+    ],
+    "pre": "Lea el siguiente caso y responda.\n\nUsted es el encargado de verificar el embalaje de mercancías almacenadas en el puerto de San Antonio. En la declaración de carga, se indica que la mercancía corresponde a sustancias infecciosas, cuyo rotulado señala: «sustancia biológica, categoría b». Cuando realiza la inspección, constata que la carga presenta riesgos para la salud, dadas las características de su embalaje. Para que el embalaje cumpla con las medidas de seguridad en las operaciones, de acuerdo con la normativa nacional e internacional vigente, decide reparar el embalaje.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-23.webp"],
+    "g": "top-r2019-23",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-24",
+    "y": 2020,
+    "n": 24,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-24.webp"],
+    "v": "ok",
+    "s": "El Documento Único de Salida (DUS) fue creado con la finalidad de simplificar y optimizar el proceso exportador, fusionando tres documentos en uno.\n¿Cuáles son los tres documentos que se fusionaron en el DUS y que autorizan el embarque y posterior transporte en la exportación de mercancías?",
+    "o": [
+      "Orden de Embarque – Certificado de Origen – Informe de Exportación.",
+      "Conocimiento de Embarque – Manifiesto de Carga – Lista de Empaque.",
+      "Orden de Embarque – Informe de Exportación – Declaración de Exportación.",
+      "Conocimiento de Embarque – Declaración de Exportación – Informe de Variación del Valor."
+    ]
+  },
+  {
+    "id": "top-2020-25",
+    "y": 2020,
+    "n": 25,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-25.webp"],
+    "v": "ok",
+    "s": "Durante el transporte terrestre de mercancías hacia territorio nacional, ¿qué documentos, relacionados con la carga, se deben presentar ante la Aduana para el ingreso al territorio?",
+    "o": [
+      "1) Manifiesto de carga general.\n2) Lista de pasajeros y tripulantes.\n3) Guía de correos.",
+      "1) Manifiesto de carga general.\n2) Valor de la mercancía.\n3) Guía de correos.",
+      "1) Manifiesto de carga general.\n2) Valor de la mercancía.\n3) Lista de pasajeros y tripulantes.",
+      "1) Manifiesto de carga general.\n2) Clasificación arancelaria de la mercancía.\n3) Gravámenes afectos."
+    ]
+  },
+  {
+    "id": "top-2020-26",
+    "y": 2020,
+    "n": 26,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-26.webp"],
+    "v": "ok",
+    "s": "Para almacenar cargas peligrosas se deben considerar factores que limiten el riesgo. Al respecto, ¿qué factor es prioritario al momento de almacenar carga peligrosa?",
+    "o": [
+      "El peso de la carga.",
+      "El tipo de embalaje.",
+      "La rotulación de la carga.",
+      "Las condiciones de la carga."
+    ],
+    "g": "top-r2019-26",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-27",
+    "y": 2020,
+    "n": 27,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-27.webp"],
+    "v": "ok",
+    "s": "Cuando una mercancía necesita ser ingresada al país, se debe tramitar su nacionalización con la documentación correspondiente ante un organismo del Estado de Chile.\n¿Ante qué organismo estatal se debe tramitar la nacionalización e internación de las mercancías al país?",
+    "o": [
+      "Servicio Nacional de Aduanas.",
+      "Servicio Agrícola y Ganadero.",
+      "Servicio de Impuestos Internos.",
+      "Tesorería General de la República."
+    ],
+    "g": "top-r2019-27",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-28",
+    "y": 2020,
+    "n": 28,
+    "a": "operacion-portuaria",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-28.webp"],
+    "v": "ok",
+    "s": "¿A qué concepto corresponde la definición anterior?",
+    "o": ["Bulto.", "Contenedor.", "Carga unitarizada.", "Carga unificada."],
+    "pre": "«El producto completo de la operación de arrumazón, constituido por el embalaje/envase y su contenido, preparado para el transporte».",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-28.webp"]
+  },
+  {
+    "id": "top-2020-29",
+    "y": 2020,
+    "n": 29,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-29.webp"],
+    "v": "ok",
+    "s": "La carga de un barco con mercancías extranjeras estará de tránsito en el país por un período de 18 días. ¿Con qué tasa se debiesen gravar las mercancías extranjeras por su admisión temporal en el país?",
+    "o": ["2,5 %", "5 %", "10 %", "15 %"]
+  },
+  {
+    "id": "top-2020-30",
+    "y": 2020,
+    "n": 30,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-30.webp"],
+    "v": "ok",
+    "s": "Conforme a la reglamentación internacional y nacional para el transporte marítimo de mercancías peligrosas, la documentación se ha clasificado de acuerdo con el tipo de documento y el cargo responsable de su tramitación.\nSegún la clasificación indicada, ¿cuál es el documento de responsabilidad exclusiva del transportista?",
+    "o": [
+      "Informe de estiba y desestiba.",
+      "Manifiesto de mercancías peligrosas.",
+      "Ficha de datos de seguridad de acuerdo a la NCh2245.",
+      "Formulario para el transporte multimodal de mercancías."
+    ],
+    "g": "top-r2019-30",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-31",
+    "y": 2020,
+    "n": 31,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-31.webp"],
+    "v": "ok",
+    "s": "Cuando se termina de consolidar un contenedor, se emite un documento que certifica las marcas, cantidades, kilos, tipo de carga, condiciones de la carga, tipo de contenedor, tara, nave, viaje, puerto de embarque y de destino.\nDe acuerdo con las normas internacionales de estiba, ¿cuál es el documento oficial que se emite para respaldar la consolidación?",
+    "o": ["Tarja.", "Lista de Empaque.", "Inventario de Carga.", "Relación de Hechos."],
+    "g": "top-r2019-31",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-32",
+    "y": 2020,
+    "n": 32,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-32.webp"],
+    "v": "ok",
+    "s": "En el procedimiento de salida legal de mercancías o servicios del país, ¿qué documento se debe entregar o presentar en Aduana para solicitar la salida de las mercancías?",
+    "o": [
+      "Manifiesto de Carga.",
+      "Declaración de Salida Temporal.",
+      "Lista de Empaque.",
+      "Documento Único de Salida (DUS)."
+    ]
+  },
+  {
+    "id": "top-2020-33",
+    "y": 2020,
+    "n": 33,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-33.webp"],
+    "v": "ok",
+    "s": "Luego de la descarga de un contenedor con rótulo de carga IMDG 7 en un puerto de carga general chileno, se confirma que se encuentra en buenas condiciones, pero el transporte para su retiro no está disponible.\nConsiderando la normativa vigente, ¿qué decisión debe tomar la autoridad portuaria en espera del transporte que retirará el contenedor del terminal la carga?",
+    "o": [
+      "Devolver a la nave inmediatamente.",
+      "Dejar al costado de la nave asegurando el área.",
+      "Trasladar a una zona segura dentro del terminal.",
+      "Cargar en un camión a la zona de almacenamiento."
+    ],
+    "g": "top-r2019-33",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-34",
+    "y": 2020,
+    "n": 34,
+    "a": "documentacion-aduanera",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-34.webp"],
+    "v": "ok",
+    "s": "En relación con el proceso de tramitación aduanera, ¿por qué es relevante determinar el valor de la mercancía que se trata de importar para su comercio en Chile?",
+    "o": [
+      "Si el valor es igual a los US$ 1.000 valor FOB, el importador deberá seguir el procedimiento general.",
+      "Si el valor es inferior o igual a los US$ 1.000 valor FOB, el importador puede personalmente realizar la tramitación.",
+      "Si el valor es superior a los US$ 1.000 valor FOB, se deberá seguir un procedimiento simplificado para su importación rápida.",
+      "Si el valor es inferior o igual a los US$ 1.000 valor FOB, el interesado deberá contratar a un agente de aduanas."
+    ],
+    "pre": "Usted está asesorando a una pyme que se encuentra realizando su primer proceso de importación de mercancías desde China. Es necesario conocer la rentabilidad de la operación para organizar el proceso de tramitación aduanera.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-34.webp"],
+    "g": "top-r2019-34",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-35",
+    "y": 2020,
+    "n": 35,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-35.webp"],
+    "v": "ok",
+    "s": "¿Qué documento puede ser usado de base para la confección de la Declaración de Ingreso?",
+    "o": [
+      "Registro de Reconocimiento.",
+      "Fotocopia Factura comercial.",
+      "Lista de Empaque.",
+      "Endoso de los conocimientos de embarque."
+    ]
+  },
+  {
+    "id": "top-2020-36",
+    "y": 2020,
+    "n": 36,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-36.webp"],
+    "v": "ok",
+    "s": "Un cliente de un almacén extraportuario necesita despacho de sus cargas del directo diferido previamente programado.\n¿Qué documento debe exigir el encargado gate in para despachar las cargas?",
+    "o": [
+      "El DUS, Documento Único de Salida.",
+      "El DRT, Documento de Recepción del Terminal.",
+      "El DRES, Documento de Retiro de Almacén Extraportuario.",
+      "El DR, documento que ampara la carga en el extraportuario que retira."
+    ]
+  },
+  {
+    "id": "top-2020-37",
+    "y": 2020,
+    "n": 37,
+    "a": "documentacion-aduanera",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-37.webp"],
+    "v": "ok",
+    "s": "Según la normativa aduanera, al arribo a un depósito o terminal, ¿qué documento se debe considerar para la recepción?",
+    "o": [
+      "B/L (Bill of Lading).",
+      "O/E (Orden de Embarque).",
+      "DUS (Documento Único de Salida).",
+      "MIC/DTA (Manifiesto Internacional de Carga/Declaración de Tránsito Aduanero)."
+    ],
+    "pre": "Se instruye la recepción de carga proveniente de Argentina, por vía terrestre.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-37.webp"]
+  },
+  {
+    "id": "top-2020-38",
+    "y": 2020,
+    "n": 38,
+    "a": "seguridad-prevencion",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-38.webp"],
+    "v": "ok",
+    "s": "En este contexto y considerando las normas de trabajo seguro y los procedimientos de primeros auxilios, ¿cuál es la primera acción que debe realizar?",
+    "o": [
+      "Evacuar el recinto para avisar a su superior.",
+      "Utilizar el sistema manual de extinción de incendios.",
+      "Evaluar la presencia de pulso por máximo 10 segundos.",
+      "Mover a la persona para abandonar la bodega de la nave."
+    ],
+    "pre": "Lea el siguiente caso y responda.\n\nUsted con su ayudante se encuentran inspeccionando una de las bodegas de la nave donde se encuentra mercancía Clase 5.1. De pronto se percata de que en la bodega aledaña se produce un incendio. Usted analiza rápidamente su entorno de trabajo y detecta extintores portátiles en su bodega, los cuales podría utilizar para controlar el incendio. Al comunicarle al ayudante que podrían utilizar este mecanismo para apagar el fuego, se da cuenta de que este se encuentra desmayado.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-38.webp"],
+    "g": "top-r2019-38",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-39",
+    "y": 2020,
+    "n": 39,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-39.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes tipos de equipos de transferencia está absolutamente prohibido utilizar en el interior de las bodegas de los buques y recintos cerrados?",
+    "o": [
+      "Equipos eléctricos.",
+      "Equipos a combustión interna bencineros.",
+      "Equipos a gas licuado de petróleo o natural comprimido.",
+      "Equipos a combustión diésel con cámara de precombustión."
+    ]
+  },
+  {
+    "id": "top-2020-40",
+    "y": 2020,
+    "n": 40,
+    "a": "seguridad-prevencion",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-40.webp"],
+    "v": "ok",
+    "s": "¿Qué procedimiento de primeros auxilios se debe realizar ante esta situación?",
+    "o": [
+      "Insertar cánula de Guedel.",
+      "Aplicar inmediatamente la RCP.",
+      "Respiración artificial, respiración boca a boca o boca nariz.",
+      "Inclinar la cabeza firmemente hacia atrás con una mano, mientras se levanta el cuello con la otra, para aliviar cualquier obstrucción respiratoria."
+    ],
+    "pre": "En una faena, un individuo se encuentra sin respiración, pero el corazón late (presenta pulso).",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-40.webp"]
+  },
+  {
+    "id": "top-2020-41",
+    "y": 2020,
+    "n": 41,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-41.webp"],
+    "v": "ok",
+    "s": "Considerando la seguridad de los trabajadores, ¿cuál es el procedimiento más adecuado que se debe seguir al detectar un incendio en los equipos mecánicos?",
+    "o": [
+      "Procedimiento para el uso de extintores.",
+      "Procedimiento para el uso de red húmeda.",
+      "Procedimiento para la evacuación del área.",
+      "Procedimiento para el uso de tarros de arena."
+    ]
+  },
+  {
+    "id": "top-2020-42",
+    "y": 2020,
+    "n": 42,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-42.webp"],
+    "v": "ok",
+    "s": "Al despachar cargas se observa derrame o escurrimiento del producto, ¿qué medida se debe tomar ante esta situación para resguardar la seguridad?",
+    "o": [
+      "Ponerse en contacto con el dueño de la carga.",
+      "Ponerse en contacto con el Jefe de Operaciones.",
+      "Ponerse en contacto con el Supervisor de Vigilancia.",
+      "Ponerse en contacto con el Departamento de Prevención de riesgos."
+    ]
+  },
+  {
+    "id": "top-2020-43",
+    "y": 2020,
+    "n": 43,
+    "a": "seguridad-prevencion",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-43.webp"],
+    "v": "ok",
+    "s": "Considerando la Tabla de Segregación contenida en la Norma IMO-IMDG, ¿qué tratamiento debe considerar el almacenista para recibir esta carga?",
+    "o": [
+      "Un depósito condicionado.",
+      "Un retiro directo obligatorio.",
+      "Mantener a 3 metros de distancia.",
+      "Mantener a 4 metros de distancia."
+    ],
+    "pre": "Se recibirá carga catalogada como mercancía peligrosa de la Clase 5.2 dentro de los almacenes portuarios.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-43.webp"]
+  },
+  {
+    "id": "top-2020-44",
+    "y": 2020,
+    "n": 44,
+    "a": "documentacion-aduanera",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-44.webp"],
+    "v": "ok",
+    "s": "En el caso de la importación de vinagres, alcohol y desechos industriales tóxicos y, en concordancia con las exigencias legales, ¿qué procedimiento de control debe verificar para el proceso de importación de dicha mercancía?",
+    "o": [
+      "Los vinagres y el alcohol se encuentran sometidos a un control previo a su importación por el Ministerio de Salud y los desechos industriales tóxicos son de importación prohibida.",
+      "Los desechos industriales tóxicos son de importación prohibida y únicamente el alcohol se encuentra sometido a un control previo a su importación por el Servicio Agrícola Ganadero.",
+      "Los desechos industriales tóxicos, el alcohol y el vinagre se encuentran sometidos a un control previo a su importación por el Ministerio de Salud.",
+      "El vinagre y el alcohol se encuentran sometidos a un control previo a su importación por el Servicio Agrícola Ganadero y los desechos industriales tóxicos son de importación prohibida."
+    ],
+    "pre": "En el proceso de importación de mercancías existen algunas expresamente prohibidas y otras mercancías, que de acuerdo con la legislación vigente, deben ser sometidas a un control previo a su importación por algún organismo competente del Estado.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-44.webp"],
+    "g": "top-r2019-44",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-45",
+    "y": 2020,
+    "n": 45,
+    "a": "operacion-portuaria",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-45.webp"],
+    "v": "ok",
+    "s": "¿Cuántos contenedores se necesitarán y en cuánto tiempo terminarán la operación?",
+    "o": [
+      "40 contenedores en 6 horas.",
+      "46 contenedores en 8 horas.",
+      "48 contenedores en 10 horas.",
+      "50 contenedores en 12 horas."
+    ],
+    "pre": "Lea el siguiente caso y responda.\n\nSe deben consolidar 1.000 toneladas de paquetes de cobre con un peso promedio de 2 toneladas (t) cada uno en contenedores de 20' con una tara de 2.2 t y un Max gross de 24 t c/u, con un rendimiento por hora de 132 t.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-45.webp"],
+    "g": "top-r2019-45",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-46",
+    "y": 2020,
+    "n": 46,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-46.webp"],
+    "v": "ok",
+    "s": "Chile durante la última década se ha desafiado por incorporar las energías renovables a la matriz energética para lograr una mayor representatividad de ellas. Frente a este desafío, ¿cuál sería una desventaja de la energía geotérmica?",
+    "o": [
+      "Ocupa grandes extensiones de terreno.",
+      "Necesita de un lugar seguro para su almacenamiento.",
+      "Representa un peligro para la fauna de aves de la zona.",
+      "Tiene riesgo de contaminación de aguas con metales tóxicos."
+    ]
+  },
+  {
+    "id": "top-2020-47",
+    "y": 2020,
+    "n": 47,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-47.webp"],
+    "v": "ok",
+    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
+    "o": [
+      "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
+      "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
+      "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
+      "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
+    ],
+    "g": "top-r2019-47",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-48",
+    "y": 2020,
+    "n": 48,
+    "a": "sustentabilidad-tic",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-48.webp"],
+    "v": "ok",
+    "s": "Según la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
+    "o": [
+      "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
+      "Implementar un banco de préstamo de textos escolares para todos los niveles.",
+      "Asociarse con el servicio técnico de la ciudad para reparar los equipos del liceo.",
+      "Generar un banco de materiales que sea compartido por todo el curso, en vez de que se haga por estudiante."
+    ],
+    "pre": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, «La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación». Basado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-48.webp"]
+  },
+  {
+    "id": "top-2020-49",
+    "y": 2020,
+    "n": 49,
+    "a": "sustentabilidad-tic",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-49.webp"],
+    "v": "ok",
+    "s": "Según lo establecido en la normativa sobre accidentes laborales, ¿cuál de las siguientes situaciones generó el rechazo del pago del seguro?",
+    "o": [
+      "Realizar trámites en horario de trabajo.",
+      "Duración del trayecto superior al habitual.",
+      "No contar con el parte policial del accidente.",
+      "Comer fuera de las dependencias de la empresa."
+    ],
+    "pre": "Un docente sale en su hora de colación a pagar unas cuentas, y además aprovecha este tiempo para almorzar con un amigo. Cuando decide regresar al colegio, se da cuenta que está más de media hora atrasado. Por lo que se va corriendo y sufre un accidente en el trayecto; llama al jefe de UTP quien le indica que realice la denuncia y se dirija a la mutual más cercana. Se dirige directamente a la mutual, donde relata los hechos y es atendido, pero le informan que su seguro fue rechazado y que debe pagar la atención médica.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-49.webp"]
+  },
+  {
+    "id": "top-2020-50",
+    "y": 2020,
+    "n": 50,
+    "a": "sustentabilidad-tic",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-50.webp"],
+    "v": "ok",
+    "s": "Según las recomendaciones de la ONEMI frente a una alerta de tsunami, ¿qué acción deben realizar los encargados de seguridad de un establecimiento educacional que esté ubicado en esta localidad?",
+    "o": [
+      "Instruir el retorno de los estudiantes a sus hogares.",
+      "Conducir a los estudiantes al punto de encuentro familiar.",
+      "Conducir a los estudiantes al área segura definida por la autoridad.",
+      "Dirigir a los estudiantes hacia un área en altura en el establecimiento."
+    ],
+    "pre": "Luego de un sismo de alta magnitud, se informa alerta de tsunami en una localidad costera.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-50.webp"]
+  },
+  {
+    "id": "top-2020-51",
+    "y": 2020,
+    "n": 51,
+    "a": "sustentabilidad-tic",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-51.webp"],
+    "v": "ok",
+    "s": "Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
+    "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."],
+    "pre": "Observe la siguiente señalética:",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/f/2020-51.webp"]
+  },
+  {
+    "id": "top-2020-52",
+    "y": 2020,
+    "n": 52,
+    "a": "ensenanza",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-52.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "o": [
+      "Un tablero virtual para compartir enlaces como Symbaloo.",
+      "Una aplicación para hacer lluvias de ideas como Stormboard.",
+      "Un servicio de almacenamiento de datos en línea como Google Drive.",
+      "Un sitio para intercambiar opiniones de forma visual como Marqueed."
+    ],
+    "pre": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-52.webp"]
+  },
+  {
+    "id": "top-2020-53",
+    "y": 2020,
+    "n": 53,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-53.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "o": [
+      "Ejecutar un diagnóstico escolar.",
+      "Efectuar una contextualización curricular.",
+      "Formalizar el proceso de gestión curricular.",
+      "Realizar un análisis comprensivo del currículum."
+    ],
+    "g": "top-r2019-58",
+    "rep": [2019, 2020]
+  },
+  {
+    "id": "top-2020-54",
+    "y": 2020,
+    "n": 54,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-54.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿qué acción de los docentes corresponde a un nivel micro de la gestión curricular?",
+    "o": [
+      "Realizar la contextualización didáctica.",
+      "Definir indicadores de calidad educativa.",
+      "Elaborar planes y programas propios del establecimiento.",
+      "Diseñar proyectos de mejoramiento educativo para el liceo."
+    ]
+  },
+  {
+    "id": "top-2020-55",
+    "y": 2020,
+    "n": 55,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-55.webp"],
+    "v": "ok",
+    "s": "Según lo establecido en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿en cuál de las siguientes acciones implementadas por un establecimiento se está aplicando el principio curricular de pertinencia?",
+    "o": [
+      "Priorización de la implementación de determinados módulos del programa siguiendo el PEI.",
+      "Organización de los módulos desde lo más introductorio a lo más cercano al mundo productivo.",
+      "Elaboración de un proyecto de articulación con un centro de formación técnica de nivel superior.",
+      "Análisis de la coherencia entre las demandas de los estudiantes y las necesidades del entorno productivo."
+    ]
+  },
+  {
+    "id": "top-2020-56",
+    "y": 2020,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-56.webp"],
+    "v": "ok",
+    "s": "¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
+    "pre": "Lea la siguiente competencia laboral:\n\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico</u>.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-56.webp"]
+  },
+  {
+    "id": "top-2020-57",
+    "y": 2020,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-57.webp"],
+    "v": "ok",
+    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
+    "o": [
+      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
+      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
+      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
+      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
+    ]
+  },
+  {
+    "id": "top-2020-58",
+    "y": 2020,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-58.webp"],
+    "v": "ok",
+    "s": "Considerando el tipo de evidencia que tendrá que obtener el docente del proceso realizado por los estudiantes, ¿cuál sería el instrumento de evaluación más adecuado para aplicar?",
+    "o": [
+      "Entrevista oral.",
+      "Pauta de cotejo.",
+      "Cuestionario escrito.",
+      "Prueba de conocimientos."
+    ],
+    "pre": "El docente de una especialidad de EMTP decide trabajar un aprendizaje del módulo común de Emprendimiento y empleabilidad. En clase, comunica a los estudiantes que, reunidos en grupos, deberán elaborar una propuesta para crear una organización sindical. Les indica que será un proyecto que realizarán durante todo un mes, de manera que tendrán tiempo para revisar las normativas correspondientes, consultar a trabajadores sus experiencias al respecto y elaborar una propuesta acorde al contexto laboral que elijan.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-58.webp"]
+  },
+  {
+    "id": "top-2020-59",
+    "y": 2020,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-59.webp"],
+    "v": "ok",
+    "s": "Respecto de la contextualización, ¿cuál es la información que puede aportar el sector productivo en estas consultas?",
+    "o": [
+      "Sobre los recursos de enseñanza que ofrece el entorno productivo del establecimiento.",
+      "Sobre las habilidades que deben desarrollar los estudiantes para ingresar a trabajar en una empresa local.",
+      "Sobre los desafíos que enfrenta la comunidad y a los que los estudiantes pueden aportar con sus conocimientos.",
+      "Sobre el equipamiento que requiere el establecimiento para desarrollar sus procesos de enseñanza aprendizaje."
+    ],
+    "pre": "Un liceo que imparte distintas especialidades de EMTP, decide realizar consultas al sector productivo local y regional para contextualizar los objetivos de aprendizaje que se plantean en las Bases Curriculares.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-59.webp"]
+  },
+  {
+    "id": "top-2020-60",
+    "y": 2020,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-60.webp"],
+    "v": "ok",
+    "s": "Según las sugerencias establecidas en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál de las siguientes acciones forma parte del análisis didáctico de los módulos?",
+    "o": [
+      "Seleccionar los objetivos genéricos que se vinculan con los aprendizajes esperados a trabajar.",
+      "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar.",
+      "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
+      "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
     ]
   }
 ]
