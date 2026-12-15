@@ -830,7 +830,7 @@
     "n": 17,
     "a": "procesamiento-oxidos",
     "m": "t",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2018-17.webp"],
     "s": "¿Cuál de las siguientes opciones resume los aspectos característicos de la etapa de reextracción del proceso de extracción por solventes?",
     "o": [
@@ -839,7 +839,8 @@
       "El cobre permanece en su fase orgánica sin haber transferencia al electrolito.",
       "El cobre permanece en el electrolito sin haber transferencia a la fase orgánica."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: en la reextracción el cobre pasa de la fase orgánica cargada al electrolito pobre, por lo que la alternativa correcta es la A, no la B de la planilla oficial."
   },
   {
     "id": "tme-2018-18",
@@ -1234,7 +1235,7 @@
     "n": 47,
     "a": "conminucion",
     "m": "h",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2018-47.webp"],
     "s": "¿Cuál es el tipo de desechos que deben ser identificados con el símbolo anterior?",
     "o": [
@@ -1244,7 +1245,8 @@
       "Residuos radiactivos de baja intensidad."
     ],
     "ie": ["/ecep/eb-metalurgia-extractiva-tp/f/2018-47.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el símbolo mostrado es el de riesgo biológico, por lo que la alternativa correcta es la C (residuos biológicos infecciosos), no la D de la planilla oficial."
   },
   {
     "id": "tme-2018-48",
