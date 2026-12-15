@@ -3760,7 +3760,7 @@
     "img": ["/ecep/q/2021-05.webp"],
     "v": "ok",
     "s": "En un andén de recepción se reciben diariamente 10 camiones, cada uno de los cuales trae 8 pallets\namericanos (1,2 m x 1,0 m). El andén funciona de lunes a viernes y su rotación semanal de pallets es 10. Si se sabe que los pallets están pegados, no hay espacio entre ellos y se montan de a dos (un pallet sobre otro) al descargarlos y dejarlos en el andén. ¿Cuál es el área que se necesita en este andén solo para dejar los pallets, sin incluir pasillos de circulación para personas ni grúas?",
-    "o": ["9,6 m?", "24m?", "48m?", "96m?"]
+    "o": ["9,6 m2", "24 m2", "48 m2", "96 m2"]
   },
   {
     "id": "2021-06",
@@ -3771,8 +3771,8 @@
     "c": 2,
     "img": ["/ecep/q/2021-06.webp"],
     "v": "ok",
-    "s": "Una empresa de ventas al detalle recibe una importación directa consistente en 1 600 cajas ISO de 50 cm de alto; el vertical de la caja no se puede cambiar. La mercancía se recepcionará en pallets ISO cuya altura unitarizada es de 1,6 m (los 15 cm de alto del pa//let ya están incluidos en la altura). Considerando la descripción anterior, ¿cuántos m? se requieren para recibir la mercancía en el andén?",
-    "o": ["128 m?", "160 m?", "192 m?", "240 m?"]
+    "s": "Una empresa de ventas al detalle recibe una importación directa consistente en 1 600 cajas ISO de 50 cm de alto; el vertical de la caja no se puede cambiar. La mercancía se recepcionará en pallets ISO cuya altura unitarizada es de 1,6 m (los 15 cm de alto del pa//let ya están incluidos en la altura). Considerando la descripción anterior, ¿cuántos m2 se requieren para recibir la mercancía en el andén?",
+    "o": ["128 m2", "160 m2", "192 m2", "240 m2"]
   },
   {
     "id": "2021-07",
@@ -5157,8 +5157,8 @@
     "c": 1,
     "img": ["/ecep/q/2023-33.webp"],
     "v": "ok",
-    "s": "Una empresa comercializadora necesita arrendar una bodega que permita el paletizado de una carga de 15.000 cajas ISO de 30 cm de altura para ser despachada a un cliente. Se debe considerar que el vertical de la caja no se puede modificar, que la altura máxima del ISO pallet unitarizado es de 180 cm, que los pallets no se pueden remontar y que la altura del ISO pallet es de 0,15 m. ¿Cuántos m? de superficie se requieren en la bodega para colocar la mercancía que se despachará?",
-    "o": ["600 m2.", "720 m?.", "750 m2.", "900 m?."]
+    "s": "Una empresa comercializadora necesita arrendar una bodega que permita el paletizado de una carga de 15.000 cajas ISO de 30 cm de altura para ser despachada a un cliente. Se debe considerar que el vertical de la caja no se puede modificar, que la altura máxima del ISO pallet unitarizado es de 180 cm, que los pallets no se pueden remontar y que la altura del ISO pallet es de 0,15 m. ¿Cuántos m2 de superficie se requieren en la bodega para colocar la mercancía que se despachará?",
+    "o": ["600 m2.", "720 m2.", "750 m2.", "900 m2."]
   },
   {
     "id": "2023-34",

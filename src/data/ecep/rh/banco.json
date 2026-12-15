@@ -4414,7 +4414,7 @@
     "n": 3,
     "a": "seguridad",
     "m": "t",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/rh/q/2024-03.webp"],
     "v": "ok",
     "s": "Una estudiante comenta en clases que está realizando una pasantía en una empresa que tiene como nuevo foco establecer prácticas sustentables con el medioambiente en sus oficinas. La estudiante le consulta al docente qué medida le recomienda proponer para aumentar la eficiencia energética de la oficina en la que se encuentra y así contribuir a que sea más sustentable. ¿Cuál de las siguientes medidas puede proponer el docente a la estudiante porque aumentaría la eficiencia energética en la oficina donde se encuentra?",
@@ -4423,7 +4423,8 @@
       "Abrir y cerrar ventanas para regular la temperatura interior.",
       "Reducir el tiempo de funcionamiento de las maquinarias y equipos.",
       "Regular el sistema de calefacción a una temperatura constante entre 20°C a 25°C."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: la medida que aumenta directamente la eficiencia energética es reducir el tiempo de funcionamiento de las maquinarias y equipos (menos uso = menos consumo), por lo que la alternativa correcta es C) Reducir el tiempo de funcionamiento de las maquinarias y equipos, no la D) de la planilla oficial."
   },
   {
     "id": "rh-2024-04",
@@ -4431,7 +4432,7 @@
     "n": 4,
     "a": "didactica",
     "m": "t",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/rh/q/2024-04.webp"],
     "v": "ok",
     "s": "Una docente planifica una clase centrada en el proceso de remuneraciones, en la que intencionará que sus estudiantes ejerciten habilidades de trabajo en equipo, y que puedan debatir y plantear sus opiniones, buscando minimizar errores. Dentro de las diversas tareas relacionadas con el proceso de remuneraciones de una pequeña empresa, ¿cuál de las siguientes tareas del proceso promueve el desarrollo de dichas habilidades?",
@@ -4440,7 +4441,8 @@
       "Preparar los cheques para el pago de las liquidaciones de sueldo de la empresa.",
       "Elaborar las liquidaciones de sueldo y el respectivo libro de remuneraciones del mes.",
       "Analizar el cálculo de las liquidaciones y sus respectivas contabilizaciones de todo un año."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: la tarea de declarar el impuesto único en el libro de remuneraciones (F29) es la que exige mayor coordinación y revisión conjunta entre quienes manejan los datos de remuneraciones, por lo que la alternativa correcta es A) Declarar el impuesto único informado en el libro de remuneraciones en el formulario 29 (F29), no la D) de la planilla oficial."
   },
   {
     "id": "rh-2024-05",
