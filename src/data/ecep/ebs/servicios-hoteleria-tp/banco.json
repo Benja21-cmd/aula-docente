@@ -1,0 +1,921 @@
+[
+  {
+    "id": "tsh-2017-01",
+    "y": 2017,
+    "n": 1,
+    "a": "alojamiento",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-01.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la norma NCh 2760, ¿cuál de los siguientes aspectos alude a una diferencia entre un apart-hotel y un departamento turístico / ejecutivo?",
+    "o": [
+      "El apart-hotel debe contar con servicio de mucama y el departamento turístico / ejecutivo no.",
+      "El apart-hotel provee una unidad habitacional sin cocina y el departamento turístico / ejecutivo sí la incluye.",
+      "El apart-hotel está destinado a turistas de negocios y el departamento turístico / ejecutivo hospeda a turistas de recreación.",
+      "El apart–hotel debe contar con recepción las 24 horas y el departamento turístico / ejecutivo recepciona al cliente según horario acordado entre ambas partes."
+    ]
+  },
+  {
+    "id": "tsh-2017-02",
+    "y": 2017,
+    "n": 2,
+    "a": "alojamiento",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-02.webp"],
+    "v": "ok",
+    "s": "Según la NCh 2760, ¿cuál de las siguientes opciones presenta las condiciones que permiten que un alojamiento turístico sea denominado motel?",
+    "o": [
+      "Un hotel con estacionamiento frente a las habitaciones y con servicio de alimentos y bebidas durante las 24 h.",
+      "Un hotel que cuente con habitaciones con acceso desde el nivel del suelo y con estacionamiento frente a las habitaciones.",
+      "Un hotel que provee servicio de alojamiento por un período menor a una pernoctación y con estacionamiento frente a las habitaciones.",
+      "Una hostal que provee servicio de alojamiento por un período menor a una pernoctación y que cuenta con habitaciones con acceso desde el nivel del suelo."
+    ]
+  },
+  {
+    "id": "tsh-2017-03",
+    "y": 2017,
+    "n": 3,
+    "a": "alojamiento",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-03.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nUn mochilero va viajando por la Ruta Carretera Austral (Sernatur) y desea alojarse en un lugar que incluya desayuno y otra comida del día en su tarifa rack.\nSegún la NCh 2760, ¿cuál de los siguientes tipos de alojamiento turístico cumple con los requerimientos del mochilero?",
+    "o": ["Estancia.", "Albergue.", "Residencial.", "Hospedaje rural."]
+  },
+  {
+    "id": "tsh-2017-04",
+    "y": 2017,
+    "n": 4,
+    "a": "alojamiento",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-04.webp"],
+    "v": "ok",
+    "s": "Según la norma NCh 2760, ¿cuál de los siguientes establecimientos puede ser calificado como básico o turista?",
+    "o": ["Hostel.", "Camping.", "Apart-hotel.", "Bed & Breakfast."]
+  },
+  {
+    "id": "tsh-2017-05",
+    "y": 2017,
+    "n": 5,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-05.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nUn cliente ingresa walk in a un hotel y se dirige al recepcionista solicitándole una habitación junior suite. El recepcionista observa en el sistema que el hotel está con overbooking, que todas las reservas están garantizadas y que solo hay tres habitaciones suites sin check in. ¿Qué acción debe realizar el recepcionista del hotel para abordar la situación anterior?",
+    "o": [
+      "Pedir disculpas al huésped por no contar con junior suite y ofrecerle un upgrade.",
+      "Pedir disculpas al huésped por no contar con junior suite y ofrecerle un downgrade.",
+      "Darle la bienvenida al huésped y hacer el check in según los procedimientos estándares.",
+      "Pedir disculpas al huésped por estar completos, y contactarlo con otro hotel de categoría similar."
+    ]
+  },
+  {
+    "id": "tsh-2017-06",
+    "y": 2017,
+    "n": 6,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-06.webp"],
+    "v": "ok",
+    "s": "A un colaborador de un hotel se le solicita información para calcular el ADR de un día.\n¿Qué información debe entregar?",
+    "o": [
+      "El precio publicado por tipo de habitación.",
+      "El monto total vendido por concepto de habitaciones.",
+      "El monto total proyectado por concepto de reservas de habitaciones.",
+      "El monto total perdido por concepto de reservas de habitaciones anuladas."
+    ]
+  },
+  {
+    "id": "tsh-2017-07",
+    "y": 2017,
+    "n": 7,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-07.webp"],
+    "v": "ok",
+    "s": "En un hotel cuatro estrellas un huésped requiere abandonar el recinto a las 01:30 a. m. de forma inmediata debido a razones personales de fuerza mayor.\n¿Qué secuencia de acciones debe realizar el recepcionista para la salida del cliente?",
+    "o": [
+      "Realizar el check out, luego hacer la factura y entregarla al huésped.",
+      "Realizar el check out y luego el llenado del honor check. A continuación emitir la factura y entregarla al huésped.",
+      "Hacer la factura y luego realizar el check out. A continuación, pedir al huésped que llene el honor check.",
+      "Pedir al huésped que llene el honor check y luego realizar el check out. A continuación, emitir la factura y entregarla al huésped."
+    ]
+  },
+  {
+    "id": "tsh-2017-08",
+    "y": 2017,
+    "n": 8,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-08.webp"],
+    "v": "ok",
+    "s": "Un turista extranjero no residente en Chile paga en pesos chilenos al momento de hacer el check out. ¿Qué documento debe emitir el recepcionista para realizar la operación?",
+    "o": ["Boleta.", "Nota de crédito.", "Factura nacional.", "Factura de exportación."]
+  },
+  {
+    "id": "tsh-2017-09",
+    "y": 2017,
+    "n": 9,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-09.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nUn recepcionista de un hotel cuatro estrellas se encuentra realizando el check out de un huésped brasileño no residente, con consumos pendientes por pagar, según el siguiente detalle de valores, IVA incluido (considere IVA de un 20 %):\n• Restaurante: USD 150\n• Frigobar: USD 23\n• Room service: USD 61\n• Tintorería externa al hotel: USD 50\nConsiderando la situación descrita, ¿cuánto se debe cobrar al cliente, en dólares, si este desea pagar con una tarjeta de crédito emitida en el extranjero?",
+    "o": ["USD 236,6", "USD 237,2", "USD 245", "USD 284"]
+  },
+  {
+    "id": "tsh-2017-10",
+    "y": 2017,
+    "n": 10,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-10.webp"],
+    "v": "ok",
+    "s": "Un huésped de un hotel cinco estrellas llama a recepción desde su habitación solicitando que alguien del hotel le escanee un documento que requiere enviar por correo electrónico. Según las funciones de su cargo, ¿qué miembro del staff debe brindar el servicio solicitado por el huésped?",
+    "o": ["Botones.", "Conserje.", "Housekeeper.", "Recepcionista."]
+  },
+  {
+    "id": "tsh-2017-11",
+    "y": 2017,
+    "n": 11,
+    "a": "alojamiento",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-11.webp"],
+    "v": "ok",
+    "s": "En un hotel cinco estrellas, ¿cuál de las siguientes opciones describe una función del butler?",
+    "o": [
+      "Asistir a clientes ejecutivos y vip.",
+      "Realizar el revenue management.",
+      "Distribuir al personal de limpieza de habitaciones.",
+      "Informar a los clientes sobre los cobros y disponibilidad de habitaciones."
+    ]
+  },
+  {
+    "id": "tsh-2017-12",
+    "y": 2017,
+    "n": 12,
+    "a": "habitaciones",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-12.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones presenta el rango mínimo de mucamas requerido para la limpieza de las habitaciones en un turno de ocho horas?",
+    "o": ["2-4", "5-7", "8-10", "11-13"],
+    "pre": "Se requiere determinar la cantidad de mucamas necesarias para la limpieza y orden de las habitaciones de un hotel cinco estrellas de dos pisos. El piso 1 cuenta únicamente con habitaciones ejecutivas, y el piso 2, con habitaciones master suite.\nA continuación se presenta el estatus de las habitaciones del hotel:",
+    "ie": ["/ecep/eb-servicios-hoteleria-tp/f/2017-12.webp"]
+  },
+  {
+    "id": "tsh-2017-13",
+    "y": 2017,
+    "n": 13,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-13.webp"],
+    "v": "ok",
+    "s": "Una mucama, al momento de ingresar a una habitación para llevar a cabo las labores de limpieza, observa que hay prendas de uso diario esparcidas en la habitación. De acuerdo con los estándares de hotelería, ¿qué procedimiento debe realizar para ordenar la ropa de los huéspedes?",
+    "o": [
+      "Doblar la ropa y dejarla a la vista sobre un sillón, sofá u otro mueble.",
+      "Solicitar al supervisor de piso que la acompañe para doblar y guardar la ropa en el clóset de la habitación.",
+      "Doblar la ropa separando aquella que esté limpia de la sucia y guardarla en el clóset de la habitación.",
+      "Doblar la ropa separando aquella que esté limpia de la sucia y dejarla a la vista sobre un sillón, sofá u otro mueble."
+    ]
+  },
+  {
+    "id": "tsh-2017-14",
+    "y": 2017,
+    "n": 14,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-14.webp"],
+    "v": "ok",
+    "s": "En un hotel cinco estrellas, ¿cuál de las siguientes acciones forma parte de la rutina de turn down?",
+    "o": [
+      "Abrir cortinas.",
+      "Realizar limpieza de muebles y baño.",
+      "Disponer la cama según procedimiento.",
+      "Verificar el funcionamiento de aparatos y luces."
+    ]
+  },
+  {
+    "id": "tsh-2017-15",
+    "y": 2017,
+    "n": 15,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-15.webp"],
+    "v": "ok",
+    "s": "Luego de que el huésped ha elaborado y firmado el registro de ropa para entregar a la lavandería, ¿cuáles son los pasos mínimos a seguir en un protocolo de entrega de ropa a la lavandería?",
+    "o": [
+      "La mucama lleva las prendas dejadas por el huésped a la lavandería; luego el operador de lavandería verifica que las prendas dejadas coincidan con el registro del huésped y las marca.",
+      "La mucama verifica que las prendas dejadas por el huésped coincidan con el registro de ropa; luego lleva la ropa a la lavandería, donde se marcan para identificar a qué habitación corresponden.",
+      "La mucama entrega copia del registro de las prendas dejadas por el huésped a la housekeeper; luego la mucama lleva la ropa a la lavandería, donde se marcan para identificar a qué habitación corresponden.",
+      "La mucama lleva a la housekeeper las prendas dejadas por el huésped para que verifique el registro; luego esta lleva la ropa a la lavandería, donde se marcan para identificar a qué habitación corresponden."
+    ]
+  },
+  {
+    "id": "tsh-2017-16",
+    "y": 2017,
+    "n": 16,
+    "a": "habitaciones",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-16.webp"],
+    "v": "ok",
+    "s": "En una residencial del litoral de la región del Bíobío se está realizando el aseo de habitaciones antes del inicio de la temporada alta estival luego de estar cerrada por varios meses. En algunas de las tazas de los W.C. de las habitaciones, se observa una gran acumulación de sarro en su fondo. Para limpiarlas se decidió sacar el agua de las tazas para luego tratarlas con una solución que elimine el sarro.\n¿Cuál de las siguientes opciones presenta un procedimiento seguro para preparar y aplicar un producto que remueva el sarro acumulado en las tazas del W.C.?",
+    "o": [
+      "Echar a la taza media parte de hipoclorito de sodio y luego media parte de vinagre. Dejar actuar al menos una hora.",
+      "Echar a la taza media parte de agua caliente y luego media parte de ácido muriático. Dejar actuar al menos una hora.",
+      "Echar a la taza media parte de hipoclorito de sodio y luego media parte de amoniaco. Frotar con cepillo las zonas con sarro.",
+      "Echar a la taza media parte de bicarbonato de sodio y luego media parte de agua caliente para formar una pasta. Frotar con esponja abrasiva las zonas con sarro."
+    ]
+  },
+  {
+    "id": "tsh-2017-17",
+    "y": 2017,
+    "n": 17,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-17.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nUn cliente llega muy enojado y alterado al escritorio del gerente de habitaciones de turno de un resort. Cuando se dirige al gerente, alza la voz y gesticula mucho, culpándolo porque el servicio de lujo ofrecido no se correspondía con el entregado: la limpieza era deficiente, y aunque se vendía como un all inclusive, solo daba servicio de desayuno, almuerzo y cena.\n¿Cuál es la primera acción que debe realizar el gerente de habitaciones para abordar a un cliente que se presenta de esta forma?",
+    "o": [
+      "Invitarlo a que se siente y escucharlo sin interrumpirlo.",
+      "Invitarlo a que se siente y realizarle preguntas cerradas.",
+      "Ponerse de pie a la altura del pasajero y pedirle que se calme.",
+      "Ponerse de pie a la altura del pasajero y opinar sobre lo que dice."
+    ]
+  },
+  {
+    "id": "tsh-2017-18",
+    "y": 2017,
+    "n": 18,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-18.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nUna familia compuesta por una pareja y sus tres niños, uno de ellos menor de seis meses, reservó una habitación con dos camas single y una matrimonial para un fin de semana largo en un resort que estará funcionando al tope de su capacidad. Las políticas del resort permiten solicitar, junto con la reserva, una cuna. Al llegar al resort, los padres se dan cuenta de que no pidieron la cuna, por lo que se acercan a la recepción y plantean al recepcionista que con el apuro del viaje olvidaron reservar cuna, por lo que piden que por favor les consiga una.\nEl recepcionista no es la persona encargada de administrar las cunas, el encargado no se encuentra en ese momento y no hay cunas disponibles.\n¿Cuál es la respuesta más adecuada del recepcionista a la demanda de los padres considerando criterios de atención al cliente propios de las industrias de servicios?",
+    "o": [
+      "“Lamentablemente no hay cunas disponibles. Al no pedirla al momento de la reserva, las tomaron otros de nuestros huéspedes”.",
+      "“Por el día de hoy no puedo conseguirles una cuna, pero dejaré registrada la situación. De esta forma mañana tendremos una cuna a su disposición”.",
+      "“La persona encargada de asignar las cunas no se encuentra en este momento, pero lo pueden ubicar en una hora más para plantearle su situación, quien gustoso los atenderá”.",
+      "“Por el día de hoy no puedo conseguirles una cuna, pero dejaré registrada la situación. Por ahora, les puedo ofrecer que alguien del resort vaya más tarde y apegue las camas para que sus niños duerman juntos”."
+    ]
+  },
+  {
+    "id": "tsh-2017-19",
+    "y": 2017,
+    "n": 19,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-19.webp"],
+    "v": "ok",
+    "s": "Un butler le hace la siguiente sugerencia a uno de sus compañeros:\n«Cuida tu proxémica cuando hables con los huéspedes».\n¿Qué le está sugiriendo el butler a su compañero?",
+    "o": [
+      "Que se preocupe del volumen de voz que ocupe.",
+      "Que no gesticule mucho con sus manos al hablar.",
+      "Que regule su cercanía y distancia física con los huéspedes.",
+      "Que utilice bien las palabras haciendo uso de un correcto vocabulario."
+    ]
+  },
+  {
+    "id": "tsh-2017-20",
+    "y": 2017,
+    "n": 20,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-20.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes características diferencia a un restaurante tipo buffet de los demás tipos de restauración?",
+    "o": [
+      "Entrega de servicio en línea.",
+      "La rapidez en la preparación y entrega de alimentos.",
+      "Los comensales eligen los alimentos según sus gustos.",
+      "Los comensales sirven su propia comida, con ayuda del personal o sin ella."
+    ]
+  },
+  {
+    "id": "tsh-2017-21",
+    "y": 2017,
+    "n": 21,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-21.webp"],
+    "v": "ok",
+    "s": "Para preparar y servir ochenta tazas de café de grano para un coffee break, ¿cuál de las siguientes opciones presenta el equipamiento necesario para cumplir con lo requerido?",
+    "o": [
+      "Un samovar de 10 L.",
+      "Cuatro termos de 5 L cada uno.",
+      "Dos percoladores de 5 L cada uno.",
+      "Dos hervidores de agua de 2,5 L cada uno."
+    ]
+  },
+  {
+    "id": "tsh-2017-22",
+    "y": 2017,
+    "n": 22,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-22.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción de un cargo de hotel:\nDentro de un restaurante de alta gama, es la persona encargada de reportar a la gerencia de AA & BB, gestionar las labores de prestación de servicios, supervisando la mise en place y la atención de clientes en el comedor. Adicionalmente, puede ofrecer el menú y realizar preparaciones frente a la mesa del cliente, tales como trinchados y flambeados.\n¿A cuál de los siguientes cargos corresponde la descripción anterior?",
+    "o": ["Garzón.", "Chef de rang.", "Maître d'hôtel.", "Commis de rang."]
+  },
+  {
+    "id": "tsh-2017-23",
+    "y": 2017,
+    "n": 23,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-23.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nUn cliente requiere organizar un almuerzo casual, sin mayor protocolo, con la intención de que sus invitados se sientan cómodos y relajados. El cliente manifiesta que dicho almuerzo debe tener un menú simple para que los invitados monten sus platos escogiendo lo que se van a servir.\nDe acuerdo con la descripción anterior, ¿cuál de los siguientes tipos de servicios es el que se ajusta a los requerimientos?",
+    "o": ["A la rusa.", "A la inglesa.", "A la francesa.", "De plaqué a la mesa."]
+  },
+  {
+    "id": "tsh-2017-24",
+    "y": 2017,
+    "n": 24,
+    "a": "alimentos-bebidas",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-24.webp"],
+    "v": "ok",
+    "s": "Según la imagen anterior, ¿cuál es el uso que tienen los elementos del big four numerados?",
+    "o": [
+      "Nº 1 copa de vino tinto; Nº 2 copa de agua; Nº 3 plato de postre.",
+      "Nº 1 copa de vino blanco; Nº 2 copa de agua; Nº 3 plato de postre.",
+      "Nº 1 copa de vino blanco; Nº 2 copa de vino tinto; Nº 3 plato de pan.",
+      "Nº 1 copa de vino tinto; Nº 2 copa de vino blanco; Nº 3 plato de pan."
+    ],
+    "pre": "Se están montando las mesas para un evento, como lo muestra la siguiente imagen:\n\nConsidere que el menú contiene sopa de cebolla, pollo asado con champiñones y salsa roquefort, cheescake de melón, vino blanco, vino tinto, jugos, bebidas y agua.",
+    "ie": ["/ecep/eb-servicios-hoteleria-tp/f/2017-24.webp"]
+  },
+  {
+    "id": "tsh-2017-25",
+    "y": 2017,
+    "n": 25,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-25.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nEn un hotel cinco estrellas se realizó una cena tipo menú de tres tiempos para 120 personas. Durante la ejecución del servicio se dio la orden de servir el plato principal inmediatamente después de que los comensales terminaran la entrada, sin antes retirar los platos y utensilios utilizados.\nEn la situación anterior, ¿qué pasos de la secuencia de servicio debieron ejecutarse antes de servir el plato principal?",
+    "o": [
+      "Desmontar y luego marcar.",
+      "Desbarasar y luego marcar.",
+      "Servir líquido y luego montar.",
+      "Desmontar y luego servir líquido."
+    ]
+  },
+  {
+    "id": "tsh-2017-26",
+    "y": 2017,
+    "n": 26,
+    "a": "alimentos-bebidas",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-26.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tsh-2017-27",
+    "y": 2017,
+    "n": 27,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-27.webp"],
+    "v": "ok",
+    "s": "Se ha contratado un evento para 500 personas para el próximo martes a las 13:00 horas. El servicio consiste en un cóctel y almuerzo que considera las siguientes preparaciones:\nBocados: brocheta de pollo estilo tailandés, cebiche mixto, bolitas nogadas de carne en salsa atomatada, empanada de queso champiñón.\nEntrada: terrina de salmón y camarones con salsa de limón de pica y crema de paltas, acompañada de ensalada de hojas verdes y tostadas de oliva y hierbas.\nPrincipal: filete de vacuno ahumado y grillado en salsa de champiñones y vino Carménère, acompañado de mil hojas de papas a la crema, zapallo italiano, berenjenas y pimentones asados.\nPostre: torta de panqueque de chocolate y naranja con salsa de caramelo y helado de vainilla.\nConsiderando las características del evento y los criterios de la industria, ¿cuál de las siguientes opciones representa el timing más adecuado de trabajo para la brigada de cocina, incluyendo la producción, despacho y limpieza del evento?",
+    "o": [
+      "Martes de 06:00 a 16:00 horas.",
+      "Martes de 07:00 a 20:00 horas.",
+      "Lunes de 08:00 a 13:00 horas; martes de 07:00 a 16:00 horas.",
+      "Lunes de 12:00 a 20:00 horas; martes de 08:00 a 17:00 horas."
+    ]
+  },
+  {
+    "id": "tsh-2017-28",
+    "y": 2017,
+    "n": 28,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-28.webp"],
+    "v": "ok",
+    "s": "Se está planificando el arriendo de materiales para realizar un cóctel para 300 personas. Este considera dos bebidas por persona del siguiente tipo:\n• Negroni.\n• Sauvignon blanc varietal.\n• Jugos y bebidas.\nConsiderando que no habrá repaso de cristalería, ¿cuál de las siguientes opciones contiene el número y tipo adecuado de cristalería por arrendar?",
+    "o": [
+      "110 vasos old fashion, 260 copas flauta, 260 copas vino.",
+      "120 vasos old fashion, 255 copas vino, 255 vasos tumbler.",
+      "200 vasos old fashion, 200 copas vino, 200 vasos tumbler.",
+      "250 vasos old fashion, 175 copas Martini, 175 copas vino."
+    ]
+  },
+  {
+    "id": "tsh-2017-29",
+    "y": 2017,
+    "n": 29,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-29.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción de un evento:\nEvento para 200 personas en mesas circulares en que se servirán diferentes preparaciones salteadas y fritas preparadas directamente en woks con fogones ubicados sobre mesones, en el mismo salón. Para favorecer el atractivo del proceso de preparación, los cocineros se ubicarán sobre una tarima de 50 cm de altura.\nDada la presencia de fuego durante el evento, se han tomado las siguientes medidas de seguridad:\n• Medida 1: El sector de preparación de alimentos se situará en uno de los costados del salón en una ubicación opuesta a las salidas.\n• Medida 2: El área en torno a las cocinas se mantendrá sin objetos inflamables innecesarios, como decorados, mantelería u otros.\n• Medida 3: Se dispondrán extintores tipo A debajo de los mesones donde se ubiquen las cocinas.\n• Medida 4: Se contará con botiquines para primeros auxilios.\n¿Cuál de las siguientes medidas es inadecuada para abordar un accidente asociado al fuego durante el evento?",
+    "o": ["Medida 1.", "Medida 2.", "Medida 3.", "Medida 4."]
+  },
+  {
+    "id": "tsh-2017-30",
+    "y": 2017,
+    "n": 30,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-30.webp"],
+    "v": "ok",
+    "s": "En la preparación de un cóctel se usaron como ingredientes ginebra, azúcar, jugo de limón y soda.\n¿A cuál de las siguientes familias de cócteles corresponden los ingredientes de la preparación anterior?",
+    "o": ["Sour.", "Collins.", "Colada.", "Highball."]
+  },
+  {
+    "id": "tsh-2017-31",
+    "y": 2017,
+    "n": 31,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-31.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones describe correctamente la preparación de un manhattan?",
+    "o": [
+      "Agregar los ingredientes en una licuadora, licuar y servir.",
+      "Agregar los ingredientes en una coctelera, agitar y servir.",
+      "Agregar los ingredientes en una coctelera, agitar, colar y servir.",
+      "Agregar los ingredientes en un vaso mezclador, mezclar, colar y servir."
+    ]
+  },
+  {
+    "id": "tsh-2017-32",
+    "y": 2017,
+    "n": 32,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-32.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente listado de ingredientes:\n• 30 cc de cognac.\n• 30 cc de crema de chocolate o cacao oscuro.\n• 30 cc de crema fresca.\n¿Qué cóctel se prepara con el listado anterior de ingredientes?",
+    "o": ["Alexander.", "Grasshopper.", "Black Russian.", "Golden Dream."]
+  },
+  {
+    "id": "tsh-2017-33",
+    "y": 2017,
+    "n": 33,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-33.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción de un jerez:\nJerez de baja acidez volátil, de una coloración amarillo pálido, con aromas a almendra y pan, y de sabor seco.\n¿Cuál de los siguientes tipos de jerez tiene propiedades organolépticas concordantes con la descripción anterior?",
+    "o": ["Fino.", "Oloroso.", "Amontillado.", "Palo cortado."]
+  },
+  {
+    "id": "tsh-2017-34",
+    "y": 2017,
+    "n": 34,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-34.webp"],
+    "v": "ok",
+    "s": "Para hacer un maridaje por contraste con un queso roquefort, ¿qué tipo de vino debiese sugerirse?",
+    "o": ["Syrah.", "Pinot noir.", "Late harvest.", "Sauvignon blanc."]
+  },
+  {
+    "id": "tsh-2017-35",
+    "y": 2017,
+    "n": 35,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-35.webp"],
+    "v": "ok",
+    "s": "Un cliente pide al garzón que le recomiende un vino para acompañar un cebiche de corvina. ¿Cuál de las siguientes opciones de vinos se ajusta de mejor manera a la solicitud del cliente?",
+    "o": [
+      "Riesling del valle de Rapel.",
+      "Riesling del valle de Curicó Andes.",
+      "Sauvignon blanc del valle del Maipo.",
+      "Sauvignon blanc del valle de Bajo Casablanca."
+    ]
+  },
+  {
+    "id": "tsh-2017-36",
+    "y": 2017,
+    "n": 36,
+    "a": "alimentos-bebidas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-36.webp"],
+    "v": "ok",
+    "s": "Para un plato de ostiones a la parmesana, ¿cuál de las siguientes opciones presenta un vino que armoniza de mejor forma con el ostión, queso y crema de esta receta?",
+    "o": ["Merlot.", "Riesling.", "Chardonnay.", "Sauvignon blanc."]
+  },
+  {
+    "id": "tsh-2017-37",
+    "y": 2017,
+    "n": 37,
+    "a": "atencion-clientes",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-37.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nEn el restaurante de un hotel, uno de los cocineros se ausentó sin dar aviso, lo que provocó dificultades en la preparación y salida de los pedidos. A propósito de esta situación, un cliente se molestó con el garzón.\nFrente a esta situación, ¿cuál de las siguientes opciones describe lo primero que debe realizar el restaurante para afrontar la queja?",
+    "o": [
+      "El jefe del comedor debe acercarse al cliente y escucharlo para entender su reclamo.",
+      "El jefe de cocina debe acercarse al cliente y ofrecerle un plato alternativo al solicitado.",
+      "El jefe de cocina debe acercarse al cliente y explicarle que la cocina no funciona adecuadamente por falta de personal.",
+      "El jefe del comedor debe acercarse al cliente y explicarle que hay un atraso en todos los pedidos, por lo que le pide paciencia."
+    ]
+  },
+  {
+    "id": "tsh-2017-38",
+    "y": 2017,
+    "n": 38,
+    "a": "ingles",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-38.webp"],
+    "v": "ok",
+    "s": "Se requiere informar a unos huéspedes de habla inglesa que el evento de comida española ya fue realizado. ¿Cuál de las siguientes frases informa de esta situación de manera correcta?",
+    "o": [
+      "The spanish food event took place yesterday.",
+      "The spanish food event will take place tomorrow.",
+      "The spanish food event took place the day after tomorrow.",
+      "The spanish food event will take place the day before yesterday."
+    ]
+  },
+  {
+    "id": "tsh-2017-39",
+    "y": 2017,
+    "n": 39,
+    "a": "ingles",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-39.webp"],
+    "v": "ok",
+    "s": "Una huésped de habla inglesa le solicita al garzón durante el servicio de desayuno lo siguiente: «May I have extra wheat bread and grapefruit juice, please?»\n¿Qué está solicitando la huésped?",
+    "o": [
+      "Budín de pan y jugo de uvas.",
+      "Pan integral y jugo de pomelo.",
+      "Budín de pan y jugo de pomelo.",
+      "Pan blanco y jugo de manzanas."
+    ]
+  },
+  {
+    "id": "tsh-2017-40",
+    "y": 2017,
+    "n": 40,
+    "a": "ingles",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-40.webp"],
+    "v": "ok",
+    "s": "Un cliente de habla inglesa pide que su carne sea preparada well done.\n¿Qué está solicitando sobre la preparación de la carne?",
+    "o": [
+      "Que quede jugosa.",
+      "Que quede cocida.",
+      "Que esté bien sazonada.",
+      "Que se sirva bien caliente."
+    ]
+  },
+  {
+    "id": "tsh-2017-41",
+    "y": 2017,
+    "n": 41,
+    "a": "ingles",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-41.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente menú:\nEntrada: palta rellena con verduras y camarones.\nPlato de fondo: pollo asado al horno con cebolla caramelizada y zanahorias.\nAcompañamiento: verduras salteadas en aceite de oliva.\nPostre: pastel de bizcocho relleno con crema de arándanos y almendras.\n¿Cuál de las siguientes opciones describe correctamente uno de los platos del menú?",
+    "o": [
+      "The accompaniment is baked vegetables on olive oil.",
+      "The starter is avocado wrapped up with vegetables and squids.",
+      "The dessert is sponge cake filled with blueberries cream and almonds.",
+      "The principal dish is boiled chicken with caramelized onions and carrots."
+    ]
+  },
+  {
+    "id": "tsh-2017-42",
+    "y": 2017,
+    "n": 42,
+    "a": "ingles",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-42.webp"],
+    "v": "ok",
+    "s": "Se requiere informar a un huésped de habla inglesa que al día siguiente lo pasarán a buscar a las 09:00 horas para su visita a la ciudad. En inglés, ¿cómo se debe informar al turista?",
+    "o": [
+      "Tomorrow the visit is at 9 a. m.",
+      "The time for the city tour visit is tomorrow at 9 a. m.",
+      "Tomorrow we take you to your the city tour at 9 a. m.",
+      "The pickup time for your city tour is tomorrow at 9 a. m."
+    ]
+  },
+  {
+    "id": "tsh-2017-43",
+    "y": 2017,
+    "n": 43,
+    "a": "ingles",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-43.webp"],
+    "v": "ok",
+    "s": "Un huésped de habla inglesa hace la siguiente pregunta al recepcionista del hotel:\n«Where is the shopping center?»\nConsiderando el mapa anterior, ¿cuál de las siguientes opciones responde correctamente a la solicitud del huésped?",
+    "o": [
+      "The shopping center is located next to the hospital.",
+      "The shopping center is between the museum and the police station.",
+      "The shopping center is behind the drugstore and close to the bakery.",
+      "The shopping center is next to the bakery shop and right in front of the beauty center."
+    ],
+    "pre": "Observe el siguiente mapa:",
+    "ie": ["/ecep/eb-servicios-hoteleria-tp/f/2017-43.webp"]
+  },
+  {
+    "id": "tsh-2017-44",
+    "y": 2017,
+    "n": 44,
+    "a": "ingles",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-44.webp"],
+    "v": "ok",
+    "s": "El agente de reservas del Hotel Mayflower ha recibido el siguiente correo:\nFROM: GOLDEN TOUR AGENCY. TO: MAYFLOWER HOTEL. SUBJECT: Mr. & Mrs. Lau order N°4322\n«Would you mind booking a Master Suite room for Mr. and Mrs. Lau for this date August 4th. They will be spending three nights. Mr. and Mrs. Lau will arrive on august 4th at 6 o'clock in the morning. Please, charge to our account the order. Include any discounts that the early registration permits. They also need information about the cost of a city tour. I look forward to receiving an email confirming the booking, thank you.»\n¿Cuál de las siguientes opciones contiene una de las solicitudes expresadas en el correo?",
+    "o": [
+      "Buscar el registro de la reserva enviado por email.",
+      "Reservar una habitación para el señor y la señora Lau.",
+      "Cobrar al señor y la señora Lau la reserva de la habitación.",
+      "Comprar un tour por la ciudad para el señor y la señora Lau."
+    ]
+  },
+  {
+    "id": "tsh-2017-45",
+    "y": 2017,
+    "n": 45,
+    "a": "ingles",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-45.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente correo electrónico:\n«Dear Sir: We shall be greatly obliged if you would send us a quote for a two week trip to Manchester, UK. We want to stay in comfortable hotel. We also need a quote for an airport transfer in and out and a city tour. We look forward to your prompt reply. Yours faithfully, Patrick Riggs»\n¿Cuál de las siguientes opciones interpreta correctamente el correo electrónico?",
+    "o": [
+      "El cliente está solicitando presupuesto para alojamiento y otros servicios.",
+      "El cliente está reservando servicios para un viaje que realizará en dos semanas más.",
+      "El cliente está confirmando su reserva de transporte desde y hacia el aeropuerto y de tours en la ciudad.",
+      "El cliente necesita pagar en cuotas su reserva de hotel, desde y hacia el aeropuerto y el tour en la ciudad."
+    ]
+  },
+  {
+    "id": "tsh-2017-46",
+    "y": 2017,
+    "n": 46,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-46.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes enfermedades corresponde a una enfermedad profesional propia del trabajo de los/as docentes?",
+    "o": ["Silicosis.", "Disfonía.", "Dermatitis.", "Osteoartritis."]
+  },
+  {
+    "id": "tsh-2017-47",
+    "y": 2017,
+    "n": 47,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-47.webp"],
+    "v": "ok",
+    "s": "De acuerdo a la Norma 16.744, ¿en cuál de los siguientes casos un accidente de trayecto deja de considerarse como tal?",
+    "o": [
+      "Al circular en auto u otro medio de transporte particular.",
+      "Al tropezar o tener una caída al salir del domicilio rumbo al trabajo.",
+      "Al cambiar el camino habitual entre la casa y el trabajo, para realizar trámites personales.",
+      "Al acudir a un centro asistencial privado, antes que al centro asistencial determinado por institución de seguridad."
+    ]
+  },
+  {
+    "id": "tsh-2017-48",
+    "y": 2017,
+    "n": 48,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-48.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nUn docente necesita crear un espacio virtual para interactuar con sus estudiantes y publicar materiales de manera inmediata, que les permita acceder a información o a recursos necesarios para realizar proyectos y actividades de aula; en el cual puedan intervenir enriqueciéndolo con elementos multimediales como videos, sonido, imágenes u otros.\n¿Cuál de las siguientes herramientas tecnológicas debería utilizar el docente para este propósito?",
+    "o": ["Blogs.", "Cloud.", "Flickr.", "MySpace."]
+  },
+  {
+    "id": "tsh-2017-49",
+    "y": 2017,
+    "n": 49,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-49.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
+    "o": [
+      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
+      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
+      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
+      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
+    ]
+  },
+  {
+    "id": "tsh-2017-50",
+    "y": 2017,
+    "n": 50,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-50.webp"],
+    "v": "ok",
+    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es <u>más apropiado</u> para evaluar el desempeño de los estudiantes?",
+    "o": ["Rúbrica.", "Pauta de cotejo.", "Escala de apreciación.", "Portafolio de evidencias."]
+  },
+  {
+    "id": "tsh-2017-51",
+    "y": 2017,
+    "n": 51,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-51.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción:\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.\n¿A qué fuente de energía se refiere la descripción anterior?",
+    "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."]
+  },
+  {
+    "id": "tsh-2017-52",
+    "y": 2017,
+    "n": 52,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-52.webp"],
+    "v": "ok",
+    "s": "¿Qué opción refiere correctamente a la naturaleza y destino de los <u>residuos industriales</u>?",
+    "o": [
+      "Son elementos tóxicos que no pueden ser eliminados o valorizados.",
+      "Son elementos inorgánicos que no permiten ser tratados por la propia industria.",
+      "Son elementos inertes que no pueden ser desechados por el establecimiento industrial.",
+      "Son elementos sólidos o líquidos que no se tratan en el mismo establecimiento industrial."
+    ]
+  },
+  {
+    "id": "tsh-2017-53",
+    "y": 2017,
+    "n": 53,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-53.webp"],
+    "v": "ok",
+    "s": "Con el fin de evitar riesgos eléctricos, ¿qué medida preventiva es factible de considerar, antes de utilizar un proyector en clases?",
+    "o": [
+      "Realizar limpieza de enchufes en cada clase.",
+      "Evitar usar el equipo en presencia de agua y humedad.",
+      "Ordenar los materiales como alargadores clasificados en armarios o estanterías.",
+      "Comprobar que los interruptores automáticos estén en buen estado en el tablero."
+    ]
+  },
+  {
+    "id": "tsh-2017-54",
+    "y": 2017,
+    "n": 54,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-54.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción de una señal de seguridad:\nForma circular con fondo de color azul, los bordes y pictograma de color blanco.\n¿A qué tipo de señal de seguridad alude la descripción anterior?",
+    "o": ["Peligro.", "Obligación.", "Prohibición.", "Advertencia."]
+  },
+  {
+    "id": "tsh-2017-55",
+    "y": 2017,
+    "n": 55,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-55.webp"],
+    "v": "ok",
+    "s": "¿Qué alternativa indica una fuente primaria de información?",
+    "o": ["Leychile.cl", "Blogspot.cl", "Wikipedia.org", "SlideShare.net"]
+  },
+  {
+    "id": "tsh-2017-56",
+    "y": 2017,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-56.webp"],
+    "v": "ok",
+    "s": "En los Planes y Programas de la Formación Diferenciada Técnico Profesional, ¿qué opción presenta correctamente los elementos que componen la estructura de un módulo de la especialidad?",
+    "o": [
+      "Introducción del módulo, objetivos de aprendizaje, criterios de evaluación, perfil de Egreso y bibliografía.",
+      "Introducción del módulo, contexto laboral de la especialidad, criterios de evaluación, perfil de egreso, y descripción de las menciones.",
+      "Introducción del módulo, proyecto curricular, criterios de evaluación, planificaciones de aula y estándares indicativos de desempeño.",
+      "Introducción del módulo, aprendizaje esperado, criterios de evaluación, actividades de aprendizaje, actividades de evaluación, bibliografía y sitios web."
+    ]
+  },
+  {
+    "id": "tsh-2017-57",
+    "y": 2017,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-57.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la Gestión e Implementación del currículum del Mineduc, ¿cuál de las siguientes acciones, realizadas por el docente, ocurre a un nivel micro de desarrollo curricular?",
+    "o": [
+      "Implementación del PME.",
+      "Contextualización didáctica.",
+      "Diseño de módulos de aprendizaje.",
+      "Colaboración en definiciones del PEI."
+    ]
+  },
+  {
+    "id": "tsh-2017-58",
+    "y": 2017,
+    "n": 58,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-58.webp"],
+    "v": "ok",
+    "s": "En la educación técnico profesional, ¿cuál de las siguientes estrategias metodológicas permite abordar de manera <u>más directa</u> objetivos de aprendizaje procedimentales?",
+    "o": [
+      "Juegos de roles.",
+      "Salida a terreno.",
+      "Demostración guiada.",
+      "Resolución de problemas."
+    ]
+  },
+  {
+    "id": "tsh-2017-59",
+    "y": 2017,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-59.webp"],
+    "v": "ok",
+    "s": "Un docente técnico profesional ha terminado con el diseño de las actividades de una unidad de aprendizaje. A continuación, para el diseño de la actividad de evaluación, ha determinado cuáles son los criterios de evaluación del aprendizaje que va a evaluar. De acuerdo con las Orientaciones para la Gestión e Implementación del curriculum del Mineduc, ¿qué debería realizar a continuación?",
+    "o": [
+      "Definir la actividad.",
+      "Elaborar los indicadores.",
+      "Seleccionar el instrumento.",
+      "Seleccionar la estrategia o técnica."
+    ]
+  },
+  {
+    "id": "tsh-2017-60",
+    "y": 2017,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-60.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el propósito principal de los «Concursos de Fortalecimiento y Articulación de la Educación Técnico Profesional», organizados por el Ministerio de Educación?",
+    "o": [
+      "Limitar la oferta de especialidades de los liceos a las necesidades del contexto.",
+      "Regular la tasa de titulación en los liceos técnicos-profesionales, para ajustarse a la oferta laboral.",
+      "Vincular el currículum de las especialidades con las necesidades de capital humano del sector productivo.",
+      "Promover la continuidad de estudios de los egresados de liceos técnicos profesionales en instituciones de educación superior."
+    ]
+  }
+]

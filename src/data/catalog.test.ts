@@ -61,8 +61,12 @@ describe("Specialty content", () => {
             : prefijo === "tte"
               ? 2017
               : prefijo === "tqi"
-                ? 2017 // Química Industrial: años restantes en carga progresiva.
-                : 2024,
+                ? 2018 // Química Industrial: años restantes en carga progresiva.
+                : prefijo === "tsh"
+                  ? 2017 // Servicios de Hotelería: años restantes en carga progresiva.
+                  : prefijo === "top"
+                    ? 2017 // Operaciones Portuarias: años restantes en carga progresiva.
+                    : 2024,
       );
       expect(c.specialty?.resumen).toEqual({
         preguntas: c.puntuables.length,
