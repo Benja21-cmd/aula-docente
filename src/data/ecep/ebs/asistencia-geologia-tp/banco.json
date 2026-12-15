@@ -175,9 +175,10 @@
     "n": 18,
     "a": "campamentos-exploracion",
     "m": "i",
-    "c": 2,
+    "c": 3,
     "img": ["/ecep/eb-asistencia-geologia-tp/q/2017-18.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la extracción de detritus triturado la realiza la perforadora de aire reverso, ya que la diamantina extrae testigos de roca, por lo que la alternativa correcta es la D, no la C de la planilla oficial."
   },
   {
     "id": "asge-2017-19",
@@ -1936,7 +1937,7 @@
     "n": 35,
     "a": "sondajes-rocas",
     "m": "t",
-    "c": 3,
+    "c": 1,
     "img": ["/ecep/eb-asistencia-geologia-tp/q/2019-35.webp"],
     "s": "Durante la realización de un sondaje con diamantina, el perforador escucha atentamente la máquina de sondaje mientras se está ejecutando la operación.\n¿Qué inconveniente puede detectar el perforador al realizar esta acción durante el proceso de sondeo?",
     "o": [
@@ -1945,8 +1946,7 @@
       "La reducción de la potencia de la perforación.",
       "La presencia de discontinuidades o rocas de mala calidad."
     ],
-    "v": "ok",
-    "obs": "DeProfe cambió esta respuesta: en 2018 la misma pregunta (asge-2018-23) tiene como correcta la presencia de rocas de mala calidad o discontinuidades, por lo que la alternativa correcta es la D, no la B de la planilla oficial."
+    "v": "ok"
   },
   {
     "id": "asge-2019-36",
