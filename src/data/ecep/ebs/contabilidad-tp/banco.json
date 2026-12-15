@@ -1,0 +1,882 @@
+[
+  {
+    "id": "tcn-2017-01",
+    "y": 2017,
+    "n": 1,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-01.webp"],
+    "v": "ok",
+    "s": "¿En qué tipo de cuentas se deberían ubicar las utilidades, los proveedores y los clientes, respectivamente?",
+    "o": [
+      "Activos, Activos, Pasivos.",
+      "Pasivos, Activos, Activos.",
+      "Patrimonio, Pasivos, Activos.",
+      "Activos, Patrimonio, Patrimonio."
+    ]
+  },
+  {
+    "id": "tcn-2017-02",
+    "y": 2017,
+    "n": 2,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-02.webp"],
+    "v": "ok",
+    "s": "Una empresa compró un camión por MM$12 000, efectuando un pago inicial de MM$5 000 en efectivo y firmando un documento por pagar por MM$7 000 con vencimiento a 60 días.\n\n¿A qué tipo de cuenta corresponden los MM$7 000?",
+    "o": ["Activo fijo.", "Activo circulante.", "Pasivo circulante.", "Pasivo largo plazo."]
+  },
+  {
+    "id": "tcn-2017-03",
+    "y": 2017,
+    "n": 3,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-03.webp"],
+    "v": "ok",
+    "s": "Al iniciar un negocio, los aportes de los socios son los siguientes: $30 000 en efectivo, $50 000 en mobiliario y equipo de oficina. Por lo tanto, el capital de la empresa es de $80 000.\n\nConsiderando la información entregada, ¿cuál es el comportamiento de las cuentas involucradas, según su categoría?",
+    "o": [
+      "Aumenta el activo y aumenta el resultado.",
+      "Aumenta el activo y aumenta el capital.",
+      "Aumenta el activo y aumenta el pasivo circulante.",
+      "Aumenta el activo y disminuye el pasivo a largo plazo."
+    ]
+  },
+  {
+    "id": "tcn-2017-04",
+    "y": 2017,
+    "n": 4,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-04.webp"],
+    "v": "ok",
+    "s": "Se requiere determinar el monto con que cuenta una empresa (X) para producir una cierta cantidad de bienes. Para ello se cuenta con el valor de su Patrimonio (Pt) y de su Pasivo (P).\n\nConsiderando la información anterior, ¿cuál de las siguientes opciones presenta la fórmula para determinar X, de acuerdo con la norma internacional?",
+    "o": ["X= P", "X= Pt", "X= Pt+P", "X= Pt - P"]
+  },
+  {
+    "id": "tcn-2017-05",
+    "y": 2017,
+    "n": 5,
+    "a": "proceso-contable",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-05.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2017-06",
+    "y": 2017,
+    "n": 6,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-06.webp"],
+    "v": "ok",
+    "s": "Una PYME tiene la siguiente descripción de la cuenta Caja en su manual descriptor de cuentas: Código 1.1.10.1\n• Nombre: Caja.\n• Descripción: Fondos en caja tanto en moneda nacional como extranjera de disponibilidad inmediata.\n• Clasificación: Activo.\n• Subclasificación: Circulante.\n• Cargos: Aporte de los dueños, por recaudación de las ventas, devoluciones de impuesto en efectivo.\n• Abonos: Por pago de deudas (obligaciones con terceros), pago de proveedores, pago de arriendos, pago de sueldos, por pago de impuestos, etc.\n• Saldo Deudor: Disponible en caja o saldada.\n• Saldo Acreedor: No tiene.\n\nDe acuerdo con la descripción anterior, ¿qué transacción debe registrarse en la cuenta caja?",
+    "o": [
+      "Pago del arriendo de estacionamiento por tarjeta de crédito.",
+      "Devolución de nota de crédito del cliente por producto defectuoso.",
+      "Aporte de un terreno de un nuevo socio de la empresa como aporte de capital.",
+      "Pago de impuestos con transferencia bancaria desde la cuenta de la empresa."
+    ]
+  },
+  {
+    "id": "tcn-2017-07",
+    "y": 2017,
+    "n": 7,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-07.webp"],
+    "v": "ok",
+    "s": "En el manual de cuentas de una empresa se explicita un Ítem que hace referencia al Crédito al Impuesto Específico, que es parte de los impuestos retenidos.\n\nPara su contabilización en el libro diario, ¿en cuál de los siguientes hechos económicos se debe utilizar la cuenta de Crédito al Impuesto Específico?",
+    "o": [
+      "La venta de maquinaria usada en los procesos productivos.",
+      "La compra de petróleo para el transporte de sus productos.",
+      "La compra de materias primas para la producción, incluyendo el flete de traslado.",
+      "El gasto obtenido de la caja chica correspondiente a pago por movilización y transporte."
+    ]
+  },
+  {
+    "id": "tcn-2017-08",
+    "y": 2017,
+    "n": 8,
+    "a": "proceso-contable",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-08.webp"],
+    "v": "ok",
+    "s": "¿A qué contabilización corresponde este asiento?",
+    "o": [
+      "De cierre.",
+      "De apertura.",
+      "De distribución de utilidades.",
+      "De pago por aporte de los socios."
+    ],
+    "pre": "Observe el siguiente asiento contable:\nCuenta Obligada Socio A 3 200 000 (debe) · Cuenta Obligada Socio B 3 200 000 (debe) · Capital Social 6 400 000 (haber)",
+    "ie": ["/ecep/eb-contabilidad-tp/q/2017-08.webp"]
+  },
+  {
+    "id": "tcn-2017-09",
+    "y": 2017,
+    "n": 9,
+    "a": "proceso-contable",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-09.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2017-10",
+    "y": 2017,
+    "n": 10,
+    "a": "proceso-contable",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-10.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2017-11",
+    "y": 2017,
+    "n": 11,
+    "a": "proceso-contable",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-11.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2017-12",
+    "y": 2017,
+    "n": 12,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-12.webp"],
+    "v": "ok",
+    "s": "A un contador se le presenta la cuenta contable de un libro mayor con el importe más alto en la columna del haber.\n\n¿A qué tipo de saldo corresponde este importe?",
+    "o": ["Deudor.", "Normal.", "Abonado.", "Acreedor"]
+  },
+  {
+    "id": "tcn-2017-13",
+    "y": 2017,
+    "n": 13,
+    "a": "proceso-contable",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-13.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2017-14",
+    "y": 2017,
+    "n": 14,
+    "a": "proceso-contable",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-14.webp"],
+    "v": "ok",
+    "s": "Considerando la información del cuadro anterior, ¿qué cuentas del balance se encuentran mal clasificadas?",
+    "o": [
+      "Clientes, mercadería y proveedores.",
+      "Acreedores, reservas y caja.",
+      "Deudores, capital social y bancos.",
+      "Mobiliario, terrenos y deudas."
+    ],
+    "pre": "En el siguiente cuadro se presenta el Balance de Situación de una empresa al 31 de diciembre del 2014 (Activo y Pasivo, en MM$).",
+    "ie": ["/ecep/eb-contabilidad-tp/q/2017-14.webp"]
+  },
+  {
+    "id": "tcn-2017-15",
+    "y": 2017,
+    "n": 15,
+    "a": "proceso-contable",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-15.webp"],
+    "v": "ok",
+    "s": "Considerando los datos presentados, ¿cuál es el valor total del activo circulante y del pasivo circulante, respectivamente?",
+    "o": [
+      "125 433; 2 350 000",
+      "1 375 433; 1 100 000",
+      "1 833 766; 3 100 000",
+      "3 375 433; 1 558 333"
+    ],
+    "pre": "Un analista contable de una empresa debe realizar el Balance Clasificado, solicitado por los dueños. Para ello, debe considerar las siguientes cuentas mayores y sus respectivos saldos (en miles de pesos): Banco 125 433 (debe); Utilidades acumuladas 458 333 (haber); Capital 2 000 000 (haber); Documentos por pagar 500 000 (haber); Proveedores 600 000 (haber); Deudores por venta (neto) 1 250 000 (debe).",
+    "ie": ["/ecep/eb-contabilidad-tp/q/2017-15.webp"]
+  },
+  {
+    "id": "tcn-2017-16",
+    "y": 2017,
+    "n": 16,
+    "a": "proceso-contable",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-16.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones corresponde al resultado del ejercicio?",
+    "o": ["MM$8 500", "MM$-15 500", "MM$15 500", "MM$42 500"],
+    "pre": "El siguiente cuadro presenta el Balance del año 2015 de una empresa: Resultados de ventas 13 500; Arriendos Percibidos 12 000; Gastos Generales 11 000; Sueldos 6 000; Resultado (por determinar).",
+    "ie": ["/ecep/eb-contabilidad-tp/q/2017-16.webp"]
+  },
+  {
+    "id": "tcn-2017-17",
+    "y": 2017,
+    "n": 17,
+    "a": "proceso-contable",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-17.webp"],
+    "v": "ok",
+    "s": "Considerando los datos presentados, ¿qué utilidad tiene la empresa antes de impuesto?",
+    "o": ["MM$9 945 962", "MM$10 066 512", "MM$10 227 600", "MM$10 348 150"],
+    "pre": "Una empresa presenta el siguiente cuadro de Estado de Resultados (MM$): Ventas netas 87 469 645; Costos de ventas 67 648 916; Utilidad bruta 19 820 729; Participación de los trabajadores 843 694, Gastos de ventas 3 370 912, Gastos de administración 5 340 631 (gastos de operación 9 555 237); Utilidad de operación 10 265 492; Gastos financieros 118 436; Ingresos financieros gravados 140 819; Ingresos financieros no gravados 60 275; Utilidad antes de impuesto (por determinar).",
+    "ie": ["/ecep/eb-contabilidad-tp/q/2017-17.webp"]
+  },
+  {
+    "id": "tcn-2017-18",
+    "y": 2017,
+    "n": 18,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-18.webp"],
+    "v": "ok",
+    "s": "Una empresa de alimentos ha efectuado las siguientes transacciones relativas a existencias:\n• Al comienzo del periodo, cuenta con 100 unidades valoradas a $100 por unidad.\n• En febrero, compra 100 unidades a $100 por unidad, con gastos de transporte y almacén que ascienden a $2 por unidad.\n• En marzo, vende 150 unidades, a $170 por unidad.\n• En julio, compra 200 unidades a $103 por unidad, ya incluidos los gastos de transporte.\n• En septiembre, vende 100 unidades a $190 por unidad.\n• En diciembre, compra 250 unidades a $110 por unidad, ya incluidos los gastos de transporte.\n\nSi la empresa utiliza el método FIFO para valorizar sus inventarios, ¿cuál es el valor de sus existencias al final del año?",
+    "o": ["$41 600", "$42 000", "$42 950", "$44 000"]
+  },
+  {
+    "id": "tcn-2017-19",
+    "y": 2017,
+    "n": 19,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-19.webp"],
+    "v": "ok",
+    "s": "El modelo de Cantidad Económica de Pedido (CEP) es una herramienta que se usa para determinar el monto óptimo de pedido para un producto de inventario, considerando los costos financieros y de operación; busca definir el monto de pedido minimizando los costos de inventario de la empresa.\n\nConsiderando las características descritas, ¿en qué supuesto se basa este modelo para funcionar?",
+    "o": [
+      "Existe quiebre de stock.",
+      "Se conoce el tiempo de espera.",
+      "Se producen descuentos por volumen.",
+      "Se produce justo a tiempo (just in time)."
+    ]
+  },
+  {
+    "id": "tcn-2017-20",
+    "y": 2017,
+    "n": 20,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-20.webp"],
+    "v": "ok",
+    "s": "Una empresa cuyo giro es el desarrollo de servicios y programas informáticos, debe decidir el método de depreciación que, de acuerdo con la Ley sobre Impuestos a la Renta (LIR), aplicará a sus activos fijos.\n\n¿Qué método de depreciación debe utilizar la empresa para los computadores personales?",
+    "o": ["Lineal.", "Acelerada.", "Reducción de saldos.", "Por saldos decrecientes."]
+  },
+  {
+    "id": "tcn-2017-21",
+    "y": 2017,
+    "n": 21,
+    "a": "proceso-contable",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-21.webp"],
+    "v": "ok",
+    "s": "De acuerdo con el balance anterior, ¿cuál es el capital de trabajo neto del año 2015?",
+    "o": ["MM$800", "MM$12 285", "MM$44 840", "MM$57 925"],
+    "pre": "Un contador realiza el Balance Clasificado de una empresa, el que tiene la siguiente estructura de activos y pasivos (SVS, estado de situación financiera clasificado, MM$): Activos corrientes totales 2015: 66 900, 2014: 66 100. Pasivos corrientes totales 2015: 8 975, 2014: 21 260.",
+    "ie": ["/ecep/eb-contabilidad-tp/q/2017-21.webp"]
+  },
+  {
+    "id": "tcn-2017-22",
+    "y": 2017,
+    "n": 22,
+    "a": "proceso-contable",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-22.webp"],
+    "v": "ok",
+    "s": "Considerando los datos presentados en el balance, ¿cuál es el capital de trabajo neto de la empresa del año 1?",
+    "o": ["M$ -55", "M$ -355", "M$ -375", "M$ -1 031"],
+    "pre": "En el siguiente cuadro se presenta el balance correspondiente al día 31 de diciembre del último ejercicio económico de una empresa (en miles de pesos): Activo circulante (Mercaderías 450, Clientes 300, Clientes efectos comerciales a cobrar 200, Caja 6, Bancos cuenta corriente 95); Pasivo circulante (Proveedores 560, Proveedores efectos comerciales a pagar 500, Acreedores por prestación de servicios 3, Hacienda pública acreedora 8, Organismo de la seguridad social acreedor 15, Deudas a corto plazo con entidades de crédito 20).",
+    "ie": ["/ecep/eb-contabilidad-tp/q/2017-22.webp"]
+  },
+  {
+    "id": "tcn-2017-23",
+    "y": 2017,
+    "n": 23,
+    "a": "proceso-contable",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-23.webp"],
+    "v": "ok",
+    "s": "Considerando el esquema anterior, ¿cómo se expresa el capital de trabajo neto de la empresa?",
+    "o": [
+      "Es igual al capital menos el pasivo circulante, obteniendo un capital de trabajo neto negativo.",
+      "Es igual al activo circulante menos el activo fijo, obteniendo un capital de trabajo neto negativo.",
+      "Es igual al activo circulante menos el pasivo circulante, obteniendo un capital de trabajo neto negativo.",
+      "Es igual al activo circulante menos el pasivo de largo plazo, obteniendo un capital de trabajo neto positivo."
+    ],
+    "pre": "Observe el siguiente esquema de la estructura financiera de una empresa que muestra proporcionalmente las cuentas: el activo circulante es una porción pequeña del activo total, y el pasivo circulante es una porción grande del pasivo total.",
+    "ie": ["/ecep/eb-contabilidad-tp/q/2017-23.webp"]
+  },
+  {
+    "id": "tcn-2017-24",
+    "y": 2017,
+    "n": 24,
+    "a": "proceso-contable",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-24.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el valor del índice de razón corriente de las dos empresas?",
+    "o": [
+      "Empresa A: 0,50 y Empresa B: 2,00",
+      "Empresa A: 1,25 y Empresa B: 1,67",
+      "Empresa A: 0,83 y Empresa B: 2,00",
+      "Empresa A: 0,8 y Empresa B: 0,6"
+    ],
+    "pre": "En el siguiente cuadro se encuentra información de las cuentas del balance de dos empresas (MM$): Activo circulante A 5 000, B 10 000; Activo fijo A 10 000, B 5 000; Pasivo circulante A 4 000, B 6 000; Pasivo fijo A 6 000, B 5 000; Patrimonio A 5 000, B 4 000.",
+    "ie": ["/ecep/eb-contabilidad-tp/q/2017-24.webp"]
+  },
+  {
+    "id": "tcn-2017-25",
+    "y": 2017,
+    "n": 25,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-25.webp"],
+    "v": "ok",
+    "s": "Una empresa vendió mercaderías por un monto total de $3 000 000 más IVA. El cliente le cancela esta operación con tres cheques de cantidades iguales, uno al contado y los otros a 30 y 60 días, respectivamente.\n\n¿A qué registro contable corresponde esta transacción comercial?",
+    "o": [
+      "Ventas al crédito.",
+      "Pago de créditos.",
+      "Distribución de clientes.",
+      "Distribución de las ventas."
+    ]
+  },
+  {
+    "id": "tcn-2017-26",
+    "y": 2017,
+    "n": 26,
+    "a": "proceso-contable",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-26.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tcn-2017-27",
+    "y": 2017,
+    "n": 27,
+    "a": "proceso-contable",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-27.webp"],
+    "v": "ok",
+    "s": "¿Qué información le faltó registrar al contador en el asiento contable anterior?",
+    "o": [
+      "Las mercaderías.",
+      "El IVA de las ventas.",
+      "Los clientes por venta.",
+      "El pago de la factura."
+    ],
+    "pre": "Un empresa realiza el registro de una venta por 2 millones de pesos, la que corresponde a un cliente cuyo crédito otorgado es pago al contado a 60 días. El contador realiza el siguiente asiento contable: Ventas al crédito 2 000 000 (debe) a Ventas 2 000 000 (haber). Glosa: fecha XX, por ventas al crédito de cliente XX.",
+    "ie": ["/ecep/eb-contabilidad-tp/q/2017-27.webp"]
+  },
+  {
+    "id": "tcn-2017-28",
+    "y": 2017,
+    "n": 28,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-28.webp"],
+    "v": "ok",
+    "s": "Una empresa decide realizar las operaciones de cesión de derecho a terceros de los créditos originados por facturas (factoring). Para ello, emite una factura con las siguientes características:\n• Vigente\n• Timbrada por SII\n• Presenta una cuarta copia con característica «cedible»\n• Indica el nombre\n• Indica el RUT, fecha y recinto\n\nConsiderando el listado anterior, ¿qué requisito le falta a la factura para que la empresa pueda realizar dicha operación?",
+    "o": [
+      "Contar con la firma del cliente.",
+      "Estar timbrada por un Notario Público.",
+      "Presentar el detalle exacto de los montos.",
+      "Contar con una copia de la notificación de cesión de derechos."
+    ]
+  },
+  {
+    "id": "tcn-2017-29",
+    "y": 2017,
+    "n": 29,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-29.webp"],
+    "v": "ok",
+    "s": "En un contrato de trabajo, ¿cuál de los siguientes datos es indispensable para individualizar al trabajador?",
+    "o": [
+      "Cargas familiares.",
+      "Fecha de ingreso al trabajo.",
+      "Título profesional y años de estudio.",
+      "Instituciones previsionales y de salud."
+    ]
+  },
+  {
+    "id": "tcn-2017-30",
+    "y": 2017,
+    "n": 30,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-30.webp"],
+    "v": "ok",
+    "s": "Una persona ingresa a una empresa con un contrato con plazo indefinido. De acuerdo con la normativa vigente, ¿cuántos días corridos tiene el empleador para entregarle la copia del contrato desde el inicio de la prestación?",
+    "o": ["2 días.", "5 días.", "15 días.", "30 días."]
+  },
+  {
+    "id": "tcn-2017-31",
+    "y": 2017,
+    "n": 31,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-31.webp"],
+    "v": "ok",
+    "s": "¿En cuál de las siguientes situaciones una trabajadora, que actualmente presta servicios a honorarios, está obligada a cotizar para accidentes?",
+    "o": [
+      "Si tiene 50 años de edad o más.",
+      "Si está acogida a pensión de invalidez total.",
+      "Si pertenece al Instituto de Previsión Social.",
+      "Si su renta anual es mayor al ingreso mínimo mensual."
+    ]
+  },
+  {
+    "id": "tcn-2017-32",
+    "y": 2017,
+    "n": 32,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-32.webp"],
+    "v": "ok",
+    "s": "Un operario de la construcción gana el sueldo mínimo, equivalente a $250 000. Para calcular la liquidación de sueldo de junio 2016, se sabe que los descuentos son: AFP 12,5 %; Salud 7 %; Atrasos $5 000.\n\n¿Cuánto corresponde pagar al trabajador como remuneración líquida ese mes?",
+    "o": ["$196 250", "$201 250", "$213 750", "$227 500"]
+  },
+  {
+    "id": "tcn-2017-33",
+    "y": 2017,
+    "n": 33,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-33.webp"],
+    "v": "ok",
+    "s": "Un trabajador percibe una renta imponible mensual de $400 000, paga leyes sociales equivalentes a 12 % en AFP, 7 % en Salud y 2 % en Seguro Social. Para los efectos, se considera el mes de trabajo equivalente a 30 días.\n\nConsiderando que el trabajador faltó dos días en el mes de mayo, ¿cuánto corresponde pagar en leyes sociales para ese mes?",
+    "o": ["$70 933", "$76 000", "$78 400", "$84 000"]
+  },
+  {
+    "id": "tcn-2017-34",
+    "y": 2017,
+    "n": 34,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-34.webp"],
+    "v": "ok",
+    "s": "Un trabajador tiene un contrato por 3 meses con un sueldo base mensual de $450 000 como ayudante contable. En su segundo mes de trabajo, quiere saber cuál es el monto bruto que le pagarán por las cinco horas trabajadas fuera de su horario, las últimas semanas del mes de enero.\n\nEn la liquidación de sueldo de enero, ¿qué monto debe recibir el trabajador por concepto de horas extras?",
+    "o": ["$12 500", "$15 563", "$17 500", "$18 750"]
+  },
+  {
+    "id": "tcn-2017-35",
+    "y": 2017,
+    "n": 35,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-35.webp"],
+    "v": "ok",
+    "s": "Un empleador presentó los siguientes antecedentes ante la Inspección del Trabajo, para ratificar el finiquito del trabajador:\n• Cédula de Identidad\n• Proyecto de finiquito\n• Contrato de trabajo\n• Liquidación de sueldo del mes anterior\n\nEn la institución le señalan que los antecedentes están incompletos, por lo que no puede finalizar el trámite.\n\n¿Qué certificado del trabajador le faltó presentar al empleador?",
+    "o": [
+      "De antecedentes.",
+      "Del seguro de cesantía.",
+      "De cotizaciones previsionales.",
+      "Del seguro contra accidentes."
+    ]
+  },
+  {
+    "id": "tcn-2017-36",
+    "y": 2017,
+    "n": 36,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-36.webp"],
+    "v": "ok",
+    "s": "Se dio término al contrato de un trabajador porque la empresa está en reestructuración.\nPara calcular su finiquito se deben considerar los siguientes datos:\n• Remuneración mes de mayo 2016: $500 000\n• Inicio contrato: 01 de noviembre de 2014\n• Término de contrato: 31 de mayo del 2016\n\nConsiderando la información entregada, ¿cuánto se debe pagar al trabajador por concepto de años de servicio?",
+    "o": ["$500 000", "$1 000 000", "$1 500 000", "$2 000 000"]
+  },
+  {
+    "id": "tcn-2017-37",
+    "y": 2017,
+    "n": 37,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-37.webp"],
+    "v": "ok",
+    "s": "Un trabajador recibe una remuneración bruta de $525 000 y tiene un feriado acumulado a la fecha de 8 días. Se considera como factor para el cálculo del feriado el 1,75.\n\nDe acuerdo con la normativa vigente, ¿qué monto recibiría el trabajador si presenta a fin de mes su renuncia voluntaria?",
+    "o": ["$245 000", "$ 525 000", "$ 770 000", "$ 918 750"]
+  },
+  {
+    "id": "tcn-2017-38",
+    "y": 2017,
+    "n": 38,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-38.webp"],
+    "v": "ok",
+    "s": "De acuerdo con lo solicitado por el Servicio de Impuestos Internos, ¿qué requisito debe cumplir una empresa para emitir facturación electrónica?",
+    "o": [
+      "Contar con patente municipal.",
+      "Estar inscrita en el Registro de Comercio.",
+      "Tener certificado de la Superintendencia de Valores.",
+      "Poseer la calidad de contribuyente de Primera Categoría."
+    ]
+  },
+  {
+    "id": "tcn-2017-39",
+    "y": 2017,
+    "n": 39,
+    "a": "proceso-contable",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-39.webp"],
+    "v": "ok",
+    "s": "Para que una empresa pueda solicitar la devolución del IVA por activo fijo, ¿por cuántos meses consecutivos debe haber sido arrastrado el remanente?",
+    "o": ["5 meses.", "6 meses.", "7 meses.", "8 meses."]
+  },
+  {
+    "id": "tcn-2017-40",
+    "y": 2017,
+    "n": 40,
+    "a": "proceso-contable",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-40.webp"],
+    "v": "ok",
+    "s": "Considerando los datos presentados, ¿qué monto debe pagar la empresa en impuestos ese mes?",
+    "o": ["$10 480", "$11 040", "$14 560", "$14 840"],
+    "pre": "Para realizar la declaración mensual de impuestos de septiembre, una empresa entrega los siguientes documentos sujetos al Impuesto al Valor Agregado (IVA): Facturas de ventas: 14 facturas, ventas netas 14 000, IVA 2 660, total 16 660. Facturas de compras: 16 facturas, compras netas 10 000, IVA 1 900, total 11 900. Además, informa que se han cancelado honorarios por un total de $110 000, impuestos incluidos, declarando un pago previsional mensual de 2 %.",
+    "ie": ["/ecep/eb-contabilidad-tp/q/2017-40.webp"]
+  },
+  {
+    "id": "tcn-2017-41",
+    "y": 2017,
+    "n": 41,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-41.webp"],
+    "v": "ok",
+    "s": "Una persona decide crear una empresa en el rubro de compra y venta de máquinas y equipos, la que tributará en 1ª Categoría con contabilidad completa. Asumirá la forma jurídica de empresa individual de responsabilidad limitada (EIRL). Para realizar el trámite de inicio de actividades y obtención de rol único tributario (RUT) en el SII, presenta los siguientes antecedentes:\n• Formulario 4415 en el cual va el código de actividad económica, entre otros datos.\n• Escritura notarial de constitución de la EIRL.\n• Publicación en el Diario Oficial de la EIRL.\n• Inscripción en el Conservador de la EIRL.\n\nAdemás de estos documentos, ¿qué le faltó acreditar a esta persona para realizar el trámite de obtención de RUT e inicio de actividades?",
+    "o": ["Giro.", "Patente.", "Domicilio.", "Actividad económica."]
+  },
+  {
+    "id": "tcn-2017-42",
+    "y": 2017,
+    "n": 42,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-42.webp"],
+    "v": "ok",
+    "s": "Una señora abrió una librería en un sector cercano a un colegio, para lo cual constituyó una Empresa Individual de Responsabilidad Limitada (EIRL). Ella realizó los trámites de iniciación de actividades en la oficina del SII más cercana a su domicilio, hace una semana, presentando el formulario 4415 correctamente llenado, junto a la escritura notarial de constitución, publicación en el Diario Oficial e inscripción en el conservador.\n\n¿Qué trámite falta para que ella pueda solicitar el timbraje de documentos?",
+    "o": [
+      "Verificación del domicilio.",
+      "Inscripción en la Cámara de Comercio.",
+      "Obtención de patente municipal.",
+      "Solicitud de Rol Único Tributario."
+    ]
+  },
+  {
+    "id": "tcn-2017-43",
+    "y": 2017,
+    "n": 43,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-43.webp"],
+    "v": "ok",
+    "s": "Una empresa de elaboración de ropa deportiva fue declarada judicialmente en quiebra.\n\nDesde la perspectiva tributaria, ¿qué trámite se debe realizar para el cierre de la empresa?",
+    "o": [
+      "Declaración de término de giro.",
+      "Publicación de la resolución de quiebra.",
+      "Declaración de estado de insolvencia de giro.",
+      "Declaración de quiebra con continuidad de giro."
+    ]
+  },
+  {
+    "id": "tcn-2017-44",
+    "y": 2017,
+    "n": 44,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-44.webp"],
+    "v": "ok",
+    "s": "Una empresa compuesta por una persona natural, que no puede hacer el trámite de manera personal, solicita a un contador que presente los siguientes documentos para realizar su iniciación de actividades ante el Servicio de Impuestos Internos (SII):\n• Cédula Nacional de Identidad del contribuyente.\n• Poder del contribuyente al mandatario ante Notario u Oficial del Registro Civil.\n• Original o fotocopia autorizada ante Notario de la Cédula Nacional de Identidad del contribuyente.\n• Formulario 4415, completo y firmado.\n\n¿Qué documento falta presentar para finalizar la iniciación de actividades?",
+    "o": [
+      "Rol único tributario.",
+      "Cédula de identidad del mandatario.",
+      "Certificado para acreditar domicilio del mandatario.",
+      "Certificado de antecedentes del mandatario."
+    ]
+  },
+  {
+    "id": "tcn-2017-45",
+    "y": 2017,
+    "n": 45,
+    "a": "proyectos-empresa",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-45.webp"],
+    "v": "ok",
+    "s": "Una persona ha planificado crear una empresa en el rubro de compra y venta de máquinas y equipos. Ha realizado todos los trámites correspondientes al Servicio de Impuestos Internos (SII) y ahora debe obtener la patente municipal.\n\n¿Cuál de los siguientes documentos debe presentar para obtener la patente municipal?",
+    "o": [
+      "Inicio de actividades.",
+      "Rol Único Tributario.",
+      "Cédula de identidad del representante legal.",
+      "Facturas timbradas por el SII."
+    ]
+  },
+  {
+    "id": "tcn-2017-46",
+    "y": 2017,
+    "n": 46,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-46.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes enfermedades corresponde a una enfermedad profesional propia del trabajo de los/as docentes?",
+    "o": ["Silicosis.", "Disfonía.", "Dermatitis.", "Osteoartritis."]
+  },
+  {
+    "id": "tcn-2017-47",
+    "y": 2017,
+    "n": 47,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-47.webp"],
+    "v": "ok",
+    "s": "De acuerdo a la Norma 16.744, ¿en cuál de los siguientes casos un accidente de trayecto deja de considerarse como tal?",
+    "o": [
+      "Al circular en auto u otro medio de transporte particular.",
+      "Al tropezar o tener una caída al salir del domicilio rumbo al trabajo.",
+      "Al cambiar el camino habitual entre la casa y el trabajo, para realizar trámites personales.",
+      "Al acudir a un centro asistencial privado, antes que al centro asistencial determinado por institución de seguridad."
+    ]
+  },
+  {
+    "id": "tcn-2017-48",
+    "y": 2017,
+    "n": 48,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-48.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\n\nUn docente necesita crear un espacio virtual para interactuar con sus estudiantes y publicar materiales de manera inmediata, que les permita acceder a información o a recursos necesarios para realizar proyectos y actividades de aula; en el cual puedan intervenir enriqueciéndolo con elementos multimediales como videos, sonido, imágenes u otros.\n\n¿Cuál de las siguientes herramientas tecnológicas debería utilizar el docente para este propósito?",
+    "o": ["Blogs.", "Cloud.", "Flickr.", "MySpace."]
+  },
+  {
+    "id": "tcn-2017-49",
+    "y": 2017,
+    "n": 49,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-49.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
+    "o": [
+      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
+      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
+      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
+      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
+    ]
+  },
+  {
+    "id": "tcn-2017-50",
+    "y": 2017,
+    "n": 50,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-50.webp"],
+    "v": "ok",
+    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es <u>más apropiado</u> para evaluar el desempeño de los estudiantes?",
+    "o": ["Rúbrica.", "Pauta de cotejo.", "Escala de apreciación.", "Portafolio de evidencias."]
+  },
+  {
+    "id": "tcn-2017-51",
+    "y": 2017,
+    "n": 51,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-51.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción:\n\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.\n\n¿A qué fuente de energía se refiere la descripción anterior?",
+    "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."]
+  },
+  {
+    "id": "tcn-2017-52",
+    "y": 2017,
+    "n": 52,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-52.webp"],
+    "v": "ok",
+    "s": "¿Qué opción refiere correctamente a la naturaleza y destino de los <u>residuos industriales</u>?",
+    "o": [
+      "Son elementos tóxicos que no pueden ser eliminados o valorizados.",
+      "Son elementos inorgánicos que no permiten ser tratados por la propia industria.",
+      "Son elementos inertes que no pueden ser desechados por el establecimiento industrial.",
+      "Son elementos sólidos o líquidos que no se tratan en el mismo establecimiento industrial."
+    ]
+  },
+  {
+    "id": "tcn-2017-53",
+    "y": 2017,
+    "n": 53,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-53.webp"],
+    "v": "ok",
+    "s": "Con el fin de evitar riesgos eléctricos, ¿qué medida preventiva es factible de considerar, antes de utilizar un proyector en clases?",
+    "o": [
+      "Realizar limpieza de enchufes en cada clase.",
+      "Evitar usar el equipo en presencia de agua y humedad.",
+      "Ordenar los materiales como alargadores clasificados en armarios o estanterías.",
+      "Comprobar que los interruptores automáticos estén en buen estado en el tablero."
+    ]
+  },
+  {
+    "id": "tcn-2017-54",
+    "y": 2017,
+    "n": 54,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-54.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción de una señal de seguridad:\n\nForma circular con fondo de color azul, los bordes y pictograma de color blanco.\n\n¿A qué tipo de señal de seguridad alude la descripción anterior?",
+    "o": ["Peligro.", "Obligación.", "Prohibición.", "Advertencia."]
+  },
+  {
+    "id": "tcn-2017-55",
+    "y": 2017,
+    "n": 55,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-55.webp"],
+    "v": "ok",
+    "s": "¿Qué alternativa indica una fuente primaria de información?",
+    "o": ["Leychile.cl", "Blogspot.cl", "Wikipedia.org", "SlideShare.net"]
+  },
+  {
+    "id": "tcn-2017-56",
+    "y": 2017,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-56.webp"],
+    "v": "ok",
+    "s": "En los Planes y Programas de la Formación Diferenciada Técnico Profesional, ¿qué opción presenta correctamente los elementos que componen la estructura de un módulo de la especialidad?",
+    "o": [
+      "Introducción del módulo, objetivos de aprendizaje, criterios de evaluación, perfil de Egreso y bibliografía.",
+      "Introducción del módulo, contexto laboral de la especialidad, criterios de evaluación, perfil de egreso, y descripción de las menciones.",
+      "Introducción del módulo, proyecto curricular, criterios de evaluación, planificaciones de aula y estándares indicativos de desempeño.",
+      "Introducción del módulo, aprendizaje esperado, criterios de evaluación, actividades de aprendizaje, actividades de evaluación, bibliografía y sitios web."
+    ]
+  },
+  {
+    "id": "tcn-2017-57",
+    "y": 2017,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-57.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la Gestión e Implementación del currículum del Mineduc, ¿cuál de las siguientes acciones, realizadas por el docente, ocurre a un nivel micro de desarrollo curricular?",
+    "o": [
+      "Implementación del PME.",
+      "Contextualización didáctica.",
+      "Diseño de módulos de aprendizaje.",
+      "Colaboración en definiciones del PEI."
+    ]
+  },
+  {
+    "id": "tcn-2017-58",
+    "y": 2017,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-58.webp"],
+    "v": "ok",
+    "s": "En la educación técnico profesional, ¿cuál de las siguientes estrategias metodológicas permite abordar de manera <u>más directa</u> objetivos de aprendizaje procedimentales?",
+    "o": [
+      "Juegos de roles.",
+      "Salida a terreno.",
+      "Demostración guiada.",
+      "Resolución de problemas."
+    ]
+  },
+  {
+    "id": "tcn-2017-59",
+    "y": 2017,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-59.webp"],
+    "v": "ok",
+    "s": "Un docente técnico profesional ha terminado con el diseño de las actividades de una unidad de aprendizaje. A continuación, para el diseño de la actividad de evaluación, ha determinado cuáles son los criterios de evaluación del aprendizaje que va a evaluar. De acuerdo con las Orientaciones para la Gestión e Implementación del curriculum del Mineduc, ¿qué debería realizar a continuación?",
+    "o": [
+      "Definir la actividad.",
+      "Elaborar los indicadores.",
+      "Seleccionar el instrumento.",
+      "Seleccionar la estrategia o técnica."
+    ]
+  },
+  {
+    "id": "tcn-2017-60",
+    "y": 2017,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-contabilidad-tp/q/2017-60.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el propósito principal de los «Concursos de Fortalecimiento y Articulación de la Educación Técnico Profesional», organizados por el Ministerio de Educación?",
+    "o": [
+      "Limitar la oferta de especialidades de los liceos a las necesidades del contexto.",
+      "Regular la tasa de titulación en los liceos técnicos-profesionales, para ajustarse a la oferta laboral.",
+      "Vincular el currículum de las especialidades con las necesidades de capital humano del sector productivo.",
+      "Promover la continuidad de estudios de los egresados de liceos técnicos profesionales en instituciones de educación superior."
+    ]
+  }
+]

@@ -52,6 +52,14 @@ export const EBS: EbsInfo[] = [
     prefijo: "mei",
     explicaciones: true,
   },
+  {
+    id: "contabilidad-tp",
+    slug: "contabilidad-tp",
+    prefijo: "tcn",
+    explicaciones: true,
+    avisoPruebas:
+      "Por ahora solo está cargada la prueba 2017. El resto de los años se agregará más adelante.",
+  },
   { id: "lenguaje-basica", slug: "lenguaje", prefijo: "ebl", explicaciones: true },
   { id: "matematica-basica", slug: "matematica", prefijo: "ebm", explicaciones: true },
   { id: "ciencias-basica", slug: "ciencias", prefijo: "ebc", explicaciones: true },

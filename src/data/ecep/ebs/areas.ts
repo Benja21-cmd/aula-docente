@@ -3206,6 +3206,133 @@ const ejesEspecial = (t: TemarioEspecial): Area[] => [
     temario: [{ titulo: `Dominio 2.2 · ${t.tituloEstrategias}`, items: t.estrategias }],
   },
 ];
+
+AREAS_EBS["contabilidad-tp"] = [
+  {
+    id: "proceso-contable",
+    nombre: "Proceso contable",
+    corto: "Proceso contable",
+    descripcion:
+      "Plan de cuentas, registro de operaciones, tributación y administración contable de recursos humanos: desde el asiento hasta la declaración de impuestos.",
+    hue: 250,
+    icono: "calculator",
+    temario: [
+      {
+        titulo: "Dominio 1.1 · Plan de cuentas",
+        items: [
+          "Aplicar la dinámica de la ecuación contable y el principio de partida doble en un plan de cuentas.",
+          "Identificar cambios que se deben realizar a un plan de cuentas según las necesidades de la operación de la empresa.",
+          "Identificar las orientaciones contenidas en un Manual de Cuentas, de acuerdo con orientaciones de las NIIF.",
+          "Identificar cuentas de activo, pasivo, de resultado y de patrimonio, de acuerdo con sus características y orientaciones de las NIIF.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.2 · Registro de operaciones contables",
+        items: [
+          "Identificar procedimiento y/o información necesaria para la realización del asiento de apertura del año de una empresa.",
+          "Identificar información contable en una conciliación bancaria.",
+          "Identificar procedimiento y/o información necesaria para la realización del asiento de cierre o término de giro.",
+          "Identificar procedimiento de operaciones contables de ventas y/o centralizaciones.",
+          "Aplicar procedimientos para la valorización de inventario, o para el control de inventario, de acuerdo con las NIIF.",
+          "Aplicar procedimientos para la valorización de activos fijos de acuerdo con un tipo de depreciación.",
+          "Identificar características de los tipos de depreciación (lineal o acelerada).",
+          "Identificar información contenida en el libro mayor.",
+          "Evaluar la consistencia de la información entre libro diario y libro mayor.",
+          "Identificar los trámites y/o documentación necesarios para las compras al crédito o compras al contado.",
+          "Calcular operaciones contables de crédito o cobranza considerando intereses, intereses de mora y/o plazos según corresponda.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.3 · Tributación",
+        items: [
+          "Identificar los trámites fiscales necesarios para la declaración y pago de impuestos según el Código Tributario y el Servicio de Impuestos Internos (SII).",
+          "Calcular PPM y/o IVA a pagar por una empresa según lo establecido por el Código Tributario y el SII en una situación dada.",
+          "Identificar información que debe estar contenida y/o cálculos a realizar en la declaración de impuestos, utilizando el formulario 29 del SII.",
+          "Identificar información que debe estar contenida y/o los cálculos a realizar en la declaración de impuestos utilizando el formulario 22 del SII.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.4 · Administración contable de recursos humanos",
+        items: [
+          "Identificar información indispensable en un contrato de trabajo.",
+          "Calcular remuneraciones, leyes sociales, horas extraordinarias y finiquitos según la normativa laboral vigente.",
+          "Identificar trámites y documentación asociados al término de la relación laboral.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "proyectos-empresa",
+    nombre: "Proyectos de empresa",
+    corto: "Proyectos",
+    descripcion:
+      "Formalización de una empresa ante el SII y la municipalidad, y flujo de caja de corto y largo plazo para evaluar un proyecto.",
+    hue: 25,
+    icono: "briefcase",
+    temario: [
+      {
+        titulo: "Dominio 2.1 · Formalización de proyecto empresa",
+        items: [
+          "Identificar los trámites y la documentación necesarios para la obtención del RUT e inicio de actividades ante el SII.",
+          "Identificar los trámites necesarios para la obtención de la patente municipal y el timbraje de documentos.",
+        ],
+      },
+      {
+        titulo: "Dominio 2.2 y 2.3 · Flujo de caja de corto y de largo plazo",
+        items: [
+          "Elaborar y analizar flujos de caja de corto y de largo plazo para la evaluación de un proyecto de empresa.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "atencion-clientes",
+    nombre: "Atención de clientes",
+    corto: "Clientes",
+    descripcion: "Atención de clientes internos y externos de una empresa.",
+    hue: 180,
+    icono: "users",
+    temario: [
+      {
+        titulo: "Dominio 3.1 · Atención de clientes internos y externos",
+        items: [
+          "Identificar estrategias y protocolos de atención de clientes internos y externos.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "sustentabilidad-tic",
+    nombre: "Sustentabilidad, seguridad y TIC",
+    corto: "Sustentabilidad",
+    descripcion:
+      "Sustentabilidad ambiental, seguridad y disposición al trabajo, y uso de tecnologías de la información en la especialidad de Contabilidad.",
+    hue: 140,
+    icono: "shield",
+    temario: [
+      {
+        titulo: "Dominio 4.1 · Sustentabilidad ambiental en la especialidad",
+        items: [
+          "Identificar fuentes de energía y manejo de residuos industriales en el contexto de la especialidad.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.2 · Disposición al trabajo en la especialidad",
+        items: [
+          "Identificar medidas de prevención de riesgos y señalética de seguridad propias del trabajo contable y de oficina.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.3 · Uso de TIC en la especialidad",
+        items: [
+          "Identificar herramientas tecnológicas y fuentes de información pertinentes a la especialidad.",
+        ],
+      },
+    ],
+  },
+  ENSENANZA("Contabilidad"),
+];
+
 for (const [id, temario] of Object.entries(TEMARIOS_ESPECIAL)) {
   AREAS_EBS[id] = ejesEspecial(temario);
 }
