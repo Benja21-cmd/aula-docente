@@ -972,14 +972,12 @@
     "y": 2018,
     "n": 8,
     "a": "analisis-muestras",
-    "m": "h",
+    "m": "t",
     "c": 2,
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-08.webp"],
     "v": "ok",
-    "s": "¿A qué método de separación corresponde la descripción anterior?",
+    "s": "Lea la siguiente descripción y responda.\n\n«Permite separar dos líquidos no miscibles o un sólido de un líquido, aprovechando sus diferentes densidades y mediante el uso de la fuerza de gravedad».\n\n¿A qué método de separación corresponde la descripción anterior?",
     "o": ["Flotación.", "Levigación.", "Decantación.", "Centrifugación."],
-    "pre": "Lea la siguiente descripción y responda.\n\n«Permite separar dos líquidos no miscibles o un sólido de un líquido, aprovechando sus diferentes densidades y mediante el uso de la fuerza de gravedad».",
-    "ie": ["/ecep/eb-quimica-industrial-tp/f/2018-08.webp"],
     "g": "tqi-r2017-08",
     "rep": [2017, 2018]
   },
@@ -1074,10 +1072,8 @@
     "c": 0,
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-14.webp"],
     "v": "ok",
-    "s": "¿Qué tipo de bomba se debe utilizar en estos casos?",
+    "s": "Lea el siguiente texto y responda.\n\nPara el transporte de pulpas secas es habitual contar con tanques en sumideros abiertos, donde la carcasa de la bomba queda montada directamente sobre la parte inferior del tanque.\n\n¿Qué tipo de bomba se debe utilizar en estos casos?",
     "o": ["Vertical.", "Horizontal.", "Sumergible.", "Vertical de sumidero."],
-    "pre": "Lea el siguiente texto y responda.\n\nPara el transporte de pulpas secas es habitual contar con tanques en sumideros abiertos, donde la carcasa de la bomba queda montada directamente sobre la parte inferior del tanque.",
-    "ie": ["/ecep/eb-quimica-industrial-tp/f/2018-14.webp"],
     "g": "tqi-r2017-14",
     "rep": [2017, 2018]
   },
@@ -1409,10 +1405,8 @@
     "c": 1,
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-35.webp"],
     "v": "ok",
-    "s": "En relación con el control de materias primas, ¿a qué muestreo aleatorio se refiere la frase anterior?",
+    "s": "Lea la siguiente frase y responda.\n\n«El primer individuo se extrae al azar y a partir de este se elige a intervalos constantes el resto».\n\nEn relación con el control de materias primas, ¿a qué muestreo aleatorio se refiere la frase anterior?",
     "o": ["Simple.", "Sistemático.", "Estratificado.", "Conglomerado."],
-    "pre": "Lea la siguiente frase y responda.\n\n«El primer individuo se extrae al azar y a partir de este se elige a intervalos constantes el resto».",
-    "ie": ["/ecep/eb-quimica-industrial-tp/f/2018-35.webp"],
     "g": "tqi-r2017-35",
     "rep": [2017, 2018]
   },
@@ -1422,7 +1416,7 @@
     "n": 36,
     "a": "analisis-muestras",
     "m": "t",
-    "c": 0,
+    "c": 1,
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-36.webp"],
     "v": "ok",
     "s": "Una hoja de seguridad (HDS) proporciona información básica acerca de un material o sustancia química determinada. ¿Qué aspecto no se considera indispensable en una HSD para materiales?",
@@ -1501,10 +1495,8 @@
     "c": 3,
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-41.webp"],
     "v": "ok",
-    "s": "¿Qué característica del polietileno se destaca en la descripción anterior?",
-    "o": ["Natural.", "Elastómero.", "Termorígido.", "Termoplástico."],
-    "pre": "El polietileno es un polímero sólido de color blanco y translúcido. A las temperaturas ordinarias es tenaz y flexible. A medida que aumenta la temperatura, el sólido va haciéndose más blando y, finalmente, se funde a unos 110° C, transformándose en un líquido transparente. Si se reduce la temperatura por debajo de la normal, el sólido se hace más duro y más rígido.",
-    "ie": ["/ecep/eb-quimica-industrial-tp/f/2018-41.webp"]
+    "s": "El polietileno es un polímero sólido de color blanco y translúcido. A las temperaturas ordinarias es tenaz y flexible. A medida que aumenta la temperatura, el sólido va haciéndose más blando y, finalmente, se funde a unos 110° C, transformándose en un líquido transparente. Si se reduce la temperatura por debajo de la normal, el sólido se hace más duro y más rígido.\n\n¿Qué característica del polietileno se destaca en la descripción anterior?",
+    "o": ["Natural.", "Elastómero.", "Termorígido.", "Termoplástico."]
   },
   {
     "id": "tqi-2018-42",
@@ -1665,10 +1657,8 @@
     "c": 1,
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-51.webp"],
     "v": "ok",
-    "s": "¿A qué fuente de energía se refiere la descripción anterior?",
-    "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."],
-    "pre": "Lea la siguiente descripción:\n\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.",
-    "ie": ["/ecep/eb-quimica-industrial-tp/f/2018-51.webp"]
+    "s": "Lea la siguiente descripción:\n\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.\n\n¿A qué fuente de energía se refiere la descripción anterior?",
+    "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."]
   },
   {
     "id": "tqi-2018-52",
@@ -1759,15 +1749,13 @@
     "c": 2,
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-57.webp"],
     "v": "ok",
-    "s": "Un docente debe diseñar una actividad que le permita abordar este Objetivo Genérico, contextualizándola de la forma más real posible en alguna tarea propia de la especialidad.\n¿Cuál de las siguientes herramientas tecnológicas le permitirá cumplir con este propósito?",
+    "s": "Lea el siguiente Objetivo Genérico de la Formación Diferenciada Técnico Profesional:\n\n«Prevenir situaciones de riesgo y enfermedades ocupacionales, evaluando las condiciones del entorno del trabajo y utilizando los elementos de protección personal según la normativa correspondiente».\n\nUn docente debe diseñar una actividad que le permita abordar este Objetivo Genérico, contextualizándola de la forma más real posible en alguna tarea propia de la especialidad.\n¿Cuál de las siguientes herramientas tecnológicas le permitirá cumplir con este propósito?",
     "o": [
       "Conferencia web.",
       "Narración digital.",
       "Simulador virtual.",
       "Generador de mapa conceptual."
-    ],
-    "pre": "Lea el siguiente Objetivo Genérico de la Formación Diferenciada Técnico Profesional:\n\n«Prevenir situaciones de riesgo y enfermedades ocupacionales, evaluando las condiciones del entorno del trabajo y utilizando los elementos de protección personal según la normativa correspondiente».",
-    "ie": ["/ecep/eb-quimica-industrial-tp/f/2018-57.webp"]
+    ]
   },
   {
     "id": "tqi-2018-58",
