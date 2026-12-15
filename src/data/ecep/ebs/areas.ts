@@ -4828,6 +4828,549 @@ AREAS_EBS["acuicultura-tp"] = [
   },
 ];
 
+/** Ejes de Agropecuaria mención Vitivinícola (Educación Media Técnico Profesional): dominios del temario oficial 2026 del CPEIP. */
+AREAS_EBS["agropecuaria-vitivinicola-tp"] = [
+  {
+    id: "suelos-riego",
+    nombre: "Suelos y riego",
+    corto: "Suelos y riego",
+    descripcion:
+      "Diagnóstico y preparación de suelos para la producción de cultivos, requerimientos hídricos y técnicas de riego y drenaje.",
+    hue: 30,
+    icono: "flask",
+    temario: [
+      {
+        titulo: "Dominio 1.1 · Diagnósticos y usos de suelo",
+        items: [
+          "Interpretar resultados de análisis de suelo para determinar el tipo de suelo, sus características y posibles usos productivos.",
+          "Seleccionar el procedimiento adecuado de toma de muestras del suelo, para determinar sus características y posibles usos productivos.",
+          "Identificar las distintas propiedades del suelo (físicas, químicas y biológicas) y sus características principales.",
+          "Relacionar las propiedades del suelo (físicas, químicas y/o biológicas) con el efecto sobre el desarrollo y producción de cultivos y frutales.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.2 · Preparación de suelos para la producción de cultivos",
+        items: [
+          "Seleccionar el tipo de enmienda, abono o fertilizante y/o sus procedimientos y técnicas de aplicación, para preparar el suelo, considerando sus características y su uso productivo.",
+          "Identificar los procedimientos y técnicas de aplicación de enmiendas, abonos o fertilizantes en el suelo, de acuerdo con los requerimientos detectados.",
+          "Seleccionar prácticas de conservación o de mejoramiento de la calidad del suelo a utilizar durante la preparación de suelos, según condiciones edafoclimáticas.",
+          "Seleccionar el tipo de maquinaria a utilizar para la preparación del suelo, de acuerdo con el procedimiento a realizar (ej. arado, rastra, subsolador, etc.).",
+          "Reconocer las consecuencias que tienen las distintas configuraciones de terreno en el establecimiento de especies vegetales (suelo plano, camellones, curvas de nivel, terrazas) sobre la conservación del recurso suelo.",
+        ],
+      },
+      {
+        titulo: "Dominio 2.1 · Requerimientos hídricos",
+        items: [
+          "Determinar los requerimientos hídricos de un cultivo, considerando características edafoclimáticas.",
+          "Identificar instrumentos, técnicas y procedimientos para medir los requerimientos hídricos de la especie vegetal (bandejas de evapotranspiración, tensiómetro, entre otros).",
+        ],
+      },
+      {
+        titulo: "Dominio 2.2 · Técnicas de riego y drenaje",
+        items: [
+          "Identificar las condicionantes que justifican la elección de un determinado tipo de riego (gravitacional o tecnificado).",
+          "Reconocer los procedimientos y técnicas para efectuar riego gravitacional o riego tecnificado, de acuerdo con los requerimientos de la especie vegetal.",
+          "Identificar características del terreno que justifican la implementación de obras de drenaje.",
+          "Determinar las frecuencias de riego de acuerdo con las características edafoclimáticas y especies a cultivar.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "cultivo-reproduccion",
+    nombre: "Reproducción y manejo de cultivos",
+    corto: "Cultivos",
+    descripcion:
+      "Reproducción de especies vegetales, control fitosanitario, y técnicas de cultivo y cosecha de vides viníferas.",
+    hue: 100,
+    icono: "compass",
+    temario: [
+      {
+        titulo: "Dominio 3.1 · Procedimientos y técnicas de reproducción",
+        items: [
+          "Seleccionar el material y/o técnica de reproducción, considerando la especie vegetal, variedad, las condiciones edafoclimáticas y los objetivos de producción.",
+          "Distinguir las condiciones y/o manejos que debe cumplir el material vegetal para su recolección, propagación y/o almacenaje, según la técnica a utilizar, el tipo de especie y uso productivo.",
+          "Identificar las características que deben tener los sustratos y contenedores para la propagación de especies vegetales, según técnicas utilizadas.",
+          "Seleccionar los procedimientos señalados por la normativa vigente (por ejemplo, SAG) a aplicar en el proceso de reproducción vegetal.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.1 · Enfermedades, plagas y malezas",
+        items: [
+          "Relacionar síntomas, signos o daños en las especies vegetales con una determinada enfermedad, plaga y/o agente causal.",
+          "Reconocer los principales grupos de malezas que afectan a los cultivos o frutales (ej. anuales, bianuales, perennes, herbáceas, leñosas) y sus formas de reproducción.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 4.2 · Control y tratamiento de plagas, enfermedades y malezas en los cultivos de especies vegetales",
+        items: [
+          "Identificar estrategias de prevención de enfermedades de especies vegetales, según causas posibles, ciclo de la enfermedad y objetivo productivo.",
+          "Seleccionar el manejo de una plaga o enfermedad en especies vegetales, considerando su ciclo de vida (de la especie vegetal y del agente causal) y el nivel de daño económico para la producción (evitar, excluir, erradicar, proteger, MIP, entre otros).",
+          "Seleccionar métodos de control (ej. mecánico, químico), tipo de herbicidas (sistémicos, de contacto, suelo activo, presiembra, preemergencia, postemergencia, etc.) y equipos utilizados en el control de malezas.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 6.1 · Manejo de especies vegetales (frutales, hortalizas, cereales, entre otros)",
+        items: [
+          "Inferir información sobre el estado de los viñedos (requerimientos hídricos, nivel de clorofila, temperatura) a partir de reportes de sistemas de agricultura de precisión.",
+          "Identificar consecuencias de sobre fertilización o subfertilización en vides viníferas en cuanto a desarrollo vegetativo y/o reproductivo, según los productos de fertilización utilizados.",
+          "Relacionar los principios fisiológicos y del estado fenológico con la mejora de la calidad de las uvas viníferas que produce el déficit hídrico controlado.",
+          "Identificar las características de un sistema de conducción de vides determinado, por disposición de la canopia, exposición de la fruta, capacidad productiva, entre otras características.",
+          "Seleccionar un sistema de conducción de acuerdo con los objetivos productivos (cantidad y calidad de la composición de la uva) y variables ambientales (radiación y pendiente).",
+          "Seleccionar un tipo de poda de acuerdo con los resultados de un análisis de yema y otras variables, tales como: cantidad de frutas, momento de brotación, riesgo de heladas, cepa, entre otras.",
+          "Identificar características, acciones o procedimientos de los manejos en verde más frecuentes en vides viníferas para mejorar la producción.",
+          "Relacionar la maduración del racimo de vides viníferas con los cambios composicionales que ocurren en la baya y las técnicas de muestreo para su prospección.",
+          "Identificar los requerimientos climáticos de variedades de uva vinífera de mayor producción en el país, utilizando indicadores bioclimáticos como el índice de Winkler.",
+          "Determinar aspectos de la plantación de vides viníferas tales como el marco de plantación o la orientación cardinal y clon, según la sumatoria térmica, el sistema de conducción, tipo de suelo u otros factores relevantes.",
+          "Identificar aspectos sobre la zonificación vitícola o la denominación de origen de uvas y vinos, para la plantación de vides viníferas en Chile.",
+        ],
+      },
+      {
+        titulo: "Dominio 6.2 · Cuidado sanitario de vides viníferas",
+        items: [
+          "Seleccionar un producto de control fitosanitario para aplicar a un plantel, de acuerdo con su estado fenológico, la plaga o enfermedad, los impactos que tendrá en la producción (efectividad, carencia, entre otras), condiciones productivas (tradicionales u orgánicas) y condiciones climáticas.",
+          "Identificar signos o síntomas de plagas o enfermedades que pueden representar un riesgo económico para la producción vitivinícola nacional.",
+        ],
+      },
+      {
+        titulo: "Dominio 6.3 · Cosecha",
+        items: [
+          "Inferir características sensoriales de un vino terminado a partir de índices de madurez de racimos de uva (acidez, grados Brix, madurez fenólica y aromática).",
+          "Seleccionar acciones o procedimientos para optimizar una cosecha, considerando factores tales como las condiciones fitosanitarias, la estrategia de cosecha, adición de SO2, manejo de temperatura, aspectos logísticos, los objetivos de la producción o el tipo de uva.",
+          "Distinguir momentos para realizar una cosecha diferenciada de diferentes zonas dentro de un mismo cuartel de vides para vinificación (sectorización), con base en informes de agricultura de precisión.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "manejo-animal",
+    nombre: "Manejo y alimentación animal",
+    corto: "Manejo animal",
+    descripcion: "Aspectos básicos de manejos ganaderos y de nutrición y alimentación animal.",
+    hue: 20,
+    icono: "truck",
+    temario: [
+      {
+        titulo: "Dominio 5.1 · Manejos ganaderos",
+        items: [
+          "Seleccionar técnicas de contención o sujeción de acuerdo con la especie y al manejo a realizar.",
+          "Identificar métodos de marcaje animal de acuerdo con la especie e interés productivo.",
+          "Reconocer tipos de arreo, carga y traslado animal de acuerdo con especie y sistema de producción animal.",
+        ],
+      },
+      {
+        titulo: "Dominio 5.2 · Nutrición y alimentación",
+        items: [
+          "Identificar aspectos relevantes de la anatomía y fisiología digestiva de acuerdo con la especie (rumiantes, no rumiantes y aves) y su objetivo de producción.",
+          "Identificar el cálculo para la formulación de raciones de acuerdo con requerimientos proteicos y/o energéticos en base a insumos disponibles.",
+          "Reconocer el manejo de control y evolución del peso en especies animales de interés productivo.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "vinificacion",
+    nombre: "Elaboración de vinos",
+    corto: "Vinificación",
+    descripcion:
+      "Transporte y recepción de uvas, procesos de vinificación de tintos y blancos, y envasado, guarda y etiquetado de vinos.",
+    hue: 280,
+    icono: "flask",
+    temario: [
+      {
+        titulo: "Dominio 7.1 · Transporte y recepción de uvas",
+        items: [
+          "Identificar aspectos normados sobre el movimiento de uvas, por ejemplo, restricciones de movimiento entre zonas geográficas y condiciones del cubrimiento.",
+          "Identificar acciones o procedimientos que forman parte de protocolos de recepción de la vendimia en bodega (mediciones de grados Brix, densidad, pesaje, inspección visual, equipos de descarga, entre otras).",
+          "Calcular el grado alcohólico probable de una vendimia con base en resultados de mediciones de grados Brix realizadas en la recepción y rendimiento fermentativo de la levadura.",
+        ],
+      },
+      {
+        titulo: "Dominio 7.2 · Principales procesos de vinificación de tintos y blancos",
+        items: [
+          "Identificar características del funcionamiento general de maquinarias utilizadas en las operaciones del patio de recepción enológico (despalillado, molienda y prensado), considerando normativas de seguridad.",
+          "Determinar las diferencias entre operaciones de despalillado, molienda o prensado según tipo de vino a producir y características de la materia prima.",
+          "Identificar acciones o procedimientos de la preparación de levaduras para su inoculación en mostos y las consecuencias que podría generar en el vino, considerando normativas de seguridad.",
+          "Identificar acciones o procedimientos de algún tipo de fermentación especial (espumantes o rosé).",
+          "Identificar las propiedades fermentativas, tecnológicas y sensoriales de interés para la vinificación, de levaduras utilizadas en la fermentación de mostos (nativas, comerciales y sus respectivos subtipos).",
+          "Identificar los compuestos de interés enológico cuya extracción se debe potenciar mediante maceración prefermentativa o post fermentativa para obtener un vino con características determinadas.",
+          "Identificar los cambios en la composición de vinos tintos que producen los remontajes durante la fermentación alcohólica, dependiendo de las técnicas y tiempos utilizados.",
+          "Inferir información sobre el estado de la fermentación según los resultados de mediciones realizadas al mosto o vino en fermentación, tales como: densidad, temperatura, alcohol real, acidez volátil, azúcares reductores.",
+          "Relacionar la reducción de desviaciones sensoriales y de pérdidas de calidad producidas con el control de las condiciones ambientales durante una fermentación maloláctica.",
+          "Identificar acciones o procedimientos que forman parte de manejos de barricas para la crianza de vinos, tales como el control de condiciones ambientales, hidratación, trasiegos, sulfitados y relleno.",
+          "Identificar características (magnitud, velocidad de entrega, momento de uso y dosis referenciales) de productos alternativos a la barrica utilizados en la crianza de vinos.",
+          "Identificar los cambios fisicoquímicos en la composición de un vino que ocurren durante la crianza y que permiten obtener características sensoriales específicas en un vino terminado, dependiendo del origen de las maderas utilizadas.",
+          "Identificar procedimientos o acciones de los procesos de clarificación, estabilización, filtración y ósmosis inversa (eliminación de acidez volátil o de alcohol) de vinos, considerando los efectos de estos procesos en el vino y los riesgos de seguridad asociados.",
+          "Relacionar la obtención de determinados objetivos de clarificación en un vino con la acción y utilización de un agente clarificante.",
+          "Calcular la cantidad de producto (metabisulfito de potasio u otra fuente de sulfuroso) que se debe añadir al vino para corregir niveles de anhídrido sulfuroso, considerando las medidas de seguridad para su manipulación.",
+        ],
+      },
+      {
+        titulo: "Dominio 7.3 · Envasado, guarda y etiquetado de vinos",
+        items: [
+          "Identificar requerimientos ambientales de la guarda de vinos envasados.",
+          "Identificar problemas en la línea de envasado mediante la interpretación de resultados de análisis completos realizados al vino inmediatamente después de la primera filtración.",
+          "Distinguir información obligatoria de aquella que es opcional en el etiquetado de vinos, de acuerdo con la normativa vigente y los análisis de exportación.",
+          "Identificar parámetros de calidad del tapado de botellas de vino según el tipo de envase y tapón utilizado.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "genericas",
+    nombre: "Competencias genéricas",
+    corto: "Genéricas",
+    descripcion:
+      "Sustentabilidad ambiental, disposición al trabajo y uso de TIC en la especialidad de Agropecuaria mención Vitivinícola.",
+    hue: 60,
+    icono: "clipboard",
+    temario: [
+      {
+        titulo:
+          "Dominio 8.1 · Sustentabilidad ambiental en la especialidad de Agropecuaria mención Vitivinícola",
+        items: [
+          "Identificar principios y conceptos relativos a eficiencia energética y su aplicación en contextos laborales de su especialidad.",
+          "Identificar ejemplos de uso eficiente de recursos y materias primas en situaciones laborales de su especialidad.",
+          "Identificar buenas prácticas en el manejo de desechos y residuos en contextos laborales, evaluando el cumplimiento de protocolos y normativa ambiental, en la especialidad.",
+          "Reconocer prácticas sustentables en el contexto laboral de su especialidad y el impacto de su trabajo en el ámbito social y económico de su localidad.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 8.2 · Disposición al trabajo en la especialidad Agropecuaria mención Vitivinícola",
+        items: [
+          "Seleccionar acciones para orientar a sus estudiantes en el desarrollo de tareas prolijas y el cumplimiento de estándares de calidad en procesos propios de contextos laborales de la especialidad, de acuerdo con manuales, protocolos, orientaciones, normativas, legislación y otras fuentes pertinentes.",
+          "Identificar oportunidades de trabajo en equipo en contextos laborales que favorecen tareas, procesos, procedimientos o productos de su especialidad.",
+          "Identificar problemas que pueden tener sus estudiantes, en contextos laborales y productivos pertinentes a las funciones de la especialidad, orientando la búsqueda de alternativas o soluciones para resolverlos.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 8.3 · Uso de Tecnologías de la Información y la Comunicación-TIC en la especialidad Agropecuaria mención Vitivinícola",
+        items: [
+          "Seleccionar diversas herramientas tecnológicas pertinentes al objetivo de aprendizaje técnico en contextos laborales de su especialidad.",
+          "Seleccionar herramientas de colaboración y comunicación en línea, de acuerdo con el propósito definido, como coordinar el trabajo en equipo, intercambiar ideas, ejercitar, modelar actividades propias de contextos laborales, en la enseñanza-aprendizaje de su especialidad.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "ensenanza",
+    nombre: "Enseñanza-aprendizaje y currículum EMTP",
+    corto: "Enseñanza",
+    descripcion:
+      "Currículum de la EMTP, estrategias de enseñanza-aprendizaje y evaluación para el aprendizaje en la especialidad.",
+    hue: 320,
+    icono: "graduation",
+    temario: [
+      {
+        titulo:
+          "Dominio 9.1 · Currículum de EMTP en la especialidad de Agropecuaria mención Vitivinícola",
+        items: [
+          "Identificar en los instrumentos curriculares de la EMTP (Bases y Programas), sus fundamentos, conceptos básicos, estructura, componentes y funciones, en el marco de la enseñanza-aprendizaje de la especialidad.",
+          "Reconocer componentes del currículum a considerar en el diseño de la enseñanza (análisis didáctico) de los módulos de la especialidad.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 9.2 · Estrategias para la Enseñanza-Aprendizaje de la especialidad de Agropecuaria mención Vitivinícola",
+        items: [
+          "Seleccionar variadas estrategias para representar, modelar, organizar y explicar conocimientos y procedimientos en la enseñanza-aprendizaje de la especialidad, que favorezcan el desarrollo de competencias de los y las estudiantes.",
+          "Seleccionar estrategias metodológicas, actividades y/o procedimientos pertinentes a aprendizajes esperados de la especialidad.",
+          "Identificar conocimientos y habilidades previas para el logro de objetivos de aprendizaje de la especialidad.",
+          "Seleccionar estrategias pertinentes para que sus estudiantes conecten lo aprendido (conocimientos y habilidades) con nuevos aprendizajes de la especialidad.",
+          "Identificar errores comunes y dificultades recurrentes de sus estudiantes en el logro de aprendizajes específicos de la especialidad y seleccionar estrategias para abordarlas.",
+          "Reconocer en diversas interacciones pedagógicas, formas precisas y rigurosas de responder consultas, presentar conocimientos y procedimientos, utilizando los conceptos técnicos de la especialidad, de manera pertinente.",
+          "Seleccionar recursos pertinentes al logro de determinados objetivos de aprendizaje de la especialidad, para el desarrollo de competencias en sus estudiantes.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 9.3 · Evaluación para el aprendizaje EMTP en la especialidad de Agropecuaria mención Vitivinícola",
+        items: [
+          "Seleccionar actividades e instrumentos de evaluación para un determinado propósito y momento del proceso de enseñanza-aprendizaje de la especialidad.",
+          "Identificar criterios e indicadores de evaluación pertinentes para monitorear el logro de aprendizajes y retroalimentar a estudiantes de la especialidad.",
+          "Reconocer prácticas de retroalimentación pertinentes para el logro de aprendizajes específicos, de acuerdo con criterios y sus indicadores, en el marco de desarrollo de competencias en la especialidad.",
+          "Identificar, a partir de evidencia de evaluaciones, logros o aspectos por lograr de estudiantes frente a un determinado aprendizaje.",
+          "Seleccionar propuestas de ajustes al proceso de enseñanza-aprendizaje, coherentes con las evidencias de aprendizaje o resultados de evaluaciones en la especialidad.",
+          "Fundamentar ajustes al proceso de enseñanza-aprendizaje, en función de su pertinencia con las evidencias de resultados de evaluaciones, en un contexto específico de la especialidad.",
+        ],
+      },
+    ],
+  },
+];
+
+/** Ejes de Agropecuaria mención Pecuaria (Educación Media Técnico Profesional): dominios del temario oficial 2026 del CPEIP. */
+AREAS_EBS["agropecuaria-pecuaria-tp"] = [
+  {
+    id: "suelos-praderas",
+    nombre: "Suelos, riego y manejo de praderas",
+    corto: "Suelos y praderas",
+    descripcion:
+      "Diagnóstico y preparación de suelos, requerimientos hídricos, técnicas de riego y drenaje, y manejo de praderas y maquinaria agrícola.",
+    hue: 30,
+    icono: "flask",
+    temario: [
+      {
+        titulo: "Dominio 1.1 · Diagnósticos y usos de suelo",
+        items: [
+          "Interpretar resultados de análisis de suelo para determinar el tipo de suelo, sus características y posibles usos productivos.",
+          "Seleccionar el procedimiento adecuado de toma de muestras del suelo, para determinar sus características y posibles usos productivos.",
+          "Identificar las distintas propiedades del suelo (físicas, químicas y biológicas) y sus características principales.",
+          "Relacionar las propiedades del suelo (físicas, químicas y/o biológicas) con el efecto sobre el desarrollo y producción de cultivos y frutales.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.2 · Preparación de suelos para la producción de cultivos",
+        items: [
+          "Seleccionar el tipo de enmienda, abono o fertilizante y/o sus procedimientos y técnicas de aplicación, para preparar el suelo, considerando sus características y su uso productivo.",
+          "Identificar los procedimientos y técnicas de aplicación de enmienda, abono o fertilizante en el suelo, de acuerdo con los requerimientos detectados.",
+          "Seleccionar prácticas de conservación o de mejoramiento de la calidad del suelo a utilizar durante la preparación de suelos, según condiciones edafoclimáticas.",
+          "Seleccionar el tipo de maquinaria a utilizar para la preparación del suelo, de acuerdo con el procedimiento a realizar (ej. arado, rastra, subsolador, etc.).",
+          "Reconocer las consecuencias que tienen las distintas configuraciones de terreno en el establecimiento de especies vegetales (suelo plano, camellones, curvas de nivel, terrazas) sobre la conservación del recurso suelo.",
+        ],
+      },
+      {
+        titulo: "Dominio 2.1 · Requerimientos hídricos",
+        items: [
+          "Determinar requerimientos hídricos de un cultivo, considerando características edafoclimáticas.",
+          "Identificar instrumentos, técnicas y procedimientos para medir los requerimientos hídricos de la especie vegetal (bandejas de evapotranspiración, tensiómetro, entre otros).",
+        ],
+      },
+      {
+        titulo: "Dominio 2.2 · Técnicas de riego y drenaje",
+        items: [
+          "Identificar las condicionantes que justifican la elección de un determinado tipo de riego (gravitacional o tecnificado).",
+          "Reconocer los procedimientos y técnicas para efectuar riego gravitacional o riego tecnificado, de acuerdo con los requerimientos de la especie vegetal.",
+          "Identificar características del terreno que justifican la implementación de obras de drenaje.",
+          "Determinar frecuencias de riego de acuerdo con las características edafoclimáticas y especies a cultivar.",
+        ],
+      },
+      {
+        titulo: "Dominio 9.1 · Características generales y usos de maquinarias y equipos agrícolas",
+        items: [
+          "Identificar atributos nutricionales de especies forrajeras, productividad de acuerdo con especie y sistema de producción animal.",
+          "Seleccionar el uso que se le puede dar a una pradera forrajera según el tipo de suelo, tipo de pradera (natural, natural mejorada, y siembra directa), especies forrajeras disponibles, manejo de estiércol, la especie a alimentar u otros factores relevantes.",
+          "Identificar condiciones de conservación de un tipo de forraje determinado, según especie, condiciones óptimas, características organolépticas u otros factores.",
+          "Reconocer aspectos de interés productivo y elección de un método de conservación de forraje en un contexto determinado.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "cultivo-fitosanitario",
+    nombre: "Reproducción vegetal y control fitosanitario",
+    corto: "Cultivos",
+    descripcion:
+      "Reproducción de especies vegetales y control de enfermedades, plagas y malezas en los cultivos.",
+    hue: 150,
+    icono: "shield",
+    temario: [
+      {
+        titulo: "Dominio 3.1 · Procedimientos y técnicas de reproducción",
+        items: [
+          "Seleccionar el material y/o técnica de reproducción, considerando la especie vegetal, variedad, las condiciones edafoclimáticas y los objetivos de producción.",
+          "Distinguir las condiciones y/o manejos que debe cumplir el material vegetal para su recolección, propagación y/o almacenaje, según técnica a utilizar, el tipo de especie y uso productivo.",
+          "Identificar las características que deben tener los sustratos y contenedores para la propagación de especies vegetales, según técnicas utilizadas.",
+          "Seleccionar los procedimientos señalados por la normativa vigente (por ejemplo, SAG) a aplicar en el proceso de reproducción vegetal.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.1 · Enfermedades, plagas y malezas",
+        items: [
+          "Relacionar síntomas, signos o daños en las especies vegetales con una determinada enfermedad, plaga y/o agente causal.",
+          "Reconocer los principales grupos de malezas que afectan a los cultivos o frutales (ej. anuales, bianuales, perennes, herbáceas, leñosas) y sus formas de reproducción.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 4.2 · Control y tratamiento de plagas, enfermedades y malezas en los cultivos de especies vegetales",
+        items: [
+          "Identificar estrategias de prevención de enfermedades de especies vegetales, según causas posibles, ciclo de la enfermedad y objetivo productivo.",
+          "Seleccionar el manejo de una plaga o enfermedad en especies vegetales, considerando su ciclo de vida (de la especie vegetal y del agente causal) y el nivel de daño económico para la producción (evitar, excluir, erradicar, proteger, MIP, entre otros).",
+          "Seleccionar métodos de control (ej. mecánico, químico), tipo de herbicidas (sistémicos, de contacto, suelo activo, presiembra, preemergencia, postemergencia, etc.) y equipos utilizados en el control de malezas.",
+          "DOMINIO 5: ASPECTOS BÁSICOS DE MANEJO Y ALIMENTACIÓN ANIMAL",
+          "5.1. Manejos ganaderos",
+          "Seleccionar técnicas de contención o sujeción de acuerdo con la especie y al manejo a realizar.",
+          "Identificar métodos de marcaje animal de acuerdo con la especie e interés productivo.",
+          "Reconocer tipos de arreo, carga y traslado animal de acuerdo con especie y sistema de producción animal.",
+          "5.2. Nutrición y alimentación",
+          "Identificar aspectos relevantes de la anatomía y fisiología digestiva de acuerdo con la especie (rumiantes, no rumiantes y aves) y su objetivo de producción.",
+          "Identificar el cálculo para la formulación de raciones de acuerdo con requerimientos proteicos y/o energéticos con base en insumos disponibles.",
+          "Reconocer el manejo de control y evolución del peso en especies animales de interés productivo.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "zootecnia",
+    nombre: "Zootecnia",
+    corto: "Zootecnia",
+    descripcion: "Manejos productivos de animales de granja y sanidad animal general.",
+    hue: 20,
+    icono: "truck",
+    temario: [
+      {
+        titulo: "Dominio 6.1 · Manejos productivos de animales de granja",
+        items: [
+          "Identificar aspectos de interés productivo de la fisiología reproductiva y digestiva de animales de sistema intensivo confinado (aves y cerdos).",
+          "Seleccionar manejos generales o específicos según la etapa, en el ciclo productivo de especies en sistema intensivo confinado (aves y cerdos).",
+          "Inferir características de una producción de especies animales en sistema intensivo confinado con base en sus indicadores.",
+          "Identificar manejos ambientales en planteles de sistemas intensivos confinados con base en una situación dada, de acuerdo con la normativa legal vigente.",
+          "Identificar características de manejos de huevos de venta a granel (colecta, limpieza, categorización o almacenamiento), considerando el sistema de producción, características de aves ponedoras, ciclo productivo y condiciones ambientales. Identificar consecuencias de manejos mal ejecutados en planteles de sistemas intensivos confinados (aves y cerdos).",
+          "Determinar acciones o procedimientos de manejos tradicionales y específicos de bovinos de carne con base en el sistema de producción, la etapa reproductiva y las características de los bovinos (condición corporal, calidad de patas, de pezuñas, entre otras).",
+          "Identificar los fundamentos (técnicos, fisiológicos, ambientales y económicos) asociados a la producción de bovinos de carne en relación con su ciclo productivo, sistema de producción y características del bovino.",
+          "Evaluar técnicamente el sistema productivo de bovinos en base a sus indicadores de producción y/o reproductivos, en un contexto dado.",
+        ],
+      },
+      {
+        titulo: "Dominio 6.2 · Sanidad animal general",
+        items: [
+          "Identificar procedimientos de administración de medicamentos y vacunas de acuerdo con la especie y el tipo de medicamento.",
+          "Determinar selección de procedimientos de administración de medicamentos, con base en sus ventajas y desventajas.",
+          "Seleccionar medidas de seguridad personal y/o higiene para administrar medicamentos, vacunas o control de vectores previniendo accidentes, zoonosis, enfermedades profesionales, entre otros.",
+          "Determinar la implementación de procedimientos de bioseguridad a partir de fallas o posibles mejoras en la producción de animales.",
+          "Seleccionar medidas de procedimientos de bioseguridad para evitar o disminuir la difusión de enfermedades en la producción animal de mayor interés zootécnico en el país (por ejemplo: enfermedades de notificación obligatorias al SAG y zoonosis más comunes).",
+          "Identificar causas, manejos preventivos o curativos de patologías que afectan las patas de vacas lecheras.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "produccion-leche",
+    nombre: "Producción de leche",
+    corto: "Leche",
+    descripcion: "Sistemas de producción de leche en animales de granja.",
+    hue: 200,
+    icono: "flask",
+    temario: [
+      {
+        titulo: "Dominio 7.1 · Sistemas de producción de leche",
+        items: [
+          "Identificar aspectos de la fisiología de los bovinos de leche relevantes para su ciclo productivo, considerando manejos tradicionales, como por ejemplo el reemplazo de hembras.",
+          "Determinar la realización de manejos específicos de rumiantes de leche considerando la etapa, ciclo productivo, edad, características de alimentación, calidad de leche, sistema de producción y número de partos.",
+          "Seleccionar tipos de salas de ordeña de acuerdo con los requerimientos del sistema productivo. Identificar procedimientos de ordeña (por ejemplo: higiene de la ubre y de equipos de ordeña, calibración de equipos, entre otros), resguardando el bienestar animal.",
+          "Inferir información sobre las características de la producción de leche con base en indicadores de eficiencia en la producción de rumiantes de leche (litro de leche por vaca, relación concentrado/forraje, entre otros).",
+          "Identificar los respectivos procedimientos de limpieza, productos utilizados y estándares recomendados, tanto en estanque acumulador como máquinas de ordeña.",
+          "Identificar causas y principales síntomas de enfermedades metabólicas en rumiantes productores de leche, por ejemplo, acidosis, meteorismo, hipocalcemia, entre otros.",
+          "Seleccionar manejos para el control de enfermedades infecciosas (incluyendo mastitis) y metabólicas en rumiantes de leche.",
+          "Reconocer causas y manejos asociados a la prevención o control de mastitis clínica y subclínicas.",
+          "Identificar procedimientos de aplicación del California Mastitis Test (CMT).",
+          "Interpretar resultados de la aplicación del California Mastitis Test (CMT).",
+        ],
+      },
+    ],
+  },
+  {
+    id: "reproduccion-animal",
+    nombre: "Reproducción animal",
+    corto: "Reproducción",
+    descripcion: "Reproducción de animales de granja.",
+    hue: 320,
+    icono: "compass",
+    temario: [
+      {
+        titulo: "Dominio 8.1 · Reproducción de animales de granja",
+        items: [
+          "Identificar las funciones y particularidades de los ciclos sexuales, gestación y lactancia de hembras de las especies de mayor interés zootécnico en el país.",
+          "Identificar los procedimientos de manejos reproductivos como capacidad reproductiva de semental, manejos del semen.",
+          "Identificar acciones o procedimientos de manejo reproductivo (sincronización, detección de celos o programación de montas).",
+          "Inferir características de una producción con base en indicadores de eficiencia reproductiva (lapso parto/preñez, lapso parto/celo, número de inseminaciones, índice de repetición, entre otros).",
+          "Reconocer características y usos de las técnicas de inseminación artificial y transferencia de embriones.",
+          "Identificar modificaciones que ocurren durante la preñez, el parto o el postparto en el sistema reproductor de las hembras bovinas, porcinas u ovinas.",
+          "Identificar características y manejos de partos normales o distócicos, considerando la especie, tiempos y etapas del parto.",
+          "Identificar acciones o procedimientos de manejos de madres y crías considerando exámenes físicos, retiro de placentas, extracción de calostro, control de enfermedades metabólicas, entre otros, de acuerdo con una situación dada.",
+          "Identificar aspectos de interés productivo de la fisiología reproductiva de bovinos, ovinos y porcinos. Relacionar manejos productivos con los distintos estados del desarrollo de la gestación de bovinos, porcinos u ovinos.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "genericas",
+    nombre: "Competencias genéricas",
+    corto: "Genéricas",
+    descripcion:
+      "Sustentabilidad ambiental, disposición al trabajo y uso de TIC en la especialidad de Agropecuaria mención Pecuaria.",
+    hue: 60,
+    icono: "clipboard",
+    temario: [
+      {
+        titulo:
+          "Dominio 10.1 · Sustentabilidad ambiental en la especialidad de Agropecuaria mención Pecuaria",
+        items: [
+          "Identificar principios y conceptos relativos a eficiencia energética y su aplicación en contextos laborales de su especialidad.",
+          "Identificar ejemplos de uso eficiente de recursos y materias primas en situaciones laborales de su especialidad.",
+          "Identificar buenas prácticas en el manejo de desechos y residuos en contextos laborales, evaluando el cumplimiento de protocolos y normativa ambiental, en la especialidad.",
+          "Reconocer prácticas sustentables en el contexto laboral de su especialidad y el impacto de su trabajo en el ámbito social y económico de su localidad.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 10.2 · Disposición al trabajo en la especialidad de Agropecuaria mención Pecuaria",
+        items: [
+          "Seleccionar acciones para orientar a sus estudiantes en el desarrollo de tareas prolijas y el cumplimiento de estándares de calidad en procesos propios de contextos laborales de la especialidad, de acuerdo con manuales, protocolos, orientaciones, normativas, legislación y otras fuentes pertinentes.",
+          "Identificar oportunidades de trabajo en equipo en contextos laborales que favorecen tareas, procesos, procedimientos o productos de su especialidad.",
+          "Identificar problemas que pueden tener sus estudiantes, en contextos laborales y productivos pertinentes a las funciones de la especialidad, orientando la búsqueda de alternativas o soluciones para resolverlos.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 10.3 · Uso de Tecnologías de la Información y la Comunicación-TIC en la especialidad de Agropecuaria mención Pecuaria",
+        items: [
+          "Seleccionar diversas herramientas tecnológicas pertinentes al objetivo de aprendizaje técnico en contextos laborales de su especialidad.",
+          "Seleccionar herramientas de colaboración y comunicación en línea, de acuerdo con el propósito definido, como coordinar el trabajo en equipo, intercambiar ideas, ejercitar, modelar actividades propias de contextos laborales, en la enseñanza-aprendizaje de su especialidad.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "ensenanza",
+    nombre: "Enseñanza-aprendizaje y currículum EMTP",
+    corto: "Enseñanza",
+    descripcion:
+      "Currículum de la EMTP, estrategias de enseñanza-aprendizaje y evaluación para el aprendizaje en la especialidad.",
+    hue: 280,
+    icono: "graduation",
+    temario: [
+      {
+        titulo:
+          "Dominio 11.1 · Currículum de EMTP en la especialidad de Agropecuaria mención Pecuaria",
+        items: [
+          "Identificar en los instrumentos curriculares de la EMTP (Bases y Programas), sus fundamentos, conceptos básicos, estructura, componentes y funciones, en el marco de la enseñanza- aprendizaje de la especialidad.",
+          "Reconocer componentes del currículum a considerar en el diseño de la enseñanza (análisis didáctico) de los módulos de la especialidad.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 11.2 · Estrategias para la Enseñanza-Aprendizaje de la especialidad de Agropecuaria mención Pecuaria",
+        items: [
+          "Seleccionar variadas estrategias para representar, modelar, organizar y explicar conocimientos y procedimientos en la enseñanza aprendizaje de la especialidad, que favorezcan el desarrollo de competencias de los y las estudiantes.",
+          "Seleccionar estrategias metodológicas, actividades y/o procedimientos pertinentes a aprendizajes esperados de la especialidad.",
+          "Identificar conocimientos y habilidades previas para el logro de objetivos de aprendizajes de la especialidad.",
+          "Seleccionar estrategias pertinentes para que sus estudiantes conecten lo aprendido (conocimientos y habilidades) con nuevos aprendizajes de la especialidad.",
+          "Identificar errores comunes y dificultades recurrentes de sus estudiantes en el logro de aprendizajes específicos de la especialidad y selecciona estrategias para abordarlas.",
+          "Reconocer en diversas interacciones pedagógicas, formas precisas y rigurosas de responder consultas, presentar conocimientos y procedimientos, utilizando los conceptos técnicos de la especialidad, de manera pertinente.",
+          "Seleccionar recursos pertinentes al logro de determinados objetivos de aprendizaje de la especialidad, para el desarrollo de competencias en sus estudiantes.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 11.3 · Evaluación para el aprendizaje EMTP en la especialidad de Agropecuaria mención Pecuaria",
+        items: [
+          "Seleccionar actividades e instrumentos de evaluación para un determinado propósito y momento del proceso de enseñanza-aprendizaje de la especialidad.",
+          "Identificar criterios e indicadores de evaluación pertinentes para monitorear el logro de aprendizajes y retroalimentar a estudiantes de la especialidad.",
+          "Reconocer prácticas de retroalimentación pertinentes para el logro de aprendizajes específicos, de acuerdo con criterios y sus indicadores, en el marco de desarrollo de competencias en la especialidad.",
+          "Identificar, a partir de evidencia de evaluaciones, logros o aspectos por lograr de estudiantes frente a un determinado aprendizaje.",
+          "Seleccionar propuestas de ajustes al proceso de enseñanza-aprendizaje, coherentes con las evidencias de aprendizaje o resultados de evaluaciones en la especialidad.",
+          "Fundamentar ajustes al proceso de enseñanza-aprendizaje, en función de su pertinencia con las evidencias de resultados de evaluaciones, en un contexto específico de la especialidad.",
+        ],
+      },
+    ],
+  },
+];
+
 /**
  * Ejes de las pruebas de Educación Especial. Siguen los cuatro subdominios del temario oficial 2026 del
  * CPEIP, que son los mismos para las siete especialidades: fundamentos, normativa, caracterización y

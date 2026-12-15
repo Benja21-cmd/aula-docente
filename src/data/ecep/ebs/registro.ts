@@ -120,6 +120,22 @@ export const EBS: EbsInfo[] = [
     avisoPruebas:
       "Están cargadas todas las pruebas disponibles de esta especialidad: 2017 a 2024. Las pruebas de 2022 y 2023 son exactamente la misma prueba repetida (mismo cuadernillo y misma planilla de claves) y tienen solo 42 preguntas oficiales (no 60). Faltan las explicaciones paso a paso, que se agregarán más adelante.",
   },
+  {
+    id: "agropecuaria-vitivinicola-tp",
+    slug: "agropecuaria-vitivinicola-tp",
+    prefijo: "agvi",
+    explicaciones: false,
+    avisoPruebas:
+      "Están cargadas todas las pruebas disponibles de esta especialidad: 2017 a 2024. La prueba de 2023 tiene solo 42 preguntas oficiales (no 60). Faltan las explicaciones paso a paso, que se agregarán más adelante.",
+  },
+  {
+    id: "agropecuaria-pecuaria-tp",
+    slug: "agropecuaria-pecuaria-tp",
+    prefijo: "agpe",
+    explicaciones: false,
+    avisoPruebas:
+      "Están cargadas las pruebas de 2017 a 2023 (la de 2023 tiene solo 42 preguntas oficiales, no 60). Falta 2024: el material entregado no incluye su planilla de claves. Faltan las explicaciones paso a paso, que se agregarán más adelante.",
+  },
   { id: "lenguaje-basica", slug: "lenguaje", prefijo: "ebl", explicaciones: true },
   { id: "matematica-basica", slug: "matematica", prefijo: "ebm", explicaciones: true },
   { id: "ciencias-basica", slug: "ciencias", prefijo: "ebc", explicaciones: true },

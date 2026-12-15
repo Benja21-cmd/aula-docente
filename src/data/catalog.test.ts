@@ -78,7 +78,9 @@ describe("Specialty content", () => {
                           ? 2017 // Programación: años restantes en carga progresiva.
                           : prefijo === "tvt"
                             ? 2017 // Vestuario y Confección Textil: años restantes en carga progresiva.
-                            : 2024,
+                            : prefijo === "agpe"
+                              ? 2023 // Agropecuaria mención Pecuaria: no existe prueba 2024 (falta la planilla de claves).
+                              : 2024,
       );
       expect(c.specialty?.resumen).toEqual({
         preguntas: c.puntuables.length,
