@@ -29,6 +29,7 @@ import bancoInglesBasica from "./ebs/ingles/banco.json";
 import bancoIngles from "./ebs/ingles-media/banco.json";
 import bancoMusica from "./ebs/musica-media/banco.json";
 import bancoElectricidad from "./ebs/electricidad-tp/banco.json";
+import bancoRefrigeracionClimatizacion from "./ebs/refrigeracion-climatizacion-tp/banco.json";
 import bancoMetalurgiaExtractiva from "./ebs/metalurgia-extractiva-tp/banco.json";
 import bancoAtencionEnfermeria from "./ebs/atencion-enfermeria-tp/banco.json";
 import bancoAsistenciaGeologia from "./ebs/asistencia-geologia-tp/banco.json";
@@ -135,6 +136,10 @@ const explicacionesAtencionEnfermeria = import.meta.glob<Record<string, string>>
 );
 const explicacionesMetalurgiaExtractiva = import.meta.glob<Record<string, string>>(
   "./ebs/metalurgia-extractiva-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesRefrigeracionClimatizacion = import.meta.glob<Record<string, string>>(
+  "./ebs/refrigeracion-climatizacion-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
 const explicacionesElectricidad = import.meta.glob<Record<string, string>>(
@@ -352,6 +357,11 @@ function revisar(nombre: string, banco: Banco, archivos: Record<string, Record<s
 }
 
 revisar("Explicaciones Electricidad TP", bancoElectricidad as Banco, explicacionesElectricidad);
+revisar(
+  "Explicaciones Refrigeración y Climatización TP",
+  bancoRefrigeracionClimatizacion as Banco,
+  explicacionesRefrigeracionClimatizacion,
+);
 revisar(
   "Explicaciones Metalurgia Extractiva TP",
   bancoMetalurgiaExtractiva as Banco,
@@ -1337,6 +1347,23 @@ describe("Cobertura Atención de Enfermería TP", () => {
 // Todavía no tiene explicaciones redactadas (explicaciones: false en registro.ts).
 describe("Cobertura Metalurgia Extractiva TP", () => {
   const preguntas = bancoMetalurgiaExtractiva as {
+    id: string;
+    m: string;
+    s?: string;
+    o?: string[];
+  }[];
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+// Todavía no tiene explicaciones redactadas (explicaciones: false en registro.ts).
+describe("Cobertura Refrigeración y Climatización TP", () => {
+  const preguntas = bancoRefrigeracionClimatizacion as {
     id: string;
     m: string;
     s?: string;

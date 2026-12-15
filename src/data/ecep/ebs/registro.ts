@@ -156,6 +156,14 @@ export const EBS: EbsInfo[] = [
     avisoPruebas:
       "Están cargadas las pruebas de 2017 a 2022 y la de 2024 (2022 tiene 42 preguntas oficiales, no 60). No se pudo cargar la prueba 2023: el PDF entregado para ese año es una copia idéntica del de 2022, por lo que falta el PDF correcto de esa prueba.",
   },
+  {
+    id: "refrigeracion-climatizacion-tp",
+    slug: "refrigeracion-climatizacion-tp",
+    prefijo: "trc",
+    explicaciones: false,
+    avisoPruebas:
+      "Están cargadas las pruebas de 2017 a 2021 y la de 2024 (la de 2021 quedó con 59 preguntas, ya que la clave oficial entregada no incluye la respuesta de la pregunta 60). No se recibieron los archivos de las pruebas 2022 ni 2023.",
+  },
   { id: "lenguaje-basica", slug: "lenguaje", prefijo: "ebl", explicaciones: true },
   { id: "matematica-basica", slug: "matematica", prefijo: "ebm", explicaciones: true },
   { id: "ciencias-basica", slug: "ciencias", prefijo: "ebc", explicaciones: true },

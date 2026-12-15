@@ -300,6 +300,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 398, desde: 2017, hasta: 2024, ejes: 7 },
   },
   {
+    id: "refrigeracion-climatizacion-tp",
+    name: "Refrigeración y Climatización",
+    short: "Refrigeración y Climatización",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 359, desde: 2017, hasta: 2024, ejes: 6 },
+  },
+  {
     id: LL_ID,
     name: "Lengua y Literatura",
     level: "Enseñanza Media",
