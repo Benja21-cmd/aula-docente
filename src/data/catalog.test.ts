@@ -63,7 +63,7 @@ describe("Specialty content", () => {
               : prefijo === "tqi"
                 ? 2018 // Química Industrial: años restantes en carga progresiva.
                 : prefijo === "tsh"
-                  ? 2017 // Servicios de Hotelería: años restantes en carga progresiva.
+                  ? 2018 // Servicios de Hotelería: años restantes en carga progresiva.
                   : prefijo === "top"
                     ? 2018 // Operaciones Portuarias: años restantes en carga progresiva.
                     : prefijo === "tmo"
