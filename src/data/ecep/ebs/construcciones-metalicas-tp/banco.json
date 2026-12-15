@@ -5364,5 +5364,1085 @@
       "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
       "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
     ]
+  },
+  {
+    "id": "tcm-2022-01",
+    "y": 2022,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-01.webp"],
+    "s": "Un docente está realizando una visita con sus estudiantes a una mediana empresa que se dedica a construir perfiles de acero. Sus estudiantes pudieron recorrer las instalaciones y ver las diferentes secciones de la empresa. Una vez finalizada la visita, una de sus alumnas le comenta que en varios talleres vieron los contenedores de basura con restos de materiales y basura común mezclados, por ejemplo restos de pinturas, perfiles de acero, botellas plásticas y bolsas. Le pregunta si la empresa podría separar la basura y los residuos de acuerdo con su naturaleza, posibilidad de reciclaje u otra. El docente explica que las empresas se deben acoger a la NCh 3322/2013 de reciclaje en Chile. ¿Cómo puede complementar el docente esta respuesta para atender a la consulta de la alumna con apego a la normativa?",
+    "o": [
+      "La empresa puede separar desechos dejando los residuos de latas en un contenedor verde.",
+      "La empresa puede separar desechos dejando los residuos peligrosos en un contenedor rojo.",
+      "La empresa puede separar desechos depositando envases de vidrio en un contenedor amarillo.",
+      "La empresa puede separar desechos dejando todo tipo de envases y productos fabricados con plásticos en un contenedor gris claro."
+    ]
+  },
+  {
+    "id": "tcm-2022-02",
+    "y": 2022,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-02.webp"],
+    "s": "Un docente está en taller práctico con sus estudiantes, desarrollando la conexión de empalme de vigas, mediante soldadura. En la ejecución se produce emisión de humo en el proceso. A raíz de esto, el profesor explica que existen métodos de soldaduras más sustentables que otros para el desarrollo de esta actividad práctica. ¿Qué método de soldadura cumple mejor la condición de sustentabilidad referida por el docente?",
+    "o": [
+      "Soldadura al arco MIG.",
+      "Soldadura al arco manual.",
+      "Soldadura al arco sumergido.",
+      "Soldadura al arco con electrodo de tungsteno."
+    ]
+  },
+  {
+    "id": "tcm-2022-03",
+    "y": 2022,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-03.webp"],
+    "s": "Un docente observa que sus estudiantes tienen problemas para visualizar cómo es el montaje de una estructura metálica. A fin de acercarlos al mundo productivo, prepara una visita a una obra, para que sus estudiantes puedan ver in situ esta actividad, trabajar en terreno los contenidos relacionados y así orientarlos en la búsqueda de soluciones. Luego de la visita a la obra, ¿cuáles son los pasos del procedimiento observado, para el correcto montaje de una estructura metálica, que debe reforzar el docente con sus estudiantes?",
+    "o": [
+      "Programar montaje en condiciones de seguridad, corroborar rendimiento de material y horas hombre, y revisar detalles de uniones entre cada vértice.",
+      "Coordinar ingreso de materiales previa revisión de programa de obra y revisión de exámenes de altura a los trabajadores, y revisar detalles de uniones entre cada vértice.",
+      "Programar montaje según condiciones climáticas, verificar condiciones de seguridad en el entorno de montaje junto al prevencionista y al rigger, y revisar detalles de uniones entre cada vértice.",
+      "Coordinar ingreso de maquinaria previo al montaje, verificar condiciones de seguridad en el entorno de montaje junto al prevencionista y al jefe de oficina técnica, y revisar detalles de uniones entre cada vértice."
+    ]
+  },
+  {
+    "id": "tcm-2022-04",
+    "y": 2022,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-04.webp"],
+    "s": "Un docente está trabajando con sus estudiantes en la elaboración de una bitácora de control de mantenimiento preventivo y correctivo, de acuerdo a las especificaciones técnicas del fabricante. Para ello, solicita que elaboren un informe con los componentes mencionados utilizando una herramienta digital. ¿Cuál es el recurso tecnológico que se adecúa a los requerimientos de esta actividad y debería considerar el docente para su realización?",
+    "o": ["Excel.", "Word.", "Publisher.", "Power Point."]
+  },
+  {
+    "id": "tcm-2022-05",
+    "y": 2022,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-05.webp"],
+    "s": "Un grupo de estudiantes está trabajando en un proyecto que consiste en representar virtualmente en 3 dimensiones una estructura metálica de un galpón. De acuerdo con los requerimientos que le presenta la profesora, esta representación debe permitir uniones y conexiones. ¿Qué programa permite a los estudiantes cumplir con los requerimientos señalados por la profesora?",
+    "o": ["Tekla®.", "Revit®.", "AutoCad®.", "SolidWorks®."]
+  },
+  {
+    "id": "tcm-2022-06",
+    "y": 2022,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-06.webp"],
+    "s": "Una profesora debe preparar una presentación de la especialidad de Construcciones Metálicas, para estudiantes de segundo medio que elegirán la especialidad que cursarán el año siguiente. Se le solicita a la profesora que explique los objetivos de aprendizajes que deben ser logrados al finalizar el proceso formativo de la especialidad. ¿Qué documento prescriptivo debe utilizar la profesora para su presentación?",
+    "o": ["Planificaciones.", "Plan de estudio.", "Bases curriculares.", "Programas de estudio."]
+  },
+  {
+    "id": "tcm-2022-07",
+    "y": 2022,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-07.webp"],
+    "s": "Un profesor diseña una actividad pedagógica con el propósito de que sus estudiantes adquieran la habilidad para el manejo de un torno. ¿Cuál de las siguientes estrategias metodológicas se adecúa al propósito pedagógico que plantea el docente para esta actividad?",
+    "o": [
+      "Salida a terreno.",
+      "Método de proyecto.",
+      "Demostración guiada.",
+      "Método de detección de fallas."
+    ]
+  },
+  {
+    "id": "tcm-2022-08",
+    "y": 2022,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-08.webp"],
+    "s": "Una profesora iniciará con sus estudiantes el trabajo en torno al siguiente aprendizaje esperado: “Utiliza instrumentos análogos o digitales de manera prolija para realizar mediciones y control de dimensiones”. ¿Qué conocimientos previos requieren haber adquirido los estudiantes para abordar el aprendizaje propuesto?",
+    "o": [
+      "Uso y manejo de instrumentos de medición.",
+      "Verificación de rangos de tolerancias dimensionales.",
+      "Interpretación de nomenclatura en lectura de planos.",
+      "Aplicación de sistema internacional de unidades de medida."
+    ]
+  },
+  {
+    "id": "tcm-2022-09",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-09.webp"],
+    "s": "Un docente de la especialidad abordará el siguiente objetivo en su clase: Realizar montaje con anclaje en altura, de piezas metálicas con apoyos fijos. Para abordar este objetivo, el docente está planificando un repaso de los contenidos previos necesarios. Además de repasar las medidas de seguridad para trabajo en altura, ¿cuál de los siguientes procedimientos debe abordar el docente en su repaso?",
+    "o": [
+      "Armado de estructura metálica en base a NCh.",
+      "Montaje de viga de descanso sobre viga montante.",
+      "Conexión de viga puntal con viga montante, mediante pernos.",
+      "Soldadura de forma referencial viga puntal con viga montante."
+    ]
+  },
+  {
+    "id": "tcm-2022-10",
+    "y": 2022,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-10.webp"],
+    "s": "Un profesor está trabajando con sus estudiantes en una actividad que consiste en realizar una unión soldada con soldadura al arco, de dos placas metálicas. Al finalizar la actividad, dos estudiantes se dan cuenta de que el cordón de soldadura que realizaron tiene una penetración escasa o casi nula y le preguntan al profesor qué pudo haber pasado con la soldadura de sus placas. ¿Qué explicación del profesor permite que los estudiantes comprendan cuál fue su error técnico?",
+    "o": [
+      "El profesor explica que el amperaje pudo haber sido demasiado elevado para soldar.",
+      "El profesor explica que los electrodos podrían haber estado húmedos, lo que hace que no penetren en la placa.",
+      "El profesor explica que la máquina utilizada para regular la corriente puede haber tenido problemas con la intensidad de la energía, demasiado alta o demasiado baja.",
+      "El profesor explica que el enfriamiento del cordón se puede haber producido de forma demasiado rápida, porque la ubicación de la soldadura no es la apropiada."
+    ]
+  },
+  {
+    "id": "tcm-2022-11",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-11.webp"],
+    "s": "Un docente tiene como objetivo que sus estudiantes apliquen tolerancias y cumplimiento con estándares de calidad. ¿Con cuál de las siguientes normas debe trabajar el docente para abordar el contenido señalado?",
+    "o": ["Norma ISO 286.", "Norma ISO 9 001.", "NCh 353 Of.2 000.", "NCh 431 Of. 2 010."]
+  },
+  {
+    "id": "tcm-2022-12",
+    "y": 2022,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-12.webp"],
+    "s": "Un docente solicita a sus estudiantes realizar un trabajo práctico, para lo cual entrega instrucciones claras respecto de los elementos que debe considerar dicho trabajo, sus características y el tiempo destinado para su desarrollo. Considerando que el docente quiere evaluar varios aspectos del trabajo práctico y recoger niveles de desempeño en distintas dimensiones, ¿qué instrumento de evaluación es apropiado en este caso?",
+    "o": [
+      "Rúbrica.",
+      "Pauta de Cotejo.",
+      "Escala de apreciación.",
+      "Prueba de respuesta cerrada de aplicación de conocimientos."
+    ]
+  },
+  {
+    "id": "tcm-2022-13",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-13.webp"],
+    "s": "Los estudiantes están terminando una actividad de mantenimiento de un torno industrial para acero, la que será evaluada con una lista de cotejo. Los indicadores de logro que incluye el docente en el instrumento evaluativo son los siguientes: Verifican el tipo de conexión eléctrica que tiene la maquinaria, según catálogo. Limpian las partes de la maquinaria (platos, husillo, bancada, carro porta herramienta, torre porta herramienta y contrapunto), según las sugerencias del catálogo. Desastillan contrapunto y husillo, según las sugerencias del catálogo. ¿Qué otro indicador de logro corresponde incluir para evaluar el desempeño de la actividad realizada por los estudiantes?",
+    "o": [
+      "Cambian carbones de caja Norton, según indica el catálogo del fabricante.",
+      "Lubrican platos de recepción de virutas metálicas para retiro de limpieza, según el catálogo del fabricante.",
+      "Cambian las protecciones térmicas de los conductores eléctricos de la máquina hacia empalme provisorio del taller.",
+      "Lubrican las partes del torno (caja de cambios, rodamientos de motor, cabezal fijo, contrapunto, carro auxiliar, transversal y principal), de acuerdo con el catálogo del fabricante."
+    ]
+  },
+  {
+    "id": "tcm-2022-14",
+    "y": 2022,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-14.webp"],
+    "s": "Un docente trabajó con sus estudiantes el objetivo “Identificar procedimientos de izaje para el montaje de estructuras metálicas”, utilizando como ejemplo el montaje de cerchas reticuladas sobre pilares reticulados. Posteriormente, al evaluar mediante una prueba escrita, observó que el 60% de sus estudiantes no logró contestar las preguntas relacionadas con el proceso y la forma de conexión entre dos estructuras. De acuerdo con la evidencia observada en la evaluación, ¿cuál de las siguientes actividades le permite al docente reorientar el aprendizaje de sus estudiantes?",
+    "o": [
+      "Solicitar a los estudiantes que construyan una maqueta de montaje de cerchas reticuladas, poniendo énfasis en el proceso, los tipos de uniones y la forma de unir dos estructuras.",
+      "Realizar una salida a terreno a una maestranza que se dedique a construir estructuras de cerchas reticuladas, para observar el proceso, los tipos de uniones y la forma de unir dos estructuras.",
+      "Realizar una salida a terreno en una obra, en la que se esté realizando el montaje de marquesina y altillo con base reticulada, para observar cómo se realiza el proceso de montaje, y los tipos y forma de unir dos estructuras metálicas.",
+      "Solicitar a los estudiantes que construyan una maqueta de cerchas reticuladas, las que deben estar ancladas a los insertos de los pilares prefabricados, poniendo énfasis en el proceso, los tipos de uniones y la forma de unir dos estructuras."
+    ]
+  },
+  {
+    "id": "tcm-2022-15",
+    "y": 2022,
+    "a": "soldadura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-15.webp"],
+    "s": "Observe la siguiente imagen de una pieza en L con una unión soldada en el ángulo interior, con un rebaje en el borde de una de las piezas donde se aloja el cordón. ¿A qué tipo de unión corresponde la imagen anterior?",
+    "o": ["Borde.", "Esquina.", "Traslape.", "De canto."]
+  },
+  {
+    "id": "tcm-2022-16",
+    "y": 2022,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-16.webp"],
+    "s": "Observe el siguiente plano: una placa base PL 400x350x12 con una placa de refuerzo AT PL e=6 soldada formando un triángulo (cartela), con cota de soldadura \"4\" indicada con símbolo de bandera triangular continua. ¿Qué tipo de soldadura se indica en el detalle interpretado?",
+    "o": ["Bisel.", "Tapón.", "Filete.", "De punto."]
+  },
+  {
+    "id": "tcm-2022-17",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-17.webp"],
+    "s": "¿Qué Norma Chilena se refiere a la posición de las vistas en un plano?",
+    "o": ["NCh 1 188.", "NCh 1 193.", "NCh 1 253.", "NCh 1 471."]
+  },
+  {
+    "id": "tcm-2022-18",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-18.webp"],
+    "s": "Observe la siguiente imagen correspondiente a una estructura: una elevación con columnas P1 y P2 unidas por diagonales D1 a D6 en cruz, con cotas de elevación (EL. 3807,050; EL. 3804,100; EL. 3799,075) y referencias a planos de detalle para columnas y diagonales laterales. ¿Qué vista se representa en la imagen anterior?",
+    "o": ["Plano de anclaje.", "Plano de montaje.", "Detalles de montaje.", "Elevación de montaje."]
+  },
+  {
+    "id": "tcm-2022-19",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-19.webp"],
+    "s": "Observe la siguiente representación del plano para la fabricación de roscas: una placa de 200x200 mm con 4 perforaciones Ø10 en las esquinas, dos roscas M20 (una a 5° y otra a 15° de un eje de referencia R90) y una perforación central Ø50. Según la imagen anterior, ¿cuál de las siguientes herramientas se debe utilizar para marcar los centros?",
+    "o": ["Regla.", "Compás.", "Granete.", "Goniómetro."]
+  },
+  {
+    "id": "tcm-2022-20",
+    "y": 2022,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-20.webp"],
+    "s": "Se requiere realizar un corte de sección circular interior en una plancha de acero de 6 mm de espesor, según una placa de 200x200 mm con un cuarto de círculo de radio 80 mm removido en una esquina. Considerando que se debe realizar el corte con la mayor precisión posible, ¿qué equipo o herramienta es la adecuada para este procedimiento?",
+    "o": ["Esmeril angular.", "Sierra para acero.", "Cortadora plasma.", "Cortadora guillotina."]
+  },
+  {
+    "id": "tcm-2022-21",
+    "y": 2022,
+    "a": "cubicacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-21.webp"],
+    "s": "Observe la siguiente imagen de una estructura: un panel de 1000x750 mm formado por barras verticales paralelas espaciadas regularmente dentro de un marco. Según la imagen anterior y considerando que las barras que se utilizarán son de 6 m de largo, ¿cuántas barras se requieren para construir la estructura?",
+    "o": ["1 barra.", "2 barras.", "3 barras.", "4 barras."]
+  },
+  {
+    "id": "tcm-2022-22",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-22.webp"],
+    "s": "¿Cuáles son las dimensiones del desarrollo para fabricar un ángulo plegado de 50 x 50 x 3 x 1.000 mm?",
+    "o": ["1.000 x 94 x 3", "1.000 x 97 x 3", "1.000 x 100 x 3", "1.000 x 103 x 3"]
+  },
+  {
+    "id": "tcm-2022-23",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-23.webp"],
+    "s": "Observe la siguiente tabla que corresponde al desglose de actividades de la construcción de un supermercado: 3.1 Fundaciones, 3.2 Hormigón armado y simple (3.2.1 Hormigón de muros, cadenas, pilares, losas; 3.2.2 Acero de refuerzos), 3.3 Moldaje (3.3.1 Moldaje fundaciones; 3.3.2 Moldaje de muros), 3.4 Estructuras metálicas acero (3.4.1 Cerchas; 3.4.2 Costaneras; 3.4.3 Vigas y pilares). Según la tabla anterior, ¿a qué partida corresponden los ítems de especificación técnica de la construcción?",
+    "o": ["Obra gruesa.", "Terminaciones.", "Trazado y niveles.", "Instalación de faena."]
+  },
+  {
+    "id": "tcm-2022-24",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-24.webp"],
+    "s": "Después de utilizar una máquina soldadora, ¿qué acción de mantenimiento se debe realizar?",
+    "o": [
+      "Guardar la soldadora en un ambiente seco.",
+      "Verificar el cableado de la máquina soldadora.",
+      "Retirar todo material inflamable de la soldadora.",
+      "Verificar el voltaje de conexión de la máquina soldadora."
+    ]
+  },
+  {
+    "id": "tcm-2022-25",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-25.webp"],
+    "s": "¿Cuál de las siguientes acciones corresponde a un mantenimiento preventivo para un esmeril angular?",
+    "o": [
+      "Cambio de carbones.",
+      "Cambio del cordón eléctrico.",
+      "Inspección de la herramienta al empezar cada jornada laboral.",
+      "Verificación del estado eléctrico de las bobinas internas de la máquina."
+    ]
+  },
+  {
+    "id": "tcm-2022-26",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-26.webp"],
+    "s": "¿A qué tipo de mantenimiento corresponde el realizar inspección de cordón y enchufe a herramientas eléctricas monofásicas?",
+    "o": ["Correctivo.", "Predictivo.", "Preventivo.", "Cero horas."]
+  },
+  {
+    "id": "tcm-2022-27",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-27.webp"],
+    "s": "Observe la siguiente imagen de un torno con una pieza (fotografía de una pieza cilíndrica sujeta en el plato del torno). Según la imagen anterior, ¿cómo se denomina el proceso de medición que se le realiza a la pieza antes de mecanizar?",
+    "o": [
+      "Medición de diámetro.",
+      "Medición de paralelismo.",
+      "Medición de concentricidad.",
+      "Medición de perpendicularidad."
+    ]
+  },
+  {
+    "id": "tcm-2022-28",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-28.webp"],
+    "s": "¿Qué proceso de fabricación se utiliza para fabricar 50 golillas de diámetro interior 12 mm, en plancha de 5 mm de espesor?",
+    "o": ["Anillado.", "Taladrado.", "Embutido.", "Punzonado."]
+  },
+  {
+    "id": "tcm-2022-29",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-29.webp"],
+    "s": "Observe la siguiente imagen: una placa atiesadores de 800x800x100 mm con un chaflán de 20° en una esquina, 4 perforaciones (2 roscadas M10 tip.) en configuración rectangular de 80x80 mm, con nota \"Son 10 atiesadores, Acero 10mm esp.\". ¿Cuáles son las herramientas y máquinas necesarias para el mecanizado M10?",
+    "o": [
+      "Fresadora y fresa.",
+      "Taladro y biselador.",
+      "Taladro portátil y terraja.",
+      "Taladro pedestal y machos."
+    ]
+  },
+  {
+    "id": "tcm-2022-30",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-30.webp"],
+    "s": "Según la normativa ISO, ¿qué herramienta de torno se debe utilizar para realizar un trabajo de roscado exterior?",
+    "o": [
+      "Herramienta ISO 263.",
+      "Herramienta ISO 282.",
+      "Herramienta ISO 283.",
+      "Herramienta ISO 351."
+    ]
+  },
+  {
+    "id": "tcm-2022-31",
+    "y": 2022,
+    "a": "cubicacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-31.webp"],
+    "s": "Observe la siguiente figura que corresponde a un cilindro embutido, con diámetro D=300 mm y altura H=100 mm. Para la fabricación de un recipiente cilíndrico mediante el proceso de embutido como el de la imagen anterior, ¿cuánto debe medir el diámetro del disco que se cortará para producir el recipiente?",
+    "o": ["387 mm.", "400 mm.", "458 mm.", "500 mm."]
+  },
+  {
+    "id": "tcm-2022-32",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-32.webp"],
+    "s": "¿Cuál de los siguientes acabados superficiales corresponde a un proceso de bruñido? Se muestran cuatro fotografías: A) superficie moleteada con patrón de rombos en relieve; B) superficie metálica curva con un patrón cruzado de rayado fino y brillante (patrón entrecruzado típico del bruñido); C) una pieza en forma de L pulida tipo espejo sobre una base perforada; D) una pieza fundida con dos perforaciones, una lisa y una roscada.",
+    "o": [
+      "La fotografía A (superficie moleteada).",
+      "La fotografía B (superficie con patrón cruzado brillante).",
+      "La fotografía C (pieza pulida tipo espejo).",
+      "La fotografía D (pieza fundida con perforaciones)."
+    ]
+  },
+  {
+    "id": "tcm-2022-33",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-33.webp"],
+    "s": "En la siguiente tabla se desarrollan la interpretación y el cálculo de los procesos de definición de un material: tabla de composición química y propiedades mecánicas del acero ASTM A36, incluyendo límite de fluencia fy = 2530 kg/cm², junto con un gráfico esfuerzo-deformación. A partir de la información presentada, ¿cuál es la trasformación de la unidad de medida del límite de fluencia, expresado en libras por pulgada cuadrada?",
+    "o": ["154,3 lbf/in²", "996 lbf/in²", "2.196 lbf/in²", "35.985 lbf/in²"]
+  },
+  {
+    "id": "tcm-2022-34",
+    "y": 2022,
+    "a": "soldadura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-34.webp"],
+    "s": "¿Qué tipo de electrodo ha sido diseñado principalmente para soldar aceros inoxidables austeníticos con un contenido extra bajo de carbono?",
+    "o": ["E 308 L", "E 7018", "E 7024", "E-9018-B3"]
+  },
+  {
+    "id": "tcm-2022-35",
+    "y": 2022,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-35.webp"],
+    "s": "¿Qué procedimiento de soldadura se requiere para soldar con temperaturas sobre los 30 000 °C con gas protector?",
+    "o": ["Sistema TIG.", "Sistema MIG.", "Sistema plasma.", "Sistema arco manual."]
+  },
+  {
+    "id": "tcm-2022-36",
+    "y": 2022,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-36.webp"],
+    "s": "Observe la siguiente imagen que representa una unión soldada: dos placas unidas a tope con un bisel simple (chaflán en una sola pieza) indicado por el símbolo de soldadura sobre la línea de referencia. ¿Qué procedimiento se indica en la imagen anterior?",
+    "o": [
+      "Soldadura en ángulo.",
+      "Soldadura con bisel en U.",
+      "Soldadura con bisel simple.",
+      "Soldadura a tope sin chaflán."
+    ]
+  },
+  {
+    "id": "tcm-2022-37",
+    "y": 2022,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-37.webp"],
+    "s": "¿Cuál es el guante de protección personal adecuado para realizar un proceso de soldadura?",
+    "o": ["Guante de PVC.", "Guante de fibra.", "Guante de nitrilo.", "Guante de descarne."]
+  },
+  {
+    "id": "tcm-2022-38",
+    "y": 2022,
+    "a": "diseno",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-38.webp"],
+    "s": "Observe la siguiente imagen de un plano de fabricación: una vista de una viga con perforaciones (pa, pb, na) y cotas 255 y 155, con un símbolo circular tipo \"A\" señalado por una flecha, junto a la referencia \"903.740 (P.B.)\". ¿Qué indica el símbolo que señala la flecha?",
+    "o": [
+      "Indica corte y sección.",
+      "Indica nivel de la estructura.",
+      "Indica dirección de las placas.",
+      "Indica detallamiento de piezas."
+    ]
+  },
+  {
+    "id": "tcm-2022-39",
+    "y": 2022,
+    "a": "soldadura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-39.webp"],
+    "s": "Observe la siguiente imagen de un detalle estructural: un círculo que muestra la unión de dos piezas mediante soldadura, con cota 300, nomenclatura \"pc\", \"nb\", \"IN 30 X 44.6 ~mb\" y cotas 8060, 50, 50, con un símbolo de soldadura \"TIP.\". En la imagen anterior, ¿qué tipo de unión de soldadura se presenta?",
+    "o": [
+      "Unión de soldadura de filete en ambos lados.",
+      "Unión de soldadura de traslape en ambos lados.",
+      "Unión de soldadura de esquina en ambos lados.",
+      "Unión de soldadura a tope con bisel en ambos lados."
+    ]
+  },
+  {
+    "id": "tcm-2022-40",
+    "y": 2022,
+    "a": "soldadura",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-40.webp"],
+    "s": "¿Cuál es el método más económico y rápido para medir espesores de pintura?",
+    "o": [
+      "Por rayos X.",
+      "Por galgas micrométricas.",
+      "Por frecuencia de ultrasonido.",
+      "Por campo electromagnético."
+    ]
+  },
+  {
+    "id": "tcm-2022-41",
+    "y": 2022,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-41.webp"],
+    "s": "¿Cuál es el tratamiento utilizado para eliminar por chorreado el óxido en las superficies metálicas?",
+    "o": [
+      "Aplicación de ácidos decapantes.",
+      "Golpes con herramienta neumática.",
+      "Proyección de arena con aire comprimido.",
+      "Pieza inmersa en granalla, dentro de un depósito vibratorio."
+    ]
+  },
+  {
+    "id": "tcm-2022-42",
+    "y": 2022,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-42.webp"],
+    "s": "¿Qué significa el tratamiento superficial cuya sigla es SSPC-SP6?",
+    "o": [
+      "Limpieza con cepillo de disco.",
+      "Limpieza con chorreado ligero.",
+      "Limpieza con chorreado comercial.",
+      "Limpieza con abrasivo a metal casi blanco."
+    ]
+  },
+  {
+    "id": "tcm-2022-43",
+    "y": 2022,
+    "a": "cubicacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2022-43.webp"],
+    "s": "Observe el siguiente detalle de soldadura: tabla KG SOLDADURA E7018, electrodo 3/32\" 2,4mm 170-LA, con amperajes recomendados (diámetro 2,4mm, longitud 300mm, amperaje min 70 - máx 120, electrodos por kg aprox. 55), y una figura de unión en ángulo con cateto S. Considerando la información anterior, ¿cuál es el rendimiento aproximado en ml/kg de la soldadura, para un S = 3 mm, sin refuerzo?",
+    "o": ["8,8 ml/kg", "8,3 ml/kg", "16,6 ml/kg", "24,88 ml/kg"]
+  },
+  {
+    "id": "tcm-2023-01",
+    "y": 2023,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-01.webp"],
+    "s": "Un docente está realizando una visita con sus estudiantes a una mediana empresa que se dedica a construir perfiles de acero. Sus estudiantes pudieron recorrer las instalaciones y ver las diferentes secciones de la empresa. Una vez finalizada la visita, una de sus alumnas le comenta que en varios talleres vieron los contenedores de basura con restos de materiales y basura común mezclados, por ejemplo restos de pinturas, perfiles de acero, botellas plásticas y bolsas. Le pregunta si la empresa podría separar la basura y los residuos de acuerdo con su naturaleza, posibilidad de reciclaje u otra. El docente explica que las empresas se deben acoger a la NCh 3322/2013 de reciclaje en Chile. ¿Cómo puede complementar el docente esta respuesta para atender a la consulta de la alumna con apego a la normativa?",
+    "o": [
+      "La empresa puede separar desechos dejando los residuos de latas en un contenedor verde.",
+      "La empresa puede separar desechos dejando los residuos peligrosos en un contenedor rojo.",
+      "La empresa puede separar desechos depositando envases de vidrio en un contenedor amarillo.",
+      "La empresa puede separar desechos dejando todo tipo de envases y productos fabricados con plásticos en un contenedor gris claro."
+    ]
+  },
+  {
+    "id": "tcm-2023-02",
+    "y": 2023,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-02.webp"],
+    "s": "Un docente está en taller práctico con sus estudiantes, desarrollando la conexión de empalme de vigas, mediante soldadura. En la ejecución se produce emisión de humo en el proceso. A raíz de esto, el profesor explica que existen métodos de soldaduras más sustentables que otros para el desarrollo de esta actividad práctica. ¿Qué método de soldadura cumple mejor la condición de sustentabilidad referida por el docente?",
+    "o": [
+      "Soldadura al arco MIG.",
+      "Soldadura al arco manual.",
+      "Soldadura al arco sumergido.",
+      "Soldadura al arco con electrodo de tungsteno."
+    ]
+  },
+  {
+    "id": "tcm-2023-03",
+    "y": 2023,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-03.webp"],
+    "s": "Un docente observa que sus estudiantes tienen problemas para visualizar cómo es el montaje de una estructura metálica. A fin de acercarlos al mundo productivo, prepara una visita a una obra, para que sus estudiantes puedan ver in situ esta actividad, trabajar en terreno los contenidos relacionados y así orientarlos en la búsqueda de soluciones. Luego de la visita a la obra, ¿cuáles son los pasos del procedimiento observado, para el correcto montaje de una estructura metálica, que debe reforzar el docente con sus estudiantes?",
+    "o": [
+      "Programar montaje en condiciones de seguridad, corroborar rendimiento de material y horas hombre, y revisar detalles de uniones entre cada vértice.",
+      "Coordinar ingreso de materiales previa revisión de programa de obra y revisión de exámenes de altura a los trabajadores, y revisar detalles de uniones entre cada vértice.",
+      "Programar montaje según condiciones climáticas, verificar condiciones de seguridad en el entorno de montaje junto al prevencionista y al rigger, y revisar detalles de uniones entre cada vértice.",
+      "Coordinar ingreso de maquinaria previo al montaje, verificar condiciones de seguridad en el entorno de montaje junto al prevencionista y al jefe de oficina técnica, y revisar detalles de uniones entre cada vértice."
+    ]
+  },
+  {
+    "id": "tcm-2023-04",
+    "y": 2023,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-04.webp"],
+    "s": "Un docente está trabajando con sus estudiantes en la elaboración de una bitácora de control de mantenimiento preventivo y correctivo, de acuerdo a las especificaciones técnicas del fabricante. Para ello, solicita que elaboren un informe con los componentes mencionados utilizando una herramienta digital. ¿Cuál es el recurso tecnológico que se adecúa a los requerimientos de esta actividad y debería considerar el docente para su realización?",
+    "o": ["Excel.", "Word.", "Publisher.", "Power Point."]
+  },
+  {
+    "id": "tcm-2023-05",
+    "y": 2023,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-05.webp"],
+    "s": "Un grupo de estudiantes está trabajando en un proyecto que consiste en representar virtualmente en 3 dimensiones una estructura metálica de un galpón. De acuerdo con los requerimientos que le presenta la profesora, esta representación debe permitir uniones y conexiones. ¿Qué programa permite a los estudiantes cumplir con los requerimientos señalados por la profesora?",
+    "o": ["Tekla®.", "Revit®.", "AutoCad®.", "SolidWorks®."]
+  },
+  {
+    "id": "tcm-2023-06",
+    "y": 2023,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-06.webp"],
+    "s": "Una profesora debe preparar una presentación de la especialidad de Construcciones Metálicas, para estudiantes de segundo medio que elegirán la especialidad que cursarán el año siguiente. Se le solicita a la profesora que explique los objetivos de aprendizajes que deben ser logrados al finalizar el proceso formativo de la especialidad. ¿Qué documento prescriptivo debe utilizar la profesora para su presentación?",
+    "o": ["Planificaciones.", "Plan de estudio.", "Bases curriculares.", "Programas de estudio."]
+  },
+  {
+    "id": "tcm-2023-07",
+    "y": 2023,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-07.webp"],
+    "s": "Un profesor diseña una actividad pedagógica con el propósito de que sus estudiantes adquieran la habilidad para el manejo de un torno. ¿Cuál de las siguientes estrategias metodológicas se adecúa al propósito pedagógico que plantea el docente para esta actividad?",
+    "o": [
+      "Salida a terreno.",
+      "Método de proyecto.",
+      "Demostración guiada.",
+      "Método de detección de fallas."
+    ]
+  },
+  {
+    "id": "tcm-2023-08",
+    "y": 2023,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-08.webp"],
+    "s": "Una profesora iniciará con sus estudiantes el trabajo en torno al siguiente aprendizaje esperado: “Utiliza instrumentos análogos o digitales de manera prolija para realizar mediciones y control de dimensiones”. ¿Qué conocimientos previos requieren haber adquirido los estudiantes para abordar el aprendizaje propuesto?",
+    "o": [
+      "Uso y manejo de instrumentos de medición.",
+      "Verificación de rangos de tolerancias dimensionales.",
+      "Interpretación de nomenclatura en lectura de planos.",
+      "Aplicación de sistema internacional de unidades de medida."
+    ]
+  },
+  {
+    "id": "tcm-2023-09",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-09.webp"],
+    "s": "Un docente de la especialidad abordará el siguiente objetivo en su clase: Realizar montaje con anclaje en altura, de piezas metálicas con apoyos fijos. Para abordar este objetivo, el docente está planificando un repaso de los contenidos previos necesarios. Además de repasar las medidas de seguridad para trabajo en altura, ¿cuál de los siguientes procedimientos debe abordar el docente en su repaso?",
+    "o": [
+      "Armado de estructura metálica en base a NCh.",
+      "Montaje de viga de descanso sobre viga montante.",
+      "Conexión de viga puntal con viga montante, mediante pernos.",
+      "Soldadura de forma referencial viga puntal con viga montante."
+    ]
+  },
+  {
+    "id": "tcm-2023-10",
+    "y": 2023,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-10.webp"],
+    "s": "Un profesor está trabajando con sus estudiantes en una actividad que consiste en realizar una unión soldada con soldadura al arco, de dos placas metálicas. Al finalizar la actividad, dos estudiantes se dan cuenta de que el cordón de soldadura que realizaron tiene una penetración escasa o casi nula y le preguntan al profesor qué pudo haber pasado con la soldadura de sus placas. ¿Qué explicación del profesor permite que los estudiantes comprendan cuál fue su error técnico?",
+    "o": [
+      "El profesor explica que el amperaje pudo haber sido demasiado elevado para soldar.",
+      "El profesor explica que los electrodos podrían haber estado húmedos, lo que hace que no penetren en la placa.",
+      "El profesor explica que la máquina utilizada para regular la corriente puede haber tenido problemas con la intensidad de la energía, demasiado alta o demasiado baja.",
+      "El profesor explica que el enfriamiento del cordón se puede haber producido de forma demasiado rápida, porque la ubicación de la soldadura no es la apropiada."
+    ]
+  },
+  {
+    "id": "tcm-2023-11",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-11.webp"],
+    "s": "Un docente tiene como objetivo que sus estudiantes apliquen tolerancias y cumplimiento con estándares de calidad. ¿Con cuál de las siguientes normas debe trabajar el docente para abordar el contenido señalado?",
+    "o": ["Norma ISO 286.", "Norma ISO 9 001.", "NCh 353 Of.2 000.", "NCh 431 Of. 2 010."]
+  },
+  {
+    "id": "tcm-2023-12",
+    "y": 2023,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-12.webp"],
+    "s": "Un docente solicita a sus estudiantes realizar un trabajo práctico, para lo cual entrega instrucciones claras respecto de los elementos que debe considerar dicho trabajo, sus características y el tiempo destinado para su desarrollo. Considerando que el docente quiere evaluar varios aspectos del trabajo práctico y recoger niveles de desempeño en distintas dimensiones, ¿qué instrumento de evaluación es apropiado en este caso?",
+    "o": [
+      "Rúbrica.",
+      "Pauta de Cotejo.",
+      "Escala de apreciación.",
+      "Prueba de respuesta cerrada de aplicación de conocimientos."
+    ]
+  },
+  {
+    "id": "tcm-2023-13",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-13.webp"],
+    "s": "Los estudiantes están terminando una actividad de mantenimiento de un torno industrial para acero, la que será evaluada con una lista de cotejo. Los indicadores de logro que incluye el docente en el instrumento evaluativo son los siguientes: Verifican el tipo de conexión eléctrica que tiene la maquinaria, según catálogo. Limpian las partes de la maquinaria (platos, husillo, bancada, carro porta herramienta, torre porta herramienta y contrapunto), según las sugerencias del catálogo. Desastillan contrapunto y husillo, según las sugerencias del catálogo. ¿Qué otro indicador de logro corresponde incluir para evaluar el desempeño de la actividad realizada por los estudiantes?",
+    "o": [
+      "Cambian carbones de caja Norton, según indica el catálogo del fabricante.",
+      "Lubrican platos de recepción de virutas metálicas para retiro de limpieza, según el catálogo del fabricante.",
+      "Cambian las protecciones térmicas de los conductores eléctricos de la máquina hacia empalme provisorio del taller.",
+      "Lubrican las partes del torno (caja de cambios, rodamientos de motor, cabezal fijo, contrapunto, carro auxiliar, transversal y principal), de acuerdo con el catálogo del fabricante."
+    ]
+  },
+  {
+    "id": "tcm-2023-14",
+    "y": 2023,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-14.webp"],
+    "s": "Un docente trabajó con sus estudiantes el objetivo “Identificar procedimientos de izaje para el montaje de estructuras metálicas”, utilizando como ejemplo el montaje de cerchas reticuladas sobre pilares reticulados. Posteriormente, al evaluar mediante una prueba escrita, observó que el 60% de sus estudiantes no logró contestar las preguntas relacionadas con el proceso y la forma de conexión entre dos estructuras. De acuerdo con la evidencia observada en la evaluación, ¿cuál de las siguientes actividades le permite al docente reorientar el aprendizaje de sus estudiantes?",
+    "o": [
+      "Solicitar a los estudiantes que construyan una maqueta de montaje de cerchas reticuladas, poniendo énfasis en el proceso, los tipos de uniones y la forma de unir dos estructuras.",
+      "Realizar una salida a terreno a una maestranza que se dedique a construir estructuras de cerchas reticuladas, para observar el proceso, los tipos de uniones y la forma de unir dos estructuras.",
+      "Realizar una salida a terreno en una obra, en la que se esté realizando el montaje de marquesina y altillo con base reticulada, para observar cómo se realiza el proceso de montaje, y los tipos y forma de unir dos estructuras metálicas.",
+      "Solicitar a los estudiantes que construyan una maqueta de cerchas reticuladas, las que deben estar ancladas a los insertos de los pilares prefabricados, poniendo énfasis en el proceso, los tipos de uniones y la forma de unir dos estructuras."
+    ]
+  },
+  {
+    "id": "tcm-2023-15",
+    "y": 2023,
+    "a": "soldadura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-15.webp"],
+    "s": "Observe la siguiente imagen de una pieza en L con una unión soldada en el ángulo interior, con un rebaje en el borde de una de las piezas donde se aloja el cordón. ¿A qué tipo de unión corresponde la imagen anterior?",
+    "o": ["Borde.", "Esquina.", "Traslape.", "De canto."]
+  },
+  {
+    "id": "tcm-2023-16",
+    "y": 2023,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-16.webp"],
+    "s": "Observe el siguiente plano: una placa base PL 400x350x12 con una placa de refuerzo AT PL e=6 soldada formando un triángulo (cartela), con cota de soldadura \"4\" indicada con símbolo de bandera triangular continua. ¿Qué tipo de soldadura se indica en el detalle interpretado?",
+    "o": ["Bisel.", "Tapón.", "Filete.", "De punto."]
+  },
+  {
+    "id": "tcm-2023-17",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-17.webp"],
+    "s": "¿Qué Norma Chilena se refiere a la posición de las vistas en un plano?",
+    "o": ["NCh 1 188.", "NCh 1 193.", "NCh 1 253.", "NCh 1 471."]
+  },
+  {
+    "id": "tcm-2023-18",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-18.webp"],
+    "s": "Observe la siguiente imagen correspondiente a una estructura: una elevación con columnas P1 y P2 unidas por diagonales D1 a D6 en cruz, con cotas de elevación (EL. 3807,050; EL. 3804,100; EL. 3799,075) y referencias a planos de detalle para columnas y diagonales laterales. ¿Qué vista se representa en la imagen anterior?",
+    "o": ["Plano de anclaje.", "Plano de montaje.", "Detalles de montaje.", "Elevación de montaje."]
+  },
+  {
+    "id": "tcm-2023-19",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-19.webp"],
+    "s": "Observe la siguiente representación del plano para la fabricación de roscas: una placa de 200x200 mm con 4 perforaciones Ø10 en las esquinas, dos roscas M20 (una a 5° y otra a 15° de un eje de referencia R90) y una perforación central Ø50. Según la imagen anterior, ¿cuál de las siguientes herramientas se debe utilizar para marcar los centros?",
+    "o": ["Regla.", "Compás.", "Granete.", "Goniómetro."]
+  },
+  {
+    "id": "tcm-2023-20",
+    "y": 2023,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-20.webp"],
+    "s": "Se requiere realizar un corte de sección circular interior en una plancha de acero de 6 mm de espesor, según una placa de 200x200 mm con un cuarto de círculo de radio 80 mm removido en una esquina. Considerando que se debe realizar el corte con la mayor precisión posible, ¿qué equipo o herramienta es la adecuada para este procedimiento?",
+    "o": ["Esmeril angular.", "Sierra para acero.", "Cortadora plasma.", "Cortadora guillotina."]
+  },
+  {
+    "id": "tcm-2023-21",
+    "y": 2023,
+    "a": "cubicacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-21.webp"],
+    "s": "Observe la siguiente imagen de una estructura: un panel de 1000x750 mm formado por barras verticales paralelas espaciadas regularmente dentro de un marco. Según la imagen anterior y considerando que las barras que se utilizarán son de 6 m de largo, ¿cuántas barras se requieren para construir la estructura?",
+    "o": ["1 barra.", "2 barras.", "3 barras.", "4 barras."]
+  },
+  {
+    "id": "tcm-2023-22",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-22.webp"],
+    "s": "¿Cuáles son las dimensiones del desarrollo para fabricar un ángulo plegado de 50 x 50 x 3 x 1.000 mm?",
+    "o": ["1.000 x 94 x 3", "1.000 x 97 x 3", "1.000 x 100 x 3", "1.000 x 103 x 3"]
+  },
+  {
+    "id": "tcm-2023-23",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-23.webp"],
+    "s": "Observe la siguiente tabla que corresponde al desglose de actividades de la construcción de un supermercado: 3.1 Fundaciones, 3.2 Hormigón armado y simple (3.2.1 Hormigón de muros, cadenas, pilares, losas; 3.2.2 Acero de refuerzos), 3.3 Moldaje (3.3.1 Moldaje fundaciones; 3.3.2 Moldaje de muros), 3.4 Estructuras metálicas acero (3.4.1 Cerchas; 3.4.2 Costaneras; 3.4.3 Vigas y pilares). Según la tabla anterior, ¿a qué partida corresponden los ítems de especificación técnica de la construcción?",
+    "o": ["Obra gruesa.", "Terminaciones.", "Trazado y niveles.", "Instalación de faena."]
+  },
+  {
+    "id": "tcm-2023-24",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-24.webp"],
+    "s": "Después de utilizar una máquina soldadora, ¿qué acción de mantenimiento se debe realizar?",
+    "o": [
+      "Guardar la soldadora en un ambiente seco.",
+      "Verificar el cableado de la máquina soldadora.",
+      "Retirar todo material inflamable de la soldadora.",
+      "Verificar el voltaje de conexión de la máquina soldadora."
+    ]
+  },
+  {
+    "id": "tcm-2023-25",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-25.webp"],
+    "s": "¿Cuál de las siguientes acciones corresponde a un mantenimiento preventivo para un esmeril angular?",
+    "o": [
+      "Cambio de carbones.",
+      "Cambio del cordón eléctrico.",
+      "Inspección de la herramienta al empezar cada jornada laboral.",
+      "Verificación del estado eléctrico de las bobinas internas de la máquina."
+    ]
+  },
+  {
+    "id": "tcm-2023-26",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-26.webp"],
+    "s": "¿A qué tipo de mantenimiento corresponde el realizar inspección de cordón y enchufe a herramientas eléctricas monofásicas?",
+    "o": ["Correctivo.", "Predictivo.", "Preventivo.", "Cero horas."]
+  },
+  {
+    "id": "tcm-2023-27",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-27.webp"],
+    "s": "Observe la siguiente imagen de un torno con una pieza (fotografía de una pieza cilíndrica sujeta en el plato del torno). Según la imagen anterior, ¿cómo se denomina el proceso de medición que se le realiza a la pieza antes de mecanizar?",
+    "o": [
+      "Medición de diámetro.",
+      "Medición de paralelismo.",
+      "Medición de concentricidad.",
+      "Medición de perpendicularidad."
+    ]
+  },
+  {
+    "id": "tcm-2023-28",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-28.webp"],
+    "s": "¿Qué proceso de fabricación se utiliza para fabricar 50 golillas de diámetro interior 12 mm, en plancha de 5 mm de espesor?",
+    "o": ["Anillado.", "Taladrado.", "Embutido.", "Punzonado."]
+  },
+  {
+    "id": "tcm-2023-29",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-29.webp"],
+    "s": "Observe la siguiente imagen: una placa atiesadores de 800x800x100 mm con un chaflán de 20° en una esquina, 4 perforaciones (2 roscadas M10 tip.) en configuración rectangular de 80x80 mm, con nota \"Son 10 atiesadores, Acero 10mm esp.\". ¿Cuáles son las herramientas y máquinas necesarias para el mecanizado M10?",
+    "o": [
+      "Fresadora y fresa.",
+      "Taladro y biselador.",
+      "Taladro portátil y terraja.",
+      "Taladro pedestal y machos."
+    ]
+  },
+  {
+    "id": "tcm-2023-30",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-30.webp"],
+    "s": "Según la normativa ISO, ¿qué herramienta de torno se debe utilizar para realizar un trabajo de roscado exterior?",
+    "o": [
+      "Herramienta ISO 263.",
+      "Herramienta ISO 282.",
+      "Herramienta ISO 283.",
+      "Herramienta ISO 351."
+    ]
+  },
+  {
+    "id": "tcm-2023-31",
+    "y": 2023,
+    "a": "cubicacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-31.webp"],
+    "s": "Observe la siguiente figura que corresponde a un cilindro embutido, con diámetro D=300 mm y altura H=100 mm. Para la fabricación de un recipiente cilíndrico mediante el proceso de embutido como el de la imagen anterior, ¿cuánto debe medir el diámetro del disco que se cortará para producir el recipiente?",
+    "o": ["387 mm.", "400 mm.", "458 mm.", "500 mm."]
+  },
+  {
+    "id": "tcm-2023-32",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-32.webp"],
+    "s": "¿Cuál de los siguientes acabados superficiales corresponde a un proceso de bruñido? Se muestran cuatro fotografías: A) superficie moleteada con patrón de rombos en relieve; B) superficie metálica curva con un patrón cruzado de rayado fino y brillante (patrón entrecruzado típico del bruñido); C) una pieza en forma de L pulida tipo espejo sobre una base perforada; D) una pieza fundida con dos perforaciones, una lisa y una roscada.",
+    "o": [
+      "La fotografía A (superficie moleteada).",
+      "La fotografía B (superficie con patrón cruzado brillante).",
+      "La fotografía C (pieza pulida tipo espejo).",
+      "La fotografía D (pieza fundida con perforaciones)."
+    ]
+  },
+  {
+    "id": "tcm-2023-33",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-33.webp"],
+    "s": "En la siguiente tabla se desarrollan la interpretación y el cálculo de los procesos de definición de un material: tabla de composición química y propiedades mecánicas del acero ASTM A36, incluyendo límite de fluencia fy = 2530 kg/cm², junto con un gráfico esfuerzo-deformación. A partir de la información presentada, ¿cuál es la trasformación de la unidad de medida del límite de fluencia, expresado en libras por pulgada cuadrada?",
+    "o": ["154,3 lbf/in²", "996 lbf/in²", "2.196 lbf/in²", "35.985 lbf/in²"]
+  },
+  {
+    "id": "tcm-2023-34",
+    "y": 2023,
+    "a": "soldadura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-34.webp"],
+    "s": "¿Qué tipo de electrodo ha sido diseñado principalmente para soldar aceros inoxidables austeníticos con un contenido extra bajo de carbono?",
+    "o": ["E 308 L", "E 7018", "E 7024", "E-9018-B3"]
+  },
+  {
+    "id": "tcm-2023-35",
+    "y": 2023,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-35.webp"],
+    "s": "¿Qué procedimiento de soldadura se requiere para soldar con temperaturas sobre los 30 000 °C con gas protector?",
+    "o": ["Sistema TIG.", "Sistema MIG.", "Sistema plasma.", "Sistema arco manual."]
+  },
+  {
+    "id": "tcm-2023-36",
+    "y": 2023,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-36.webp"],
+    "s": "Observe la siguiente imagen que representa una unión soldada: dos placas unidas a tope con un bisel simple (chaflán en una sola pieza) indicado por el símbolo de soldadura sobre la línea de referencia. ¿Qué procedimiento se indica en la imagen anterior?",
+    "o": [
+      "Soldadura en ángulo.",
+      "Soldadura con bisel en U.",
+      "Soldadura con bisel simple.",
+      "Soldadura a tope sin chaflán."
+    ]
+  },
+  {
+    "id": "tcm-2023-37",
+    "y": 2023,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-37.webp"],
+    "s": "¿Cuál es el guante de protección personal adecuado para realizar un proceso de soldadura?",
+    "o": ["Guante de PVC.", "Guante de fibra.", "Guante de nitrilo.", "Guante de descarne."]
+  },
+  {
+    "id": "tcm-2023-38",
+    "y": 2023,
+    "a": "diseno",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-38.webp"],
+    "s": "Observe la siguiente imagen de un plano de fabricación: una vista de una viga con perforaciones (pa, pb, na) y cotas 255 y 155, con un símbolo circular tipo \"A\" señalado por una flecha, junto a la referencia \"903.740 (P.B.)\". ¿Qué indica el símbolo que señala la flecha?",
+    "o": [
+      "Indica corte y sección.",
+      "Indica nivel de la estructura.",
+      "Indica dirección de las placas.",
+      "Indica detallamiento de piezas."
+    ]
+  },
+  {
+    "id": "tcm-2023-39",
+    "y": 2023,
+    "a": "soldadura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-39.webp"],
+    "s": "Observe la siguiente imagen de un detalle estructural: un círculo que muestra la unión de dos piezas mediante soldadura, con cota 300, nomenclatura \"pc\", \"nb\", \"IN 30 X 44.6 ~mb\" y cotas 8060, 50, 50, con un símbolo de soldadura \"TIP.\". En la imagen anterior, ¿qué tipo de unión de soldadura se presenta?",
+    "o": [
+      "Unión de soldadura de filete en ambos lados.",
+      "Unión de soldadura de traslape en ambos lados.",
+      "Unión de soldadura de esquina en ambos lados.",
+      "Unión de soldadura a tope con bisel en ambos lados."
+    ]
+  },
+  {
+    "id": "tcm-2023-40",
+    "y": 2023,
+    "a": "soldadura",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-40.webp"],
+    "s": "¿Cuál es el método más económico y rápido para medir espesores de pintura?",
+    "o": [
+      "Por rayos X.",
+      "Por galgas micrométricas.",
+      "Por frecuencia de ultrasonido.",
+      "Por campo electromagnético."
+    ]
+  },
+  {
+    "id": "tcm-2023-41",
+    "y": 2023,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-41.webp"],
+    "s": "¿Cuál es el tratamiento utilizado para eliminar por chorreado el óxido en las superficies metálicas?",
+    "o": [
+      "Aplicación de ácidos decapantes.",
+      "Golpes con herramienta neumática.",
+      "Proyección de arena con aire comprimido.",
+      "Pieza inmersa en granalla, dentro de un depósito vibratorio."
+    ]
+  },
+  {
+    "id": "tcm-2023-42",
+    "y": 2023,
+    "a": "soldadura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-42.webp"],
+    "s": "¿Qué significa el tratamiento superficial cuya sigla es SSPC-SP6?",
+    "o": [
+      "Limpieza con cepillo de disco.",
+      "Limpieza con chorreado ligero.",
+      "Limpieza con chorreado comercial.",
+      "Limpieza con abrasivo a metal casi blanco."
+    ]
+  },
+  {
+    "id": "tcm-2023-43",
+    "y": 2023,
+    "a": "cubicacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2023-43.webp"],
+    "s": "Observe el siguiente detalle de soldadura: tabla KG SOLDADURA E7018, electrodo 3/32\" 2,4mm 170-LA, con amperajes recomendados (diámetro 2,4mm, longitud 300mm, amperaje min 70 - máx 120, electrodos por kg aprox. 55), y una figura de unión en ángulo con cateto S. Considerando la información anterior, ¿cuál es el rendimiento aproximado en ml/kg de la soldadura, para un S = 3 mm, sin refuerzo?",
+    "o": ["8,8 ml/kg", "8,3 ml/kg", "16,6 ml/kg", "24,88 ml/kg"]
   }
 ]
