@@ -4193,15 +4193,14 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2021-60.webp"],
-    "s": "| Según las sugerencias establecidas en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál de las siguientes acciones forma parte del análisis didáctico de los módulos?\nSeleccionar los objetivos genéricos que se vinculan con los aprendizajes esperados a",
+    "s": "Según las sugerencias establecidas en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál de las siguientes acciones forma parte del análisis didáctico de los módulos?",
     "o": [
-      "trabajar.",
-      "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar. Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que",
-      "refieren.",
+      "Seleccionar los objetivos genéricos que se vinculan con los aprendizajes esperados a trabajar.",
+      "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar.",
+      "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
       "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
     ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-01",
@@ -4692,16 +4691,15 @@
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-31.webp"],
     "pre": "Observe las siguientes imágenes que corresponden a un requerimiento realizado y al molde de un producto:",
-    "s": "Detalle de correspondencia de las piezas y cortes a realizar: n Pieza 1: delantero, cortar 2 veces (encarados) y afinar el lado izquierdo. n Pieza 2: espalda, cortar 2 veces (encarados).",
+    "s": "Detalle de correspondencia de las piezas y cortes a realizar:\nPieza 1: delantero, cortar 2 veces (encarados) y afinar el lado izquierdo.\nPieza 2: espalda, cortar 2 veces (encarados).\nPieza 3: cinturilla, cortar 2 veces de género y 2 de entretela (encarados).\nPieza 4: corte bolsillo, cortar 2 veces (encaradas).\nPieza 5: remate abertura bolsillo, cortar 2 veces de género y 2 de entretela (encarados).\nPieza 6: remate de la cremallera, cortar 1 vez.\nPieza 7: remate de bolsillo espalda, cortar 2 veces.\nPieza 8: fondo de bolsillo, cortar 2 veces de forro (encarados).\nPieza 9: vivo bolsillo espalda, cortar 2 veces de género y 2 de entretela (encarados).\nPieza 10: pasadores, cortar 1 vez.\n\nSegún la imagen presentada del pantalón, se deben hacer algunas adecuaciones y correcciones en el molde de acuerdo al despiece. ¿Cuál es la corrección que se debe realizar al molde base considerando el despiece del molde del pantalón?",
     "o": [
-      "Pieza 3: cinturilla, cortar 2 veces de género y 2 de entretela (encarados). = Pieza 4: corte bolsillo, cortar 2 veces (encaradas). n Pieza 5: remate abertura bolsillo, cortar 2 veces de género y 2 de entretela (encarados). = Pieza 6: remate de la cremallera, cortar 1 vez. = Pieza 7: remate de bolsillo espalda, cortar 2 veces. = Pieza 8: fondo de bolsillo, cortar 2 veces de forro (encarados). = Pieza 9: vivo bolsillo espalda, cortar 2 veces de género y 2 de entretela (encarados). = Pieza 10: pasadores, cortar 1 vez. Según la imagen presentada del pantalón, se deben hacer algunas adecuaciones y correcciones en el molde de acuerdo al despiece. ¿Cuál es la corrección que se debe realizar al molde base considerando el despiece del molde del pantalón? A En la pieza 6 se debe colocar: cortar 2 veces.",
+      "En la pieza 6 se debe colocar: cortar 2 veces.",
       "Se debe cambiar el tipo de bolsillo a diagonal o argentino.",
       "En piezas 1 y 2 se debe afinar el bajo desde el muslo, en sus costados.",
       "En la pieza 2 se debe colocar: cortar 1 vez (ya que se debe afinar la entrepierna)."
     ],
     "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2022-31.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2022-32",
@@ -5344,16 +5342,15 @@
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2023-31.webp"],
     "pre": "Observe las siguientes imágenes que corresponden a un requerimiento realizado y al molde de un producto:",
-    "s": "Detalle de correspondencia de las piezas y cortes a realizar: n Pieza 1: delantero, cortar 2 veces (encarados) y afinar el lado izquierdo. n Pieza 2: espalda, cortar 2 veces (encarados).",
+    "s": "Detalle de correspondencia de las piezas y cortes a realizar:\nPieza 1: delantero, cortar 2 veces (encarados) y afinar el lado izquierdo.\nPieza 2: espalda, cortar 2 veces (encarados).\nPieza 3: cinturilla, cortar 2 veces de género y 2 de entretela (encarados).\nPieza 4: corte bolsillo, cortar 2 veces (encaradas).\nPieza 5: remate abertura bolsillo, cortar 2 veces de género y 2 de entretela (encarados).\nPieza 6: remate de la cremallera, cortar 1 vez.\nPieza 7: remate de bolsillo espalda, cortar 2 veces.\nPieza 8: fondo de bolsillo, cortar 2 veces de forro (encarados).\nPieza 9: vivo bolsillo espalda, cortar 2 veces de género y 2 de entretela (encarados).\nPieza 10: pasadores, cortar 1 vez.\n\nSegún la imagen presentada del pantalón, se deben hacer algunas adecuaciones y correcciones en el molde de acuerdo al despiece. ¿Cuál es la corrección que se debe realizar al molde base considerando el despiece del molde del pantalón?",
     "o": [
-      "Pieza 3: cinturilla, cortar 2 veces de género y 2 de entretela (encarados). = Pieza 4: corte bolsillo, cortar 2 veces (encaradas). n Pieza 5: remate abertura bolsillo, cortar 2 veces de género y 2 de entretela (encarados). = Pieza 6: remate de la cremallera, cortar 1 vez. = Pieza 7: remate de bolsillo espalda, cortar 2 veces. = Pieza 8: fondo de bolsillo, cortar 2 veces de forro (encarados). = Pieza 9: vivo bolsillo espalda, cortar 2 veces de género y 2 de entretela (encarados). = Pieza 10: pasadores, cortar 1 vez. Según la imagen presentada del pantalón, se deben hacer algunas adecuaciones y correcciones en el molde de acuerdo al despiece. ¿Cuál es la corrección que se debe realizar al molde base considerando el despiece del molde del pantalón? A En la pieza 6 se debe colocar: cortar 2 veces.",
+      "En la pieza 6 se debe colocar: cortar 2 veces.",
       "Se debe cambiar el tipo de bolsillo a diagonal o argentino.",
       "En piezas 1 y 2 se debe afinar el bajo desde el muslo, en sus costados.",
       "En la pieza 2 se debe colocar: cortar 1 vez (ya que se debe afinar la entrepierna)."
     ],
     "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2023-31.webp"],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2023-32",
@@ -5710,13 +5707,12 @@
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-13.webp"],
     "s": "Una profesora, en el taller de técnicas textiles, se encuentra realizando con sus estudiantes una actividad que consiste en la creación de tejidos aglomerados como por ejemplo, el fieltro. Una estudiante pregunta a la profesora: ¿Por qué no se puede utilizar material sintético que imite uno natural para hacer fieltro?\n¿Cuál de las siguientes explicaciones de la docente permite responder con rigor técnico la inquietud de la estudiante?",
     "o": [
-      "Porque la viscosa es un material muy suave, el cual al frotarlo y exponerlo al agua se deshace con mucha facilidad, no logrando formar un paño de fieltro estable, como lo hace la fibra de lana. Porque el material sintético siempre se presenta como filamento de fibra continua, por lo cual no",
-      "cuenta con las fibras cortas que se encogen y entrelazan ante la fricción, como lo hace la fibra de lana.",
-      "Porque el acrílico, a pesar de ser una fibra sintética que busca imitar a la lana estando construida por fibras cortas, estas tienden a encogerse frente a la fricción, deformándose el paño que se logra formar. Porque la fibra sintética, aún cuando se presente como fibra corta e imita las características",
-      "físicas de la lana, no tiene las mismas propiedades ni comportamiento frente a la aplicación de calor y fricción. Para que las fibras sintéticas generen un paño no tejido, se deben adherir con la ayuda de un pegamento."
+      "Porque la viscosa es un material muy suave, el cual al frotarlo y exponerlo al agua se deshace con mucha facilidad, no logrando formar un paño de fieltro estable, como lo hace la fibra de lana.",
+      "Porque el material sintético siempre se presenta como filamento de fibra continua, por lo cual no cuenta con las fibras cortas que se encogen y entrelazan ante la fricción, como lo hace la fibra de lana.",
+      "Porque el acrílico, a pesar de ser una fibra sintética que busca imitar a la lana estando construida por fibras cortas, estas tienden a encogerse frente a la fricción, deformándose el paño que se logra formar.",
+      "Porque la fibra sintética, aún cuando se presente como fibra corta e imita las características físicas de la lana, no tiene las mismas propiedades ni comportamiento frente a la aplicación de calor y fricción. Para que las fibras sintéticas generen un paño no tejido, se deben adherir con la ayuda de un pegamento."
     ],
-    "v": "ok",
-    "obs": "Alternativas posiblemente mal extraídas desde una tabla del enunciado; pendiente de transcripción manual desde la imagen."
+    "v": "ok"
   },
   {
     "id": "tvt-2024-14",
