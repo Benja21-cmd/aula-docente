@@ -160,9 +160,9 @@ export const EBS: EbsInfo[] = [
     id: "metalurgia-extractiva-tp",
     slug: "metalurgia-extractiva-tp",
     prefijo: "tme",
-    explicaciones: false,
+    explicaciones: true,
     avisoPruebas:
-      "Están cargadas las pruebas de 2017 a 2022 y la de 2024 (2022 tiene 42 preguntas oficiales, no 60). No se pudo cargar la prueba 2023: el PDF entregado para ese año es una copia idéntica del de 2022, por lo que falta el PDF correcto de esa prueba.",
+      "Están cargadas todas las pruebas disponibles de esta especialidad: 2017 a 2022 y 2024 (2022 tiene 42 preguntas oficiales, no 60). La prueba 2023 aún no está cargada: el archivo entregado para ese año es una copia idéntica del de 2022, y falta el cuadernillo correcto.",
   },
   {
     id: "refrigeracion-climatizacion-tp",

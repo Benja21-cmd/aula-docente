@@ -1400,7 +1400,6 @@ describe("Cobertura Atención de Enfermería TP", () => {
   });
 });
 
-// Todavía no tiene explicaciones redactadas (explicaciones: false en registro.ts).
 describe("Cobertura Metalurgia Extractiva TP", () => {
   const preguntas = bancoMetalurgiaExtractiva as {
     id: string;
