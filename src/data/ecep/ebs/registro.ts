@@ -238,7 +238,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "tdt",
     explicaciones: true,
     avisoPruebas:
-      "Por ahora están cargadas y auditadas las pruebas 2017 y 2018. El resto de los años se agregará más adelante.",
+      "Por ahora están cargadas y auditadas las pruebas 2017, 2018 y 2019. El resto de los años se agregará más adelante.",
   },
   {
     id: "operaciones-portuarias-tp",

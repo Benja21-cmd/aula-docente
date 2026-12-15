@@ -1795,5 +1795,907 @@
       "La competencia y sus dimensiones."
     ],
     "img": ["/ecep/eb-dibujo-tecnico-tp/q/2018-60.webp"]
+  },
+  {
+    "id": "tdt-2019-01",
+    "y": 2019,
+    "n": 1,
+    "a": "fundamentos",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-01.webp"],
+    "v": "ok",
+    "s": "¿Qué nombre recibe el corte A-B?",
+    "o": ["Parcial.", "Transversal.", "Longitudinal.", "Por distintos planos paralelos."],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-01.webp"]
+  },
+  {
+    "id": "tdt-2019-02",
+    "y": 2019,
+    "n": 2,
+    "a": "fundamentos",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-02.webp"],
+    "v": "ok",
+    "s": "¿A qué método de proyección corresponde el elemento graficado?",
+    "o": [
+      "Proyección oblicua.",
+      "Proyección dimétrica.",
+      "Proyección ortogonal.",
+      "Proyección isométrica."
+    ],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-02.webp"]
+  },
+  {
+    "id": "tdt-2019-03",
+    "y": 2019,
+    "n": 3,
+    "a": "fundamentos",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-03.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la NCh2268/2. Of.96 - ISO5456/2, ¿en qué método de proyección está representado el objeto?",
+    "o": ["Primer diedro.", "Tercer diedro.", "Proyección central.", "Perspectiva de dos puntos."],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-03.webp"]
+  },
+  {
+    "id": "tdt-2019-04",
+    "y": 2019,
+    "n": 4,
+    "a": "fundamentos",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-04.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tdt-2019-05",
+    "y": 2019,
+    "n": 5,
+    "a": "fundamentos",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-05.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tdt-2019-06",
+    "y": 2019,
+    "n": 6,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-06.webp"],
+    "v": "ok",
+    "s": "En Dibujo técnico, ¿qué se representa con línea fina continua?",
+    "o": ["Ejes de simetría.", "Contornos vivos.", "Contornos ocultos.", "Dimensionamientos."]
+  },
+  {
+    "id": "tdt-2019-07",
+    "y": 2019,
+    "n": 7,
+    "a": "fundamentos",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-07.webp"],
+    "v": "ok",
+    "s": "¿Qué recomendación de la NCh 16 para dimensionar las características de una pieza mecánica no se cumple en el corte anterior?",
+    "o": [
+      "Trazar una línea de dimensión sin interrupción.",
+      "Utilizar una línea de eje como línea de dimensión.",
+      "Intersectar líneas de dimensión y líneas de proyección.",
+      "Trazar líneas de dimensión en forma perpendicular a la característica."
+    ],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-07.webp"]
+  },
+  {
+    "id": "tdt-2019-08",
+    "y": 2019,
+    "n": 8,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-08.webp"],
+    "v": "ok",
+    "s": "En el ploteo de un plano de proyecto, ¿qué variable se debe configurar para la valorización del plano?",
+    "o": ["Tamaño de papel.", "Escala del dibujo.", "Espesor de líneas.", "Orientación del plano."]
+  },
+  {
+    "id": "tdt-2019-09",
+    "y": 2019,
+    "n": 9,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-09.webp"],
+    "v": "ok",
+    "s": "En la impresión de un plano de arquitectura a escala cuyo valor dimensional (o cota) se ha utilizado para dibujar y dimensionar, por ejemplo, ancho de puerta 0,80 m y vano de ventanas 1,60 m. Si el plano está dibujado en la misma unidad dimensional en model y paper, ¿cuál es el factor de escala para imprimir en AutoCAD® 2017 en un formato A0 en escala 1:50?",
+    "o": ["0,2", "0,02", "20", "200"]
+  },
+  {
+    "id": "tdt-2019-10",
+    "y": 2019,
+    "n": 10,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-10.webp"],
+    "v": "ok",
+    "s": "Se requiere utilizar un formato A2 para dibujar la planta arquitectónica de una edificación de 50 x 32 m. ¿Cuál de las siguientes escalas es la más apropiada para lograr una correcta diagramación y equilibrio del plano?",
+    "o": ["1:20", "1:50", "1:100", "1:200"]
+  },
+  {
+    "id": "tdt-2019-11",
+    "y": 2019,
+    "n": 11,
+    "a": "fundamentos",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-11.webp"],
+    "v": "ok",
+    "s": "Para imprimir en escala 1:1 el plano del conjunto mecánico, considerando que la distancia entre vistas es de 70 mm equidistantes entre sí, ¿qué tamaño del formato de impresión se debe utilizar?",
+    "o": ["A3", "A0", "A1", "A2"],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-11.webp"]
+  },
+  {
+    "id": "tdt-2019-12",
+    "y": 2019,
+    "n": 12,
+    "a": "fundamentos",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-12.webp"],
+    "v": "ok",
+    "s": "¿Qué tipo de corte está representado en la imagen anterior?",
+    "o": ["Parcial.", "Total con giro.", "Por planos paralelos.", "Total por un solo plano."],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-12.webp"]
+  },
+  {
+    "id": "tdt-2019-13",
+    "y": 2019,
+    "n": 13,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-13.webp"],
+    "v": "ok",
+    "s": "En un proyecto de edificación de una vivienda se solicita a un dibujante que represente, por medio de un corte, detalles constructivos que exhiban los materiales que se van a utilizar. ¿Cuál de los siguientes cortes presenta de modo más detallado esta información?",
+    "o": ["Seccional.", "Escantillón.", "Transversal.", "Longitudinal."]
+  },
+  {
+    "id": "tdt-2019-14",
+    "y": 2019,
+    "n": 14,
+    "a": "arquitectura",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-14.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tdt-2019-15",
+    "y": 2019,
+    "n": 15,
+    "a": "arquitectura",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-15.webp"],
+    "v": "ok",
+    "s": "¿A qué corresponde la representación arquitectónica que se visualiza?",
+    "o": [
+      "Corte de arquitectura.",
+      "Elevación de arquitectura.",
+      "Escantillón de arquitectura.",
+      "Perspectiva de arquitectura."
+    ],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-15.webp"]
+  },
+  {
+    "id": "tdt-2019-16",
+    "y": 2019,
+    "n": 16,
+    "a": "arquitectura",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-16.webp"],
+    "v": "ok",
+    "s": "¿Qué representa la zona encerrada en un círculo?",
+    "o": ["Caja de escala.", "Closet de baños.", "Vacío estructural.", "Shaft de instalaciones."],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-16.webp"]
+  },
+  {
+    "id": "tdt-2019-17",
+    "y": 2019,
+    "n": 17,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-17.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción:\n\nPlano que muestra la edificación y sus dimensiones generales inserta en el terreno donde se va a erigir, como así también los accesos y otras características significativas del terreno.\n\n¿A qué tipo de plano corresponde la descripción anterior?",
+    "o": [
+      "Plano de ubicación.",
+      "Plano de superficies.",
+      "Plano de fundaciones.",
+      "Plano de emplazamiento."
+    ]
+  },
+  {
+    "id": "tdt-2019-18",
+    "y": 2019,
+    "n": 18,
+    "a": "arquitectura",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-18.webp"],
+    "v": "ok",
+    "s": "En el plano anterior se pueden identificar las siguientes materialidades:\n\n- Pilares de hormigón armado.\n- Piso de madera laminada.\n\n¿Qué otra materialidad se puede identificar a partir del plano anterior?",
+    "o": [
+      "Piso flotante.",
+      "Pilares de acero.",
+      "Muro de tabiquería madera.",
+      "Muros de albañilería confinada."
+    ],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-18.webp"]
+  },
+  {
+    "id": "tdt-2019-19",
+    "y": 2019,
+    "n": 19,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-19.webp"],
+    "v": "ok",
+    "s": "Para proyectar planos de una vivienda, se requiere conocer los niveles y geometría del terreno. ¿Qué procedimiento se debe utilizar?",
+    "o": ["Nivelación.", "Aerofotogrametría.", "Medición en terreno.", "Levantamiento topográfico."]
+  },
+  {
+    "id": "tdt-2019-20",
+    "y": 2019,
+    "n": 20,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-20.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la OGUC, para solicitar un permiso de obra menor para la ampliación de una vivienda social, ¿a qué escala debe estar el plano de planta?",
+    "o": ["1:20", "1:25", "1:50", "1:100"]
+  },
+  {
+    "id": "tdt-2019-21",
+    "y": 2019,
+    "n": 21,
+    "a": "arquitectura",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-21.webp"],
+    "v": "ok",
+    "s": "¿Qué representa la letra i de la imagen anterior?",
+    "o": [
+      "Espesor de pavimento.",
+      "Cota de terreno natural.",
+      "Cota de elevación en perfil.",
+      "Pendiente transversal de calzada."
+    ],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-21.webp"]
+  },
+  {
+    "id": "tdt-2019-22",
+    "y": 2019,
+    "n": 22,
+    "a": "arquitectura",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-22.webp"],
+    "v": "ok",
+    "s": "En el plano anterior, ¿qué representa la línea indicada con el número 1?",
+    "o": ["Rasante.", "Eje de calzada.", "Línea de oficial.", "Línea de edificación."],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-22.webp"]
+  },
+  {
+    "id": "tdt-2019-23",
+    "y": 2019,
+    "n": 23,
+    "a": "arquitectura",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-23.webp"],
+    "v": "ok",
+    "s": "¿Qué tipo de información de un terreno entrega el plano de la imagen anterior?",
+    "o": [
+      "Colector de alcantarillado y matrices de agua potable.",
+      "Geometría del terreno, desde el punto de vista planimétrico y altimétrico.",
+      "Límites del terreno, deslindes y frentes, además de los accesos principales y accesos especiales para vehículos.",
+      "Indicación expresa de las vías o espacios públicos existentes en la proximidad del terreno y otros elementos referenciales de la ubicación."
+    ],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-23.webp"]
+  },
+  {
+    "id": "tdt-2019-24",
+    "y": 2019,
+    "n": 24,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-24.webp"],
+    "v": "ok",
+    "s": "¿Qué elemento presente en un plano de urbanismo entrega información sobre las características geográficas del terreno?",
+    "o": [
+      "Curvas de nivel.",
+      "Grilla de coordenadas.",
+      "Cuadro de superficies.",
+      "Distribución por zonas."
+    ]
+  },
+  {
+    "id": "tdt-2019-25",
+    "y": 2019,
+    "n": 25,
+    "a": "redes-interiores",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-25.webp"],
+    "v": "ok",
+    "s": "En un plano de una instalación domiciliaria de agua potable, ¿qué representa la figura anterior?",
+    "o": [
+      "Nicho con medidor.",
+      "Nicho con remarcador.",
+      "Nicho con guarda llave.",
+      "Nicho con llave de paso."
+    ],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-25.webp"]
+  },
+  {
+    "id": "tdt-2019-26",
+    "y": 2019,
+    "n": 26,
+    "a": "redes-interiores",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-26.webp"],
+    "v": "ok",
+    "s": "De acuerdo con el Reglamento de Instalaciones Domiciliarias de Agua Potable y Alcantarillado, ¿qué tipo de tubería existente representa el símbolo anterior?",
+    "o": [
+      "De agua fría por entretecho.",
+      "De agua fría por radier o tierra.",
+      "De agua caliente por entretecho.",
+      "De agua caliente por radier o tierra."
+    ],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-26.webp"]
+  },
+  {
+    "id": "tdt-2019-27",
+    "y": 2019,
+    "n": 27,
+    "a": "redes-interiores",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-27.webp"],
+    "v": "ok",
+    "s": "Según la tabla anterior, ¿cuánto es el cálculo de consumo QI de los artefactos proyectados en el siguiente plano?",
+    "o": ["28 L/min", "36 L/min", "38 L/min", "40 L/min"],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-27.webp"]
+  },
+  {
+    "id": "tdt-2019-28",
+    "y": 2019,
+    "n": 28,
+    "a": "redes-interiores",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-28.webp"],
+    "v": "ok",
+    "s": "En una vivienda, ¿cuál de las siguientes opciones informa que la cámara de inspección se encuentra más cerca del colector central?",
+    "o": [
+      "CN°:_ CT: 100,30 CR: 99,80 H: 0,50",
+      "CN°:_ CT: 100,10 CR: 99,60 H: 0,50",
+      "CN°:_ CT: 101,10 CR: 99,90 H: 1,20",
+      "CN°:_ CT: 101,10 CR: 100,50 H: 0,60"
+    ]
+  },
+  {
+    "id": "tdt-2019-29",
+    "y": 2019,
+    "n": 29,
+    "a": "redes-interiores",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-29.webp"],
+    "v": "ok",
+    "s": "Se requiere presentar planos de agua potable a una empresa sanitaria. De acuerdo con el RIDAA, ¿qué elemento forma parte de los requisitos de presentación del plano?",
+    "o": [
+      "Cuadro de cargas.",
+      "Cálculo y cuadro de UEH.",
+      "Cálculo de CMD, QI y QMP.",
+      "Cuadro de ocupación de suelo."
+    ]
+  },
+  {
+    "id": "tdt-2019-30",
+    "y": 2019,
+    "n": 30,
+    "a": "redes-interiores",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-30.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la normativa vigente, ¿qué informan sobre la tubería los elementos encerrados en la circunferencia?",
+    "o": [
+      "Que sube con reducción.",
+      "Que baja y se mantiene.",
+      "Que sube con ampliación.",
+      "Que se mantiene a nivel con distinto diámetro."
+    ],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-30.webp"]
+  },
+  {
+    "id": "tdt-2019-31",
+    "y": 2019,
+    "n": 31,
+    "a": "redes-interiores",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-31.webp"],
+    "v": "ok",
+    "s": "De acuerdo con el D.S. 66/2007, en un plano de instalación de redes interiores de gas, ¿qué símbolo representa una tubería protegida bajo tierra en baja presión?",
+    "o": ["Línea continua.", "Línea segmentada.", "Línea con doble punto.", "Línea de cruces."]
+  },
+  {
+    "id": "tdt-2019-32",
+    "y": 2019,
+    "n": 32,
+    "a": "redes-interiores",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-32.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la Norma Eléctrica 2/2003, ¿a qué corresponde el símbolo indicado en el número 01?",
+    "o": ["Enchufe doble.", "Enchufe simple.", "Medidor de energía.", "Interruptor de enchufe."],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-32.webp"]
+  },
+  {
+    "id": "tdt-2019-33",
+    "y": 2019,
+    "n": 33,
+    "a": "redes-interiores",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-33.webp"],
+    "v": "ok",
+    "s": "¿Qué tipo de interruptor se muestra en la imagen anterior?",
+    "o": ["9/12", "Mixto.", "De dos efectos.", "De combinación."],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-33.webp"]
+  },
+  {
+    "id": "tdt-2019-34",
+    "y": 2019,
+    "n": 34,
+    "a": "ingenieria",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-34.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tdt-2019-35",
+    "y": 2019,
+    "n": 35,
+    "a": "ingenieria",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-35.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la información presentada, ¿cuál de los cortes seccionales está proyectado de forma incorrecta?",
+    "o": ["M - M", "N - N", "O - O", "P - P"],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-35.webp"]
+  },
+  {
+    "id": "tdt-2019-36",
+    "y": 2019,
+    "n": 36,
+    "a": "ingenieria",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-36.webp"],
+    "v": "ok",
+    "s": "¿Qué tipo de empalme entre ductos representa la figura anterior?",
+    "o": ["Espiga.", "Bridado.", "Soldado.", "Roscado."],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-36.webp"]
+  },
+  {
+    "id": "tdt-2019-37",
+    "y": 2019,
+    "n": 37,
+    "a": "ingenieria",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-37.webp"],
+    "v": "ok",
+    "s": "¿Cómo se denomina el sistema de desarrollo geométrico de un ducto cilíndrico?",
+    "o": ["Por radiales.", "Por paralelas.", "Por intersección.", "Por triangulación."]
+  },
+  {
+    "id": "tdt-2019-38",
+    "y": 2019,
+    "n": 38,
+    "a": "ingenieria",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-38.webp"],
+    "v": "ok",
+    "s": "¿Qué método de trazado se utiliza en la representación anterior?",
+    "o": ["Por radios.", "Por paralelas.", "Por intersección.", "Por triangulación."],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-38.webp"]
+  },
+  {
+    "id": "tdt-2019-39",
+    "y": 2019,
+    "n": 39,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-39.webp"],
+    "v": "ok",
+    "s": "Según la información entregada, ¿cuántos días deberá durar la obra de albañilería?",
+    "o": ["5,5", "6,6", "7,2", "8,7"]
+  },
+  {
+    "id": "tdt-2019-40",
+    "y": 2019,
+    "n": 40,
+    "a": "arquitectura",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-40.webp"],
+    "v": "ok",
+    "s": "¿Qué superficie tiene la cocina en el plano anterior?",
+    "o": ["2,94 m²", "3,66 m²", "4,90 m²", "5,38 m²"],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-40.webp"]
+  },
+  {
+    "id": "tdt-2019-41",
+    "y": 2019,
+    "n": 41,
+    "a": "ingenieria",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-41.webp"],
+    "v": "ok",
+    "s": "¿Qué tipo de losa se representa en el plano de la imagen anterior?",
+    "o": ["Losa aislada.", "Losa simple.", "Losa cruzada.", "Losa continua."],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-41.webp"]
+  },
+  {
+    "id": "tdt-2019-42",
+    "y": 2019,
+    "n": 42,
+    "a": "ingenieria",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-42.webp"],
+    "v": "ok",
+    "s": "¿A qué materialidad corresponde el detalle constructivo de la representación anterior?",
+    "o": ["Acero.", "Madera.", "Hormigón armado.", "Albañilería confinada."],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-42.webp"]
+  },
+  {
+    "id": "tdt-2019-43",
+    "y": 2019,
+    "n": 43,
+    "a": "ingenieria",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-43.webp"],
+    "v": "ok",
+    "s": "De acuerdo con el manual ICH 2009, ¿cuál es la configuración de la hilada del muro de ladrillos?",
+    "o": ["Soga.", "Tizón.", "Sardinel.", "Pandereta."],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-43.webp"]
+  },
+  {
+    "id": "tdt-2019-44",
+    "y": 2019,
+    "n": 44,
+    "a": "ingenieria",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-44.webp"],
+    "v": "ok",
+    "s": "¿Qué tipo de unión se muestra en el detalle del plano estructural de la imagen anterior?",
+    "o": [
+      "Unión viga - columna rígida.",
+      "Unión viga - columna flexible.",
+      "Unión viga - columna articulada.",
+      "Unión viga - columna directo de alma."
+    ],
+    "pre": "",
+    "ie": ["/ecep/eb-dibujo-tecnico-tp/q/2019-44.webp"]
+  },
+  {
+    "id": "tdt-2019-45",
+    "y": 2019,
+    "n": 45,
+    "a": "ingenieria",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-45.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tdt-2019-46",
+    "y": 2019,
+    "n": 46,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-46.webp"],
+    "v": "ok",
+    "s": "¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
+    "o": [
+      "Tiene una inversión inicial de bajo costo.",
+      "Tiene posibilidades de ser almacenada.",
+      "Se obtiene de fuentes naturales virtualmente inagotables.",
+      "Su implementación tiene un bajo impacto en la biodiversidad."
+    ]
+  },
+  {
+    "id": "tdt-2019-47",
+    "y": 2019,
+    "n": 47,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-47.webp"],
+    "v": "ok",
+    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013). ¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
+    "o": [
+      "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
+      "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
+      "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
+      "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
+    ]
+  },
+  {
+    "id": "tdt-2019-48",
+    "y": 2019,
+    "n": 48,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-48.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes Objetivos de Aprendizaje responde en su formulación a un enfoque en competencias laborales?",
+    "o": [
+      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y semi-industriales para confeccionar prendas de vestir.",
+      "Aplicar técnicas de alimentación y pesaje en planteles pecuarios con fines productivos, según la especie, el sistema y el destino de la producción.",
+      "Realizar mantenimiento básico, limpieza, lubricado y reemplazo de elementos fungibles, a diferentes tipos de máquinas de impresión y postimpresión.",
+      "Mantener las condiciones higiénicas y de funcionamiento de la infraestructura, utensilios y equipos manuales, mecánicos, eléctricos y electrónicos utilizados en la elaboración gastronómica."
+    ]
+  },
+  {
+    "id": "tdt-2019-49",
+    "y": 2019,
+    "n": 49,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-49.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
+    "o": [
+      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
+      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
+      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
+      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
+    ]
+  },
+  {
+    "id": "tdt-2019-50",
+    "y": 2019,
+    "n": 50,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-50.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la Ley N° 16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
+    "o": [
+      "La Dirección del Trabajo.",
+      "La Mutual de Seguridad correspondiente.",
+      "La Superintendencia de Seguridad Social.",
+      "El Comité Paritario de Higiene y Seguridad de la empresa."
+    ]
+  },
+  {
+    "id": "tdt-2019-51",
+    "y": 2019,
+    "n": 51,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-51.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción:\n\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.\n\n¿A qué fuente de energía se refiere la descripción anterior?",
+    "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."]
+  },
+  {
+    "id": "tdt-2019-52",
+    "y": 2019,
+    "n": 52,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-52.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las bases curriculares de la Formación Diferenciada Técnico Profesional, ¿qué elemento deben contener los objetivos de aprendizaje que configuran el perfil de egreso de cada especialidad?",
+    "o": [
+      "Los criterios de evaluación para medir las competencias técnicas.",
+      "Las competencias genéricas requeridas para el mundo laboral y las técnicas propias de la especialidad.",
+      "Los procedimientos para lograr competencias y los medios de verificación que lo demuestran.",
+      "Los conocimientos y capacidades que debe tener un(a) estudiante de una determinada especialidad."
+    ]
+  },
+  {
+    "id": "tdt-2019-53",
+    "y": 2019,
+    "n": 53,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-53.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones presenta un beneficio de la contextualización didáctica para el proceso de aprendizaje de los estudiantes?",
+    "o": [
+      "Permite establecer un marco temporal mínimo necesario para el logro de los aprendizajes.",
+      "Permite transformar los programas de estudios a unidades significativas de los procesos de enseñanza-aprendizaje.",
+      "Permite complementar los programas de estudios de acuerdo al requerimiento del entorno del establecimiento educativo.",
+      "Permite adaptar aprendizajes esperados y criterios de evaluación en función de las características socioeducativas de los estudiantes."
+    ]
+  },
+  {
+    "id": "tdt-2019-54",
+    "y": 2019,
+    "n": 54,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-54.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción:\n\nMetodología en la que los estudiantes elaboran un diagnóstico de aquello que desconocen y buscan aprender; fomenta el trabajo colaborativo y permite construir conocimiento de diferentes áreas.\n\n¿A qué estrategia metodológica se refiere el texto anterior?",
+    "o": [
+      "Aprendizaje basado en problemas.",
+      "Estudio de casos para el aprendizaje.",
+      "Uso de texto guía para el aprendizaje.",
+      "Aprendizaje basado en simulación."
+    ]
+  },
+  {
+    "id": "tdt-2019-55",
+    "y": 2019,
+    "n": 55,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-55.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la Gestión e Implementación del Curriculum de la Educación Media Técnico Profesional, el proceso de diseño de actividades de evaluación contempla varias etapas consecutivas. ¿En qué momento del diseño se selecciona la estrategia de evaluación?",
+    "o": [
+      "Después de definir indicadores de evaluación.",
+      "Después de definir el objetivo de la evaluación.",
+      "Después de revisar la matriz de análisis didáctico.",
+      "Después de identificar los elementos de competencias clave."
+    ]
+  },
+  {
+    "id": "tdt-2019-56",
+    "y": 2019,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-56.webp"],
+    "v": "ok",
+    "s": "En el año 2001 se instauró el Plan Integral de Seguridad Escolar. ¿Cuáles fueron los elementos de mejora introducidos en el Plan Integral de Seguridad Escolar, respecto de planes anteriores?",
+    "o": [
+      "Otorga responsabilidad de los procedimientos a los profesores de Educación Física.",
+      "Entrega atribuciones a los directores de complejos educacionales para tomar decisiones en situaciones de crisis.",
+      "Permite formular planes y programas de prevención, de acuerdo a las distintas realidades de cada establecimiento educacional.",
+      "Se incluyen pautas y protocolos comunes a todos los establecimientos educacionales, independiente de las zonas geográficas en que se encuentren."
+    ]
+  },
+  {
+    "id": "tdt-2019-57",
+    "y": 2019,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-57.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las recomendaciones que entrega la ONEMI, si un docente está trabajando en el taller con sus estudiantes, ¿qué acción debe realizar este docente durante un sismo fuerte?",
+    "o": [
+      "Bajar objetos peligrosos a nivel del suelo.",
+      "Evacuar a los estudiantes hacia una zona segura.",
+      "Contabilizar a los estudiantes que se encuentran en el lugar.",
+      "Cortar la energía de máquinas o equipos que se estén utilizando."
+    ]
+  },
+  {
+    "id": "tdt-2019-58",
+    "y": 2019,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-58.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las orientaciones para la gestión e implementación del currículum de la FDTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "o": [
+      "Ejecutar un diagnóstico escolar.",
+      "Efectuar una contextualización curricular.",
+      "Formalizar el proceso de gestión curricular.",
+      "Realizar un análisis comprensivo del currículum."
+    ]
+  },
+  {
+    "id": "tdt-2019-59",
+    "y": 2019,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-59.webp"],
+    "v": "ok",
+    "s": "En un establecimiento educacional se desarrollaron adecuaciones curriculares consistentes en incluir variables propias del contexto laboral de la especialidad. ¿Qué principio curricular permite este tipo de decisiones?",
+    "o": [
+      "Relevancia Curricular.",
+      "Pertinencia Curricular.",
+      "Progresión Curricular.",
+      "Factibilidad Curricular."
+    ]
+  },
+  {
+    "id": "tdt-2019-60",
+    "y": 2019,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-60.webp"],
+    "v": "ok",
+    "s": "En un liceo, la profesora solicita a los estudiantes que realicen una investigación bibliográfica con fuentes digitales y actualizadas. Los y las estudiantes deben señalar la fuente, según las indicaciones de la profesora. ¿Qué indicaciones debe dar la docente para que los y las estudiantes resguarden la validez de la fuente seleccionada?",
+    "o": [
+      "La fuente debe provenir de redes sociales con autor conocido.",
+      "La fuente debe ser de páginas web visitadas por un alto número de usuarios.",
+      "La fuente debe ser de páginas web internacionales y preferentemente en inglés.",
+      "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet."
+    ]
   }
 ]
