@@ -1310,7 +1310,6 @@ describe("Cobertura Agropecuaria mención Pecuaria TP", () => {
   });
 });
 
-// Todavía no tiene explicaciones redactadas (ver registro.ts); pendiente de una próxima carga.
 describe("Cobertura Asistencia en Geología TP", () => {
   const preguntas = bancoAsistenciaGeologia as {
     id: string;
