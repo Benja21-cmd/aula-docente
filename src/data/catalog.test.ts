@@ -67,7 +67,7 @@ describe("Specialty content", () => {
                   : prefijo === "top"
                     ? 2020 // Operaciones Portuarias: años restantes en carga progresiva.
                     : prefijo === "tmo"
-                      ? 2019 // Montaje Industrial: años restantes en carga progresiva.
+                      ? 2020 // Montaje Industrial: años restantes en carga progresiva.
                       : prefijo === "tdt"
                         ? 2019 // Dibujo Técnico: años restantes en carga progresiva.
                         : prefijo === "ttn"
