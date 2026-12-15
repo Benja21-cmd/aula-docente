@@ -5,18 +5,16 @@
 | Año  | Preguntas | Transcritas | Corregidas vs. clave oficial | Dudas de clave | Explicaciones |
 | ---- | --------- | ----------- | ---------------------------- | -------------- | ------------- |
 | 2017 | 60        | 60          | 1 (ver abajo)                | 0              | 60            |
-| 2018 | —         | pendiente   | —                            | —              | —             |
-| 2019 | —         | pendiente   | —                            | —              | —             |
-| 2020 | —         | pendiente   | —                            | —              | —             |
-| 2021 | —         | pendiente   | —                            | —              | —             |
-| 2022 | —         | pendiente   | —                            | —              | —             |
-| 2023 | —         | pendiente   | —                            | —              | —             |
-| 2024 | —         | pendiente   | —                            | —              | —             |
+| 2018 | 60        | automática  | —                            | —              | —             |
+| 2019 | 60        | automática  | —                            | —              | —             |
+| 2020 | 60        | automática  | —                            | —              | —             |
+| 2021 | 60        | automática  | —                            | —              | —             |
+| 2022 | 42        | automática  | —                            | —              | —             |
+| 2023 | 42        | automática  | —                            | —              | —             |
+| 2024 | 60        | automática  | —                            | —              | —             |
 
-**Total cargado en esta sesión: 60 preguntas (año 2017), especialidad creada desde cero.** Los años
-2018–2024 quedan pendientes para una próxima sesión; el material fuente (PDF de prueba y clave,
-más un Excel de clave para 2024) ya está disponible en
-`/home/claude/work/educacion_tp/por_especialidad/servicios-turismo-tp/`.
+**Total: 444 preguntas (2017 a 2024).** Los años 2018–2024 se agregaron en una sesión posterior (ver
+sección "Carga de los años 2018-2024" más abajo); sus explicaciones paso a paso quedan pendientes.
 
 ## Qué se hizo en esta sesión (especialidad nueva, año 2017)
 
@@ -114,12 +112,63 @@ hasta: 2017, ejes: 8 }`, `active: true`.
 
 ## Pendientes
 
-- Cargar los años 2018 a 2024 (material fuente ya disponible en
-  `/home/claude/work/educacion_tp/por_especialidad/servicios-turismo-tp/`), actualizando
-  `avisoPruebas` y `resumen` en cada carga.
 - Revisión humana del contenido normativo y de cálculo de las 60 explicaciones de 2017, como pide
   `docs/explicaciones.md`.
+- Ver también los pendientes de la carga 2018-2024 en la sección siguiente.
 
 ## Hallazgos de interfaz
 
 Ninguno detectado durante esta carga.
+
+## Carga de los años 2018-2024
+
+Se agregaron los años 2018 a 2024 usando los PDF oficiales (prueba y planilla de claves) entregados
+por el cliente. **La prueba 2017 y sus explicaciones no se modificaron**: solo se agregaron preguntas
+nuevas al banco.
+
+| Año  | Preguntas cargadas | Observación                    |
+| ---- | ------------------ | ------------------------------ |
+| 2018 | 60                 |                                |
+| 2019 | 60                 |                                |
+| 2020 | 60                 |                                |
+| 2021 | 60                 |                                |
+| 2022 | 42                 | 42 preguntas oficiales, no 60. |
+| 2023 | 42                 | 42 preguntas oficiales, no 60. |
+| 2024 | 60                 |                                |
+
+Sin exclusiones: todos los años quedaron con su cantidad completa de preguntas oficiales. Las claves
+oficiales se mantienen tal cual figuran en la planilla/PDF del Ministerio; no se cambió ninguna.
+
+### Cómo se cargó
+
+- Las planillas de claves de 2017 a 2020 son PDF escaneados sin capa de texto; se transcribieron a
+  mano, página por página, leyendo la tabla renderizada como imagen.
+- Las de 2021 a 2023 sí traen capa de texto. La de 2024 viene en Excel.
+- La prueba 2023 mostró el mismo desfase visto en otras especialidades de esta tanda: se confirmó
+  contra la última página de la planilla de claves que tiene 42 preguntas oficiales, no 60 (2022 ya
+  había sido detectado automáticamente por la herramienta).
+- Esta especialidad tuvo, en general, una tasa de error de extracción baja; ningún año necesitó
+  excluir preguntas por falta de imagen o texto.
+
+### Ítems pendientes de transcripción manual
+
+29 preguntas (de las 444) quedaron en modo imagen completa (`m: "i"`), sin `s`/`o` en texto, por el
+habitual problema de alternativas en dos columnas o enunciados con figura (incluida una pregunta de
+2024 con el enunciado vacío, que se pasó a modo imagen completa). Además, 66 preguntas que sí
+quedaron en modo texto (todas de 2018 a 2024) tienen alternativas que probablemente se mezclaron con
+una tabla o figura del enunciado (frecuente en esta especialidad por las tablas de cálculo de tarifas
+y horarios); quedan marcadas en `obs` para revisión manual.
+
+### Clasificación de ejes (`a`)
+
+Las preguntas de 2017 mantienen el eje que ya tenían asignado (no se tocaron). Las preguntas nuevas
+(2018-2024) se clasificaron con un clasificador automático por palabras clave, usando los 8 ejes ya
+definidos para la especialidad. Es una primera pasada: las preguntas en modo imagen o con enunciados
+muy breves suelen caer en el eje por defecto (acompañamiento turístico). Falta una auditoría pregunta
+por pregunta de esta clasificación.
+
+### Limitaciones y pendientes de esta carga
+
+- **Explicaciones**: solo cubren la prueba 2017. Las de 2018-2024 se agregarán en una próxima carga.
+- 66 preguntas con posible mezcla de alternativas y tabla, marcadas en `obs` para revisión manual.
+- Clasificación de ejes de 2018-2024: primera pasada automática, pendiente de revisión fina.

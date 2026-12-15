@@ -316,7 +316,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "tst",
     explicaciones: true,
     avisoPruebas:
-      "Por ahora está cargada y auditada la prueba 2017. El resto de los años (2018 a 2024) se agregará más adelante.",
+      "Están cargadas las pruebas de 2017 a 2024 (2022 y 2023 tienen 42 preguntas oficiales, no 60). Las explicaciones paso a paso solo están listas para la prueba 2017; el resto se agregará más adelante.",
   },
   {
     id: "programacion-tp",
