@@ -69,7 +69,7 @@ describe("Specialty content", () => {
                 : prefijo === "tsh"
                   ? 2020 // Servicios de Hotelería: años restantes en carga progresiva.
                   : prefijo === "tmo"
-                    ? 2021 // Montaje Industrial: años restantes en carga progresiva.
+                    ? 2023 // Montaje Industrial solo cuenta con pruebas oficiales hasta el año 2023.
                     : prefijo === "tdt"
                       ? 2020 // Dibujo Técnico: años restantes en carga progresiva.
                       : 2024,

@@ -4734,5 +4734,1283 @@
       "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
       "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
     ]
+  },
+  {
+    "id": "tmo-2022-01",
+    "y": 2022,
+    "n": 1,
+    "a": "montaje",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-01.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un profesor solicita a sus estudiantes fabricar una estructura a escala de un galpón. Para ello, cuenta con una cantidad limitada de material, por tanto, pide realizar un trabajo de manera eficiente, con el fin de no tener que adquirir más material del disponible. Considerando la tarea solicitada por el docente, ¿cuál de las siguientes acciones corresponde a un uso eficiente de recursos?",
+    "o": [
+      "Revisar las dimensiones de los componentes de las estructuras, y organizar los cortes de acuerdo con el material existente.",
+      "Revisar las dimensiones de los elementos que formarán parte del galpón, y secuenciar el corte del material comenzando con los elementos estructurales de mayor tamaño.",
+      "Medir y cortar el material necesario para fabricar, primero los elementos que se van a doblar, como ángulos y costaneras y luego los que se van a soldar, como pilares y vigas.",
+      "Medir, trazar y cortar todo el material necesario, para luego empezar a unir mediante soldadura el material destinado a los pilares, después las vigas y finalmente las costaneras."
+    ]
+  },
+  {
+    "id": "tmo-2022-02",
+    "y": 2022,
+    "n": 2,
+    "a": "montaje",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-02.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente trabajará en clases el concepto de eficiencia energética. Para abordar el tema, propone el siguiente caso a los estudiantes: Se requiere realizar una unión a tope de dos planchas de 500 x 500 mm cada una, para lo cual se cuenta con una plancha de 1 000 x 1 000 mm y espesor de 8 mm. En primera instancia, se deben realizar los cortes correspondientes. A propósito de este procedimiento, el docente vinculará el concepto de eficiencia energética con el uso de distintos equipos. Considerando la vinculación que plantea el profesor, ¿cuál de las siguientes herramientas o equipos es un ejemplo de mayor eficiencia energética en la ejecución de los cortes?",
+    "o": ["Plasma.", "Oxicorte.", "Esmeril angular.", "Guillotina hidráulica."]
+  },
+  {
+    "id": "tmo-2022-03",
+    "y": 2022,
+    "n": 3,
+    "a": "tratamiento-superficie-residuos",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-03.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Para un ejercicio de taller, se recepciona una serie de cajas con válvulas para ser montadas en un manifold de tuberías, lo que genera un gran volumen de papel y cartón, que corresponden al embalaje de las válvulas. El docente solicita a sus estudiantes que realicen el reciclaje de este material sobrante según la NCh 3322:2013. De acuerdo con la norma señalada, ¿de qué color debe ser el contenedor para el almacenaje de este tipo de residuos?",
+    "o": ["Rojo.", "Azul.", "Verde.", "Amarillo."]
+  },
+  {
+    "id": "tmo-2022-04",
+    "y": 2022,
+    "n": 4,
+    "a": "planos-medicion-calculo",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-04.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente está realizando con sus estudiantes un taller de armado de estructuras. Si bien, en primera instancia, los estudiantes ejecutan correctamente el dimensionado de las piezas, el docente advierte que uno de ellos tiene problemas en las piezas una vez cortadas, ya que al realizar el maquinado, le quedan algunos milímetros más cortas que a sus compañeros. ¿Cuál de las siguientes orientaciones del docente permite al estudiante identificar el error que está cometiendo en su trabajo?",
+    "o": [
+      "Verifica si estás utilizando las escalas de medición correctas.",
+      "Verifica, antes de realizar los cortes, si las medidas son correctas.",
+      "Verifica si estás utilizando las herramientas adecuadas para realizar cortes.",
+      "Verifica si estás realizando los cortes de piezas sin tocar las marcas hechas en la medición."
+    ]
+  },
+  {
+    "id": "tmo-2022-05",
+    "y": 2022,
+    "n": 5,
+    "a": "ensenanza",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-05.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente solicita a los estudiantes que realicen una presentación grupal del tema \"Unión y reparación de elementos metálicos\". Para esto deberán coordinarse remotamente, incorporando cada alumno una parte de la presentación a un archivo que generará el estudiante encargado de la introducción. ¿Cuál de las siguientes herramientas online permite a los alumnos guardar la presentación en un vínculo compartido, para posteriormente elaborar la presentación definitiva?",
+    "o": ["Zoom.", "Dropbox.", "Edmodo.", "Google Meet."]
+  },
+  {
+    "id": "tmo-2022-06",
+    "y": 2022,
+    "n": 6,
+    "a": "ensenanza",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-06.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un profesor de la especialidad presentará ante los apoderados del curso los objetivos de aprendizaje que se espera que los estudiantes hayan adquirido al finalizar la Educación Media. ¿Cuál de los siguientes instrumentos curriculares es prescriptivo y contiene la información que el docente necesita para realizar la presentación?",
+    "o": ["Perfil de egreso.", "Plan de estudios.", "Proyecto educativo.", "Programa de estudios."]
+  },
+  {
+    "id": "tmo-2022-07",
+    "y": 2022,
+    "n": 7,
+    "a": "planos-medicion-calculo",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-07.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente propone a los estudiantes una actividad basada en la realización de un trazado de área para maniobras de montaje, según un plano de planta. ¿Qué contenidos deben manejar previamente los estudiantes para realizar la actividad?",
+    "o": [
+      "Cambio de escalas.",
+      "Cambio de sistemas de medida.",
+      "Cálculo de pendientes y superficies.",
+      "Uso de diferentes instrumentos de medición."
+    ]
+  },
+  {
+    "id": "tmo-2022-08",
+    "y": 2022,
+    "n": 8,
+    "a": "soldadura",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-08.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente plantea a los estudiantes una actividad práctica de soldadura de tuberías. Al finalizar, un estudiante nota que su cordón de soldadura se encuentra con exceso de salpicaduras y pregunta al docente por qué ocurre esto. ¿Qué respuesta técnica es pertinente que entregue el docente para explicar la situación ocurrida?",
+    "o": [
+      "El docente indica que es debido a un calentamiento irregular, lo que provoca una contracción incorrecta de las piezas.",
+      "El docente explica que ocurre debido a un posicionamiento inadecuado del electrodo, por lo que recomienda hacer un análisis del ángulo correcto para el mismo.",
+      "El docente explica que la causa es por una corriente muy elevada, y recomienda disminuir el amperaje, para que así se obtenga el límite exacto para el proceso.",
+      "El docente explica que ocurre por una falta de relación correcta entre el tamaño de la soldadura y las piezas que se están uniendo, provocando una unión poco flexible."
+    ]
+  },
+  {
+    "id": "tmo-2022-09",
+    "y": 2022,
+    "n": 9,
+    "a": "ensenanza",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-09.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente, después de las unidades de lectura e interpretación de planos y levantamiento de información en terreno, define como próximo objetivo que los estudiantes sean capaces de elaborar presupuestos de acuerdo con especificaciones técnicas. ¿Cuál de las siguientes actividades es adecuada para trabajar el objetivo propuesto por el docente?",
+    "o": [
+      "Actividad grupal en la cual los estudiantes realicen cálculos de precios unitarios de materiales y equipos, y gasto de mano de obra.",
+      "Lectura de una guía práctica de especificaciones técnicas, análisis de costos, análisis de gastos, análisis de precios de mercado, cálculo de utilidades.",
+      "Desarrollar ejercicios prácticos de costos base de materiales, cálculos de partidas, gastos de mano de obra, costos de equipos y materiales, análisis de precios unitarios.",
+      "Demostración guiada de análisis de especificaciones técnicas, análisis y cálculos de partidas, análisis de precios unitarios de materiales y equipos, análisis de costos fijos y variables, y de gastos generales."
+    ]
+  },
+  {
+    "id": "tmo-2022-10",
+    "y": 2022,
+    "n": 10,
+    "a": "planos-medicion-calculo",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-10.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente planifica una actividad para sus estudiantes que consiste en elaborar un presupuesto por el montaje de una estructura metálica tipo mecano, que cuenta con varios componentes. El presupuesto debe considerar que todo será pintado con dos manos de anticorrosivo alquídico de diferente color, y dos manos de esmalte sintético. El docente planifica poner especial atención al cálculo de la pintura de la obra y para ello, orientará de manera directa la actividad, señalando la siguiente especificación: \"para el cálculo de los m² de pintura, consideren una relación de superficie a pintar de 2,5 m² por cada 30 kg\". Para ajustarse a las especificaciones técnicas dadas, ¿qué orientación respecto de la cubicación puede dar el docente a sus estudiantes para guiarlos en la actividad?",
+    "o": [
+      "Recuerden que deben cubicar una serie de planos de montaje y obtener los kg totales de estructura, para luego hacer la relación de m² por kg.",
+      "Recuerden que deben cubicar una serie de planos de montaje y obtener los m² totales de estructura, para luego hacer la relación de m² por kg.",
+      "Recuerden que deben cubicar una serie de planos de fabricación y obtener los kg totales de estructura, para luego hacer la relación de m² por kg.",
+      "Recuerden que deben cubicar una serie de planos de fabricación y obtener los m² totales de estructura, para luego hacer la relación de m² por kg."
+    ]
+  },
+  {
+    "id": "tmo-2022-11",
+    "y": 2022,
+    "n": 11,
+    "a": "soldadura",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-11.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente tratará en una clase el siguiente contenido: \"Prevención de riesgos en los trabajos de corte y soldadura con gases\". ¿Qué norma chilena es importante que conozcan los estudiantes en relación con este tema?",
+    "o": ["NCh 170", "NCh 859", "NCh 1466", "NCh 1928"]
+  },
+  {
+    "id": "tmo-2022-12",
+    "y": 2022,
+    "n": 12,
+    "a": "ensenanza",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-12.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente se encuentra trabajando la interpretación de planos de montaje y solicita a los estudiantes que lean un plano de montaje y determinen las dimensiones de la estructura que se va a montar. Cuando los estudiantes comienzan a realizar el trabajo, el docente observa que no logran interpretar correctamente la información contenida en el plano, y que no saben determinar el tipo de estructura. ¿Qué aprendizaje es necesario reforzar para que los estudiantes logren realizar la actividad sin dificultades?",
+    "o": [
+      "Interpretación de manuales de diseño.",
+      "Interpretación de procesos dimensionales.",
+      "Interpretación de especificaciones técnicas.",
+      "Interpretación de simbología de unidades de medida."
+    ]
+  },
+  {
+    "id": "tmo-2022-13",
+    "y": 2022,
+    "n": 13,
+    "a": "ensenanza",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-13.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente solicita a los estudiantes que realicen una unión a tope en una plancha de acero de bajo contenido de carbono, de 8 mm de espesor con un 100 % de penetración, utilizando electrodos de arco manual. Los estudiantes tomaron las planchas, las ubicaron separadas 1 mm una de la otra, seleccionaron el electrodo E6011 diámetro 1/8\" para realizar el cordón de raíz y el electrodo E7018 diámetro 1/8\" para el cordón de presentación, y ambos fueron depositados con amperajes de entre 80 y 120 A y entre 100 y 150 A, respectivamente. Al finalizar la actividad, el docente observa que el 30 % de estudiantes alcanzaron solo una penetración parcial y ninguno logró una penetración 100 % de las planchas, por ello, planifica una actividad para reorientar y reforzar el aprendizaje de sus estudiantes. ¿Cuál de las siguientes actividades permite al docente reforzar el aprendizaje del proceso de unión a tope de planchas con un 100 % de penetración?",
+    "o": [
+      "Una clase práctica en la que los estudiantes ensayen los movimientos oscilatorios del portaelectrodos.",
+      "Una clase práctica en la que los estudiantes hagan biseles y separación de planchas de forma óptima para el posterior soldeo.",
+      "Una clase expositiva en la que el docente explique el uso de los distintos electrodos según las características de la unión que realizarán.",
+      "Una clase práctica en la cual los estudiantes hagan ajustes de intensidad de corriente de la máquina soldadora según los espesores de las planchas por soldar y los electrodos utilizados."
+    ]
+  },
+  {
+    "id": "tmo-2022-14",
+    "y": 2022,
+    "n": 14,
+    "a": "ensenanza",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-14.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente desarrollará en clases una actividad práctica en la cual los estudiantes deberán unir y reparar elementos metálicos del montaje. El docente evaluará si utilizaron de forma correcta o no los equipos pertinentes, el cumplimiento de especificaciones técnicas y la aplicación de normas de seguridad. ¿Cuál de los siguientes instrumentos de evaluación da mejor cuenta del desempeño de los estudiantes en dicha actividad?",
+    "o": ["Portafolio.", "Prueba escrita.", "Lista de cotejo.", "Escala de apreciación."]
+  },
+  {
+    "id": "tmo-2022-15",
+    "y": 2022,
+    "n": 15,
+    "a": "soldadura",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-15.webp"],
+    "v": "ok",
+    "m": "h",
+    "pre": "Observe la siguiente simbología de un punto de unión de soldadura:",
+    "s": "Según la simbología presentada, ¿qué características presenta la unión soldada?",
+    "o": [
+      "Unión en planchas con bisel de 60° por ambos lados, a tope con abertura de raíz de 1/8”.",
+      "Unión en planchas con bisel de 1/8” por ambos lados, a tope con una abertura de raíz de 60°.",
+      "Unión en planchas con cordón de filete un 1/8” por ambos lados, a tope con una abertura de raíz 60°.",
+      "Unión en planchas con cordón de filete de 60° por ambos lados, a tope con una abertura de raíz de 1/8”."
+    ],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2022-15.webp"]
+  },
+  {
+    "id": "tmo-2022-16",
+    "y": 2022,
+    "n": 16,
+    "a": "soldadura",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-16.webp"],
+    "v": "ok",
+    "m": "i",
+    "pre": "En la siguiente imagen se ve la terminación del proceso de soldadura de una viga reticulada en terreno, la cual va a ser montada sobre una estructura. Considerando la representación en un plano, ¿cuál es el símbolo de soldadura de este procedimiento?"
+  },
+  {
+    "id": "tmo-2022-17",
+    "y": 2022,
+    "n": 17,
+    "a": "planos-medicion-calculo",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-17.webp"],
+    "v": "ok",
+    "m": "h",
+    "pre": "Observe la siguiente figura, en la que se representa un dado de hormigón.",
+    "s": "¿Cuál de las siguientes opciones es una interpretación correcta de las especificaciones mostradas en la figura?",
+    "o": [
+      "Estribos con fierro de 12 cm de diámetro, de 0,4 m de largo.",
+      "Estribos con fierro de 4 mm de diámetro, de 50 mm de largo.",
+      "Estribos con fierro de 50 mm de diámetro, separados a 12 cm.",
+      "Estribos con fierro de 12 mm de diámetro, separados a 50 mm."
+    ],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2022-17.webp"]
+  },
+  {
+    "id": "tmo-2022-18",
+    "y": 2022,
+    "n": 18,
+    "a": "montaje",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-18.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se requiere realizar el montaje de un conjunto motor-bomba centrífuga, para ello es necesario ejecutar la alineación del eje de transmisión del conjunto antes de la puesta en marcha. ¿Qué instrumento se utiliza para realizar esta alineación?",
+    "o": [
+      "Reloj comparador.",
+      "Calibrador Vernier.",
+      "Gages para radios.",
+      "Localizador de centros."
+    ]
+  },
+  {
+    "id": "tmo-2022-19",
+    "y": 2022,
+    "n": 19,
+    "a": "montaje",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-19.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "En un montaje de estructuras metálicas de un galpón de dimensiones 50 x 100 m, en donde la primera medida corresponde a la luz entre pilares y la segunda al largo de la nave, ¿a qué tipo de esfuerzo están sometidas las vigas?",
+    "o": [
+      "Esfuerzo de corte.",
+      "Esfuerzo de flexión.",
+      "Esfuerzo de torsión.",
+      "Esfuerzo a compresión."
+    ]
+  },
+  {
+    "id": "tmo-2022-20",
+    "y": 2022,
+    "n": 20,
+    "a": "planos-medicion-calculo",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-20.webp"],
+    "v": "ok",
+    "m": "h",
+    "pre": "Observe la siguiente imagen que corresponde a una cinta transportadora:",
+    "s": "De acuerdo con la información disponible en la imagen, ¿qué porcentaje de pendiente tiene la cinta transportadora?",
+    "o": ["10%", "18,75%", "21,4%", "25%"],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2022-20.webp"]
+  },
+  {
+    "id": "tmo-2022-21",
+    "y": 2022,
+    "n": 21,
+    "a": "planos-medicion-calculo",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-21.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se requiere calcular el peso de una cañería con las siguientes especificaciones: diámetro exterior de 200 mm, espesor de 10 mm, largo de 2 m. Considerando que la densidad del material es 7 840 kg/m³, ¿cuánto es el peso de la cañería medido en kg?",
+    "o": ["46,8", "88,6", "93", "98"]
+  },
+  {
+    "id": "tmo-2022-22",
+    "y": 2022,
+    "n": 22,
+    "a": "montaje",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-22.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Al realizar un trabajo de corte con un esmeril angular, este presentó durante el funcionamiento las siguientes fallas: chisporroteo en el motor y pérdida de rendimiento en el corte. Considerando estos desperfectos, ¿cuál es la reparación (mantenimiento correctivo) que corresponde realizar?",
+    "o": [
+      "Cambiar el enchufe.",
+      "Cambiar los carbones.",
+      "Cambiar los engranajes.",
+      "Cambiar los rodamientos."
+    ]
+  },
+  {
+    "id": "tmo-2022-23",
+    "y": 2022,
+    "n": 23,
+    "a": "soldadura",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-23.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se está realizando un procedimiento de soldadura en un lugar cerrado y confinado. Considerando la seguridad para el soldador, ¿qué protocolo de seguridad se debe aplicar bajo estas condiciones?",
+    "o": [
+      "Contar con un sistema de extracción de aire y salir del lugar confinado a intervalos regulares.",
+      "Ventilar el lugar de trabajo, utilizar una mascarilla 3M 8812 FFP1 y extraer gases producidos por el procedimiento.",
+      "Contar con un sistema de extracción, equiparse con un sistema de respiración autónomo y mantener un suministro continuo de aire desde el exterior.",
+      "Salir del lugar confinado a intervalos regulares y permitir que salgan los humos tóxicos por un tiempo que dependerá del volumen del lugar donde se trabaja."
+    ]
+  },
+  {
+    "id": "tmo-2022-24",
+    "y": 2022,
+    "n": 24,
+    "a": "soldadura",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-24.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Al realizar un procedimiento de soldadura, se observó un defecto en el cordón de soldadura. Para evitar que este defecto siguiera ocurriendo, se verificó que los electrodos no estuvieran húmedos, se reguló el amperaje y se corrigió la distancia entre electrodo y material a soldar. Considerando el conjunto de las acciones realizadas, ¿cuál es el defecto que se intentó corregir?",
+    "o": ["Fisuras.", "Porosidad.", "Socavación.", "Poca penetración."]
+  },
+  {
+    "id": "tmo-2022-25",
+    "y": 2022,
+    "n": 25,
+    "a": "soldadura",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-25.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se procederá a unir planchas de acero al carbono con un espesor de 25 mm, siguiendo las siguientes indicaciones: unión a tope con abertura de raíz de 1/8”, biselado en forma de X, con ángulo de 60°, electrodos a utilizar: E-6010 y E-7018. Considerando las características de la soldadura, ¿cuál es la técnica de soldadura que se debe seleccionar?",
+    "o": ["OAW.", "SAW.", "GTAW.", "SMAW."]
+  },
+  {
+    "id": "tmo-2022-26",
+    "y": 2022,
+    "n": 26,
+    "a": "soldadura",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-26.webp"],
+    "v": "ok",
+    "m": "h",
+    "pre": "Observe la siguiente imagen que corresponde a una soldadura:",
+    "s": "De acuerdo con la designación ANSI/AWS, ¿cuál es la posición de soldadura indicada con una flecha en la imagen?",
+    "o": ["1 F", "2 F", "3 F", "4 F"],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2022-26.webp"]
+  },
+  {
+    "id": "tmo-2022-27",
+    "y": 2022,
+    "n": 27,
+    "a": "soldadura",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-27.webp"],
+    "v": "ok",
+    "m": "h",
+    "pre": "Observe la siguiente imagen de una radiografía de soldadura:",
+    "s": "Según la radiografía anterior, ¿qué defecto posee la soldadura?",
+    "o": ["Fisuras.", "Porosidades.", "Falta de fusión.", "Inclusiones sólidas de escorias."],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2022-27.webp"]
+  },
+  {
+    "id": "tmo-2022-28",
+    "y": 2022,
+    "n": 28,
+    "a": "tratamiento-superficie-residuos",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-28.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se requiere remover corrosión galvánica de la superficie de un estanque de acero inoxidable, de un modo uniforme y sin contaminar el acero. ¿Cuál es el procedimiento de remoción de corrosión que se debe llevar a cabo?",
+    "o": ["Pulido.", "Decapado.", "Lijado fino.", "Esmerilado."]
+  },
+  {
+    "id": "tmo-2022-29",
+    "y": 2022,
+    "n": 29,
+    "a": "tratamiento-superficie-residuos",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-29.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Si se requiere remover el óxido de una estructura mediante la aplicación de ácido clorhídrico, ¿cuál de las siguientes medidas no corresponde a un procedimiento correcto y seguro de uso de este tipo de sustancias?",
+    "o": [
+      "Diluir el ácido, siguiendo las indicaciones de la ficha de seguridad.",
+      "Utilizar mascarilla con filtro P-3, protector visual y guantes de nitrilo.",
+      "Delimitar una zona de trabajo, en la cual solo la persona que maneje el fluido esté habilitada para ingresar.",
+      "Recepcionar los residuos de ácido con su rotulado correspondiente y almacenarlos en estanques metálicos."
+    ]
+  },
+  {
+    "id": "tmo-2022-30",
+    "y": 2022,
+    "n": 30,
+    "a": "tratamiento-superficie-residuos",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-30.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se requiere limpiar una superficie para aplicar una pintura epóxica. Considerando las características de este material, el proveedor de la pintura sugiere un grado de limpieza SSPC SP2. ¿Qué elemento de protección personal, además de protector auditivo, casco y gafas transparentes claras, requiere el operario para realizar este grado de limpieza?",
+    "o": [
+      "Mascarilla con filtro P-3 y guantes de cuero.",
+      "Mascarilla con filtro P-2 y guantes de nitrilo.",
+      "Mascarilla con filtro R99 y guantes de nitrilo.",
+      "Mascarilla con filtro P-1 y guantes de cabritilla."
+    ]
+  },
+  {
+    "id": "tmo-2022-31",
+    "y": 2022,
+    "n": 31,
+    "a": "tratamiento-superficie-residuos",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-31.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Luego de realizar una limpieza superficial de planchas de acero con un solvente de alta inflamabilidad, ¿cuál es el procedimiento que se debe seguir con el residuo producido en esta labor según el DS 148/03?",
+    "o": [
+      "Recoger el residuo en contenedores y reciclarlos.",
+      "Recoger el residuo en contenedores y botarlo en vertederos.",
+      "Guardar el residuo en contenedores y acopiarlos en un sitio transitorio.",
+      "Guardar el residuo en contenedores y acopiarlos en la bodega de materiales."
+    ]
+  },
+  {
+    "id": "tmo-2022-32",
+    "y": 2022,
+    "n": 32,
+    "a": "tratamiento-superficie-residuos",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-32.webp"],
+    "v": "ok",
+    "m": "h",
+    "pre": "Se utilizará un agente químico para el tratamiento de una superficie, el que presenta la siguiente señalética en su envase:",
+    "s": "¿Sobre qué peligros advierte la señalética anterior?",
+    "o": [
+      "Peligro de productos químicos-corrosivos; peligro de productos químicos-irritación cutánea; peligro de productos químicos-peligroso para agua.",
+      "Peligro de productos químicos-irritación cutánea; peligro de productos químicos-peligro por aspiración; peligro de productos químicos-corrosivos.",
+      "Peligro de productos químicos-toxicidad aguda; peligro de productos químicos-agente oxidante o comburente; peligro de productos químicos-peligroso para agua.",
+      "Peligro de productos químicos-agente oxidante o comburente; peligro de productos químicos-corrosivos; peligro de productos químicos-peligro por aspiración."
+    ],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2022-32.webp"]
+  },
+  {
+    "id": "tmo-2022-33",
+    "y": 2022,
+    "n": 33,
+    "a": "tratamiento-superficie-residuos",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-33.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se está realizando el decapado interior de un estanque de acero inoxidable, para lo cual se utiliza ácido nítrico. Luego de realizada la tarea, se debe almacenar el ácido sobrante. Según el D.S. 148, ¿con cuál de las siguientes sustancias se puede almacenar el ácido nítrico sobrante?",
+    "o": [
+      "Ácido acético.",
+      "Lodo de acetileno.",
+      "Ácido sulfúrico residual.",
+      "Líquidos alcalinos corrosivos."
+    ]
+  },
+  {
+    "id": "tmo-2022-34",
+    "y": 2022,
+    "n": 34,
+    "a": "planos-medicion-calculo",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-34.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se requiere realizar el trazado de los ejes de una construcción, para lo cual es necesario determinar las diferencias de altura que existen entre los extremos de una superficie. Considerando que los extremos de la superficie están distanciados por 15 m, ¿cuál es el instrumento que se debe seleccionar para lograr una medición de alta precisión?",
+    "o": ["Nivel en T.", "Nivel de agua.", "Nivel de regla.", "Nivel de mano."]
+  },
+  {
+    "id": "tmo-2022-35",
+    "y": 2022,
+    "n": 35,
+    "a": "montaje",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-35.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "En una obra de montaje se deben trasladar paquetes de estructura de un sector a otro. Para ello se utiliza un camión grúa. ¿Cuál es el primer procedimiento que se debe adoptar para que la tarea sea segura?",
+    "o": [
+      "Estabilizar la carga.",
+      "Posicionar el camión grúa.",
+      "Señalizar el área de trabajo.",
+      "Delimitar el área de trabajo."
+    ]
+  },
+  {
+    "id": "tmo-2022-36",
+    "y": 2022,
+    "n": 36,
+    "a": "montaje",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-36.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "En una operación de izaje se requiere posicionar una bomba horizontal sobre su fundación, para lo cual se deben realizar pequeñas maniobras con la bomba ya elevada, sin exponer las extremidades del personal involucrado a aplastamiento o atrapamiento. ¿Cuál es el elemento que brinda la maniobrabilidad de la carga requerida?",
+    "o": ["Viento.", "Estrobo.", "Eslinga.", "Grillete."]
+  },
+  {
+    "id": "tmo-2022-37",
+    "y": 2022,
+    "n": 37,
+    "a": "montaje",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-37.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se desea levantar un equipo de medianas dimensiones sin dañar su superficie. ¿Qué tipo de eslinga es la más adecuada para realizar el levante?",
+    "o": [
+      "Eslinga de cadena.",
+      "Eslinga sintética plana.",
+      "Eslinga sintética tubular.",
+      "Eslinga de cable de acero."
+    ]
+  },
+  {
+    "id": "tmo-2022-38",
+    "y": 2022,
+    "n": 38,
+    "a": "montaje",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-38.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Para el izaje de una cañería de 12 pulgadas de diámetro y 12 metros de largo, ¿cuál es el amarre que brinda mayor seguridad al procedimiento?",
+    "o": [
+      "Amarre con una eslinga tipo lazo.",
+      "Amarre con una eslinga tipo vertical.",
+      "Amarre con dos eslingas tipo canasta y ángulo de 20° respecto de la vertical.",
+      "Amarre con dos eslingas tipo corredizo y ángulo de 30° respecto de la vertical."
+    ]
+  },
+  {
+    "id": "tmo-2022-39",
+    "y": 2022,
+    "n": 39,
+    "a": "montaje",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-39.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se requiere montar los pilares de un galpón estructural. Para asegurar la verticalidad y el alineamiento de los pilares, ¿cuál es el procedimiento de armado adecuado?",
+    "o": [
+      "Nivelar la cimentación y luego montar el pilar con la placa base previamente soldada.",
+      "Montar los pilares con la placa base previamente soldada y luego nivelar la cimentación.",
+      "Nivelar la placa base en la cimentación, luego centrar los pilares en la placa, soldar y alinear.",
+      "Nivelar la placa base en la cimentación, luego montar los pilares con arriostramiento temporal y realizar la soldadura."
+    ]
+  },
+  {
+    "id": "tmo-2022-40",
+    "y": 2022,
+    "n": 40,
+    "a": "montaje",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-40.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "En un montaje de una columna sobre una placa base se está realizando la siguiente operación: izar columna sobre placa base, alinear pernos sobre perforaciones, bajar lentamente columna y montar. ¿Cuál es la secuencia de alineación de la columna más adecuada, según requerimientos técnicos?",
+    "o": [
+      "Apretar tuercas alineando y buscando los plomos con instrumentos. Una vez definidos los plomos, se debe dar el apriete final de las tuercas sin perder los plomos.",
+      "Asegurar la estructura con tuercas, alinear los lados de la columna con nivel de mano comprobando los plomos, asegurar definitivamente el apriete de las tuercas.",
+      "Alinear según una construcción o columna de referencia, asegurar tuercas de fijación, revisar visualmente en base a la referencia las líneas verticales y horizontales antes del apriete final de las tuercas.",
+      "Alinear fijándose en los plomos de una columna o construcción de referencia para no perder las líneas. Apretar tuercas ajustando fuertemente a la placa base, si queda con algún defecto instalar puntales alineando columna."
+    ]
+  },
+  {
+    "id": "tmo-2022-41",
+    "y": 2022,
+    "n": 41,
+    "a": "montaje",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-41.webp"],
+    "v": "ok",
+    "m": "i",
+    "pre": "Se requiere sellar un estanque con una brida ciega con 8 perforaciones. ¿En cuál de las siguientes imágenes se muestra el procedimiento correcto de apernado para asegurar que el sellado se mantenga en el tiempo?"
+  },
+  {
+    "id": "tmo-2022-42",
+    "y": 2022,
+    "n": 42,
+    "a": "montaje",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-42.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Para mejorar los refuerzos de un estanque se debe ampliar su fundación de hormigón, donde se instalará la estructura de acero de refuerzo. Se realiza la extensión de las fundaciones realizando una unión de hormigón endurecido con hormigón fresco, para esto se \"pica\" la superficie endurecida, se aplica un componente epóxico y luego del moldaje se aplica hormigón fresco. ¿Qué nombre se le da al procedimiento descrito?",
+    "o": [
+      "Puente adherente.",
+      "Aplicación de grout.",
+      "Lechada de cemento.",
+      "Estabilizado de hormigón."
+    ]
+  },
+  {
+    "id": "tmo-2023-01",
+    "y": 2023,
+    "n": 1,
+    "a": "montaje",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-01.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un profesor solicita a sus estudiantes fabricar una estructura a escala de un galpón. Para ello, cuenta con una cantidad limitada de material, por tanto, pide realizar un trabajo de manera eficiente, con el fin de no tener que adquirir más material del disponible. Considerando la tarea solicitada por el docente, ¿cuál de las siguientes acciones corresponde a un uso eficiente de recursos?",
+    "o": [
+      "Revisar las dimensiones de los componentes de las estructuras, y organizar los cortes de acuerdo con el material existente.",
+      "Revisar las dimensiones de los elementos que formarán parte del galpón, y secuenciar el corte del material comenzando con los elementos estructurales de mayor tamaño.",
+      "Medir y cortar el material necesario para fabricar, primero los elementos que se van a doblar, como ángulos y costaneras y luego los que se van a soldar, como pilares y vigas.",
+      "Medir, trazar y cortar todo el material necesario, para luego empezar a unir mediante soldadura el material destinado a los pilares, después las vigas y finalmente las costaneras."
+    ]
+  },
+  {
+    "id": "tmo-2023-02",
+    "y": 2023,
+    "n": 2,
+    "a": "montaje",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-02.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente trabajará en clases el concepto de eficiencia energética. Para abordar el tema, propone el siguiente caso a los estudiantes: Se requiere realizar una unión a tope de dos planchas de 500 x 500 mm cada una, para lo cual se cuenta con una plancha de 1 000 x 1 000 mm y espesor de 8 mm. En primera instancia, se deben realizar los cortes correspondientes. A propósito de este procedimiento, el docente vinculará el concepto de eficiencia energética con el uso de distintos equipos. Considerando la vinculación que plantea el profesor, ¿cuál de las siguientes herramientas o equipos es un ejemplo de mayor eficiencia energética en la ejecución de los cortes?",
+    "o": ["Plasma.", "Oxicorte.", "Esmeril angular.", "Guillotina hidráulica."]
+  },
+  {
+    "id": "tmo-2023-03",
+    "y": 2023,
+    "n": 3,
+    "a": "tratamiento-superficie-residuos",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-03.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Para un ejercicio de taller, se recepciona una serie de cajas con válvulas para ser montadas en un manifold de tuberías, lo que genera un gran volumen de papel y cartón, que corresponden al embalaje de las válvulas. El docente solicita a sus estudiantes que realicen el reciclaje de este material sobrante según la NCh 3322:2013. De acuerdo con la norma señalada, ¿de qué color debe ser el contenedor para el almacenaje de este tipo de residuos?",
+    "o": ["Rojo.", "Azul.", "Verde.", "Amarillo."]
+  },
+  {
+    "id": "tmo-2023-04",
+    "y": 2023,
+    "n": 4,
+    "a": "planos-medicion-calculo",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-04.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente está realizando con sus estudiantes un taller de armado de estructuras. Si bien, en primera instancia, los estudiantes ejecutan correctamente el dimensionado de las piezas, el docente advierte que uno de ellos tiene problemas en las piezas una vez cortadas, ya que al realizar el maquinado, le quedan algunos milímetros más cortas que a sus compañeros. ¿Cuál de las siguientes orientaciones del docente permite al estudiante identificar el error que está cometiendo en su trabajo?",
+    "o": [
+      "Verifica si estás utilizando las escalas de medición correctas.",
+      "Verifica, antes de realizar los cortes, si las medidas son correctas.",
+      "Verifica si estás utilizando las herramientas adecuadas para realizar cortes.",
+      "Verifica si estás realizando los cortes de piezas sin tocar las marcas hechas en la medición."
+    ]
+  },
+  {
+    "id": "tmo-2023-05",
+    "y": 2023,
+    "n": 5,
+    "a": "ensenanza",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-05.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente solicita a los estudiantes que realicen una presentación grupal del tema \"Unión y reparación de elementos metálicos\". Para esto deberán coordinarse remotamente, incorporando cada alumno una parte de la presentación a un archivo que generará el estudiante encargado de la introducción. ¿Cuál de las siguientes herramientas online permite a los alumnos guardar la presentación en un vínculo compartido, para posteriormente elaborar la presentación definitiva?",
+    "o": ["Zoom.", "Dropbox.", "Edmodo.", "Google Meet."]
+  },
+  {
+    "id": "tmo-2023-06",
+    "y": 2023,
+    "n": 6,
+    "a": "ensenanza",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-06.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un profesor de la especialidad presentará ante los apoderados del curso los objetivos de aprendizaje que se espera que los estudiantes hayan adquirido al finalizar la Educación Media. ¿Cuál de los siguientes instrumentos curriculares es prescriptivo y contiene la información que el docente necesita para realizar la presentación?",
+    "o": ["Perfil de egreso.", "Plan de estudios.", "Proyecto educativo.", "Programa de estudios."]
+  },
+  {
+    "id": "tmo-2023-07",
+    "y": 2023,
+    "n": 7,
+    "a": "planos-medicion-calculo",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-07.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente propone a los estudiantes una actividad basada en la realización de un trazado de área para maniobras de montaje, según un plano de planta. ¿Qué contenidos deben manejar previamente los estudiantes para realizar la actividad?",
+    "o": [
+      "Cambio de escalas.",
+      "Cambio de sistemas de medida.",
+      "Cálculo de pendientes y superficies.",
+      "Uso de diferentes instrumentos de medición."
+    ]
+  },
+  {
+    "id": "tmo-2023-08",
+    "y": 2023,
+    "n": 8,
+    "a": "soldadura",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-08.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente plantea a los estudiantes una actividad práctica de soldadura de tuberías. Al finalizar, un estudiante nota que su cordón de soldadura se encuentra con exceso de salpicaduras y pregunta al docente por qué ocurre esto. ¿Qué respuesta técnica es pertinente que entregue el docente para explicar la situación ocurrida?",
+    "o": [
+      "El docente indica que es debido a un calentamiento irregular, lo que provoca una contracción incorrecta de las piezas.",
+      "El docente explica que ocurre debido a un posicionamiento inadecuado del electrodo, por lo que recomienda hacer un análisis del ángulo correcto para el mismo.",
+      "El docente explica que la causa es por una corriente muy elevada, y recomienda disminuir el amperaje, para que así se obtenga el límite exacto para el proceso.",
+      "El docente explica que ocurre por una falta de relación correcta entre el tamaño de la soldadura y las piezas que se están uniendo, provocando una unión poco flexible."
+    ]
+  },
+  {
+    "id": "tmo-2023-09",
+    "y": 2023,
+    "n": 9,
+    "a": "ensenanza",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-09.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente, después de las unidades de lectura e interpretación de planos y levantamiento de información en terreno, define como próximo objetivo que los estudiantes sean capaces de elaborar presupuestos de acuerdo con especificaciones técnicas. ¿Cuál de las siguientes actividades es adecuada para trabajar el objetivo propuesto por el docente?",
+    "o": [
+      "Actividad grupal en la cual los estudiantes realicen cálculos de precios unitarios de materiales y equipos, y gasto de mano de obra.",
+      "Lectura de una guía práctica de especificaciones técnicas, análisis de costos, análisis de gastos, análisis de precios de mercado, cálculo de utilidades.",
+      "Desarrollar ejercicios prácticos de costos base de materiales, cálculos de partidas, gastos de mano de obra, costos de equipos y materiales, análisis de precios unitarios.",
+      "Demostración guiada de análisis de especificaciones técnicas, análisis y cálculos de partidas, análisis de precios unitarios de materiales y equipos, análisis de costos fijos y variables, y de gastos generales."
+    ]
+  },
+  {
+    "id": "tmo-2023-10",
+    "y": 2023,
+    "n": 10,
+    "a": "planos-medicion-calculo",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-10.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente planifica una actividad para sus estudiantes que consiste en elaborar un presupuesto por el montaje de una estructura metálica tipo mecano, que cuenta con varios componentes. El presupuesto debe considerar que todo será pintado con dos manos de anticorrosivo alquídico de diferente color, y dos manos de esmalte sintético. El docente planifica poner especial atención al cálculo de la pintura de la obra y para ello, orientará de manera directa la actividad, señalando la siguiente especificación: \"para el cálculo de los m² de pintura, consideren una relación de superficie a pintar de 2,5 m² por cada 30 kg\". Para ajustarse a las especificaciones técnicas dadas, ¿qué orientación respecto de la cubicación puede dar el docente a sus estudiantes para guiarlos en la actividad?",
+    "o": [
+      "Recuerden que deben cubicar una serie de planos de montaje y obtener los kg totales de estructura, para luego hacer la relación de m² por kg.",
+      "Recuerden que deben cubicar una serie de planos de montaje y obtener los m² totales de estructura, para luego hacer la relación de m² por kg.",
+      "Recuerden que deben cubicar una serie de planos de fabricación y obtener los kg totales de estructura, para luego hacer la relación de m² por kg.",
+      "Recuerden que deben cubicar una serie de planos de fabricación y obtener los m² totales de estructura, para luego hacer la relación de m² por kg."
+    ]
+  },
+  {
+    "id": "tmo-2023-11",
+    "y": 2023,
+    "n": 11,
+    "a": "soldadura",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-11.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente tratará en una clase el siguiente contenido: \"Prevención de riesgos en los trabajos de corte y soldadura con gases\". ¿Qué norma chilena es importante que conozcan los estudiantes en relación con este tema?",
+    "o": ["NCh 170", "NCh 859", "NCh 1466", "NCh 1928"]
+  },
+  {
+    "id": "tmo-2023-12",
+    "y": 2023,
+    "n": 12,
+    "a": "ensenanza",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-12.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente se encuentra trabajando la interpretación de planos de montaje y solicita a los estudiantes que lean un plano de montaje y determinen las dimensiones de la estructura que se va a montar. Cuando los estudiantes comienzan a realizar el trabajo, el docente observa que no logran interpretar correctamente la información contenida en el plano, y que no saben determinar el tipo de estructura. ¿Qué aprendizaje es necesario reforzar para que los estudiantes logren realizar la actividad sin dificultades?",
+    "o": [
+      "Interpretación de manuales de diseño.",
+      "Interpretación de procesos dimensionales.",
+      "Interpretación de especificaciones técnicas.",
+      "Interpretación de simbología de unidades de medida."
+    ]
+  },
+  {
+    "id": "tmo-2023-13",
+    "y": 2023,
+    "n": 13,
+    "a": "ensenanza",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-13.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente solicita a los estudiantes que realicen una unión a tope en una plancha de acero de bajo contenido de carbono, de 8 mm de espesor con un 100 % de penetración, utilizando electrodos de arco manual. Los estudiantes tomaron las planchas, las ubicaron separadas 1 mm una de la otra, seleccionaron el electrodo E6011 diámetro 1/8\" para realizar el cordón de raíz y el electrodo E7018 diámetro 1/8\" para el cordón de presentación, y ambos fueron depositados con amperajes de entre 80 y 120 A y entre 100 y 150 A, respectivamente. Al finalizar la actividad, el docente observa que el 30 % de estudiantes alcanzaron solo una penetración parcial y ninguno logró una penetración 100 % de las planchas, por ello, planifica una actividad para reorientar y reforzar el aprendizaje de sus estudiantes. ¿Cuál de las siguientes actividades permite al docente reforzar el aprendizaje del proceso de unión a tope de planchas con un 100 % de penetración?",
+    "o": [
+      "Una clase práctica en la que los estudiantes ensayen los movimientos oscilatorios del portaelectrodos.",
+      "Una clase práctica en la que los estudiantes hagan biseles y separación de planchas de forma óptima para el posterior soldeo.",
+      "Una clase expositiva en la que el docente explique el uso de los distintos electrodos según las características de la unión que realizarán.",
+      "Una clase práctica en la cual los estudiantes hagan ajustes de intensidad de corriente de la máquina soldadora según los espesores de las planchas por soldar y los electrodos utilizados."
+    ]
+  },
+  {
+    "id": "tmo-2023-14",
+    "y": 2023,
+    "n": 14,
+    "a": "ensenanza",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-14.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Un docente desarrollará en clases una actividad práctica en la cual los estudiantes deberán unir y reparar elementos metálicos del montaje. El docente evaluará si utilizaron de forma correcta o no los equipos pertinentes, el cumplimiento de especificaciones técnicas y la aplicación de normas de seguridad. ¿Cuál de los siguientes instrumentos de evaluación da mejor cuenta del desempeño de los estudiantes en dicha actividad?",
+    "o": ["Portafolio.", "Prueba escrita.", "Lista de cotejo.", "Escala de apreciación."]
+  },
+  {
+    "id": "tmo-2023-15",
+    "y": 2023,
+    "n": 15,
+    "a": "soldadura",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-15.webp"],
+    "v": "ok",
+    "m": "h",
+    "pre": "Observe la siguiente simbología de un punto de unión de soldadura:",
+    "s": "Según la simbología presentada, ¿qué características presenta la unión soldada?",
+    "o": [
+      "Unión en planchas con bisel de 60° por ambos lados, a tope con abertura de raíz de 1/8”.",
+      "Unión en planchas con bisel de 1/8” por ambos lados, a tope con una abertura de raíz de 60°.",
+      "Unión en planchas con cordón de filete un 1/8” por ambos lados, a tope con una abertura de raíz 60°.",
+      "Unión en planchas con cordón de filete de 60° por ambos lados, a tope con una abertura de raíz de 1/8”."
+    ],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2023-15.webp"]
+  },
+  {
+    "id": "tmo-2023-16",
+    "y": 2023,
+    "n": 16,
+    "a": "soldadura",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-16.webp"],
+    "v": "ok",
+    "m": "i",
+    "pre": "En la siguiente imagen se ve la terminación del proceso de soldadura de una viga reticulada en terreno, la cual va a ser montada sobre una estructura. Considerando la representación en un plano, ¿cuál es el símbolo de soldadura de este procedimiento?"
+  },
+  {
+    "id": "tmo-2023-17",
+    "y": 2023,
+    "n": 17,
+    "a": "planos-medicion-calculo",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-17.webp"],
+    "v": "ok",
+    "m": "h",
+    "pre": "Observe la siguiente figura, en la que se representa un dado de hormigón.",
+    "s": "¿Cuál de las siguientes opciones es una interpretación correcta de las especificaciones mostradas en la figura?",
+    "o": [
+      "Estribos con fierro de 12 cm de diámetro, de 0,4 m de largo.",
+      "Estribos con fierro de 4 mm de diámetro, de 50 mm de largo.",
+      "Estribos con fierro de 50 mm de diámetro, separados a 12 cm.",
+      "Estribos con fierro de 12 mm de diámetro, separados a 50 mm."
+    ],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2023-17.webp"]
+  },
+  {
+    "id": "tmo-2023-18",
+    "y": 2023,
+    "n": 18,
+    "a": "montaje",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-18.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se requiere realizar el montaje de un conjunto motor-bomba centrífuga, para ello es necesario ejecutar la alineación del eje de transmisión del conjunto antes de la puesta en marcha. ¿Qué instrumento se utiliza para realizar esta alineación?",
+    "o": [
+      "Reloj comparador.",
+      "Calibrador Vernier.",
+      "Gages para radios.",
+      "Localizador de centros."
+    ]
+  },
+  {
+    "id": "tmo-2023-19",
+    "y": 2023,
+    "n": 19,
+    "a": "montaje",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-19.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "En un montaje de estructuras metálicas de un galpón de dimensiones 50 x 100 m, en donde la primera medida corresponde a la luz entre pilares y la segunda al largo de la nave, ¿a qué tipo de esfuerzo están sometidas las vigas?",
+    "o": [
+      "Esfuerzo de corte.",
+      "Esfuerzo de flexión.",
+      "Esfuerzo de torsión.",
+      "Esfuerzo a compresión."
+    ]
+  },
+  {
+    "id": "tmo-2023-20",
+    "y": 2023,
+    "n": 20,
+    "a": "planos-medicion-calculo",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-20.webp"],
+    "v": "ok",
+    "m": "h",
+    "pre": "Observe la siguiente imagen que corresponde a una cinta transportadora:",
+    "s": "De acuerdo con la información disponible en la imagen, ¿qué porcentaje de pendiente tiene la cinta transportadora?",
+    "o": ["10%", "18,75%", "21,4%", "25%"],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2023-20.webp"]
+  },
+  {
+    "id": "tmo-2023-21",
+    "y": 2023,
+    "n": 21,
+    "a": "planos-medicion-calculo",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-21.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se requiere calcular el peso de una cañería con las siguientes especificaciones: diámetro exterior de 200 mm, espesor de 10 mm, largo de 2 m. Considerando que la densidad del material es 7 840 kg/m³, ¿cuánto es el peso de la cañería medido en kg?",
+    "o": ["46,8", "88,6", "93", "98"]
+  },
+  {
+    "id": "tmo-2023-22",
+    "y": 2023,
+    "n": 22,
+    "a": "montaje",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-22.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Al realizar un trabajo de corte con un esmeril angular, este presentó durante el funcionamiento las siguientes fallas: chisporroteo en el motor y pérdida de rendimiento en el corte. Considerando estos desperfectos, ¿cuál es la reparación (mantenimiento correctivo) que corresponde realizar?",
+    "o": [
+      "Cambiar el enchufe.",
+      "Cambiar los carbones.",
+      "Cambiar los engranajes.",
+      "Cambiar los rodamientos."
+    ]
+  },
+  {
+    "id": "tmo-2023-23",
+    "y": 2023,
+    "n": 23,
+    "a": "soldadura",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-23.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se está realizando un procedimiento de soldadura en un lugar cerrado y confinado. Considerando la seguridad para el soldador, ¿qué protocolo de seguridad se debe aplicar bajo estas condiciones?",
+    "o": [
+      "Contar con un sistema de extracción de aire y salir del lugar confinado a intervalos regulares.",
+      "Ventilar el lugar de trabajo, utilizar una mascarilla 3M 8812 FFP1 y extraer gases producidos por el procedimiento.",
+      "Contar con un sistema de extracción, equiparse con un sistema de respiración autónomo y mantener un suministro continuo de aire desde el exterior.",
+      "Salir del lugar confinado a intervalos regulares y permitir que salgan los humos tóxicos por un tiempo que dependerá del volumen del lugar donde se trabaja."
+    ]
+  },
+  {
+    "id": "tmo-2023-24",
+    "y": 2023,
+    "n": 24,
+    "a": "soldadura",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-24.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Al realizar un procedimiento de soldadura, se observó un defecto en el cordón de soldadura. Para evitar que este defecto siguiera ocurriendo, se verificó que los electrodos no estuvieran húmedos, se reguló el amperaje y se corrigió la distancia entre electrodo y material a soldar. Considerando el conjunto de las acciones realizadas, ¿cuál es el defecto que se intentó corregir?",
+    "o": ["Fisuras.", "Porosidad.", "Socavación.", "Poca penetración."]
+  },
+  {
+    "id": "tmo-2023-25",
+    "y": 2023,
+    "n": 25,
+    "a": "soldadura",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-25.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se procederá a unir planchas de acero al carbono con un espesor de 25 mm, siguiendo las siguientes indicaciones: unión a tope con abertura de raíz de 1/8”, biselado en forma de X, con ángulo de 60°, electrodos a utilizar: E-6010 y E-7018. Considerando las características de la soldadura, ¿cuál es la técnica de soldadura que se debe seleccionar?",
+    "o": ["OAW.", "SAW.", "GTAW.", "SMAW."]
+  },
+  {
+    "id": "tmo-2023-26",
+    "y": 2023,
+    "n": 26,
+    "a": "soldadura",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-26.webp"],
+    "v": "ok",
+    "m": "h",
+    "pre": "Observe la siguiente imagen que corresponde a una soldadura:",
+    "s": "De acuerdo con la designación ANSI/AWS, ¿cuál es la posición de soldadura indicada con una flecha en la imagen?",
+    "o": ["1 F", "2 F", "3 F", "4 F"],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2023-26.webp"]
+  },
+  {
+    "id": "tmo-2023-27",
+    "y": 2023,
+    "n": 27,
+    "a": "soldadura",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-27.webp"],
+    "v": "ok",
+    "m": "h",
+    "pre": "Observe la siguiente imagen de una radiografía de soldadura:",
+    "s": "Según la radiografía anterior, ¿qué defecto posee la soldadura?",
+    "o": ["Fisuras.", "Porosidades.", "Falta de fusión.", "Inclusiones sólidas de escorias."],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2023-27.webp"]
+  },
+  {
+    "id": "tmo-2023-28",
+    "y": 2023,
+    "n": 28,
+    "a": "tratamiento-superficie-residuos",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-28.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se requiere remover corrosión galvánica de la superficie de un estanque de acero inoxidable, de un modo uniforme y sin contaminar el acero. ¿Cuál es el procedimiento de remoción de corrosión que se debe llevar a cabo?",
+    "o": ["Pulido.", "Decapado.", "Lijado fino.", "Esmerilado."]
+  },
+  {
+    "id": "tmo-2023-29",
+    "y": 2023,
+    "n": 29,
+    "a": "tratamiento-superficie-residuos",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-29.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Si se requiere remover el óxido de una estructura mediante la aplicación de ácido clorhídrico, ¿cuál de las siguientes medidas no corresponde a un procedimiento correcto y seguro de uso de este tipo de sustancias?",
+    "o": [
+      "Diluir el ácido, siguiendo las indicaciones de la ficha de seguridad.",
+      "Utilizar mascarilla con filtro P-3, protector visual y guantes de nitrilo.",
+      "Delimitar una zona de trabajo, en la cual solo la persona que maneje el fluido esté habilitada para ingresar.",
+      "Recepcionar los residuos de ácido con su rotulado correspondiente y almacenarlos en estanques metálicos."
+    ]
+  },
+  {
+    "id": "tmo-2023-30",
+    "y": 2023,
+    "n": 30,
+    "a": "tratamiento-superficie-residuos",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-30.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se requiere limpiar una superficie para aplicar una pintura epóxica. Considerando las características de este material, el proveedor de la pintura sugiere un grado de limpieza SSPC SP2. ¿Qué elemento de protección personal, además de protector auditivo, casco y gafas transparentes claras, requiere el operario para realizar este grado de limpieza?",
+    "o": [
+      "Mascarilla con filtro P-3 y guantes de cuero.",
+      "Mascarilla con filtro P-2 y guantes de nitrilo.",
+      "Mascarilla con filtro R99 y guantes de nitrilo.",
+      "Mascarilla con filtro P-1 y guantes de cabritilla."
+    ]
+  },
+  {
+    "id": "tmo-2023-31",
+    "y": 2023,
+    "n": 31,
+    "a": "tratamiento-superficie-residuos",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-31.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Luego de realizar una limpieza superficial de planchas de acero con un solvente de alta inflamabilidad, ¿cuál es el procedimiento que se debe seguir con el residuo producido en esta labor según el DS 148/03?",
+    "o": [
+      "Recoger el residuo en contenedores y reciclarlos.",
+      "Recoger el residuo en contenedores y botarlo en vertederos.",
+      "Guardar el residuo en contenedores y acopiarlos en un sitio transitorio.",
+      "Guardar el residuo en contenedores y acopiarlos en la bodega de materiales."
+    ]
+  },
+  {
+    "id": "tmo-2023-32",
+    "y": 2023,
+    "n": 32,
+    "a": "tratamiento-superficie-residuos",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-32.webp"],
+    "v": "ok",
+    "m": "h",
+    "pre": "Se utilizará un agente químico para el tratamiento de una superficie, el que presenta la siguiente señalética en su envase:",
+    "s": "¿Sobre qué peligros advierte la señalética anterior?",
+    "o": [
+      "Peligro de productos químicos-corrosivos; peligro de productos químicos-irritación cutánea; peligro de productos químicos-peligroso para agua.",
+      "Peligro de productos químicos-irritación cutánea; peligro de productos químicos-peligro por aspiración; peligro de productos químicos-corrosivos.",
+      "Peligro de productos químicos-toxicidad aguda; peligro de productos químicos-agente oxidante o comburente; peligro de productos químicos-peligroso para agua.",
+      "Peligro de productos químicos-agente oxidante o comburente; peligro de productos químicos-corrosivos; peligro de productos químicos-peligro por aspiración."
+    ],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2023-32.webp"]
+  },
+  {
+    "id": "tmo-2023-33",
+    "y": 2023,
+    "n": 33,
+    "a": "tratamiento-superficie-residuos",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-33.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se está realizando el decapado interior de un estanque de acero inoxidable, para lo cual se utiliza ácido nítrico. Luego de realizada la tarea, se debe almacenar el ácido sobrante. Según el D.S. 148, ¿con cuál de las siguientes sustancias se puede almacenar el ácido nítrico sobrante?",
+    "o": [
+      "Ácido acético.",
+      "Lodo de acetileno.",
+      "Ácido sulfúrico residual.",
+      "Líquidos alcalinos corrosivos."
+    ]
+  },
+  {
+    "id": "tmo-2023-34",
+    "y": 2023,
+    "n": 34,
+    "a": "planos-medicion-calculo",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-34.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se requiere realizar el trazado de los ejes de una construcción, para lo cual es necesario determinar las diferencias de altura que existen entre los extremos de una superficie. Considerando que los extremos de la superficie están distanciados por 15 m, ¿cuál es el instrumento que se debe seleccionar para lograr una medición de alta precisión?",
+    "o": ["Nivel en T.", "Nivel de agua.", "Nivel de regla.", "Nivel de mano."]
+  },
+  {
+    "id": "tmo-2023-35",
+    "y": 2023,
+    "n": 35,
+    "a": "montaje",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-35.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "En una obra de montaje se deben trasladar paquetes de estructura de un sector a otro. Para ello se utiliza un camión grúa. ¿Cuál es el primer procedimiento que se debe adoptar para que la tarea sea segura?",
+    "o": [
+      "Estabilizar la carga.",
+      "Posicionar el camión grúa.",
+      "Señalizar el área de trabajo.",
+      "Delimitar el área de trabajo."
+    ]
+  },
+  {
+    "id": "tmo-2023-36",
+    "y": 2023,
+    "n": 36,
+    "a": "montaje",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-36.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "En una operación de izaje se requiere posicionar una bomba horizontal sobre su fundación, para lo cual se deben realizar pequeñas maniobras con la bomba ya elevada, sin exponer las extremidades del personal involucrado a aplastamiento o atrapamiento. ¿Cuál es el elemento que brinda la maniobrabilidad de la carga requerida?",
+    "o": ["Viento.", "Estrobo.", "Eslinga.", "Grillete."]
+  },
+  {
+    "id": "tmo-2023-37",
+    "y": 2023,
+    "n": 37,
+    "a": "montaje",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-37.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se desea levantar un equipo de medianas dimensiones sin dañar su superficie. ¿Qué tipo de eslinga es la más adecuada para realizar el levante?",
+    "o": [
+      "Eslinga de cadena.",
+      "Eslinga sintética plana.",
+      "Eslinga sintética tubular.",
+      "Eslinga de cable de acero."
+    ]
+  },
+  {
+    "id": "tmo-2023-38",
+    "y": 2023,
+    "n": 38,
+    "a": "montaje",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-38.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Para el izaje de una cañería de 12 pulgadas de diámetro y 12 metros de largo, ¿cuál es el amarre que brinda mayor seguridad al procedimiento?",
+    "o": [
+      "Amarre con una eslinga tipo lazo.",
+      "Amarre con una eslinga tipo vertical.",
+      "Amarre con dos eslingas tipo canasta y ángulo de 20° respecto de la vertical.",
+      "Amarre con dos eslingas tipo corredizo y ángulo de 30° respecto de la vertical."
+    ]
+  },
+  {
+    "id": "tmo-2023-39",
+    "y": 2023,
+    "n": 39,
+    "a": "montaje",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-39.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Se requiere montar los pilares de un galpón estructural. Para asegurar la verticalidad y el alineamiento de los pilares, ¿cuál es el procedimiento de armado adecuado?",
+    "o": [
+      "Nivelar la cimentación y luego montar el pilar con la placa base previamente soldada.",
+      "Montar los pilares con la placa base previamente soldada y luego nivelar la cimentación.",
+      "Nivelar la placa base en la cimentación, luego centrar los pilares en la placa, soldar y alinear.",
+      "Nivelar la placa base en la cimentación, luego montar los pilares con arriostramiento temporal y realizar la soldadura."
+    ]
+  },
+  {
+    "id": "tmo-2023-40",
+    "y": 2023,
+    "n": 40,
+    "a": "montaje",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-40.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "En un montaje de una columna sobre una placa base se está realizando la siguiente operación: izar columna sobre placa base, alinear pernos sobre perforaciones, bajar lentamente columna y montar. ¿Cuál es la secuencia de alineación de la columna más adecuada, según requerimientos técnicos?",
+    "o": [
+      "Apretar tuercas alineando y buscando los plomos con instrumentos. Una vez definidos los plomos, se debe dar el apriete final de las tuercas sin perder los plomos.",
+      "Asegurar la estructura con tuercas, alinear los lados de la columna con nivel de mano comprobando los plomos, asegurar definitivamente el apriete de las tuercas.",
+      "Alinear según una construcción o columna de referencia, asegurar tuercas de fijación, revisar visualmente en base a la referencia las líneas verticales y horizontales antes del apriete final de las tuercas.",
+      "Alinear fijándose en los plomos de una columna o construcción de referencia para no perder las líneas. Apretar tuercas ajustando fuertemente a la placa base, si queda con algún defecto instalar puntales alineando columna."
+    ]
+  },
+  {
+    "id": "tmo-2023-41",
+    "y": 2023,
+    "n": 41,
+    "a": "montaje",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-41.webp"],
+    "v": "ok",
+    "m": "i",
+    "pre": "Se requiere sellar un estanque con una brida ciega con 8 perforaciones. ¿En cuál de las siguientes imágenes se muestra el procedimiento correcto de apernado para asegurar que el sellado se mantenga en el tiempo?"
+  },
+  {
+    "id": "tmo-2023-42",
+    "y": 2023,
+    "n": 42,
+    "a": "montaje",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-42.webp"],
+    "v": "ok",
+    "m": "t",
+    "s": "Para mejorar los refuerzos de un estanque se debe ampliar su fundación de hormigón, donde se instalará la estructura de acero de refuerzo. Se realiza la extensión de las fundaciones realizando una unión de hormigón endurecido con hormigón fresco, para esto se \"pica\" la superficie endurecida, se aplica un componente epóxico y luego del moldaje se aplica hormigón fresco. ¿Qué nombre se le da al procedimiento descrito?",
+    "o": [
+      "Puente adherente.",
+      "Aplicación de grout.",
+      "Lechada de cemento.",
+      "Estabilizado de hormigón."
+    ]
   }
 ]

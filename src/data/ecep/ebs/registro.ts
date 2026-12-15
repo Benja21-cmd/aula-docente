@@ -36,7 +36,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "tmo",
     explicaciones: true,
     avisoPruebas:
-      "Por ahora están cargadas las pruebas 2017, 2018, 2019, 2020 y 2021. Faltan 2022 y 2023, en proceso de carga. No hay prueba 2024 de esta especialidad.",
+      "Están cargadas todas las pruebas disponibles de esta especialidad: 2017 a 2023 (no existe prueba 2024). Las pruebas 2019 a 2021 comparten el mismo cuadernillo de preguntas específicas (1 a 45), y las de 2022 y 2023 son exactamente la misma prueba repetida (mismo cuadernillo y misma planilla de claves).",
   },
   {
     id: "conectividad-redes-tp",
