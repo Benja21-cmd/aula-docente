@@ -65,7 +65,7 @@ describe("Specialty content", () => {
             : prefijo === "tte"
               ? 2018 // Telecomunicaciones: años restantes en carga progresiva.
               : prefijo === "tqi"
-                ? 2022 // Química Industrial: años restantes en carga progresiva.
+                ? 2023 // Química Industrial: años restantes en carga progresiva.
                 : prefijo === "tsh"
                   ? 2021 // Servicios de Hotelería: años restantes en carga progresiva.
                   : prefijo === "tmo"
