@@ -2,73 +2,87 @@
 
 ## Resumen
 
-| Año  | Preguntas | Transcritas | Corregidas vs. clave oficial | Dudas de clave | Explicaciones |
-| ---- | --------- | ------------ | ----------------------------- | --------------- | -------------- |
-| 2017 | 60        | 60           | 0                              | 0                | 60             |
-| 2018–2024 | — | pendiente | — | — | pendiente |
+| Año  | Preguntas | Transcritas                           | Corregidas vs. clave oficial | Dudas de clave | Explicaciones |
+| ---- | --------- | ------------------------------------- | ---------------------------- | -------------- | ------------- |
+| 2017 | 60        | 60                                    | 0                            | 0              | 60            |
+| 2018 | 60        | 60                                    | 0                            | 0              | 60            |
+| 2019 | 60        | 60                                    | 0                            | 0              | 60            |
+| 2020 | 60        | 60                                    | 0                            | 0              | 60            |
+| 2021 | —         | no cargada (duplicado exacto de 2020) | —                            | —              | —             |
+| 2022 | 48        | 48                                    | 0                            | 1 (ver abajo)  | 48            |
+| 2023 | 42        | 42                                    | 0                            | 0              | 42            |
+| 2024 | 60        | 60                                    | 0                            | 0              | 60            |
 
-Se cargó completa la prueba **2017** (60 preguntas: 45 de la especialidad, 15 genéricas de
-EMTP). Las pruebas 2018 a 2024 quedan **pendientes**: no alcanzaron a transcribirse en esta
-sesión por el volumen de trabajo que implica cada año (transcripción pregunta por pregunta desde
-la imagen, recorte de figuras, redacción de explicaciones y verificación de cada clave). Mientras
-no se carguen, el directorio muestra un aviso («Por ahora solo está cargada la prueba 2017») y
-`niveles.ts` ya no lista a Contabilidad en «Próximamente».
+**Total cargado: 390 preguntas, años 2017–2020 y 2022–2024.** El año 2021 no se cargó porque su
+cuadernillo y clave son exactamente los mismos que los de 2020 (se verificó comparando ambos PDF
+pregunta por pregunta); esto se documenta en `avisoPruebas` de `registro.ts` en vez de duplicar
+contenido en el banco.
 
-## Qué se hizo
+## Qué se hizo en esta sesión (2022, 2023 y 2024)
 
-- Se transcribieron las 60 preguntas de `26.EMTP-CONT(17).pdf` directamente desde la imagen de
-  cada pregunta (rasterizada a 150 dpi), comparando además contra `26.EMTP-CONT(17)_claves.pdf`
-  para la clave oficial.
-- Preguntas de solo texto: `m: "t"`. Preguntas con tabla o cuadro de apoyo (asientos, balances,
-  estados de resultado): `m: "h"`, con el texto de apoyo en `pre` y una imagen de la pregunta
-  completa en `ie` (no se recortó una figura aparte: la imagen completa ya contiene la tabla
-  completa y es más clara para el estudiante que un recorte). Preguntas cuyas alternativas son en
-  sí mismas tablas o asientos contables completos (5, 9, 10, 11, 13, 26): `m: "i"`, imagen
-  completa.
-- Imágenes de cada pregunta: recortadas automáticamente de las páginas del PDF (detectando la
-  posición de cada número de pregunta) y guardadas en
-  `public/ecep/eb-contabilidad-tp/q/2017-NN.webp`.
-- Ejes (`a`): se crearon cinco ejes en `src/data/ecep/ebs/areas.ts` siguiendo los cinco dominios
-  del Temario ECEP 2026 de Contabilidad: `proceso-contable` (plan de cuentas, registro, tributación
-  y RR.HH. contable — dominio 1), `proyectos-empresa` (formalización de empresa y flujo de caja —
-  dominio 2), `atencion-clientes` (dominio 3, sin preguntas en esta prueba), `sustentabilidad-tic`
-  (dominio 4) y `ensenanza` (dominio 5, genérico EMTP).
-- Explicaciones: se escribieron las 60, siguiendo `docs/explicaciones.md` (alternativa correcta,
-  análisis del problema, por qué corresponde, análisis de las cuatro alternativas, respuesta final
-  y regla para recordar). Un test (`explicaciones.test.ts`) verifica automáticamente que la letra
-  marcada como correcta en cada explicación coincide con `c` del banco.
-- Registro: se agregó `contabilidad-tp` (prefijo `tcn`) a `registro.ts`, `areas.ts`,
-  `specialties.ts` (resumen 60 preguntas, 2017–2017, 5 ejes) y se quitó «Contabilidad» de
-  `PROXIMAMENTE.tp` en `niveles.ts`.
+- **2022** (48 preguntas): transcripción pregunta por pregunta desde las páginas rasterizadas del
+  PDF oficial (sin cajas de color para las alternativas, a diferencia de años anteriores), con
+  recorte de imágenes mediante un script de detección de franjas en blanco (`crop_2022.py`, en vez
+  de la detección de cajas de color usada en 2017–2020). Se detectó y documentó con `obs` una
+  anomalía real de la fuente: las preguntas 36 y 37 tienen texto y alternativas verbatim idénticos
+  pero la clave oficial les asigna letras distintas; se dejó cada clave oficial intacta y se marcó
+  la anomalía en ambas en vez de "corregir" silenciosamente.
+- **2023** (42 preguntas): mismo método, generalizando el script de recorte para páginas con hasta
+  3 preguntas (`crop_2023.py`). Varias preguntas repiten textualmente ejercicios numéricos de 2022
+  (cierre contable, nota de crédito, IVA/derechos de aduana, F-30), lo que se documenta aquí como
+  un patrón reconocido de la fuente (reutilización de ejercicios genéricos entre años) y no como
+  error de transcripción, dado que las claves son consistentes en cada caso.
+- **2024** (60 preguntas): clave extraída directamente del archivo `EMTP-CONT(24).xlsx` (no existe
+  PDF de claves separado para este año). El PDF de prueba usa un layout nuevo —páginas con marco
+  de tarjeta de esquinas redondeadas y numeración en recuadro cuadrado— con entre 1 y 3 preguntas
+  por página de forma irregular. El recorte automático requirió dos ajustes específicos a este
+  layout, verificados visualmente pregunta por pregunta:
+  1. Las líneas verticales del marco de la tarjeta (en x≈72 y x≈1260) impedían detectar franjas en
+     blanco en todo el ancho de la página; se recorta la franja central de columnas antes de medir
+     blancos.
+  2. El margen superior (fila 72) y el límite de contenido antes del pie de página (franja
+     decorativa fija en filas 1573–1590) son constantes en las 39 páginas con preguntas; se usan
+     como anclas fijas para evitar que el espacio en blanco sobrante al final de una tarjeta se
+     confunda con un separador real entre preguntas.
 
-## Auditoría de la clave oficial (2017)
+## Auditoría de la clave oficial
 
-Se resolvió cada pregunta de forma independiente antes de mirar la clave y luego se comparó:
+Cada pregunta se resolvió de forma independiente antes de comparar contra la clave oficial
+(PDF de claves para 2017–2020/2022/2023, Excel `EMTP-CONT(24).xlsx` para 2024):
 
 - No se encontraron discrepancias entre el razonamiento propio y la clave oficial en ninguna de
-  las 60 preguntas del año 2017.
-- Dos preguntas (6 y 7) tienen alternativas donde más de una parece plausible a primera lectura;
-  se verificaron con cuidado contra la clave y el razonamiento quedó documentado en la explicación
-  de cada una (en la 6, solo el reembolso en efectivo de una nota de crédito afecta la cuenta Caja,
-  a diferencia del pago por transferencia bancaria, que afecta Banco; en la 7, el crédito al
-  impuesto específico corresponde a quien compra directamente el combustible para sus propios
-  vehículos, no a quien contrata un flete a un tercero).
-- Las preguntas 34 y 40 son de cálculo (horas extraordinarias e impuestos mensuales,
-  respectivamente) donde no fue posible reconstruir con certeza absoluta cada paso intermedio del
-  valor oficial a partir de los datos del enunciado; se dejó la clave oficial sin modificar y la
-  explicación describe el procedimiento general en vez de forzar una cifra intermedia no
-  verificada. Recomendación: que Benjamin revise estas dos explicaciones contra la pauta de
-  corrección oficial si está disponible.
+  las 150 preguntas cargadas en esta sesión (48 de 2022, 42 de 2023, 60 de 2024).
+- Única anomalía real de la fuente: preguntas 36/37 de 2022 (texto y alternativas idénticos, clave
+  oficial distinta); documentada con `obs` en ambas, sin alterar la clave oficial de ninguna.
+
+## Registro de la especialidad (completado en esta sesión)
+
+- `src/data/ecep/ebs/registro.ts`: `avisoPruebas` simplificado a solo la nota sobre el año 2021
+  (duplicado de 2020), ya que todos los demás años (2017–2020, 2022–2024) están cargados.
+- `src/data/ecep/ebs/areas.ts`: sin cambios adicionales a los cinco ejes ya existentes
+  (`proceso-contable`, `proyectos-empresa`, `atencion-clientes`, `sustentabilidad-tic`,
+  `ensenanza`), construidos siguiendo los dominios del Temario ECEP 2026 de Contabilidad; las
+  preguntas de 2022–2024 se clasificaron dentro de estos mismos ejes.
+- `src/data/specialties.ts`: `resumen` actualizado a `{ preguntas: 390, desde: 2017, hasta: 2024,
+ejes: 5 }`, `active: true`.
+- `src/data/niveles.ts`: "Contabilidad" ya no figura en `PROXIMAMENTE.tp` (se había quitado en una
+  sesión anterior; verificado nuevamente en esta sesión).
+- `src/data/catalog.test.ts`: se quitó el caso especial de Contabilidad (`prefijo === "tcn" ?
+2023`), ya que el último año cargado (2024) coincide ahora con el valor por defecto del test.
+
+## Verificación técnica
+
+- `npx tsc --noEmit`: sin errores.
+- `npx vitest run`: 516 pruebas, todas en verde (18 archivos de test).
+- Script de consistencia Python (compara letra marcada como correcta en cada explicación HTML
+  contra `c` del banco, y verifica presencia de las secciones obligatorias): 0 problemas en los
+  150 pares pregunta/explicación de 2022, 2023 y 2024.
 
 ## Pendientes
 
-- Transcribir, auditar y explicar los años **2018, 2019, 2020, 2021, 2022, 2023 y 2024** de
-  Contabilidad (quedan los PDF de prueba y de claves ya disponibles en
-  `/home/claude/work/educacion_tp/por_especialidad/contabilidad-tp/`).
-- Una vez cargados más años, actualizar `resumen` en `specialties.ts` y quitar o ajustar el
-  `avisoPruebas` en `registro.ts`.
-- Revisión humana del contenido numérico y legal de las explicaciones, como pide
+- Revisión humana del contenido numérico y legal de las explicaciones de 2022–2024, como pide
   `docs/explicaciones.md`.
+- El año 2021 permanece sin cargar intencionalmente (duplicado exacto de 2020).
 
 ## Hallazgos de interfaz
 
