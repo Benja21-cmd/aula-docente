@@ -76,7 +76,9 @@ describe("Specialty content", () => {
                         ? 2017 // Servicios de Turismo: años restantes en carga progresiva.
                         : prefijo === "tpr"
                           ? 2017 // Programación: años restantes en carga progresiva.
-                          : 2024,
+                          : prefijo === "tvt"
+                            ? 2017 // Vestuario y Confección Textil: años restantes en carga progresiva.
+                            : 2024,
       );
       expect(c.specialty?.resumen).toEqual({
         preguntas: c.puntuables.length,

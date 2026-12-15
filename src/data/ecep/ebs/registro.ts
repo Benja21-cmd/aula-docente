@@ -278,6 +278,14 @@ export const EBS: EbsInfo[] = [
     avisoPruebas:
       "Por ahora está cargada y auditada la prueba 2017. El resto de los años se agregará más adelante.",
   },
+  {
+    id: "vestuario-confeccion-textil-tp",
+    slug: "vestuario-confeccion-textil-tp",
+    prefijo: "tvt",
+    explicaciones: true,
+    avisoPruebas:
+      "Por ahora está cargada y auditada la prueba 2017. Seguimos sumando los años siguientes.",
+  },
 ];
 
 export const ebsPorId = (id: string): EbsInfo | undefined => EBS.find((e) => e.id === id);

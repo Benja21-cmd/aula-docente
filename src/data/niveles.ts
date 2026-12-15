@@ -108,7 +108,6 @@ export const PROXIMAMENTE: Record<NivelId, string[]> = {
     "Metalurgia Extractiva",
     "Muebles y Terminaciones en Madera",
     "Refrigeración y Climatización",
-    "Vestuario y Confección Textil",
   ],
   epja: [
     "Historia, Geografía y Cs. Sociales (Ed. Básica)",

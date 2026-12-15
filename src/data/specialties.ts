@@ -612,4 +612,13 @@ export const SPECIALTIES: Specialty[] = [
     active: true,
     resumen: { preguntas: 60, desde: 2017, hasta: 2017, ejes: 6 },
   },
+  {
+    id: "vestuario-confeccion-textil-tp",
+    name: "Vestuario y Confección Textil",
+    short: "Vestuario y Confección Textil",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 60, desde: 2017, hasta: 2017, ejes: 5 },
+  },
 ];

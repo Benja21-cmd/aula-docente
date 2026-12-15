@@ -54,6 +54,7 @@ import bancoTripulanteNavesMercantes from "./ebs/tripulante-naves-mercantes-tp/b
 import bancoPesqueria from "./ebs/pesqueria-tp/banco.json";
 import bancoServiciosTurismo from "./ebs/servicios-turismo-tp/banco.json";
 import bancoProgramacion from "./ebs/programacion-tp/banco.json";
+import bancoVestuario from "./ebs/vestuario-confeccion-textil-tp/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -277,6 +278,10 @@ const explicacionesProgramacion = import.meta.glob<Record<string, string>>(
   "./ebs/programacion-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
+const explicacionesVestuario = import.meta.glob<Record<string, string>>(
+  "./ebs/vestuario-confeccion-textil-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 
 const LETRAS = "ABCD";
 const SECCIONES = [
@@ -395,6 +400,11 @@ revisar(
   "Explicaciones Servicios de Turismo TP",
   bancoServiciosTurismo as Banco,
   explicacionesServiciosTurismo,
+);
+revisar(
+  "Explicaciones Vestuario y Confección Textil TP",
+  bancoVestuario as Banco,
+  explicacionesVestuario,
 );
 
 revisar("Explicaciones RRHH", bancoRrhh as Banco, explicacionesRrhh);
@@ -896,6 +906,22 @@ describe("Cobertura Operaciones Portuarias TP", () => {
 describe("Cobertura Pesquería TP", () => {
   const ids = new Set(Object.values(explicacionesPesqueria).flatMap((m) => Object.keys(m)));
   const preguntas = bancoPesqueria as { id: string; m: string; s?: string; o?: string[] }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+describe("Cobertura Vestuario y Confección Textil TP", () => {
+  const ids = new Set(Object.values(explicacionesVestuario).flatMap((m) => Object.keys(m)));
+  const preguntas = bancoVestuario as { id: string; m: string; s?: string; o?: string[] }[];
 
   it("toda pregunta tiene su explicación pedagógica", () => {
     expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);

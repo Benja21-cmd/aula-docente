@@ -1,0 +1,891 @@
+[
+  {
+    "id": "tvt-2017-01",
+    "y": 2017,
+    "n": 1,
+    "a": "materiales-maquinaria",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-01.webp"],
+    "v": "ok",
+    "s": "¿A qué tipo de fibra textil pertenece el rayón?",
+    "o": ["Animal.", "Vegetal.", "Artificial.", "Sintética."]
+  },
+  {
+    "id": "tvt-2017-02",
+    "y": 2017,
+    "n": 2,
+    "a": "materiales-maquinaria",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-02.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción:\nEs una tela artificial, suave, de peso ligero y su etiqueta de preservación indica que se puede lavar a máquina y que no resiste altas temperaturas.\n¿A cuál de las siguientes telas corresponde la descripción anterior?",
+    "o": ["Látex.", "Jersey.", "Acetato.", "Viscosa poliéster."]
+  },
+  {
+    "id": "tvt-2017-03",
+    "y": 2017,
+    "n": 3,
+    "a": "materiales-maquinaria",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-03.webp"],
+    "v": "ok",
+    "s": "Cuando la lana es sometida a un proceso de identificación por combustión, ¿cuál es su comportamiento físico?",
+    "o": [
+      "Arde lento y sin fusión, desprende olor a papel quemado, deja residuos de ceniza negra muy ligera.",
+      "Se funde, se enrosca y se aleja de la llama, desprende olor a pelo quemado y deja residuos de ceniza negra que puede triturarse.",
+      "Se funde y se encoge alejándose de la llama, desprende olor a cera fundida, deja residuos de ceniza dura, resistente y de color tostado.",
+      "Arde rápido, con llama amarilla, sin fusión, desprende olor a papel quemado, deja residuos de ceniza gris, muy ligera y de bordes suaves."
+    ]
+  },
+  {
+    "id": "tvt-2017-04",
+    "y": 2017,
+    "n": 4,
+    "a": "materiales-maquinaria",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-04.webp"],
+    "v": "ok",
+    "s": "Para que una aguja FFG/ SES N° 70/10 no se rompa en el proceso de confección, ¿cuál de los siguientes materiales textiles se debe utilizar?",
+    "o": ["Lona.", "Jersey.", "Popelina plumón.", "Jeans de 12 onzas."]
+  },
+  {
+    "id": "tvt-2017-05",
+    "y": 2017,
+    "n": 5,
+    "a": "materiales-maquinaria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-05.webp"],
+    "v": "ok",
+    "s": "Para confeccionar trajes de baño deportivos, ¿con qué material textil es <u>más óptimo</u> combinar la licra poliéster?",
+    "o": ["Nylon.", "Dry fit.", "Spándex.", "Elastano."]
+  },
+  {
+    "id": "tvt-2017-06",
+    "y": 2017,
+    "n": 6,
+    "a": "materiales-maquinaria",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-06.webp"],
+    "v": "ok",
+    "s": "Para preservar las propiedades de las chaquetas outdoor de segunda capa (softshell), ¿qué tipo de costura se debe realizar?",
+    "o": ["Zig zag.", "Overlock.", "Selladora.", "Cubridora o plana."]
+  },
+  {
+    "id": "tvt-2017-07",
+    "y": 2017,
+    "n": 7,
+    "a": "materiales-maquinaria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-07.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el cierre que se utiliza habitualmente en jeans que serán sometidos a un proceso textil?",
+    "o": [
+      "Linza de 12 cm, carro n°5",
+      "Linza de 12 cm, carro n°3",
+      "Metálico de 12 cm, carro n°3",
+      "Metálico de 12 cm, carro n°4,5"
+    ]
+  },
+  {
+    "id": "tvt-2017-08",
+    "y": 2017,
+    "n": 8,
+    "a": "diseno-patronaje",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-08.webp"],
+    "v": "ok",
+    "s": "Una empresa de ropa interior femenina requiere un dibujo plano que represente la nueva colección para preadolescentes.\n¿Cómo se debe realizar el dibujo plano para lograr la morfología requerida?",
+    "o": [
+      "Alineando las tallas de busto y caderas y cintura estrecha.",
+      "Definiendo que la talla de hombros sea menor que la de caderas.",
+      "Definiendo que la talla de hombros sea mayor que la de caderas.",
+      "Alineando las tallas de hombros y caderas, con una leve disminución en la cintura."
+    ]
+  },
+  {
+    "id": "tvt-2017-09",
+    "y": 2017,
+    "n": 9,
+    "a": "diseno-patronaje",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-09.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nUn departamento de diseño decide externalizar la producción de una falda evasé con cortes verticales en delantero y espalda, con rebeca y bolsillos de parche con pespuntes a la vista. Para la identificación de las piezas se necesita la valorización de líneas en un dibujo plano técnico digital.\nPara que la empresa externa confeccione la falda, ¿cómo se deben valorizar las líneas del dibujo plano?",
+    "o": [
+      "Líneas exteriores de pespunte tenues y líneas de aplicaciones de mayor grosor.",
+      "Líneas de pespunte y aplicaciones del mismo grosor y la línea exterior más gruesa.",
+      "Líneas de pespunte y líneas exteriores de contorno segmentadas y del mismo grosor.",
+      "Líneas exteriores de contorno más gruesas que las líneas de pespuntes de corte y aplicaciones más finas."
+    ]
+  },
+  {
+    "id": "tvt-2017-10",
+    "y": 2017,
+    "n": 10,
+    "a": "diseno-patronaje",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-10.webp"],
+    "v": "ok",
+    "s": "¿Qué información es <u>imprescindible</u> para desarrollar una ficha técnica de materiales y costo?",
+    "o": [
+      "El diseño y el valor del prototipo.",
+      "La especificación de las medidas del prototipo.",
+      "El insumo y el consumo de materiales del prototipo.",
+      "Las especificaciones del color del diseño y el consumo."
+    ]
+  },
+  {
+    "id": "tvt-2017-11",
+    "y": 2017,
+    "n": 11,
+    "a": "diseno-patronaje",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-11.webp"],
+    "v": "ok",
+    "s": "¿Qué tipo de ficha describe la planimetría (dibujo plano) del prototipo y las características técnicas de construcción de una prenda?",
+    "o": ["Ficha de diseño.", "Ficha de etiquetas.", "Ficha de materiales.", "Ficha de confección."]
+  },
+  {
+    "id": "tvt-2017-12",
+    "y": 2017,
+    "n": 12,
+    "a": "diseno-patronaje",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-12.webp"],
+    "v": "ok",
+    "s": "De izquierda a derecha, ¿a qué tipo de cuello de camisa de vestir masculina corresponde cada imagen?",
+    "o": [
+      "Italiano y francés.",
+      "Americano e inglés.",
+      "Esmoquin e italiano.",
+      "Francés y americano."
+    ],
+    "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2017-12.webp"],
+    "pre": "Observe las siguientes imágenes:"
+  },
+  {
+    "id": "tvt-2017-13",
+    "y": 2017,
+    "n": 13,
+    "a": "diseno-patronaje",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-13.webp"],
+    "v": "ok",
+    "s": "¿Qué formato de prenda representa el tizado?",
+    "o": ["Blusa.", "Polera.", "Chaqueta.", "Camisa masculina."],
+    "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2017-13.webp"],
+    "pre": "Observe la siguiente imagen de un tizado a escala:"
+  },
+  {
+    "id": "tvt-2017-14",
+    "y": 2017,
+    "n": 14,
+    "a": "diseno-patronaje",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-14.webp"],
+    "v": "ok",
+    "s": "Para el despiece del polerón anterior, se identificaron las siguientes plantillas de una misma tela:\n1. Delantero.\n2. Bolsillo.\n3. Espalda.\n4. Manga.\n5. Cuello.\n6. \n¿Cuál es la plantilla que falta para completar el despiece anterior?",
+    "o": ["Cogotera.", "Bebedero.", "Costadillo.", "Fondo de bolsillo."],
+    "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2017-14.webp"],
+    "pre": "Observe la siguiente imagen:"
+  },
+  {
+    "id": "tvt-2017-15",
+    "y": 2017,
+    "n": 15,
+    "a": "diseno-patronaje",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-15.webp"],
+    "v": "ok",
+    "s": "¿Qué ficha técnica es necesaria para realizar el moldaje de un prototipo de un diseño?",
+    "o": ["Corte.", "Despiece.", "Size spec.", "Confección."]
+  },
+  {
+    "id": "tvt-2017-16",
+    "y": 2017,
+    "n": 16,
+    "a": "diseno-patronaje",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-16.webp"],
+    "v": "ok",
+    "s": "En un departamento de diseño se evalúa la factibilidad de costo de una colección de ropa interior femenina de tallas especiales.\n¿Cuál es el set de fichas técnicas necesarias para el propósito del departamento de diseño?",
+    "o": [
+      "De materiales, instructiva y descriptiva de despiece.",
+      "De costos, de materiales y descriptiva de estampado.",
+      "Descriptiva de tendido, descriptiva de despiece y de control de calidad.",
+      "Descriptiva de materiales, de consumo de materiales y descriptiva de costo."
+    ]
+  },
+  {
+    "id": "tvt-2017-17",
+    "y": 2017,
+    "n": 17,
+    "a": "diseno-patronaje",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-17.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes programas digitales permite desarrollar modelos base y transformaciones?",
+    "o": ["Diamino.", "Modaris.", "Justprint.", "Kaledo style."]
+  },
+  {
+    "id": "tvt-2017-18",
+    "y": 2017,
+    "n": 18,
+    "a": "diseno-patronaje",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-18.webp"],
+    "v": "ok",
+    "s": "¿Qué medida es <u>fundamental</u> para la confección de un molde base de pantalón?",
+    "o": ["Alto de tiro.", "Talle de espalda.", "Contorno de rodilla.", "Altura de caderas."]
+  },
+  {
+    "id": "tvt-2017-19",
+    "y": 2017,
+    "n": 19,
+    "a": "diseno-patronaje",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-19.webp"],
+    "v": "ok",
+    "s": "¿Qué procedimiento de moldaje se debe realizar para el desarrollo de un modelo base de una falda básica recta?",
+    "o": [
+      "Bosquejar dos rectángulos en el centro, disminuir 1 cm de la cintura y trazar una curva suave hasta el entalle de la cadera.",
+      "Dibujar un rectángulo formado por 1/4 parte de la cadera en el ancho y largo de la falda, y luego marcar la cintura, alto de cadera y cadera.",
+      "Delinear un rectángulo para el delantero y trasero considerando 1/4 de contorno de cadera y de cintura, + 1 cm en el delantero, - 1 cm en la espalda por el largo total y marcar alto de cadera y la ubicación de pinza.",
+      "Trazar dos rectángulos, con 1/4 parte de cadera + 2 cm en la parte ancha y longitud. Desde la cintura hacia abajo, dibujar la línea de la altura de la cadera. Situar la pinza entre el centro de la falda y el punto de entallado en la cintura."
+    ]
+  },
+  {
+    "id": "tvt-2017-20",
+    "y": 2017,
+    "n": 20,
+    "a": "diseno-patronaje",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-20.webp"],
+    "v": "ok",
+    "s": "Para el desarrollo del base de manga de una blusa femenina se requieren tres medidas, entre ellas el largo de mangas y el contorno de brazo.\n¿Qué otra medida es necesaria para su confección?",
+    "o": ["Alto de sisas.", "Largo de hombros.", "Contorno de puño.", "Contorno de cuello."]
+  },
+  {
+    "id": "tvt-2017-21",
+    "y": 2017,
+    "n": 21,
+    "a": "diseno-patronaje",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-21.webp"],
+    "v": "ok",
+    "s": "Para realizar un corte princesa en una blusa, ¿qué transformación se debe realizar al modelo base?",
+    "o": [
+      "Eliminar la pinza de busto.",
+      "Incorporar la pinza de entalle.",
+      "Trasladar la pinza hacia el busto.",
+      "Incorporar una pinza en el escote."
+    ]
+  },
+  {
+    "id": "tvt-2017-22",
+    "y": 2017,
+    "n": 22,
+    "a": "diseno-patronaje",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-22.webp"],
+    "v": "ok",
+    "s": "Para la confección de una cortina interior con tres pliegues, ¿qué insumo se debe considerar en la transformación del modelo base?",
+    "o": ["Cinta de tablas.", "Cinta con pinza.", "Cinta americana.", "Cinta con fruncido."]
+  },
+  {
+    "id": "tvt-2017-23",
+    "y": 2017,
+    "n": 23,
+    "a": "diseno-patronaje",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-23.webp"],
+    "v": "ok",
+    "s": "¿Qué tipo de aplomos muestra el despiece de tela anterior?",
+    "o": ["De hilo de tela.", "De basta e hilo.", "De doblez de tela.", "De costura y calce."],
+    "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2017-23.webp"],
+    "pre": "Observe el siguiente despiece de tela:"
+  },
+  {
+    "id": "tvt-2017-24",
+    "y": 2017,
+    "n": 24,
+    "a": "diseno-patronaje",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-24.webp"],
+    "v": "ok",
+    "s": "Las especificaciones técnicas de la plantilla de un delantero de una falda clásica son las siguientes:\n1. Código de la prenda.\n2. Aplomos e hilo.\n3. Talla.\n4.\n5. Número de plantillas que compone la prenda.\nPara completar la información, ¿qué especificación falta en el número 4?",
+    "o": [
+      "Anchos de costura.",
+      "Especificación de corte.",
+      "Margen de costura en la plantilla.",
+      "Información del color y largo de la prenda."
+    ]
+  },
+  {
+    "id": "tvt-2017-25",
+    "y": 2017,
+    "n": 25,
+    "a": "diseno-patronaje",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-25.webp"],
+    "v": "ok",
+    "s": "Para realizar el crecimiento por talla en un pantalón de tela plana, ¿dónde se deben aplicar los puntos de escalado?",
+    "o": [
+      "Solo en la espalda.",
+      "Solo en los ejes verticales, largos totales y anchos de rodilla.",
+      "En los ejes verticales y horizontales, tiro, cintura, largo, cadera y rodilla.",
+      "En el costado y el centro del pantalón, manteniendo los largos y espalda."
+    ]
+  },
+  {
+    "id": "tvt-2017-26",
+    "y": 2017,
+    "n": 26,
+    "a": "diseno-patronaje",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-26.webp"],
+    "v": "ok",
+    "s": "Para la falda que se muestra en el dibujo plano anterior se implementó la siguiente tabla de medidas:\nTalla: 38 - 40 - 42 - 44 - 46\n¿Cuál es la progresión estándar que se debería aplicar para realizar el escalado del <u>costado</u> de la falda anterior?",
+    "o": ["1 cm", "2 cm", "0,5 mm", "0,7 mm"],
+    "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2017-26.webp"],
+    "pre": "Observe el siguiente dibujo plano:"
+  },
+  {
+    "id": "tvt-2017-27",
+    "y": 2017,
+    "n": 27,
+    "a": "diseno-patronaje",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-27.webp"],
+    "v": "ok",
+    "s": "Para desarrollar el escalado del delantero de una polera deportiva, ¿cuánto deben sumar las coordenadas de sus contornos?",
+    "o": ["1 cm", "2 cm", "3 cm", "6 cm"]
+  },
+  {
+    "id": "tvt-2017-28",
+    "y": 2017,
+    "n": 28,
+    "a": "confeccion",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-28.webp"],
+    "v": "ok",
+    "s": "¿Qué tipo de tendido se muestra en la imagen anterior?",
+    "o": ["Tendido tubular.", "Tendido encarado.", "Tendido extendido.", "Tendido al doblez."],
+    "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2017-28.webp"],
+    "pre": "Observe el siguiente tendido de tela:"
+  },
+  {
+    "id": "tvt-2017-29",
+    "y": 2017,
+    "n": 29,
+    "a": "confeccion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-29.webp"],
+    "v": "ok",
+    "s": "Una fábrica de confección de uniformes de colegio utiliza popelina delgada 100 % poliéster para realizar blusas y planifica tender 100 capas de tela para su tizado y corte.\nSi se requiere optimizar el tiempo de producción y cuidar la alineación de las capas, ¿qué tipo de tendido manual se debe utilizar?",
+    "o": ["Tendido impar.", "Tendido doblado.", "Tendido extendido.", "Tendido empalmado."]
+  },
+  {
+    "id": "tvt-2017-30",
+    "y": 2017,
+    "n": 30,
+    "a": "confeccion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-30.webp"],
+    "v": "ok",
+    "s": "Una empresa que se dedica al desarrollo de ropa deportiva en telas de punto detecta un encogimiento de las piezas.\n¿Qué error de tendido pudo haber producido la falla anterior?",
+    "o": [
+      "No haber fijado las plantillas con alfileres.",
+      "No haber dejado 1 cm de holgura entre plantillas.",
+      "No haber aplicado pesos de plomo en las plantillas.",
+      "No haber dejado reposar el tendido al menos 6 horas."
+    ]
+  },
+  {
+    "id": "tvt-2017-31",
+    "y": 2017,
+    "n": 31,
+    "a": "confeccion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-31.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nUna empresa textil debe producir 120 prendas según la siguiente orden de corte:\nTalla         40   42   44   46 Cantidad      20   20   40   40 Para optimizar el tiempo de producción, ¿cuántas capas de tela se deben tender para cumplir con la orden de corte?",
+    "o": ["10", "16", "18", "20"]
+  },
+  {
+    "id": "tvt-2017-32",
+    "y": 2017,
+    "n": 32,
+    "a": "confeccion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-32.webp"],
+    "v": "ok",
+    "s": "Para prevenir <u>enfermedades a largo plazo</u>, ¿qué elemento de protección personal es necesario utilizar al operar una máquina cortadora de cuchillo recto?",
+    "o": ["Mascarilla.", "Pechera metálica.", "Gafas de seguridad.", "Guante de malla metálico."]
+  },
+  {
+    "id": "tvt-2017-33",
+    "y": 2017,
+    "n": 33,
+    "a": "confeccion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-33.webp"],
+    "v": "ok",
+    "s": "¿Cuál es la secuencia lógica de montaje para la confección de un pantalón básico en tela plana, sin bolsillos y con pretina?",
+    "o": [
+      "Montar cierre→ montar pretina→ hacer basta→ hacer ojal→ unir horcajadura→ unir costados→ unir entrepierna→ coser botón.",
+      "Unir costados→ unir entrepierna→ montar cierre→ unir horcajadura→ montar pretina→ hacer basta→ hacer ojal→ coser botón.",
+      "Unir horcajadura→ montar cierre→ overlar→ montar pretina→ hacer basta→ unir costados→ unir entrepierna→ hacer ojal→ coser botón.",
+      "Overlar→ unir horcajadura→ montar cierre→ unir costados→ unir entrepierna→ montar pretina→ hacer basta→ hacer ojal→ coser botón."
+    ]
+  },
+  {
+    "id": "tvt-2017-34",
+    "y": 2017,
+    "n": 34,
+    "a": "confeccion",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-34.webp"],
+    "v": "ok",
+    "s": "Máquinas utilizadas: recta industrial (hilo 120, aguja punta bola 90/14) y overlock (hilo 120, aguja punta bola 90/14).\nPara la confección de la falda de la ficha anterior se ejecutó la siguiente secuencia de operaciones:\n1. Entretelar pretina.\n2. Cerrar centro espalda con overlock.\n3. Pegar cierre.\n4. Cerrar costado con overlock.\n5. \n6. Hacer terminaciones.\n¿Cuál es la operación que falta en el número 5?",
+    "o": ["Montar pretina.", "Preparar presilla.", "Hacer sobrecostura.", "Hacer doble pespunte."],
+    "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2017-34.webp"],
+    "pre": "Observe la siguiente ficha técnica:\nFicha Técnica de confección\nCódigo: / Temporada:\nDescripción: / Tela:\nColección: / Proveedor:\nTallas: / Composición:"
+  },
+  {
+    "id": "tvt-2017-35",
+    "y": 2017,
+    "n": 35,
+    "a": "confeccion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-35.webp"],
+    "v": "ok",
+    "s": "Para la confección de una camisa clásica masculina se realizó la siguiente secuencia de pasos:\n1.   Preparar cuello, pie de cuello y abotonadura de delanteros.\n2.   Fijar bolsillo en delantero.\n3.   Unir delanteros, hombros y embolsar espalda con canesú.\n4.\n5.   Preparar puños y pegar mangas.\n6.   Unir costados.\n7.   Montar puños y cuello.\n8.   Hacer terminaciones.\n¿Qué paso falta en el número 4 para completar la secuencia anterior?",
+    "o": [
+      "Preparar tajalí.",
+      "Preparar costadillo.",
+      "Hacer ojal del puño.",
+      "Hacer pespunte delantero."
+    ]
+  },
+  {
+    "id": "tvt-2017-36",
+    "y": 2017,
+    "n": 36,
+    "a": "confeccion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-36.webp"],
+    "v": "ok",
+    "s": "En la revisión inicial de control de calidad de una partida de cojines, se detectó que las costuras estaban rebanadas y deshilachadas en uno de los costados.\nPara no perder la producción de los cojines, ¿qué acción se debe llevar a cabo para solucionar la falla anterior?",
+    "o": [
+      "Coser con máquina colleretera.",
+      "Coser con máquina recta con doble aguja.",
+      "Coser con overlock con costura de seguridad.",
+      "Coser con máquina recta, utilizando puntada zig-zag."
+    ]
+  },
+  {
+    "id": "tvt-2017-37",
+    "y": 2017,
+    "n": 37,
+    "a": "confeccion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-37.webp"],
+    "v": "ok",
+    "s": "Durante un control de calidad, se detectó que en una partida de biquinis de licra se cortaron las terminaciones de los pespuntes. El problema anterior se puede solucionar realizando nuevamente las terminaciones de las prendas.\nEn el caso anterior, ¿qué terminación se debe realizar?",
+    "o": [
+      "Cadeneta en colleretera.",
+      "Doble aguja en máquina recta.",
+      "Elastiquera con máquina recta.",
+      "Costura de seguridad en overlock."
+    ]
+  },
+  {
+    "id": "tvt-2017-38",
+    "y": 2017,
+    "n": 38,
+    "a": "confeccion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-38.webp"],
+    "v": "ok",
+    "s": "Según el reglamento de rotulación y símbolos para el cuidado de los textiles, ¿cuál es la ubicación preferente del etiquetado en abrigos, impermeables y parkas?",
+    "o": [
+      "En el costado izquierdo.",
+      "En el bolsillo superior izquierdo.",
+      "En el centro posterior del cuello.",
+      "En la parte inferior del delantero izquierdo."
+    ]
+  },
+  {
+    "id": "tvt-2017-39",
+    "y": 2017,
+    "n": 39,
+    "a": "confeccion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-39.webp"],
+    "v": "ok",
+    "s": "Para evitar atrapamientos del operario al momento de utilizar una máquina de coser, ¿cuál de los siguientes cuidados se debe tener?",
+    "o": [
+      "Coser con guantes de protección.",
+      "Ajustar el prensatela de la máquina.",
+      "Engrasar la máquina antes de coser.",
+      "Evitar usar ropas sueltas y accesorios colgantes."
+    ]
+  },
+  {
+    "id": "tvt-2017-40",
+    "y": 2017,
+    "n": 40,
+    "a": "materiales-maquinaria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-40.webp"],
+    "v": "ok",
+    "s": "¿Cuál es la <u>principal</u> función de la máquina industrial cerradora de codo?",
+    "o": [
+      "Hacer ojales en camisas.",
+      "Rematar los orillos de las telas.",
+      "Realizar dos costuras simultáneas en mangas.",
+      "Unir costuras internas de las piernas de un denim."
+    ]
+  },
+  {
+    "id": "tvt-2017-41",
+    "y": 2017,
+    "n": 41,
+    "a": "materiales-maquinaria",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-41.webp"],
+    "v": "ok",
+    "s": "Para coser un vivo en una máquina overlock, ¿qué accesorio externo se requiere?",
+    "o": ["Caracol.", "Pie de arrastre.", "Guía de fruncido.", "Pie compensado."]
+  },
+  {
+    "id": "tvt-2017-42",
+    "y": 2017,
+    "n": 42,
+    "a": "materiales-maquinaria",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-42.webp"],
+    "v": "ok",
+    "s": "¿Qué mantenimiento básico se debe realizar a una máquina de coser recta industrial?",
+    "o": [
+      "Ajustar las puntadas una vez a la semana.",
+      "Cambiar la aguja cada 8 horas de operación.",
+      "Cambiar el aceite del contenedor cada 6 meses.",
+      "Regular el tensor del hilo cada vez que se cambie de tela."
+    ]
+  },
+  {
+    "id": "tvt-2017-43",
+    "y": 2017,
+    "n": 43,
+    "a": "materiales-maquinaria",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-43.webp"],
+    "v": "ok",
+    "s": "En una fábrica de tejido de punto se confeccionan chalecos de lana y se utiliza la máquina overlock marca Siruba modelo 737. Al revisar las costuras se detectó que estos presentaban saltos de puntadas.\nPara que la máquina anterior funcione correctamente, ¿qué insumo se debe reponer?",
+    "o": ["Crochet.", "Prensatela.", "Placa de aguja.", "Garfio de la aguja."]
+  },
+  {
+    "id": "tvt-2017-44",
+    "y": 2017,
+    "n": 44,
+    "a": "materiales-maquinaria",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-44.webp"],
+    "v": "ok",
+    "s": "Una máquina recta industrial comenzó a presentar un mal funcionamiento en el proceso de confección de una prenda de vestir, dando malas puntadas y generando el rompimiento de las agujas.\nDespués de haber verificado que la aguja estaba bien posicionada, ¿qué acción es recomendable realizar para solucionar el mal funcionamiento de la máquina?",
+    "o": [
+      "Reemplazar el prensatela.",
+      "Fijar la máquina en reposo.",
+      "Fijar el tornillo de movimiento.",
+      "Regular la posición de la rodillera."
+    ]
+  },
+  {
+    "id": "tvt-2017-45",
+    "y": 2017,
+    "n": 45,
+    "a": "materiales-maquinaria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-45.webp"],
+    "v": "ok",
+    "s": "Cuando en una máquina de coser el hilo del portabobina está suelto, ¿qué acción se debe llevar a cabo para continuar con la producción?",
+    "o": [
+      "Debanar el hilo del carrete.",
+      "Accionar la manija del ciclo manual.",
+      "Ajustar el tornillo del pie de prensatela.",
+      "Ajustar el tensor del hilo de la máquina."
+    ]
+  },
+  {
+    "id": "tvt-2017-46",
+    "y": 2017,
+    "n": 46,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-46.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes enfermedades corresponde a una enfermedad profesional propia del trabajo de los/as docentes?",
+    "o": ["Silicosis.", "Disfonía.", "Dermatitis.", "Osteoartritis."]
+  },
+  {
+    "id": "tvt-2017-47",
+    "y": 2017,
+    "n": 47,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-47.webp"],
+    "v": "ok",
+    "s": "De acuerdo a la Norma 16.744, ¿en cuál de los siguientes casos un accidente de trayecto deja de considerarse como tal?",
+    "o": [
+      "Al circular en auto u otro medio de transporte particular.",
+      "Al tropezar o tener una caída al salir del domicilio rumbo al trabajo.",
+      "Al cambiar el camino habitual entre la casa y el trabajo, para realizar trámites personales.",
+      "Al acudir a un centro asistencial privado, antes que al centro asistencial determinado por institución de seguridad."
+    ]
+  },
+  {
+    "id": "tvt-2017-48",
+    "y": 2017,
+    "n": 48,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-48.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente situación:\nUn docente necesita crear un espacio virtual para interactuar con sus estudiantes y publicar materiales de manera inmediata, que les permita acceder a información o a recursos necesarios para realizar proyectos y actividades de aula; en el cual puedan intervenir enriqueciéndolo con elementos multimediales como videos, sonido, imágenes u otros.\n¿Cuál de las siguientes herramientas tecnológicas debería utilizar el docente para este propósito?",
+    "o": ["Blogs.", "Cloud.", "Flickr.", "MySpace."]
+  },
+  {
+    "id": "tvt-2017-49",
+    "y": 2017,
+    "n": 49,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-49.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
+    "o": [
+      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
+      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
+      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
+      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
+    ]
+  },
+  {
+    "id": "tvt-2017-50",
+    "y": 2017,
+    "n": 50,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-50.webp"],
+    "v": "ok",
+    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es <u>más apropiado</u> para evaluar el desempeño de los estudiantes?",
+    "o": ["Rúbrica.", "Pauta de cotejo.", "Escala de apreciación.", "Portafolio de evidencias."]
+  },
+  {
+    "id": "tvt-2017-51",
+    "y": 2017,
+    "n": 51,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-51.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción:\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.\n¿A qué fuente de energía se refiere la descripción anterior?",
+    "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."]
+  },
+  {
+    "id": "tvt-2017-52",
+    "y": 2017,
+    "n": 52,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-52.webp"],
+    "v": "ok",
+    "s": "¿Qué opción refiere correctamente a la naturaleza y destino de los <u>residuos industriales</u>?",
+    "o": [
+      "Son elementos tóxicos que no pueden ser eliminados o valorizados.",
+      "Son elementos inorgánicos que no permiten ser tratados por la propia industria.",
+      "Son elementos inertes que no pueden ser desechados por el establecimiento industrial.",
+      "Son elementos sólidos o líquidos que no se tratan en el mismo establecimiento industrial."
+    ]
+  },
+  {
+    "id": "tvt-2017-53",
+    "y": 2017,
+    "n": 53,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-53.webp"],
+    "v": "ok",
+    "s": "Con el fin de evitar riesgos eléctricos, ¿qué medida preventiva es factible de considerar, antes de utilizar un proyector en clases?",
+    "o": [
+      "Realizar limpieza de enchufes en cada clase.",
+      "Evitar usar el equipo en presencia de agua y humedad.",
+      "Ordenar los materiales como alargadores clasificados en armarios o estanterías.",
+      "Comprobar que los interruptores automáticos estén en buen estado en el tablero."
+    ]
+  },
+  {
+    "id": "tvt-2017-54",
+    "y": 2017,
+    "n": 54,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-54.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción de una señal de seguridad:\nForma circular con fondo de color azul, los bordes y pictograma de color blanco.\n¿A qué tipo de señal de seguridad alude la descripción anterior?",
+    "o": ["Peligro.", "Obligación.", "Prohibición.", "Advertencia."]
+  },
+  {
+    "id": "tvt-2017-55",
+    "y": 2017,
+    "n": 55,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-55.webp"],
+    "v": "ok",
+    "s": "¿Qué alternativa indica una fuente primaria de información?",
+    "o": ["Leychile.cl", "Blogspot.cl", "Wikipedia.org", "SlideShare.net"]
+  },
+  {
+    "id": "tvt-2017-56",
+    "y": 2017,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-56.webp"],
+    "v": "ok",
+    "s": "En los Planes y Programas de la Formación Diferenciada Técnico Profesional, ¿qué opción presenta correctamente los elementos que componen la estructura de un módulo de la especialidad?",
+    "o": [
+      "Introducción del módulo, objetivos de aprendizaje, criterios de evaluación, perfil de Egreso y bibliografía.",
+      "Introducción del módulo, contexto laboral de la especialidad, criterios de evaluación, perfil de egreso, y descripción de las menciones.",
+      "Introducción del módulo, proyecto curricular, criterios de evaluación, planificaciones de aula y estándares indicativos de desempeño.",
+      "Introducción del módulo, aprendizaje esperado, criterios de evaluación, actividades de aprendizaje, actividades de evaluación, bibliografía y sitios web."
+    ]
+  },
+  {
+    "id": "tvt-2017-57",
+    "y": 2017,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-57.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la Gestión e Implementación del currículum del Mineduc, ¿cuál de las siguientes acciones, realizadas por el docente, ocurre a un nivel micro de desarrollo curricular?",
+    "o": [
+      "Implementación del PME.",
+      "Contextualización didáctica.",
+      "Diseño de módulos de aprendizaje.",
+      "Colaboración en definiciones del PEI."
+    ]
+  },
+  {
+    "id": "tvt-2017-58",
+    "y": 2017,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-58.webp"],
+    "v": "ok",
+    "s": "En la educación técnico profesional, ¿cuál de las siguientes estrategias metodológicas permite abordar de manera <u>más directa</u> objetivos de aprendizaje procedimentales?",
+    "o": [
+      "Juegos de roles.",
+      "Salida a terreno.",
+      "Demostración guiada.",
+      "Resolución de problemas."
+    ]
+  },
+  {
+    "id": "tvt-2017-59",
+    "y": 2017,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-59.webp"],
+    "v": "ok",
+    "s": "Un docente técnico profesional ha terminado con el diseño de las actividades de una unidad de aprendizaje. A continuación, para el diseño de la actividad de evaluación, ha determinado cuáles son los criterios de evaluación del aprendizaje que va a evaluar. De acuerdo con las Orientaciones para la Gestión e Implementación del curriculum del Mineduc, ¿qué debería realizar a continuación?",
+    "o": [
+      "Definir la actividad.",
+      "Elaborar los indicadores.",
+      "Seleccionar el instrumento.",
+      "Seleccionar la estrategia o técnica."
+    ]
+  },
+  {
+    "id": "tvt-2017-60",
+    "y": 2017,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-60.webp"],
+    "v": "ok",
+    "s": "¿Cuál es el propósito principal de los “Concursos de Fortalecimiento y Articulación de la Educación Técnico Profesional”, organizados por el Ministerio de Educación?",
+    "o": [
+      "Limitar la oferta de especialidades de los liceos a las necesidades del contexto.",
+      "Regular la tasa de titulación en los liceos técnicos-profesionales, para ajustarse a la oferta laboral.",
+      "Vincular el currículum de las especialidades con las necesidades de capital humano del sector productivo.",
+      "Promover la continuidad de estudios de los egresados de liceos técnicos profesionales en instituciones de educación superior."
+    ]
+  }
+]
