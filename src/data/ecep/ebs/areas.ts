@@ -5219,6 +5219,370 @@ AREAS_EBS["operaciones-portuarias-tp"] = [
   ENSENANZA("Operaciones Portuarias"),
 ];
 
+/** Ejes de Tripulante de Naves Mercantes (EMTP): dominios del temario oficial 2026 del CPEIP. */
+AREAS_EBS["tripulante-naves-mercantes-tp"] = [
+  {
+    id: "comunicaciones",
+    nombre: "Sistemas de Comunicaciones Marítimas",
+    corto: "Comunicaciones",
+    descripcion:
+      "Frases normalizadas OMI, señales de socorro y seguridad del SMSSM, e informes meteorológicos.",
+    hue: 210,
+    icono: "radio",
+    temario: [
+      {
+        titulo: "Dominio 1.1 · Sistemas y equipos de comunicación de naves mercantes y especiales",
+        items: [
+          "Interpretar comunicaciones técnicas relativas a maniobras de navegación escritas en idioma inglés de acuerdo con las reglas gramaticales de habla inglesa y los estándares y requerimientos normalizados de la OMI.",
+          "Interpretar comunicaciones escritas o habladas entre los diferentes departamentos de una nave mercante de acuerdo con los requerimientos normalizados de la OMI.",
+          "Identificar técnicas para transmitir y recibir señales de socorro, seguridad y urgencia, ya sea en caso de emergencias dentro del buque o de otras naves, de acuerdo con los convenios internacionales y nacionales aplicables a las radiocomunicaciones marítimas.",
+          "Identificar técnicas para la transmisión y recepción de mensajes de socorro y seguridad, utilizando los subsistemas y equipos del Sistema Mundial de Socorro y Seguridad Marítima (SMSSM) según los protocolos propios del sector.",
+          "Interpretar informes meteorológicos recibidos mediante el sistema de comunicaciones de la nave según los protocolos y normativas del sector.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "puente",
+    nombre: "Puente de Gobierno",
+    corto: "Puente",
+    descripcion:
+      "Instrumental de navegación, paso de gobierno manual a automático y lenguaje técnico del puente.",
+    hue: 250,
+    icono: "compass",
+    temario: [
+      {
+        titulo: "Dominio 2.1 · Operaciones de puente de gobierno en naves mercantes y especiales",
+        items: [
+          "Interpretar datos proporcionados por el instrumental de navegación, equipos y maquinarias, según instrucciones del fabricante, protocolos y normas vigentes.",
+          "Identificar actividades de apoyo al gobierno de la embarcación, tales como el paso del piloto automático al gobierno manual o viceversa cumpliendo órdenes del oficial a cargo.",
+          "Identificar fallas o anomalías observadas en el equipo de ayuda a la navegación según instrucciones del fabricante, protocolos y normas vigentes.",
+          "Interpretar el lenguaje técnico empleado en la navegación aplicado a las instrucciones del puente de gobierno de acuerdo con los estándares y protocolos del sector.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "maniobra",
+    nombre: "Equipos de Maniobra",
+    corto: "Maniobra",
+    descripcion:
+      "Huinches, cabrestantes y grúas de cubierta; señalización y manipulación de mercancías peligrosas.",
+    hue: 30,
+    icono: "boxes",
+    temario: [
+      {
+        titulo: "Dominio 3.1 · Izamiento y transferencia de cargas en naves mercantes y especiales",
+        items: [
+          "Seleccionar huinches, cabrestantes, grúas, plumas y otros equipos de maniobra en contextos reales de desempeño, considerando las especificaciones técnicas de cada equipo y las normas vigentes.",
+          "Distinguir las acciones necesarias para el funcionamiento adecuado de equipos de maniobra de manera manual, neumática o eléctrica en situaciones diversas, según los procedimientos propios de cada equipo, considerando las instrucciones del fabricante y aplicando los procedimientos ISM.",
+          "Interpretar símbolos, señalización o pictogramas normalizados utilizados en la operación de equipos de maniobra de cubierta, según el SOLAS, MARPOL e IMDG.",
+          "Secuenciar acciones de operación del equipo de maniobra para determinar un procedimiento, considerando las especificaciones técnicas del fabricante.",
+          "Reconocer señalización y pictogramas establecidos en la normativa nacional e internacional vigente para el control de transporte y manipulación de mercancías peligrosas según SOLAS, MARPOL, IMDG.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "mantenimiento",
+    nombre: "Mantenimiento de Máquinas y Equipos",
+    corto: "Mantenimiento",
+    descripcion:
+      "Máquinas propulsoras, auxiliares y de cubierta: interpretación de planos, fallas y reparación.",
+    hue: 140,
+    icono: "wrench",
+    temario: [
+      {
+        titulo: "Dominio 4.1 · Máquinas propulsoras y auxiliares de naves mercantes y especiales",
+        items: [
+          "Interpretar datos proporcionados por instrumentos, equipos y sistemas del área de máquinas para verificar su funcionamiento, de acuerdo con los parámetros del fabricante.",
+          "Identificar acciones necesarias para el correcto funcionamiento de sistemas y equipos de la máquina propulsora y de las máquinas auxiliares, de acuerdo con las instrucciones del fabricante.",
+          "Aplicar acciones de mantenimiento de equipos y maquinaria principal y auxiliar del área de máquinas de acuerdo con especificaciones técnicas del fabricante.",
+          "Interpretar simbología, materiales, partes mecánicas y especificaciones técnicas, indicadas en los planos de máquinas de la nave de acuerdo con las normas nacionales e internacionales vigentes.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.2 · Máquinas marinas en naves mercantes y especiales",
+        items: [
+          "Distinguir fallas en los equipos y maquinaria principal y auxiliar del área o sector de máquinas, considerando las especificaciones técnicas señaladas en los planos de máquinas de la nave.",
+          "Escoger procedimientos de mantención básica con herramientas manuales, eléctricas universales, equipos de oxicorte y soldadoras eléctricas usadas para el mantenimiento y reparación de maquinaria principal y auxiliar, según los estándares de seguridad e instrucciones del fabricante.",
+          "Identificar acciones de mantenimiento y reparación a realizar de acuerdo con la falla presentada en sistemas, circuitos y equipos dependientes de la sala de máquinas, considerando las especificaciones técnicas del fabricante y planes de mantenimiento establecidos.",
+          "Seleccionar las herramientas y materiales necesarios para la reparación o mantenimiento de equipos y maquinaria principal y auxiliar del área de máquinas, aplicando la normativa de seguridad nacional e internacional.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.3 · Máquinas de cubierta de naves mercantes y especiales",
+        items: [
+          "Escoger acciones de mantenimiento preventivo de piezas mecánicas de los equipos de maniobras de cubierta de la nave para mantenerlos operativos, de acuerdo con las indicaciones establecidas en el manual del fabricante y estándares de calidad y seguridad.",
+          "Aplicar acciones de mantenimiento correctivo de partes y piezas mecánicas de los equipos de maniobra de cubierta de la nave para mantenerlos operativos, siguiendo las indicaciones establecidas en el manual del fabricante.",
+          "Identificar procedimientos de mantenimiento preventivo o correctivo orientados a detectar vulneraciones de estándares de calidad y de seguridad, de acuerdo con las indicaciones establecidas en el manual del fabricante.",
+          "Describir el proceso de cambio de sistemas hidráulicos (en parte o en totalidad) según la falla que presente, como fugas por fatiga de material o exceso de uso de equipos de maniobras de cubierta de la nave.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "seguridad",
+    nombre: "Seguridad en Naves Mercantes y Especiales",
+    corto: "Seguridad",
+    descripcion:
+      "Prevención de riesgos, abandono de nave, control de incendios, señalética y primeros auxilios.",
+    hue: 0,
+    icono: "shield",
+    temario: [
+      {
+        titulo: "Dominio 5.1 · Prevención de riesgos en naves mercantes y especiales",
+        items: [
+          "Describir procedimientos y técnicas de supervivencia en alta mar en zafarranchos de abandono según protocolos establecidos en la industria.",
+          "Aplicar técnicas y procedimientos de seguridad para las personas y bienes, en mar o puerto, según protocolos establecidos.",
+          "Identificar situaciones en que se aplica la normativa nacional e internacional que regula el transporte y manipulación de mercancías peligrosas, tales como SOLAS, MARPOL e IMDG.",
+          "Clasificar técnicas de control de incendios a bordo de una nave según la naturaleza de este y los estándares de seguridad.",
+          "Interpretar simbología y señalética de seguridad a bordo de una nave, de acuerdo con la normativa nacional e internacional vigente para el sector.",
+          "Aplicar el procedimiento para izar y arriar salvavidas operando el pescante, en caso de zafarranchos de ejercicio o de emergencias, de acuerdo con indicaciones del manual del fabricante y protocolo de seguridad.",
+        ],
+      },
+      {
+        titulo: "Dominio 5.2 · Primeros auxilios en naves mercantes y especiales",
+        items: [
+          "Identificar síntomas anómalos en miembros de la dotación de la nave y sus posibles causas, adoptando los procedimientos de primeros auxilios establecidos en el manual de primeros auxilios.",
+          "Identificar técnicas y procedimientos para la reanimación en caso de shock y paro cardiorrespiratorio (PCR) de acuerdo con el manual de primeros auxilios.",
+          "Escoger técnicas y procedimientos de primeros auxilios en caso de hemorragias y quemaduras de acuerdo con el manual de primeros auxilios.",
+          "Escoger las técnicas y procedimientos de primeros auxilios en caso de lesiones de origen traumático y cuadros de hipotermia según las directrices y manuales de primeros auxilios.",
+          "Reconocer las técnicas y equipamiento de traslado de lesionados de acuerdo con el manual de primeros auxilios y normativas internacionales.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "genericas",
+    nombre: "Competencias genéricas",
+    corto: "Genéricas",
+    descripcion:
+      "Sustentabilidad, disposición al trabajo y uso de TIC en la especialidad de Tripulación de Naves Mercantes.",
+    hue: 60,
+    icono: "clipboard",
+    temario: [
+      {
+        titulo:
+          "Dominio 6.1 · Sustentabilidad ambiental en la especialidad de Tripulación de Naves Mercantes y Especiales",
+        items: [
+          "Identificar principios y conceptos relativos a eficiencia energética y su aplicación en contextos laborales de su especialidad.",
+          "Identificar ejemplos de uso eficiente de recursos y materias primas en situaciones laborales de su especialidad.",
+          "Identificar buenas prácticas en el manejo de desechos y residuos en contextos laborales, evaluando el cumplimiento de protocolos y normativa ambiental, en la especialidad.",
+          "Reconocer prácticas sustentables en el contexto laboral de su especialidad y el impacto de su trabajo en el ámbito social y económico de su localidad.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 6.2 · Disposición al trabajo en la especialidad Tripulación de Naves Mercantes y Especiales",
+        items: [
+          "Seleccionar acciones para orientar a sus estudiantes en el desarrollo de tareas prolijas y el cumplimiento de estándares de calidad en procesos propios de contextos laborales de la especialidad, de acuerdo con manuales, protocolos, orientaciones, normativas, legislación y otras fuentes pertinentes.",
+          "Identificar oportunidades de trabajo en equipo en contextos laborales que favorecen tareas, procesos, procedimientos o productos de su especialidad.",
+          "Identificar problemas que pueden tener sus estudiantes, en contextos laborales y productivos pertinentes a las funciones de la especialidad, orientando la búsqueda de alternativas o soluciones para resolverlos.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 6.3 · Uso de Tecnologías de la Información y la Comunicación-TIC en la especialidad Tripulación de Naves Mercantes y Especiales",
+        items: [
+          "Seleccionar diversas herramientas tecnológicas pertinentes al objetivo de aprendizaje técnico en contextos laborales de su especialidad.",
+          "Seleccionar herramientas de colaboración y comunicación en línea, de acuerdo con el propósito definido, como coordinar el trabajo en equipo, intercambiar ideas, ejercitar, modelar actividades propias de contextos laborales, en la enseñanza-aprendizaje de su especialidad.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "ensenanza",
+    nombre: "Enseñanza-aprendizaje y currículum EMTP",
+    corto: "Enseñanza",
+    descripcion:
+      "Currículum de la EMTP, estrategias de enseñanza-aprendizaje y evaluación para el aprendizaje.",
+    hue: 320,
+    icono: "graduation",
+    temario: [
+      {
+        titulo:
+          "Dominio 7.1 · Currículum de EMTP en la especialidad de Tripulación de Naves Mercantes y Especiales",
+        items: [
+          "Identificar en los instrumentos curriculares de la EMTP (Bases y Programas), sus fundamentos, conceptos básicos, estructura, componentes y funciones, en el marco de la enseñanza-aprendizaje de la especialidad.",
+          "Reconocer componentes del currículum a considerar en el diseño de la enseñanza (análisis didáctico) de los módulos de la especialidad.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 7.2 · Estrategias para la Enseñanza-Aprendizaje de la especialidad de Tripulación de Naves Mercantes y Especiales",
+        items: [
+          "Seleccionar variadas estrategias para representar, modelar, organizar y explicar conocimientos y procedimientos en la enseñanza-aprendizaje de la especialidad, que favorezcan el desarrollo de competencias de los y las estudiantes.",
+          "Seleccionar estrategias metodológicas, actividades y/o procedimientos pertinentes a aprendizajes esperados de la especialidad.",
+          "Identificar conocimientos y habilidades previas para el logro de objetivos de aprendizaje de la especialidad.",
+          "Seleccionar estrategias pertinentes para que sus estudiantes conecten lo aprendido (conocimientos y habilidades) con nuevos aprendizajes de la especialidad.",
+          "Identificar errores comunes y dificultades recurrentes de sus estudiantes en el logro de aprendizajes específicos de la especialidad y seleccionar estrategias para abordarlas.",
+          "Reconocer en diversas interacciones pedagógicas, formas precisas y rigurosas de responder consultas, presentar conocimientos y procedimientos, utilizando los conceptos técnicos de la especialidad, de manera pertinente.",
+          "Seleccionar recursos pertinentes al logro de determinados objetivos de aprendizaje de la especialidad, para el desarrollo de competencias en sus estudiantes.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 7.3 · Evaluación para el aprendizaje EMTP en la especialidad de Tripulación de Naves Mercantes y Especiales",
+        items: [
+          "Seleccionar actividades e instrumentos de evaluación para un determinado propósito y momento del proceso de enseñanza-aprendizaje de la especialidad.",
+          "Identificar criterios e indicadores de evaluación pertinentes para monitorear el logro de aprendizajes y retroalimentar a estudiantes de la especialidad.",
+          "Reconocer prácticas de retroalimentación pertinentes para el logro de aprendizajes específicos, de acuerdo con criterios y sus indicadores, en el marco de desarrollo de competencias en la especialidad.",
+          "Identificar, a partir de evidencia de evaluaciones, logros o aspectos por lograr de estudiantes frente a un determinado aprendizaje.",
+          "Seleccionar propuestas de ajustes al proceso de enseñanza-aprendizaje, coherentes con las evidencias de aprendizaje o resultados de evaluaciones en la especialidad.",
+          "Fundamentar ajustes al proceso de enseñanza-aprendizaje, en función de su pertinencia con las evidencias de resultados de evaluaciones, en un contexto específico de la especialidad.",
+        ],
+      },
+    ],
+  },
+];
+
+AREAS_EBS["montaje-industrial-tp"] = [
+  {
+    id: "planos-medicion-calculo",
+    nombre: "Lectura de planos, medición y cálculos",
+    corto: "Planos y cálculo",
+    descripcion:
+      "Interpretación de planos de fundaciones y uniones, instrumentos de medición y cálculo de distancias, pesos, pendientes y tolerancias para el montaje industrial.",
+    hue: 250,
+    icono: "compass",
+    temario: [
+      {
+        titulo: "Dominio 1.1 · Planos, medición y cálculo",
+        items: [
+          "Interpretar planos para el emplazamiento (niveles, cotas, otras) en terreno de piezas de una estructura y planos de fundaciones.",
+          "Determinar magnitudes de piezas de estructuras a partir de planos e identificar características de tipos de uniones a partir de sus planos.",
+          "Identificar instrumentos de medición analógicos y digitales según requerimientos técnicos y parámetros a medir.",
+          "Identificar conceptos y principios físicos que fundamentan procedimientos en montaje industrial (roce, fuerza, torque, entre otros).",
+          "Calcular distancias, pendientes, áreas, pesos, fuerzas, tolerancias y rendimientos con base en mediciones o planimetría.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "soldadura",
+    nombre: "Soldadura",
+    corto: "Soldadura",
+    descripcion:
+      "Corte de elementos metálicos y uniones mixtas: equipos, procedimientos, defectos y mantenimiento de sistemas de oxicorte y soldadura al arco, MIG/MAG y TIG.",
+    hue: 10,
+    icono: "wrench",
+    temario: [
+      {
+        titulo: "Dominio 2.1 · Corte de elementos metálicos",
+        items: [
+          "Identificar situaciones de riesgo y procedimientos de mantenimiento de equipos, herramientas o implementos de corte.",
+          "Seleccionar procedimientos, herramientas, equipos o materiales de corte según características del material a cortar.",
+          "Detectar defectos y errores en procedimientos de corte en elementos metálicos de montaje industrial.",
+        ],
+      },
+      {
+        titulo: "Dominio 2.2 · Uniones mixtas de elementos metálicos",
+        items: [
+          "Identificar herramientas, equipos o materiales de soldadura de acuerdo con requerimientos técnicos.",
+          "Detectar defectos y errores en procedimientos de soldadura, de acuerdo con pruebas de verificación o evidencia visual.",
+          "Identificar protocolos de seguridad y procedimientos de mantenimiento de equipos de soldadura.",
+          "Identificar tipos de uniones soldadas y características de los sistemas de soldadura oxigás y con arco (manual, MIG/MAG y TIG).",
+        ],
+      },
+    ],
+  },
+  {
+    id: "tratamiento-superficie-residuos",
+    nombre: "Tratamiento de superficie y manejo de residuos",
+    corto: "Superficies",
+    descripcion:
+      "Limpieza y tratamientos superficiales de materiales metálicos, EPP para su manipulación, y manejo y clasificación de residuos industriales.",
+    hue: 140,
+    icono: "flask",
+    temario: [
+      {
+        titulo: "Dominio 3.1 · Limpieza y tratamientos superficiales",
+        items: [
+          "Identificar tratamientos y técnicas de recuperación de superficies metálicas dañadas.",
+          "Identificar herramientas, equipos y EPP para la preparación, tratamiento y terminación de superficies metálicas.",
+          "Identificar procedimientos de seguridad para la manipulación de productos químicos y predecir fallas a partir de un procedimiento mal aplicado.",
+        ],
+      },
+      {
+        titulo: "Dominio 3.2 · Manejo de residuos",
+        items: [
+          "Identificar materiales de desecho y tipos de residuos según características físico-químicas y niveles de toxicidad.",
+          "Identificar técnicas de manipulación y almacenamiento de materiales de desecho considerando el D.S. 148.",
+          "Identificar señalética normalizada de residuos peligrosos y agentes contaminantes.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "montaje",
+    nombre: "Montaje",
+    corto: "Montaje",
+    descripcion:
+      "Procedimientos de trazado, levante y traslado de cargas, y fijación y montaje de estructuras: anclajes, secuencias de armado y detección de fallas.",
+    hue: 200,
+    icono: "clipboard",
+    temario: [
+      {
+        titulo: "Dominio 4.1 · Procedimientos para el trazado",
+        items: [
+          "Reconocer herramientas y equipos para el trazado y el correcto uso de instrumentos de trazado y emplazamiento.",
+          "Identificar procedimientos para determinar medidas y superficies según información contenida en planos.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.2 · Levante de cargas",
+        items: [
+          "Identificar procedimientos de seguridad, equipos y accesorios para el izaje y traslado de cargas.",
+          "Seleccionar tipos de amarre con cuerdas, nudos y estiba, y técnicas de izaje según el tipo de carga.",
+          "Reconocer el sistema de comunicación y lenguaje de señas normalizado para el izaje.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.3 · Fijación y montaje",
+        items: [
+          "Identificar medidas de seguridad y secuencias de montaje de acuerdo con un requerimiento técnico.",
+          "Identificar herramientas, máquinas o equipos y dispositivos de sujeción para el armado y montaje estructural.",
+          "Identificar técnicas de uniones sobre hormigón (anclajes, adhesivos y polímeros) y predecir fallas de instalación o montaje.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "genericas",
+    nombre: "Competencias genéricas",
+    corto: "Genéricas",
+    descripcion:
+      "Sustentabilidad ambiental, disposición al trabajo, seguridad laboral y uso de tecnologías de la información en la especialidad de Montaje Industrial.",
+    hue: 80,
+    icono: "shield",
+    temario: [
+      {
+        titulo: "Dominio 5.1 · Sustentabilidad ambiental en la especialidad",
+        items: [
+          "Identificar principios de eficiencia energética y uso eficiente de recursos y materias primas en contextos laborales de la especialidad.",
+          "Identificar buenas prácticas en el manejo de desechos y residuos, evaluando el cumplimiento de la normativa ambiental.",
+        ],
+      },
+      {
+        titulo: "Dominio 5.2 · Disposición al trabajo en la especialidad",
+        items: [
+          "Seleccionar acciones para orientar tareas prolijas y el cumplimiento de estándares de calidad.",
+          "Identificar oportunidades de trabajo en equipo y problemas en contextos laborales y productivos de la especialidad.",
+        ],
+      },
+      {
+        titulo: "Dominio 5.3 · Uso de TIC en la especialidad",
+        items: [
+          "Seleccionar herramientas tecnológicas pertinentes al objetivo de aprendizaje técnico en contextos laborales de la especialidad.",
+          "Seleccionar herramientas de colaboración y comunicación en línea de acuerdo con el propósito definido.",
+        ],
+      },
+    ],
+  },
+  ENSENANZA("Montaje Industrial"),
+];
+
 for (const [id, temario] of Object.entries(TEMARIOS_ESPECIAL)) {
   AREAS_EBS[id] = ejesEspecial(temario);
 }

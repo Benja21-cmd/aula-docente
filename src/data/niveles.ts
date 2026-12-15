@@ -111,7 +111,6 @@ export const PROXIMAMENTE: Record<NivelId, string[]> = {
     "Programación",
     "Refrigeración y Climatización",
     "Servicios de Turismo",
-    "Tripulante de Naves Mercantes",
     "Vestuario y Confección Textil",
   ],
   epja: [

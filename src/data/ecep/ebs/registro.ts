@@ -248,6 +248,14 @@ export const EBS: EbsInfo[] = [
     avisoPruebas:
       "Por ahora está cargada la prueba 2017. El resto de los años disponibles (2018, 2019, 2020 y 2024; no hay pruebas de 2021 a 2023) se agregará más adelante.",
   },
+  {
+    id: "tripulante-naves-mercantes-tp",
+    slug: "tripulante-naves-mercantes-tp",
+    prefijo: "ttn",
+    explicaciones: true,
+    avisoPruebas:
+      "Por ahora está cargada y auditada la prueba 2017. El resto de los años disponibles (2018, 2019, 2020 y 2021) se agregará más adelante.",
+  },
 ];
 
 export const ebsPorId = (id: string): EbsInfo | undefined => EBS.find((e) => e.id === id);

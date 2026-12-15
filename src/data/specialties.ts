@@ -576,4 +576,13 @@ export const SPECIALTIES: Specialty[] = [
     active: true,
     resumen: { preguntas: 294, desde: 2017, hasta: 2024, ejes: 4 },
   },
+  {
+    id: "tripulante-naves-mercantes-tp",
+    name: "Tripulante de Naves Mercantes",
+    short: "Trip. Naves Mercantes",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 60, desde: 2017, hasta: 2017, ejes: 7 },
+  },
 ];

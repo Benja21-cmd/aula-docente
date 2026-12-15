@@ -50,6 +50,7 @@ import bancoMuebles from "./ebs/muebles-terminaciones-madera-tp/banco.json";
 import bancoDibujoTecnico from "./ebs/dibujo-tecnico-tp/banco.json";
 import bancoMontajeIndustrial from "./ebs/montaje-industrial-tp/banco.json";
 import bancoOperacionesPortuarias from "./ebs/operaciones-portuarias-tp/banco.json";
+import bancoTripulanteNavesMercantes from "./ebs/tripulante-naves-mercantes-tp/banco.json";
 
 type Banco = { id: string; c: number }[];
 
