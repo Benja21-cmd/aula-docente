@@ -184,9 +184,12 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
   const navigate = useNavigate();
   const [busca, setBusca] = useState("");
   const [todas, setTodas] = useState(false);
+  const [buscaEsp, setBuscaEsp] = useState("");
   const { disponibles, proximas } = delNivel(nivel.id);
   const q = plano(busca.trim());
   const verProx = proximas.filter((t) => !q || plano(t).includes(q));
+  const qEsp = plano(buscaEsp.trim());
+  const verDisponibles = disponibles.filter((s) => !qEsp || plano(s.name).includes(qEsp));
   // Sin buscar, la lista larga muestra solo las primeras para no alargar la pantalla.
   const LIMITE = 18;
   const recorta = !q && !todas && verProx.length > LIMITE;
@@ -269,17 +272,39 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
       </div>
 
       <section aria-labelledby="disp-titulo" className="space-y-4">
-        <h2 id="disp-titulo" className="text-3xl">
-          Elige tu especialidad
-        </h2>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <h2 id="disp-titulo" className="text-3xl">
+            Elige tu especialidad
+          </h2>
+          {disponibles.length > 8 && (
+            <label className="relative block w-full sm:w-64">
+              <span className="sr-only">Buscar tu especialidad</span>
+              <Search
+                className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground"
+                aria-hidden="true"
+              />
+              <input
+                type="search"
+                value={buscaEsp}
+                onChange={(e) => setBuscaEsp(e.target.value)}
+                placeholder="Buscar especialidad"
+                className="h-10 w-full rounded-xl border border-border bg-card pl-10 pr-3 text-sm outline-none focus-visible:border-highlight focus-visible:ring-2 focus-visible:ring-highlight/30"
+              />
+            </label>
+          )}
+        </div>
         {disponibles.length === 0 ? (
           <p className="rounded-2xl border border-border bg-card p-5 text-sm leading-6 text-muted-foreground">
             Este nivel todavía no tiene banco de preguntas. Las asignaturas de más abajo llegan
             pronto.
           </p>
+        ) : verDisponibles.length === 0 ? (
+          <p className="rounded-2xl border border-border bg-card p-5 text-sm leading-6 text-muted-foreground">
+            Ninguna especialidad coincide con tu búsqueda.
+          </p>
         ) : (
           <ul className="divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card">
-            {disponibles.map((s) => {
+            {verDisponibles.map((s) => {
               const c = getStudyContent(s.id);
               const esActual = s.id === actual;
               const n = s.resumen?.preguntas ?? c.puntuables.length;
