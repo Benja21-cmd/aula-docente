@@ -65,18 +65,16 @@ describe("Specialty content", () => {
             : prefijo === "tte"
               ? 2018 // Telecomunicaciones: años restantes en carga progresiva.
               : prefijo === "tmo"
-                    ? 2023 // Montaje Industrial solo cuenta con pruebas oficiales hasta el año 2023.
-                    : prefijo === "tdt"
-                      ? 2021 // Dibujo Técnico: años restantes en carga progresiva.
-                      : prefijo === "tst"
-                        ? 2017 // Servicios de Turismo: años restantes en carga progresiva.
-                        : prefijo === "tpr"
-                          ? 2017 // Programación: años restantes en carga progresiva.
-                          : prefijo === "tvt"
-                            ? 2017 // Vestuario y Confección Textil: años restantes en carga progresiva.
-                            : prefijo === "agpe"
-                              ? 2023 // Agropecuaria mención Pecuaria: no existe prueba 2024 (falta la planilla de claves).
-                              : 2024,
+                ? 2023 // Montaje Industrial solo cuenta con pruebas oficiales hasta el año 2023.
+                : prefijo === "tdt"
+                  ? 2021 // Dibujo Técnico: años restantes en carga progresiva.
+                  : prefijo === "tst"
+                    ? 2017 // Servicios de Turismo: años restantes en carga progresiva.
+                    : prefijo === "tvt"
+                      ? 2017 // Vestuario y Confección Textil: años restantes en carga progresiva.
+                      : prefijo === "agpe"
+                        ? 2023 // Agropecuaria mención Pecuaria: no existe prueba 2024 (falta la planilla de claves).
+                        : 2024,
       );
       expect(c.specialty?.resumen).toEqual({
         preguntas: c.puntuables.length,

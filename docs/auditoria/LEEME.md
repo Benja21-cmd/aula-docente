@@ -144,6 +144,7 @@ Hay otro Claude trabajando en paralelo en la interfaz y en la carga de pruebas n
 | discapacidad-auditiva        | src/data/ecep/ebs/discapacidad-auditiva/banco.json        | 294       | 2017–2024 | no                    |
 | discapacidad-visual          | src/data/ecep/ebs/discapacidad-visual/banco.json          | 294       | 2017–2024 | no                    |
 | discapacidad-multiple        | src/data/ecep/ebs/discapacidad-multiple/banco.json        | 120       | 2020–2024 | no                    |
+| programacion-tp              | src/data/ecep/ebs/programacion-tp/banco.json              | 409       | 2017–2024 | parcial (solo 2017)   |
 
 Nota: las preguntas repetidas entre años comparten `g`, así que el número de preguntas distintas es menor
 que el de la tabla. Cada pregunta cuenta una sola vez en la práctica general.
