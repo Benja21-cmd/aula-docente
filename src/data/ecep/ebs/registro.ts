@@ -23,6 +23,14 @@ export const EBS: EbsInfo[] = [
     explicaciones: true,
   },
   {
+    id: "muebles-terminaciones-madera-tp",
+    slug: "muebles-terminaciones-madera-tp",
+    prefijo: "tmu",
+    explicaciones: true,
+    avisoPruebas:
+      "Por ahora está cargada la prueba 2017. El resto de los años (2018, 2019, 2020, 2021 y 2024) se agregará más adelante.",
+  },
+  {
     id: "construcciones-metalicas-tp",
     slug: "construcciones-metalicas-tp",
     prefijo: "tcm",

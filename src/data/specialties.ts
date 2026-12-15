@@ -66,6 +66,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 360, desde: 2017, hasta: 2024, ejes: 13 },
   },
   {
+    id: "muebles-terminaciones-madera-tp",
+    name: "Muebles y Terminaciones en Madera",
+    short: "Muebles y Madera",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 60, desde: 2017, hasta: 2017, ejes: 6 },
+  },
+  {
     id: "construcciones-metalicas-tp",
     name: "Construcciones Metálicas",
     short: "Const. Metálicas",
