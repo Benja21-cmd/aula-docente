@@ -4274,6 +4274,322 @@ AREAS_EBS["contabilidad-tp"] = [
   ENSENANZA("Contabilidad"),
 ];
 
+AREAS_EBS["quimica-industrial-tp"] = [
+  {
+    id: "analisis-muestras",
+    nombre: "Análisis de muestras y operaciones químicas",
+    corto: "Muestras y operaciones",
+    descripcion:
+      "Técnicas de muestreo de sustancias líquidas, gaseosas y sólidas, procedimientos de análisis y seguridad en la manipulación y el manejo de residuos químicos.",
+    hue: 250,
+    icono: "flask",
+    temario: [
+      {
+        titulo: "Dominio 1.1 · Técnicas de preparación de muestras",
+        items: [
+          "Seleccionar técnicas y procedimientos para el muestreo de sustancias líquidas, gaseosas y sólidas según la naturaleza de la muestra.",
+          "Seleccionar los materiales e instrumentos a utilizar para la toma de muestras, de acuerdo con el tipo de sustancia y con el procedimiento a realizar.",
+          "Distinguir los protocolos y procedimientos de preparación de muestras de acuerdo con las rutas de análisis o marcha analítica, aplicando la normativa vigente.",
+          "Definir parámetros de calibración de equipos a utilizar en la toma de muestras, de acuerdo con el tipo de equipo y al procedimiento a realizar.",
+          "Reconocer los procedimientos y protocolos para el mantenimiento y limpieza de los equipos a utilizar en la toma de muestras.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.2 · Técnicas y procedimientos de análisis",
+        items: [
+          "Determinar las técnicas y procedimientos para la preparación de mezclas y soluciones de distinta concentración, según el análisis a realizar.",
+          "Determinar el tipo de análisis a realizar de acuerdo con el tipo de muestra y con la información requerida.",
+          "Seleccionar equipos, instrumentos y materiales según el tipo de muestra y a la información requerida.",
+          "Definir parámetros de calibración de equipos y sistemas a utilizar según la operación y requerimientos del proceso de análisis.",
+          "Proponer los criterios de análisis según el procedimiento a efectuar, equipo a utilizar y el tipo de muestra.",
+          "Proponer las operaciones a efectuar (acondicionamiento, separación, clasificación, purificación, entre otras) de acuerdo con el tipo de muestra y el equipo a utilizar.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.3 · Procedimientos de seguridad y medioambiente",
+        items: [
+          "Identificar los procedimientos y protocolos de seguridad a aplicar en procesos de muestreo de acuerdo con normas de seguridad vigentes.",
+          "Identificar los procedimientos y protocolos de seguridad a aplicar en la manipulación de sustancias químicas, de acuerdo con normas de seguridad vigentes.",
+          "Reconocer los procedimientos para el manejo de diversos tipos de residuos químicos (sólidos, RILES, RISES, etc.) de acuerdo con la normativa vigente.",
+          "Clasificar el tipo de residuo químico aplicando la normativa vigente (NFPA 704, NCh 382).",
+          "Identificar los riesgos y consecuencias asociados al manejo inadecuado de residuos químicos.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "procesos-fabricacion",
+    nombre: "Procesos de fabricación en la industria química",
+    corto: "Procesos de fabricación",
+    descripcion:
+      "Reacciones y procesos propios de cada tipo de industria química (cerámica, jabones, plásticos, pinturas, entre otras) y los equipos, bombas y materiales que usan.",
+    hue: 25,
+    icono: "warehouse",
+    temario: [
+      {
+        titulo: "Dominio 2.1 · Procesos y reacciones de la industria química",
+        items: [
+          "Identificar las características y propiedades de los procesos de separación y acondicionamiento de sólidos.",
+          "Distinguir las características, condiciones, parámetros de reacción y productos a usar en los procesos de la industria química (fermentación, saponificación, lixiviación, pulpaje, polimerización, refinado).",
+          "Determinar el proceso químico a realizar de acuerdo con el tipo de producto a obtener, según el tipo de industria (cerámica, forestal, minería, plásticos, vinos, cementera, alimentos, entre otras).",
+          "Identificar la estequiometría de las reacciones químicas que intervienen en la obtención de un producto.",
+          "Reconocer los parámetros asociados a los procesos y reacciones químicas en distintas industrias.",
+          "Reconocer las medidas de seguridad a aplicar en los distintos procesos de fabricación en la industria química.",
+        ],
+      },
+      {
+        titulo: "Dominio 2.2 · Equipos y materiales usados en la industria química",
+        items: [
+          "Reconocer las características, tipos de controles y variables a medir en los distintos equipos usados en la industria química.",
+          "Seleccionar equipos, bombas y materiales para realizar operaciones unitarias en procesos químicos (intercambiadores de calor, destiladores, torres de enfriamiento, de extracción por solvente, secadores, reactores, entre otros).",
+          "Identificar los parámetros que deben medirse en diversos equipos e instrumentos, de acuerdo con el proceso e industria correspondiente.",
+          "Calibrar equipos e instrumentos acorde con los requerimientos del proceso químico.",
+          "Identificar los insumos y materias primas requeridos para los diversos procesos de la industria química.",
+          "Describir los procesos de mantenimiento de equipos utilizados en la industria química.",
+          "Identificar las condiciones que se deben cumplir para la operación segura de equipos e instrumentos en la industria química.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "analisis-laboratorio",
+    nombre: "Análisis de laboratorio",
+    corto: "Análisis de laboratorio",
+    descripcion:
+      "Técnicas fisicoquímicas e instrumentales de análisis de laboratorio: preparación, monitoreo y control de muestras según la información solicitada.",
+    hue: 200,
+    icono: "clipboard",
+    temario: [
+      {
+        titulo: "Dominio 3.1 · Técnicas de análisis de laboratorio",
+        items: [
+          "Distinguir los procedimientos y técnicas de preparación de muestras a realizar en un laboratorio químico.",
+          "Reconocer los criterios y/o parámetros a monitorear para el control de muestras en un laboratorio químico.",
+          "Seleccionar materiales, equipos e instrumentos a utilizar para tomar muestras en un laboratorio químico.",
+          "Seleccionar las técnicas de análisis fisicoquímico a emplear, de acuerdo con el tipo de muestra a analizar.",
+          "Seleccionar las técnicas de análisis instrumental a utilizar considerando las transformaciones o el control de variables.",
+          "Identificar las características y procedimientos a realizar en el análisis según naturaleza de la muestra.",
+          "Reconocer los cambios fisicoquímicos que ocurren en procedimientos de ensayos, según tipo de muestra y análisis solicitado.",
+          "Seleccionar las técnicas y tipo de análisis a efectuar de acuerdo con el tipo de muestra y según información solicitada.",
+          "Seleccionar materiales, equipos e instrumentos a utilizar para efectuar el análisis en un laboratorio químico.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "sustentabilidad-tic",
+    nombre: "Sustentabilidad, seguridad y TIC",
+    corto: "Sustentabilidad",
+    descripcion:
+      "Sustentabilidad ambiental, seguridad y disposición al trabajo, y uso de tecnologías de la información en la especialidad de Química Industrial.",
+    hue: 140,
+    icono: "shield",
+    temario: [
+      {
+        titulo: "Dominio 4.1 · Sustentabilidad ambiental en la especialidad",
+        items: [
+          "Identificar principios y conceptos relativos a eficiencia energética y su aplicación en contextos laborales de la especialidad.",
+          "Identificar ejemplos de uso eficiente de recursos y materias primas en situaciones laborales de la especialidad.",
+          "Identificar buenas prácticas en el manejo de desechos y residuos en contextos laborales, evaluando el cumplimiento de protocolos y normativa ambiental.",
+          "Reconocer prácticas sustentables en el contexto laboral de la especialidad y el impacto de su trabajo en el ámbito social y económico de su localidad.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.2 · Disposición al trabajo en la especialidad",
+        items: [
+          "Seleccionar acciones para orientar a los estudiantes en el desarrollo de tareas prolijas y el cumplimiento de estándares de calidad en procesos laborales de la especialidad.",
+          "Identificar oportunidades de trabajo en equipo en contextos laborales que favorecen tareas, procesos, procedimientos o productos de la especialidad.",
+          "Identificar problemas que pueden tener los estudiantes en contextos laborales y productivos, orientando la búsqueda de alternativas o soluciones para resolverlos.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.3 · Uso de TIC en la especialidad",
+        items: [
+          "Seleccionar diversas herramientas tecnológicas pertinentes al objetivo de aprendizaje técnico en contextos laborales de la especialidad.",
+          "Seleccionar herramientas de colaboración y comunicación en línea para coordinar el trabajo en equipo, intercambiar ideas, ejercitar y modelar actividades propias de la especialidad.",
+        ],
+      },
+    ],
+  },
+  ENSENANZA("Química Industrial"),
+];
+
+AREAS_EBS["dibujo-tecnico-tp"] = [
+  {
+    id: "arquitectura",
+    nombre: "Proyectos de arquitectura",
+    corto: "Arquitectura",
+    descripcion:
+      "Planos de edificaciones de uno o más pisos y planos de urbanismo: plantas, cortes, vistas, rasantes, normativa OGUC y tramitación municipal.",
+    hue: 25,
+    icono: "landmark",
+    temario: [
+      {
+        titulo: "Dominio 1.1 · Planos de edificaciones de uno o más pisos",
+        items: [
+          "Interpretar la simbología utilizada en el dibujo técnico de proyectos arquitectónicos de edificaciones habitables.",
+          "Identificar inconsistencias entre dos planos de una misma edificación.",
+          "Identificar, utilizando lenguaje técnico, vistas, detalles constructivos, cortes o plantas de proyectos arquitectónicos de edificaciones habitables de uno o más pisos.",
+          "Identificar, utilizando lenguaje técnico, planos complementarios de plantas de ubicación, emplazamiento, superficies, cubiertas o cierros de proyectos arquitectónicos.",
+          "Identificar, utilizando lenguaje técnico, planos complementarios de trazado de rasantes y proyecciones de sombras en edificaciones en altura.",
+          "Identificar la aplicación de normas de la OGUC (distanciamientos mínimos, rasantes, sombras, líneas de cierros, coeficiente de constructibilidad, uso de suelo).",
+          "Identificar requerimientos de tramitación municipal en planos de proyectos de vivienda.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.2 · Planos de urbanismo",
+        items: [
+          "Identificar características de planos de perfiles de avenidas, calles o pasajes, utilizando lenguaje técnico.",
+          "Identificar características de planos de zonificación urbana, utilizando lenguaje técnico.",
+          "Identificar características de un plano de urbanismo (loteos, subdivisiones y fusiones de terreno), según necesidades del proyecto.",
+          "Interpretar elementos definidos por la OGUC en la información técnica de planos de urbanismo.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "redes-interiores",
+    nombre: "Instalaciones de redes interiores",
+    corto: "Redes interiores",
+    descripcion:
+      "Planos de redes interiores de agua potable, alcantarillado, gas y electricidad de una vivienda, según RIDAA, RIIG y NCh Elec 4/2003.",
+    hue: 200,
+    icono: "warehouse",
+    temario: [
+      {
+        titulo: "Dominio 2.1 · Agua potable y alcantarillado",
+        items: [
+          "Interpretar la simbología de instalaciones domiciliarias de agua potable presente en el RIDAA.",
+          "Identificar, utilizando lenguaje técnico, planos de redes interiores domiciliarias de agua potable o alcantarillado, según RIDAA.",
+          "Identificar la simbología de materialidad, dimensiones y tipos de tuberías en planos de instalaciones domiciliarias de agua potable.",
+          "Identificar los requisitos de presentación de planos expresados en los artículos 49 y 50 del RIDAA.",
+        ],
+      },
+      {
+        titulo: "Dominio 2.2 · Gas",
+        items: [
+          "Interpretar la simbología de instalaciones interiores de gas o calefacción presente en el RIIG DS N° 66/2007.",
+          "Identificar, utilizando lenguaje técnico, una instalación interior de gas a partir de sus planos.",
+          "Identificar los requisitos de presentación de planos expresados en el artículo 42 del RIIG DS N.º 66/2007.",
+        ],
+      },
+      {
+        titulo: "Dominio 2.3 · Electricidad",
+        items: [
+          "Interpretar el significado de la simbología propia de las instalaciones domiciliarias de redes eléctricas de viviendas.",
+          "Identificar, utilizando lenguaje técnico, representaciones gráficas de redes eléctricas de viviendas, según la NCh Elec 4/2003.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "ingenieria",
+    nombre: "Proyectos de ingeniería",
+    corto: "Ingeniería",
+    descripcion:
+      "Planos de piezas y conjuntos mecánicos, ductos industriales, estructuras de madera, hormigón y estructuras metálicas y de montaje.",
+    hue: 160,
+    icono: "boxes",
+    temario: [
+      {
+        titulo: "Dominio 3.1 · Piezas y conjuntos mecánicos",
+        items: [
+          "Identificar, utilizando lenguaje técnico, piezas y conjuntos mecánicos a partir de sus representaciones gráficas.",
+          "Identificar aspectos normados de la representación de piezas y conjuntos mecánicos (dimensionado, tipos de soldadura, tolerancias y tipos de acabado superficial).",
+        ],
+      },
+      {
+        titulo: "Dominio 3.2 · Ductos industriales",
+        items: [
+          "Seleccionar métodos de trazado para dibujar diferentes ductos industriales.",
+          "Interpretar simbología de instalaciones de ductos industriales a partir de un plano o esquema dado.",
+          "Identificar procedimientos del desarrollo geométrico de ductos industriales o de sus soluciones (codos, reducciones).",
+        ],
+      },
+      {
+        titulo: "Dominio 3.3 · Estructuras de madera, albañilería y hormigón",
+        items: [
+          "Identificar la representación de detalles de encuentros y uniones de estructuras de madera para una edificación.",
+          "Identificar la representación de detalles constructivos de proyectos estructurales de obras civiles.",
+          "Interpretar los planos de estructuras de los elementos de hormigón de una edificación habitacional, según manual ICH 2009.",
+          "Identificar representaciones de proyectos estructurales de albañilería armada o confinada, según manual ICH 2009.",
+        ],
+      },
+      {
+        titulo: "Dominio 3.4 · Estructuras metálicas y del área de montaje",
+        items: [
+          "Identificar, según lenguaje técnico, planos de montaje de estructuras metálicas con uniones soldadas o apernadas.",
+          "Identificar errores en la aplicación de información técnica en planos de estructuras metálicas.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "fundamentos",
+    nombre: "Fundamentos del dibujo técnico",
+    corto: "Fundamentos",
+    descripcion:
+      "Tipos de línea, formatos, escalas, dimensionado, cortes, sistemas de proyección y cubicación de proyectos simples de construcción.",
+    hue: 280,
+    icono: "triangle",
+    temario: [
+      {
+        titulo: "Dominio 4.1 · Conceptos y herramientas básicas",
+        items: [
+          "Identificar el uso de tipos de líneas en el dibujo técnico.",
+          "Seleccionar formato de papel conforme al equipo de impresión, el tamaño y escala del plano definitivo.",
+          "Identificar sistemas de dimensionado, según proyecto.",
+          "Reconocer tipos de cortes en dibujos.",
+          "Resolver una situación a través del escalamiento de representaciones de objetos.",
+          "Identificar el método de proyección utilizado en la representación de un objeto determinado.",
+          "Comparar sistemas de representación del primer y tercer cuadrante, según NCh 1193 Of.93 - ISO 128 o NCh 2268/2 Of.96 - ISO 5456-2.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.2 · Cubicación de proyectos de construcción",
+        items: [
+          "Cuantificar unidades de materiales a partir del plano de un proyecto simple de construcción, según especificaciones técnicas.",
+          "Cuantificar metros cuadrados o cúbicos de superficies o partidas de materiales a partir del plano de un proyecto simple de construcción.",
+          "Interpretar información de un análisis de precio unitario de algún proyecto, según especificaciones técnicas.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "sustentabilidad-tic",
+    nombre: "Sustentabilidad, seguridad y TIC",
+    corto: "Sustentabilidad",
+    descripcion:
+      "Sustentabilidad ambiental, seguridad y disposición al trabajo, y uso de tecnologías de la información en la especialidad de Dibujo Técnico.",
+    hue: 140,
+    icono: "shield",
+    temario: [
+      {
+        titulo: "Dominio 5.1 · Sustentabilidad ambiental en la especialidad",
+        items: [
+          "Identificar principios y conceptos relativos a eficiencia energética y su aplicación en contextos laborales de la especialidad.",
+          "Identificar buenas prácticas en el manejo de desechos y residuos en contextos laborales, evaluando el cumplimiento de normativa ambiental.",
+        ],
+      },
+      {
+        titulo: "Dominio 5.2 · Disposición al trabajo en la especialidad",
+        items: [
+          "Seleccionar acciones para orientar a sus estudiantes en el desarrollo de tareas prolijas y el cumplimiento de estándares de calidad.",
+          "Identificar oportunidades de trabajo en equipo en contextos laborales que favorecen tareas, procesos o productos de la especialidad.",
+        ],
+      },
+      {
+        titulo: "Dominio 5.3 · Uso de TIC en la especialidad",
+        items: [
+          "Seleccionar diversas herramientas tecnológicas pertinentes al objetivo de aprendizaje técnico en contextos laborales de su especialidad.",
+          "Seleccionar herramientas de colaboración y comunicación en línea, de acuerdo con el propósito definido.",
+        ],
+      },
+    ],
+  },
+  ENSENANZA("Dibujo Técnico"),
+];
+
 AREAS_EBS["muebles-terminaciones-madera-tp"] = [
   {
     id: "logistica-abastecimiento",
@@ -4412,6 +4728,118 @@ AREAS_EBS["muebles-terminaciones-madera-tp"] = [
     ],
   },
   ENSENANZA("Muebles y Terminaciones en Madera"),
+];
+
+AREAS_EBS["telecomunicaciones-tp"] = [
+  {
+    id: "operacion-sistemas",
+    nombre: "Operación de sistemas y equipos",
+    corto: "Operación",
+    descripcion:
+      "Principios físicos, unidades de medida, equipos y bases técnicas de un proyecto de telecomunicaciones: desde circuitos y antenas hasta enlaces radioeléctricos.",
+    hue: 250,
+    icono: "radio",
+    temario: [
+      {
+        titulo: "Dominio 1.1 · Funcionamiento de las estructuras y componentes de un sistema",
+        items: [
+          "Identificar los principales principios físicos que se presentan en el funcionamiento de los sistemas de telecomunicaciones.",
+          "Distinguir principios científicos asociados a su aplicación en componentes de redes analógicas y digitales.",
+          "Relacionar las unidades de medida usadas en telecomunicaciones con los fenómenos físicos y principios científicos de los sistemas.",
+          "Determinar los equipos requeridos para operar sistemas de transmisión en redes analógicas y digitales según criterios de factibilidad técnica.",
+          "Clasificar los equipos de un sistema de telecomunicaciones según estándares de seguridad y requerimientos de los usuarios.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.2 · Bases técnicas de un proyecto de telecomunicaciones",
+        items: [
+          "Interpretar esquemas y lenguaje simbólico asociado a las operaciones de montaje y mantenimiento de redes.",
+          "Identificar los requerimientos técnicos de un proyecto de telecomunicaciones según el contexto operacional.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "instalacion-redes",
+    nombre: "Instalación de redes, sistemas y equipos",
+    corto: "Instalación",
+    descripcion:
+      "Instalación y configuración de redes de voz, datos e imagen: cableado estructurado, redes LAN cableadas e inalámbricas, telefonía y direccionamiento IP.",
+    hue: 25,
+    icono: "network",
+    temario: [
+      {
+        titulo: "Dominio 2.1 · Instalación de redes de telecomunicaciones",
+        items: [
+          "Determinar los equipos y sistemas de generación, transmisión, repetición, amplificación, recepción y distribución de señal según especificaciones técnicas.",
+          "Organizar acciones para configurar sistemas operativos en computadores y servidores para incorporarlos a una red LAN.",
+          "Describir y seleccionar procedimientos para configurar una red de telefonía (tradicional o IP) según parámetros técnicos.",
+          "Clasificar e interpretar procedimientos para instalar y configurar una red cableada (LAN) según tecnologías y protocolos.",
+          "Clasificar y seleccionar procedimientos para instalar y configurar una red inalámbrica según tecnologías y protocolos.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "mantenimiento-redes",
+    nombre: "Mantenimiento de sistemas, equipos y redes",
+    corto: "Mantenimiento",
+    descripcion:
+      "Testeo de conexión y continuidad de señal, detección de fallas y mantenimiento de hardware y software de sistemas de comunicación y telefonía.",
+    hue: 180,
+    icono: "wrench",
+    temario: [
+      {
+        titulo: "Dominio 3.1 · Testeo de redes, sistemas y equipos",
+        items: [
+          "Identificar acciones para realizar medidas y pruebas de conexión y continuidad de señal, utilizando instrumentos de medición y certificación de calidad.",
+          "Describir procedimientos para verificar la conectividad y funcionamiento de un sistema de comunicación por voz, datos y/o video.",
+          "Clasificar instrumentos necesarios para evaluar la conectividad de equipos y sistemas en redes de distinto tipo.",
+        ],
+      },
+      {
+        titulo: "Dominio 3.2 · Mantenimiento de equipos y sistemas",
+        items: [
+          "Detectar fallas en los circuitos e identificar acciones para corregirlas según especificaciones del fabricante y de seguridad.",
+          "Ordenar acciones para el adecuado mantenimiento de hardware y software según estándares industriales y normas de seguridad.",
+          "Identificar elementos de la normativa de seguridad y protección relativa al montaje y mantenimiento de las instalaciones.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "sustentabilidad-tic",
+    nombre: "Sustentabilidad, seguridad y TIC",
+    corto: "Sustentabilidad",
+    descripcion:
+      "Sustentabilidad ambiental, seguridad en el trabajo y uso de tecnologías de la información en la especialidad de Telecomunicaciones.",
+    hue: 140,
+    icono: "shield",
+    temario: [
+      {
+        titulo: "Dominio 4.1 · Sustentabilidad ambiental en la especialidad",
+        items: [
+          "Identificar principios de eficiencia energética y uso eficiente de recursos y materias primas en contextos laborales de la especialidad.",
+          "Identificar buenas prácticas en el manejo de desechos y residuos, evaluando el cumplimiento de la normativa ambiental.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.2 · Disposición al trabajo en la especialidad",
+        items: [
+          "Seleccionar acciones para orientar a los estudiantes en el desarrollo de tareas prolijas y el cumplimiento de estándares de calidad.",
+          "Identificar oportunidades de trabajo en equipo y problemas en contextos laborales y productivos de la especialidad.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.3 · Uso de TIC en la especialidad",
+        items: [
+          "Seleccionar herramientas tecnológicas pertinentes al objetivo de aprendizaje técnico en contextos laborales de la especialidad.",
+          "Seleccionar herramientas de colaboración y comunicación en línea de acuerdo con el propósito definido.",
+        ],
+      },
+    ],
+  },
+  ENSENANZA("Telecomunicaciones"),
 ];
 
 for (const [id, temario] of Object.entries(TEMARIOS_ESPECIAL)) {

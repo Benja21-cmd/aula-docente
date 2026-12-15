@@ -21,6 +21,9 @@ import {
   UserMinus,
   Users,
   Warehouse,
+  Radio,
+  Network,
+  Wrench,
 } from "lucide-react";
 import type { ComponentType } from "react";
 import type { Area } from "@/data/ecep/areas";
@@ -49,4 +52,7 @@ export const ICONOS: Record<Area["icono"], ComponentType<{ className?: string }>
   triangle: Triangle,
   chart: ChartColumn,
   flask: FlaskConical,
+  radio: Radio,
+  network: Network,
+  wrench: Wrench,
 };

@@ -1,0 +1,1016 @@
+[
+  {
+    "id": "tte-2017-01",
+    "y": 2017,
+    "n": 1,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 2,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-01.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-02",
+    "y": 2017,
+    "n": 2,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-02.webp"
+    ],
+    "v": "ok",
+    "s": "Una compañía minera ha solicitado implementar un proyecto de comunicación basado en la instalación de dos antenas.\n\nDe acuerdo con la Ley N° 19.300 de Bases del Medio Ambiente, ¿cuál de los siguientes parámetros se debe resguardar para evitar que este proyecto pueda generar daños al medio ambiente?",
+    "o": [
+      "Irradiación de señal.",
+      "Saturación de señal.",
+      "Potencia de emisión.",
+      "Densidad de potencia."
+    ]
+  },
+  {
+    "id": "tte-2017-03",
+    "y": 2017,
+    "n": 3,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 3,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-03.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-04",
+    "y": 2017,
+    "n": 4,
+    "a": "instalacion-redes",
+    "m": "t",
+    "c": 0,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-04.webp"
+    ],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\n\nUn cliente ha pedido instalar y configurar un servicio de voz sobre IP, para lo cual ha indicado que no existen restricciones respecto del presupuesto, de licencias ni del ancho de banda a utilizar, debido a que se necesita obtener la mejor calidad de voz.\n\nEn estas condiciones, ¿cuál de los siguientes CODEC se debe utilizar para satisfacer este requerimiento?",
+    "o": [
+      "G.711",
+      "G.723",
+      "G.726",
+      "G.729"
+    ]
+  },
+  {
+    "id": "tte-2017-05",
+    "y": 2017,
+    "n": 5,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 2,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-05.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-06",
+    "y": 2017,
+    "n": 6,
+    "a": "mantenimiento-redes",
+    "m": "t",
+    "c": 1,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-06.webp"
+    ],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\n\nAnte el reclamo de un usuario, un técnico de telecomunicaciones es enviado a verificar la línea de telefonía fuera de la casa de dicho abonado para comprobar la planta externa y la comunicación desde esta hacia la central. Al técnico se le solicita probar que se pueda hablar, escuchar, detectar tonos y discar por tono y/o por pulsos.\n\nEn este contexto, ¿cuál de los siguientes instrumentos o herramientas permitirá realizar todas esas pruebas en la planta externa?",
+    "o": [
+      "Generador de tonos con receptor inductivo.",
+      "Microteléfono o teléfono de mando.",
+      "Medidor de potencia.",
+      "TDR."
+    ]
+  },
+  {
+    "id": "tte-2017-07",
+    "y": 2017,
+    "n": 7,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 3,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-07.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-08",
+    "y": 2017,
+    "n": 8,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 2,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-08.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-09",
+    "y": 2017,
+    "n": 9,
+    "a": "mantenimiento-redes",
+    "m": "t",
+    "c": 1,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-09.webp"
+    ],
+    "v": "ok",
+    "s": "Una pequeña empresa ha solicitado prever que, ante posibles cortes de luz, los equipos de la red de datos no se dañen, a la vez que se pueda respaldar la información y apagar los equipos adecuadamente hasta el regreso de la energía eléctrica de la red.\n\nPara satisfacer este requerimiento, ¿cuál de las siguientes acciones debe recomendar un técnico en <u>primer lugar</u>?",
+    "o": [
+      "Instalar un grupo electrógeno.",
+      "Instalar UPS para los equipos.",
+      "Instalar un estabilizador de voltaje.",
+      "Instalar un alargador con botón de bloqueo."
+    ]
+  },
+  {
+    "id": "tte-2017-10",
+    "y": 2017,
+    "n": 10,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 2,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-10.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-11",
+    "y": 2017,
+    "n": 11,
+    "a": "instalacion-redes",
+    "m": "t",
+    "c": 3,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-11.webp"
+    ],
+    "v": "ok",
+    "s": "Tanto en la telefonía tradicional analógica como en la telefonía IP, las centrales de conmutación PBX proporcionan diversos tipos de puertos para conectar los dispositivos terminales analógicos y para conectarse a las centrales públicas, vía troncales análogas. ¿Cómo se denominan estos puertos, respectivamente?",
+    "o": [
+      "FXO y RDSI.",
+      "RDSI y FXS.",
+      "FXS y RDSI.",
+      "FXS y FXO."
+    ]
+  },
+  {
+    "id": "tte-2017-12",
+    "y": 2017,
+    "n": 12,
+    "a": "mantenimiento-redes",
+    "m": "t",
+    "c": 3,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-12.webp"
+    ],
+    "v": "ok",
+    "s": "Durante un levantamiento de una red telefónica interior en una empresa se necesita seguir su recorrido e identificar los cables que no están rotulados, ni identificados en ningún plano.\n\nPara realizar esta tarea, ¿cuál de los siguientes instrumentos debe utilizarse?",
+    "o": [
+      "TDR.",
+      "Certificador de cable UTP.",
+      "Multitester con prueba de continuidad.",
+      "Generador de tonos con receptor inductivo."
+    ]
+  },
+  {
+    "id": "tte-2017-13",
+    "y": 2017,
+    "n": 13,
+    "a": "instalacion-redes",
+    "m": "t",
+    "c": 2,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-13.webp"
+    ],
+    "v": "ok",
+    "s": "En una red de área local (LAN) usted necesita conectar dos switch que no poseen puerto MDI/MDX, ni detectan automáticamente el tipo de conexión.\n\nSegún el estándar ANSI/EIA/TIA T568, ¿cuáles son los pares que deben invertir respectivamente en el cable para que los equipos se puedan conectar entre sí?",
+    "o": [
+      "Pares 1 y 3.",
+      "Pares 1 y 4.",
+      "Pares 2 y 3.",
+      "Pares 2 y 4."
+    ]
+  },
+  {
+    "id": "tte-2017-14",
+    "y": 2017,
+    "n": 14,
+    "a": "instalacion-redes",
+    "m": "t",
+    "c": 0,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-14.webp"
+    ],
+    "v": "ok",
+    "s": "Se requiere implementar un proyecto de cableado estructurado que soporte los siguientes servicios: Internet, videoconferencia, telefonía celular y televisión digital.\n\nConsiderando estos requerimientos, ¿cuál es la categoría mínima del cable que se debe utilizar?",
+    "o": [
+      "6",
+      "7",
+      "5e",
+      "FO"
+    ]
+  },
+  {
+    "id": "tte-2017-15",
+    "y": 2017,
+    "n": 15,
+    "a": "mantenimiento-redes",
+    "m": "t",
+    "c": 1,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-15.webp"
+    ],
+    "v": "ok",
+    "s": "Para visualizar el estado de la continuidad y aislamiento de un cable UTP a nivel básico y resultado mediante LED´s, ¿cuál es el instrumento que se debe utilizar.",
+    "o": [
+      "Cable tester.",
+      "Penta escáner.",
+      "Tester seguridad pro 33-892.",
+      "Módulo de fibra óptica (FOM)."
+    ]
+  },
+  {
+    "id": "tte-2017-16",
+    "y": 2017,
+    "n": 16,
+    "a": "operacion-sistemas",
+    "m": "t",
+    "c": 1,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-16.webp"
+    ],
+    "v": "ok",
+    "s": "¿Qué característica del swicht es la que permite reducir los dominios de colisión en la red?",
+    "o": [
+      "Sus puertos operan de manera full dúplex.",
+      "Sus puertos operan como un microcanal independiente.",
+      "Cada puerto posee una alta tasa de transferencia de datos.",
+      "Cada puerto puede operar como transmisor y receptor de datos."
+    ]
+  },
+  {
+    "id": "tte-2017-17",
+    "y": 2017,
+    "n": 17,
+    "a": "operacion-sistemas",
+    "m": "t",
+    "c": 0,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-17.webp"
+    ],
+    "v": "ok",
+    "s": "En los sistemas de telecomunicaciones las medidas de potencia son fundamentales para asegurar una buena transmisión. Para esto, se usan unidades de medida relativas como el decibel (db) y absolutas como el decibelio milivatio (dBm).\n\nPara el caso del dBm, ¿cuál es el valor de referencia utilizado para determinar la magnitud absoluta?",
+    "o": [
+      "1 mW",
+      "1 mv",
+      "1 mA",
+      "1 db"
+    ]
+  },
+  {
+    "id": "tte-2017-18",
+    "y": 2017,
+    "n": 18,
+    "a": "mantenimiento-redes",
+    "m": "t",
+    "c": 0,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-18.webp"
+    ],
+    "v": "ok",
+    "s": "Le asignan la tarea de identificar un par en un cable en servicio, sin código de colores. Para esta tarea, ¿qué procedimiento o método de detección se debe utilizar?",
+    "o": [
+      "Con amplificador y punzón de prueba.",
+      "Por capas, sin fono y sin amplificador.",
+      "Con fono, amplificador y batería.",
+      "Con fono y generador de señal."
+    ]
+  },
+  {
+    "id": "tte-2017-19",
+    "y": 2017,
+    "n": 19,
+    "a": "operacion-sistemas",
+    "m": "t",
+    "c": 2,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-19.webp"
+    ],
+    "v": "ok",
+    "s": "Un sistema de telecomunicaciones de datos requiere que los dispositivos puedan transmitir y recibir de manera simultánea. Por esto, se le solicita que configure el modo de transmisión u operación de dichos dispositivos.\n\n¿Cuál de los siguientes modos es el que corresponde usar para permitir la operatividad descrita?",
+    "o": [
+      "Duplex.",
+      "Simplex.",
+      "Full-duplex.",
+      "Half-duplex."
+    ]
+  },
+  {
+    "id": "tte-2017-20",
+    "y": 2017,
+    "n": 20,
+    "a": "operacion-sistemas",
+    "m": "t",
+    "c": 3,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-20.webp"
+    ],
+    "v": "ok",
+    "s": "Durante las pruebas a un enlace ADSL se mide la SNR obteniendo un valor de 23 db para un ancho de banda de 1MHz.\n\nSegún el Teorema de Shanon-Hartley, ¿cuál es la capacidad de información de dicho enlace en bps?",
+    "o": [
+      "4.584 bps",
+      "7.647 bps",
+      "4,584 Mbps",
+      "7,647 Mbps"
+    ]
+  },
+  {
+    "id": "tte-2017-21",
+    "y": 2017,
+    "n": 21,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 0,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-21.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-22",
+    "y": 2017,
+    "n": 22,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 0,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-22.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-23",
+    "y": 2017,
+    "n": 23,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 0,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-23.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-24",
+    "y": 2017,
+    "n": 24,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 2,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-24.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-25",
+    "y": 2017,
+    "n": 25,
+    "a": "instalacion-redes",
+    "m": "t",
+    "c": 1,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-25.webp"
+    ],
+    "v": "ok",
+    "s": "Lea el siguiente texto y responda.\n\nLas tecnologías XDSL han revalorizado los pares de cobre, ya que convierten las líneas analógicas convencionales en líneas digitales de alta velocidad. Sin embargo, la línea telefónica no fue diseñada originalmente para este uso y, por esta razón, se han incorporado nuevos parámetros que definen límites máximos y mínimos que la línea debe cumplir para la transmisión de datos.\n\nDe acuerdo con las normativas existentes relativas a la resistencia de los pares, ¿cuál de las siguientes alternativas está fuera de los parámetros aceptados?",
+    "o": [
+      "Resistencia de pantalla máxima 5Ω/km",
+      "Resistencia de loop, valor máximo 2500Ω",
+      "Resistencia de aislación mínima 2000MΩ x km",
+      "Desequilibrio resistivo máximo 2% de la Resistencia de Loop."
+    ]
+  },
+  {
+    "id": "tte-2017-26",
+    "y": 2017,
+    "n": 26,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-26.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-27",
+    "y": 2017,
+    "n": 27,
+    "a": "operacion-sistemas",
+    "m": "t",
+    "c": 1,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-27.webp"
+    ],
+    "v": "ok",
+    "s": "En el proceso de instalación de una antena satelital se requiere determinar su orientación, lo cual se realiza a través de los parámetros de azimut y elevación.\n\nAl respecto, ¿cuál de las siguientes alternativas corresponde a la definición de azimut?",
+    "o": [
+      "Es la dirección en donde se concentra la mayor cantidad de potencia emitida por la antena.",
+      "Es el ángulo de orientación de la antena en el plano horizontal con respecto al Norte.",
+      "Es el ángulo de orientación de la antena en el plano vertical con respecto al Sur.",
+      "Es la diferencia entre el norte geográfico y el norte magnético."
+    ]
+  },
+  {
+    "id": "tte-2017-28",
+    "y": 2017,
+    "n": 28,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 3,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-28.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-29",
+    "y": 2017,
+    "n": 29,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 2,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-29.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-30",
+    "y": 2017,
+    "n": 30,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 2,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-30.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-31",
+    "y": 2017,
+    "n": 31,
+    "a": "operacion-sistemas",
+    "m": "t",
+    "c": 2,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-31.webp"
+    ],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes alternativas define el concepto de <u>modulación adaptativa</u>?",
+    "o": [
+      "Sistema capaz de modificar la modulación analógica entre estaciones de transmisión y recepción según las variaciones de bit-rate.",
+      "Método que hace posible duplicar el ancho de banda del canal cuando la red se encuentra con más concurrencia.",
+      "Sistema capaz de modificar la modulación digital en función de los cambios de SNR detectados.",
+      "Método que hace posible la división de un canal de frecuencia para lograr dúplex en frecuencia."
+    ]
+  },
+  {
+    "id": "tte-2017-32",
+    "y": 2017,
+    "n": 32,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 2,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-32.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-33",
+    "y": 2017,
+    "n": 33,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 3,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-33.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-34",
+    "y": 2017,
+    "n": 34,
+    "a": "instalacion-redes",
+    "m": "t",
+    "c": 3,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-34.webp"
+    ],
+    "v": "ok",
+    "s": "Se necesita conectar dos equipos terminales que poseen una interfaz gigaethernet, ¿cuál es la categoría de cable par trenzado que se debe utilizar en este caso?",
+    "o": [
+      "Categoría 3.",
+      "Categoría 5.",
+      "Categoría 5E.",
+      "Categoría 6A."
+    ]
+  },
+  {
+    "id": "tte-2017-35",
+    "y": 2017,
+    "n": 35,
+    "a": "operacion-sistemas",
+    "m": "t",
+    "c": 3,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-35.webp"
+    ],
+    "v": "ok",
+    "s": "Una antena dipolo es una antena empleada para transmitir o recibir ondas de radiofrecuencia, la cual consiste en dos elementos conductores rectilíneos de igual longitud.\n\nAl respecto, ¿cuál es el valor de longitud de onda (lamda λ) que corresponde a la antena dipolo?",
+    "o": [
+      "¼ de longitud de onda.",
+      "1 ½ longitud de onda.",
+      "2 ½ longitud de onda.",
+      "½ longitud de onda."
+    ]
+  },
+  {
+    "id": "tte-2017-36",
+    "y": 2017,
+    "n": 36,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 2,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-36.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-37",
+    "y": 2017,
+    "n": 37,
+    "a": "instalacion-redes",
+    "m": "t",
+    "c": 0,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-37.webp"
+    ],
+    "v": "ok",
+    "s": "Cuando se configura una red inalámbrica Wi-Fi 802.11b/g es necesario que se asignen parámetros básicos, como por ejemplo el nombre de la red.\n\nAl respecto, ¿cuál es el término técnico de este parámetro?",
+    "o": [
+      "SSID.",
+      "Beacon.",
+      "Broadcast.",
+      "Chanel Element."
+    ]
+  },
+  {
+    "id": "tte-2017-38",
+    "y": 2017,
+    "n": 38,
+    "a": "instalacion-redes",
+    "m": "t",
+    "c": 1,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-38.webp"
+    ],
+    "v": "ok",
+    "s": "Un técnico se encuentra incorporando tres equipos nuevos al dominio de Active Directory de una empresa. El técnico confirma que todos los equipos tienen conectividad con el servidor Windows 2012 a través de un comando ping, pero los equipos no logran conectarse al nuevo dominio.\n\nEn este contexto, ¿cuál de las siguientes situaciones es la causa de esta falla?",
+    "o": [
+      "El servidor no posee una dirección IP fija.",
+      "El servidor no tiene correctamente configurado el servicio DNS.",
+      "El servidor no tiene correctamente configurado el servicio DHCP.",
+      "El servidor no tiene correctamente configurado el usuario en el Dominio."
+    ]
+  },
+  {
+    "id": "tte-2017-39",
+    "y": 2017,
+    "n": 39,
+    "a": "instalacion-redes",
+    "m": "t",
+    "c": 1,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-39.webp"
+    ],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\n\nSe necesita aplicar un cálculo de direccionamiento IP con máscara variable (VLSM) para una empresa comercial que inaugurará tres sucursales. La sucursal A posee 200 hosts, la sucursal B posee 60 hosts y la sucursal C 10 hosts. La dirección IP designada para este cálculo es 172.16.0.0 / 16.\n\nDe acuerdo con lo anterior, ¿cuál es la máscara de subred que le correspondería a la sucursal B?",
+    "o": [
+      "255.255.255.0",
+      "255.255.255.192",
+      "255.255.255.128",
+      "255.255.255.240"
+    ]
+  },
+  {
+    "id": "tte-2017-40",
+    "y": 2017,
+    "n": 40,
+    "a": "operacion-sistemas",
+    "m": "t",
+    "c": 0,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-40.webp"
+    ],
+    "v": "ok",
+    "s": "Una empresa desea ajustarse a la norma ANSI/TIA/EIA 569 de cableado estructurado para determinar un área de trabajo de acuerdo con lo establecido en esa norma.\n\nConsiderando esto, ¿qué dimensiones debe tener este espacio?",
+    "o": [
+      "10 m²",
+      "8 m²",
+      "7 m²",
+      "5 m²"
+    ]
+  },
+  {
+    "id": "tte-2017-41",
+    "y": 2017,
+    "n": 41,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-41.webp"
+    ],
+    "v": "ok",
+    "s": "En Chile, de acuerdo con la ley de torres y antenas del año 2012, ¿cuánto es el máximo permitido de densidad de potencia de un sistema radiante en las denominadas áreas sensibles?",
+    "o": [
+      "10 µWcm²",
+      "100 µWcm²",
+      "435 µWcm²",
+      "405 µWcm²"
+    ]
+  },
+  {
+    "id": "tte-2017-42",
+    "y": 2017,
+    "n": 42,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 0,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-42.webp"
+    ],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2017-43",
+    "y": 2017,
+    "n": 43,
+    "a": "instalacion-redes",
+    "m": "t",
+    "c": 3,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-43.webp"
+    ],
+    "v": "ok",
+    "s": "Se necesita conectar la PABX de su empresa a la red pública telefónica con un enlace troncal que permita realizar más de dos llamadas simultáneamente. ¿Cuál de los siguientes tipos de enlace se debe usar para esta conexión?",
+    "o": [
+      "RDSI 2B+D",
+      "FXS",
+      "SDH",
+      "E1"
+    ]
+  },
+  {
+    "id": "tte-2017-44",
+    "y": 2017,
+    "n": 44,
+    "a": "operacion-sistemas",
+    "m": "t",
+    "c": 2,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-44.webp"
+    ],
+    "v": "ok",
+    "s": "Entre las características del cable UTP se señala que es twisteado, lo que significa que está enroscado sobre su propio eje.\n\nEn este sentido, ¿cuál es del efecto que produce este twisteado en la transmisión de la señal electrónica del cable?",
+    "o": [
+      "Depura la transmisión simultánea de datos.",
+      "Modifica la señal digital para hacerla estable.",
+      "Reduce los efectos electromagnéticos de la señal.",
+      "Aumenta la longitud de onda eléctrica en el cableado."
+    ]
+  },
+  {
+    "id": "tte-2017-45",
+    "y": 2017,
+    "n": 45,
+    "a": "operacion-sistemas",
+    "m": "t",
+    "c": 1,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-45.webp"
+    ],
+    "v": "ok",
+    "s": "Al medir una línea AWG-24 para ser asignada a un ADSL, obtiene los siguientes resultados:\n\n•\tLongitud real de la línea: 1.400 metros.\n•\tResistencia de loop medida: 238Ω\n•\tCapacidad mutua medida de 72,8 nF\n\nDe acuerdo con los datos obtenidos, ¿cuál es la impedancia característica para este caso?",
+    "o": [
+      "1.030 Ω",
+      "806 Ω",
+      "643 Ω",
+      "454 Ω"
+    ]
+  },
+  {
+    "id": "tte-2017-46",
+    "y": 2017,
+    "n": 46,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-46.webp"
+    ],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes enfermedades corresponde a una enfermedad profesional propia del trabajo de los/as docentes?",
+    "o": [
+      "Silicosis.",
+      "Disfonía.",
+      "Dermatitis.",
+      "Osteoartritis."
+    ]
+  },
+  {
+    "id": "tte-2017-47",
+    "y": 2017,
+    "n": 47,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-47.webp"
+    ],
+    "v": "ok",
+    "s": "De acuerdo con la Norma 16.744, ¿en cuál de los siguientes casos un accidente de trayecto deja de considerarse como tal?",
+    "o": [
+      "Al circular en auto u otro medio de transporte particular.",
+      "Al tropezar o tener una caída al salir del domicilio rumbo al trabajo.",
+      "Al cambiar el camino habitual entre la casa y el trabajo, para realizar trámites personales.",
+      "Al acudir a un centro asistencial privado, antes que al centro asistencial determinado por institución de seguridad."
+    ]
+  },
+  {
+    "id": "tte-2017-48",
+    "y": 2017,
+    "n": 48,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-48.webp"
+    ],
+    "v": "ok",
+    "s": "Un docente necesita crear un espacio virtual para interactuar con sus estudiantes y publicar materiales de manera inmediata, que les permita acceder a información o a recursos necesarios para realizar proyectos y actividades de aula; en el cual puedan intervenir enriqueciéndolo con elementos multimediales como videos, sonido, imágenes u otros.\n\n¿Cuál de las siguientes herramientas tecnológicas debería utilizar el docente para este propósito?",
+    "o": [
+      "Blogs",
+      "Cloud",
+      "Flickr",
+      "My Space"
+    ]
+  },
+  {
+    "id": "tte-2017-49",
+    "y": 2017,
+    "n": 49,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-49.webp"
+    ],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
+    "o": [
+      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
+      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
+      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
+      "Reconoce diferentes tipos de costura, con maquina recta industrial y máquinas industriales especiales."
+    ]
+  },
+  {
+    "id": "tte-2017-50",
+    "y": 2017,
+    "n": 50,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-50.webp"
+    ],
+    "v": "ok",
+    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es más apropiado para evaluar el desempeño de los estudiantes?",
+    "o": [
+      "Rúbrica.",
+      "Pauta de cotejo.",
+      "Escala de apreciación.",
+      "Portafolio de evidencias."
+    ]
+  },
+  {
+    "id": "tte-2017-51",
+    "y": 2017,
+    "n": 51,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-51.webp"
+    ],
+    "v": "ok",
+    "s": "Lea la siguiente descripción.\n\n“Es una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento”.\n\n¿A qué fuente de energía se refiere la descripción anterior?",
+    "o": [
+      "Solar.",
+      "Eólica.",
+      "Biomasa.",
+      "Geotérmica."
+    ]
+  },
+  {
+    "id": "tte-2017-52",
+    "y": 2017,
+    "n": 52,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 3,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-52.webp"
+    ],
+    "v": "ok",
+    "s": "¿Qué opción refiere correctamente a la naturaleza y destino de residuos industriales?",
+    "o": [
+      "Son elementos tóxicos que no pueden ser eliminados o valorizados.",
+      "Son elementos inorgánicos que no permiten ser tratados por la propia industria.",
+      "Son elementos inertes que no pueden ser desechados por el establecimiento industrial.",
+      "Son elementos sólidos o líquidos que no se tratan en el mismo establecimiento industrial."
+    ]
+  },
+  {
+    "id": "tte-2017-53",
+    "y": 2017,
+    "n": 53,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-53.webp"
+    ],
+    "v": "ok",
+    "s": "Con el fin de evitar riesgos eléctricos, ¿qué medida preventiva es factible de considerar, antes de utilizar un proyector en clases?",
+    "o": [
+      "Realizar limpieza de enchufes en cada clase.",
+      "Evitar usar el equipo en presencia de agua y humedad.",
+      "Ordenar los materiales como alargadores clasificados en armarios o estanterías.",
+      "Comprobar que los interruptores automáticos estén en buen estado en el tablero."
+    ]
+  },
+  {
+    "id": "tte-2017-54",
+    "y": 2017,
+    "n": 54,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-54.webp"
+    ],
+    "v": "ok",
+    "s": "“Forma circular con fondo de color azul, los bordes y pictograma de color blanco”.\n¿A qué tipo de señal de seguridad alude la descripción anterior?",
+    "o": [
+      "Peligro.",
+      "Obligación.",
+      "Prohibición.",
+      "Advertencia."
+    ]
+  },
+  {
+    "id": "tte-2017-55",
+    "y": 2017,
+    "n": 55,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-55.webp"
+    ],
+    "v": "ok",
+    "s": "¿Qué alternativa indica una fuente primaria de información?",
+    "o": [
+      "Leychile.cl",
+      "Blogspot.cl",
+      "Wikipedia.org",
+      "SlideShare.net"
+    ]
+  },
+  {
+    "id": "tte-2017-56",
+    "y": 2017,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-56.webp"
+    ],
+    "v": "ok",
+    "s": "En los Planes y Programas de la Formación Diferenciada Técnico Profesional, ¿qué opción presenta correctamente los elementos que componen la estructura de un módulo de la especialidad?",
+    "o": [
+      "Introducción del módulo, objetivos de aprendizaje, criterios de evaluación, perfil de egreso y bibliografía.",
+      "Introducción del módulo, contexto laboral de la especialidad, criterios de evaluación, perfil de egreso, y descripción de las menciones.",
+      "Introducción del módulo, proyecto curricular, criterios de evaluación, planificaciones de aula y estándares indicativos de desempeño.",
+      "Introducción del módulo, aprendizaje esperado, criterios de evaluación, actividades de aprendizaje, actividades de evaluación, bibliografía y sitios web."
+    ]
+  },
+  {
+    "id": "tte-2017-57",
+    "y": 2017,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-57.webp"
+    ],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la Gestión e Implementación del currículum del Mineduc, ¿cuál de las siguientes acciones, realizadas por el/ la docente, ocurre a un nivel micro de desarrollo curricular?",
+    "o": [
+      "Implementación del PME.",
+      "Contextualización didáctica.",
+      "Diseño de módulos de aprendizaje.",
+      "Colaboración en definiciones del PEI."
+    ]
+  },
+  {
+    "id": "tte-2017-58",
+    "y": 2017,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-58.webp"
+    ],
+    "v": "ok",
+    "s": "En la educación técnica profesional, ¿cuál de las siguientes estrategias metodológicas permite abordar de manera más directa objetivos de aprendizaje procedimentales?",
+    "o": [
+      "Juegos de roles.",
+      "Salida a terreno.",
+      "Demostración guiada.",
+      "Resolución de problemas."
+    ]
+  },
+  {
+    "id": "tte-2017-59",
+    "y": 2017,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-59.webp"
+    ],
+    "v": "ok",
+    "s": "Un docente técnico profesional ha terminado con el diseño de las actividades de una unidad de aprendizaje. A continuación, para el diseño de la actividad de evaluación, ha determinado cuáles son los criterios de evaluación del aprendizaje que va a evaluar. De acuerdo con las Orientaciones para la Gestión e Implementación del currículum del Mineduc, ¿qué debería realizar a continuación?",
+    "o": [
+      "Definir la actividad.",
+      "Elaborar los indicadores.",
+      "Seleccionar el instrumento.",
+      "Seleccionar la estrategia o técnica."
+    ]
+  },
+  {
+    "id": "tte-2017-60",
+    "y": 2017,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-60.webp"
+    ],
+    "v": "ok",
+    "s": "¿Cuál es el propósito principal de los “Concursos de Fortalecimiento y Articulación de la Educación Técnico Profesional”, organizados por el Ministerio de Educación?",
+    "o": [
+      "Limitar la oferta de especialidades de los liceos a las necesidades del contexto.",
+      "Regular la tasa de titulación en los liceos técnicos-profesionales, para ajustarse a la oferta laboral.",
+      "Vincular el currículum de las especialidades con las necesidades de capital humano del sector productivo.",
+      "Promover la continuidad de estudios de los egresados de liceos técnicos profesionales en instituciones de educación superior."
+    ]
+  }
+]

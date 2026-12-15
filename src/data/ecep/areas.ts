@@ -32,7 +32,10 @@ export interface Area {
     | "sigma"
     | "triangle"
     | "chart"
-    | "flask";
+    | "flask"
+    | "radio"
+    | "network"
+    | "wrench";
 }
 
 export const AREAS: Area[] = [

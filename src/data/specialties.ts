@@ -183,6 +183,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 300, desde: 2017, hasta: 2024, ejes: 9 },
   },
   {
+    id: "telecomunicaciones-tp",
+    name: "Telecomunicaciones",
+    short: "Telecom.",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 60, desde: 2017, hasta: 2017, ejes: 5 },
+  },
+  {
     id: LL_ID,
     name: "Lengua y Literatura",
     level: "Enseñanza Media",
