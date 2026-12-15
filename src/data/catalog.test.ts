@@ -71,7 +71,7 @@ describe("Specialty content", () => {
                       : prefijo === "tdt"
                         ? 2018 // Dibujo Técnico: años restantes en carga progresiva.
                         : prefijo === "ttn"
-                          ? 2017 // Tripulante de Naves Mercantes: años restantes en carga progresiva.
+                          ? 2018 // Tripulante de Naves Mercantes: años restantes en carga progresiva.
                           : 2024,
       );
       expect(c.specialty?.resumen).toEqual({
