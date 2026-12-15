@@ -49,7 +49,11 @@ describe("Specialty content", () => {
       expect(c.specialty?.active).toBe(true);
       expect(c.hayExplicaciones).toBe(explicaciones);
       expect(c.anios[0]).toBe(
-        ["ebf", "mfr", "mcc", "mec"].includes(prefijo) ? 2024 : prefijo === "edm" ? 2020 : 2017,
+        ["ebf", "mfr", "mcc", "mec", "tpq"].includes(prefijo)
+          ? 2024
+          : prefijo === "edm"
+            ? 2020
+            : 2017,
       );
       // Tecnología de Media se rindió por última vez en 2023.
       // Mecánica de Aeronaves solo cuenta con pruebas oficiales hasta el año 2021.

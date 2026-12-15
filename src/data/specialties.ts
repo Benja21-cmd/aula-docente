@@ -585,4 +585,13 @@ export const SPECIALTIES: Specialty[] = [
     active: true,
     resumen: { preguntas: 240, desde: 2017, hasta: 2020, ejes: 7 },
   },
+  {
+    id: "pesqueria-tp",
+    name: "Pesquería",
+    short: "Pesquería",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 60, desde: 2024, hasta: 2024, ejes: 5 },
+  },
 ];

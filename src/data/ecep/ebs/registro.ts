@@ -254,6 +254,14 @@ export const EBS: EbsInfo[] = [
     avisoPruebas:
       "Por ahora están cargadas y auditadas las pruebas 2017, 2018, 2019 y 2020. El resto de los años disponibles (2021) se agregará más adelante.",
   },
+  {
+    id: "pesqueria-tp",
+    slug: "pesqueria-tp",
+    prefijo: "tpq",
+    explicaciones: true,
+    avisoPruebas:
+      "Por ahora está cargada y auditada la prueba 2024, la única disponible para esta especialidad.",
+  },
 ];
 
 export const ebsPorId = (id: string): EbsInfo | undefined => EBS.find((e) => e.id === id);

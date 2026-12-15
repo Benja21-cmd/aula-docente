@@ -51,6 +51,7 @@ import bancoDibujoTecnico from "./ebs/dibujo-tecnico-tp/banco.json";
 import bancoMontajeIndustrial from "./ebs/montaje-industrial-tp/banco.json";
 import bancoOperacionesPortuarias from "./ebs/operaciones-portuarias-tp/banco.json";
 import bancoTripulanteNavesMercantes from "./ebs/tripulante-naves-mercantes-tp/banco.json";
+import bancoPesqueria from "./ebs/pesqueria-tp/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -262,6 +263,10 @@ const explicacionesDibujoTecnico = import.meta.glob<Record<string, string>>(
   "./ebs/dibujo-tecnico-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
+const explicacionesPesqueria = import.meta.glob<Record<string, string>>(
+  "./ebs/pesqueria-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 
 const LETRAS = "ABCD";
 const SECCIONES = [
@@ -374,6 +379,7 @@ revisar(
   explicacionesConstruccionesMetalicas,
 );
 revisar("Explicaciones Construcción TP", bancoConstruccion as Banco, explicacionesConstruccion);
+revisar("Explicaciones Pesquería TP", bancoPesqueria as Banco, explicacionesPesqueria);
 
 revisar("Explicaciones RRHH", bancoRrhh as Banco, explicacionesRrhh);
 revisar("Explicaciones Lengua y Literatura", bancoLyl as Banco, explicacionesLyl);
@@ -842,6 +848,22 @@ describe("Cobertura Operaciones Portuarias TP", () => {
     s?: string;
     o?: string[];
   }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+describe("Cobertura Pesquería TP", () => {
+  const ids = new Set(Object.values(explicacionesPesqueria).flatMap((m) => Object.keys(m)));
+  const preguntas = bancoPesqueria as { id: string; m: string; s?: string; o?: string[] }[];
 
   it("toda pregunta tiene su explicación pedagógica", () => {
     expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);

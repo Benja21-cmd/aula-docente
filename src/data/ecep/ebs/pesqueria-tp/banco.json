@@ -1,0 +1,973 @@
+[
+  {
+    "id": "tpq-2024-01",
+    "y": 2024,
+    "n": 1,
+    "a": "gestion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-01.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nUna embarcación industrial se encuentra en faena de pesca de merluza de cola, usando pesca de arrastre a media agua. Es necesario realizar el descarte de la fauna acompañante no administrada bajo cuota global anual de captura (CGA). Las especies de la fauna acompañante fueron: raya, atún lanzón, tiburón sardinero y tollo.\n¿En este contexto, cuál es la especie que tiene prohibición de descarte?",
+    "o": ["Raya.", "Tollo.", "Atún lanzón.", "Tiburón sardinero."]
+  },
+  {
+    "id": "tpq-2024-02",
+    "y": 2024,
+    "n": 2,
+    "a": "extraccion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-02.webp"],
+    "v": "ok",
+    "s": "Respecto de las medidas de control para prevenir accidentes en labores de pesca, ¿cuál alternativa corresponde a consideraciones recomendadas antes de la maniobra?",
+    "o": [
+      "Realizar un lance de prueba.",
+      "Contar con un plan de acción.",
+      "Mantenerse alejado de los artes.",
+      "Detener los motores de la embarcación."
+    ]
+  },
+  {
+    "id": "tpq-2024-03",
+    "y": 2024,
+    "n": 3,
+    "a": "navegacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-03.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nTres pescadores artesanales capturaron 3.000 kilos de congrio colorado. Rumbo a casa avisan al comprador, quien debe almacenar la captura en condición enfriada según el rango de temperatura del Reglamento Sanitario para los Alimentos (DTO. N°997/96 Minsal y sus modificaciones). Para calcular la cantidad de hielo, el vendedor utiliza la siguiente fórmula de FAO (DOC.TECN.PESCA N°331/1993):\nMh = (Mp)(Cep)(ti-tf) / (Lh) = (Mp)(0,8)(12-tf) / (80)\nMh = masa de hielo (kg).\nMp = masa del pescado (kg).\nCep = calor específico del pescado (kcal/kg°C).\nti = temperatura inicial del pescado (12°C).\ntf = temperatura final del pescado (°C).\nLh = calor latente de fusión del hielo (kcal/kg).\nDe acuerdo con los antecedentes proporcionados, ¿cuántos kilos de hielo se necesitan para que la temperatura final de la captura corresponda a la condición de pescado fresco enfriado?",
+    "o": ["150 kilos.", "180 kilos.", "200 kilos.", "270 kilos."]
+  },
+  {
+    "id": "tpq-2024-04",
+    "y": 2024,
+    "n": 4,
+    "a": "navegacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-04.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nSe realiza una faena de cosecha de 4.000 kilos de salmones desde un centro de engorda. Esta se realiza durante el amanecer para disminuir riesgos de mortalidad y de contaminación bacteriana. No obstante, se produce una mortalidad de un 25% de la cosecha.\n¿Cuál es el procedimiento correcto de manipulación para los peces obtenidos durante la faena de cosecha, incluidos vivos y muertos?",
+    "o": [
+      "Trasladar el 75% vivo a la planta de proceso y descartar el 25% de mortalidad producido durante la faena de cosecha.",
+      "Trasladar el 100% a la planta de proceso, juntando vivos y muertos en agua lo más fría posible.",
+      "Trasladar toda la carga a la planta de proceso, separando el 25% de mortandad en estanques enfriados con mitad agua y mitad hielo.",
+      "Trasladar toda la carga a la planta de proceso, separando el 25% de mortandad en estanques con hielo en condición de enfriado."
+    ]
+  },
+  {
+    "id": "tpq-2024-05",
+    "y": 2024,
+    "n": 5,
+    "a": "navegacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-05.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nDurante la faena de pesca de un buque factoría, un tripulante ha sufrido una herida punzante en su brazo izquierdo. El tripulante presenta una hemorragia severa, con sangre que brota a borbotones y que tiene un intenso color rojo brillante.\nEn este contexto, ¿cuál es el procedimiento correcto para prestar primeros auxilios y detener la hemorragia?",
+    "o": [
+      "Limpiar, desinfectar y vendar la herida, poner hielo por 10 minutos para disminuir presión sanguínea y revisar vendaje periódicamente.",
+      "Aplicar presión digital en la herida, levantar el brazo para disminuir presión sanguínea, luego limpiar, desinfectar y vendar la herida.",
+      "Limpiar, desinfectar y vendar la herida, poner hielo por 10 minutos para disminuir la presión sanguínea y aplicar presión digital en la herida.",
+      "Hacer torniquete para disminuir presión sanguínea hasta que cese la hemorragia."
+    ]
+  },
+  {
+    "id": "tpq-2024-06",
+    "y": 2024,
+    "n": 6,
+    "a": "gestion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-06.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nUna embarcación que realizaba faenas pesqueras en alta mar tiene desperfectos mecánicos y requiere socorro. Se comunica en la frecuencia 2182 kHz diciendo “mayday, mayday, mayday”.\nDe acuerdo con la normativa internacional vigente, ¿cuál deberá ser el contenido del mensaje de respuesta a esa comunicación?",
+    "o": [
+      "Nombre, ubicación, velocidad y tiempo de llegada.",
+      "Distancia de la costa, víveres y tripulación a bordo.",
+      "Ubicación, víveres a bordo y espacio disponible.",
+      "Tiempo de llegada, actividad y naves cercanas."
+    ]
+  },
+  {
+    "id": "tpq-2024-07",
+    "y": 2024,
+    "n": 7,
+    "a": "extraccion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-07.webp"],
+    "v": "ok",
+    "s": "El capitán de una embarcación ha ordenado izar la panga para comenzar una maniobra de desatraque.\n¿Cuál es el equipo más apropiado para el desarrollo de esta tarea?",
+    "o": ["Panguero.", "Adujador.", "Boliche.", "Winche."]
+  },
+  {
+    "id": "tpq-2024-08",
+    "y": 2024,
+    "n": 8,
+    "a": "extraccion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-08.webp"],
+    "v": "ok",
+    "s": "En 2010 la red de enmalle pasó a ser el principal método de pesca utilizado por el sector artesanal; con el fin, particularmente, de mejorar la captura de merluza común entre la Región de Valparaíso y la Región del Biobío.\nEn este tipo de pesquería, ¿qué factor se debe tener en cuenta para regular la selección del tamaño de los peces a capturar?",
+    "o": [
+      "La cantidad de boyas en las mallas.",
+      "El grosor de hilos en las mallas.",
+      "El tamaño de luz de las mallas.",
+      "La coloración de las mallas."
+    ]
+  },
+  {
+    "id": "tpq-2024-09",
+    "y": 2024,
+    "n": 9,
+    "a": "gestion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-09.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la normativa vigente, las naves mercantes chilenas deben informar las condiciones meteorológicas observadas durante su navegación.\nAl respecto, ¿cuáles son los datos que debe contener dicho informe y a quién debe ser dirigido?",
+    "o": [
+      "Tipo de nubosidad y temperatura del aire. Debe ser dirigido a Servicio Meteorológico de la Armada.",
+      "Salinidad y ph del agua. Debe ser dirigido a Dirección General del Territorio Marítimo y de Marina Mercante.",
+      "Corriente predominante y turbiedad del agua. Debe ser dirigido al Servicio Hidrográfico y Oceanográfico de la Armada.",
+      "Radiación ultravioleta y visibilidad vertical. Debe ser dirigido a la Dirección Meteorológica de Chile."
+    ]
+  },
+  {
+    "id": "tpq-2024-10",
+    "y": 2024,
+    "n": 10,
+    "a": "navegacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-10.webp"],
+    "v": "ok",
+    "s": "La distancia entre las localidades de Niebla y Corral es de 20 cm en la carta náutica N° 6241 Bahía y Puerto de Corral, que tiene una escala de 1:20.000.\nDe acuerdo con esta información, ¿cuál es la distancia real expresada en millas náuticas (mn) entre los lugares mencionados?",
+    "o": ["8,64 mn", "4,34 mn", "2,16 mn", "1,08 mn"]
+  },
+  {
+    "id": "tpq-2024-11",
+    "y": 2024,
+    "n": 11,
+    "a": "navegacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-11.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nLlegan 5.000 kilos de salmones a una planta de proceso. Se revisan condiciones organolépticas de los peces y se procede a su procesamiento para ser almacenados en condición de enfriados y refrigerados. Al procesarlos se debe evitar la contaminación del músculo comestible con microorganismos entéricos (Salmonella sp. y Vibrio sp.), a fin de evitar riesgos para la salud humana.\nAl respecto, ¿cuál de las siguientes acciones de manipulación evita la contaminación del músculo por los grupos de organismos señalados?",
+    "o": [
+      "Lavar los peces eviscerados con una solución salina.",
+      "Lavar los peces sin eviscerar con una solución salina.",
+      "Dar un golpe de frío a los peces eviscerados.",
+      "Eviscerar los peces sin romper la víscera."
+    ]
+  },
+  {
+    "id": "tpq-2024-12",
+    "y": 2024,
+    "n": 12,
+    "a": "extraccion",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-12.webp"],
+    "v": "ok",
+    "s": "A partir de la imagen, ¿cuáles son las letras que identifican el tamaño y la luz de malla, respectivamente?",
+    "o": ["A y B", "B y D", "C y E", "D y F"],
+    "pre": "Observe la siguiente imagen y responda.",
+    "ie": ["/ecep/eb-pesqueria-tp/f/2024-12.webp"]
+  },
+  {
+    "id": "tpq-2024-13",
+    "y": 2024,
+    "n": 13,
+    "a": "navegacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-13.webp"],
+    "v": "ok",
+    "s": "La estiba es la acción de colocar la carga a bordo de una embarcación para ser transportada con la máxima seguridad para el buque y su tripulación, ocupando el mínimo espacio posible, evitando deterioros de la misma y reduciendo al mínimo las demoras en el puerto de descarga.\nSegún la Organización Marítima Internacional (OMI) y en relación con las medidas de seguridad para la estiba en bodega refrigerada de los productos de la pesca, ¿cuál es el equipamiento mínimo exigido para un trabajador?",
+    "o": [
+      "Delantal, ropa aislante y guantes.",
+      "Casco, botas de trabajo y guantes.",
+      "Ropa de agua, botas de trabajo y casco.",
+      "Botas de trabajo, guantes y ropa aislante."
+    ]
+  },
+  {
+    "id": "tpq-2024-14",
+    "y": 2024,
+    "n": 14,
+    "a": "gestion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-14.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nEn el motor diésel de una embarcación, se ha detectado que la bomba de aceite no suministra la presión necesaria al circuito y necesita mantenimiento. Al observar los manómetros situados a la entrada y salida de la bomba, la diferencia de presión entre ambos sobrepasa los 10 kg.\nConsiderando lo anterior, ¿cuál es una de las causas más probables del desperfecto?",
+    "o": [
+      "Entrada de agua al combustible.",
+      "Exceso de carga en algún cilindro.",
+      "Exceso de huelgo entre patines y correderas.",
+      "Suciedad en el filtro de aspiración de la bomba."
+    ]
+  },
+  {
+    "id": "tpq-2024-15",
+    "y": 2024,
+    "n": 15,
+    "a": "gestion",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-15.webp"],
+    "v": "ok",
+    "s": "En la imagen anterior se muestra la unión o empalme de dos paños de red. Con respecto a la realización de este, ¿cuál de las siguientes alternativas representa la situación que se observa en la imagen?",
+    "o": [
+      "Los paños tienen el mismo número de mallas en cada borde y los malleros son iguales.",
+      "Los paños tienen diferentes números de mallas en cada borde y los malleros son iguales.",
+      "Los paños tienen el mismo número de mallas en cada borde y los malleros son diferentes.",
+      "Los paños tienen diferentes números de mallas en cada borde y los malleros son diferentes."
+    ],
+    "pre": "Observe la siguiente imagen y responda.",
+    "ie": ["/ecep/eb-pesqueria-tp/f/2024-15.webp"]
+  },
+  {
+    "id": "tpq-2024-16",
+    "y": 2024,
+    "n": 16,
+    "a": "extraccion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-16.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nEn una faena de pesca que tiene como especie objetivo la merluza común, mediante red de enmalle, han sido calados 22 paños de red y es necesario realizar la tarea de rescatarlos dos horas después del calado.\n¿Qué equipo se debe utilizar en esta maniobra para facilitar el trabajo?",
+    "o": ["Relinga de poder.", "Virador hidráulico.", "Arrastrera de pesca.", "Bomba de absorción."]
+  },
+  {
+    "id": "tpq-2024-17",
+    "y": 2024,
+    "n": 17,
+    "a": "navegacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-17.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nEn una embarcación, el ecosonda registró que el haz sonoro se transmitió y recepcionó en un intervalo de tiempo de 4 segundos. La velocidad del sonido en el agua de mar es 1.500 m/s.\nSobre la base de los datos anteriores, ¿cuál es la profundidad del fondo del mar donde se encuentra la embarcación?",
+    "o": ["750 m", "1.500 m", "3.000 m", "6.000 m"]
+  },
+  {
+    "id": "tpq-2024-18",
+    "y": 2024,
+    "n": 18,
+    "a": "gestion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-18.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente texto y responda.\nLas estimaciones de descarte varían significativamente dependiendo de las distintas latitudes, artes o aparejos de pesca y flotas pesqueras.\nExiste un creciente interés y sensibilidad de la sociedad respecto de las capturas incidentales, especialmente de mamíferos marinos, que se traduce en limitaciones para el acceso a mercados que requieren productos pesqueros provenientes de pesquerías sustentables.\nEn relación con el texto anterior, ¿qué medidas se establecen a nivel global para mitigar el descarte o captura incidental?",
+    "o": [
+      "Se sugiere rotar constantemente la tripulación de las embarcaciones pesqueras.",
+      "Se establecen modificaciones de artes y aparejos y el uso de prácticas de pesca más selectivas.",
+      "Mayor fiscalización, que se incluya monitoreo en tiempo real en lugares de desembarque autorizados.",
+      "Establecer zonas de pesca con baja interacción entre especies de interés económico y posibles capturas incidentales."
+    ]
+  },
+  {
+    "id": "tpq-2024-19",
+    "y": 2024,
+    "n": 19,
+    "a": "navegacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-19.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nHa ocurrido una emergencia que obliga al capitán de un buque mercante a decretar zafarrancho de abandono de la embarcación. El primer piloto, de acuerdo con su rango, tiene la responsabilidad de guiar el embarque en el bote salvavidas y dirigir el proceso de arriado de este bote hasta el mar. Las condiciones de mar son regulares y, a pesar de no haber olas muy grandes, hay bastante marullo que dificulta la maniobra.\nEn este contexto, ¿cuál de los siguientes procedimientos es adecuado para arriar el bote salvavidas hasta el mar, sin poner en riesgo a los tripulantes?",
+    "o": [
+      "Arriar el bote lo más rápido posible, dejándolo caer al estar a menos de 2 metros del agua y mantener a los tripulantes sin realizar ninguna maniobra.",
+      "Arriar lo más rápido posible, separándolo del casco del buque por dos tripulantes mediante bicheros o los puños de los remos.",
+      "Arriar el bote rápidamente, separándolo del casco del buque por cuatro tripulantes con las manos, bicheros o los puños de los remos.",
+      "Arriar el bote lentamente, dejándolo caer al estar a menos de 2 metros del agua y mantener a los tripulantes sin realizar ninguna maniobra."
+    ]
+  },
+  {
+    "id": "tpq-2024-20",
+    "y": 2024,
+    "n": 20,
+    "a": "gestion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-20.webp"],
+    "v": "ok",
+    "s": "Un error muy común en los programas de recolección y monitoreo de datos pesqueros es comenzar una investigación sin considerar los indicadores que mejor registran las variables y, si los indicadores elegidos proporcionarán la información requerida para resolver los problemas. Estos indicadores ayudan a las autoridades pesqueras a comprender y gestionar los recursos pesqueros.\nCuando los recursos económicos son limitados, ¿qué indicador se debe priorizar para realizar una investigación?",
+    "o": [
+      "Indicadores socioculturales.",
+      "Indicadores operacionales.",
+      "Indicadores económicos.",
+      "Indicadores de pesca."
+    ]
+  },
+  {
+    "id": "tpq-2024-21",
+    "y": 2024,
+    "n": 21,
+    "a": "navegacion",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-21.webp"],
+    "v": "ok",
+    "s": "El anemómetro con veleta es un instrumento meteorológico que permite medir la velocidad y dirección del viento en el mar.\n¿Cuál es la dirección del viento que indica el anemómetro de la imagen llevado a puntos cardinales?",
+    "o": ["Oeste-suroeste.", "Este-noreste.", "Norte-noroeste.", "Sur-sureste."],
+    "pre": "Observe la siguiente imagen y responda.",
+    "ie": ["/ecep/eb-pesqueria-tp/f/2024-21.webp"]
+  },
+  {
+    "id": "tpq-2024-22",
+    "y": 2024,
+    "n": 22,
+    "a": "gestion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-22.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nUn pesquero de alta mar se encontraba en faena de pesca de pez espada mediante palangre. El capitán comunicó por alto parlante la orden de abandono de la embarcación por una explosión en la cocina y el incendio se volvió incontrolable. Alcanzaron a dar la señal de socorro y una estación costera quedó a cargo de coordinar el tráfico de socorro. Sin embargo, hay varias estaciones que perturban el tráfico.\nEn esta situación, ¿qué acción debe tomar la estación a cargo del tráfico de socorro para imponer silencio?",
+    "o": [
+      "Enviar mensajes de silencio a cada estación.",
+      "Multar las estaciones con tráfico normal.",
+      "Contactar a las autoridades marítimas.",
+      "Pronunciar la señal Silence Mayday."
+    ]
+  },
+  {
+    "id": "tpq-2024-23",
+    "y": 2024,
+    "n": 23,
+    "a": "gestion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-23.webp"],
+    "v": "ok",
+    "s": "Las comunidades pesqueras se enfrentan a diversas amenazas a su viabilidad continua individual, tales como la disminución de la participación, la reducción del acceso a los recursos pesqueros o el envejecimiento de la infraestructura, entre otros. Este escenario exige que las comunidades planifiquen estratégicamente y sean proactivas para trazar un futuro sostenible.\nAl respecto, ¿qué tipo de estrategia es la <u>más adecuada</u>, para cumplir con el objetivo de sostenibilidad de este tipo de comunidades?",
+    "o": [
+      "Estrategia top-down.",
+      "Estrategia bottom-up.",
+      "Estrategia de diversificación.",
+      "Estrategia de posicionamiento."
+    ]
+  },
+  {
+    "id": "tpq-2024-24",
+    "y": 2024,
+    "n": 24,
+    "a": "gestion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-24.webp"],
+    "v": "ok",
+    "s": "En la navegación marítima nacional, las naves chilenas están obligadas a informar su observación meteorológica, en lo posible: desde el Ecuador hasta la Antártica y desde la costa nacional hasta Isla de Pascua.\nAl respecto, ¿a qué hora deben ser observadas las condiciones meteorológicas que deberán ser informadas?",
+    "o": [
+      "A las 08:00 y 15:00 UTC y a las 19:00 y 23:00 UTC.",
+      "A las 09:00 y 14:00 UTC y a las 18:00 y 22:00 UTC.",
+      "A las 07:00 y 13:00 UTC y a las 17:00 y 21:00 UTC.",
+      "A las 00:00 y 12:00 UTC y a las 18:00 y 06:00 UTC."
+    ]
+  },
+  {
+    "id": "tpq-2024-25",
+    "y": 2024,
+    "n": 25,
+    "a": "navegacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-25.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nUn tripulante sufre un grave accidente a bordo de un buque mercante, luego de hacer una maniobra arriesgada, resbala y cae desde aproximadamente 5 metros de altura hacia la cubierta del buque. El accidentado queda inconsciente, presenta una hemorragia en la zona posterior del cráneo y una fractura expuesta en la tibia de la pierna derecha. Por las características del accidente se sospecha que puede tener alguna lesión vertebral, en la zona cervical. Hay tres tripulantes disponibles para prestar los primeros auxilios.\nConsiderando no agravar la situación crítica en la que se encuentra el accidentado, ¿qué acción inmediata deben realizar los tres tripulantes para prestar primeros auxilios?",
+    "o": [
+      "Mover al accidentado en brazos hacia un lugar seguro.",
+      "Calmar el dolor con medicamentos y trasladar en una superficie rígida.",
+      "Trasladar al accidentado en una superficie rígida, inmovilizándolo con amarras.",
+      "Atender hemorragia y fractura en el lugar, evitando movimientos de flexión y rotación."
+    ]
+  },
+  {
+    "id": "tpq-2024-26",
+    "y": 2024,
+    "n": 26,
+    "a": "navegacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-26.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nUna nave inicia la navegación desde el puerto de Coquimbo, realizando la marcación del islote Pájaros a los 45° a estribor. Se ordena mantener el rumbo inicial hasta la enfilación del mismo islote por la misma banda, momento en el que se deberá virar el rumbo 70° a estribor para tomar rumbo al norte verdadero, para no poner en peligro la navegación. La variación magnética de la carta es 11°44’ E (1965) con una variación anual de 4’ W. El desvío de la aguja es de 2° W.\nA partir del análisis de la información anterior, ¿cuál es el rumbo aguja con el que inicia la navegación?",
+    "o": ["284°", "282°", "277°", "273°"]
+  },
+  {
+    "id": "tpq-2024-27",
+    "y": 2024,
+    "n": 27,
+    "a": "gestion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-27.webp"],
+    "v": "ok",
+    "s": "Entre las actividades de fiscalización y promoción de prácticas de consumo responsable destaca el programa “Sello Azul” del Servicio Nacional de Pesca y Acuicultura, que contribuye a la correcta explotación de los recursos pesqueros y al combate de la pesca ilegal.\nAl respecto, ¿en qué consiste este programa?",
+    "o": [
+      "Distingue a locales de expendio de productos del mar que pueden acreditar que todos sus productos provienen de la pesca regulada.",
+      "Reconoce el esfuerzo de puntos de distribución por mantener dentro de sus productos la mayor parte de productos visados.",
+      "Reconoce a los puntos de distribución de productos del mar que pueden acreditar origen del 15% de su stock.",
+      "Subsidia el esfuerzo de los pescadores por disminuir en su faena las capturas incidentales."
+    ]
+  },
+  {
+    "id": "tpq-2024-28",
+    "y": 2024,
+    "n": 28,
+    "a": "navegacion",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-28.webp"],
+    "v": "ok",
+    "s": "De acuerdo con el Reglamento Internacional para Prevenir Abordajes, ¿cuál es la señal que se deberá enarbolar?",
+    "o": ["Cono.", "Bola.", "Rombo.", "Bicono (dos conos unidos por el vértice)."],
+    "pre": "Un tripulante se encuentra en una embarcación en el mar realizando faenas de pesca. El capitán de la embarcación le solicita enarbolar la señal diurna que identifica dicha acción.",
+    "ie": ["/ecep/eb-pesqueria-tp/f/2024-28.webp"]
+  },
+  {
+    "id": "tpq-2024-29",
+    "y": 2024,
+    "n": 29,
+    "a": "navegacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-29.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nUn agujero en el casco ha provocado una inundación imposible de controlar, en una embarcación de pesca industrial. El hundimiento es inminente y los oficiales dan la orden de realizar el zafarrancho de abandono, estando en alta mar y con condiciones de viento 6 en escala Beaufort.\nEn este contexto, ¿cuál es el criterio que debe orientar la elección del sitio por el cual hacer abandono de la embarcación?",
+    "o": [
+      "Saltar por la popa de la embarcación, a sotavento.",
+      "Saltar por la borda de estribor, a sotavento o barlovento.",
+      "Saltar a barlovento, por la proa o popa según cuál esté más cerca del agua.",
+      "Saltar por la proa o popa según cuál esté más cerca del agua y a sotavento."
+    ]
+  },
+  {
+    "id": "tpq-2024-30",
+    "y": 2024,
+    "n": 30,
+    "a": "navegacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-30.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nUn buque pesquero industrial realiza la captura de pequeños peces pelágicos durante cuatro días. Al cuarto día el capitán ordena revisar una posible falla en la bodega de almacenamiento de la captura, que se transporta sin refrigeración a puerto. Para realizar la maniobra, el capitán le exige al tripulante el uso obligatorio de un equipo de respiración autónoma.\nAl respecto, ¿cuál es el riesgo para la seguridad del tripulante que motiva la exigencia de usar un equipo de respiración autónoma?",
+    "o": [
+      "Asfixia por monóxido de carbono.",
+      "Intoxicación por ácido sulfhídrico.",
+      "Intoxicación por ácido acético.",
+      "Asfixia por amoníaco."
+    ]
+  },
+  {
+    "id": "tpq-2024-31",
+    "y": 2024,
+    "n": 31,
+    "a": "navegacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-31.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nEn un buque mercante, se activa la alarma del sensor para detección de monóxido de carbono en la sala de máquinas. Mediante cámaras de circuito cerrado se observa al tripulante de guardia en la sala de máquina tendido en el piso, inmóvil.\nConsiderando estos antecedentes, ¿cuál es el procedimiento adecuado para socorrer al tripulante afectado?",
+    "o": [
+      "Puede ingresar solo una persona, llevando un equipo de respiración autónoma para el tripulante afectado. Luego, debe evaluar su condición en el lugar y trasladarlo a una zona bien ventilada y segura.",
+      "Deben ingresar al menos dos personas, utilizando equipo de respiración autónoma, con un equipo adicional para el tripulante afectado. Luego, deben trasladarlo a una zona ventilada y segura, evaluar su condición y atenderlo.",
+      "Puede ingresar solo una persona, utilizando equipo de respiración autónoma, con un equipo adicional para el tripulante afectado. A continuación, debe trasladarlo hacia una zona ventilada y segura, evaluar su condición y atenderlo.",
+      "Deben ingresar al menos dos personas, utilizando equipo de respiración autónoma, con un equipo adicional para el tripulante afectado. Luego, deben evaluar su condición en el lugar y trasladarlo a una zona ventilada y segura."
+    ]
+  },
+  {
+    "id": "tpq-2024-32",
+    "y": 2024,
+    "n": 32,
+    "a": "gestion",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-32.webp"],
+    "v": "ok",
+    "s": "En las imágenes anteriores se muestran distintos nudos utilizados en las faenas de pesca. Con respecto al nombre y función de estos, ¿cuál de las siguientes aseveraciones es correcta?",
+    "o": [
+      "Imagen A corresponde a un nudo margarita: su función es acortar cualquier cabo sin necesidad de cortarlo.",
+      "Imagen B corresponde a un nudo llano: se usa para unir dos cabos de igual o distinto diámetro.",
+      "Imagen C corresponde a un nudo de pescador: se emplea para unir dos cabos de sección pequeña.",
+      "Imagen D corresponde a una gaza: se utiliza para mover aparejos, levantar cargas y en labores de salvamento."
+    ],
+    "pre": "Observe las siguientes imágenes y responda.",
+    "ie": ["/ecep/eb-pesqueria-tp/f/2024-32.webp"]
+  },
+  {
+    "id": "tpq-2024-33",
+    "y": 2024,
+    "n": 33,
+    "a": "extraccion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-33.webp"],
+    "v": "ok",
+    "s": "Entre la pesquería artesanal y los lobos marinos ocurre una interacción directa, en la cual estos mamíferos marinos son los causantes casi de la totalidad de las piezas dañadas de bacalao de profundidad.\nAl respecto, ¿qué acción evitará esta interacción?",
+    "o": [
+      "Utilizar la embarcación para ahuyentar a los lobos marinos.",
+      "Utilizar sonidos fuertes para ahuyentar a los lobos marinos.",
+      "Evitar calar la línea si se avista mamíferos marinos en las cercanías.",
+      "Alimentar a los mamíferos marinos por el lado contrario de la línea de pesca."
+    ]
+  },
+  {
+    "id": "tpq-2024-34",
+    "y": 2024,
+    "n": 34,
+    "a": "navegacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-34.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nUn tripulante de una embarcación de pesca industrial observa salir humo desde la zona de bodega, donde se almacenan los víveres. El tripulante se percata que aún el incendio está en estado incipiente y que por las características de los materiales en combustión se trata de un incendio tipo A.\nDe acuerdo con los antecedentes presentados, ¿cuáles son las acciones inmediatas que debe realizar el tripulante para controlar la emergencia?",
+    "o": [
+      "Combatir el incendio con un extintor portátil y gritar a viva voz “¡incendio, incendio!” para dar aviso de la emergencia.",
+      "Gritar a viva voz “¡incendio, incendio!” para dar aviso de la emergencia e indicar al contramaestre de cubierta el lugar y el tipo de incendio.",
+      "Dirigirse lo más rápido posible al puente de mando e informar a los oficiales el lugar y el tipo de incendio.",
+      "Cerrar y aislar el lugar de la emergencia para evitar la propagación del fuego y gritar a viva voz “¡incendio, incendio!”."
+    ]
+  },
+  {
+    "id": "tpq-2024-35",
+    "y": 2024,
+    "n": 35,
+    "a": "navegacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-35.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nHa llegado un desembarque de 1.500 kilos de merluza austral a una planta de proceso. El producto debe ser almacenado en condición enfriado y congelado. Se inicia el procesamiento de manipulación para realizar el enfriado de los peces con hielo y se programa la cámara de frío a una temperatura de congelamiento apropiada. Se utiliza hielo con las características químicas y microbiológicas requeridas por la autoridad sanitaria y se congela a la máxima temperatura exigida.\nDe acuerdo con los antecedentes proporcionados, ¿cuál de los siguientes procedimientos de manipulación es correcto para el enfriado de los peces?",
+    "o": [
+      "Eviscerar y enfriar los peces con hielo de congelación de agua potable, luego congelar a -18°C.",
+      "Enfriar los peces sin eviscerar con hielo de congelación agua de mar filtrada, luego congelar a -18°C.",
+      "Eviscerar y enfriar los peces con hielo de congelación de agua de mar filtrada, luego congelar a -18°C.",
+      "Eviscerar y enfriar los peces con hielo de congelación de agua potable, luego congelar a -25°C."
+    ]
+  },
+  {
+    "id": "tpq-2024-36",
+    "y": 2024,
+    "n": 36,
+    "a": "navegacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-36.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nUn tripulante de cocina de un buque mercante sufre un accidente con aceite caliente, el que le provoca una quemadura grado II en el antebrazo y la mano. El tripulante lava inmediatamente la zona afectada con abundante agua fría y mantiene la exposición al agua por aproximadamente 10 minutos para aliviar el dolor por enfriamiento. La quemadura le ha generado una inflamación general de la zona afectada y tres ampollas de entre 5 y 10 cm.\nConsiderando estos antecedentes, ¿cuál es el procedimiento adecuado para tratar la quemadura?",
+    "o": [
+      "Romper las ampollas, limpiar con suero fisiológico y algodón, poner pomada para quemaduras, cubrir con gasa con vaselina y dar medicamento para el dolor.",
+      "Dejar las ampollas sin manipular, limpiar con suero fisiológico y algodón, aplicar pomada para quemaduras, cubrir con gasa con vaselina, proteger con gasa estéril.",
+      "No romper las ampollas, limpiar con suero fisiológico y gasa estéril, aplicar pomada para quemaduras, cubrir con gasa con vaselina y proteger con gasa estéril.",
+      "Romper las ampollas, limpiar con suero fisiológico y gasa estéril, aplicar pomada para quemaduras, cubrir con gasa con vaselina y dar medicamento para el dolor."
+    ]
+  },
+  {
+    "id": "tpq-2024-37",
+    "y": 2024,
+    "n": 37,
+    "a": "gestion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-37.webp"],
+    "v": "ok",
+    "s": "En Chile, los usuarios que realizan actividades pesqueras deben llevar a cabo un procedimiento administrativo ante el Servicio Nacional de Pesca y Acuicultura con el fin de demostrar que sus recursos o productos pesqueros son lícitos, incluyendo las tareas de extracción, procesamiento, transformación, comercialización, importación, exportación, transporte o almacenamiento de recursos hidrobiológicos o de sus productos.\nDe acuerdo con la normativa vigente, ¿cuál es el procedimiento referido en el texto anterior?",
+    "o": [
+      "Visación.",
+      "Acreditación de origen.",
+      "Sistema de trazabilidad.",
+      "Registro de embarcaciones."
+    ]
+  },
+  {
+    "id": "tpq-2024-38",
+    "y": 2024,
+    "n": 38,
+    "a": "extraccion",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-38.webp"],
+    "v": "ok",
+    "s": "La imagen anterior presenta distintas señales utilizadas para dirigir el funcionamiento de una grúa en faena de pesca, según el Código Internacional de Señales de Mano para Trabajos con Grúas. Al respecto, ¿cuál es la secuencia correcta de los significados de las señales A, B y C?",
+    "o": [
+      "Horizontal, avanzar y girar.",
+      "Arrancar, parar y finalizar.",
+      "Levantar, bajar y vertical.",
+      "Abrir, subir y descargar."
+    ],
+    "pre": "Observe la siguiente imagen y responda.",
+    "ie": ["/ecep/eb-pesqueria-tp/f/2024-38.webp"]
+  },
+  {
+    "id": "tpq-2024-39",
+    "y": 2024,
+    "n": 39,
+    "a": "gestion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-39.webp"],
+    "v": "ok",
+    "s": "La pesca artesanal en Chile ha pasado de un gran auge en las décadas de 1980 y 1990, a una importante disminución en los últimos años. Esto conlleva que las comunidades locales costeras busquen formas de diversificar las actividades económicas que desarrollan, para mejorar la calidad de vida. Una de esas actividades es la acuicultura.\nEn este contexto, ¿cuál de las siguientes acciones contribuirá a diversificar la actividad económica una comunidad local y la sustentabilidad de su medioambiente?",
+    "o": [
+      "Realizar estudios acuícolas y exploraciones comerciales sobre especies endémicas.",
+      "Disminuir la producción de especies de consumo masivo, como el salmón.",
+      "Introducir especies exógenas cultivables con mercados existentes.",
+      "Aumentar la capacidad de extracción de los recursos pesqueros."
+    ]
+  },
+  {
+    "id": "tpq-2024-40",
+    "y": 2024,
+    "n": 40,
+    "a": "navegacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-40.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nAndrés es tripulante de un buque mercante y está asignado como integrante del grupo de contención, en caso de enfrentar una emergencia de incendio en alta mar. En plena navegación, una falla eléctrica genera un incendio en la cámara de oficiales y Andrés participa en el combate del fuego.\nDe acuerdo con los antecedentes presentados ¿cuál es la tarea que debe cumplir Andrés como integrante del grupo al cual está asignado?",
+    "o": [
+      "Proveer material y personal especializado a los demás grupos, cuando corresponda.",
+      "Coordinar y dirigir la acción de combate del incendio, guiando la maniobra vía cámaras de vigilancia, altoparlante y radio portátil.",
+      "Atacar, controlar y extinguir el incendio, realizando todas las acciones necesarias para evitar accidentes y cumplir este objetivo.",
+      "Evitar la propagación del fuego, humo y gases a los departamentos adyacentes, retirando todo el material combustible que esté cerca de la zona del incendio."
+    ]
+  },
+  {
+    "id": "tpq-2024-41",
+    "y": 2024,
+    "n": 41,
+    "a": "gestion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-41.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nUna organización está buscando posicionar un recurso pesquero como producto en el mercado nacional, para lo cual debe evaluar dicho mercado según las cinco fuerzas de Porter. Una vez realizada la evaluación, se identifica la siguiente condición: existen barreras de entrada altas, los proveedores y los compradores no tienen posiciones de poder, hay una baja amenaza de productos sustitutos y una baja rivalidad entre competidores.\nEn este contexto, ¿cuál es el resultado <u>más probable</u> de obtener, al ingresar primero en un mercado con las condiciones descritas anteriormente?",
+    "o": [
+      "Posicionamiento de mercado.",
+      "Bajo poder de mercado.",
+      "Alta competitividad.",
+      "Alta rentabilidad."
+    ]
+  },
+  {
+    "id": "tpq-2024-42",
+    "y": 2024,
+    "n": 42,
+    "a": "gestion",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-42.webp"],
+    "v": "ok",
+    "s": "A partir de la información anterior, ¿cuáles son los datos contenidos en el plano?",
+    "o": [
+      "Coeficiente de altura, boyantes, número de boyas y plomos.",
+      "Coeficiente de armado, longitud, material y diámetro del cabo.",
+      "Coeficiente de boyantes, resistencia y factor de seguridad del cabo.",
+      "Coeficiente de abertura, número de mallas, peso y diámetro de la relinga."
+    ],
+    "pre": "Observe la siguiente imagen y responda.",
+    "ie": ["/ecep/eb-pesqueria-tp/f/2024-42.webp"]
+  },
+  {
+    "id": "tpq-2024-43",
+    "y": 2024,
+    "n": 43,
+    "a": "gestion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-43.webp"],
+    "v": "ok",
+    "s": "En el contexto de la cadena de valor, si una especie de interés económico es exitosa desde una perspectiva comercial, el esfuerzo pesquero se incrementará.\nSi esta condición se mantiene en forma sostenida en el tiempo, ¿cuál es el riesgo que enfrentará esta pesquería si no se adoptan medidas de conservación?",
+    "o": [
+      "La ganancia per cápita de los pescadores disminuye.",
+      "El recurso entra a la categoría de plena explotación.",
+      "La captura por unidad de esfuerzo aumenta.",
+      "Aumenta los ingresos del núcleo familiar."
+    ]
+  },
+  {
+    "id": "tpq-2024-44",
+    "y": 2024,
+    "n": 44,
+    "a": "navegacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-44.webp"],
+    "v": "ok",
+    "s": "En un buque de pesca industrial, un tripulante que realiza una maniobra en la proa resbala y cae al agua por estribor. El capitán estaba atento a la maniobra que realizaba el tripulante y se percató del suceso.\nEn esta situación, ¿qué maniobra debe realizar el capitán para iniciar el procedimiento de rescate, sin arriesgar la seguridad del tripulante que ha caído al agua?",
+    "o": [
+      "Dar toda máquina y mantener el rumbo.",
+      "Caer completamente a estribor.",
+      "Caer completamente a babor.",
+      "Dar marcha atrás."
+    ]
+  },
+  {
+    "id": "tpq-2024-45",
+    "y": 2024,
+    "n": 45,
+    "a": "gestion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-45.webp"],
+    "v": "ok",
+    "s": "Todos los cabos, especialmente los colchados, tienden a formar cocas cuando se maniobra con redes en el agua. Esto puede causar una serie de problemas, entre los cuales está la posibilidad de que la jareta se trabe en las anillas, creando serias dificultades y riesgos en la faena de pesca.\nAl respecto, ¿cuál es el sistema recomendado para evitar la formación de cocas en el cabo?",
+    "o": ["Guardacabo.", "Cáncamo.", "Gancho.", "Grillete."]
+  },
+  {
+    "id": "tpq-2024-46",
+    "y": 2024,
+    "n": 46,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-46.webp"],
+    "v": "ok",
+    "s": "Chile durante la última década se ha desafiado por incorporar las energías renovables a la matriz energética para lograr una mayor representatividad de ellas. Frente a este desafío, ¿cuál sería una desventaja de la energía geotérmica?",
+    "o": [
+      "Ocupa grandes extensiones de terreno.",
+      "Necesita de un lugar seguro para su almacenamiento.",
+      "Representa un peligro para la fauna de aves de la zona.",
+      "Tiene riesgo de contaminación de aguas con metales tóxicos."
+    ]
+  },
+  {
+    "id": "tpq-2024-47",
+    "y": 2024,
+    "n": 47,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-47.webp"],
+    "v": "ok",
+    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
+    "o": [
+      "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
+      "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
+      "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
+      "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
+    ]
+  },
+  {
+    "id": "tpq-2024-48",
+    "y": 2024,
+    "n": 48,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-48.webp"],
+    "v": "ok",
+    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación\".\nBasado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos.\nSegún la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
+    "o": [
+      "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
+      "Implementar un banco de préstamo de textos escolares para todos los niveles.",
+      "Asociarse con el servicio técnico de la ciudad para reparar los equipos del liceo.",
+      "Generar un banco de materiales que sea compartido por todo el curso, en vez de que se haga por estudiante."
+    ]
+  },
+  {
+    "id": "tpq-2024-49",
+    "y": 2024,
+    "n": 49,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-49.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nUn docente sale en su hora de colación a pagar unas cuentas, y además aprovecha este tiempo para almorzar con un amigo. Cuando decide regresar al colegio, se da cuenta que está más de media hora atrasado. Por lo que se va corriendo y sufre un accidente en el trayecto; llama al jefe de UTP quien le indica que realice la denuncia y se dirija a la mutual más cercana. Se dirige directamente a la mutual, donde relata los hechos y es atendido, pero le informan que su seguro fue rechazado y que debe pagar la atención médica.\nSegún lo establecido en la normativa sobre accidentes laborales, ¿cuál de las siguientes situaciones generó el rechazo del pago del seguro?",
+    "o": [
+      "Realizar trámites en horario de trabajo.",
+      "Duración del trayecto superior al habitual.",
+      "No contar con el parte policial del accidente.",
+      "Comer fuera de las dependencias de la empresa."
+    ]
+  },
+  {
+    "id": "tpq-2024-50",
+    "y": 2024,
+    "n": 50,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-50.webp"],
+    "v": "ok",
+    "s": "Luego de un sismo de alta magnitud, se informa alerta de tsunami en una localidad costera.\nSegún las recomendaciones de la ONEMI frente a una alerta de tsunami, ¿qué acción deben realizar los encargados de seguridad de un establecimiento educacional que esté ubicado en esta localidad?",
+    "o": [
+      "Instruir el retorno de los estudiantes a sus hogares.",
+      "Conducir a los estudiantes al punto de encuentro familiar.",
+      "Conducir a los estudiantes al área segura definida por la autoridad.",
+      "Dirigir a los estudiantes hacia un área en altura en el establecimiento."
+    ]
+  },
+  {
+    "id": "tpq-2024-51",
+    "y": 2024,
+    "n": 51,
+    "a": "genericas",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-51.webp"],
+    "v": "ok",
+    "s": "Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
+    "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."],
+    "pre": "Observe la siguiente señalética:",
+    "ie": ["/ecep/eb-pesqueria-tp/f/2024-51.webp"]
+  },
+  {
+    "id": "tpq-2024-52",
+    "y": 2024,
+    "n": 52,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-52.webp"],
+    "v": "ok",
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que <u>mejor</u> cumple los requerimientos de la docente?",
+    "o": [
+      "Un tablero virtual para compartir enlaces como Symbaloo.",
+      "Una aplicación para hacer lluvias de ideas como Stormboard.",
+      "Un servicio de almacenamiento de datos en línea como Google Drive.",
+      "Un sitio para intercambiar opiniones de forma visual como Marqueed."
+    ]
+  },
+  {
+    "id": "tpq-2024-53",
+    "y": 2024,
+    "n": 53,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-53.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la <u>primera</u> tarea a realizar por los docentes para la apropiación del currículum?",
+    "o": [
+      "Ejecutar un diagnóstico escolar.",
+      "Efectuar una contextualización curricular.",
+      "Formalizar el proceso de gestión curricular.",
+      "Realizar un análisis comprensivo del currículum."
+    ]
+  },
+  {
+    "id": "tpq-2024-54",
+    "y": 2024,
+    "n": 54,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-54.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿qué acción de los docentes corresponde a un nivel micro de la gestión curricular?",
+    "o": [
+      "Realizar la contextualización didáctica.",
+      "Definir indicadores de calidad educativa.",
+      "Elaborar planes y programas propios del establecimiento.",
+      "Diseñar proyectos de mejoramiento educativo para el liceo."
+    ]
+  },
+  {
+    "id": "tpq-2024-55",
+    "y": 2024,
+    "n": 55,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-55.webp"],
+    "v": "ok",
+    "s": "Según lo establecido en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿en cuál de las siguientes acciones implementadas por un establecimiento se está aplicando el principio curricular de pertinencia?",
+    "o": [
+      "Priorización de la implementación de determinados módulos del programa siguiendo el PEI.",
+      "Organización de los módulos desde lo más introductorio a lo más cercano al mundo productivo.",
+      "Elaboración de un proyecto de articulación con un centro de formación técnica de nivel superior.",
+      "Análisis de la coherencia entre las demandas de los estudiantes y las necesidades del entorno productivo."
+    ]
+  },
+  {
+    "id": "tpq-2024-56",
+    "y": 2024,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-56.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico</u>.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."]
+  },
+  {
+    "id": "tpq-2024-57",
+    "y": 2024,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-57.webp"],
+    "v": "ok",
+    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
+    "o": [
+      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
+      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
+      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
+      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
+    ]
+  },
+  {
+    "id": "tpq-2024-58",
+    "y": 2024,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-58.webp"],
+    "v": "ok",
+    "s": "Lea el siguiente caso y responda.\nEl docente de una especialidad de EMTP decide trabajar un aprendizaje del módulo común de Emprendimiento y empleabilidad. En clase, comunica a los estudiantes que, reunidos en grupos, deberán elaborar una propuesta para crear una organización sindical. Les indica que será un proyecto que realizarán durante todo un mes, de manera que tendrán tiempo para revisar las normativas correspondientes, consultar a trabajadores sus experiencias al respecto y elaborar una propuesta acorde al contexto laboral que elijan.\nConsiderando el tipo de evidencia que tendrá que obtener el docente del proceso realizado por los estudiantes, ¿cuál sería el instrumento de evaluación más adecuado para aplicar?",
+    "o": [
+      "Entrevista oral.",
+      "Pauta de cotejo.",
+      "Cuestionario escrito.",
+      "Prueba de conocimientos."
+    ]
+  },
+  {
+    "id": "tpq-2024-59",
+    "y": 2024,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-59.webp"],
+    "v": "ok",
+    "s": "Un liceo que imparte distintas especialidades de EMTP, decide realizar consultas al sector productivo local y regional para contextualizar los objetivos de aprendizaje que se plantean en las Bases Curriculares.\nRespecto de la contextualización, ¿cuál es la información que puede aportar el sector productivo en estas consultas?",
+    "o": [
+      "Sobre los recursos de enseñanza que ofrece el entorno productivo del establecimiento.",
+      "Sobre las habilidades que deben desarrollar los estudiantes para ingresar a trabajar en una empresa local.",
+      "Sobre los desafíos que enfrenta la comunidad y a los que los estudiantes pueden aportar con sus conocimientos.",
+      "Sobre el equipamiento que requiere el establecimiento para desarrollar sus procesos de enseñanza aprendizaje."
+    ]
+  },
+  {
+    "id": "tpq-2024-60",
+    "y": 2024,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-pesqueria-tp/q/2024-60.webp"],
+    "v": "ok",
+    "s": "Según las sugerencias establecidas en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál de las siguientes acciones forma parte del análisis didáctico de los módulos?",
+    "o": [
+      "Seleccionar los objetivos genéricos que se vinculan con los aprendizajes esperados a trabajar.",
+      "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar.",
+      "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
+      "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
+    ]
+  }
+]
