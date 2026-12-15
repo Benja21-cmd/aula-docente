@@ -2514,9 +2514,10 @@
     "n": 17,
     "a": "conminucion",
     "m": "i",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2020-17.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: en la reextracción el cobre pasa de la fase orgánica cargada al electrolito pobre, por lo que la alternativa correcta es la A, no la B de la planilla oficial."
   },
   {
     "id": "tme-2020-18",
@@ -3105,9 +3106,10 @@
     "n": 17,
     "a": "conminucion",
     "m": "i",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2021-17.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: en la reextracción el cobre pasa de la fase orgánica cargada al electrolito pobre, por lo que la alternativa correcta es la A, no la B de la planilla oficial."
   },
   {
     "id": "tme-2021-18",
