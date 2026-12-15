@@ -62,6 +62,13 @@ import bancoTripulanteNavesMercantes from "./ebs/tripulante-naves-mercantes-tp/b
 import bancoPesqueria from "./ebs/pesqueria-tp/banco.json";
 import bancoServiciosTurismo from "./ebs/servicios-turismo-tp/banco.json";
 import bancoProgramacion from "./ebs/programacion-tp/banco.json";
+import bancoDeaEspecial from "./ebs/dea-especial/banco.json";
+import bancoDiscapacidadIntelectual from "./ebs/discapacidad-intelectual/banco.json";
+import bancoDiscapacidadAuditiva from "./ebs/discapacidad-auditiva/banco.json";
+import bancoDiscapacidadVisual from "./ebs/discapacidad-visual/banco.json";
+import bancoDiscapacidadMultiple from "./ebs/discapacidad-multiple/banco.json";
+import bancoTelEspecial from "./ebs/tel-especial/banco.json";
+import bancoTeaEspecial from "./ebs/tea-especial/banco.json";
 import bancoVestuario from "./ebs/vestuario-confeccion-textil-tp/banco.json";
 
 type Banco = { id: string; c: number }[];
@@ -318,6 +325,34 @@ const explicacionesProgramacion = import.meta.glob<Record<string, string>>(
   "./ebs/programacion-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
+const explicacionesDeaEspecial = import.meta.glob<Record<string, string>>(
+  "./ebs/dea-especial/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesDiscapacidadIntelectual = import.meta.glob<Record<string, string>>(
+  "./ebs/discapacidad-intelectual/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesDiscapacidadAuditiva = import.meta.glob<Record<string, string>>(
+  "./ebs/discapacidad-auditiva/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesDiscapacidadVisual = import.meta.glob<Record<string, string>>(
+  "./ebs/discapacidad-visual/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesDiscapacidadMultiple = import.meta.glob<Record<string, string>>(
+  "./ebs/discapacidad-multiple/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesTelEspecial = import.meta.glob<Record<string, string>>(
+  "./ebs/tel-especial/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesTeaEspecial = import.meta.glob<Record<string, string>>(
+  "./ebs/tea-especial/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 const explicacionesVestuario = import.meta.glob<Record<string, string>>(
   "./ebs/vestuario-confeccion-textil-tp/explicaciones/*.json",
   { eager: true, import: "default" },
@@ -416,6 +451,29 @@ revisar(
   explicacionesOperacionesPortuarias,
 );
 revisar("Explicaciones Programación TP", bancoProgramacion as Banco, explicacionesProgramacion);
+revisar("Explicaciones DeaEspecial", bancoDeaEspecial as Banco, explicacionesDeaEspecial);
+revisar(
+  "Explicaciones DiscapacidadIntelectual",
+  bancoDiscapacidadIntelectual as Banco,
+  explicacionesDiscapacidadIntelectual,
+);
+revisar(
+  "Explicaciones DiscapacidadAuditiva",
+  bancoDiscapacidadAuditiva as Banco,
+  explicacionesDiscapacidadAuditiva,
+);
+revisar(
+  "Explicaciones DiscapacidadVisual",
+  bancoDiscapacidadVisual as Banco,
+  explicacionesDiscapacidadVisual,
+);
+revisar(
+  "Explicaciones DiscapacidadMultiple",
+  bancoDiscapacidadMultiple as Banco,
+  explicacionesDiscapacidadMultiple,
+);
+revisar("Explicaciones TelEspecial", bancoTelEspecial as Banco, explicacionesTelEspecial);
+revisar("Explicaciones TeaEspecial", bancoTeaEspecial as Banco, explicacionesTeaEspecial);
 revisar(
   "Explicaciones Tripulante de Naves Mercantes TP",
   bancoTripulanteNavesMercantes as Banco,

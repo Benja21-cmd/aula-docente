@@ -246,7 +246,7 @@ export const EBS: EbsInfo[] = [
     id: "dea-especial",
     slug: "dea-especial",
     prefijo: "edd",
-    explicaciones: false,
+    explicaciones: true,
   },
   {
     id: "discapacidad-intelectual",

@@ -6999,7 +6999,8 @@
   "n": 28,
   "a": "estrategias",
   "m": "h",
-  "c": 2,
+  "c": 3,
+  "obs": "DeProfe cambió esta respuesta: en la planilla oficial figura la C, pero el estudiante resuelve 2/5 + 6/b como 8/(5+b), es decir, suma numeradores y denominadores como si fueran números naturales, lo que corresponde a la D.",
   "img": [
    "/ecep/eb-dea-especial/q/2024-28.webp"
   ],
