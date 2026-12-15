@@ -42,6 +42,7 @@ import bancoElectronica from "./ebs/electronica-tp/banco.json";
 import bancoContabilidad from "./ebs/contabilidad-tp/banco.json";
 import bancoAtencionParvulos from "./ebs/atencion-parvulos-tp/banco.json";
 import bancoConectividadRedes from "./ebs/conectividad-redes-tp/banco.json";
+import bancoConstruccionesMetalicas from "./ebs/construcciones-metalicas-tp/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -217,6 +218,10 @@ const explicacionesConectividadRedes = import.meta.glob<Record<string, string>>(
   "./ebs/conectividad-redes-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
+const explicacionesConstruccionesMetalicas = import.meta.glob<Record<string, string>>(
+  "./ebs/construcciones-metalicas-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 
 const LETRAS = "ABCD";
 const SECCIONES = [
@@ -291,6 +296,11 @@ revisar(
   "Explicaciones Conectividad y Redes TP",
   bancoConectividadRedes as Banco,
   explicacionesConectividadRedes,
+);
+revisar(
+  "Explicaciones Construcciones Metálicas TP",
+  bancoConstruccionesMetalicas as Banco,
+  explicacionesConstruccionesMetalicas,
 );
 
 revisar("Explicaciones RRHH", bancoRrhh as Banco, explicacionesRrhh);
@@ -654,6 +664,29 @@ describe("Cobertura Conectividad y Redes TP", () => {
     Object.values(explicacionesConectividadRedes).flatMap((m) => Object.keys(m)),
   );
   const preguntas = bancoConectividadRedes as { id: string; m: string; s?: string; o?: string[] }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+describe("Cobertura Construcciones Metálicas TP", () => {
+  const ids = new Set(
+    Object.values(explicacionesConstruccionesMetalicas).flatMap((m) => Object.keys(m)),
+  );
+  const preguntas = bancoConstruccionesMetalicas as {
+    id: string;
+    m: string;
+    s?: string;
+    o?: string[];
+  }[];
 
   it("toda pregunta tiene su explicación pedagógica", () => {
     expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
