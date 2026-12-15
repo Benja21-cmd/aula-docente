@@ -288,7 +288,7 @@ export const EBS: EbsInfo[] = [
     id: "tea-especial",
     slug: "tea-especial",
     prefijo: "eds",
-    explicaciones: false,
+    explicaciones: true,
   },
   {
     id: "servicios-hoteleria-tp",
