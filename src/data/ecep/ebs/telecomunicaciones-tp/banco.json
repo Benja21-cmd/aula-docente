@@ -1742,5 +1742,605 @@
       "El sector productivo.",
       "La competencia y sus dimensiones."
     ]
+  },
+  {
+    "id": "tte-2019-01",
+    "y": 2019,
+    "n": 1,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-01.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-02",
+    "y": 2019,
+    "n": 2,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-02.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-03",
+    "y": 2019,
+    "n": 3,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-03.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-04",
+    "y": 2019,
+    "n": 4,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-04.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-05",
+    "y": 2019,
+    "n": 5,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-05.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-06",
+    "y": 2019,
+    "n": 6,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-06.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-07",
+    "y": 2019,
+    "n": 7,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-07.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-08",
+    "y": 2019,
+    "n": 8,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-08.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-09",
+    "y": 2019,
+    "n": 9,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-09.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-10",
+    "y": 2019,
+    "n": 10,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-10.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-11",
+    "y": 2019,
+    "n": 11,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-11.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-12",
+    "y": 2019,
+    "n": 12,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-12.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-13",
+    "y": 2019,
+    "n": 13,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-13.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-14",
+    "y": 2019,
+    "n": 14,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-14.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-15",
+    "y": 2019,
+    "n": 15,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-15.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-16",
+    "y": 2019,
+    "n": 16,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-16.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-17",
+    "y": 2019,
+    "n": 17,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-17.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-18",
+    "y": 2019,
+    "n": 18,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-18.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-19",
+    "y": 2019,
+    "n": 19,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-19.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-20",
+    "y": 2019,
+    "n": 20,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-20.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-21",
+    "y": 2019,
+    "n": 21,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-21.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-22",
+    "y": 2019,
+    "n": 22,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-22.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-23",
+    "y": 2019,
+    "n": 23,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-23.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-24",
+    "y": 2019,
+    "n": 24,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-24.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-25",
+    "y": 2019,
+    "n": 25,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-25.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-26",
+    "y": 2019,
+    "n": 26,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-26.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-27",
+    "y": 2019,
+    "n": 27,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-27.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-28",
+    "y": 2019,
+    "n": 28,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-28.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-29",
+    "y": 2019,
+    "n": 29,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-29.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-30",
+    "y": 2019,
+    "n": 30,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-30.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-31",
+    "y": 2019,
+    "n": 31,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-31.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-32",
+    "y": 2019,
+    "n": 32,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-32.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-33",
+    "y": 2019,
+    "n": 33,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-33.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-34",
+    "y": 2019,
+    "n": 34,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-34.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-35",
+    "y": 2019,
+    "n": 35,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-35.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-36",
+    "y": 2019,
+    "n": 36,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-36.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-37",
+    "y": 2019,
+    "n": 37,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-37.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-38",
+    "y": 2019,
+    "n": 38,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-38.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-39",
+    "y": 2019,
+    "n": 39,
+    "a": "instalacion-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-39.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-40",
+    "y": 2019,
+    "n": 40,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-40.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-41",
+    "y": 2019,
+    "n": 41,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-41.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-42",
+    "y": 2019,
+    "n": 42,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-42.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-43",
+    "y": 2019,
+    "n": 43,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-43.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-44",
+    "y": 2019,
+    "n": 44,
+    "a": "operacion-sistemas",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-44.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-45",
+    "y": 2019,
+    "n": 45,
+    "a": "mantenimiento-redes",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-45.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-46",
+    "y": 2019,
+    "n": 46,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-46.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-47",
+    "y": 2019,
+    "n": 47,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-47.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-48",
+    "y": 2019,
+    "n": 48,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-48.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-49",
+    "y": 2019,
+    "n": 49,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-49.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-50",
+    "y": 2019,
+    "n": 50,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-50.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-51",
+    "y": 2019,
+    "n": 51,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-51.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-52",
+    "y": 2019,
+    "n": 52,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-52.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-53",
+    "y": 2019,
+    "n": 53,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-53.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-54",
+    "y": 2019,
+    "n": 54,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-54.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-55",
+    "y": 2019,
+    "n": 55,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-55.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-56",
+    "y": 2019,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-56.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-57",
+    "y": 2019,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-57.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-58",
+    "y": 2019,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-58.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-59",
+    "y": 2019,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-59.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tte-2019-60",
+    "y": 2019,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-60.webp"],
+    "v": "ok"
   }
 ]

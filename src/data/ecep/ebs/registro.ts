@@ -276,7 +276,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "tte",
     explicaciones: false,
     avisoPruebas:
-      "Por ahora están cargadas las pruebas 2017 y 2018. El resto de los años (2019 a 2022 y 2024; no hay prueba 2023) se agregará más adelante.",
+      "Por ahora están cargadas las pruebas 2017 a 2019. El resto de los años (2020 a 2022 y 2024; no hay prueba 2023) se agregará más adelante.",
   },
   {
     id: "tea-especial",

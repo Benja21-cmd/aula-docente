@@ -63,7 +63,7 @@ describe("Specialty content", () => {
           : prefijo === "mae" || prefijo === "ttn"
             ? 2021
             : prefijo === "tte"
-              ? 2018 // Telecomunicaciones: años restantes en carga progresiva.
+              ? 2019 // Telecomunicaciones: años restantes en carga progresiva.
               : prefijo === "tmo"
                 ? 2023 // Montaje Industrial solo cuenta con pruebas oficiales hasta el año 2023.
                 : prefijo === "agpe"
