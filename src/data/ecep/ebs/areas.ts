@@ -5778,3 +5778,197 @@ AREAS_EBS["pesqueria-tp"] = [
     ],
   },
 ];
+
+/** Ejes de Servicios de Turismo (Educación Media Técnico Profesional): dominios del temario oficial 2026 del CPEIP. */
+AREAS_EBS["servicios-turismo-tp"] = [
+  {
+    id: "institucionalidad-turistica",
+    nombre: "Institucionalidad turística",
+    corto: "Institucionalidad",
+    descripcion:
+      "Política nacional de turismo, organismos públicos y privados del sector y principales datos de la industria turística en Chile.",
+    hue: 250,
+    icono: "landmark",
+    temario: [
+      {
+        titulo: "Dominio 1.1 · Política nacional en turismo y organismos",
+        items: [
+          "Identificar conceptos utilizados institucionalmente en Chile en el ámbito del turismo (SNASP, UNESCO, Subsecretaría de Turismo, Consejo de Monumentos Nacionales, entre otros).",
+          "Identificar aspectos señalados como contexto y/o actores relevantes del turismo en Chile, descritos en la Estrategia Nacional de Turismo 2030.",
+          "Identificar aspectos relevantes de los componentes estratégicos para el desarrollo del turismo en Chile, señalados en la Estrategia Nacional de Turismo 2030.",
+          "Identificar características y/o perfiles de la demanda turística que se encuentran asociados a la oferta a nivel nacional, presentadas en diversas fuentes (informes estadísticos, SERNATUR, entre otros).",
+          "Identificar la función de organismos públicos y privados en turismo relevantes a nivel nacional.",
+          "Reconocer información relevante y actualizada sobre la industria turística nacional, reportada por instituciones gubernamentales (Ley 20.423; Subsecretaría de Turismo; Sernatur, entre otras).",
+          "Reconocer información relevante y actualizada sobre la industria turística nacional, reportada por instituciones gremiales u organismos internacionales (OMT, ACHET, ACHITUR, entre otras).",
+          "Reconocer las contribuciones de la Estrategia Nacional de Turismo 2030 a los objetivos de la Agenda de Desarrollo Sostenible 2030 de la ONU.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "atencion-turistica",
+    nombre: "Atención turística",
+    corto: "Atención al turista",
+    descripcion:
+      "Estrategias de atención, gestión de quejas y manejo de situaciones especiales con turistas y clientes de servicios turísticos.",
+    hue: 15,
+    icono: "users",
+    temario: [
+      {
+        titulo: "Dominio 2.1 · Estrategias de atención al turista",
+        items: [
+          "Reconocer acciones que favorecen la satisfacción del turista, considerando las necesidades del turista y las características de la situación.",
+          "Reconocer acciones y/o pasos utilizados en la gestión de quejas de turistas, considerando las características de la situación.",
+          "Reconocer conceptos relativos a la atención de clientes, los asociados a comunicación, satisfacción, entre otros.",
+          "Reconocer acciones para atender turistas difíciles, que favorecen un adecuado manejo de la situación.",
+          "Reconocer acciones propias de la atención turística, que favorecen un adecuado manejo de situaciones especiales.",
+          "Describir acciones y/o pasos para la satisfacción de turistas y/o resolución de quejas, según una situación determinada.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "sistemas-reserva",
+    nombre: "Sistemas de reserva",
+    corto: "Reservas",
+    descripcion:
+      "Codificación IATA, interpretación de itinerarios y cálculo de cobros por servicios en sistemas de reserva como Amadeus y Sabre.",
+    hue: 200,
+    icono: "barcode",
+    temario: [
+      {
+        titulo: "Dominio 3.1 · Sistemas de reserva",
+        items: [
+          "Interpretar la codificación de acuerdo con la normativa IATA nacional e internacional y el alfabeto aeronáutico presentes en software de reserva (por ejemplo, ciudades, destinos, líneas aéreas, aeropuertos, etc.).",
+          "Seleccionar servicios según los requerimientos de un cliente (itinerario, costos, diferencias horarias).",
+          "Calcular cobros por servicios según condiciones de pago, aplicando conversión de monedas.",
+          "Interpretar codificación común entre Amadeus y Sabre para dar respuesta a solicitudes de clientes.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "productos-turisticos",
+    nombre: "Productos turísticos",
+    corto: "Productos turísticos",
+    descripcion:
+      "Requisitos de agencias de viajes y tour operadores, tipos de alojamiento, destinos y rutas turísticas de Chile, y diseño y comercialización de productos turísticos sustentables.",
+    hue: 95,
+    icono: "compass",
+    temario: [
+      {
+        titulo: "Dominio 3.2 · Productos turísticos",
+        items: [
+          "Identificar requisitos para agencias de viajes señalados en la NCh 3068.",
+          "Identificar requisitos para tour operadores señalados en la NCh 3067.",
+          "Identificar características de diferentes tipos de alojamientos turísticos señalados en la NCh 2760.",
+          "Identificar destinos turísticos y/o rutas turísticas relevantes en regiones de Chile (de acuerdo con instituciones tales como SNASP, UNESCO, Consejo de Monumentos Nacionales, Subsecretaría de Turismo, entre otros).",
+          "Reconocer destinos turísticos y/o rutas turísticas relevantes para la actividad turística de intereses especiales.",
+          "Reconocer características (geográficas, culturales, históricas u otras) usadas para describir una región, zona, territorio, atractivos, entre otras, entre las regiones de Chile.",
+          "Identificar componentes de un producto turístico.",
+          "Seleccionar productos turísticos basados en criterios de sustentabilidad (orientado por el Manual de buenas prácticas del sector turístico).",
+          "Identificar características, pasos, métodos o criterios aplicables a la elaboración, comercialización, implementación o evaluación de un producto turístico.",
+          "Identificar aspectos, criterios y/o etapas para certificarse con el sello de Turismo Sustentable, Sello S, y con el sello de Calidad Turística, Sello Q.",
+          "Describir conceptos o nociones utilizadas para el desarrollo de productos turísticos asociados a su comercialización.",
+          "Calcular el valor final de un producto turístico, considerando impuestos y ganancia esperada.",
+          "Explicar la elaboración, comercialización o implementación de un producto turístico.",
+          "Identificar requisitos para el diseño, comerciales y de marketing de productos turísticos según la NCh 3067/3068.",
+          "Identificar errores en la elaboración, comercialización, implementación o evaluación de un producto turístico.",
+          "Aplicar el Código de ética de turismo de la OMT a situaciones de producción, comercialización y/o implementación de productos turísticos.",
+          "Interpretar estadísticas turísticas para la elaboración de un producto.",
+          "Relacionar buenas prácticas asociadas a la sustentabilidad turística, contenidas en una descripción de una situación turística (oferta de programas, traslados, atención a consultas, guía a turistas, entre otras).",
+        ],
+      },
+    ],
+  },
+  {
+    id: "acompanamiento-turistico",
+    nombre: "Acompañamiento turístico",
+    corto: "Acompañamiento",
+    descripcion:
+      "Guiado de grupos turísticos en contextos urbanos y naturales, y seguridad, prevención de riesgos y primeros auxilios durante el tour.",
+    hue: 350,
+    icono: "shield",
+    temario: [
+      {
+        titulo: "Dominio 4.1 · Guía de grupos turísticos",
+        items: [
+          "Identificar requisitos de certificación de guías de turismo contenidos en la NCh 2961 y/o 3092.",
+          "Identificar acciones para guiar grupos de turistas en contextos urbanos de acuerdo con el propósito del tour.",
+          "Interpretar simbología turística, mapas o planos, para el guiado de grupos.",
+          "Identificar acciones para guiar grupos de turistas en contextos naturales o rurales de acuerdo con el propósito del tour, incluidos el turismo-aventura y actividades asociadas.",
+          "Identificar requisitos y/o criterios de competencia de certificación de guías de turismo contenidos en la NCh 2950.",
+          "Identificar contenidos abordados en los anexos de la NCh 2950.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.2 · Seguridad y prevención de riesgos",
+        items: [
+          "Identificar medidas de seguridad para el guiado de grupos turísticos, considerando el contexto.",
+          "Identificar riesgos asociados a actividades turísticas específicas (tales como turismo aventura, deportes extremos, trekking u otras).",
+          "Identificar protocolos o acciones para abordar situaciones de emergencia.",
+          "Reconocer acciones a realizar para el manejo de imprevistos (conocimientos sobre activación de seguros de viajes, robo, pérdida de documentos, entre otros).",
+          "Identificar la correcta aplicación de primeros auxilios dada la situación a atender.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "ingles-turismo",
+    nombre: "Inglés para el turismo",
+    corto: "Inglés",
+    descripcion:
+      "Traducción y selección de frases en inglés para interactuar con turistas e informar sobre servicios, productos y operadores turísticos.",
+    hue: 190,
+    icono: "book",
+    temario: [
+      {
+        titulo: "Dominio 5.1 · Interacciones con el turista",
+        items: [
+          "Traducir solicitudes básicas en inglés asociadas a la atención de turistas a partir de palabras o frases.",
+          "Seleccionar frases en inglés que informen a clientes sobre los servicios y/o productos turísticos, hoteles o aeropuertos.",
+          "Seleccionar frases en inglés para responder solicitudes de información turística realizadas en el mismo idioma (tal como la ubicación o descripción de atractivos y actividades, entre otros).",
+          "Traducir documentos en inglés para la comunicación con operadores turísticos.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "genericas",
+    nombre: "Competencias genéricas",
+    corto: "Genéricas",
+    descripcion:
+      "Sustentabilidad ambiental, disposición al trabajo y uso de tecnologías de la información y la comunicación en la especialidad de Servicios de Turismo.",
+    hue: 80,
+    icono: "coins",
+    temario: [
+      {
+        titulo:
+          "Dominio 6.1 · Sustentabilidad ambiental en la especialidad de Servicios de Turismo",
+        items: [
+          "Identificar principios y conceptos relativos a eficiencia energética y su aplicación en contextos laborales de su especialidad.",
+          "Identificar ejemplos de uso eficiente de recursos y materias primas en situaciones laborales de su especialidad.",
+          "Identificar buenas prácticas en el manejo de desechos y residuos en contextos laborales, evaluando el cumplimiento de protocolos y normativa ambiental, en la especialidad.",
+          "Reconocer prácticas sustentables en el contexto laboral de su especialidad y el impacto de su trabajo en el ámbito social y económico de su localidad.",
+        ],
+      },
+      {
+        titulo: "Dominio 6.2 · Disposición al trabajo en la especialidad de Servicios de Turismo",
+        items: [
+          "Seleccionar acciones para orientar a sus estudiantes en el desarrollo de tareas prolijas y el cumplimiento de estándares de calidad en procesos propios de contextos laborales de la especialidad, de acuerdo con manuales, protocolos, orientaciones, normativas, legislación y otras fuentes pertinentes.",
+          "Identificar oportunidades de trabajo en equipo en contextos laborales que favorecen tareas, procesos, procedimientos o productos de su especialidad.",
+          "Identificar problemas que pueden tener sus estudiantes, en contextos laborales y productivos pertinentes a las funciones de la especialidad, orientando la búsqueda de alternativas o soluciones para resolverlos.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 6.3 · Uso de tecnologías de la Información y Comunicación-TIC en la especialidad Servicios de Turismo",
+        items: [
+          "Seleccionar diversas herramientas tecnológicas pertinentes al objetivo de aprendizaje técnico en contextos laborales de su especialidad.",
+          "Seleccionar herramientas de colaboración y comunicación en línea, de acuerdo con el propósito definido, como coordinar el trabajo en equipo, intercambiar ideas, ejercitar, modelar actividades propias de contextos laborales, en la enseñanza-aprendizaje de su especialidad.",
+        ],
+      },
+    ],
+  },
+  ENSENANZA("Servicios de Turismo"),
+];

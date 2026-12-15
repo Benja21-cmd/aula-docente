@@ -594,4 +594,13 @@ export const SPECIALTIES: Specialty[] = [
     active: true,
     resumen: { preguntas: 60, desde: 2024, hasta: 2024, ejes: 5 },
   },
+  {
+    id: "servicios-turismo-tp",
+    name: "Servicios de Turismo",
+    short: "Turismo",
+    level: "Liceo Técnico Profesional",
+    nivel: "tp",
+    active: true,
+    resumen: { preguntas: 60, desde: 2017, hasta: 2017, ejes: 8 },
+  },
 ];

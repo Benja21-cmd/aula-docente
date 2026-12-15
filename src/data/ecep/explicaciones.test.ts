@@ -52,6 +52,7 @@ import bancoMontajeIndustrial from "./ebs/montaje-industrial-tp/banco.json";
 import bancoOperacionesPortuarias from "./ebs/operaciones-portuarias-tp/banco.json";
 import bancoTripulanteNavesMercantes from "./ebs/tripulante-naves-mercantes-tp/banco.json";
 import bancoPesqueria from "./ebs/pesqueria-tp/banco.json";
+import bancoServiciosTurismo from "./ebs/servicios-turismo-tp/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -267,6 +268,10 @@ const explicacionesPesqueria = import.meta.glob<Record<string, string>>(
   "./ebs/pesqueria-tp/explicaciones/*.json",
   { eager: true, import: "default" },
 );
+const explicacionesServiciosTurismo = import.meta.glob<Record<string, string>>(
+  "./ebs/servicios-turismo-tp/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 
 const LETRAS = "ABCD";
 const SECCIONES = [
@@ -380,6 +385,11 @@ revisar(
 );
 revisar("Explicaciones Construcción TP", bancoConstruccion as Banco, explicacionesConstruccion);
 revisar("Explicaciones Pesquería TP", bancoPesqueria as Banco, explicacionesPesqueria);
+revisar(
+  "Explicaciones Servicios de Turismo TP",
+  bancoServiciosTurismo as Banco,
+  explicacionesServiciosTurismo,
+);
 
 revisar("Explicaciones RRHH", bancoRrhh as Banco, explicacionesRrhh);
 revisar("Explicaciones Lengua y Literatura", bancoLyl as Banco, explicacionesLyl);

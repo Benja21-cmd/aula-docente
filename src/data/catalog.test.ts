@@ -72,7 +72,9 @@ describe("Specialty content", () => {
                     ? 2023 // Montaje Industrial solo cuenta con pruebas oficiales hasta el año 2023.
                     : prefijo === "tdt"
                       ? 2020 // Dibujo Técnico: años restantes en carga progresiva.
-                      : 2024,
+                      : prefijo === "tst"
+                        ? 2017 // Servicios de Turismo: años restantes en carga progresiva.
+                        : 2024,
       );
       expect(c.specialty?.resumen).toEqual({
         preguntas: c.puntuables.length,
