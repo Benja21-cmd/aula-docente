@@ -136,6 +136,22 @@ export const EBS: EbsInfo[] = [
     avisoPruebas:
       "Están cargadas las pruebas de 2017 a 2023 (la de 2023 tiene solo 42 preguntas oficiales, no 60). Falta 2024: el material entregado no incluye su planilla de claves. Faltan las explicaciones paso a paso, que se agregarán más adelante.",
   },
+  {
+    id: "asistencia-geologia-tp",
+    slug: "asistencia-geologia-tp",
+    prefijo: "asge",
+    explicaciones: false,
+    avisoPruebas:
+      "Están cargadas las pruebas de 2017 a 2024 (las de 2022 y 2023 tienen solo 42 preguntas oficiales, no 60). Faltan las explicaciones paso a paso, que se agregarán más adelante.",
+  },
+  {
+    id: "atencion-enfermeria-tp",
+    slug: "atencion-enfermeria-tp",
+    prefijo: "aten",
+    explicaciones: false,
+    avisoPruebas:
+      "Están cargadas las pruebas de 2017 a 2024 (las de 2022 y 2023 tienen solo 42 preguntas oficiales, no 60). Faltan las explicaciones paso a paso, que se agregarán más adelante.",
+  },
   { id: "lenguaje-basica", slug: "lenguaje", prefijo: "ebl", explicaciones: true },
   { id: "matematica-basica", slug: "matematica", prefijo: "ebm", explicaciones: true },
   { id: "ciencias-basica", slug: "ciencias", prefijo: "ebc", explicaciones: true },

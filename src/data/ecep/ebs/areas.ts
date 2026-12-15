@@ -5371,6 +5371,464 @@ AREAS_EBS["agropecuaria-pecuaria-tp"] = [
   },
 ];
 
+/** Ejes de Asistencia en Geología (Educación Media Técnico Profesional): dominios del temario oficial 2026 del CPEIP. */
+AREAS_EBS["asistencia-geologia-tp"] = [
+  {
+    id: "campamentos-exploracion",
+    nombre: "Exploración minera e instalación de campamentos geológicos",
+    corto: "Campamentos",
+    descripcion:
+      "Instalación y mantención de campamentos geológicos, equipos e instrumentos de exploración, y lectura de mapas geológicos y topográficos.",
+    hue: 30,
+    icono: "compass",
+    temario: [
+      {
+        titulo: "Dominio 1.1 · Campamentos geológicos",
+        items: [
+          "Reconocer conceptos básicos asociados a geografía, clima, topografía y/o las características sociales que se relacionan a la instalación de campamentos.",
+          "Identificar las disposiciones legales que regulan la instalación de un campamento geológico, asociadas a protección de medio ambiente, pueblos originarios.",
+          "Interpretar las condiciones topográficas y geográficas de una zona representadas en planos o mapas para el diseño y/o instalación de un campamento.",
+          "Determinar la ubicación del campamento considerando las características topográficas y geográficas de una zona, cumpliendo con las disposiciones de seguridad y legales si corresponde.",
+          "Determinar el diseño y/o disposición del campamento y sus instalaciones, de acuerdo con las características del terreno, requerimientos u otras características relevantes.",
+          "Reconocer los factores de riesgo que es necesario considerar para la habilitación de un campamento geológico.",
+          "Reconocer condiciones de peligro o riesgo que pueden afectar al personal de un campamento, dadas las características de sus instalaciones (distribución de espacios, disposición de materiales u otras características relevantes).",
+          "Identificar procedimientos, requisitos o condiciones para la habilitación de un campamento geológico, de acuerdo con disposiciones de seguridad, sanitarias, medio ambientales, entre otras, establecidas por la normativa vigente.",
+          "Identificar los procedimientos legales para la obtención de permisos, notificaciones u otra acción necesaria para la instalación de campamentos geológicos.",
+          "Seleccionar requerimientos y/o características de un campamento, como recursos, equipamiento, medios de transporte requeridos u otros, de acuerdo con las condiciones y/o objetivo del proyecto (ubicación, personal, labores a realizar u otros).",
+        ],
+      },
+      {
+        titulo: "Dominio 1.2 · Equipos e instrumentos de exploración",
+        items: [
+          "Identificar equipos, herramientas e instrumentos utilizados en el proceso de exploración geológica.",
+          "Identificar los procedimientos de trabajo de los principales equipos, herramientas e instrumentos utilizados para la exploración geológica.",
+          "Seleccionar los equipos, herramientas e instrumentos necesarios para realizar el proceso de exploración, según lo requerido en cada proyecto.",
+          "Reconocer los índices operacionales asociados a los equipos, herramientas e instrumentos utilizados en el proceso de exploración geológica.",
+          "Evaluar los requerimientos de mantención de los equipos, herramientas e instrumentos utilizados en el proceso de exploración geológica, de acuerdo con índices operacionales, factores humanos, de la operación, entre otros.",
+          "Identificar procedimientos para el transporte, instalación y operación de equipos utilizados en campañas de exploración (por ejemplo, equipos geofísicos, generadores y de comunicación, entre otros).",
+        ],
+      },
+      {
+        titulo: "Dominio 1.3 · Mapas geológicos y topográficos",
+        items: [
+          "Identificar los procedimientos a realizar en el levantamiento de datos para la elaboración de mapas geológicos.",
+          "Identificar los conceptos asociados a la elaboración e interpretación de un mapa geológico.",
+          "Aplicar la información obtenida de levantamientos en terreno (como imágenes, descripciones u otras) y/o la interpretación de planos topográficos y mapas geológicos para orientar la toma de decisiones, según lo requerido en cada proyecto.",
+          "Identificar errores y/o soluciones en la representación realizada en planos y/o mapas geológicos o topográficos.",
+          "Analizar información obtenida de levantamientos en terreno (descripciones, imágenes, mediciones u otras) para su representación en planos y mapas.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "sondajes-rocas",
+    nombre: "Sondajes y clasificación de rocas y minerales",
+    corto: "Sondajes",
+    descripcion:
+      "Clasificación de rocas y minerales, y equipamiento utilizado en sondajes geológicos.",
+    hue: 210,
+    icono: "wrench",
+    temario: [
+      {
+        titulo: "Dominio 2.1 · Clasificación de rocas y minerales",
+        items: [
+          "Identificar los conceptos, modelos o fenómenos básicos asociados a la formación de rocas y minerales.",
+          "Identificar las principales características diagnósticas (físicas y químicas) de los minerales, tales como color, hábito, dureza, brillo, exfoliación, entre otras.",
+          "Distinguir los procesos mecánicos de ruptura de distintos tipos de rocas.",
+          "Clasificar distintas muestras geológicas según sus características diagnósticas (físicas, químicas u otras de relevancia).",
+          "Identificar criterios o procedimientos para determinar el porcentaje de minerales de una roca.",
+        ],
+      },
+      {
+        titulo: "Dominio 2.2 · Equipamientos para sondajes",
+        items: [
+          "Reconocer distintos tipos de mallas de sondajes.",
+          "Seleccionar la malla de sondaje más idónea, según el lugar que se sondeará, las características litológicas del lugar, entre otras.",
+          "Identificar los equipos, herramientas e instrumentos necesarios para realizar sondajes con recuperación de detritus y de testigos, y sus principales características, partes, entre otras.",
+          "Interpretar información técnica (parámetros de funcionamiento, esquemas o diagramas, ficha técnica, u otra) de equipos, herramientas e instrumentos necesarios para realizar sondajes.",
+          "Identificar los procedimientos de operación de equipos utilizados en los sondajes con recuperación de detritus y/o de testigos.",
+          "Determinar índices operacionales asociados a los equipos utilizados para el proceso de sondaje, evaluando los requerimientos de mantención.",
+          "Identificar los procesos asociados a la ejecución del sondaje, considerando el tipo de perforación, la longitud del sondaje, las tasas de avance establecidas en el informe geológico, según el objetivo de la exploración.",
+          "Seleccionar equipos de sondaje según los estudios geológicos que posee el macizo rocoso.",
+          "Analizar las condiciones del terreno y de los equipos, para evitar riesgos de accidentes en la ejecución del sondaje.",
+          "Identificar consideraciones legales para tener en cuenta en la ejecución de procedimientos de sondaje, por ejemplo, de prevención de riesgos, medio ambientales, sociales u otras.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "muestreo-registros",
+    nombre: "Muestreo y registros geológicos",
+    corto: "Muestreo",
+    descripcion:
+      "Técnicas, herramientas e instrumentos de muestreo geológico, y registro y transferencia de información geológica.",
+    hue: 150,
+    icono: "clipboard",
+    temario: [
+      {
+        titulo: "Dominio 3.1 · Técnicas de muestreo geológico",
+        items: [
+          "Identificar los conceptos, modelos o fenómenos básicos sobre muestreo de rocas y acuíferos.",
+          "Identificar las distintas técnicas de muestreo de rocas y acuíferos, de acuerdo con su propósito, procedimientos, herramienta u otras características relevantes.",
+          "Determinar los procedimientos y técnicas de muestreo, según las condiciones del área a muestrear, requerimientos u otras características relevantes a considerar.",
+          "Identificar riesgos, procedimientos y/o normas de seguridad aplicables a los procedimientos y técnicas de muestreo geológico.",
+          "Identificar efectos en los resultados de muestreos, producidos por errores o fallas en los procedimientos, técnicas y manipulaciones en el muestreo geológico.",
+        ],
+      },
+      {
+        titulo: "Dominio 3.2 · Herramientas, equipos e instrumentos de muestreo geológicos",
+        items: [
+          "Seleccionar los instrumentos, herramientas y/o equipos de muestreo de acuerdo con la operación a realizar, su objetivo, áreas de muestreo, entre otros.",
+          "Identificar los procedimientos, tareas a realizar o criterios para acondicionar una zona de muestreo, de acuerdo con las características del terreno, objetivos u otras características relevantes a considerar.",
+          "Identificar procedimientos de trabajo de los equipos, herramientas e instrumentos utilizados en el muestreo geológico.",
+          "Identificar errores en los procedimientos, técnicas y manipulaciones en el muestreo geológico.",
+        ],
+      },
+      {
+        titulo: "Dominio 3.3 · Registro y transferencia de información geológica",
+        items: [
+          "Identificar los procedimientos para el etiquetado y almacenaje de las muestras, considerando protocolos y códigos del muestreo.",
+          "Identificar muestras geológicas representativas útiles para diferentes propósitos (reconocer fallas, mineralización, de resistencia u otras), mediante imágenes, representaciones o descripciones.",
+          "Aplicar criterios para organizar información extraída de muestras y testigos de acuerdo con los requerimientos del informe geológico.",
+          "Identificar funcionalidad de equipos y/o aplicaciones utilizadas en labores de registro de información en campañas de exploración geológica.",
+          "Identificar procedimientos, características o criterios para la obtención de información sobre muestras geológicas.",
+          "Identificar procedimientos y/o criterios para el manejo de información obtenida de muestras geológicas.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "genericas",
+    nombre: "Competencias genéricas",
+    corto: "Genéricas",
+    descripcion:
+      "Sustentabilidad ambiental, disposición al trabajo y uso de TIC en la especialidad de Asistencia en Geología.",
+    hue: 60,
+    icono: "shield",
+    temario: [
+      {
+        titulo:
+          "Dominio 4.1 · Sustentabilidad ambiental en la especialidad de Asistencia en Geología",
+        items: [
+          "Identificar principios y conceptos relativos a eficiencia energética y su aplicación en contextos laborales de su especialidad.",
+          "Identificar ejemplos de uso eficiente de recursos y materias primas en situaciones laborales de su especialidad.",
+          "Identificar buenas prácticas en el manejo de desechos y residuos en contextos laborales, evaluando el cumplimiento de protocolos y normativa ambiental, en la especialidad.",
+          "Reconocer prácticas sustentables en el contexto laboral de su especialidad y el impacto de su trabajo en el ámbito social y económico de su localidad.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.2 · Disposición al trabajo en la especialidad de Asistencia en Geología",
+        items: [
+          "Seleccionar acciones para orientar a sus estudiantes en el desarrollo de tareas prolijas y el cumplimiento de estándares de calidad en procesos propios de contextos laborales de la especialidad, de acuerdo con manuales, protocolos, orientaciones, normativas, legislación y otras fuentes pertinentes.",
+          "Identificar oportunidades de trabajo en equipo en contextos laborales que favorecen tareas, procesos, procedimientos o productos de su especialidad.",
+          "Identificar problemas que pueden tener sus estudiantes, en contextos laborales y productivos pertinentes a las funciones de la especialidad, orientando la búsqueda de alternativas o soluciones para resolverlos.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 4.3 · Uso de Tecnologías de la Información y la Comunicación-TIC en la especialidad de Asistencia en Geología",
+        items: [
+          "Seleccionar diversas herramientas tecnológicas pertinentes al objetivo de aprendizaje técnico en contextos laborales de su especialidad.",
+          "Seleccionar herramientas de colaboración y comunicación en línea, de acuerdo con el propósito definido, como coordinar el trabajo en equipo, intercambiar ideas, ejercitar, modelar actividades propias de contextos laborales, en la enseñanza-aprendizaje de su especialidad.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "ensenanza",
+    nombre: "Enseñanza-aprendizaje y currículum",
+    corto: "Enseñanza",
+    descripcion:
+      "Currículum de EMTP, estrategias de enseñanza-aprendizaje y evaluación en la especialidad de Asistencia en Geología.",
+    hue: 280,
+    icono: "graduation",
+    temario: [
+      {
+        titulo: "Dominio 5.1 · Currículum de EMTP en la especialidad de Asistencia en Geología",
+        items: [
+          "Identificar en los instrumentos curriculares de la EMTP (Bases y Programas), sus fundamentos, conceptos básicos, estructura, componentes y funciones, en el marco de la enseñanza-aprendizaje de la especialidad.",
+          "Reconocer componentes del currículum a considerar en el diseño de la enseñanza (análisis didáctico) de los módulos de la especialidad.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 5.2 · Estrategias para la Enseñanza-Aprendizaje de la especialidad de Asistencia en Geología",
+        items: [
+          "Seleccionar variadas estrategias para representar, modelar, organizar y explicar conocimientos y procedimientos en la enseñanza-aprendizaje de la especialidad, que favorezcan el desarrollo de competencias de los y las estudiantes.",
+          "Seleccionar estrategias metodológicas, actividades y/o procedimientos pertinentes a aprendizajes esperados de la especialidad.",
+          "Identificar conocimientos y habilidades previas para el logro de objetivos de aprendizaje de la especialidad.",
+          "Seleccionar estrategias pertinentes para que sus estudiantes conecten lo aprendido (conocimientos y habilidades) con nuevos aprendizajes de la especialidad.",
+          "Identificar errores comunes y dificultades recurrentes de sus estudiantes en el logro de aprendizajes específicos de la especialidad y seleccionar estrategias para abordarlas.",
+          "Reconocer en diversas interacciones pedagógicas, formas precisas y rigurosas de responder consultas, presentar conocimientos y procedimientos, utilizando los conceptos técnicos de la especialidad, de manera pertinente.",
+          "Seleccionar recursos pertinentes al logro de determinados objetivos de aprendizaje de la especialidad, para el desarrollo de competencias en sus estudiantes.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 5.3 · Evaluación para el aprendizaje EMTP en la especialidad de Asistencia en Geología",
+        items: [
+          "Seleccionar actividades e instrumentos de evaluación para un determinado propósito y momento del proceso de enseñanza-aprendizaje de la especialidad.",
+          "Identificar criterios e indicadores de evaluación pertinentes para monitorear el logro de aprendizajes y retroalimentar a estudiantes de la especialidad.",
+          "Reconocer prácticas de retroalimentación pertinentes para el logro de aprendizajes específicos, de acuerdo con criterios y sus indicadores, en el marco de desarrollo de competencias en la especialidad.",
+          "Identificar, a partir de evidencia de evaluaciones, logros o aspectos por lograr de estudiantes frente a un determinado aprendizaje.",
+          "Seleccionar propuestas de ajustes al proceso de enseñanza-aprendizaje, coherentes con las evidencias de aprendizaje o resultados de evaluaciones en la especialidad.",
+          "Fundamentar ajustes al proceso de enseñanza-aprendizaje, en función de su pertinencia con las evidencias de resultados de evaluaciones, en un contexto específico de la especialidad.",
+        ],
+      },
+    ],
+  },
+];
+
+/** Ejes de Atención de Enfermería (Educación Media Técnico Profesional): dominios del temario oficial 2026 del CPEIP. */
+AREAS_EBS["atencion-enfermeria-tp"] = [
+  {
+    id: "cuidados-basicos",
+    nombre: "Cuidados básicos de enfermería",
+    corto: "Cuidados básicos",
+    descripcion:
+      "Conceptos y modelos de la disciplina, derechos y deberes del paciente, y técnicas básicas de enfermería.",
+    hue: 30,
+    icono: "clipboard",
+    temario: [
+      {
+        titulo: "Dominio 1.1 · Conceptos y modelos de la disciplina",
+        items: [
+          "Identificar los conceptos de salud y enfermedad según la OMS, en contextos de desempeño de la especialidad.",
+          "Relacionar los conceptos de entorno, persona y salud, según principales modelos de atención en enfermería en el contexto de cuidado en un paciente.",
+          "Explicar la función de promoción de salud y prevención de enfermedades que cumple un técnico en enfermería en distintos contextos y niveles de atención.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.2 · Derechos y deberes del paciente",
+        items: [
+          "Identificar situaciones y grupos objetivos con derecho de atención preferente o pertinencia cultural, en distintos contextos de la disciplina (Ley 20584).",
+          "Reconocer las características del ejercicio de la autonomía de las personas en su atención de salud, el derecho a la información y la reserva de la ficha clínica.",
+          "Identificar la información relevante para el registro de la atención en la ficha clínica, en distintos contextos de la disciplina y según el rol del técnico en enfermería.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.3 · Técnicas básicas de enfermería",
+        items: [
+          "Reconocer los procedimientos y técnicas de diagnóstico de necesidades alteradas, acorde con el rol del técnico de enfermería.",
+          "Reconocer los procedimientos y técnicas de satisfacción de necesidades alteradas, de acuerdo con el rol del técnico de enfermería.",
+          "Identificar el rol del técnico en enfermería en la asistencia a la realización de procedimientos por otros miembros del equipo de salud, de acuerdo con el contexto de atención del paciente.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "parametros-salud",
+    nombre: "Medición y control de parámetros de salud",
+    corto: "Parámetros vitales",
+    descripcion: "Anatomía y fisiología del cuerpo humano, y medición de parámetros vitales.",
+    hue: 210,
+    icono: "flask",
+    temario: [
+      {
+        titulo: "Dominio 2.1 · Anatomía y fisiología del cuerpo humano",
+        items: [
+          "Identificar aspectos básicos de la estructura (anatomía) y función (fisiología) de los sistemas que componen el cuerpo humano (digestivo, circulatorio, respiratorio, etc.).",
+          "Relacionar la alteración de parámetros vitales con la fisiología del paciente y los cuidados de enfermería que requiere.",
+        ],
+      },
+      {
+        titulo: "Dominio 2.2 · Parámetros vitales",
+        items: [
+          "Identificar los procedimientos para el control de signos vitales (presión arterial, frecuencia cardiaca y temperatura corporal, entre otros).",
+          "Identificar insumos y procedimientos para la medición antropométrica del usuario.",
+          "Explicar los parámetros vitales (frecuencia cardiaca, frecuencia respiratoria, temperatura corporal, presión arterial, entre otros) asociados a los cuidados de enfermería.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "higiene-bioseguridad",
+    nombre: "Higiene y normas de bioseguridad",
+    corto: "Bioseguridad",
+    descripcion: "Normas de bioseguridad e infecciones asociadas a la atención de salud.",
+    hue: 150,
+    icono: "shield",
+    temario: [
+      {
+        titulo: "Dominio 3.1 · Bioseguridad",
+        items: [
+          "Identificar procedimientos para la mantención del aseo e higiene de los recintos de salud, según normativa vigente.",
+          "Reconocer las precauciones estándares (lavado de manos clínico, uso de elementos de protección personal) para la protección del paciente y personal de salud.",
+          "Identificar los elementos y procedimientos para el manejo, segregación y eliminación de residuos de establecimientos de atención de salud (REAS), según la normativa vigente.",
+        ],
+      },
+      {
+        titulo: "Dominio 3.2 · Infecciones asociadas a la atención de salud",
+        items: [
+          "Reconocer el manejo de IAAS, según Norma 124 (MINSAL).",
+          "Reconocer procedimientos para la preparación y el manejo del instrumental, de acuerdo con las normas de asepsia y antisepsia.",
+          "Identificar la alteración en el estado del paciente que indica infecciones asociadas a su condición de salud.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "atencion-enfermeria",
+    nombre: "Atención de enfermería",
+    corto: "Atención",
+    descripcion:
+      "Primeros auxilios y atención de urgencias, técnicas de enfermería y preparación del entorno clínico.",
+    hue: 0,
+    icono: "wrench",
+    temario: [
+      {
+        titulo: "Dominio 4.1 · Primeros auxilios y atención de urgencias",
+        items: [
+          "Identificar los procedimientos para la evaluación inicial del trauma A, B, C, D, E según normas vigentes.",
+          "Seleccionar técnicas de primeros auxilios ante heridas, hemorragias o quemaduras.",
+          "Seleccionar técnicas de primeros auxilios ante lesiones musculoesqueléticas (incluye inmovilización).",
+          "Identificar el procedimiento de RCP básico en distintos contextos y etapas del ciclo vital.",
+          "Reconocer técnicas de O.V.A.C.E. en recién nacidos, niños y adultos.",
+          "Identificar signos y síntomas de alteración en la salud de pacientes hospitalizados en estado crítico o sometidos a procedimientos invasivos.",
+          "Seleccionar la acción pertinente al rol del técnico de enfermería ante la detección de alteración en el estado de salud de un paciente hospitalizado o sometido a procedimientos invasivos.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.2 · Técnicas de enfermería",
+        items: [
+          "Identificar las técnicas, vías y cuidados asociados a la administración de medicamentos en distintos contextos de la disciplina, según el rol del técnico en enfermería.",
+          "Identificar los objetivos y procedimientos establecidos en el plan nacional de inmunización.",
+          "Seleccionar los procedimientos para realizar curaciones, considerando las características del paciente y el contexto de desempeño de la disciplina.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.3 · Preparación del entorno clínico",
+        items: [
+          "Reconocer los procedimientos para instalar unidades de paciente con los equipos y materiales requeridos para la hospitalización, según la patología diagnosticada o las indicaciones médicas.",
+          "Seleccionar los insumos, materiales y equipos necesarios para realizar la atención de enfermería indicada.",
+          "Reconocer procedimientos para el inventario y almacenamiento de insumos y equipos necesarios para la atención de salud.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "adulto-mayor",
+    nombre: "Adulto mayor",
+    corto: "Adulto mayor",
+    descripcion:
+      "Necesidades psicosociales y fisiológicas del adulto mayor, y prevención de riesgos y primeros auxilios.",
+    hue: 260,
+    icono: "users",
+    temario: [
+      {
+        titulo: "Dominio 5.1 · Necesidades psicosociales",
+        items: [
+          "Identificar las principales características del proceso de envejecimiento, en sus ámbitos psicológicos, sociales, biológicos y/o familiares.",
+          "Seleccionar acciones con el fin de apoyar y mantener las capacidades físicas, sociales o psicológicas de un adulto mayor, según la situación y contexto de cuidado.",
+          "Reconocer información relevante sobre los beneficios de recursos comunitarios (cajas de compensación, municipios, programas SERNATUR, etc.) con el fin de comunicarlos al adulto mayor y fomentar su participación.",
+          "Identificar signos que dan cuenta de necesidades no cubiertas en el adulto mayor, en distintos contextos.",
+          "Reconocer las medidas de seguridad para realizar actividades recreativas o de desarrollo integral del adulto mayor, en distintos contextos.",
+          "Identificar signos que dan cuenta de la tolerancia del adulto mayor a la realización de actividades recreativas o de desarrollo integral, en distintos contextos.",
+        ],
+      },
+      {
+        titulo: "Dominio 5.2 · Necesidades fisiológicas",
+        items: [
+          "Seleccionar los ingredientes, implementos, materiales y procedimientos para la preparación de alimentos del adulto mayor, siguiendo normas sanitarias básicas.",
+          "Identificar los procedimientos para la administración de alimentos al adulto mayor, por vía tradicional o especial.",
+          "Identificar los procedimientos para realizar el aseo bucal del adulto mayor, en distintos contextos.",
+          "Identificar alteraciones de salud que perjudiquen la higiene y confort del adulto mayor (movilidad, daño cutáneo, visión, entre otros).",
+          "Reconocer signos que reflejan el nivel de autovalencia y funcionalidad de un adulto mayor.",
+          "Identificar técnicas y procedimientos para la higiene y confort del adulto mayor, resguardando su privacidad, siguiendo normas de asepsia y antisepsia, en distintos contextos de la especialidad.",
+        ],
+      },
+      {
+        titulo: "Dominio 5.3 · Prevención de riesgos y primeros auxilios en adulto mayor",
+        items: [
+          "Identificar procedimientos para mantener estable a un adulto mayor en caso de emergencia, según rol del técnico en enfermería.",
+          "Seleccionar acciones para asistir y colaborar con otros profesionales de la salud en la atención del adulto mayor, según el rol del técnico en enfermería.",
+          "Identificar riesgos para la salud, higiene o confort del adulto mayor en distintos contextos.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "genericas",
+    nombre: "Competencias genéricas",
+    corto: "Genéricas",
+    descripcion:
+      "Sustentabilidad ambiental, disposición al trabajo y uso de TIC en la especialidad de Atención de Enfermería.",
+    hue: 60,
+    icono: "briefcase",
+    temario: [
+      {
+        titulo:
+          "Dominio 6.1 · Sustentabilidad ambiental en la especialidad de Atención de Enfermería",
+        items: [
+          "Identificar principios y conceptos relativos a eficiencia energética y su aplicación en contextos laborales de su especialidad.",
+          "Identificar ejemplos de uso eficiente de recursos y materias primas en situaciones laborales de su especialidad.",
+          "Identificar buenas prácticas en el manejo de desechos y residuos en contextos laborales, evaluando el cumplimiento de protocolos y normativa ambiental, en la especialidad.",
+          "Reconocer prácticas sustentables en el contexto laboral de su especialidad y el impacto de su trabajo en el ámbito social y económico de su localidad.",
+        ],
+      },
+      {
+        titulo: "Dominio 6.2 · Disposición al trabajo en la especialidad de Atención de Enfermería",
+        items: [
+          "Seleccionar acciones para orientar a sus estudiantes en el desarrollo de tareas prolijas y el cumplimiento de estándares de calidad en procesos propios de contextos laborales de la especialidad, de acuerdo con manuales, protocolos, orientaciones, normativas, legislación y otras fuentes pertinentes.",
+          "Identificar oportunidades de trabajo en equipo en contextos laborales que favorecen tareas, procesos, procedimientos o productos de su especialidad.",
+          "Identificar problemas que pueden tener sus estudiantes, en contextos laborales y productivos pertinentes a las funciones de la especialidad, orientando la búsqueda de alternativas o soluciones para resolverlos.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 6.3 · Uso de tecnologías de la Información y Comunicación-TIC en la especialidad de Atención de Enfermería",
+        items: [
+          "Seleccionar diversas herramientas tecnológicas pertinentes al objetivo de aprendizaje técnico en contextos laborales de su especialidad.",
+          "Seleccionar herramientas de colaboración y comunicación en línea, de acuerdo con el propósito definido, como coordinar el trabajo en equipo, intercambiar ideas, ejercitar, modelar actividades propias de contextos laborales, en la enseñanza-aprendizaje de su especialidad.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "ensenanza",
+    nombre: "Enseñanza-aprendizaje y currículum",
+    corto: "Enseñanza",
+    descripcion:
+      "Currículum de EMTP, estrategias de enseñanza-aprendizaje y evaluación en la especialidad de Atención de Enfermería.",
+    hue: 280,
+    icono: "graduation",
+    temario: [
+      {
+        titulo: "Dominio 7.1 · Currículum de EMTP en la especialidad de Atención de Enfermería",
+        items: [
+          "Identificar en los instrumentos curriculares de la EMTP (Bases y Programas), sus fundamentos, conceptos básicos, estructura, componentes y funciones, en el marco de la enseñanza-aprendizaje de la especialidad.",
+          "Reconocer componentes del currículum a considerar en el diseño de la enseñanza (análisis didáctico) de los módulos de la especialidad.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 7.2 · Estrategias para la Enseñanza-Aprendizaje de la especialidad de Atención de Enfermería",
+        items: [
+          "Seleccionar variadas estrategias para representar, modelar, organizar y explicar conocimientos y procedimientos en la enseñanza-aprendizaje de la especialidad, que favorezcan el desarrollo de competencias de los y las estudiantes.",
+          "Seleccionar estrategias metodológicas, actividades y/o procedimientos pertinentes a aprendizajes esperados de la especialidad.",
+          "Identificar conocimientos y habilidades previas para el logro de objetivos de aprendizaje de la especialidad.",
+          "Seleccionar estrategias pertinentes para que sus estudiantes conecten lo aprendido (conocimientos y habilidades) con nuevos aprendizajes de la especialidad.",
+          "Identificar errores comunes y dificultades recurrentes de sus estudiantes en el logro de aprendizajes específicos de la especialidad y seleccionar estrategias para abordarlas.",
+          "Reconocer en diversas interacciones pedagógicas, formas precisas y rigurosas de responder consultas, presentar conocimientos y procedimientos, utilizando los conceptos técnicos de la especialidad, de manera pertinente.",
+          "Seleccionar recursos pertinentes al logro de determinados objetivos de aprendizaje de la especialidad, para el desarrollo de competencias en sus estudiantes.",
+        ],
+      },
+      {
+        titulo:
+          "Dominio 7.3 · Evaluación para el aprendizaje EMTP en la especialidad de Atención de enfermería",
+        items: [
+          "Seleccionar actividades e instrumentos de evaluación para un determinado propósito y momento del proceso de enseñanza-aprendizaje de la especialidad.",
+          "Identificar criterios e indicadores de evaluación pertinentes para monitorear el logro de aprendizajes y retroalimentar a estudiantes de la especialidad.",
+          "Reconocer prácticas de retroalimentación pertinentes para el logro de aprendizajes específicos, de acuerdo con criterios y sus indicadores, en el marco de desarrollo de competencias en la especialidad.",
+          "Identificar, a partir de evidencia de evaluaciones, logros o aspectos por lograr de estudiantes frente a un determinado aprendizaje.",
+          "Seleccionar propuestas de ajustes al proceso de enseñanza-aprendizaje, coherentes con las evidencias de aprendizaje o resultados de evaluaciones en la especialidad.",
+          "Fundamentar ajustes al proceso de enseñanza-aprendizaje, en función de su pertinencia con las evidencias de resultados de evaluaciones, en un contexto específico de la especialidad.",
+        ],
+      },
+    ],
+  },
+];
+
 /**
  * Ejes de las pruebas de Educación Especial. Siguen los cuatro subdominios del temario oficial 2026 del
  * CPEIP, que son los mismos para las siete especialidades: fundamentos, normativa, caracterización y

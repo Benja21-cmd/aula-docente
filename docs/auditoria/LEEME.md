@@ -93,6 +93,8 @@ Hay otro Claude trabajando en paralelo en la interfaz y en la carga de pruebas n
 | matematica-media             | src/data/ecep/mat/banco.json                              | 392       | 2017–2024 | sí                    |
 | generalista-basica           | src/data/ecep/eb/banco.json                               | 336       | 2017–2024 | sí                    |
 | electricidad-tp              | src/data/ecep/ebs/electricidad-tp/banco.json              | 402       | 2017–2024 | sí                    |
+| atencion-enfermeria-tp       | src/data/ecep/ebs/atencion-enfermeria-tp/banco.json       | 443       | 2017–2024 | no                    |
+| asistencia-geologia-tp       | src/data/ecep/ebs/asistencia-geologia-tp/banco.json       | 441       | 2017–2024 | no                    |
 | agropecuaria-pecuaria-tp     | src/data/ecep/ebs/agropecuaria-pecuaria-tp/banco.json     | 384       | 2017–2023 | no                    |
 | agropecuaria-vitivinicola-tp | src/data/ecep/ebs/agropecuaria-vitivinicola-tp/banco.json | 444       | 2017–2024 | no                    |
 | acuicultura-tp               | src/data/ecep/ebs/acuicultura-tp/banco.json               | 444       | 2017–2024 | no                    |
