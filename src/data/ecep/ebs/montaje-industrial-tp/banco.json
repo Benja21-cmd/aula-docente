@@ -1863,5 +1863,964 @@
       "El sector productivo.",
       "La competencia y sus dimensiones."
     ]
+  },
+  {
+    "id": "tmo-2019-01",
+    "y": 2019,
+    "n": 1,
+    "a": "planos-medicion-calculo",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-01.webp"],
+    "v": "ok",
+    "pre": "Observe el siguiente plano:",
+    "s": "De acuerdo con el plano anterior, ¿cuál es la altura del pilar?",
+    "o": ["2,70 m", "2,85 m", "3,00 m", "3,20 m"],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2019-01.webp"]
+  },
+  {
+    "id": "tmo-2019-02",
+    "y": 2019,
+    "n": 2,
+    "a": "planos-medicion-calculo",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-02.webp"],
+    "v": "ok",
+    "pre": "Observe el siguiente plano de una fundación:",
+    "s": "Según el plano anterior, ¿qué distancia hay entre la fundación aislada y la línea oficial de cierro?",
+    "o": ["1,0 m", "1,3 m", "2,3 m", "2,48 m"],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2019-02.webp"]
+  },
+  {
+    "id": "tmo-2019-03",
+    "y": 2019,
+    "n": 3,
+    "a": "planos-medicion-calculo",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-03.webp"],
+    "v": "ok",
+    "pre": "Observe el siguiente plano de fundaciones:",
+    "s": "Considerando un alto de 0,8 m, ¿cuánto hormigón se necesita para los cimientos del plano anterior?",
+    "o": ["12,93 m³", "13,02 m³", "13,53 m³", "13,92 m³"],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2019-03.webp"]
+  },
+  {
+    "id": "tmo-2019-04",
+    "y": 2019,
+    "n": 4,
+    "a": "planos-medicion-calculo",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-04.webp"],
+    "v": "ok",
+    "pre": "En la imagen se muestra la elevación de una pasarela que atraviesa un ducto y escalerillas.",
+    "s": "Basándose en los datos del plano, ¿cuánto mide el ángulo que forman las escalas con la parte superior de la pasarela?",
+    "o": ["20°", "30°", "45°", "60°"],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2019-04.webp"]
+  },
+  {
+    "id": "tmo-2019-05",
+    "y": 2019,
+    "n": 5,
+    "a": "planos-medicion-calculo",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-05.webp"],
+    "v": "ok",
+    "pre": "Observe el siguiente plano de un nudo estructural:",
+    "s": "Según el plano anterior, ¿a qué solicitación mecánica está siendo sometido el pilar?",
+    "o": ["Flexión-tracción.", "Torsión-tracción.", "Compresión-torsión.", "Compresión-flexión."],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2019-05.webp"]
+  },
+  {
+    "id": "tmo-2019-06",
+    "y": 2019,
+    "n": 6,
+    "a": "planos-medicion-calculo",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-06.webp"],
+    "v": "ok",
+    "pre": "Observe el siguiente plano de fundación:",
+    "s": "Según el plano anterior, ¿cuál es el volumen total de hormigón requerido para el cimiento corrido?",
+    "o": ["8 m³", "10 m³", "11 m³", "26 m³"],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2019-06.webp"]
+  },
+  {
+    "id": "tmo-2019-07",
+    "y": 2019,
+    "n": 7,
+    "a": "planos-medicion-calculo",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-07.webp"],
+    "v": "ok",
+    "s": "Si una viga tiene IPE 300 x 42,2 y 4 550 mm de largo, ¿qué fórmula permite determinar su peso en kg?",
+    "o": [
+      "(42,2 × 4 550) ÷ 100",
+      "(42,2 × 4 550) ÷ 1 000",
+      "(42,2 × 300) ÷ 100",
+      "(42,2 × 300) ÷ 1 000"
+    ]
+  },
+  {
+    "id": "tmo-2019-08",
+    "y": 2019,
+    "n": 8,
+    "a": "planos-medicion-calculo",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-08.webp"],
+    "v": "ok",
+    "s": "Se requiere confeccionar un letrero, para lo cual se dispone de una columna de acero de diámetro 0,15 m, espesor 0,01 m, y altura 6 m.\nConsiderando una carga axial de 1,8 ton, ¿cuál es el esfuerzo de compresión que recibirá la columna?",
+    "o": ["0,22 kg/cm²", "20,43 kg/cm²", "22,03 kg/cm²", "40,93 kg/cm²"]
+  },
+  {
+    "id": "tmo-2019-09",
+    "y": 2019,
+    "n": 9,
+    "a": "soldadura",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-09.webp"],
+    "v": "ok",
+    "s": "Al efectuar un procedimiento de corte por plasma, en una plancha de acero al carbono de 6 mm de espesor, se identifica un defecto de corte, caracterizado por un borde superior redondeado y bisel positivo.\n¿Cuál es el error de procedimiento más probable que causó este defecto?",
+    "o": [
+      "Alto amperaje y presión de aire insuficiente.",
+      "Alta velocidad de corte y presión de aire excesiva.",
+      "Bajo amperaje y corta distancia entre la antorcha y el material por cortar.",
+      "Baja velocidad de corte con larga distancia entre la antorcha y el material por cortar."
+    ]
+  },
+  {
+    "id": "tmo-2019-10",
+    "y": 2019,
+    "n": 10,
+    "a": "soldadura",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-10.webp"],
+    "v": "ok",
+    "s": "Un equipo de oxicorte presentó un retroceso ligero de llama, caracterizado por una serie de \"petardeos\" seguidos por una extinción de la llama. Al desmontar la boquilla con la tobera, se observó que esta no tenía daño.\n¿Qué mantenimiento correctivo se requiere en este caso?",
+    "o": [
+      "Limpiar la boquilla con aire a presión.",
+      "Limpiar la boquilla con una aguja especial.",
+      "Limpiar la boquilla en un recipiente con un solvente.",
+      "Pasar una escobilla de acero para sacar los residuos."
+    ]
+  },
+  {
+    "id": "tmo-2019-11",
+    "y": 2019,
+    "n": 11,
+    "a": "soldadura",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-11.webp"],
+    "v": "ok",
+    "pre": "Luego de un corte mediante oxicorte se encontró una cadena de gotas fundidas, tal como las presentadas en la siguiente imagen:",
+    "s": "Para solucionar el defecto, se requiere remover el exceso de material sin alterar las medidas de la pieza ni afectar la terminación del borde.\n¿Cuál de los siguientes procedimientos es el adecuado para corregir el defecto?",
+    "o": [
+      "Esmerilar y biselar cantos hasta eliminar las gotas fundidas.",
+      "Precalentar y esmerilar el borde hasta corregir el exceso de fundido.",
+      "Cortar el borde afectado con la misma boquilla acercándola más a la pieza.",
+      "Efectuar un segundo corte de terminación a una velocidad mayor al corte inicial."
+    ],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2019-11.webp"]
+  },
+  {
+    "id": "tmo-2019-12",
+    "y": 2019,
+    "n": 12,
+    "a": "soldadura",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-12.webp"],
+    "v": "ok",
+    "pre": "Para un montaje de estructura metálica se realizó la preparación de placas con bisel, cortado por el sistema de oxicorte. En el siguiente esquema se presenta un defecto observado luego de realizada la tarea mencionada:",
+    "s": "De acuerdo con el esquema presentado, ¿cuál es el error de procedimiento que se realizó al cortar la placa?",
+    "o": [
+      "Baja presión de gases y avance rápido.",
+      "Baja presión de oxígeno y avance lento.",
+      "Excesiva presión de acetileno y avance lento.",
+      "Excesiva presión de gases y avance discontinuo."
+    ],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2019-12.webp"]
+  },
+  {
+    "id": "tmo-2019-13",
+    "y": 2019,
+    "n": 13,
+    "a": "soldadura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-13.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción de un tipo de transferencia de soldadura MIG:\nEl electrodo fundido es transportado a alta velocidad en partículas muy finas a través del arco. La fuerza electromagnética es bastante fuerte para expulsar las gotas desde la punta del electrodo en forma lineal con su eje, sin importar la dirección a la cual el electrodo está apuntando.\n¿Qué tipo de transferencia de soldadura se está describiendo?",
+    "o": [
+      "Transferencia spray.",
+      "Transferencia globular.",
+      "Transferencia por arco pulsado.",
+      "Transferencia por corto circuito."
+    ]
+  },
+  {
+    "id": "tmo-2019-14",
+    "y": 2019,
+    "n": 14,
+    "a": "soldadura",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-14.webp"],
+    "v": "ok",
+    "s": "En un taller o maestranza, ¿cuál debe ser la regulación del caudal de gas protector en el sistema MIG?",
+    "o": ["5 a 10 L/min", "10 a 15 L/min", "15 a 20 L/min", "20 a 25 L/min"]
+  },
+  {
+    "id": "tmo-2019-15",
+    "y": 2019,
+    "n": 15,
+    "a": "soldadura",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-15.webp"],
+    "v": "ok",
+    "s": "En un proceso de soldadura SMAW, la máquina de soldar se detiene abruptamente. Transcurrido unos minutos vuelve a funcionar, pero las detenciones comienzan a ocurrir de forma periódica, indicando que existe un problema de mantenimiento en los componentes.\nBasándose en la situación anterior, ¿cuál es la acción de mantenimiento que pudo haber evitado las detenciones?",
+    "o": [
+      "Cambiar la pinza de masa.",
+      "Reemplazar el cable del portaelectrodo.",
+      "Reemplazar los fusibles en la línea de alimentación.",
+      "Retirar el exceso de polvo en los componentes de ventilación."
+    ]
+  },
+  {
+    "id": "tmo-2019-16",
+    "y": 2019,
+    "n": 16,
+    "a": "soldadura",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-16.webp"],
+    "v": "ok",
+    "s": "Se requiere unir dos piezas de acero de carbono de 5 mm de espesor mediante soldadura a tope.\n¿Qué preparación de los bordes requieren las piezas a unir para obtener una soldadura de alta resistencia?",
+    "o": [
+      "Precalentar ambas piezas.",
+      "Puntear con soldadura en forma alternada.",
+      "Realizar un decapado superficial antes de la soldadura.",
+      "Efectuar un chaflanado o bisel antes de la ejecución de la soldadura."
+    ]
+  },
+  {
+    "id": "tmo-2019-17",
+    "y": 2019,
+    "n": 17,
+    "a": "soldadura",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-17.webp"],
+    "v": "ok",
+    "pre": "Observe la siguiente radiografía de un defecto de soldadura de una pieza metálica de gran espesor:",
+    "s": "Según la radiografía anterior, ¿qué error en el procedimiento pudo haber generado esta falla?",
+    "o": [
+      "Recalentamiento por cambio de electrodo.",
+      "Falta de un correcto precalentamiento en las piezas.",
+      "Enfriamiento brusco al término del proceso de soldadura.",
+      "Interrupción repentina del cordón y reanudación con empalme retardado."
+    ],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2019-17.webp"]
+  },
+  {
+    "id": "tmo-2019-18",
+    "y": 2019,
+    "n": 18,
+    "a": "soldadura",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-18.webp"],
+    "v": "ok",
+    "pre": "Observe la siguiente imagen radiográfica de un proceso de soldadura SMAW:",
+    "s": "¿Qué falla en la soldadura revela la imagen anterior?",
+    "o": [
+      "Porosidades puntuales.",
+      "Soldeo frío, con tensiones localizadas.",
+      "Inclusiones de escoria entre cordones.",
+      "Soldadura quemada en forma de cráter."
+    ],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2019-18.webp"]
+  },
+  {
+    "id": "tmo-2019-19",
+    "y": 2019,
+    "n": 19,
+    "a": "tratamiento-superficie-residuos",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-19.webp"],
+    "v": "ok",
+    "s": "Se montó una estructura de acero al carbono a la cual no se le aplicó ningún tipo de anticorrosivo entre el recubrimiento de pintura y el metal. La estructura se encuentra en un ambiente marino, con altas concentraciones de humedad y sales, expuesta a rayos UV de alta intensidad, y a vientos de alta velocidad que transportan micropartículas de arena. Luego de transcurrido un mes desde que se construyó la estructura, se realizó una inspección y se observó presencia de óxido en la superficie.\nConsiderando que la estructura no se encuentra sumergida, ¿cuál es la variable que explicaría de manera más directa la presencia de óxido en la estructura?",
+    "o": ["La salinidad.", "La humedad.", "Los rayos UV.", "Los vientos arenosos."]
+  },
+  {
+    "id": "tmo-2019-20",
+    "y": 2019,
+    "n": 20,
+    "a": "tratamiento-superficie-residuos",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-20.webp"],
+    "v": "ok",
+    "s": "¿Qué tipo de guante se debe utilizar para manipular productos químicos, tales como ácidos, aceites y solventes?",
+    "o": [
+      "Guantes de nitrilo.",
+      "Guantes de asbesto.",
+      "Guantes de goma pura.",
+      "Guantes de cuero curtido al cromo."
+    ]
+  },
+  {
+    "id": "tmo-2019-21",
+    "y": 2019,
+    "n": 21,
+    "a": "tratamiento-superficie-residuos",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-21.webp"],
+    "v": "ok",
+    "s": "Se aplicó una pintura imprimante a una superficie de acero a la que se le realizó un procedimiento de limpieza incorrecto. ¿Cuál de las siguientes fallas se podría observar en la pintura?",
+    "o": [
+      "Burbujas de aire.",
+      "Poros punto alfiler.",
+      "Adherencia mínima.",
+      "Bajo poder cubriente."
+    ]
+  },
+  {
+    "id": "tmo-2019-22",
+    "y": 2019,
+    "n": 22,
+    "a": "tratamiento-superficie-residuos",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-22.webp"],
+    "v": "ok",
+    "s": "En una superficie metálica galvanizada que se ha dañado por las soldaduras efectuadas a la estructura, ¿qué tratamiento superficial se debe aplicar para recuperar la superficie?",
+    "o": [
+      "Raspar manualmente y luego repintar con pintura epóxica.",
+      "Aplicar disolvente y luego una pintura anticorrosiva compatible.",
+      "Raspar manualmente y luego aplicar una capa de pasivador de herrumbre.",
+      "Aplicar un chorro ligero con un disolvente y luego una capa de imprimante."
+    ]
+  },
+  {
+    "id": "tmo-2019-23",
+    "y": 2019,
+    "n": 23,
+    "a": "tratamiento-superficie-residuos",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-23.webp"],
+    "v": "ok",
+    "s": "Una válvula de un estanque de ácido sulfúrico sufre una falla y genera un pequeño derrame que debe ser controlado a la brevedad.\n¿Cuál de los siguientes productos se puede utilizar para neutralizar el ácido derramado?",
+    "o": ["Cal.", "Agua.", "Aserrín.", "Cloruro de sodio."]
+  },
+  {
+    "id": "tmo-2019-24",
+    "y": 2019,
+    "n": 24,
+    "a": "tratamiento-superficie-residuos",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-24.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la normativa sobre tratamiento de residuos peligrosos, ¿cuál de los siguientes manejos es admisible para desechos de anticorrosivos?",
+    "o": [
+      "Disponer los desechos en un vertedero.",
+      "Utilizar los desechos como relleno de pinturas.",
+      "Depositar desechos en contenedores en centros de recuperación.",
+      "Disponer los desechos previamente filtrados en drenajes de terreno."
+    ]
+  },
+  {
+    "id": "tmo-2019-25",
+    "y": 2019,
+    "n": 25,
+    "a": "tratamiento-superficie-residuos",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-25.webp"],
+    "v": "ok",
+    "s": "En una faena de excavación, un trabajador que se encontraba en un espacio confinado, manifestó tener dificultad para respirar, mareos y vómitos, sin haber podido percibir ningún olor inusual en el ambiente de trabajo.\nTomando en cuenta que sólo el detector electrónico pudo identificar el agente tóxico, ¿cuál de las siguientes sustancias pudo haber estado presente en el lugar?",
+    "o": ["Amoniaco.", "Nitrógeno.", "Cloruro de hidrógeno.", "Monóxido de carbono."]
+  },
+  {
+    "id": "tmo-2019-26",
+    "y": 2019,
+    "n": 26,
+    "a": "tratamiento-superficie-residuos",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-26.webp"],
+    "v": "ok",
+    "pre": "Un residuo industrial es transportado con la siguiente señalética:",
+    "s": "¿Qué se puede afirmar del residuo a partir de la señalética?",
+    "o": [
+      "No se inflama.",
+      "Se inflama a temperaturas muy altas.",
+      "Se inflama a temperaturas ambientales altas.",
+      "Se inflama a temperaturas ambientales normales."
+    ],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2019-26.webp"]
+  },
+  {
+    "id": "tmo-2019-27",
+    "y": 2019,
+    "n": 27,
+    "a": "tratamiento-superficie-residuos",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-27.webp"],
+    "v": "ok",
+    "s": "En una faena se cuenta con una bodega con las siguientes características:\n•Cierre perimetral: 2 m de altura.\n•Distancia de los deslindes de la propiedad: 20 m.\n•Material del piso: hormigón bruto.\n•Tiempo de almacenamiento de los residuos más antiguos: 4 meses.\nDe las características mencionadas, ¿cuál <u>no</u> cumple con el Reglamento Sanitario sobre Manejo de Residuos Peligrosos (DS 148/2003)?",
+    "o": [
+      "El material del piso.",
+      "La altura del cierre de la bodega.",
+      "La distancia entre la bodega y los deslindes.",
+      "El tiempo de almacenamiento de los residuos."
+    ]
+  },
+  {
+    "id": "tmo-2019-28",
+    "y": 2019,
+    "n": 28,
+    "a": "montaje",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-28.webp"],
+    "v": "ok",
+    "s": "Para el montaje de una estructura, se necesita medir el diámetro exterior de varios pernos de anclaje. ¿Cuál de los siguientes instrumentos permitirá realizar esta medición con <u>mayor rapidez y confiabilidad</u>?",
+    "o": ["Flexómetro.", "Pie de metro.", "Regla metálica.", "Micrómetro de exteriores."]
+  },
+  {
+    "id": "tmo-2019-29",
+    "y": 2019,
+    "n": 29,
+    "a": "montaje",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-29.webp"],
+    "v": "ok",
+    "s": "Se requiere unir una viga con una columna mediante pernos. ¿Qué par de magnitudes deben ser conocidas para llevar a cabo esta tarea?",
+    "o": [
+      "El diámetro interior y el peso de los pernos.",
+      "El diámetro interior y el largo del hilo de los pernos.",
+      "El diámetro exterior y el paso del hilo de los pernos.",
+      "El diámetro exterior de los pernos y el torque que se aplicará."
+    ]
+  },
+  {
+    "id": "tmo-2019-30",
+    "y": 2019,
+    "n": 30,
+    "a": "montaje",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-30.webp"],
+    "v": "ok",
+    "s": "En el emplazamiento de un montaje se requiere determinar la cota 0 o NPT. Para ello se cuenta con un marcador y una huincha de medir. ¿Qué otro instrumento es necesario para realizar esta tarea?",
+    "o": ["Plomo.", "Nivel óptico.", "Regla graduada.", "Compás de vara."]
+  },
+  {
+    "id": "tmo-2019-31",
+    "y": 2019,
+    "n": 31,
+    "a": "montaje",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-31.webp"],
+    "v": "ok",
+    "pre": "Observe el siguiente plano:",
+    "s": "¿Cuál es el área construida, de acuerdo con el plano anterior?",
+    "o": ["14,4 m²", "18,5 m²", "23 m²", "28 m²"],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2019-31.webp"]
+  },
+  {
+    "id": "tmo-2019-32",
+    "y": 2019,
+    "n": 32,
+    "a": "montaje",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-32.webp"],
+    "v": "ok",
+    "pre": "Observe el siguiente izaje de una placa horizontal de hormigón armado:",
+    "s": "Según la imagen anterior, ¿cuál es el error cometido en este procedimiento?",
+    "o": [
+      "El uso de cantoneras.",
+      "El uso de dos eslingas.",
+      "El uso de una eslinga sobrepuesta.",
+      "El uso de guardacabos en los ganchos."
+    ],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2019-32.webp"]
+  },
+  {
+    "id": "tmo-2019-33",
+    "y": 2019,
+    "n": 33,
+    "a": "montaje",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-33.webp"],
+    "v": "ok",
+    "pre": "Se requiere determinar la forma de amarre de una pila horizontal de tres tuberías de 6 000 mm de longitud y 200 mm de diámetro cada una.\nConsiderando la seguridad de la maniobra, ¿cuál es la técnica de amarre que se debe utilizar en este caso?"
+  },
+  {
+    "id": "tmo-2019-34",
+    "y": 2019,
+    "n": 34,
+    "a": "montaje",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-34.webp"],
+    "v": "ok",
+    "s": "Considerando las operaciones de izaje que se realizan en una grúa pluma, ¿cuál de las siguientes acciones corresponde a un error de procedimiento?",
+    "o": [
+      "Balancear y estabilizar la carga durante el levante.",
+      "Desplegar estabilizadores previo al levante de la carga.",
+      "Dirigir la carga mediante una cuerda guía durante el levante.",
+      "Realizar movimientos de rotación y traslación durante el levante."
+    ]
+  },
+  {
+    "id": "tmo-2019-35",
+    "y": 2019,
+    "n": 35,
+    "a": "montaje",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-35.webp"],
+    "v": "ok",
+    "s": "Como parte de un plan de mantenimiento, se ha revisado el estado de un cable de acero de una grúa telescópica, que medía originalmente 100 pies (30,5 m) de largo. Luego de su inspección, se han observado los siguientes cambios:\n•Estiramiento de 4 pulgadas (10 cm) del largo del cable.\n•Presencia de un alambre cortado en la cima exterior de un torón en un lay.\n•Disminución del 15 % respecto de su diámetro original.\n•Presencia de grasa acumulada endurecida en los surcos de un torón.\nDebido a los resultados de la inspección, se optó por cambiar el cable.\n¿Qué factor fue el determinante para tomar esa decisión?",
+    "o": [
+      "Alargamiento del cable.",
+      "Disminución del diámetro.",
+      "Presencia de grasa en los surcos de un torón.",
+      "Presencia de un alambre cortado en la cima exterior de un torón."
+    ]
+  },
+  {
+    "id": "tmo-2019-36",
+    "y": 2019,
+    "n": 36,
+    "a": "montaje",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-36.webp"],
+    "v": "ok",
+    "s": "Un camión pluma está realizando la descarga de tuberías a un sector de acopio, las cuales son ubicadas una al lado de otra en fila. Cuando se está realizando la maniobra de ubicación de la última tubería, se produce el volcamiento del camión.\nConsiderando la situación anterior, ¿cuál es la causa <u>más probable</u> del volcamiento del camión?",
+    "o": [
+      "El estrobado de los tubos fue deficiente.",
+      "Falló una manguera en el brazo hidráulico.",
+      "Se sobrepasó el momento de carga máxima admisible.",
+      "Cedió el terreno donde se emplazaban los estabilizadores."
+    ]
+  },
+  {
+    "id": "tmo-2019-37",
+    "y": 2019,
+    "n": 37,
+    "a": "montaje",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-37.webp"],
+    "v": "ok",
+    "s": "Se requiere desplazar una carga de 300 kg solo en forma horizontal, mediante el uso de una grúa torre. Las condiciones ambientales indican que la velocidad del viento es de hasta 65 km/h, sin cambios de orientación.\nSegún las condiciones ambientales, ¿cuál es la decisión que se debe tomar para un trabajo seguro considerando la NCh 2437?",
+    "o": [
+      "Paralizar la faena, dejando la pluma en veleta.",
+      "Desplazar la carga siguiendo la dirección del viento.",
+      "Realizar el levante y desplazamiento en doble ramal.",
+      "Desplazar la carga en condición de micro velocidad entre 5 a 6 m/min."
+    ]
+  },
+  {
+    "id": "tmo-2019-38",
+    "y": 2019,
+    "n": 38,
+    "a": "montaje",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-38.webp"],
+    "v": "ok",
+    "s": "En un programa de fabricación de estructuras para efectuar un montaje, se acaba de finalizar la etapa de fabricación de las piezas de una tolva de 7 m x 5 m.\nUna vez finalizada la fabricación de las piezas en la maestranza, ¿qué acciones se deben seguir <u>inmediatamente después</u>?",
+    "o": [
+      "Despachar las piezas, y luego pre-armar e inspeccionar en terreno.",
+      "Realizar un pre-armado e inspección, y luego despachar las piezas.",
+      "Despachar las piezas, y luego distribuirlas y almacenarlas en terreno.",
+      "Despachar la estructura, y luego realizar el montaje e inspección en terreno."
+    ]
+  },
+  {
+    "id": "tmo-2019-39",
+    "y": 2019,
+    "n": 39,
+    "a": "montaje",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-39.webp"],
+    "v": "ok",
+    "s": "En una obra se requiere instalar unas cerchas en una zona con fuertes vientos. Para ello, en primer lugar se montaron las cerchas sobre las soleras superiores.\nConsiderando las características ambientales, ¿cuál debería ser la siguiente acción?",
+    "o": [
+      "Montar y fijar las costaneras.",
+      "Soldar las cerchas a las soleras superiores.",
+      "Fijar y arriostrar las cerchas con tirantes metálicos.",
+      "Afianzar las cerchas entre ellas con tirantes metálicos."
+    ]
+  },
+  {
+    "id": "tmo-2019-40",
+    "y": 2019,
+    "n": 40,
+    "a": "montaje",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-40.webp"],
+    "v": "ok",
+    "s": "Se realizarán trabajos de montaje a una altura de 5 m, utilizando andamios como plataforma de trabajo. Considerando la NCh 998, Of. 1999, ¿qué medida de seguridad se debería aplicar?",
+    "o": [
+      "Colocar barandas y rodapiés.",
+      "Utilizar línea de vida a lo largo del andamio.",
+      "Instalar un tecle eléctrico para elevar materiales.",
+      "Instalar escalera en el interior del andamio para circulación de los operarios."
+    ]
+  },
+  {
+    "id": "tmo-2019-41",
+    "y": 2019,
+    "n": 41,
+    "a": "montaje",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-41.webp"],
+    "v": "ok",
+    "s": "Se están realizando trabajos de soldadura en altura, para lo cual se utiliza un camión grúa con canastillo. Como elemento de seguridad adicional, el soldador utiliza un arnés con cuerda de seguridad (cola).\nConsiderando la seguridad de los trabajadores, ¿cuál es el punto al que se debe anclar la cuerda de seguridad?",
+    "o": [
+      "El gancho de la grúa.",
+      "El canastillo de trabajo.",
+      "El brazo hidráulico de la grúa.",
+      "La estructura que se está soldando."
+    ]
+  },
+  {
+    "id": "tmo-2019-42",
+    "y": 2019,
+    "n": 42,
+    "a": "montaje",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-42.webp"],
+    "v": "ok",
+    "pre": "El siguiente cuadro pertenece a una parte de un plano de fabricación y montaje de estructura.",
+    "s": "Para el montaje de la estructura referida en el cuadro anterior, ¿cuál es el diámetro del perno que se va a utilizar?",
+    "o": ["3/8 pulgada.", "1/2 pulgada.", "5/8 pulgada.", "3/4 pulgada."],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2019-42.webp"]
+  },
+  {
+    "id": "tmo-2019-43",
+    "y": 2019,
+    "n": 43,
+    "a": "montaje",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-43.webp"],
+    "v": "ok",
+    "pre": "Observe la siguiente imagen de una placa base:",
+    "s": "Considerando que esta placa utiliza un perno de anclaje, ¿cuál es el <u>diámetro máximo</u> que debe tener este perno?",
+    "o": ["16 mm", "22 mm", "32 mm", "50 mm"],
+    "ie": ["/ecep/eb-montaje-industrial-tp/f/2019-43.webp"]
+  },
+  {
+    "id": "tmo-2019-44",
+    "y": 2019,
+    "n": 44,
+    "a": "montaje",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-44.webp"],
+    "v": "ok",
+    "s": "Sobre un dado de hormigón armado, se monta un conjunto motor-bomba con su base metálica. Para su anclaje se utilizaron pernos de expansión, apoyando la placa metálica directamente sobre el dado de hormigón, sin instalar un aislador de vibraciones.\n¿Cuál es la primera falla que podría ocurrir bajo estas condiciones?",
+    "o": [
+      "Quiebre de base metálica.",
+      "Corte de pernos de anclaje.",
+      "Soltura de pernos de anclaje.",
+      "Fractura de dado de hormigón."
+    ]
+  },
+  {
+    "id": "tmo-2019-45",
+    "y": 2019,
+    "n": 45,
+    "a": "montaje",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-45.webp"],
+    "v": "ok",
+    "s": "Se requiere montar una base metálica sobre un dado de hormigón, por un procedimiento postmontaje, requiriendo que el anclaje sea de buena adherencia y de bajo costo.\n¿Qué elemento de fijación es el <u>más adecuado</u> para realizar esta tarea?",
+    "o": [
+      "Perno químico.",
+      "Perno de anclaje J.",
+      "Perno de anclaje de expansión.",
+      "Perno con mortero de fijación."
+    ]
+  },
+  {
+    "id": "tmo-2019-46",
+    "y": 2019,
+    "n": 46,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-46.webp"],
+    "v": "ok",
+    "s": "¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
+    "o": [
+      "Tiene una inversión inicial de bajo costo.",
+      "Tiene posibilidades de ser almacenada.",
+      "Se obtiene de fuentes naturales virtualmente inagotables.",
+      "Su implementación tiene un bajo impacto en la biodiversidad."
+    ]
+  },
+  {
+    "id": "tmo-2019-47",
+    "y": 2019,
+    "n": 47,
+    "a": "genericas",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-47.webp"],
+    "v": "ok",
+    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
+    "o": [
+      "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
+      "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
+      "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
+      "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
+    ]
+  },
+  {
+    "id": "tmo-2019-48",
+    "y": 2019,
+    "n": 48,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-48.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes Objetivos de Aprendizaje responde en su formulación a un enfoque en competencias laborales?",
+    "o": [
+      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y semi-industriales para confeccionar prendas de vestir.",
+      "Aplicar técnicas de alimentación y pesaje en planteles pecuarios con fines productivos, según la especie, el sistema y el destino de la producción.",
+      "Realizar mantenimiento básico, limpieza, lubricado y reemplazo de elementos fungibles, a diferentes tipos de máquinas de impresión y postimpresión.",
+      "Mantener las condiciones higiénicas y de funcionamiento de la infraestructura, utensilios y equipos manuales, mecánicos, eléctricos y electrónicos utilizados en la elaboración gastronómica."
+    ]
+  },
+  {
+    "id": "tmo-2019-49",
+    "y": 2019,
+    "n": 49,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-49.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
+    "o": [
+      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
+      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
+      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
+      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
+    ]
+  },
+  {
+    "id": "tmo-2019-50",
+    "y": 2019,
+    "n": 50,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-50.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la Ley N° 16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
+    "o": [
+      "La Dirección del Trabajo.",
+      "La Mutual de Seguridad correspondiente.",
+      "La Superintendencia de Seguridad Social.",
+      "El Comité Paritario de Higiene y Seguridad de la empresa."
+    ]
+  },
+  {
+    "id": "tmo-2019-51",
+    "y": 2019,
+    "n": 51,
+    "a": "genericas",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-51.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción:\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.\n¿A qué fuente de energía se refiere la descripción anterior?",
+    "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."]
+  },
+  {
+    "id": "tmo-2019-52",
+    "y": 2019,
+    "n": 52,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-52.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las bases curriculares de la Formación Diferenciada Técnico Profesional, ¿qué elemento deben contener los objetivos de aprendizaje que configuran el perfil de egreso de cada especialidad?",
+    "o": [
+      "Los criterios de evaluación para medir las competencias técnicas.",
+      "Las competencias genéricas requeridas para el mundo laboral y las técnicas propias de la especialidad.",
+      "Los procedimientos para lograr competencias y los medios de verificación que lo demuestran.",
+      "Los conocimientos y capacidades que debe tener un(a) estudiante de una determinada especialidad."
+    ]
+  },
+  {
+    "id": "tmo-2019-53",
+    "y": 2019,
+    "n": 53,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-53.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones presenta un beneficio de la contextualización didáctica para el proceso de aprendizaje de los estudiantes?",
+    "o": [
+      "Permite establecer un marco temporal mínimo necesario para el logro de los aprendizajes.",
+      "Permite transformar los programas de estudios a unidades significativas de los procesos de enseñanza-aprendizaje.",
+      "Permite complementar los programas de estudios de acuerdo al requerimiento del entorno del establecimiento educativo.",
+      "Permite adaptar aprendizajes esperados y criterios de evaluación en función de las características socioeducativas de los estudiantes."
+    ]
+  },
+  {
+    "id": "tmo-2019-54",
+    "y": 2019,
+    "n": 54,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-54.webp"],
+    "v": "ok",
+    "s": "Lea la siguiente descripción:\nMetodología en la que los estudiantes elaboran un diagnóstico de aquello que desconocen y buscan aprender; fomenta el trabajo colaborativo y permite construir conocimiento de diferentes áreas.\n¿A qué estrategia metodológica se refiere el texto anterior?",
+    "o": [
+      "Aprendizaje basado en problemas.",
+      "Estudio de casos para el aprendizaje.",
+      "Uso de texto guía para el aprendizaje.",
+      "Aprendizaje basado en simulación."
+    ]
+  },
+  {
+    "id": "tmo-2019-55",
+    "y": 2019,
+    "n": 55,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-55.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las Orientaciones para la Gestión e Implementación del Currículum de la Educación Media Técnico Profesional, el proceso de diseño de actividades de evaluación contempla varias etapas consecutivas.\n¿En qué momento del diseño se selecciona la estrategia de evaluación?",
+    "o": [
+      "Después de definir indicadores de evaluación.",
+      "Después de definir el objetivo de la evaluación.",
+      "Después de revisar la matriz de análisis didáctico.",
+      "Después de identificar los elementos de competencias clave."
+    ]
+  },
+  {
+    "id": "tmo-2019-56",
+    "y": 2019,
+    "n": 56,
+    "a": "genericas",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-56.webp"],
+    "v": "ok",
+    "s": "En el año 2001 se instauró el Plan Integral de Seguridad Escolar.\n¿Cuáles fueron los elementos de mejora introducidos en el Plan Integral de Seguridad Escolar, respecto de planes anteriores?",
+    "o": [
+      "Otorga responsabilidad de los procedimientos a los profesores de Educación Física.",
+      "Entrega atribuciones a los directores de complejos educacionales para tomar decisiones en situaciones de crisis.",
+      "Permite formular planes y programas de prevención, de acuerdo a las distintas realidades de cada establecimiento educacional.",
+      "Se incluyen pautas y protocolos comunes a todos los establecimientos educacionales, independiente de las zonas geográficas en que se encuentren."
+    ]
+  },
+  {
+    "id": "tmo-2019-57",
+    "y": 2019,
+    "n": 57,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-57.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las recomendaciones que entrega la ONEMI, si un docente está trabajando en el taller con sus estudiantes, ¿qué acción debe realizar este docente <u>durante</u> un sismo fuerte?",
+    "o": [
+      "Bajar objetos peligrosos a nivel del suelo.",
+      "Evacuar a los estudiantes hacia una zona segura.",
+      "Contabilizar a los estudiantes que se encuentran en el lugar.",
+      "Cortar la energía de máquinas o equipos que se estén utilizando."
+    ]
+  },
+  {
+    "id": "tmo-2019-58",
+    "y": 2019,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-58.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las orientaciones para la gestión e implementación del currículum de la FDTP, ¿cuál es la <u>primera</u> tarea a realizar por los docentes para la apropiación del currículum?",
+    "o": [
+      "Ejecutar un diagnóstico escolar.",
+      "Efectuar una contextualización curricular.",
+      "Formalizar el proceso de gestión curricular.",
+      "Realizar un análisis comprensivo del currículum."
+    ]
+  },
+  {
+    "id": "tmo-2019-59",
+    "y": 2019,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-59.webp"],
+    "v": "ok",
+    "s": "En un establecimiento educacional se desarrollaron adecuaciones curriculares consistentes en incluir variables propias del contexto laboral de la especialidad.\n¿Qué principio curricular permite este tipo de decisiones?",
+    "o": [
+      "Relevancia Curricular.",
+      "Pertinencia Curricular.",
+      "Progresión Curricular.",
+      "Factibilidad Curricular."
+    ]
+  },
+  {
+    "id": "tmo-2019-60",
+    "y": 2019,
+    "n": 60,
+    "a": "genericas",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-60.webp"],
+    "v": "ok",
+    "s": "En un liceo, la profesora solicita a los estudiantes que realicen una investigación bibliográfica con fuentes digitales y actualizadas. Los y las estudiantes deben señalar la fuente, según las indicaciones de la profesora.\n¿Qué indicaciones debe dar la docente para que los y las estudiantes resguarden la validez de la fuente seleccionada?",
+    "o": [
+      "La fuente debe provenir de redes sociales con autor conocido.",
+      "La fuente debe ser de páginas web visitadas por un alto número de usuarios.",
+      "La fuente debe ser de páginas web internacionales y preferentemente en inglés.",
+      "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet."
+    ]
   }
 ]
