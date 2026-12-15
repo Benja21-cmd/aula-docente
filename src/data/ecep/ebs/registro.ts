@@ -246,7 +246,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "top",
     explicaciones: true,
     avisoPruebas:
-      "Por ahora están cargadas las pruebas 2017, 2018 y 2019. El resto de los años disponibles (2020 y 2024; no hay pruebas de 2021 a 2023) se agregará más adelante.",
+      "Por ahora están cargadas las pruebas 2017, 2018, 2019 y 2020. El resto de los años disponibles (2024; no hay pruebas de 2021 a 2023) se agregará más adelante.",
   },
   {
     id: "tripulante-naves-mercantes-tp",
