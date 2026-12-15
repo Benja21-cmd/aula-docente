@@ -4948,5 +4948,674 @@
     ],
     "g": "tqi-r2020-60",
     "rep": [2020, 2021]
+  },
+  {
+    "id": "tqi-2022-01",
+    "y": 2022,
+    "n": 1,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-01.webp"],
+    "v": "ok",
+    "s": "Un docente plantea a los estudiantes el siguiente caso de una industria de alimentos: Un lote de cereal en granos, almacenado en paletas de 25 sacos, llega a la planta para ser muestreado. Según el protocolo definido, se deben tomar muestras de 40 g en 6 sacos por paleta. Solicita al curso que, en parejas, seleccionen el procedimiento e instrumento más eficientes para efectuar dicho proceso.\n\nConsiderando este caso, ¿cuál es el procedimiento e instrumento de muestreo que deben seleccionar los alumnos?",
+    "o": [
+      "Muestreo superficial con una cuchara a través de incisión lateral.",
+      "Muestreo transversal del saco, utilizando una sonda con compartimentos.",
+      "Extracción manual de los sacos, apertura del saco y muestreo con espátula.",
+      "Muestreo a través de cuatro incisiones laterales equidistantes, utilizando una espátula."
+    ]
+  },
+  {
+    "id": "tqi-2022-02",
+    "y": 2022,
+    "n": 2,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-02.webp"],
+    "v": "ok",
+    "s": "Un docente solicita a sus estudiantes realizar una disertación sobre la producción de aceite de oliva. Una estudiante, durante su presentación, señala: “Esta industria se caracteriza por generar una gran cantidad de residuos, denominados alperujo y orujo. Para una mejor gestión ambiental, estos residuos deben ser tratados considerando, en el corto plazo, los costos y beneficios económicos de dicho tratamiento para la empresa”. Sin embargo, al finalizar, le comenta al profesor que desconoce qué tratamiento es el más apropiado según el criterio planteado.\n\n¿Qué tratamiento de residuos es pertinente que el docente proponga para responder la inquietud de la estudiante?",
+    "o": [
+      "Dadas las propiedades antioxidantes de estos residuos, se podrían utilizar en aplicaciones de alimentación.",
+      "Considerando el alto poder calórico de estos residuos, se podrían utilizar para producir biocombustible.",
+      "Teniendo en cuenta el bajo valor de producción de estos residuos, se podrían utilizar para generar pilas de compostaje.",
+      "Dado que estos residuos generan tipos de microorganismos de gran interés para las propiedades del suelo, se podrían utilizar para biorremediación de suelos."
+    ]
+  },
+  {
+    "id": "tqi-2022-03",
+    "y": 2022,
+    "n": 3,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-03.webp"],
+    "v": "ok",
+    "s": "Un estudiante está desarrollando una práctica profesional en un laboratorio de control de calidad que suele realizar análisis de agentes antioxidantes en distintos tipos de muestras de, por ejemplo, alimentos o fármacos. Entre estos análisis, uno de los más solicitados es la determinación de ácido ascórbico en comprimidos de vitamina C. Sin embargo, el equipo especificado por norma para la cuantificación se encuentra fuera de servicio, por lo que el alumno acude a su profesor en busca de una alternativa para realizar dicho análisis en la empresa y que permita alcanzar bajos límites de detección.\n\n¿Cuál de las siguientes sugerencias del docente permite al estudiante resolver este problema?",
+    "o": [
+      "Utilizar cromatografía líquida HPLC.",
+      "Realizar una valoración iodométrica.",
+      "Realizar un análisis termogravimétrico.",
+      "Utilizar espectroscopia de absorción atómica."
+    ]
+  },
+  {
+    "id": "tqi-2022-04",
+    "y": 2022,
+    "n": 4,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-04.webp"],
+    "v": "ok",
+    "s": "Un docente ha planificado la implementación de un laboratorio de producción de cereales integrales. Además de enseñar a los estudiantes el proceso de elaboración del producto, pretende que ellos puedan aplicar conceptos propios del plan para aplicar la NCh44. Como tarea solicitó que elaboren un documento de registro de monitoreo, el cual deberá ser personalizado para los procesos de la actividad de laboratorio que van a realizar.\n\nConsiderando lo anterior, ¿cuál de las siguientes herramientas digitales, dada su funcionalidad, es apropiada que el docente sugiera a los estudiantes para la realización de su tarea?",
+    "o": ["Prezi ®.", "Excel ®.", "Access ®.", "PowerPoint ®."]
+  },
+  {
+    "id": "tqi-2022-05",
+    "y": 2022,
+    "n": 5,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-05.webp"],
+    "v": "ok",
+    "s": "Un docente abordará el concepto de polaridad de una molécula, haciendo uso de Tecnologías de la Información y Comunicación (TIC), para lograr una mejor comprensión del fenómeno por parte de sus estudiantes.\n\n¿Qué herramienta de simulación permite a los estudiantes comprender dicho concepto?",
+    "o": [
+      "Una que permita crear modelos moleculares interactivos en 3D, como Jmol.",
+      "Una que posibilite comprobar de forma práctica y virtual procesos o comportamientos de los materiales, como PhET.",
+      "Una que permita conocer en forma interactiva las propiedades de cada elemento, como Ptable.",
+      "Una que posibilite contar con actividades y materiales digitales, como FisQuiWeb."
+    ]
+  },
+  {
+    "id": "tqi-2022-06",
+    "y": 2022,
+    "n": 6,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-06.webp"],
+    "v": "ok",
+    "s": "Un docente comenzará a dictar uno de los módulos de la especialidad de Química Industrial. Realizó la distribución de los contenidos que trabajará en las horas asignadas; y requiere definir los criterios de evaluación del aprendizaje de los estudiantes.\n\nConsiderando las sugerencias del Ministerio de Educación, ¿qué documento debe consultar para determinar dichos criterios?",
+    "o": [
+      "Plan de estudios.",
+      "Bases curriculares.",
+      "Programas de estudio.",
+      "Planificación de la enseñanza."
+    ]
+  },
+  {
+    "id": "tqi-2022-07",
+    "y": 2022,
+    "n": 7,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-07.webp"],
+    "v": "ok",
+    "s": "Un docente abordará en clase el tema de las reacciones de coloración de grupos funcionales como método de identificación de sustancias.\n\n¿Qué contenido es imprescindible que hayan aprendido previamente los estudiantes, para tratar este tema?",
+    "o": [
+      "Reactividad.",
+      "Concepto de pKa.",
+      "Reacciones de adición.",
+      "Espectrofotometría visible."
+    ]
+  },
+  {
+    "id": "tqi-2022-08",
+    "y": 2022,
+    "n": 8,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-08.webp"],
+    "v": "ok",
+    "s": "Una docente abordará en clase las técnicas volumétricas para el análisis a través de yodometría, para lo cual es fundamental que los estudiantes manejen algunos aspectos del fundamento de este tipo de técnicas.\n\nPara el logro del aprendizaje planteado por la docente, ¿cuál de los siguientes contenidos es esencial que los estudiantes comprendan respecto del fundamento de las volumetrías por yodometría?",
+    "o": [
+      "Las propiedades redox de los reactivos.",
+      "Las propiedades ácido-base de los reactivos.",
+      "Las valoraciones ácido-base como el punto de equivalencia.",
+      "El análisis gravimétrico, como el cálculo de analitos en la muestra."
+    ]
+  },
+  {
+    "id": "tqi-2022-09",
+    "y": 2022,
+    "n": 9,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-09.webp"],
+    "v": "ok",
+    "s": "Una dificultad conceptual frecuente de algunos estudiantes, y que les puede llevar a incurrir en equivocaciones en futuros desarrollos experimentales, es la comprensión del concepto de ionización de ácidos y bases orgánicas y su relación con la solubilidad en distintos solventes.\n\nAnte esta situación, ¿qué estrategia puede utilizar un docente para que este concepto sea aprendido con claridad por los estudiantes?",
+    "o": [
+      "Resolver junto con los estudiantes ejercicios teóricos empleando la ecuación ácido base para buffer.",
+      "Realizar junto con los estudiantes un trabajo práctico de determinación de pKa por medio de espectrofotometría ultravioleta.",
+      "Pedir a los estudiantes que busquen tablas de solubilidades de compuestos orgánicos que tengan carácter ácido y carácter básico, para discutir sobre ello en clase.",
+      "Proponer a los estudiantes que en forma experimental realicen valoraciones de ácidos y bases con ácido clorhídrico e hidróxido de sodio, empleando indicadores visuales."
+    ]
+  },
+  {
+    "id": "tqi-2022-10",
+    "y": 2022,
+    "n": 10,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-10.webp"],
+    "v": "ok",
+    "s": "Un docente decide abordar en su clase las técnicas de análisis físico-químico, poniendo especial énfasis en el caso de valoraciones ácido-base. Sin embargo, observa que el punto de viraje en una valoración volumétrica no queda del todo claro para los estudiantes, por lo que decide implementar otra actividad experimental para esclarecer el concepto.\n\n¿Cuál de los siguientes grupos de compuestos puede utilizar el docente para esta actividad, de manera de esclarecer el punto de viraje en una valoración volumétrica?",
+    "o": [
+      "Ácido acético, amoníaco y fenolftaleína.",
+      "Ácido clorhídrico, amoníaco y naranja de metilo.",
+      "Ácido acético, hidróxido de sodio y rojo de metilo.",
+      "Ácido clorhídrico, hidróxido de potasio y azul de bromotimol."
+    ]
+  },
+  {
+    "id": "tqi-2022-11",
+    "y": 2022,
+    "n": 11,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-11.webp"],
+    "v": "ok",
+    "s": "Un docente abordará las reacciones de óxido reducción en sus clases.\n\n¿Qué experimento de laboratorio le permite al docente facilitar que los estudiantes comprendan este contenido?",
+    "o": [
+      "Oxidación del hierro (4Fe + 3O₂ → 2Fe₂O₃).",
+      "Descomposición del peróxido de hidrógeno (2H₂O₂ → 2H₂O + O₂).",
+      "Combustión del octano (2C₈H₁₈ + 25O₂ → 16CO₂ + 18H₂O + energía).",
+      "Desplazamiento de la plata por cobre (Cu + Ag(NO₃)₂ → Cu(NO₃)₂ + 2Ag)."
+    ]
+  },
+  {
+    "id": "tqi-2022-12",
+    "y": 2022,
+    "n": 12,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-12.webp"],
+    "v": "ok",
+    "s": "Una docente requiere abordar la aplicación de técnicas de análisis volumétrico, considerando la precisión requerida. Para tal efecto diseña un trabajo práctico en que los estudiantes deben realizar la cuantificación de ácido ascórbico (vitamina C) con una disolución patrón de I₂.\n\n¿Cuál de los siguientes indicadores da cuenta del aprendizaje que se aborda en el trabajo práctico propuesto por la docente?",
+    "o": [
+      "Verifica la exactitud de los resultados en trabajos prácticos.",
+      "Verifica la reproducibilidad de los resultados en trabajos prácticos.",
+      "Verifica el porcentaje de recuperación en los resultados en trabajos prácticos.",
+      "Verifica los resultados obtenidos en comparación con un estándar de ácido ascórbico de pureza conocida."
+    ]
+  },
+  {
+    "id": "tqi-2022-13",
+    "y": 2022,
+    "n": 13,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-13.webp"],
+    "v": "ok",
+    "s": "Un docente desarrollará el tema de equilibrio ácido base, para lo cual está planificando plantear el siguiente ejercicio a los estudiantes: Determinar el pH de la solución resultante cuando se neutralizan 100 mL de ácido acético 0,500 M con NaOH 0,100 M hasta el punto de equivalencia, si a 25 °C la constante de acidez Ka = 1,75×10⁻⁵.\n\nEl docente solicita a los estudiantes que planteen las ecuaciones de equilibrio y determinen el pH de la solución. Como se trata de una tarea con varios pasos necesita un instrumento de evaluación que le permita determinar distintos niveles de logro de sus estudiantes.\n\nConsiderando lo anterior, ¿qué instrumento permite al profesor cumplir con dicho requerimiento?",
+    "o": [
+      "Una rúbrica.",
+      "Una lista de cotejo.",
+      "Un registro anecdótico.",
+      "Una escala de valoración."
+    ]
+  },
+  {
+    "id": "tqi-2022-14",
+    "y": 2022,
+    "n": 14,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-14.webp"],
+    "v": "ok",
+    "s": "Una docente realizará con sus estudiantes una práctica experimental en la que se determinará, mediante una valoración ácido-base, la cantidad de ácido acético (HAc) en una muestra comercial de vinagre. Previamente, abordará el material de vidrio a utilizar y los puntos más relevantes de la metodología. Sin embargo, durante la práctica, observa que sus estudiantes cometen algunos errores, principalmente al disponer los materiales necesarios y al valorar la muestra comercial.\n\n¿Cuál de los siguientes comentarios de la docente permite retroalimentar a los estudiantes y orientarlos para identificar, corregir sus errores y aprender de ellos?",
+    "o": [
+      "Está claro que el método no funcionó, pues olvidaron añadir el agente indicador.",
+      "Tengan cuidado. Recuerden que, antes de realizar la valoración, es muy importante estandarizar la disolución de NaOH.",
+      "Olvidaron anotar la alícuota de HAc antes de realizar la valoración. Eso es muy importante para poder efectuar los cálculos.",
+      "Muy bien, ya prepararon las disoluciones. Pero, ¿recuerdan cuáles son todos los elementos necesarios para realizar la valoración?"
+    ]
+  },
+  {
+    "id": "tqi-2022-15",
+    "y": 2022,
+    "n": 15,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-15.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes es un material usado para fabricar contenedores para el muestreo de gases con un alto contenido de sulfuro de hidrógeno?",
+    "o": ["Vidrio.", "Aluminio.", "Acero inoxidable.", "Politetrafluoroetileno."]
+  },
+  {
+    "id": "tqi-2022-16",
+    "y": 2022,
+    "n": 16,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-16.webp"],
+    "v": "ok",
+    "s": "Según lo dispuesto por la Superintendencia de Servicios Sanitarios División de Fiscalización, ¿con qué material debe estar elaborado el envase utilizado para tomar una muestra de agua potable donde se sospecha la presencia de fluoruro?",
+    "o": [
+      "Con cuarzo rosa.",
+      "Con vidrio neutro.",
+      "Con boro silicato neutro.",
+      "Con polietileno de alta densidad."
+    ]
+  },
+  {
+    "id": "tqi-2022-17",
+    "y": 2022,
+    "n": 17,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-17.webp"],
+    "v": "ok",
+    "s": "Para el muestreo con sistemas activos de contaminantes químicos en el ambiente, se requiere utilizar una bomba de aspiración de aire. Al efectuar esta medición, ¿qué parámetro debe calibrarse en una bomba de aspiración y cada cuánto tiempo?",
+    "o": [
+      "La temperatura, mensualmente.",
+      "El caudal, cada vez que se emplee.",
+      "La temperatura, cada vez que se emplee.",
+      "El caudal, al comenzar y al finalizar cada muestra."
+    ]
+  },
+  {
+    "id": "tqi-2022-18",
+    "y": 2022,
+    "n": 18,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-18.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la NCh 409/1, en el Manual de métodos de ensayo para agua potable, la adición de HNO₃ permite obtener pH 2, en muestras, para determinar elementos esenciales (excepto fluoruro). ¿Cuál es la finalidad de este procedimiento?",
+    "o": [
+      "Disolver sólidos presentes.",
+      "Ionizar las sales presentes.",
+      "Eliminar los residuos básicos de los detergentes.",
+      "Evitar las reacciones químicas, físicas y biológicas."
+    ]
+  },
+  {
+    "id": "tqi-2022-19",
+    "y": 2022,
+    "n": 19,
+    "a": "analisis-muestras",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-19.webp"],
+    "v": "ok",
+    "s": "En relación con el muestreo de materias primas, ¿cuál de las siguientes condiciones asegura la calidad del proceso?",
+    "o": [
+      "Considerar las propiedades de los parámetros a analizar cuando se contempla el muestreo.",
+      "Asegurar la esterilidad del dispositivo de muestreo, como pala de muestreo, lanza tomamuestra u otro.",
+      "Conocer el estado físico de la muestra, líquida o sólida, para decidir el número de muestras a tomar.",
+      "Tomar un tamaño de muestra grande, considerando una contramuestra para su reanálisis si es necesario."
+    ]
+  },
+  {
+    "id": "tqi-2022-20",
+    "y": 2022,
+    "n": 20,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-20.webp"],
+    "v": "ok",
+    "s": "Entre los parámetros por determinar en muestras de agua, la salinidad es uno de los más relevantes, la que se relaciona estrechamente con la presencia de iones disueltos. De estos, el ion cloruro, Cl⁻, es de gran relevancia dada su alta concentración en el agua potable.\n\n¿Cuál de los siguientes métodos se utiliza para identificar la concentración de iones cloruro en una muestra de agua potable?",
+    "o": ["Método de Mohr.", "Método pHmétrico.", "Método de Kjeldahl.", "Método conductimétrico."]
+  },
+  {
+    "id": "tqi-2022-21",
+    "y": 2022,
+    "n": 21,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-21.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes métodos analíticos determina la concentración de materia orgánica en una muestra de agua residual?",
+    "o": [
+      "Método del ácido ascórbico.",
+      "Método de volumetría por complejación.",
+      "Método de demanda química de oxígeno.",
+      "Método de demanda bioquímica de oxígeno."
+    ]
+  },
+  {
+    "id": "tqi-2022-22",
+    "y": 2022,
+    "n": 22,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-22.webp"],
+    "v": "ok",
+    "s": "En el análisis de suelos contaminados, uno de los analitos importantes por determinar es el cromo, dada su participación en una serie de procesos biológicos y también porque en altas cantidades es tóxico.\n\nConsiderando estas características de las muestras de suelos, ¿cuál de las siguientes técnicas instrumentales permite la detección cuantitativa de cromo?",
+    "o": [
+      "Fluorescencia.",
+      "Espectroscopía infrarroja.",
+      "Espectroscopía UV-visible.",
+      "Espectroscopía de absorción atómica."
+    ]
+  },
+  {
+    "id": "tqi-2022-23",
+    "y": 2022,
+    "n": 23,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-23.webp"],
+    "v": "ok",
+    "s": "En la industria de productos lácteos se requiere cuantificar diversos parámetros. ¿Qué técnica se utiliza para determinar el contenido graso de una muestra de leche en polvo?",
+    "o": ["Soxhlet.", "Sublimación.", "Cromatografía flash.", "Destilación fraccionada."]
+  },
+  {
+    "id": "tqi-2022-24",
+    "y": 2022,
+    "n": 24,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-24.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes métodos se debe utilizar para la separación de material particulado del aire?",
+    "o": [
+      "Separación por ciclones.",
+      "Separación por imantación.",
+      "Separación por membranas.",
+      "Separación por centrifugado."
+    ]
+  },
+  {
+    "id": "tqi-2022-25",
+    "y": 2022,
+    "n": 25,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-25.webp"],
+    "v": "ok",
+    "s": "Para la determinación de solventes residuales (compuestos orgánicos volátiles) en una materia prima destinada a la producción de medicamentos, ¿qué técnica instrumental se debe utilizar?",
+    "o": [
+      "Cromatografía líquida.",
+      "Cromatografía gaseosa.",
+      "Espectrofotometría infrarroja.",
+      "Espectrofotometría ultravioleta."
+    ]
+  },
+  {
+    "id": "tqi-2022-26",
+    "y": 2022,
+    "n": 26,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-26.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tqi-2022-27",
+    "y": 2022,
+    "n": 27,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-27.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes características debe poseer una bodega donde se almacena NaOH?",
+    "o": [
+      "Tener piso rugoso.",
+      "Carecer de ventilación.",
+      "Contar con un suelo poroso.",
+      "Presentar muros resistentes al agua."
+    ]
+  },
+  {
+    "id": "tqi-2022-28",
+    "y": 2022,
+    "n": 28,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-28.webp"],
+    "v": "ok",
+    "s": "El proceso básico de producción industrial del amoníaco (NH₃), conocido como el proceso de Haber, utiliza gas natural (que aporta hidrógeno) y aire (que aporta nitrógeno).\n\nEn este proceso, ¿cuántos mol de hidrógeno se necesitan para producir un mol de amoníaco?",
+    "o": ["1 mol.", "1,5 mol.", "2 mol.", "3 mol."]
+  },
+  {
+    "id": "tqi-2022-29",
+    "y": 2022,
+    "n": 29,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-29.webp"],
+    "v": "ok",
+    "s": "El azúcar se obtiene industrialmente de la remolacha, siguiendo básicamente las siguientes etapas:\n\n• Disolución de los solutos en la fase líquida.\n• Separación del sólido inerte (fase portadora).\n• Recuperación del disolvente (solamente si es necesario).\n• Lavado del sólido inerte para recuperar mayor cantidad de soluto.\n\n¿Cuál es el proceso que contiene todas las etapas descritas?",
+    "o": ["La lixiviación.", "La precipitación.", "La fermentación.", "La saponificación."]
+  },
+  {
+    "id": "tqi-2022-30",
+    "y": 2022,
+    "n": 30,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-30.webp"],
+    "v": "ok",
+    "s": "El polietileno de baja densidad (LDPE) es probablemente el polímero más comercializado a nivel mundial, dado su amplio rango de aplicaciones.\n\n¿Con qué nombre se conoce la reacción a partir de la que se obtiene este polímero?",
+    "o": [
+      "Polimerización viviente.",
+      "Polimerización radicalaria.",
+      "Polimerización Ziegler-Natta.",
+      "Polimerización por condensación."
+    ]
+  },
+  {
+    "id": "tqi-2022-31",
+    "y": 2022,
+    "n": 31,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-31.webp"],
+    "v": "ok",
+    "s": "En el proceso de gasificación del carbón, es importante eliminar cualquier compuesto tóxico que sea perjudicial para el medio ambiente y para la salud, utilizando una reacción química llamada Reacción de Shift. ¿Cuál de las siguientes opciones corresponde a esta reacción?",
+    "o": [
+      "C + CO₂ ⟶ 2 CO",
+      "C + H₂O(g) ⟶ CO + H₂",
+      "CO + H₂O(g) ⟶ CO₂ + H₂",
+      "CO + 3H₂ ⟶ CH₄ + H₂O"
+    ]
+  },
+  {
+    "id": "tqi-2022-32",
+    "y": 2022,
+    "n": 32,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-32.webp"],
+    "v": "ok",
+    "s": "En la fabricación de cerámica, ¿cuál de las siguientes opciones corresponde al proceso de deshidratación?",
+    "o": [
+      "CaCO₃ —> CaO + CO₂",
+      "CnHm + O₂ —> CO₂ + H₂O",
+      "2SiO₂ + 3Al₂O₃ —> 3 Al₂O₃ x 2SiO₂",
+      "2SiO₂ x Al₂O₃ x 2H₂O —> 2SiO₂ x Al₂O₃ + 2H₂O"
+    ]
+  },
+  {
+    "id": "tqi-2022-33",
+    "y": 2022,
+    "n": 33,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-33.webp"],
+    "v": "ok",
+    "s": "En un proceso industrial, se requiere seleccionar una bomba para transvasar un fluido de alta viscosidad. ¿Cuál es la relación de compresión que debe tener la bomba seleccionada?",
+    "o": ["1:1", "10:1", "60:1", "20:1"]
+  },
+  {
+    "id": "tqi-2022-34",
+    "y": 2022,
+    "n": 34,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-34.webp"],
+    "v": "ok",
+    "s": "Las aguas residuales contienen una amplia variedad de especies químicas que las hacen difíciles de procesar; además, tienen una alta acción corrosiva, principal responsable del deterioro de la infraestructura utilizada para su transporte. Por este motivo, es necesario el uso de tuberías y equipamiento con capacidad para soportar estas condiciones.\n\nConsiderando lo anterior, ¿cuál de las siguientes bombas se debe utilizar para el transporte de aguas residuales corrosivas?",
+    "o": [
+      "Bomba neumática.",
+      "Bomba centrífuga.",
+      "Bomba de turbina.",
+      "Bomba de desplazamiento positivo."
+    ]
+  },
+  {
+    "id": "tqi-2022-35",
+    "y": 2022,
+    "n": 35,
+    "a": "procesos-fabricacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-35.webp"],
+    "v": "ok",
+    "s": "Una refinería de petróleo requiere una bomba para impulsar distintos tipos de fluidos, que convierta energía mecánica de un rodete en cinética, trasladando un fluido. Debe ser de operación sencilla y bajo costo.\n\n¿Cuál de las siguientes bombas cumple con las características descritas?",
+    "o": [
+      "Bomba centrífuga.",
+      "Bomba de turbina.",
+      "Bomba de diafragma.",
+      "Bomba de desplazamiento positivo."
+    ]
+  },
+  {
+    "id": "tqi-2022-36",
+    "y": 2022,
+    "n": 36,
+    "a": "analisis-laboratorio",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-36.webp"],
+    "v": "ok",
+    "pre": "Se requiere determinar si un individuo es consumidor de benzodiazepinas (por ejemplo, diazepam). Para tal efecto se toma una muestra de pelo, la que se somete al procedimiento de preparación de muestras que se observa en la siguiente imagen, para su posterior análisis por cromatografía líquida de alta eficiencia con detector de masa.",
+    "ie": ["/ecep/eb-quimica-industrial-tp/f/2022-36.webp"],
+    "s": "De acuerdo con la descripción anterior, ¿a qué procesos corresponden las etapas A y E de la imagen, respectivamente?",
+    "o": [
+      "Limpieza; derivatización.",
+      "Pulverización; derivatización.",
+      "Pulverización; reconstitución.",
+      "Descontaminación; reconstitución."
+    ]
+  },
+  {
+    "id": "tqi-2022-37",
+    "y": 2022,
+    "n": 37,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-37.webp"],
+    "v": "ok",
+    "s": "En las normativas de agua, tanto para calidad como para emisión, se requiere determinar presencia de algunos metales pesados dentro de los límites máximos permisibles.\n\nPara la digestión de una muestra tomada en un laboratorio de tratamiento de RILES de la industria automotriz, ¿qué método se utiliza para determinar la presencia de metales pesados por absorción atómica?",
+    "o": [
+      "De digestión DQO.",
+      "De digestión ácida.",
+      "De digestión de cianuros.",
+      "De digestión según Kjeldahl."
+    ]
+  },
+  {
+    "id": "tqi-2022-38",
+    "y": 2022,
+    "n": 38,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-38.webp"],
+    "v": "ok",
+    "s": "En el análisis químico de agua potable, se cuantifica la presencia de sulfatos. ¿Qué técnica se debe utilizar para determinar la cantidad de este anión?",
+    "o": [
+      "Método volumétrico.",
+      "Método gravimétrico.",
+      "Método nefelométrico.",
+      "Método amperométrico."
+    ]
+  },
+  {
+    "id": "tqi-2022-39",
+    "y": 2022,
+    "n": 39,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-39.webp"],
+    "v": "ok",
+    "s": "Se requiere seleccionar un método para la determinación del contenido de nitrógeno en muestras de alimentos, que permita entregar el contenido de nitrógeno proteico, basándose en el uso de iones cúpricos y su interacción con los enlaces peptídicos de proteínas.\n\nPara efectuar dicha determinación, ¿cuál de los siguientes métodos cumple con los requerimientos señalados?",
+    "o": ["Método Lowry.", "Método Biuret.", "Método Dumas.", "Método Kjeldhal."]
+  },
+  {
+    "id": "tqi-2022-40",
+    "y": 2022,
+    "n": 40,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-40.webp"],
+    "v": "ok",
+    "s": "El arsénico (As), uno de los metales pesados más perjudiciales, es un elemento que destaca por ser fuertemente absorbido por el suelo, provocando la reducción del rendimiento de muchos cultivos, además de daños graves a la salud de las personas. Debido a esto, es fundamental la aplicación de procedimientos adecuados para su detección y cuantificación.\n\nAl respecto, ¿cuál de las siguientes acciones es parte exclusiva del procedimiento que se debe realizar para la determinación de As en muestras de suelo?",
+    "o": [
+      "Calcinar la muestra entre 360 °C y 440 °C.",
+      "Secar la muestra en estufa a 105 °C hasta masa constante.",
+      "Medir la conductividad eléctrica de una suspensión de suelo.",
+      "Analizar mediante EAA una muestra tratada con ácido nítrico."
+    ]
+  },
+  {
+    "id": "tqi-2022-41",
+    "y": 2022,
+    "n": 41,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-41.webp"],
+    "v": "ok",
+    "s": "El policloruro de vinilo (PVC) es un polímero utilizado para el empaque de alimentos. El contenido de su monómero residual, el mono cloruro de vinilo (MVC), es controlado estrictamente debido a su toxicidad. ¿Qué técnica analítica se debe emplear para determinar este contenido?",
+    "o": [
+      "Cromatografía gaseosa.",
+      "Espectroscopía infrarroja.",
+      "Cromatografía líquida (HPLC).",
+      "Espectroscopía ultravioleta visible."
+    ]
+  },
+  {
+    "id": "tqi-2022-42",
+    "y": 2022,
+    "n": 42,
+    "a": "analisis-laboratorio",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-quimica-industrial-tp/q/2022-42.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes técnicas fisicoquímicas se utiliza en el control de calidad en la fabricación de pinturas?",
+    "o": [
+      "Complejación de iones calcio y magnesio.",
+      "Gravimetría para la determinación de la densidad.",
+      "Volumetría redox para la determinación de cloruros.",
+      "Polarimetría para la determinación de la rotación óptica."
+    ]
   }
 ]
