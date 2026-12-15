@@ -309,7 +309,14 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-musica/q/2017-19.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "¿Qué instrumento(s) musical(es) y/o voz ejecuta(n) motivos melódicos en la audición correspondiente al track 4?",
+    "o": [
+      "Solo la voz.",
+      "La voz y la 1ª guitarra.",
+      "La voz, la 1ª guitarra y el bajo.",
+      "La voz, la 1ª guitarra, la 2ª guitarra y el bajo."
+    ]
   },
   {
     "id": "ebu-2017-20",
@@ -531,10 +538,18 @@
     "y": 2017,
     "n": 34,
     "a": "lenguaje",
-    "m": "i",
+    "m": "h",
     "c": 1,
     "img": ["/ecep/eb-musica/q/2017-34.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Compare los dos trozos musicales que se presentan a continuación (Trozo A y Trozo B). ¿Cómo se relacionan estos dos trozos musicales entre sí?",
+    "o": [
+      "A y B son independientes.",
+      "B es una variación de A.",
+      "B es una sección de desarrollo de A.",
+      "B es una sección armónica de A."
+    ],
+    "ie": ["/ecep/eb-musica/q/2017-34.webp"]
   },
   {
     "id": "ebu-2017-35",
@@ -914,10 +929,13 @@
     "y": 2018,
     "n": 3,
     "a": "lenguaje",
-    "m": "i",
+    "m": "h",
     "c": 2,
     "img": ["/ecep/eb-musica/q/2018-03.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Un profesor de 5º Básico desea iniciar la enseñanza de la flauta dulce con sus estudiantes. ¿Cuál de los siguientes intervalos requiere de acciones que representan una mayor dificultad técnica para el estudiante que se inicia en la ejecución de la flauta dulce soprano?",
+    "o": ["Imagen A.", "Imagen B.", "Imagen C.", "Imagen D."],
+    "ie": ["/ecep/eb-musica/q/2018-03.webp"]
   },
   {
     "id": "ebu-2018-04",
@@ -1470,30 +1488,49 @@
     "y": 2018,
     "n": 39,
     "a": "lenguaje",
-    "m": "i",
+    "m": "h",
     "c": 1,
     "img": ["/ecep/eb-musica/q/2018-39.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Compare los dos trozos musicales que se presentan a continuación (Trozo A y Trozo B). ¿Cómo se relacionan estos dos trozos musicales entre sí?",
+    "o": [
+      "A y B son independientes.",
+      "B es una variación de A.",
+      "B es una sección de desarrollo de A.",
+      "B es una sección armónica de A."
+    ],
+    "ie": ["/ecep/eb-musica/q/2018-39.webp"]
   },
   {
     "id": "ebu-2018-40",
     "y": 2018,
     "n": 40,
     "a": "lenguaje",
-    "m": "i",
+    "m": "h",
     "c": 1,
     "img": ["/ecep/eb-musica/q/2018-40.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "¿Cuál de las siguientes armonizaciones con línea de bajo se ajusta mejor a la línea melódica dada?",
+    "o": ["Imagen A.", "Imagen B.", "Imagen C.", "Imagen D."],
+    "ie": ["/ecep/eb-musica/q/2018-40.webp"]
   },
   {
     "id": "ebu-2018-41",
     "y": 2018,
     "n": 41,
     "a": "practica",
-    "m": "i",
+    "m": "h",
     "c": 0,
     "img": ["/ecep/eb-musica/q/2018-41.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "¿Qué registros vocales resultan más adecuados para la 3ª y 4ª voz, respectivamente, en la siguiente partitura?",
+    "o": [
+      "Contralto y tenor.",
+      "Soprano III y tenor.",
+      "Soprano III y contralto.",
+      "Mezzosoprano y contralto."
+    ],
+    "ie": ["/ecep/eb-musica/f/2018-41.webp"]
   },
   {
     "id": "ebu-2018-42",
@@ -1721,10 +1758,13 @@
     "y": 2018,
     "n": 58,
     "a": "lenguaje",
-    "m": "i",
+    "m": "h",
     "c": 0,
     "img": ["/ecep/eb-musica/q/2018-58.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Observe la siguiente imagen, que presenta el rango de audición humana en relación con la intensidad del sonido. ¿Cuál de las siguientes opciones corresponde al umbral de audibilidad?",
+    "o": ["0 dB.", "35 dB.", "120 dB.", "140 dB."],
+    "ie": ["/ecep/eb-musica/q/2018-58.webp"]
   },
   {
     "id": "ebu-2019-01",
@@ -2140,7 +2180,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-musica/q/2019-24.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones corresponde a la notación correcta, en diagrama de acordes para ukelele soprano, de la serie armónica Lam – DO – SOLM?",
+    "o": ["Diagramas A.", "Diagramas B.", "Diagramas C.", "Diagramas D."]
   },
   {
     "id": "ebu-2019-25",
@@ -2352,10 +2394,18 @@
     "y": 2019,
     "n": 38,
     "a": "practica",
-    "m": "i",
+    "m": "h",
     "c": 0,
     "img": ["/ecep/eb-musica/q/2019-38.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "¿Qué registros vocales resultan más adecuados para la 3ª y 4ª voz, respectivamente, en la siguiente partitura?",
+    "o": [
+      "Contralto y tenor.",
+      "Soprano III y tenor.",
+      "Soprano III y contralto.",
+      "Mezzosoprano y contralto."
+    ],
+    "ie": ["/ecep/eb-musica/f/2019-38.webp"]
   },
   {
     "id": "ebu-2019-39",
@@ -2375,10 +2425,13 @@
     "y": 2019,
     "n": 40,
     "a": "lenguaje",
-    "m": "i",
+    "m": "h",
     "c": 1,
     "img": ["/ecep/eb-musica/q/2019-40.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "¿Cuál de las siguientes armonizaciones con línea de bajo se ajusta mejor a la línea melódica dada?",
+    "o": ["Imagen A.", "Imagen B.", "Imagen C.", "Imagen D."],
+    "ie": ["/ecep/eb-musica/q/2019-40.webp"]
   },
   {
     "id": "ebu-2019-41",
@@ -2665,7 +2718,9 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-musica/q/2019-58.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "¿Qué tipo de respiración es la adecuada para la fonación?",
+    "o": ["Clavicular.", "Torácica intermedia.", "Intercostal.", "Costo-abdominal."]
   },
   {
     "id": "ebu-2020-01",
@@ -3091,7 +3146,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-musica/q/2020-24.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones corresponde a la notación correcta, en diagrama de acordes para ukelele soprano, de la serie armónica Lam – DO – SOLM?",
+    "o": ["Diagramas A.", "Diagramas B.", "Diagramas C.", "Diagramas D."]
   },
   {
     "id": "ebu-2020-25",
@@ -3661,10 +3718,17 @@
     "y": 2020,
     "n": 60,
     "a": "lenguaje",
-    "m": "i",
+    "m": "t",
     "c": 1,
     "img": ["/ecep/eb-musica/q/2020-60.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Un profesor de Música realiza en clases una audición de un concierto para dos solistas y orquesta. Durante la audición, invita a los alumnos a distinguir las líneas melódicas de cada solista e imaginar que ambos instrumentos se relacionan entre sí como si estuviesen sosteniendo una conversación. ¿Qué objetivo de aprendizaje persigue principalmente la actividad anterior?",
+    "o": [
+      "Ejercitar la audición interna.",
+      "Fomentar la apreciación estética.",
+      "Realizar un análisis estructural.",
+      "Desarrollar la expresión corporal."
+    ]
   },
   {
     "id": "ebu-2021-01",
@@ -3722,7 +3786,9 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-musica/q/2021-04.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Un docente de 6º Básico abordará el concepto de texturas musicales. Para introducir el tema, presentará a los estudiantes diagramas que representen las diversas texturas. ¿Qué tipo de diagrama representa apropiadamente la homorritmia?",
+    "o": ["Diagrama A.", "Diagrama B.", "Diagrama C.", "Diagrama D."]
   },
   {
     "id": "ebu-2021-05",
@@ -3888,10 +3954,17 @@
     "y": 2021,
     "n": 14,
     "a": "lenguaje",
-    "m": "i",
+    "m": "t",
     "c": 3,
     "img": ["/ecep/eb-musica/q/2021-14.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "En un 7° Básico, en el taller de conjunto instrumental, la profesora ha estado trabajando la interpretación de un arreglo para dos voces y acompañamiento instrumental. Los estudiantes, en grupos, presentaron la interpretación de la pieza considerando los criterios de precisión rítmica, justeza armónica y melódica, y uso correcto de recursos expresivos y técnica instrumental. Al finalizar las presentaciones, la docente detecta que un grupo de estudiantes comete errores de duración en algunas figuras, ejecutando galopas en lugar de síncopas, cuando estas aparecen en la partitura. ¿Qué retroalimentación formativa de la docente posibilitaría a los estudiantes superar el error y cumplir con los criterios establecidos para la interpretación de la pieza?",
+    "o": [
+      "Es indudable que han mejorado notoriamente la ejecución de la pieza; sin embargo, siempre es posible perfeccionar la lectura musical. ¿Qué aspecto de la interpretación de la pieza advierten más débil?",
+      "Felicito la correcta ejecución de la pieza musical. A continuación, los y las invito a escuchar un audio de la pieza, concentrándose en los aspectos métricos y de tempo, que son los que aún hay que mejorar.",
+      "Durante la interpretación, han alcanzado una gran capacidad de concentración, ¡felicitaciones! En cuanto a los aspectos rítmicos, es necesario rectificar la ejecución de las galopas al interpretarlas en conjunto.",
+      "El acompañamiento armónico y la precisión melódica han alcanzado un buen nivel interpretativo. Respecto de lo rítmico, ¿podrían distinguir qué subdivisiones de la cuartina aparecen en la partitura y cuál de ellas es la que ejecutaron en su interpretación?"
+    ]
   },
   {
     "id": "ebu-2021-15",
@@ -4529,7 +4602,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-musica/q/2021-55.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones representa el esquema rítmico del bombo y la guitarra, característico de la Pericona?",
+    "o": ["Opción A.", "Opción B.", "Opción C.", "Opción D."]
   },
   {
     "id": "ebu-2021-56",
@@ -4836,10 +4911,17 @@
     "y": 2022,
     "n": 14,
     "a": "lenguaje",
-    "m": "i",
+    "m": "t",
     "c": 3,
     "img": ["/ecep/eb-musica/q/2022-14.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "En un 7° Básico, en el taller de conjunto instrumental, la profesora ha estado trabajando la interpretación de un arreglo para dos voces y acompañamiento instrumental. Los estudiantes, en grupos, presentaron la interpretación de la pieza considerando los criterios de precisión rítmica, justeza armónica y melódica, y uso correcto de recursos expresivos y técnica instrumental. Al finalizar las presentaciones, la docente detecta que un grupo de estudiantes comete errores de duración en algunas figuras, ejecutando galopas en lugar de síncopas, cuando estas aparecen en la partitura. ¿Qué retroalimentación de la docente posibilita a los estudiantes superar el error y cumplir con los criterios establecidos para la interpretación de la pieza?",
+    "o": [
+      "Es indudable que han mejorado notoriamente la ejecución de la pieza; sin embargo, siempre es posible perfeccionar la lectura musical. ¿Qué aspecto de la interpretación de la pieza advierten más débil?",
+      "Felicito la correcta ejecución de la pieza musical. A continuación, los y las invito a escuchar un audio de la pieza, concentrándose en los aspectos métricos y de tempo, que son los que aún hay que mejorar.",
+      "Durante la interpretación, han alcanzado una gran capacidad de concentración, ¡felicitaciones! En cuanto a los aspectos rítmicos, es necesario rectificar la ejecución de las galopas al interpretarlas en conjunto.",
+      "El acompañamiento armónico y la precisión melódica han alcanzado un buen nivel interpretativo. Respecto de lo rítmico, ¿podrían distinguir qué subdivisiones de la cuartina aparecen en la partitura y cuál de ellas es la que ejecutaron en su interpretación?"
+    ]
   },
   {
     "id": "ebu-2022-15",
@@ -5436,7 +5518,9 @@
     "m": "i",
     "c": 0,
     "img": ["/ecep/eb-musica/q/2022-55.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones representa el esquema rítmico del bombo y la guitarra, característico de la Pericona?",
+    "o": ["Opción A.", "Opción B.", "Opción C.", "Opción D."]
   },
   {
     "id": "ebu-2022-56",
@@ -5674,11 +5758,13 @@
     "y": 2024,
     "n": 11,
     "a": "lenguaje",
-    "m": "i",
+    "m": "t",
     "c": 0,
     "img": ["/ecep/eb-musica/q/2024-11.webp"],
     "v": "ok",
-    "au": ["/ecep/eb-musica/a/2024-a1.mp3"]
+    "au": ["/ecep/eb-musica/a/2024-a1.mp3"],
+    "s": "Escuchar audio N°1. Según los timbres y ritmos presentes en el siguiente audio, ¿a qué país pertenece la música del fragmento escuchado?",
+    "o": ["A Colombia.", "A Venezuela.", "A Ecuador.", "A Perú."]
   },
   {
     "id": "ebu-2024-12",
@@ -5718,7 +5804,14 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-musica/q/2024-14.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "¿Cuál de las siguientes posturas es adecuada para evitar lesiones derivadas de la ejecución del piano?",
+    "o": [
+      "Postura A (mano tensa, dedos extendidos y planos sobre las teclas).",
+      "Postura B (muñeca hiperextendida hacia arriba, dedos rígidos).",
+      "Postura C (mano relajada, muñeca alineada con el antebrazo y dedos naturalmente curvados).",
+      "Postura D (muñeca caída hacia abajo, dedo extendido en tensión sobre una tecla)."
+    ]
   },
   {
     "id": "ebu-2024-15",
@@ -5798,7 +5891,9 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/eb-musica/q/2024-20.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "Según el análisis visual de la partitura, ¿cuál es la estructura del fragmento musical que aparece en ella?",
+    "o": ["A B A B.", "A B A.", "A A B B.", "A B C."]
   },
   {
     "id": "ebu-2024-21",
@@ -6068,21 +6163,27 @@
     "y": 2024,
     "n": 39,
     "a": "lenguaje",
-    "m": "i",
+    "m": "h",
     "c": 3,
     "img": ["/ecep/eb-musica/q/2024-39.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "¿En qué opción se aprecia un ostinato como forma de acompañamiento?",
+    "o": ["Opción A.", "Opción B.", "Opción C.", "Opción D."],
+    "ie": ["/ecep/eb-musica/q/2024-39.webp"]
   },
   {
     "id": "ebu-2024-40",
     "y": 2024,
     "n": 40,
     "a": "lenguaje",
-    "m": "i",
+    "m": "h",
     "c": 1,
     "img": ["/ecep/eb-musica/q/2024-40.webp"],
     "v": "ok",
-    "au": ["/ecep/eb-musica/a/2024-a3.mp3"]
+    "au": ["/ecep/eb-musica/a/2024-a3.mp3"],
+    "s": "Escuchar audio N°3. En un bombo, ¿cuál es el acompañamiento más básico para el extracto de la audición?",
+    "o": ["Opción A.", "Opción B.", "Opción C.", "Opción D."],
+    "ie": ["/ecep/eb-musica/q/2024-40.webp"]
   },
   {
     "id": "ebu-2024-41",
@@ -6123,10 +6224,13 @@
     "y": 2024,
     "n": 43,
     "a": "lenguaje",
-    "m": "i",
+    "m": "h",
     "c": 0,
     "img": ["/ecep/eb-musica/q/2024-43.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "¿Cuál de las partituras presenta un menor grado de dificultad de ejecución respecto de las demás?",
+    "o": ["Partitura A.", "Partitura B.", "Partitura C.", "Partitura D."],
+    "ie": ["/ecep/eb-musica/q/2024-43.webp"]
   },
   {
     "id": "ebu-2024-44",
@@ -6272,7 +6376,14 @@
     "m": "i",
     "c": 3,
     "img": ["/ecep/eb-musica/q/2024-53.webp"],
-    "v": "ok"
+    "v": "ok",
+    "s": "En un establecimiento, un grupo de estudiantes realiza un proyecto para crear una radio online con transmisión de programas y música, que llega a la audiencia mediante una red digital en tiempo real. ¿Qué tipo de licencia se requiere para desarrollar este proyecto?",
+    "o": [
+      "Licencia de sincronización.",
+      "Licencia de descarga.",
+      "Licencia de streaming.",
+      "Licencia de webcasting."
+    ]
   },
   {
     "id": "ebu-2024-54",
