@@ -2051,7 +2051,7 @@
     "pre": "Lea el siguiente caso y responda.\n\nLuego de atracar una nave en puerto, el importador requiere almacenar la carga cuyo valor aduanero es de US$10.000, por un plazo de 90 días. El Servicio Nacional de Aduana ha señalado que existe un tipo de recinto aduanero de almacenaje para este efecto.",
     "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2019-01.webp"],
     "g": "top-r2019-01",
-    "rep": [2019, 2020]
+    "rep": [2019, 2020, 2024]
   },
   {
     "id": "top-2019-02",
@@ -2592,7 +2592,7 @@
     "s": "Cuando se termina de consolidar un contenedor, se emite un documento que certifica las marcas, cantidades, kilos, tipo de carga, condiciones de la carga, tipo de contenedor, tara, nave, viaje, puerto de embarque y de destino.\nDe acuerdo con las normas internacionales de estiba, ¿cuál es el documento oficial que se emite para respaldar la consolidación?",
     "o": ["Tarja.", "Lista de Empaque.", "Inventario de Carga.", "Relación de Hechos."],
     "g": "top-r2019-31",
-    "rep": [2019, 2020]
+    "rep": [2019, 2020, 2024]
   },
   {
     "id": "top-2019-32",
@@ -3141,7 +3141,7 @@
     "pre": "Lea el siguiente caso y responda.\n\nLuego de atracar una nave en puerto, el importador requiere almacenar la carga cuyo valor aduanero es de US$10.000, por un plazo de 90 días. El Servicio Nacional de Aduana ha señalado que existe un tipo de recinto aduanero de almacenaje para este efecto.",
     "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-01.webp"],
     "g": "top-r2019-01",
-    "rep": [2019, 2020]
+    "rep": [2019, 2020, 2024]
   },
   {
     "id": "top-2020-02",
@@ -3196,7 +3196,9 @@
       "Consolidar la carga en contenedores bajo régimen LCL/LCL, ubicando los artículos pesados en un lado y los voluminosos en otro lado del contenedor.",
       "Consolidar la carga en los contenedores en régimen FCL/FCL, ubicando las mercancías de mayor valor comercial en el piso y las de menor valor comercial sobre ellas.",
       "Poner material de madera o cartón entre las capas para distribuir los pesos de manera uniforme y evitar que los productos frágiles puedan dañarse al colocar una carga sobre otra."
-    ]
+    ],
+    "g": "top-r2020-04",
+    "rep": [2020, 2024]
   },
   {
     "id": "top-2020-05",
@@ -3208,7 +3210,9 @@
     "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-05.webp"],
     "v": "ok",
     "s": "Un departamento de fruta solicita la consolidación de carga paletizada con kiwis de exportación. Considerando las características de esta carga, ¿cuál es el equipo más adecuado que se debe utilizar para la consolidación de esta?",
-    "o": ["Grúa RPG.", "Transpaleta.", "Grúa horquilla a gas.", "Grúa horquilla eléctrica."]
+    "o": ["Grúa RPG.", "Transpaleta.", "Grúa horquilla a gas.", "Grúa horquilla eléctrica."],
+    "g": "top-r2020-05",
+    "rep": [2020, 2024]
   },
   {
     "id": "top-2020-06",
@@ -3306,7 +3310,9 @@
     "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-11.webp"],
     "v": "ok",
     "s": "Se recibe una carga automotora con un máximo de un litro de combustible en su estanque y con los bornes de la batería desconectados. Al momento de recibir la carga en el depósito portuario, ¿cómo la debe clasificar el almacenista?",
-    "o": ["Carga general.", "Carga especial.", "Carga peligrosa.", "Carga unitarizada."]
+    "o": ["Carga general.", "Carga especial.", "Carga peligrosa.", "Carga unitarizada."],
+    "g": "top-r2020-11",
+    "rep": [2020, 2024]
   },
   {
     "id": "top-2020-12",
@@ -3318,7 +3324,9 @@
     "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-12.webp"],
     "v": "ok",
     "s": "Cuando se planifica la entrega de cargas de un desconsolidado, ¿cómo se debe separar la carga para su despacho desde los recintos portuarios?",
-    "o": ["Por color.", "Por cajas.", "Por dimensiones.", "Por marcas y contramarcas."]
+    "o": ["Por color.", "Por cajas.", "Por dimensiones.", "Por marcas y contramarcas."],
+    "g": "top-r2020-12",
+    "rep": [2020, 2024]
   },
   {
     "id": "top-2020-13",
@@ -3368,7 +3376,9 @@
     "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-16.webp"],
     "v": "ok",
     "s": "¿Cuál de estos equipos es el más eficiente para la descarga y apilamiento de contenedores desde camión a patio?",
-    "o": ["Grúa STS.", "Grúa RTG.", "Grúa Horquilla.", "Grúa Sidelifter."]
+    "o": ["Grúa STS.", "Grúa RTG.", "Grúa Horquilla.", "Grúa Sidelifter."],
+    "g": "top-r2020-16",
+    "rep": [2020, 2024]
   },
   {
     "id": "top-2020-17",
@@ -3408,7 +3418,9 @@
       "Se puede volver inestable con el calor."
     ],
     "pre": "Observe la siguiente simbología:",
-    "ie": ["/ecep/eb-operaciones-portuarias-tp/f/2020-18.webp"]
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/f/2020-18.webp"],
+    "g": "top-r2020-18",
+    "rep": [2020, 2024]
   },
   {
     "id": "top-2020-19",
@@ -3478,7 +3490,9 @@
       "Informar al dueño, consignante o consignatario de la mercancía sobre las irregularidades presentes en los documentos para que haga corrección de estos.",
       "Informar las irregularidades de la declaración al Superintendente de Aduanas para que este tome medidas ajustadas a las normas legales y reglamentarias.",
       "Interponer una reclamación en el Servicio de Aduanas que será fallada por el Administrador de la Aduana respectiva, dentro del plazo de quince días hábiles contados desde la fecha de su formalización."
-    ]
+    ],
+    "g": "top-r2020-22",
+    "rep": [2020, 2024]
   },
   {
     "id": "top-2020-23",
@@ -3597,7 +3611,9 @@
     "img": ["/ecep/eb-operaciones-portuarias-tp/q/2020-29.webp"],
     "v": "ok",
     "s": "La carga de un barco con mercancías extranjeras estará de tránsito en el país por un período de 18 días. ¿Con qué tasa se debiesen gravar las mercancías extranjeras por su admisión temporal en el país?",
-    "o": ["2,5 %", "5 %", "10 %", "15 %"]
+    "o": ["2,5 %", "5 %", "10 %", "15 %"],
+    "g": "top-r2020-29",
+    "rep": [2020, 2024]
   },
   {
     "id": "top-2020-30",
@@ -3630,7 +3646,7 @@
     "s": "Cuando se termina de consolidar un contenedor, se emite un documento que certifica las marcas, cantidades, kilos, tipo de carga, condiciones de la carga, tipo de contenedor, tara, nave, viaje, puerto de embarque y de destino.\nDe acuerdo con las normas internacionales de estiba, ¿cuál es el documento oficial que se emite para respaldar la consolidación?",
     "o": ["Tarja.", "Lista de Empaque.", "Inventario de Carga.", "Relación de Hechos."],
     "g": "top-r2019-31",
-    "rep": [2019, 2020]
+    "rep": [2019, 2020, 2024]
   },
   {
     "id": "top-2020-32",
@@ -3647,7 +3663,9 @@
       "Declaración de Salida Temporal.",
       "Lista de Empaque.",
       "Documento Único de Salida (DUS)."
-    ]
+    ],
+    "g": "top-r2020-32",
+    "rep": [2020, 2024]
   },
   {
     "id": "top-2020-33",
@@ -3740,7 +3758,9 @@
       "MIC/DTA (Manifiesto Internacional de Carga/Declaración de Tránsito Aduanero)."
     ],
     "pre": "Se instruye la recepción de carga proveniente de Argentina, por vía terrestre.",
-    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-37.webp"]
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-37.webp"],
+    "g": "top-r2020-37",
+    "rep": [2020, 2024]
   },
   {
     "id": "top-2020-38",
@@ -3797,7 +3817,9 @@
       "Inclinar la cabeza firmemente hacia atrás con una mano, mientras se levanta el cuello con la otra, para aliviar cualquier obstrucción respiratoria."
     ],
     "pre": "En una faena, un individuo se encuentra sin respiración, pero el corazón late (presenta pulso).",
-    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-40.webp"]
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-40.webp"],
+    "g": "top-r2020-40",
+    "rep": [2020, 2024]
   },
   {
     "id": "top-2020-41",
@@ -3850,7 +3872,9 @@
       "Mantener a 4 metros de distancia."
     ],
     "pre": "Se recibirá carga catalogada como mercancía peligrosa de la Clase 5.2 dentro de los almacenes portuarios.",
-    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-43.webp"]
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2020-43.webp"],
+    "g": "top-r2020-43",
+    "rep": [2020, 2024]
   },
   {
     "id": "top-2020-44",
@@ -4157,6 +4181,1055 @@
       "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar.",
       "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
       "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
+    ]
+  },
+  {
+    "id": "top-2024-01",
+    "y": 2024,
+    "n": 1,
+    "a": "sustentabilidad-tic",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-01.webp"],
+    "v": "ok",
+    "s": "¿Por qué el uso de la tecnología de conexión eléctrica en puerto o Cold Ironing es un buen ejemplo de eficiencia energética?",
+    "o": [
+      "Porque reduce la demanda energética de los buques en puerto disminuyendo los consumos de combustible y la generación de emisiones.",
+      "Porque regula los consumos energéticos de los buques en puerto disminuyendo los consumos de combustible y la generación de emisiones.",
+      "Porque reduce la demanda energética de los sistemas de carga y descarga de contenedores en puerto disminuyendo los consumos de combustible y la generación de emisiones.",
+      "Porque regula la rapidez con la cual se lleva a cabo la carga y descarga de contenedores en puerto disminuyendo los consumos de combustible y la generación de emisiones."
+    ],
+    "pre": "Una docente presentará a sus estudiantes el uso de la tecnología de conexión eléctrica en puerto o Cold Ironing, como un ejemplo que favorece la eficiencia energética en las operaciones portuarias.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-01.webp"]
+  },
+  {
+    "id": "top-2024-02",
+    "y": 2024,
+    "n": 2,
+    "a": "operacion-portuaria",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-02.webp"],
+    "v": "ok",
+    "s": "Considerando la recepción y almacenamiento de contenedores, ¿cuál de los siguientes equipos es pertinente que el docente describa a sus estudiantes en esta clase, por su mayor eficiencia?",
+    "o": ["Winches.", "Gantry crane.", "Reach stacker.", "Grúas de abordo."],
+    "pre": "Un docente de la especialidad está enseñando a sus estudiantes los recursos materiales con los que cuenta el puerto en tierra, con foco en los equipos más eficientes para el movimiento de contenedores.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-02.webp"]
+  },
+  {
+    "id": "top-2024-03",
+    "y": 2024,
+    "n": 3,
+    "a": "sustentabilidad-tic",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-03.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes ejemplos, presentado por la docente, permite a los y las estudiantes identificar un correcto manejo orientado a reducir desechos y residuos en los buques?",
+    "o": [
+      "Disponer de instalaciones portuarias adecuadas para la recepción de desechos y residuos que provienen de los buques.",
+      "Acordar con los proveedores y fabricantes las condiciones para el tratamiento o eliminación de productos como plásticos, cables o baterías usadas.",
+      "Considerar el tratamiento de desechos a bordo en buques nuevos y la introducción de medidas que mejoren la eficacia a bordo de los buques existentes.",
+      "Reducir al mínimo los embalajes de las provisiones a bordo acordando con el proveedor la devolución de los embalajes tras la entrega, o la reducción en cantidad de embalaje."
+    ],
+    "pre": "Una docente está trabajando con sus estudiantes el correcto manejo de desechos y residuos que traen los buques que arriban a los puertos, y cómo este tema es abordado por el Convenio Maritime Pollution (MARPOL), que incluye reglas encaminadas a prevenir y reducir al mínimo la contaminación ocasionada por los buques.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-03.webp"]
+  },
+  {
+    "id": "top-2024-04",
+    "y": 2024,
+    "n": 4,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-04.webp"],
+    "v": "ok",
+    "s": "Un docente de la especialidad se propone para su clase fortalecer habilidades de trabajo en equipo en sus estudiantes. ¿En cuál de las siguientes actividades propias de la especialidad puede el docente contextualizar esta clase, pues permite reforzar con sus estudiantes la significancia del trabajo en equipo?",
+    "o": [
+      "Planificar la jornada laboral.",
+      "Cubicar un cajón de repuestos.",
+      "Fabricar una maqueta de un contenedor reefer.",
+      "Simular la recepción de una carga por medio de transporte terrestre."
+    ]
+  },
+  {
+    "id": "top-2024-05",
+    "y": 2024,
+    "n": 5,
+    "a": "operacion-portuaria",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-05.webp"],
+    "v": "ok",
+    "s": "Considerando la situación descrita, ¿qué orientación técnica puede entregar el docente a su estudiante para resolver el problema planteado?",
+    "o": [
+      "En este caso, hay que dejar las units de celulosa donde están, porque ya fueron revisadas y subidas al camión.",
+      "Ante esta situación, se debe informar al responsable de faena del estado de las units de celulosa para que determine el procedimiento a seguir.",
+      "Cuando esto ocurre, corresponde subir las units de celulosa a bordo del buque y esperar la determinación del primer oficial sobre esta situación.",
+      "En un caso como este, hay que bajar inmediatamente las units de celulosa del camión y destinarlas a las bodegas del recinto portuario, a la sección de carga dañada."
+    ],
+    "pre": "Un estudiante comenta a su docente guía que, mientras realizaba su práctica como tarjador en el puerto, observó que varias units de celulosa presentaban manchas de fluidos líquidos en el empaque externo de algunos de sus fardos. Estas units se encontraban ya en el muelle, sobre la plataforma del camión y listas para ser embarcadas.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-05.webp"]
+  },
+  {
+    "id": "top-2024-06",
+    "y": 2024,
+    "n": 6,
+    "a": "ensenanza",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-06.webp"],
+    "v": "ok",
+    "s": "¿Qué herramienta permite llevar a cabo la evaluación descrita atendiendo a los requerimientos?",
+    "o": [
+      "Programa de diseño, el cual permite confeccionar dibujos técnicos e incluso modelar de forma sencilla, como AutoCAD®.",
+      "Programa donde se pueden incorporar imágenes, texto y realizar animaciones de los elementos presentados, como Google Slides®.",
+      "Programa de diseño de diagramas de flujo entre otros, permitiendo exportar la información en distintos formatos, como Lucidchart®.",
+      "Programa para dibujar diagramas, circuitos, además de esquemas permitiendo integración con software de ofimática, como Smartdraw®."
+    ],
+    "pre": "Una docente realizará una evaluación grupal para evaluar el proceso de creación de un plano de distribución de áreas de carga y descarga de contenedores en un puerto determinado. Para que todos los integrantes del grupo puedan interactuar les solicita usar un software que les permita trabajar en línea al mismo tiempo. Además el software debe ser de fácil acceso y admitir que la docente esté vinculada para poder retroalimentar el trabajo.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-06.webp"]
+  },
+  {
+    "id": "top-2024-07",
+    "y": 2024,
+    "n": 7,
+    "a": "sustentabilidad-tic",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-07.webp"],
+    "v": "ok",
+    "s": "Para mostrar este contenido de manera clara y gráfica a sus estudiantes, ¿cuál de las siguientes herramientas puede utilizar el docente?",
+    "o": ["Microsoft Excel®.", "Microsoft Word®.", "Microsoft OneNote®.", "Microsoft PowerPoint®."],
+    "pre": "Un docente planifica revisar con sus estudiantes el conjunto de operaciones portuarias que se realizan desde que el buque mercante está por entrar a la bahía hasta que zarpa y vuelve al océano. Como se trata de una variedad de operaciones, el docente busca una herramienta que le permita mostrar la diversidad de estas, sus características y fundamentos.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-07.webp"]
+  },
+  {
+    "id": "top-2024-08",
+    "y": 2024,
+    "n": 8,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-08.webp"],
+    "v": "ok",
+    "s": "¿Qué función principal cumple el perfil de egreso en el currículum de la especialidad y de toda la Enseñanza Media Técnico Profesional?",
+    "o": [
+      "Guiar los aprendizajes esperados en cada módulo.",
+      "Establecer el marco y estructura para el desarrollo de los módulos.",
+      "Informar lo mínimo y fundamental que debe aprender cada estudiante.",
+      "Relevar el currículum por competencias de la EMTP al diferenciar los objetivos de la especialidad de los genéricos."
+    ]
+  },
+  {
+    "id": "top-2024-09",
+    "y": 2024,
+    "n": 9,
+    "a": "operacion-portuaria",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-09.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes ejemplos de la vida cotidiana ilustra de mejor manera el concepto de buque charter, favoreciendo la comprensión de las y los estudiantes?",
+    "o": [
+      "Un taxi colectivo.",
+      "Un taxi particular.",
+      "Un automóvil particular.",
+      "Un bus de la locomoción colectiva."
+    ],
+    "pre": "Una docente explicará a sus estudiantes el concepto de buques charter y cómo funcionan en los puertos cuando reciben la carga.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-09.webp"]
+  },
+  {
+    "id": "top-2024-10",
+    "y": 2024,
+    "n": 10,
+    "a": "operacion-portuaria",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-10.webp"],
+    "v": "ok",
+    "s": "¿Qué contenido previo es necesario que los y las estudiantes manejen antes de introducirse en este sistema?",
+    "o": [
+      "Los diferentes tipos de contenedores.",
+      "El tipo de buque portacontenedor, sus bodegas y celdas.",
+      "Los diferentes tipos de carga que se consolidan en los contenedores.",
+      "Las dimensiones de los contenedores en cuanto a su longitud y altura."
+    ],
+    "pre": "Un docente abordará el contenido referente al sistema BAROTI a bordo de buques portacontenedores.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-10.webp"]
+  },
+  {
+    "id": "top-2024-11",
+    "y": 2024,
+    "n": 11,
+    "a": "seguridad-prevencion",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-11.webp"],
+    "v": "ok",
+    "s": "¿Qué reglamento deben conocer los estudiantes antes de que se aborde el aprendizaje planteado anteriormente?",
+    "o": ["ISM.", "SOLAS.", "MARPOL.", "COLREG."],
+    "pre": "Un docente que se encuentra abordando la unidad «Organización y Almacenamiento de cargas en zonas de depósito» con sus estudiantes, trabajará el siguiente aprendizaje: «Coordina el traslado y almacenaje de cargas y mercancías en las áreas que corresponda, según el tipo de carga, nivel de peligrosidad (Código IMDG, Código Marítimo Internacional de Mercancías Peligrosas) y normas de seguridad portuaria, para su resguardo seguro». Uno de los contenidos específicos que abordará con los estudiantes es el reglamento para la manipulación de carga peligrosa.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-11.webp"]
+  },
+  {
+    "id": "top-2024-12",
+    "y": 2024,
+    "n": 12,
+    "a": "ensenanza",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-12.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes actividades es apropiada para cumplir con el propósito planteado?",
+    "o": [
+      "Los y las estudiantes analizan el proceso de consolidación y desconsolidación de la carga durante las operaciones portuarias.",
+      "Los y las estudiantes observan la evolución de los datos del estado de una embarcación realizando operaciones portuarias.",
+      "Los y las estudiantes analizan imágenes aéreas donde se aprecie el estado del puerto a diferentes horas de las operaciones portuarias.",
+      "Los y las estudiantes observan un video time lapse de las operaciones portuarias junto con una guía para delimitar las distintas etapas del ciclo."
+    ],
+    "pre": "Una docente tiene como propósito que sus estudiantes comprendan el ciclo de operaciones portuarias desde la llegada del buque al puerto hasta antes de que el buque abandone el puerto. Para ello, mostrará en clases de forma sinóptica y gráfica todo el ciclo y posteriormente profundizará en cada una de las etapas.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-12.webp"]
+  },
+  {
+    "id": "top-2024-13",
+    "y": 2024,
+    "n": 13,
+    "a": "operacion-portuaria",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-13.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes respuestas atiende correctamente la duda de la estudiante?",
+    "o": [
+      "Sirve solo si la carta en papel es la versión actualizada del puerto.",
+      "Sirve solo si la carta en papel está autorizada por la autoridad portuaria.",
+      "Sirve solo si la carta en papel fue digitalizada por la autoridad del puerto.",
+      "Sirve solo si la carta en papel fue confeccionada por la autoridad del puerto en el cual se está realizando la operación."
+    ],
+    "pre": "Una docente explica a sus estudiantes las numerosas ventajas de la digitalización de cartas de navegación y cómo la industria marítima ha tenido que invertir en la infraestructura portuaria, necesaria para la transición de operar buques con cartas en papel a electrónicas en puertos. Una estudiante comenta que tiene unas cartas de navegación en papel y le pregunta si con ellas podría realizar operaciones portuarias con un buque que solo tiene cartas electrónicas.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-13.webp"]
+  },
+  {
+    "id": "top-2024-14",
+    "y": 2024,
+    "n": 14,
+    "a": "seguridad-prevencion",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-14.webp"],
+    "v": "ok",
+    "s": "¿Qué respuesta del docente favorece que el estudiante comprenda la razón por la que el protocolo de seguridad debe estar activado durante la carga de combustible?",
+    "o": [
+      "Este tipo de llenado opera usando bombas por lo que los caudales y presiones son altos lo que en caso de fallar generaría una fuga considerable por lo que el buque debe estar listo para reaccionar en caso de falla, por eso se mantiene activado el protocolo de seguridad.",
+      "Este tipo de llenado opera usando bombas que tienen válvulas en sus líneas de entrada y salida. Si estas llegan a fallar generarían una fuga considerable por lo que el buque debe estar listo para reaccionar en caso de falla, por eso se mantiene activado el protocolo de seguridad.",
+      "Este tipo de llenado opera usando bombas que en su línea de salida tiene un sistema de muestreo que en caso de fallar generaría una fuga considerable por lo que el buque debe estar listo para reaccionar en caso de falla, por eso se mantiene activado el protocolo de seguridad.",
+      "En este tipo de llenado se opera usando bombas por lo que las temperaturas de trabajo son altas. En caso de haber una falla se generaría una fuga considerable que podría provocar una explosión, por esta razón se mantiene activo el protocolo de seguridad, pues el buque debe estar listo para reaccionar de inmediato."
+    ],
+    "pre": "Un docente explica en clases el principio de llenado de estanques en faena de combustible, que incluye la activación de un protocolo de seguridad en caso de derrame. Un estudiante comprende el principio, pero no entiende por qué el llenado de estanques en faena de combustible debe incluir la activación de este protocolo sin que haya una alarma de derrame.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-14.webp"]
+  },
+  {
+    "id": "top-2024-15",
+    "y": 2024,
+    "n": 15,
+    "a": "operacion-portuaria",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-15.webp"],
+    "v": "ok",
+    "s": "Frente al desempeño observado, ¿qué intervención por parte de la docente permite reorientar el aprendizaje de los y las estudiantes?",
+    "o": [
+      "Repasar con sus estudiantes la estanqueidad de los contenedores Dry.",
+      "Repasar con sus estudiantes la estanqueidad de los contenedores Reefer.",
+      "Repasar con sus estudiantes la importancia del motor en el contenedor Reefer.",
+      "Repasar con sus estudiantes los extremos de proa y popa del buque durante la navegación."
+    ],
+    "pre": "Una docente está realizando una actividad práctica de estiba y desestiba de buques. Dispone para ello de una maqueta de un buque porta contenedores, maquetas de contenedores Dry y Reefer. Los y las estudiantes deben estibar los contenedores en cubierta, ubicándolos correctamente. Un gran número de estudiantes ubican los contenedores con la puerta hacia la popa para protegerlos de una posible entrada de agua al interior.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-15.webp"]
+  },
+  {
+    "id": "top-2024-16",
+    "y": 2024,
+    "n": 16,
+    "a": "ensenanza",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-16.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes desempeños de sus estudiantes da cuenta del logro de este aprendizaje?",
+    "o": [
+      "Inspecciona partes y componentes del contenedor DRY.",
+      "Reconoce las normas internacionales IICL en la inspección del contenedor DRY.",
+      "Realiza una lista de los componentes del contenedor DRY que se inspeccionarán.",
+      "Describe la rutina de trabajo del inspector durante la inspección del contenedor DRY."
+    ],
+    "pre": "Un docente está planificando una actividad para evaluar el siguiente aprendizaje: «Identificar el procedimiento correcto de inspección de un contenedor DRY y la función que desarrolla un inspector de contenedores, considerando las normas internacionales IICL».",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-16.webp"]
+  },
+  {
+    "id": "top-2024-17",
+    "y": 2024,
+    "n": 17,
+    "a": "ensenanza",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-17.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes opciones incluye una actividad e instrumentos de evaluación, respectivamente, que permiten a la docente recoger evidencias del desempeño de sus estudiantes?",
+    "o": [
+      "Simulación de izado de contenedores / Pauta de cotejo.",
+      "Análisis de casos de diferentes tipos de cargas / Escala de apreciación.",
+      "Resolución de problemas de izado de carga en contenedores / Matriz de valoración.",
+      "Cuestionario de procedimientos de movimientos de contenedores / Pauta de corrección."
+    ],
+    "pre": "Una docente está planificando una actividad para evaluar el desempeño de sus estudiantes en la ejecución de los procedimientos técnicos del izado y arriado de contenedores con una grúa del puerto, junto con el cumplimiento de normas de seguridad y uso correcto del equipamiento para estas maniobras.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-17.webp"]
+  },
+  {
+    "id": "top-2024-18",
+    "y": 2024,
+    "n": 18,
+    "a": "ensenanza",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-18.webp"],
+    "v": "ok",
+    "s": "A partir de la evidencia obtenida a través de los resultados en la pregunta, ¿qué aspecto del aprendizaje se logró en los y las estudiantes de manera satisfactoria?",
+    "o": [
+      "Identifican los conceptos de FCL y LCL.",
+      "Identifican la condición FCL que ha determinado el exportador o importador.",
+      "Identifican que el contenedor FCL está ocupando su capacidad máxima de carga.",
+      "Identifican el grupaje de carga que le pertenece a un sólo exportador o importador."
+    ],
+    "pre": "En una clase de consolidación de contenedores un docente ha aplicado una evaluación en la cual una de las preguntas era: ¿Qué significa que la condición de la carga del contenedor sea FCL (Full Container Load)?\n\nAl analizar las respuestas entregadas por los y las estudiantes, el docente puede comprobar que la mayoría de sus estudiantes respondió: «El contenedor entero está a disposición del exportador o importador y la carga al interior pertenece a un sólo exportador o importador».",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-18.webp"]
+  },
+  {
+    "id": "top-2024-19",
+    "y": 2024,
+    "n": 19,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-19.webp"],
+    "v": "ok",
+    "s": "Para evitar los desplazamientos laterales de la carga, debido a los balances de una nave mercante, ¿con qué sistema de trinca se deben reforzar los contenedores que se encuentran 1, 2 y 3 de alto, sobre cubierta?",
+    "o": [
+      "Con conector de puente.",
+      "Con tensores y barras de trincaje.",
+      "Con cono intermedio de estiba doble.",
+      "Con cono intermedio semiautomático."
+    ]
+  },
+  {
+    "id": "top-2024-20",
+    "y": 2024,
+    "n": 20,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-20.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes procedimientos representa una estiba que preserva el estado de las mercancías y proporciona seguridad para su transporte?",
+    "o": [
+      "Utilizar bolsas y sacos para evitar que se muevan durante el transporte, creando presión sobre las paredes laterales y puertas del contenedor.",
+      "Consolidar la carga en contenedores bajo régimen LCL/LCL, ubicando los artículos pesados en un lado y los voluminosos en otro lado del contenedor.",
+      "Consolidar la carga en los contenedores en régimen FCL/FCL, ubicando las mercancías de mayor valor comercial en el piso y las de menor valor comercial sobre ellas.",
+      "Poner material de madera o cartón entre las capas para distribuir los pesos de manera uniforme y evitar que los productos frágiles puedan dañarse al colocar una carga sobre otra."
+    ],
+    "g": "top-r2020-04",
+    "rep": [2020, 2024]
+  },
+  {
+    "id": "top-2024-21",
+    "y": 2024,
+    "n": 21,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-21.webp"],
+    "v": "ok",
+    "s": "¿Cómo se realiza el traslado y acopio de contenedores, desde el muelle al patio y viceversa, en los terminales portuarios?",
+    "o": [
+      "Utilizando montacargas.",
+      "Utilizando tracto camiones.",
+      "Utilizando grúas reach stacker.",
+      "Utilizando grúas straddle carrier."
+    ]
+  },
+  {
+    "id": "top-2024-22",
+    "y": 2024,
+    "n": 22,
+    "a": "operacion-portuaria",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-22.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los sellos que trae el contenedor es el que certifica que no ha sido abierto previamente y que la entrega de la mercancía será segura?",
+    "o": [
+      "El sello de seguridad tipo cable.",
+      "El sello de seguridad tipo perno.",
+      "El sello de seguridad tipo plástico.",
+      "El sello de seguridad tipo correa metálica."
+    ],
+    "pre": "Un contenedor marítimo de condición FCL (Full Container Load) será desconsolidado en el almacén del importador.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-22.webp"]
+  },
+  {
+    "id": "top-2024-23",
+    "y": 2024,
+    "n": 23,
+    "a": "operacion-portuaria",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-23.webp"],
+    "v": "ok",
+    "s": "De acuerdo con las normas internacionales de estiba, ¿cuál es el documento oficial que se emite para respaldar la consolidación?",
+    "o": ["Tarja.", "Lista de Empaque.", "Inventario de Carga.", "Relación de Hechos."],
+    "pre": "Cuando se termina de consolidar un contenedor, se emite un documento que certifica las marcas, cantidades, kilos, tipo de carga, condiciones de la carga, tipo de contenedor, tara, nave, viaje, puerto de embarque y de destino.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-23.webp"],
+    "g": "top-r2019-31",
+    "rep": [2019, 2020, 2024]
+  },
+  {
+    "id": "top-2024-24",
+    "y": 2024,
+    "n": 24,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-24.webp"],
+    "v": "ok",
+    "s": "¿Qué método se utiliza para consolidar cajas de cartón de diferente peso y volumen dentro de un contenedor Dry?",
+    "o": [
+      "Utilizar pallets y trincar las cajas al interior del contenedor para restringir su movimiento durante el transporte.",
+      "Distribuir el peso de la carga de manera uniforme dentro del contenedor, acomodando las cajas y cubriendo toda el área interior.",
+      "Ubicar las cajas con carga más liviana en la parte inferior y las cajas con carga más pesada en la parte superior para restringir su movimiento durante el transporte.",
+      "Distribuir las cajas dentro del contenedor, considerando el plano de estiba en el cual se especifica la ubicación de la carga de acuerdo con su peso y características."
+    ]
+  },
+  {
+    "id": "top-2024-25",
+    "y": 2024,
+    "n": 25,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-25.webp"],
+    "v": "ok",
+    "s": "Un departamento de fruta solicita la consolidación de carga paletizada con kiwis de exportación. Considerando las características de esta carga, ¿cuál es el equipo más adecuado que se debe utilizar para la consolidación de esta?",
+    "o": ["Grúa RPG.", "Transpaleta.", "Grúa horquilla a gas.", "Grúa horquilla eléctrica."],
+    "g": "top-r2020-05",
+    "rep": [2020, 2024]
+  },
+  {
+    "id": "top-2024-26",
+    "y": 2024,
+    "n": 26,
+    "a": "operacion-portuaria",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-26.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes métodos se debe utilizar para este propósito, considerando las características del producto, los costos y las normas de seguridad portuaria?",
+    "o": [
+      "Consolidar un contenedor Tank con el aceite en su interior, sellando las válvulas para evitar el derrame del líquido.",
+      "Consolidar un contenedor Reefer con botellas con el aceite distribuidas en cajas de cartón y debidamente controlada la temperatura en su interior.",
+      "Consolidar un contenedor Dry con barriles con el aceite y protegerlos con cuñas uno al otro al interior del contenedor, para evitar movimiento y derrame.",
+      "Consolidar un contenedor Dry instalando una bolsa de polipropileno con el aceite y protegerla al interior del contenedor, para evitar movimiento y derrame."
+    ],
+    "pre": "En un recinto portuario se procederá a consolidar 19.000 litros de aceite comestible a granel.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-26.webp"]
+  },
+  {
+    "id": "top-2024-27",
+    "y": 2024,
+    "n": 27,
+    "a": "operacion-portuaria",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-27.webp"],
+    "v": "ok",
+    "s": "Considerando las especificaciones anteriores, ¿qué tipo de contenedor se debe utilizar para consolidar la partida de la manera más eficiente?",
+    "o": ["FEU HC.", "FEU STD DRY.", "TEU STD DRY.", "FEU OPEN TOP."],
+    "pre": "Se requiere consolidar una partida de cátodos de cobre acondicionado en atados de 10 planchas de 1 m de largo, por 1 m de ancho y 0,9 m de alto, dispuestos en pallets americanos. Cada plancha pesa 125 kg y cada pallet vacío pesa 25 kg.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-27.webp"]
+  },
+  {
+    "id": "top-2024-28",
+    "y": 2024,
+    "n": 28,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-28.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes condiciones de operación portuaria y de seguridad se debe considerar al inicio de faenas de movilización y distribución de cargas seguras?",
+    "o": [
+      "Uso de elementos de comunicación.",
+      "Uso de elementos de carga mecanizada.",
+      "Uso de elementos de protección personal.",
+      "Uso de elementos de sistema contra incendio."
+    ]
+  },
+  {
+    "id": "top-2024-29",
+    "y": 2024,
+    "n": 29,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-29.webp"],
+    "v": "ok",
+    "s": "Para la movilización y distribución de un contenedor de carga refrigerada, desde una zona de consolidación o trasvasije hacia una zona primaria de almacenaje, ¿cuál es el sistema de control que determina la condición relativa de la carga?",
+    "o": ["Sello Único.", "Packing List.", "Código de Tipo.", "Carta de Temperatura."]
+  },
+  {
+    "id": "top-2024-30",
+    "y": 2024,
+    "n": 30,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-30.webp"],
+    "v": "ok",
+    "s": "En el sistema portuario, ¿qué debe incluir el informe que se requiere para indicar el control de la movilización y distribución de cargas?",
+    "o": [
+      "El documento EIR.",
+      "El documento de tarja.",
+      "El documento de transferencia.",
+      "El documento de manifiesto de carga."
+    ]
+  },
+  {
+    "id": "top-2024-31",
+    "y": 2024,
+    "n": 31,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-31.webp"],
+    "v": "ok",
+    "s": "Se recibe una carga automotora con un máximo de un litro de combustible en su estanque y con los bornes de la batería desconectados. Al momento de recibir la carga en el depósito portuario, ¿cómo la debe clasificar el almacenista?",
+    "o": ["Carga general.", "Carga especial.", "Carga peligrosa.", "Carga unitarizada."],
+    "g": "top-r2020-11",
+    "rep": [2020, 2024]
+  },
+  {
+    "id": "top-2024-32",
+    "y": 2024,
+    "n": 32,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-32.webp"],
+    "v": "ok",
+    "s": "Cuando se planifica la entrega de cargas de un desconsolidado, ¿cómo se debe separar la carga para su despacho desde los recintos portuarios?",
+    "o": ["Por color.", "Por cajas.", "Por dimensiones.", "Por marcas y contramarcas."],
+    "g": "top-r2020-12",
+    "rep": [2020, 2024]
+  },
+  {
+    "id": "top-2024-33",
+    "y": 2024,
+    "n": 33,
+    "a": "seguridad-prevencion",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-33.webp"],
+    "v": "ok",
+    "s": "¿A qué proceso de traslado de carga corresponde la descripción anterior?",
+    "o": [
+      "Fase estática.",
+      "Fase de transporte interno.",
+      "Fase de gestiones aduaneras de origen.",
+      "Fase de transporte de destino de llegada."
+    ],
+    "pre": "En una de las fases del transporte internacional de mercancías peligrosas (Código IMDG), el producto se embala y se coloca en el medio de transporte inicial.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-33.webp"]
+  },
+  {
+    "id": "top-2024-34",
+    "y": 2024,
+    "n": 34,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-34.webp"],
+    "v": "ok",
+    "s": "¿Cuál de estos equipos es el más eficiente para la descarga y apilamiento de contenedores desde camión a patio?",
+    "o": ["Grúa STS.", "Grúa RTG.", "Grúa Horquilla.", "Grúa Sidelifter."],
+    "g": "top-r2020-16",
+    "rep": [2020, 2024]
+  },
+  {
+    "id": "top-2024-35",
+    "y": 2024,
+    "n": 35,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-35.webp"],
+    "v": "ok",
+    "s": "¿Qué se indica con la figura de un pingüino en los embalajes?",
+    "o": [
+      "Mantener congelado.",
+      "Sensible a la humedad.",
+      "Manipular con cuidado.",
+      "Proteger de la luz solar."
+    ]
+  },
+  {
+    "id": "top-2024-36",
+    "y": 2024,
+    "n": 36,
+    "a": "operacion-portuaria",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-36.webp"],
+    "v": "ok",
+    "s": "En el proceso de organización y almacenamiento de cargas que se realiza en las zonas de depósito, se detecta que una carga de bobinas de acero sufre la rotura de uno de sus puntos de envasado. ¿Qué proceso es recomendable para realizar la reparación sin dañar la carga?",
+    "o": ["Flejado.", "Enzunchado.", "Refuerzo con cadena.", "Refuerzo con alambre."]
+  },
+  {
+    "id": "top-2024-37",
+    "y": 2024,
+    "n": 37,
+    "a": "seguridad-prevencion",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-37.webp"],
+    "v": "ok",
+    "s": "De acuerdo con el código IMDG, ¿qué significa la simbología anterior?",
+    "o": [
+      "Oxidante.",
+      "Peligro extremo.",
+      "Seriamente inflamable.",
+      "Se puede volver inestable con el calor."
+    ],
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/f/2024-37.webp"],
+    "g": "top-r2020-18",
+    "rep": [2020, 2024]
+  },
+  {
+    "id": "top-2024-38",
+    "y": 2024,
+    "n": 38,
+    "a": "operacion-portuaria",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-38.webp"],
+    "v": "ok",
+    "s": "¿Cuánto tiempo puede permanecer almacenada la carga antes del embarque y después de la descarga dentro del terminal, sin costo por el depósito, con el fin de hacer más eficiente la productividad en el muelle?",
+    "o": [
+      "Plan de embarque: 72 horas antes del amarre de la nave a sitio. Plan de descarga: hasta 24 horas desde el desamarre de la nave.",
+      "Plan de embarque: 24 horas antes del amarre de la nave a sitio. Plan de descarga: hasta 48 horas desde el desamarre de la nave.",
+      "Plan de embarque: 48 horas antes del amarre de la nave a sitio. Plan de descarga: hasta 24 horas desde el desamarre de la nave.",
+      "Plan de embarque: 72 horas antes del amarre de la nave a sitio. Plan de descarga: hasta 48 horas desde el desamarre de la nave."
+    ],
+    "pre": "En la planificación de la estadía de la nave en puerto, se deben optimizar las operaciones de descarga y recepción de la carga en las zonas de depósito, con el objeto de optimizar los costos generalizados del sistema.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-38.webp"]
+  },
+  {
+    "id": "top-2024-39",
+    "y": 2024,
+    "n": 39,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-39.webp"],
+    "v": "ok",
+    "s": "Además del listado de mercancías peligrosas que arribarán al puerto, ¿qué elemento del código IMDG permite gestionar la selección de espacios de almacenamiento de las cargas peligrosas en las instalaciones portuarias?",
+    "o": [
+      "Tabla de Segregación.",
+      "Tabla de Tipos de Carga Peligrosa.",
+      "Cuadro de Código de Segregación.",
+      "Cuadros de Códigos de Manipulación."
+    ]
+  },
+  {
+    "id": "top-2024-40",
+    "y": 2024,
+    "n": 40,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-40.webp"],
+    "v": "ok",
+    "s": "¿Qué concepto se utiliza para referirse a mercancía que ha entrado al país, pero cuya importación no se ha consumado legalmente?",
+    "o": [
+      "Mercancía nacional.",
+      "Mercancía extranjera.",
+      "Mercancía importada.",
+      "Mercancía nacionalizada."
+    ]
+  },
+  {
+    "id": "top-2024-41",
+    "y": 2024,
+    "n": 41,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-41.webp"],
+    "v": "ok",
+    "s": "Según la normativa vigente, en el caso de declaraciones aduaneras para el ingreso de mercancías, ¿qué medidas se deben tomar si la documentación no permite efectuar una declaración segura y clara?",
+    "o": [
+      "Realizar la declaración de acuerdo con el reconocimiento de las mercancías que los Despachadores de Aduana pueden efectuar.",
+      "Informar al dueño, consignante o consignatario de la mercancía sobre las irregularidades presentes en los documentos para que haga corrección de estos.",
+      "Informar las irregularidades de la declaración al Superintendente de Aduanas para que este tome medidas ajustadas a las normas legales y reglamentarias.",
+      "Interponer una reclamación en el Servicio de Aduanas que será fallada por el Administrador de la Aduana respectiva, dentro del plazo de quince días hábiles contados desde la fecha de su formalización."
+    ],
+    "g": "top-r2020-22",
+    "rep": [2020, 2024]
+  },
+  {
+    "id": "top-2024-42",
+    "y": 2024,
+    "n": 42,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-42.webp"],
+    "v": "ok",
+    "s": "Respecto del valor de las importaciones y las exportaciones, ¿cuándo es obligatoria la contratación de los servicios de un agente de aduanas?",
+    "o": [
+      "Cuando las importaciones son superiores a US$ 2.000 y las exportaciones, mayores de US$ 2.000.",
+      "Cuando las importaciones son superiores a US$ 1.000 y las exportaciones, mayores de US$ 1.000.",
+      "Cuando las importaciones son superiores a US$ 2.000 y las exportaciones, mayores de US$ 1.000.",
+      "Cuando las importaciones son superiores a US$ 1.000 y las exportaciones, mayores de US$ 2.000."
+    ]
+  },
+  {
+    "id": "top-2024-43",
+    "y": 2024,
+    "n": 43,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-43.webp"],
+    "v": "ok",
+    "s": "La carga de un barco con mercancías extranjeras estará de tránsito en el país por un período de 18 días. ¿Con qué tasa se debiesen gravar las mercancías extranjeras por su admisión temporal en el país?",
+    "o": ["2,5 %", "5 %", "10 %", "15 %"],
+    "g": "top-r2020-29",
+    "rep": [2020, 2024]
+  },
+  {
+    "id": "top-2024-44",
+    "y": 2024,
+    "n": 44,
+    "a": "operacion-portuaria",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-44.webp"],
+    "v": "ok",
+    "s": "¿Qué significa «justo a tiempo» en el transporte marítimo?",
+    "o": [
+      "Optimizar la velocidad de los buques para llegar a tiempo al sitio de atraque en los puertos.",
+      "Mantener una velocidad operativa óptima para llegar al sitio de atraque en el momento adecuado.",
+      "Embarcar y desembarcar en el menor tiempo posible para cumplir con los plazos establecidos y no caer en demoras.",
+      "Garantizar la entrega de la carga al cliente en los tiempos establecidos agilizando el embarque y desembarque de los buques."
+    ],
+    "pre": "En las tareas propias de la cadena logística y del transporte marítimo se utiliza vocabulario técnico y una gran cantidad de acrónimos referidos a esta actividad. El acrónimo JIT (just-in-time) o «justo a tiempo» es uno de ellos.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-44.webp"]
+  },
+  {
+    "id": "top-2024-45",
+    "y": 2024,
+    "n": 45,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-45.webp"],
+    "v": "ok",
+    "s": "¿Qué documento debe presentar la Agencia de Aduana para las cargas de importación y finalizar el proceso de internación?",
+    "o": [
+      "Packing list de Cargas.",
+      "Factura Comercial de Carga.",
+      "DDI, Declaración de Importación.",
+      "DIPS, Declaración de Importación de pago simultáneo."
+    ]
+  },
+  {
+    "id": "top-2024-46",
+    "y": 2024,
+    "n": 46,
+    "a": "documentacion-aduanera",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-46.webp"],
+    "v": "ok",
+    "s": "Considerando este contexto, ¿cuál de las siguientes opciones describe el procedimiento que se debe aplicar para conseguir el otorgamiento del almacenaje?",
+    "o": [
+      "El director nacional de Aduanas otorgará de oficio el almacén para el depósito de mercancía, sin necesidad de declaración alguna por parte del consignatario y sin previo pago de impuestos.",
+      "El interesado solicitará el almacén antes del vencimiento de plazo de almacenamiento, el que será autorizado una vez pagados los derechos e impuestos de importación.",
+      "El director nacional de Aduanas otorgará de oficio el almacén para el depósito de mercancía, requiriendo el pago de los derechos de importación previo al otorgamiento del recinto.",
+      "El interesado solicitará el almacén antes del vencimiento de plazo de almacenamiento, el que será autorizado mediante la legalización de la declaración de ingreso."
+    ],
+    "pre": "Luego de atracar una nave en puerto, el importador requiere almacenar la carga cuyo valor aduanero es de US$ 10.000, por un plazo de 90 días. El Servicio Nacional de Aduanas ha señalado que existe un tipo de recinto aduanero de almacenaje para este efecto.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-46.webp"],
+    "g": "top-r2019-01",
+    "rep": [2019, 2020, 2024]
+  },
+  {
+    "id": "top-2024-47",
+    "y": 2024,
+    "n": 47,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-47.webp"],
+    "v": "ok",
+    "s": "¿A qué corresponde la Libre Plática de una embarcación en la operación portuaria?",
+    "o": [
+      "A la autorización que emite el Servicio Nacional de Aduanas para permitir el acceso de personal de fiscalización a una nave.",
+      "A la autorización que emite la Autoridad Marítima para permitir la comunicación de una nave arribada a puerto con el personal de la empresa de muellaje.",
+      "A la autorización que emite la Autoridad Marítima para permitir el acceso de personas a una nave, para el desembarque de sus pasajeros y tripulantes, y para la ejecución de las faenas de carga y descarga.",
+      "A la autorización que emite el Servicio Nacional de Aduanas para permitir el acceso de personas a una nave, para el desembarque de sus pasajeros y tripulantes, y para la ejecución de las faenas de carga y descarga."
+    ]
+  },
+  {
+    "id": "top-2024-48",
+    "y": 2024,
+    "n": 48,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-48.webp"],
+    "v": "ok",
+    "s": "En el procedimiento de salida legal de mercancías o servicios del país, ¿qué documento se debe entregar o presentar en Aduana para solicitar la salida de las mercancías?",
+    "o": [
+      "Manifiesto de Carga.",
+      "Declaración de Salida Temporal.",
+      "Lista de Empaque.",
+      "Documento Único de Salida (DUS)."
+    ],
+    "g": "top-r2020-32",
+    "rep": [2020, 2024]
+  },
+  {
+    "id": "top-2024-49",
+    "y": 2024,
+    "n": 49,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-49.webp"],
+    "v": "ok",
+    "s": "Al realizar la tramitación administrativa de carga en formato digital, ¿qué sitio web se debe utilizar para la conformación del Manifiesto de Carga de salida del país?",
+    "o": [
+      "Sitio web del Puerto.",
+      "Sitio web de la Agencia de Aduanas.",
+      "Sitio web del Servicio Nacional de Aduanas.",
+      "Sitio web del Servicio de Impuestos Internos."
+    ]
+  },
+  {
+    "id": "top-2024-50",
+    "y": 2024,
+    "n": 50,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-50.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes listados corresponde a uno de los aspectos fundamentales que debe contener el Manifiesto de Carga para la recepción de carga de contenedores?",
+    "o": [
+      "Listado de contenedores vacíos.",
+      "Listado de contenedores perdidos.",
+      "Listado de contenedores averiados.",
+      "Listado de contenedores refrigerados."
+    ]
+  },
+  {
+    "id": "top-2024-51",
+    "y": 2024,
+    "n": 51,
+    "a": "documentacion-aduanera",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-51.webp"],
+    "v": "ok",
+    "s": "Según la normativa aduanera, al arribo a un depósito o terminal, ¿qué documento se debe considerar para la recepción?",
+    "o": [
+      "B/L (Bill of Lading).",
+      "O/E (Orden de Embarque).",
+      "DUS (Documento Único de Salida).",
+      "MIC/DTA (Manifiesto Internacional de Carga/Declaración de Tránsito Aduanero)."
+    ],
+    "pre": "Se instruye la recepción de carga proveniente de Argentina, por vía terrestre.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-51.webp"],
+    "g": "top-r2020-37",
+    "rep": [2020, 2024]
+  },
+  {
+    "id": "top-2024-52",
+    "y": 2024,
+    "n": 52,
+    "a": "documentacion-aduanera",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-52.webp"],
+    "v": "ok",
+    "s": "¿Cuál de los siguientes documentos está asociado al Manifiesto de Salida de cargas?",
+    "o": [
+      "Lista de repuestos.",
+      "Lista de supernumerarios.",
+      "Lista de pasajeros y tripulantes.",
+      "Lista de contenedores completamente cargados."
+    ]
+  },
+  {
+    "id": "top-2024-53",
+    "y": 2024,
+    "n": 53,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-53.webp"],
+    "v": "ok",
+    "s": "¿Cuál de las siguientes condiciones corresponde a una medida de seguridad para el desarrollo de faenas que involucran mercancías peligrosas?",
+    "o": [
+      "Los vehículos que transporten mercancías peligrosas deberán portar los rótulos referidos a la Norma Chilena Oficial, en cualquier parte del vehículo.",
+      "Cuando el cargamento comprenda mercancías peligrosas y no peligrosas compatibles entre sí, estas podrán estibarse conjuntamente.",
+      "Para las operaciones de carga y descarga de líquidos inflamables a granel, el vehículo debe contar con una conexión a tierra para descargar la electricidad estática.",
+      "Los vehículos que transporten mercancías peligrosas deberán estar provistos de a lo menos un extintor de polvo químico seco multiuso (Clase ABC) de mínimo 3 kg, en buen estado de operación."
+    ]
+  },
+  {
+    "id": "top-2024-54",
+    "y": 2024,
+    "n": 54,
+    "a": "seguridad-prevencion",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-54.webp"],
+    "v": "ok",
+    "s": "Según normativa nacional, ¿qué medida de precaución se debe tomar?",
+    "o": [
+      "La tripulación podrá pintar la nave con casco y calzado de seguridad.",
+      "La tripulación podrá pintar solo haciendo retoque, con casco y calzado de seguridad.",
+      "La tripulación podrá pintar desde el muelle la obra viva, con equipo de protección personal.",
+      "La tripulación podrá pintar desde el muelle la obra muerta, con equipo de protección personal."
+    ],
+    "pre": "Durante la estadía de una nave en un terminal, se requiere realizar trabajos de pintura al casco de la nave.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-54.webp"]
+  },
+  {
+    "id": "top-2024-55",
+    "y": 2024,
+    "n": 55,
+    "a": "seguridad-prevencion",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-55.webp"],
+    "v": "ok",
+    "s": "¿Qué procedimiento de primeros auxilios se debe realizar ante esta situación?",
+    "o": [
+      "Insertar cánula de Guedel.",
+      "Aplicar inmediatamente la RCP.",
+      "Respiración artificial, respiración boca a boca o boca nariz.",
+      "Inclinar la cabeza firmemente hacia atrás con una mano, mientras se levanta el cuello con la otra, para aliviar cualquier obstrucción respiratoria."
+    ],
+    "pre": "En una faena, un individuo se encuentra sin respiración, pero el corazón late (presenta pulso).",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-55.webp"],
+    "g": "top-r2020-40",
+    "rep": [2020, 2024]
+  },
+  {
+    "id": "top-2024-56",
+    "y": 2024,
+    "n": 56,
+    "a": "sustentabilidad-tic",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-56.webp"],
+    "v": "ok",
+    "s": "Atendiendo a la normativa vigente sobre seguridad y prevención de riesgos (Ley 16.744/2022), ¿qué procedimiento, para el manejo de esta emergencia, debe adoptar de inmediato el recinto portuario en relación con medidas de seguridad y prevención de riesgos?",
+    "o": [
+      "Suspender toda faena en el buque y zonas aledañas hasta detectar el origen de las emanaciones de gas.",
+      "Avisar a las autoridades competentes para que realicen una inspección al lugar y determinar el origen de las emanaciones.",
+      "Suspender toda faena en el buque y zonas aledañas y proceder a evacuar tanto a los trabajadores como a la tripulación del buque.",
+      "Proceder a evacuar la zona de las emanaciones y llevar a los trabajadores portuarios al centro de salud más próximo para constatar lesiones respiratorias."
+    ],
+    "pre": "Al interior de un recinto portuario se alerta sobre una posible emergencia: los trabajadores que se encuentran a bordo de un buque mercante granelero denuncian la presencia de un fuerte y persistente olor a gas.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-56.webp"]
+  },
+  {
+    "id": "top-2024-57",
+    "y": 2024,
+    "n": 57,
+    "a": "seguridad-prevencion",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-57.webp"],
+    "v": "ok",
+    "s": "¿Qué procedimiento se debe seguir para evitar accidentes al personal y equipos?",
+    "o": [
+      "Activar los protocolos de operaciones y seguridad a los estibadores.",
+      "Activar los protocolos de operaciones y seguridad a los operadores de grúa.",
+      "Activar los protocolos de contenedores de abordo que pasan con twistlocks al patio/yard.",
+      "Activar los protocolos de operaciones y seguridad a los movilizadores en estación de twistlock."
+    ],
+    "pre": "Durante la descarga de un contenedor de abordo a patio, se detecta una unidad que aún tiene sus twistlocks puestos.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-57.webp"]
+  },
+  {
+    "id": "top-2024-58",
+    "y": 2024,
+    "n": 58,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-58.webp"],
+    "v": "ok",
+    "s": "En las oficinas de un terminal portuario, en donde todos los sistemas informáticos se encuentran constantemente energizados, ¿qué tipo de extintor se debe disponer?",
+    "o": [
+      "Extintor para fuego clase A.",
+      "Extintor para fuego clase B.",
+      "Extintor para fuego clase C.",
+      "Extintor para fuego clase D."
+    ]
+  },
+  {
+    "id": "top-2024-59",
+    "y": 2024,
+    "n": 59,
+    "a": "seguridad-prevencion",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-59.webp"],
+    "v": "ok",
+    "s": "Considerando la Tabla de Segregación contenida en la Norma IMO-IMDG, ¿qué tratamiento debe considerar el almacenista para recibir esta carga?",
+    "o": [
+      "Un depósito condicionado.",
+      "Un retiro directo obligatorio.",
+      "Mantener a 3 metros de distancia.",
+      "Mantener a 4 metros de distancia."
+    ],
+    "pre": "Se recibirá carga catalogada como mercancía peligrosa de la Clase 5.2 dentro de los almacenes portuarios.",
+    "ie": ["/ecep/eb-operaciones-portuarias-tp/q/2024-59.webp"],
+    "g": "top-r2020-43",
+    "rep": [2020, 2024]
+  },
+  {
+    "id": "top-2024-60",
+    "y": 2024,
+    "n": 60,
+    "a": "seguridad-prevencion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2024-60.webp"],
+    "v": "ok",
+    "s": "¿Qué medida, relacionada con la seguridad y prevención de riesgos, es posible aplicar durante las labores de descarga de contendores?",
+    "o": [
+      "Realizar trabajos de mantención de sistemas contra incendio.",
+      "Realizar trabajos de mantención preventiva de contenedores.",
+      "Realizar trabajos de mantención de sistemas de comunicación.",
+      "Realizar trabajos de mantención de espacios de labores libre de suciedad."
     ]
   }
 ]
