@@ -3825,11 +3825,12 @@
     "n": 22,
     "a": "operacion-laboratorio",
     "m": "t",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2022-22.webp"],
     "s": "Para una lixiviación a escala laboratorio, se preparan 5 kg de mineral seco con un porcentaje de ley de cobre soluble del 0,8%. Se riega con una solución refino de 8 L, cuya concentración de ¡ones cúpricos es de 1 gpL. Sabiendo que en los ripios queda el 10% de la masa soluble, ¿cuál es el porcentaje de recuperación?",
     "o": ["715%", "83%", "90%", "92%"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: con 5 kg de mineral y 0,8 % de cobre soluble hay 40 g de cobre soluble; si en los ripios queda el 10 % de esa masa soluble, se recupera el 90 %, por lo que la alternativa correcta es la C, no la D de la planilla oficial."
   },
   {
     "id": "tme-2022-23",
