@@ -90,7 +90,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
-    resumen: { preguntas: 342, desde: 2017, hasta: 2022, ejes: 6 },
+    resumen: { preguntas: 402, desde: 2017, hasta: 2024, ejes: 6 },
   },
   {
     id: "montaje-industrial-tp",

@@ -291,8 +291,6 @@ export const EBS: EbsInfo[] = [
     slug: "dibujo-tecnico-tp",
     prefijo: "tdt",
     explicaciones: true,
-    avisoPruebas:
-      "Por ahora están cargadas y auditadas las pruebas 2017, 2018, 2019, 2020, 2021 y 2022. Falta 2024, que se agregará más adelante.",
   },
   {
     id: "operaciones-portuarias-tp",
