@@ -275,8 +275,6 @@ export const EBS: EbsInfo[] = [
     slug: "telecomunicaciones-tp",
     prefijo: "tte",
     explicaciones: false,
-    avisoPruebas:
-      "Por ahora están cargadas las pruebas 2017 a 2022. El resto de los años (2024; no hay prueba 2023) se agregará más adelante.",
   },
   {
     id: "tea-especial",

@@ -62,13 +62,11 @@ describe("Specialty content", () => {
           ? 2022
           : prefijo === "mae" || prefijo === "ttn"
             ? 2021
-            : prefijo === "tte"
-              ? 2022 // Telecomunicaciones: años restantes en carga progresiva.
-              : prefijo === "tmo"
-                ? 2023 // Montaje Industrial solo cuenta con pruebas oficiales hasta el año 2023.
-                : prefijo === "agpe"
-                    ? 2023 // Agropecuaria mención Pecuaria: no existe prueba 2024 (falta la planilla de claves).
-                    : 2024,
+            : prefijo === "tmo"
+              ? 2023 // Montaje Industrial solo cuenta con pruebas oficiales hasta el año 2023.
+              : prefijo === "agpe"
+                  ? 2023 // Agropecuaria mención Pecuaria: no existe prueba 2024 (falta la planilla de claves).
+                  : 2024,
       );
       expect(c.specialty?.resumen).toEqual({
         preguntas: c.puntuables.length,
