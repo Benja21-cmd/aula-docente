@@ -3623,9 +3623,9 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2021-07.webp"],
     "s": "La incubación de las ovas de salmón se realiza en agua dulce, donde estas completan su desarrollo hasta la eclosión. El buen desarrollo en los embriones depende en gran parte del control de parámetros ambientales, ya que si la especie está expuesta a cambios muy bruscos en estos parámetros se generan principalmente malformaciones en la columna.\nEn este contexto, ¿cuál de las siguientes acciones permite mantener las condiciones apropiadas para evitar que se produzcan malformaciones durante el desarrollo?",
     "o": [
-      "Controlar que la temperatura no supere los 12 *C.",
+      "Controlar que la temperatura no supere los 12 °C.",
       "Controlar que la dureza del agua sea menor a 200 mg/l.",
-      "Controlar que el CO, no suba de 20 mg/l.",
+      "Controlar que el CO2 no suba de 20 mg/l.",
       "Controlar que el pH esté entre 6,8 y 7,2."
     ],
     "v": "ok"
@@ -3704,7 +3704,7 @@
     "img": ["/ecep/eb-acuicultura-tp/q/2021-13.webp"],
     "s": "Los sistemas de alimentación automatizados son esenciales para una engorda apropiada y competitiva de salmones.\n¿Cuál de las siguientes técnicas de alimentación se recomienda para disminuir la ansiedad y estrés en los peces en engorda?",
     "o": [
-      "Alimentación ad líbitum.",
+      "Alimentación ad libitum.",
       "Alimentación una vez al día.",
       "Alimentación dos veces al día.",
       "Alimentación por microrraciones."
@@ -3729,7 +3729,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-15.webp"],
-    "s": "En un centro de engorda de Trucha Arcofris, cuyo peso promedio es 1 200 g, se realizó un muestreo PVA (Programa de Vigilancia Activa) que dio como resultado positivo al virus de la septicemia hemorrágica viral. Esto fue notificado al Servicio Nacional de Pesca (Sernapesca), entidad que iniciará la investigación correspondiente.\nSi se comprueba la presencia de esta enfermedad, ¿cuál es el plazo establecido para cosechar la totalidad de la población?",
+    "s": "En un centro de engorda de Trucha Arcoíris, cuyo peso promedio es 1 200 g, se realizó un muestreo PVA (Programa de Vigilancia Activa) que dio como resultado positivo al virus de la septicemia hemorrágica viral. Esto fue notificado al Servicio Nacional de Pesca (Sernapesca), entidad que iniciará la investigación correspondiente.\nSi se comprueba la presencia de esta enfermedad, ¿cuál es el plazo establecido para cosechar la totalidad de la población?",
     "o": ["45 días.", "30 días.", "15 días.", "7 días."],
     "v": "ok"
   },
@@ -3807,13 +3807,8 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-acuicultura-tp/q/2021-22.webp"],
-    "s": "En un estanque de alevines de salmón (5 gramos) estos presentan la siguiente sintomatología: desorientación, letargia, anorexia, natación superficial, oscurecimiento de la piel y exoftalmia bilateral. También es posible observar en los peces lesiones amarillentas en la piel, erosiones epidérmicas y úlceras superficiales y profundas, cuya característica más notable es la apariencia de una silla de montar.",
-    "o": [
-      "partir de la sintomatología descrita, ¿qué enfermedad está afectando a los peces? A Yersiniosis.",
-      "Furunculosis.",
-      "Saprolegniasis.",
-      "Flavobacteriosis."
-    ],
+    "s": "En un estanque de alevines de salmón (5 gramos) estos presentan la siguiente sintomatología: desorientación, letargia, anorexia, natación superficial, oscurecimiento de la piel y exoftalmia bilateral. También es posible observar en los peces lesiones amarillentas en la piel, erosiones epidérmicas y úlceras superficiales y profundas, cuya característica más notable es la apariencia de una silla de montar.\nA partir de la sintomatología descrita, ¿qué enfermedad está afectando a los peces?",
+    "o": ["Yersiniosis.", "Furunculosis.", "Saprolegniasis.", "Flavobacteriosis."],
     "v": "ok"
   },
   {
@@ -3959,8 +3954,8 @@
     "s": "Para que un mecanismo de luz ultravioleta logre el nivel de desinfección que se requiere en el efluente de una piscicultura, y cumpla los estándares de calidad del agua que establece la normativa vigente, ¿qué variable del agua se debe medir?",
     "o": [
       "Valor del pH del agua.",
-      "Concentración de CO».",
-      "Concentración de O» en el agua.",
+      "Concentración de CO2.",
+      "Concentración de O2 en el agua.",
       "Concentración de sólidos suspendidos totales."
     ],
     "v": "ok"
