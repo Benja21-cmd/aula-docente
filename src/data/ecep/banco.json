@@ -995,13 +995,14 @@
     "n": 6,
     "a": "cubicaje",
     "m": "h",
-    "c": 2,
+    "c": 0,
     "img": ["/ecep/q/2018-06.webp"],
     "v": "ok",
     "ie": ["/ecep/q/2018-06-f.webp"],
     "o": ["6", "7", "8", "9"],
     "pre": "Un centro de distribución tiene una infraestructura de racks con las siguientes características:",
-    "s": "La agenda de recepción considera el uso de cajas de 80 x 55 x 40 cm. Considerando la información anterior, ¿cuántas cajas se pueden apilar en un pallet?"
+    "s": "La agenda de recepción considera el uso de cajas de 80 x 55 x 40 cm. Considerando la información anterior, ¿cuántas cajas se pueden apilar en un pallet?",
+    "obs": "DeProfe cambió esta respuesta: el rack tiene una altura total de 3,5 m repartida en 3 niveles (350 cm / 3 ≈ 116,7 cm de alto utilizable por nivel), no una sola columna libre de 3,5 m. Con cajas de 40 cm de alto (apiladas en esa cara), caben 2 cajas por nivel (80 cm, ya que 3 cajas serían 120 cm > 116,7 cm) × 3 niveles = 6 cajas en total, por lo que la alternativa correcta es A, no la C (8) de la planilla oficial."
   },
   {
     "id": "2018-07",
@@ -2718,7 +2719,7 @@
       "La fuente debe provenir de redes sociales con autor conocido.",
       "La fuente debe ser de páginas web visitadas por un alto número de usuarios.",
       "La fuente debe ser de páginas web internacionales y preferentemente en inglés.",
-      "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet. Administración, mención Logística 11   A   B   C   D   36   A   B   C   D 12   A   B   C   D   37   A   B   C   D 13   A   B   C   D   38   A   B   C   D Rut                       14   A   B   C   D   39   A   B   C   D 15   A   B   C   D   40   A   B   C   D 16   A   B   C   D   41   A   B   C   D 0   0   0   0    0   0     0   0       0 17   A   B   C   D   42   A   B   C   D 1   1   1   1    1   1     1   1       1 2   2   2   2    2   2     2   2       2       18   A   B   C   D   43   A   B   C   D 3   3   3   3    3   3     3   3       3       19   A   B   C   D   44   A   B   C   D 4   4   4   4    4   4     4   4       4 20   A   B   C   D   45   A   B   C   D 5   5   5   5    5   5     5   5       5 21   A   B   C   D   46   A   B   C   D 6   6   6   6    6   6     6   6       6 7   7   7   7    7   7     7   7       7       22   A   B   C   D   47   A   B   C   D 8   8   8   8    8   8     8   8       8       23   A   B   C   D   48   A   B   C   D 9   9   9   9    9   9     9   9       9            A   B       D        A   B   C   D 24           C       49 K 25   A   B   C   D   50   A   B   C   D 1    A     B       C       D   26   A   B   C   D   51   A   B   C   D 2    A     B       C       D   27   A   B   C   D   52   A   B   C   D 3    A     B       C       D   28   A   B   C   D   53   A   B   C   D 4    A     B       C       D   29   A   B   C   D   54   A   B   C   D 5    A     B       C       D   30   A   B   C   D   55   A   B   C   D 6    A     B       C       D   31   A   B   C   D   56   A   B   C   D 7    A     B       C       D   32   A   B   C   D   57   A   B   C   D 8    A     B       C       D   33   A   B   C   D   58   A   B   C   D 9    A     B       C       D   34   A   B   C   D   59   A   B   C   D 10   A     B       C       D   35   A   B   C   D   60   A   B   C   D"
+      "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet."
     ]
   },
   {
@@ -3043,7 +3044,8 @@
     "m": "i",
     "c": 1,
     "img": ["/ecep/q/2020-22.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "La imagen de esta pregunta está cortada: falta el panel con las 4 imágenes de alternativas (los distintos layout de la zona de picking) que el enunciado pide comparar. Se necesita la imagen completa de la prueba original para transcribirla."
   },
   {
     "id": "2020-23",
@@ -4287,9 +4289,9 @@
     "c": 0,
     "img": ["/ecep/q/2021-40.webp"],
     "v": "ok",
-    "s": "Un centro de distribución recién comienza a trabajar con productos considerados como peligrosos y\nestán a punto de enviar un primer despacho a un cliente. Según la NCh 2245:2105, ¿qué otro documento, además de la guía de despacho, tiene que acompañar",
+    "s": "Un centro de distribución recién comienza a trabajar con productos considerados como peligrosos y están a punto de enviar un primer despacho a un cliente.\n\nSegún la NCh 2245:2105, ¿qué otro documento, además de la guía de despacho, tiene que acompañar a los productos?",
     "o": [
-      "los productos? A Hoja de seguridad (HDS).",
+      "Hoja de seguridad (HDS).",
       "Manejo de productos peligrosos (MPP).",
       "Cartilla exclusiva de productos peligrosos (CEPP).",
       "Plan de emergencia de productos peligrosos (PEPP)."

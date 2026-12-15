@@ -984,7 +984,8 @@
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-01.webp"],
     "v": "ok",
     "s": "The flight control surfaces move the airplane around the 3 flight axes. If the aircraft changes its longitudinal stability on the lateral axis. What primary control surface was activated?",
-    "o": ["Elevator.", "Rudder.", "Aileron.", "Flap. Fuente: FAA-H-8083-31, Volume 1, page 1-24"]
+    "o": ["Elevator.", "Rudder.", "Aileron.", "Flap."],
+    "obs": "Fuente: FAA-H-8083-31, Volume 1, page 1-24."
   },
   {
     "id": "mae-2018-02",
@@ -996,12 +997,8 @@
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-02.webp"],
     "v": "ok",
     "s": "“It is a repair that has to be done correctly, if not, it could affect the structural resistance, performance, flight characteristics, engine operation, and any other point that affects the airworthiness” Which of the following options is described in the previous sentence?",
-    "o": [
-      "Troubleshooting",
-      "Minor Repair",
-      "Major Repair",
-      "Overhaul Fuente: DGAC, léxico, definiciones y acrónimos de la DGAC. www.dgac.gob.cl"
-    ]
+    "o": ["Troubleshooting.", "Minor Repair.", "Major Repair.", "Overhaul."],
+    "obs": "Fuente: DGAC, léxico, definiciones y acrónimos de la DGAC (www.dgac.gob.cl)."
   },
   {
     "id": "mae-2018-03",
@@ -1017,9 +1014,9 @@
       "Full Authority Digital Engine Control.",
       "Thrust Digital Engine Control.",
       "Auxiliary Power Unit.",
-      "Aircraft Engine. Fuente: DAR 08, Reglamento de Aeronavegabilidad"
+      "Aircraft Engine."
     ],
-    "obs": "DeProfe cambió esta respuesta: La definición (“fuente principal de poder, usada para mover la aeronave, que incluye todos sus componentes excepto la hélice”) corresponde al motor de la aeronave (Aircraft Engine), no a la APU, que es una fuente de poder auxiliar y no la fuente principal de propulsión. Por lo tanto, la alternativa correcta es D, no la C (Auxiliary Power Unit.) de la planilla oficial."
+    "obs": "DeProfe cambió esta respuesta: La definición (“fuente principal de poder, usada para mover la aeronave, que incluye todos sus componentes excepto la hélice”) corresponde al motor de la aeronave (Aircraft Engine), no a la APU, que es una fuente de poder auxiliar y no la fuente principal de propulsión. Por lo tanto, la alternativa correcta es D, no la C (Auxiliary Power Unit.) de la planilla oficial. Fuente: DAR 08, Reglamento de Aeronavegabilidad."
   },
   {
     "id": "mae-2018-04",
@@ -4206,9 +4203,9 @@
     "v": "ok",
     "s": "Luego de un sismo de alta magnitud, se informa alerta de tsunami en una localidad costera. Según las recomendaciones de la ONEMI frente a una alerta de tsunami, ¿qué acción deben realizar los encargados de seguridad de un establecimiento educacional que esté ubicado en esta localidad?",
     "o": [
-      "Instruir el retorno de los estudiantes a sus hogares,",
-      "— Conducir a los estudiantes al punto de encuentro familiar.",
-      "€. Conducira los estudiantes al área segura definida por la autoridad.",
+      "Instruir el retorno de los estudiantes a sus hogares.",
+      "Conducir a los estudiantes al punto de encuentro familiar.",
+      "Conducir a los estudiantes al área segura definida por la autoridad.",
       "Dirigir a los estudiantes hacia un área en altura en el establecimiento."
     ],
     "g": "mae-r2020-50",
@@ -4243,8 +4240,8 @@
     "o": [
       "Un tablero virtual para compartir enlaces como Symbaloo.",
       "Una aplicación para hacer lluvias de ideas como Stormboard.",
-      "€ Un servicio de almacenamiento de datos en línea como Google Drive,",
-      "Unsitio para intercambiar opiniones de forma visual como Marqueed."
+      "Un servicio de almacenamiento de datos en línea como Google Drive.",
+      "Un sitio para intercambiar opiniones de forma visual como Marqueed."
     ],
     "g": "mae-r2020-52",
     "rep": [2020, 2021]
@@ -4281,7 +4278,7 @@
     "o": [
       "Realizar la contextualización didáctica.",
       "Definir indicadores de calidad educativa.",
-      "€ Elaborar planes y programas propios del establecimiento.",
+      "Elaborar planes y programas propios del establecimiento.",
       "Diseñar proyectos de mejoramiento educativo para el liceo."
     ],
     "g": "mae-r2020-54",
@@ -4350,7 +4347,7 @@
     "v": "ok",
     "s": "El docente de una especialidad de EMTP decide trabajar un aprendizaje del módulo común de Emprendimiento y empleabilidad. En clase, comunica a los estudiantes que, reunidos en grupos, deberán elaborar una propuesta para crear una organización sindical. Les indica que será un proyecto que realizarán durante todo un mes, de manera que tendrán tiempo para revisar las normativas correspondientes, consultar a trabajadores sus experiencias al respecto y elaborar una propuesta acorde al contexto laboral que elijan.\nConsiderando el tipo de evidencia que tendrá que obtener el docente del proceso realizado por los estudiantes, ¿cuál sería el instrumento de evaluación más adecuado para aplicar?",
     "o": [
-      "Entrevista oral,",
+      "Entrevista oral.",
       "Pauta de cotejo.",
       "Cuestionario escrito.",
       "Prueba de conocimientos."
