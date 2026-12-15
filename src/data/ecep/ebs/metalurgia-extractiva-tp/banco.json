@@ -145,9 +145,10 @@
     "n": 15,
     "a": "conminucion",
     "m": "i",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2017-15.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el enunciado describe mineral triturado a 1 pulgada, de baja ley, apilado cerca de la mina, que es lixiviación en pilas, por lo que la alternativa correcta es la A, no la D de la planilla oficial."
   },
   {
     "id": "tme-2017-16",
@@ -447,9 +448,10 @@
     "n": 45,
     "a": "conminucion",
     "m": "i",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2017-45.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: en la figura el hidrociclón clasifica la descarga del molino y devuelve los gruesos a su alimentación (circuito cerrado), mientras la alimentación fresca entra directo al molino, por lo que la alternativa correcta es la C (cerrado directo), no la B de la planilla oficial."
   },
   {
     "id": "tme-2017-46",
