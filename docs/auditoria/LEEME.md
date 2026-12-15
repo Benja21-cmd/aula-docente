@@ -113,7 +113,7 @@ Hay otro Claude trabajando en paralelo en la interfaz y en la carga de pruebas n
 | ingles                      | src/data/ecep/ebs/ingles/banco.json                      | 354       | 2017–2024 | sí                    |
 | musica                      | src/data/ecep/ebs/musica/banco.json                      | 414       | 2017–2024 | sí                    |
 | tecnologia                  | src/data/ecep/ebs/tecnologia/banco.json                  | 294       | 2017–2024 | sí                    |
-| religion-catolica           | src/data/ecep/ebs/religion-catolica/banco.json           | 414       | 2017–2024 | no                    |
+| religion-catolica           | src/data/ecep/ebs/religion-catolica/banco.json           | 414       | 2017–2024 | sí                    |
 | religion-evangelica         | src/data/ecep/ebs/religion-evangelica/banco.json         | 414       | 2017–2024 | no                    |
 | frances                     | src/data/ecep/ebs/frances/banco.json                     | 60        | 2024      | no                    |
 | artes-visuales-media        | src/data/ecep/ebs/artes-visuales-media/banco.json        | 414       | 2017–2024 | no                    |
