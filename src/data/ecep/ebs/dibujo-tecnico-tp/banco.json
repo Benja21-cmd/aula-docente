@@ -4522,5 +4522,577 @@
       "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
       "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
     ]
+  },
+  {
+    "id": "tdt-2022-01",
+    "y": 2022,
+    "n": 1,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-01.webp"],
+    "s": "Un docente está preparando una clase en la que abordará de qué manera es posible aplicar el concepto de sustentabilidad en contextos de edificación.\n\n¿Cuál es el concepto clave en torno al cual se debe desarrollar una clase de sustentabilidad en edificación?",
+    "o": [
+      "Producción lineal.",
+      "Economía circular.",
+      "Economía de extracción.",
+      "Producción intermitente."
+    ]
+  },
+  {
+    "id": "tdt-2022-02",
+    "y": 2022,
+    "n": 2,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-02.webp"],
+    "s": "En la unidad de Dibujo digital de proyectos de arquitectura, un profesor propone la actividad de dibujar una vivienda sustentable, ante lo cual un estudiante pregunta por los materiales más recomendables para realizar el proyecto.\n\n¿Qué respuesta técnica corresponde que el docente entregue ante la consulta del estudiante?",
+    "o": [
+      "Madera, porque es renovable, reciclable y reutilizable, además de ser relativamente económica.",
+      "Hormigón armado, por su alto índice de confiabilidad y resistencia que lo hace idóneo al paso del tiempo.",
+      "Madera, ya que su uso fomenta la forestación y tiene una gran capacidad como aislante térmico y acústico.",
+      "Ladrillo, ya que es un material relativamente económico, su fabricación genera pocos residuos y su durabilidad es alta."
+    ]
+  },
+  {
+    "id": "tdt-2022-03",
+    "y": 2022,
+    "n": 3,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-03.webp"],
+    "s": "Durante el desarrollo de una clase de dibujo de planos en CAD, el docente indica a sus estudiantes que su trabajo se debe ajustar a la normativa vigente para ser utilizada en documentación técnica. Durante el trabajo de sus estudiantes, observa que la mayor parte del curso no utiliza los tamaños de texto correspondientes para representar las nomenclaturas de las vistas. Decide interrumpir por un momento el desarrollo de la actividad para orientar a sus estudiantes a corregir su error.\n\n¿En qué normativa se debe apoyar el docente para orientar a sus estudiantes y corregir el error observado?",
+    "o": ["NCh13 of.1993", "NCh14 of.1993", "NCh16 of.1993", "NCh15/0 Of.2000"]
+  },
+  {
+    "id": "tdt-2022-04",
+    "y": 2022,
+    "n": 4,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-04.webp"],
+    "s": "Un docente planifica una clase en la que debe explicar la preparación de ambientaciones y escenas de un modelo tridimensional.\n\nSi para ello utilizará un modelo ya realizado, ¿qué software es el adecuado para lograr este objetivo?",
+    "o": ["Revit®.", "3DsMax®.", "Illustrator®.", "Photoshop®."]
+  },
+  {
+    "id": "tdt-2022-05",
+    "y": 2022,
+    "n": 5,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-05.webp"],
+    "s": "Un docente realiza una actividad evaluativa, en la que sus estudiantes deben formar grupos de cuatro personas y calcular las diferentes partidas de un proyecto real de vivienda unifamiliar. Durante el transcurso de la actividad, el docente debe monitorear el desarrollo de las planimetrías en PDF, especificaciones técnicas en Word y un itemizado en planillas Excel, todos elementos que se les solicitará a los alumnos en la entrega final y que el docente busca retroalimentar durante el desarrollo del proyecto.\n\n¿Qué herramienta colaborativa ofrece la funcionalidad que requiere la propuesta del docente para esta actividad?",
+    "o": ["Discord®.", "Google Drive®.", "Autodesk Viewer®.", "Autodesk Collaborate®."]
+  },
+  {
+    "id": "tdt-2022-06",
+    "y": 2022,
+    "n": 6,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-06.webp"],
+    "s": "Según el Currículum Nacional de Dibujo Técnico para la Enseñanza Media Técnico-Profesional, ¿cuál de los siguientes enunciados corresponde a un objetivo de aprendizaje específico de la especialidad?",
+    "o": [
+      "Emprender iniciativas útiles en los lugares de trabajo o en proyectos propios.",
+      "Utilizar eficientemente los insumos para los procesos productivos y disponer cuidadosamente los desechos.",
+      "Manejar tecnologías de la información y comunicación para obtener y procesar información pertinente al trabajo.",
+      "Leer y utilizar información técnica consignada en manuales, planos, croquis, informes e instrucciones entregados por los usuarios."
+    ]
+  },
+  {
+    "id": "tdt-2022-07",
+    "y": 2022,
+    "n": 7,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-07.webp"],
+    "s": "Un docente decide realizar una actividad para que los estudiantes ejerciten el cálculo de área para los revestimientos de zonas húmedas.\n\n¿Cuál de las siguientes actividades propuestas por el docente es pertinente para que los estudiantes aborden el aprendizaje señalado?",
+    "o": [
+      "Los estudiantes interpretan planimetrías de baños y cocinas, cubicando los distintos materiales a utilizar.",
+      "Los estudiantes aplican fórmulas en formato Excel®, para desarrollar los cálculos de superficie de un proyecto.",
+      "Los estudiantes investigan los tipos de materiales usados en baños y cocinas, identificando sus diferentes formatos.",
+      "Los estudiantes dibujan áreas de superficie en planos de AutoCAD® y reconocen los resultados directos en la planimetría."
+    ]
+  },
+  {
+    "id": "tdt-2022-08",
+    "y": 2022,
+    "n": 8,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-08.webp"],
+    "s": "Una docente realizará una actividad de ejercitación para la unidad de Dibujo digital de sistemas constructivos, la que será evaluada formativamente. Para ello, entrega a sus alumnos las siguientes instrucciones:\n1. Analizar un plano a partir de información técnica (EETT).\n2. Identificar los materiales necesarios para la construcción.\n3. Cubicar tres materiales de la etapa de terminaciones del proyecto.\n4. Presupuestar los tres materiales seleccionados anteriormente.\n5. Entregar un informe con los puntos 2, 3 y 4.\n\n¿Qué objetivo de aprendizaje será reforzado a partir de esta actividad?",
+    "o": [
+      "Analizar planimetrías acorde con la normativa vigente.",
+      "Calcular cantidades de elementos y materiales en las diferentes partidas de construcción de un proyecto.",
+      "Seleccionar proyectos de construcción, cuantificar materiales y dibujarlos correctamente según corresponda.",
+      "Calcular cantidades de elementos, materiales y mano de obra incluidas en las diferentes partidas de construcción de un proyecto."
+    ]
+  },
+  {
+    "id": "tdt-2022-09",
+    "y": 2022,
+    "n": 9,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-09.webp"],
+    "s": "Para iniciar la unidad de Sistemas constructivos, es necesario que las y los estudiantes hayan adquirido previamente determinados conocimientos.\n\n¿Qué contenidos requieren dominar previamente de forma precisa los estudiantes para comenzar en esta materia?",
+    "o": [
+      "Normativa NCh 523, of. 2001 sobre carpintería de aluminio, puertas y ventanas.",
+      "Procedimientos para cubicación de materiales específicos y generación de planillas de cálculo.",
+      "Técnicas para graficar, según las normas generales de dibujo, en programas asistidos por computador, conocimientos sobre valorización de líneas y sistemas diédricos.",
+      "Técnicas para graficar plantas de muros y tabaquerías de albañilería de ladrillos dispuestos en distintos tipos de aparejo de una vivienda tipo, indicando dimensiones y ejes principales según requerimientos del proyecto de arquitectura."
+    ]
+  },
+  {
+    "id": "tdt-2022-10",
+    "y": 2022,
+    "n": 10,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-10.webp"],
+    "s": "Durante una clase de dibujo de proyecto arquitectónico de vivienda unifamiliar, un docente explica la configuración y aplicación de los niveles de piso en un corte de proyecto de arquitectura y en otro de estructura. Ante esto, un alumno pregunta: ¿Por qué, si son el mismo proyecto, los niveles de piso son distintos?\n\n¿Cuál de las siguientes explicaciones permite al docente responder con precisión a la inquietud del estudiante?",
+    "o": [
+      "Los niveles de piso son distintos, ya que dependen del nivel +/- 0.0 del proyecto, aunque en la práctica quedarán nivelados.",
+      "Los niveles de piso de arquitectura y estructura son diferentes de manera gráfica, pero miden el mismo nivel en ambas situaciones.",
+      "Los niveles de piso de arquitectura consideran la obra gruesa del proyecto, a diferencia de los pisos de estructura, que no lo consideran.",
+      "Los niveles de piso de arquitectura consideran la terminación de revestimientos, en tanto que los niveles de piso de estructura miden los niveles de obra gruesa del proyecto."
+    ]
+  },
+  {
+    "id": "tdt-2022-11",
+    "y": 2022,
+    "n": 11,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-11.webp"],
+    "s": "Para la unidad de Dibujo digital de proyectos de arquitectura, un docente tiene planificada una evaluación sumativa que consistirá en que los estudiantes entreguen la planimetría de una vivienda unifamiliar. Esta actividad será realizada con el software AutoCAD®, utilizando los comandos de dibujo y modificación. Antes de entregar las indicaciones de la actividad, el docente decide reforzar durante una hora pedagógica las habilidades necesarias para realizarla.\n\n¿Cuál de las siguientes actividades permite reforzar en los estudiantes estas habilidades?",
+    "o": [
+      "Proyectar videotutoriales que demuestren el paso a paso de cada herramienta de modificación con el software AutoCAD®.",
+      "Revisar en grupos un manual explicativo que demuestre la utilización de cada herramienta de modificación con el software AutoCAD®.",
+      "Explicar la importancia del uso responsable de AutoCAD® para el diseño de viviendas que cumplan con la normativa vigente.",
+      "Resolver una guía enfocada en comandos de modificación (nombre, tipos de comandos y funciones), la cual será autoevaluada por cada alumno con una pauta de corrección."
+    ]
+  },
+  {
+    "id": "tdt-2022-12",
+    "y": 2022,
+    "n": 12,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-12.webp"],
+    "s": "Como parte de una actividad formativa de la unidad de Maquetas virtuales, un docente solicita a sus estudiantes que generen el modelado de una vivienda básica de un piso con su emplazamiento de terreno. Durante la actividad deberán considerar el modelado de los elementos constructivos del proyecto e incorporar las características visuales realistas de los materiales. Al finalizar la actividad, el docente observa que la mayoría no incorporó estas características, por lo que decide continuar la actividad en la siguiente clase.\n\nEn este contexto, ¿qué intervención del docente, al comienzo de la siguiente clase, permitirá orientar a los estudiantes para mejorar su desempeño?",
+    "o": [
+      "Recuerden que para conseguir un realismo de la maqueta deben configurar las luces exteriores, las cámaras, los efectos y los detalles de los materiales.",
+      "Recuerden que deben utilizar el modelado de elementos y materiales, configurando el motor de renders y efectos aplicados a la materialización de la entrega.",
+      "Recuerden que deben configurar el editor de materiales, tener un tamaño estándar de imágenes para materiales o con efectos predefinidos y utilizar la configuración avanzada del motor de renderizado.",
+      "Recuerden que para conseguir un realismo de la maqueta, deben considerar texturas de alta calidad, escalas de texturas acordes con el volumen de la edificación y configurar los efectos y detalles de los materiales."
+    ]
+  },
+  {
+    "id": "tdt-2022-13",
+    "y": 2022,
+    "n": 13,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-13.webp"],
+    "s": "Un docente explica en una clase cómo dibujar planimetría en CAD, conforme a requerimientos de tramitación municipal. Antes de finalizar la clase, solicita a los estudiantes que dibujen un habitáculo de pequeñas dimensiones. Durante la realización de la actividad, el docente observa que varios estudiantes no aplican correctamente la altura mínima habitable.\n\n¿Qué acción puede realizar el docente, a modo de retroalimentación grupal, para favorecer que los estudiantes superen el problema detectado?",
+    "o": [
+      "Reforzar la importancia de aplicar rigurosamente el OGUC en la planimetría.",
+      "Explicar la importancia de aplicar rigurosamente el RIDDA en la planimetría de habitaciones.",
+      "Solicitar a los estudiantes que revisen sus apuntes y darles una nueva oportunidad para que realicen el dibujo.",
+      "Proyectar ejercicios de estudiantes bien realizados y ejemplificar los aspectos de la OGUC que están correctamente aplicados."
+    ]
+  },
+  {
+    "id": "tdt-2022-14",
+    "y": 2022,
+    "n": 14,
+    "a": "redes-interiores",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-14.webp"],
+    "s": "Luego de una prueba sobre las tramitaciones de ingresos de planos sanitarios, en la unidad de Dibujo digital de instalaciones sanitarias, un docente identifica en los estudiantes una falta de conocimientos generalizados sobre los tipos de proyectos informativos y definitivos de esta unidad.\n\nEn esta situación, ¿qué ajuste pedagógico, introducido a continuación por el profesor, permite afrontar las dificultades observadas en los estudiantes?",
+    "o": [
+      "Mostrar un ejemplo de ambos ingresos, explicando que estos planos pueden tener un mismo trazado, pero con un rotulado diferente según a quien vayan dirigidos.",
+      "Describir la diferencia entre ambos tipos de proyectos e indicar los procesos de regularización y tramitación municipales, para demostrar los alcances de esta materia.",
+      "Mostrar un ejemplo de ambos ingresos y describir sus principales características, agregando los procesos de tramitación y regularización que se deben realizar en la DOM.",
+      "Demostrar por qué estos planos deben ser diferentes en sus trazados, tomando como ejemplo las respuestas de la prueba, evidenciando los errores de los alumnos y permitiendo el replanteo de las respuestas mal formuladas."
+    ]
+  },
+  {
+    "id": "tdt-2022-15",
+    "y": 2022,
+    "n": 15,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-15.webp"],
+    "s": "Observe la siguiente imagen: (elevación de dos edificaciones de distinta altura con líneas segmentadas en ángulo de 70° que se cruzan entre ambas, partiendo desde el borde superior de cada muro hacia el deslinde medianero)\n\nEn la imagen anterior, ¿qué representa la línea segmentada con un ángulo de 70 grados?",
+    "o": [
+      "Rasante proyectada.",
+      "Línea oficial de cierro.",
+      "Cono de sombra proyectado.",
+      "Ángulo proyectado de cubierta."
+    ]
+  },
+  {
+    "id": "tdt-2022-16",
+    "y": 2022,
+    "n": 16,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-16.webp"],
+    "s": "Observe la siguiente imagen de un plano de elevación: (fachada de una vivienda de un piso con techumbre a dos aguas, indicando en las líneas de cumbrera la inscripción i=70% en varios tramos de la cubierta)\n\n¿Qué representa i=70% en la imagen anterior?",
+    "o": [
+      "Largo del alero.",
+      "Pendiente de la cubierta.",
+      "Dirección de caída de agua.",
+      "Ángulo de inclinación de la pendiente."
+    ]
+  },
+  {
+    "id": "tdt-2022-17",
+    "y": 2022,
+    "n": 17,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-17.webp"],
+    "s": "Observe la siguiente imagen de una planta de edificación en altura: (planta de un departamento con baños, closets y un área marcada con un círculo sobre un recinto pequeño junto a la tina, ubicado entre dos recintos de la unidad)\n\n¿Qué representa la zona encerrada en un círculo?",
+    "o": ["Caja de escala.", "Closet de baños.", "Vacío estructural.", "Shaft de instalaciones."]
+  },
+  {
+    "id": "tdt-2022-18",
+    "y": 2022,
+    "n": 18,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-18.webp"],
+    "s": "Para proyectar planos de una vivienda, se requiere conocer los niveles y geometría del terreno. ¿Qué procedimiento se debe utilizar?",
+    "o": ["Nivelación.", "Aerofotogrametría.", "Medición en terreno.", "Levantamiento topográfico."]
+  },
+  {
+    "id": "tdt-2022-19",
+    "y": 2022,
+    "n": 19,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-19.webp"],
+    "s": "Observe la siguiente imagen que representa un extracto de un plano de planta: (extracto de planta con cotas de adosamiento poniente: ADOSAMIENTO PONIENTE 2, L=3,75 m, H máx.=3,50 m; ADOSAMIENTO TOTAL PONIENTE (1+2), L=9,45 m=34,25%, con proyecciones de viga y cielo, quincho y N.P.T. -0,45)\n\nDe acuerdo con la OGUC, ¿cuál es el porcentaje de adosamiento restante que permite incrementar el largo total del muro en el plano anterior?",
+    "o": ["5,75 %", "20,66 %", "26,41 %", "40 %"]
+  },
+  {
+    "id": "tdt-2022-20",
+    "y": 2022,
+    "n": 20,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-20.webp"],
+    "s": "¿Qué describe la zonificación urbana en el plan regulador de una comuna?",
+    "o": [
+      "Uso permitido de suelos.",
+      "Superficie predial mínima.",
+      "Coeficiente de constructibilidad.",
+      "Coeficiente de ocupación de suelo."
+    ]
+  },
+  {
+    "id": "tdt-2022-21",
+    "y": 2022,
+    "n": 21,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-21.webp"],
+    "s": "¿Qué elemento presente en un plano de urbanismo entrega información sobre las características geográficas del terreno?",
+    "o": [
+      "Curvas de nivel.",
+      "Grilla de coordenadas.",
+      "Cuadro de superficies.",
+      "Distribución por zonas."
+    ]
+  },
+  {
+    "id": "tdt-2022-22",
+    "y": 2022,
+    "n": 22,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-22.webp"],
+    "s": "Observe la siguiente imagen que representa un plano de loteo: (plano de loteo entre las calles Los Alerces y Las Lengas, con lotes de distintas dimensiones cotados en metros: 19,21/19,36/19,5/19,64 de frente, y anchos de 12 y 18 m, además de un área verde con árboles junto a Avenida Las Encinas)\n\nDe acuerdo con OGUC, ¿cuántas subdivisiones hay en la imagen anterior?",
+    "o": ["Dos.", "Doce.", "Trece.", "Catorce."]
+  },
+  {
+    "id": "tdt-2022-23",
+    "y": 2022,
+    "n": 23,
+    "a": "redes-interiores",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-23.webp"],
+    "s": "El cálculo del gasto máximo probable (QMP) de una instalación de agua potable domiciliaria es 48 L/min.\n\nSegún el RIDAA, ¿cuál es el diámetro del medidor recomendado para ese gasto?",
+    "o": ["13 mm", "19 mm", "25 mm", "38 mm"]
+  },
+  {
+    "id": "tdt-2022-24",
+    "y": 2022,
+    "n": 24,
+    "a": "redes-interiores",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-24.webp"],
+    "s": "Observe el siguiente plano: (extracto de planta con arranque de agua potable en cobre de 38mm, L=2,9 mts., con un símbolo circular numerado (1) sobre la tubería, seguido de avance enterrado en PVC H C-10 de 63mm)\n\n¿Qué representa el símbolo identificado con el número 1?",
+    "o": [
+      "Unión domiciliaria.",
+      "Matriz de agua potable.",
+      "Medidor de agua potable.",
+      "Remarcador de agua potable."
+    ]
+  },
+  {
+    "id": "tdt-2022-25",
+    "y": 2022,
+    "n": 25,
+    "a": "redes-interiores",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-25.webp"],
+    "s": "Se requiere presentar planos de agua potable a una empresa sanitaria. De acuerdo con el RIDAA, ¿qué elemento forma parte de los requisitos de presentación del plano?",
+    "o": [
+      "Cuadro de cargas.",
+      "Cálculo y cuadro de UEH.",
+      "Cálculo de CMD, QI y QMP.",
+      "Cuadro de ocupación de suelo."
+    ]
+  },
+  {
+    "id": "tdt-2022-26",
+    "y": 2022,
+    "n": 26,
+    "a": "redes-interiores",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-26.webp"],
+    "s": "De acuerdo con el D.S. 66/2007, en un plano de instalación de redes interiores de gas, ¿qué símbolo representa una tubería protegida bajo tierra en baja presión? (se muestran 4 alternativas de líneas: A) línea continua gruesa; B) línea discontinua de trazos cortos regulares; C) línea de trazo-punto-punto repetida; D) línea de cruces/signos + repetidos)",
+    "o": [
+      "(línea continua gruesa, sin interrupciones)",
+      "(línea discontinua de trazos cortos regulares, tipo guiones)",
+      "(línea de trazo largo seguido de dos puntos, repetida)",
+      "(línea formada por una secuencia de signos + repetidos)"
+    ]
+  },
+  {
+    "id": "tdt-2022-27",
+    "y": 2022,
+    "n": 27,
+    "a": "redes-interiores",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-27.webp"],
+    "s": "Observe la siguiente imagen de un plano de interruptores: (planta de un dormitorio con un interruptor junto a la puerta marcado con 'd' y el número 3, y otro interruptor junto a la cama marcado con 'd' y el número 3, ambos conectados mediante líneas curvas a la misma luminaria central del techo marcada con una X)\n\n¿Qué tipo de interruptor se muestra en la imagen anterior?",
+    "o": ["9/12", "Mixto.", "De dos efectos.", "De combinación."]
+  },
+  {
+    "id": "tdt-2022-28",
+    "y": 2022,
+    "n": 28,
+    "a": "ingenieria",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-28.webp"],
+    "s": "Observe la siguiente imagen: (símbolo de tolerancia geométrica con un círculo (concentricidad/posición), valor Ø0,2 y letra de referencia A, aplicado sobre un dibujo de una pieza cilíndrica escalonada con una flecha indicando el eje A)\n\n¿Qué significa el símbolo de tolerancia geométrica?",
+    "o": ["Posición.", "Redondez.", "Coaxilidad.", "Cilindricidad."]
+  },
+  {
+    "id": "tdt-2022-29",
+    "y": 2022,
+    "n": 29,
+    "a": "ingenieria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-29.webp"],
+    "s": "Observe la siguiente imagen: (cruz formada por una línea horizontal larga continua y una línea vertical corta continua que se cruzan perpendicularmente en el centro, con dos marcas cortas adicionales a ambos lados sobre la línea horizontal, cerca del cruce)\n\n¿Qué tipo de unión de ductos industriales se muestra en la imagen anterior?",
+    "o": ["Bridada.", "Roscada.", "Soldada.", "Universal."]
+  },
+  {
+    "id": "tdt-2022-30",
+    "y": 2022,
+    "n": 30,
+    "a": "ingenieria",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-30.webp"],
+    "s": "Observe la siguiente representación de un desarrollo de un ducto piramidal: (desarrollo plano de un ducto piramidal de sección poligonal, compuesto por varios triángulos unidos por un vértice común, abiertos en abanico)\n\n¿Qué método de trazado se utiliza en la representación anterior?",
+    "o": ["Por radios.", "Por paralelas.", "Por intersección.", "Por triangulación."]
+  },
+  {
+    "id": "tdt-2022-31",
+    "y": 2022,
+    "n": 31,
+    "a": "ingenieria",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-31.webp"],
+    "s": "Observe la siguiente imagen: (corte longitudinal de una viga de hormigón armado con armadura superior o suples A' y armadura inferior o de tramo A, mostrando estribos espaciados a distancia S, con A's, A'i, Ai y As identificando los refuerzos, además de rp, rs y h indicando recubrimientos y altura, y Detalle 1 y Detalle 2 señalando zonas de estribos)\n\nDe acuerdo con el Manual ICH 2009, ¿qué detalle estructural se está representando en la imagen anterior?",
+    "o": ["Corte de viga.", "Corte de muro.", "Corte de losa.", "Corte de fundación."]
+  },
+  {
+    "id": "tdt-2022-32",
+    "y": 2022,
+    "n": 32,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-32.webp"],
+    "s": "Observe el siguiente plano de un muro de ladrillos: (elevación de un muro de albañilería de ladrillos, mostrando varias hiladas en que los ladrillos se disponen a lo largo mostrando su cara mayor (soga), con juntas verticales alternadas entre hiladas)\n\nDe acuerdo con el manual ICH 2009, ¿cuál es la configuración de la hilada del muro de ladrillos?",
+    "o": ["Soga.", "Tizón.", "Sardinel.", "Pandereta."]
+  },
+  {
+    "id": "tdt-2022-33",
+    "y": 2022,
+    "n": 33,
+    "a": "ingenieria",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-33.webp"],
+    "s": "Observe la siguiente imagen: (perspectiva isométrica de la unión en T entre un elemento vertical y uno horizontal, con cordón de soldadura de filete continuo en la unión y cotas 6 y 13 señalando sus dimensiones)\n\n¿Cómo se representa en un plano de estructuras la unión soldada con filete de la imagen anterior? (se muestran 4 alternativas de símbolos de soldadura en T, cada uno con distinta anotación numérica junto al símbolo de filete: A) 13/13; B) 6 sobre 13; C) (6)(13); D) 8)",
+    "o": [
+      "(símbolo de soldadura de filete en unión T con anotación 13 sobre 13)",
+      "(símbolo de soldadura de filete en unión T con anotación 6 sobre 13)",
+      "(símbolo de soldadura de filete en unión T con anotación (6)(13) entre paréntesis)",
+      "(símbolo de soldadura de filete en unión T con anotación 8)"
+    ]
+  },
+  {
+    "id": "tdt-2022-34",
+    "y": 2022,
+    "n": 34,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-34.webp"],
+    "s": "Observe la siguiente imagen: (línea compuesta por un punto seguido de un trazo largo, repetida varias veces, de tipo punto y raya)\n\n¿Qué representa el tipo de línea que se muestra en la imagen anterior?",
+    "o": ["Ejes.", "Simetrías.", "Aristas ocultas.", "Aristas visibles."]
+  },
+  {
+    "id": "tdt-2022-35",
+    "y": 2022,
+    "n": 35,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-35.webp"],
+    "s": "En el ploteo de un plano de proyecto, ¿qué variable se debe configurar para la valorización del plano?",
+    "o": ["Tamaño de papel.", "Escala del dibujo.", "Espesor de líneas.", "Orientación del plano."]
+  },
+  {
+    "id": "tdt-2022-36",
+    "y": 2022,
+    "n": 36,
+    "a": "arquitectura",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-36.webp"],
+    "s": "Observe el siguiente plano: (planta de cocina y patio de servicio con una línea de cotas general encerrada en un rectángulo bajo la planta, que indica una serie de medidas parciales y totales entre los ejes G, D, C, B y A)\n\n¿Qué elementos dimensiona la línea de cotas encerrada en un rectángulo?",
+    "o": ["Ejes.", "Totales.", "Muros y recintos.", "Vanos, puertas y ventanas."]
+  },
+  {
+    "id": "tdt-2022-37",
+    "y": 2022,
+    "n": 37,
+    "a": "redes-interiores",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-37.webp"],
+    "s": "Observe la siguiente imagen: (corte de una instalación de agua potable domiciliaria, con llave de paso, medidor y filtro dispuestos en línea sobre un eje horizontal, indicando las distancias entre ejes: Eq 101, Eq 130, Eq 367, con cotas totales 940, 852, 1052, 1252, y alturas 645, 589, 565, 290, 86, 56)\n\nSegún la imagen anterior, ¿qué distancia, al eje, hay entre la llave de corte y el filtro?",
+    "o": ["101 mm", "130 mm", "170 mm", "340 mm"]
+  },
+  {
+    "id": "tdt-2022-38",
+    "y": 2022,
+    "n": 38,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-38.webp"],
+    "s": "El ancho real de una autopista estructurante es de 30 m. Si en el plano en que se encuentra dibujada está a escala 1:200, ¿cuántos centímetros tendrá el ancho de la autopista en el dibujo?",
+    "o": ["0,15 cm", "0,30 cm", "15 cm", "300 cm"]
+  },
+  {
+    "id": "tdt-2022-39",
+    "y": 2022,
+    "n": 39,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-39.webp"],
+    "s": "Observe el siguiente objeto representado en un método de proyección: (cubo en perspectiva con dos ejes que forman 30° con la línea horizontal a cada lado de la base, y el eje vertical sin deformación)\n\n¿Qué método de proyección se usa para representar el objeto?",
+    "o": [
+      "Proyección oblicua.",
+      "Proyección dimétrica.",
+      "Proyección trimétrica.",
+      "Proyección isométrica."
+    ]
+  },
+  {
+    "id": "tdt-2022-40",
+    "y": 2022,
+    "n": 40,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-40.webp"],
+    "s": "Observe las siguientes imágenes: (dos diagramas de disposición de vistas de un objeto alrededor de una vista frontal A: en el primero, las vistas D, A, C, F se disponen en una fila horizontal con E arriba y B abajo de A; en el segundo, las vistas F, C, A, D se disponen en fila horizontal con B arriba y E abajo de A)\n\n¿Cuál de las siguientes opciones es correcta respecto de la comparación de los sistemas de representación?",
+    "o": [
+      "En el I cuadrante, la planta se dibuja en la parte inferior.",
+      "En el III cuadrante, la planta se dibuja en la parte inferior.",
+      "En el III cuadrante, la vista posterior se dibuja a la derecha.",
+      "En el I cuadrante, la vista C está a la izquierda de la elevación A."
+    ]
+  },
+  {
+    "id": "tdt-2022-41",
+    "y": 2022,
+    "n": 41,
+    "a": "fundamentos",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-41.webp"],
+    "s": "Observe la siguiente imagen de un objeto representado en un sistema de proyección: (vista F de frente mostrando una pieza con una perforación central escalonada en líneas ocultas, apoyada en una base rectangular más ancha; vista H en planta mostrando una pieza ovalada con tres perforaciones: dos laterales simples y una central concéntrica de varios diámetros)\n\n¿Qué atributo es posible identificar en la vista H?",
+    "o": [
+      "Altura de la pieza.",
+      "Perforación concéntrica.",
+      "Superficie superior oblicua.",
+      "Profundidad de la perforación."
+    ]
+  },
+  {
+    "id": "tdt-2022-42",
+    "y": 2022,
+    "n": 42,
+    "a": "ingenieria",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-42.webp"],
+    "s": "Observe el siguiente APU (Análisis de Precio Unitario) de una obra: (tabla con TOTAL MATERIALES $17.070; TOTAL MANO DE OBRA $10.000, con Albañil rendimiento 0,210000 Dh y Ayudante rendimiento 0,210000 Dh; TOTAL EQUIPOS Y MAQUINARIAS $520; TOTAL OTROS $4.095; TOTAL $31.685, más gastos generales, utilidades e imprevistos, TOTAL NETO $40.240, más 19% IVA $7.646, TOTAL COSTOS A+B+C $47.886)\n\nSegún la información entregada, ¿cuántos días deberá durar la obra de albañilería?",
+    "o": ["5,5", "6,6", "7,2", "8,7"]
   }
 ]

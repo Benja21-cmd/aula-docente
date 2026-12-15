@@ -67,7 +67,7 @@ describe("Specialty content", () => {
               : prefijo === "tmo"
                 ? 2023 // Montaje Industrial solo cuenta con pruebas oficiales hasta el año 2023.
                 : prefijo === "tdt"
-                  ? 2021 // Dibujo Técnico: años restantes en carga progresiva.
+                  ? 2022 // Dibujo Técnico: falta 2024, en carga progresiva.
                   : prefijo === "agpe"
                     ? 2023 // Agropecuaria mención Pecuaria: no existe prueba 2024 (falta la planilla de claves).
                     : 2024,
