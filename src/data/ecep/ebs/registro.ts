@@ -28,7 +28,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "tmu",
     explicaciones: true,
     avisoPruebas:
-      "Por ahora está cargada la prueba 2017. El resto de los años (2018, 2019, 2020, 2021 y 2024) se agregará más adelante.",
+      "Por ahora están cargadas las pruebas 2017 y 2018. El resto de los años (2019, 2020, 2021 y 2024) se agregará más adelante.",
   },
   {
     id: "construcciones-metalicas-tp",
