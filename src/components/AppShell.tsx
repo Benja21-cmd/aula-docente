@@ -8,13 +8,13 @@ import {
   LayoutDashboard,
   PanelLeftClose,
   PanelLeftOpen,
-  Menu,
   Share2,
   Moon,
   Newspaper,
   Settings2,
   Sun,
   UserRound,
+  MoreHorizontal,
   Pencil,
   Timer,
   TrendingUp,
@@ -325,9 +325,27 @@ function MenuMas() {
   );
 }
 
-/** Menú de pantallas chicas: especialidad, logros y accesos que no caben en la barra inferior. */
-function MenuMovil() {
+/** Modo claro/oscuro en el encabezado del teléfono. */
+function TemaMovil() {
   const { oscuro, alternar } = useTema();
+  return (
+    <button
+      type="button"
+      onClick={alternar}
+      aria-label={oscuro ? "Activar modo claro" : "Activar modo oscuro"}
+      className="flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-card text-foreground transition-colors hover:border-foreground/40"
+    >
+      {oscuro ? (
+        <Sun className="h-5 w-5" aria-hidden="true" />
+      ) : (
+        <Moon className="h-5 w-5" aria-hidden="true" />
+      )}
+    </button>
+  );
+}
+
+/** Celda "Más" de la barra inferior del teléfono: abre hacia arriba especialidad y accesos que no caben. */
+function MasMovil() {
   const actual = useActual();
   const activo = useRegistroActivo();
   const guardia = useGuardia();
@@ -336,6 +354,7 @@ function MenuMovil() {
   const dias = registro ? diasHasta(registro.fechaPrueba) : null;
   const pathname = useRouterState({ select: (r) => r.location.pathname });
   const [abierto, setAbierto] = useState(false);
+  const enMas = ["/progreso", "/temario", "/datos"].some((r) => pathname.startsWith(r));
   const [copiado, setCopiado] = useState(false);
   useEffect(() => setAbierto(false), [pathname]);
   useEffect(() => {
@@ -346,121 +365,117 @@ function MenuMovil() {
   const enlace =
     "flex min-h-12 items-center rounded-xl px-3 text-base font-semibold text-foreground transition-colors hover:bg-accent";
   return (
-    <Sheet open={abierto} onOpenChange={setAbierto}>
-      <SheetTrigger asChild>
-        <button
-          type="button"
-          aria-label="Abrir menú"
-          className="relative flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-card text-foreground transition-colors hover:border-foreground/40"
+    <li>
+      <Sheet open={abierto} onOpenChange={setAbierto}>
+        <SheetTrigger asChild>
+          <button
+            type="button"
+            aria-label="Más opciones"
+            className={`relative flex w-full flex-col items-center gap-0.5 rounded-full px-1 py-2 text-[11px] font-semibold transition-colors ${
+              abierto || enMas
+                ? "bg-highlight-soft text-highlight"
+                : "text-muted-foreground hover:text-foreground"
+            }`}
+          >
+            <MoreHorizontal className="h-5 w-5" aria-hidden="true" />
+            Más
+            {activo && !registro && (
+              <span
+                aria-hidden="true"
+                className="absolute right-3 top-1.5 h-2.5 w-2.5 rounded-full border-2 border-card bg-highlight"
+              />
+            )}
+          </button>
+        </SheetTrigger>
+        <SheetContent
+          side="bottom"
+          className="flex max-h-[85vh] flex-col gap-5 overflow-y-auto rounded-t-3xl p-6 pb-8"
         >
-          <Menu className="h-5 w-5" aria-hidden="true" />
-          {activo && !registro && (
-            <span
-              aria-hidden="true"
-              className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full border-2 border-card bg-highlight"
-            />
-          )}
-        </button>
-      </SheetTrigger>
-      <SheetContent side="right" className="flex w-[22rem] max-w-[88vw] flex-col gap-6 p-6">
-        <div className="flex items-center justify-center">
-          <LogoCompleto alto={46} className="shrink-0" />
-          <SheetTitle className="sr-only">DeProfe!</SheetTitle>
-        </div>
-        <SheetDescription className="sr-only">Especialidad, progreso y accesos</SheetDescription>
+          <div className="flex items-center justify-center">
+            <LogoCompleto alto={46} className="shrink-0" />
+            <SheetTitle className="sr-only">DeProfe!</SheetTitle>
+          </div>
+          <SheetDescription className="sr-only">Especialidad, progreso y accesos</SheetDescription>
 
-        <SheetClose asChild>
-          <Link
-            to="/especialidades"
-            search={{}}
-            data-selector-esp
-            aria-label={actual ? `Especialidad: ${actual.name}. Cambiar` : "Elegir especialidad"}
-            className="flex items-center gap-3 rounded-xl border border-border px-3 py-3 transition-colors hover:bg-accent"
-          >
-            <span
-              aria-hidden="true"
-              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-highlight-soft text-highlight"
+          <SheetClose asChild>
+            <Link
+              to="/especialidades"
+              search={{}}
+              data-selector-esp
+              aria-label={actual ? `Especialidad: ${actual.name}. Cambiar` : "Elegir especialidad"}
+              className="flex items-center gap-3 rounded-xl border border-border px-3 py-3 transition-colors hover:bg-accent"
             >
-              <GraduationCap className="h-5 w-5" />
-            </span>
-            <span className="min-w-0 flex-1">
-              <span className="block text-xs text-muted-foreground">
-                {actual ? "Estás preparando" : "Aún sin especialidad"}
-              </span>
-              <span className="block text-sm font-semibold leading-snug">
-                {actual?.name ?? "Elige la tuya"}
-              </span>
-            </span>
-          </Link>
-        </SheetClose>
-
-        <nav aria-label="Más opciones" className="-mx-1 flex flex-col">
-          <SheetClose asChild>
-            <Link to="/progreso" onClick={guardia} className={enlace}>
-              Ver mi progreso
-            </Link>
-          </SheetClose>
-          <SheetClose asChild>
-            <Link to="/temario" onClick={guardia} className={enlace}>
-              Mapa de la prueba
-            </Link>
-          </SheetClose>
-          <SheetClose asChild>
-            <Link to="/datos" onClick={guardia} className={enlace}>
-              Mis datos
-            </Link>
-          </SheetClose>
-          <button
-            type="button"
-            onClick={alternar}
-            className={`${enlace} justify-between text-left`}
-          >
-            <span className="flex items-center gap-2.5">
-              {oscuro ? (
-                <Sun className="h-4 w-4" aria-hidden="true" />
-              ) : (
-                <Moon className="h-4 w-4" aria-hidden="true" />
-              )}
-              {oscuro ? "Modo claro" : "Modo oscuro"}
-            </span>
-          </button>
-          <button
-            type="button"
-            onClick={() =>
-              void compartirDesdeCelular().then((r) => r === "copiado" && setCopiado(true))
-            }
-            className={`${enlace} justify-between text-left`}
-          >
-            <span className="flex items-center gap-2.5">
-              <Share2 className="h-4 w-4" aria-hidden="true" />
-              {copiado ? "¡Enlace copiado!" : "Compartir DeProfe!"}
-            </span>
-          </button>
-          {activo && (
-            <SheetClose asChild>
-              <button
-                type="button"
-                onClick={() => (sinEleccion ? avisarEleccion() : abrirDespues("menu", 350))}
-                className={`${enlace} justify-between text-left`}
+              <span
+                aria-hidden="true"
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-highlight-soft text-highlight"
               >
-                <span className="flex items-center gap-2.5">
-                  <ClipboardCheck
-                    className={`h-4 w-4 ${registro ? "" : "aviso-prueba"}`}
-                    aria-hidden="true"
-                  />
-                  Recordatorio de mi prueba
+                <GraduationCap className="h-5 w-5" />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-xs text-muted-foreground">
+                  {actual ? "Estás preparando" : "Aún sin especialidad"}
                 </span>
-                {registro && dias !== null && (
-                  <span className="text-sm font-bold text-flame">
-                    {dias === 0 ? "Hoy" : `${dias} d`}
-                  </span>
-                )}
-              </button>
+                <span className="block text-sm font-semibold leading-snug">
+                  {actual?.name ?? "Elige la tuya"}
+                </span>
+              </span>
+            </Link>
+          </SheetClose>
+
+          <nav aria-label="Más opciones" className="-mx-1 flex flex-col">
+            <SheetClose asChild>
+              <Link to="/progreso" onClick={guardia} className={enlace}>
+                Ver mi progreso
+              </Link>
             </SheetClose>
-          )}
-        </nav>
-      </SheetContent>
-    </Sheet>
+            <SheetClose asChild>
+              <Link to="/temario" onClick={guardia} className={enlace}>
+                Mapa de la prueba
+              </Link>
+            </SheetClose>
+            <SheetClose asChild>
+              <Link to="/datos" onClick={guardia} className={enlace}>
+                Mis datos
+              </Link>
+            </SheetClose>
+            <button
+              type="button"
+              onClick={() =>
+                void compartirDesdeCelular().then((r) => r === "copiado" && setCopiado(true))
+              }
+              className={`${enlace} justify-between text-left`}
+            >
+              <span className="flex items-center gap-2.5">
+                <Share2 className="h-4 w-4" aria-hidden="true" />
+                {copiado ? "¡Enlace copiado!" : "Compartir DeProfe!"}
+              </span>
+            </button>
+            {activo && (
+              <SheetClose asChild>
+                <button
+                  type="button"
+                  onClick={() => (sinEleccion ? avisarEleccion() : abrirDespues("menu", 350))}
+                  className={`${enlace} justify-between text-left`}
+                >
+                  <span className="flex items-center gap-2.5">
+                    <ClipboardCheck
+                      className={`h-4 w-4 ${registro ? "" : "aviso-prueba"}`}
+                      aria-hidden="true"
+                    />
+                    Recordatorio de mi prueba
+                  </span>
+                  {registro && dias !== null && (
+                    <span className="text-sm font-bold text-flame">
+                      {dias === 0 ? "Hoy" : `${dias} d`}
+                    </span>
+                  )}
+                </button>
+              </SheetClose>
+            )}
+          </nav>
+        </SheetContent>
+      </Sheet>
+    </li>
   );
 }
 
@@ -506,7 +521,7 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
           className={`flex min-w-0 items-center gap-2.5 ${enEnsayo ? "md:hidden" : "xl:hidden"}`}
         >
           <Insignias />
-          <MenuMovil />
+          <TemaMovil />
         </div>
 
         {/* En un ensayo, en computador, la barra conserva el formato de escritorio (sin el menú de celular). */}
@@ -728,7 +743,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           className="pointer-events-none fixed inset-x-0 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-40 flex justify-center px-4 xl:hidden"
         >
           <ul className="pointer-events-auto grid w-full max-w-md grid-cols-5 gap-1 rounded-full border border-border/70 bg-card/85 p-1.5 shadow-[0_10px_32px_-6px_rgb(15_30_80/0.28)] backdrop-blur-xl">
-            {PRINCIPALES.map(({ to, label, icon: Icon }) => {
+            {PRINCIPALES.filter((p) => p.to !== "/progreso").map(({ to, label, icon: Icon }) => {
               const on = activa(pathname, to);
               return (
                 <li key={to}>
@@ -748,6 +763,7 @@ export function AppShell({ children }: { children: ReactNode }) {
                 </li>
               );
             })}
+            <MasMovil />
           </ul>
         </nav>
       )}
