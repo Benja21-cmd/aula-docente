@@ -53,6 +53,7 @@ function cargar() {
         posthog.init(CLAVE, {
           api_host: SERVIDOR,
           autocapture: false,
+          capture_heatmaps: false,
           capture_pageview: false,
           capture_pageleave: true,
           disable_session_recording: true,
