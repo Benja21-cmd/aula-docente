@@ -1419,14 +1419,20 @@ describe("Cobertura Metalurgia Extractiva TP", () => {
   });
 });
 
-// Todavía no tiene explicaciones redactadas (explicaciones: false en registro.ts).
 describe("Cobertura Refrigeración y Climatización TP", () => {
+  const ids = new Set(
+    Object.values(explicacionesRefrigeracionClimatizacion).flatMap((m) => Object.keys(m)),
+  );
   const preguntas = bancoRefrigeracionClimatizacion as {
     id: string;
     m: string;
     s?: string;
     o?: string[];
   }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
 
   it("enunciado y alternativas en texto salvo las de imagen completa", () => {
     const mal = preguntas.filter((q) =>

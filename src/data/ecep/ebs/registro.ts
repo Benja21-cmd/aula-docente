@@ -168,9 +168,9 @@ export const EBS: EbsInfo[] = [
     id: "refrigeracion-climatizacion-tp",
     slug: "refrigeracion-climatizacion-tp",
     prefijo: "trc",
-    explicaciones: false,
+    explicaciones: true,
     avisoPruebas:
-      "Están cargadas las pruebas de 2017 a 2021 y la de 2024 (la de 2021 quedó con 59 preguntas, ya que la clave oficial entregada no incluye la respuesta de la pregunta 60). No se recibieron los archivos de las pruebas 2022 ni 2023.",
+      "Están cargadas las pruebas de 2017 a 2021 y la de 2024, todas con su explicación (la de 2021 quedó con 59 preguntas, ya que la clave oficial entregada no incluye la respuesta de la pregunta 60). No existen las pruebas 2022 ni 2023.",
   },
   { id: "lenguaje-basica", slug: "lenguaje", prefijo: "ebl", explicaciones: true },
   { id: "matematica-basica", slug: "matematica", prefijo: "ebm", explicaciones: true },
