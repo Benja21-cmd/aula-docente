@@ -5,9 +5,10 @@
     "n": 1,
     "a": "produccion-leche",
     "m": "i",
-    "c": 0,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-01.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: en la etapa productiva las ponedoras reciben unas 17 horas de luz al día."
   },
   {
     "id": "agpe-2017-02",
@@ -15,11 +16,12 @@
     "n": 2,
     "a": "produccion-leche",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-02.webp"],
     "s": "En gallinas ponedoras comerciales, ¿en qué semana de vida se produce el punto de máxima producción de huevos?",
     "o": ["16", "20", "30", "45"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: en gallinas ponedoras comerciales el punto de máxima producción de huevos se alcanza alrededor de la semana 30 de vida."
   },
   {
     "id": "agpe-2017-03",
@@ -56,9 +58,10 @@
     "n": 5,
     "a": "zootecnia",
     "m": "i",
-    "c": 1,
+    "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-05.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el ácido úrico y las proteínas no digeridas presentes en los desechos promueven la formación de amoníaco."
   },
   {
     "id": "agpe-2017-06",
@@ -110,7 +113,7 @@
     "n": 9,
     "a": "zootecnia",
     "m": "t",
-    "c": 2,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-09.webp"],
     "s": "El operador a cargo de un galpón de aves de carne detectó un fuerte olor a amoníaco y un aumento en las enfermedades respiratorias de las aves dentro del recinto.\nEn la situación anterior, ¿qué manejo se debe realizar para evitar daños a la producción?",
     "o": [
@@ -119,7 +122,8 @@
       "Inyectar vitaminas de manera preventiva.",
       "Disminuir la proporción de proteínas en la dieta."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el olor a amoníaco y los problemas respiratorios se corrigen aumentando la ventilación, por ejemplo subiendo las cortinas."
   },
   {
     "id": "agpe-2017-10",
@@ -127,7 +131,7 @@
     "n": 10,
     "a": "zootecnia",
     "m": "t",
-    "c": 0,
+    "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-10.webp"],
     "s": "Un técnico es convocado a una explotación comercial de aves de engorda para entregar recomendaciones prácticas sobre el manejo productivo del plantel. Los registros presentan la siguiente información:\nMortalidad de todo el período productivo = 1,5%\nEficiencia de conversión alimenticia del período = 3\nSegún estos antecedentes, ¿qué recomendación debería entregar el técnico para mejorar las condiciones de la explotación?",
     "o": [
@@ -136,7 +140,8 @@
       "Aumentar el volumen de consumo de alimento.",
       "Mejorar las condiciones de temperatura y ventilación."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: con baja mortalidad y una conversión alimenticia alta, lo primero que se debe corregir son las condiciones de temperatura y ventilación del galpón."
   },
   {
     "id": "agpe-2017-11",
@@ -190,7 +195,7 @@
     "n": 14,
     "a": "zootecnia",
     "m": "t",
-    "c": 1,
+    "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-14.webp"],
     "s": "En el manejo de planteles de porcinos, ¿por qué el sistema all-in, all-out (todos dentro/todos fuera) reduce la mortalidad ante la aparición de una enfermedad?",
     "o": [
@@ -199,7 +204,8 @@
       "Porque permite el tratamiento adecuado de los animales afectados por alguna patología.",
       "Porque impide que animales de distintas edades infecten a los que acaban de entrar al plantel."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el sistema all-in, all-out impide que animales de distintas edades infecten a los que acaban de entrar al plantel."
   },
   {
     "id": "agpe-2017-15",
@@ -224,7 +230,7 @@
     "n": 16,
     "a": "produccion-leche",
     "m": "t",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-16.webp"],
     "s": "¿Por qué se realiza la suplementación del ternero al pie de la madre (creep feeding) durante la crianza?",
     "o": [
@@ -233,7 +239,8 @@
       "Porque permite aumentar la ganancia diaria de peso de los terneros.",
       "Porque permite incrementar el depósito de grasa subcutánea en los terneros."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el creep feeding se usa para aumentar la ganancia diaria de peso de los terneros."
   },
   {
     "id": "agpe-2017-17",
@@ -258,7 +265,7 @@
     "n": 18,
     "a": "zootecnia",
     "m": "t",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-18.webp"],
     "s": "Desde un punto de vista económico-productivo, ¿por qué se recomienda la vía subcutánea para la administración de vacunas a bovinos de carne?",
     "o": [
@@ -267,7 +274,8 @@
       "Porque ayuda la entrada de la vacuna al tejido muscular.",
       "Porque facilita la entrada de la vacuna al torrente sanguíneo."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la vía subcutánea evita dañar el tejido muscular, que es la parte de mayor valor comercial de la carne."
   },
   {
     "id": "agpe-2017-19",
@@ -292,11 +300,12 @@
     "n": 20,
     "a": "produccion-leche",
     "m": "t",
-    "c": 0,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-20.webp"],
     "s": "¿Cuál es la duración promedio, en días, del período de lactancia en vacas lecheras?",
     "o": ["285", "305", "330", "365"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la duración estándar del período de lactancia en vacas lecheras es de 305 días."
   },
   {
     "id": "agpe-2017-21",
@@ -384,7 +393,7 @@
     "n": 26,
     "a": "zootecnia",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-26.webp"],
     "s": "¿Cuál de las siguientes opciones incluye dos signos clínicos asociados a la enfermedad de rinotraqueitis infecciosa bovina?",
     "o": [
@@ -393,7 +402,8 @@
       "Conjuntivitis y pústulas vulvares.",
       "Disnea respiratoria y abultamiento del flanco izquierdo del rumen."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la rinotraqueitis infecciosa bovina se asocia a conjuntivitis y pústulas vulvares."
   },
   {
     "id": "agpe-2017-27",
@@ -464,7 +474,7 @@
     "n": 31,
     "a": "produccion-leche",
     "m": "t",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-31.webp"],
     "s": "En un predio lechero con sistema de pastoreo se suministró ensilaje de maíz a un ganado bovino para suplementar su dieta, ya que se encontraba con baja condición corporal y baja producción láctea en invierno.\n¿Por qué el ensilaje permite cumplir con el objetivo anterior?",
     "o": [
@@ -473,7 +483,8 @@
       "Por su alto aporte energético.",
       "Por su alto aporte de minerales."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el ensilaje de maíz se destaca por su alto aporte energético."
   },
   {
     "id": "agpe-2017-32",
@@ -481,11 +492,12 @@
     "n": 32,
     "a": "zootecnia",
     "m": "t",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-32.webp"],
     "s": "Lea la siguiente descripción:\nEspecie forrajera que aporta proteínas de buena calidad en porcentajes cercanos al 20%. Es una fuente importante de vitaminas y minerales, como calcio y fósforo.\n¿A qué especie forrajera corresponde la descripción anterior?",
     "o": ["Maíz.", "Avena.", "Alfalfa.", "Festuca."],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la alfalfa aporta proteínas de buena calidad cercanas al 20% y es fuente de calcio y fósforo."
   },
   {
     "id": "agpe-2017-33",
@@ -493,7 +505,7 @@
     "n": 33,
     "a": "suelos-praderas",
     "m": "t",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-33.webp"],
     "s": "¿Cuál de los siguientes recursos forrajeros suplementarios aporta niveles de proteína cruda (PC) sobre el 20%?",
     "o": [
@@ -502,7 +514,8 @@
       "Remolacha forrajera.",
       "Cebada planta entera."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: entre los recursos indicados, la ballica invernal es el que aporta proteína cruda sobre el 20%."
   },
   {
     "id": "agpe-2017-34",
@@ -510,7 +523,7 @@
     "n": 34,
     "a": "produccion-leche",
     "m": "t",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-34.webp"],
     "s": "¿En qué estado debe encontrarse la ballica para conservarla mediante henificación?",
     "o": [
@@ -519,7 +532,8 @@
       "En estado de inicio de floración.",
       "En estado de tallo con un máximo de hoja."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la ballica se conserva como heno cuando está en inicio de floración, con un buen equilibrio entre rendimiento y valor nutritivo."
   },
   {
     "id": "agpe-2017-35",
@@ -527,7 +541,7 @@
     "n": 35,
     "a": "suelos-praderas",
     "m": "t",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-35.webp"],
     "s": "¿Cuál de las siguientes condiciones se debe controlar en el proceso de henificación?",
     "o": [
@@ -536,7 +550,8 @@
       "Que el forraje se deshidrate hasta alcanzar un 15% de humedad.",
       "Que el forraje hilerado se exponga al sol solo por una de sus caras."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: en la henificación el forraje debe deshidratarse hasta alcanzar alrededor de un 15% de humedad."
   },
   {
     "id": "agpe-2017-36",
@@ -556,7 +571,7 @@
     "n": 37,
     "a": "reproduccion-animal",
     "m": "t",
-    "c": 0,
+    "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-37.webp"],
     "s": "¿Cuál es una semejanza entre el ciclo reproductivo de hembras bovinas y el de hembras porcinas?",
     "o": [
@@ -565,7 +580,8 @@
       "Ambas alcanzan la madurez sexual a los 15 meses.",
       "Ambas presentan celo aproximadamente cada 21 días."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: tanto las vacas como las cerdas presentan celo aproximadamente cada 21 días."
   },
   {
     "id": "agpe-2017-38",
@@ -573,7 +589,7 @@
     "n": 38,
     "a": "reproduccion-animal",
     "m": "t",
-    "c": 2,
+    "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-38.webp"],
     "s": "¿En qué parte del aparato reproductor de la hembra bovina es más efectiva la inseminación artificial con pajuela?",
     "o": [
@@ -582,7 +598,8 @@
       "En el techo vestibular.",
       "En el cuerpo del útero."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la inseminación artificial con pajuela es más efectiva con el semen depositado en el cuerpo del útero."
   },
   {
     "id": "agpe-2017-39",
@@ -607,7 +624,7 @@
     "n": 40,
     "a": "reproduccion-animal",
     "m": "t",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-40.webp"],
     "s": "¿Cuál es un signo inequívoco de preñez detectable mediante palpación rectal en una vaca inseminada hace 45 días?",
     "o": [
@@ -616,7 +633,8 @@
       "La vesícula amniótica.",
       "El engrosamiento de la arteria uterina media."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: a los 45 días de gestación, la vesícula amniótica es un signo inequívoco de preñez en la palpación rectal."
   },
   {
     "id": "agpe-2017-41",
@@ -643,7 +661,7 @@
     "n": 42,
     "a": "reproduccion-animal",
     "m": "t",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-42.webp"],
     "s": "En el manejo habitual de posparto de bovinos se suele pellizcar el cuello, enrollando la piel y luego contando los segundos que le toma volver a su posición inicial.\n¿Cuál es el propósito del procedimiento descrito?",
     "o": [
@@ -652,7 +670,8 @@
       "Medir el nivel de hidratación.",
       "Administrar un antibiótico de forma subcutánea."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: pellizcar la piel del cuello y medir el tiempo que demora en volver a su posición permite evaluar el nivel de hidratación."
   },
   {
     "id": "agpe-2017-43",
@@ -660,11 +679,12 @@
     "n": 43,
     "a": "reproduccion-animal",
     "m": "t",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-43.webp"],
     "s": "Para el caso de chanchillas que se encuentran cercanas a su primer celo, ¿después de cuántas horas de haber presentado el reflejo de inamovilidad pueden ser cubiertas o inseminadas?",
     "o": ["6", "12", "18", "24"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: las chanchillas se pueden cubrir o inseminar unas 12 horas después de presentar el reflejo de inamovilidad."
   },
   {
     "id": "agpe-2017-44",
@@ -672,7 +692,7 @@
     "n": 44,
     "a": "produccion-leche",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-44.webp"],
     "s": "El parto de una hembra porcina se está prolongando más de lo deseado porque uno de los lechones está mal posicionado.\n¿Qué acción se debe realizar para que el parto sea lo más rápido y menos traumático posible?",
     "o": [
@@ -681,7 +701,8 @@
       "Introducir la mano en el canal vaginal desbloqueando al lechón atascado.",
       "Retirar los lechones recién nacidos de la madre para reducir el grado de estrés."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: para resolver un parto prolongado por un lechón mal posicionado, se introduce la mano (lubricada) en el canal vaginal para desbloquearlo."
   },
   {
     "id": "agpe-2017-45",
@@ -689,7 +710,7 @@
     "n": 45,
     "a": "produccion-leche",
     "m": "t",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-45.webp"],
     "s": "En una lechería intensiva de vacas se ha observado que el lapso parto-preñez está en un promedio de ciento veinte días. Las vacas en este predio, una vez paridas, se van al corral de alta producción. Se realiza una revisión clínica reproductiva a los diez días posparto, la detección de calores se efectúa una vez al día en el comedero y el inseminador tiene una tasa de servicios por concepción de 1,5 con un intervalo entre servicios de veintiséis días.\nEn el caso anterior, ¿cuál de los siguientes errores de manejo del rebaño pudo haber producido la desviación del indicador lapso parto-preñez?",
     "o": [
@@ -698,7 +719,8 @@
       "Revisión clínica reproductiva posparto realizada de manera tardía.",
       "Derivación de vacas paridas al corral de vacas de alta producción."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: con una tasa de concepción aceptable, el lapso parto-preñez largo se explica por la detección de calores una sola vez al día, que deja calores sin detectar."
   },
   {
     "id": "agpe-2017-46",
@@ -910,7 +932,7 @@
     "n": 1,
     "a": "zootecnia",
     "m": "t",
-    "c": 0,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-01.webp"],
     "s": "En una nave de gallinas ponedoras, las aves se encuentran con estrés por calor, debido a un manejo de ventilación inadecuado.\nProducto de la situación anterior, ¿qué efecto se puede observar en los huevos de estas aves?",
     "o": [
@@ -919,7 +941,8 @@
       "Aumento de la cámara de aire.",
       "Disminución del tamaño de las yemas."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el estrés por calor en las ponedoras produce cáscaras débiles, por la pérdida de calcio disponible para la cáscara."
   },
   {
     "id": "agpe-2018-02",
@@ -927,11 +950,12 @@
     "n": 2,
     "a": "produccion-leche",
     "m": "t",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-02.webp"],
     "s": "En gallinas ponedoras comerciales, ¿en qué semana de vida se produce el punto de máxima producción de huevos?",
     "o": ["16", "20", "30", "45"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: en gallinas ponedoras comerciales el punto de máxima producción de huevos se alcanza alrededor de la semana 30 de vida."
   },
   {
     "id": "agpe-2018-03",
@@ -951,7 +975,7 @@
     "n": 4,
     "a": "zootecnia",
     "m": "t",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-04.webp"],
     "s": "¿Qué característica se busca en un ave de raza Leghorn para optimizar la producción de huevos?",
     "o": [
@@ -960,7 +984,8 @@
       "Generación de un huevo con cáscara de alto espesor.",
       "Baja reacción ante el aumento de intensidad lumínica."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: en la Leghorn se busca una baja tasa de clueques, porque una gallina clueca deja de poner."
   },
   {
     "id": "agpe-2018-05",
@@ -1053,7 +1078,7 @@
     "n": 10,
     "a": "produccion-leche",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-10.webp"],
     "s": "En la producción intensiva de cerdos se aplica hierro a los lechones con el fin de evitar la anemia del lechón.\n¿En qué momento se recomienda aplicar la primera dosis de hierro a estos lechones?",
     "o": [
@@ -1062,7 +1087,8 @@
       "Al segundo o tercer día de vida.",
       "A partir del décimo día de vida."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la primera dosis de hierro en lechones se aplica al segundo o tercer día de vida."
   },
   {
     "id": "agpe-2018-11",
@@ -1070,7 +1096,7 @@
     "n": 11,
     "a": "produccion-leche",
     "m": "t",
-    "c": 2,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-11.webp"],
     "s": "En producción intensiva de cerdos, ¿por qué se pone a disposición de los lechones alimento sólido a partir de la primera semana de vida?",
     "o": [
@@ -1079,7 +1105,8 @@
       "Porque el lechón, una vez ingerido calostro, necesita digerir alimento sólido para nivelar su déficit de hierro.",
       "Porque favorece el aprovechamiento de nutrientes que el lechón puede hacer a partir de la tercera semana."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el alimento sólido desde la primera semana ayuda a lograr un peso adecuado al destete."
   },
   {
     "id": "agpe-2018-12",
@@ -1087,7 +1114,7 @@
     "n": 12,
     "a": "produccion-leche",
     "m": "t",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-12.webp"],
     "s": "Además del resguardo del bienestar animal, ¿por qué razón no se deben usar picanas eléctricas para subir a los cerdos a un camión de transporte?",
     "o": [
@@ -1096,7 +1123,8 @@
       "Porque provoca vómitos durante el transporte.",
       "Porque aumenta liberación de Salmonella spp al ambiente."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el uso de picanas eléctricas produce estrés y lesiones que alteran la calidad de las canales."
   },
   {
     "id": "agpe-2018-13",
@@ -1121,7 +1149,7 @@
     "n": 14,
     "a": "reproduccion-animal",
     "m": "t",
-    "c": 0,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-14.webp"],
     "s": "En la zona sur del país, ¿qué tipo de manejo se hace de forma rutinaria entre marzo y mayo en predios crianceros de bovinos de carne?",
     "o": [
@@ -1130,7 +1158,8 @@
       "Comienzo de la temporada de partos.",
       "Comienzo de la temporada de servicios."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: entre marzo y mayo, en el sur, se hace de forma rutinaria el destete de terneros."
   },
   {
     "id": "agpe-2018-15",
@@ -1167,7 +1196,7 @@
     "n": 17,
     "a": "zootecnia",
     "m": "t",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-17.webp"],
     "s": "En ganados de bovinos de carne, ¿cuál es uno de los propósitos de la castración de machos?",
     "o": [
@@ -1176,7 +1205,8 @@
       "Que la carne de machos castrados tenga mejores cualidades organolépticas.",
       "Que el macho castrado tenga un mayor crecimiento de masa muscular en zonas de interés comercial."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: uno de los propósitos de la castración es obtener carne con mejores cualidades organolépticas."
   },
   {
     "id": "agpe-2018-18",
@@ -1184,13 +1214,14 @@
     "n": 18,
     "a": "zootecnia",
     "m": "h",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-18.webp"],
     "pre": "Observe la siguiente tabla que presenta la conversión a unidad animal (UA) de las distintas categorías de ganado bovino:",
     "s": "Un productor dedicado a la engorda de novillos Angus mantiene permanentemente una pradera sembrada de ballica con trébol blanco, cuya producción anual disponible es de 9 ton MS/ha. El productor sabe que una UA consume 15 kg MS/día.\nSegún la información de la tabla, ¿cuál es la carga animal que la pradera puede soportar?",
     "o": ["1,6 UA/ha/año.", "1,8 UA/ha/año.", "2,1 UA/ha/año.", "2,5 UA/ha/año."],
     "ie": ["/ecep/eb-agropecuaria-pecuaria-tp/f/2018-18.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: una UA consume 15 kg MS/día, es decir 5.475 kg MS/año, y 9.000 kg MS/ha ÷ 5.475 kg MS/UA = 1,64 UA/ha/año, que corresponde a la alternativa A."
   },
   {
     "id": "agpe-2018-19",
@@ -1227,7 +1258,7 @@
     "n": 21,
     "a": "produccion-leche",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-21.webp"],
     "s": "Se cuenta con la siguiente información de una lechería con un sistema intensivo de producción:\n200 vacas de tercer y cuarto parto en ordeña.\nPromedio producción: 20 L/vaca/día.\nRación totalmente mezclada (70% de concentrado energético y 30% de forraje).\n¿Por qué se puede esperar que la leche del estanque tenga un bajo tenor graso?",
     "o": [
@@ -1236,7 +1267,8 @@
       "Porque consumen poco forraje.",
       "Porque consumen poco concentrado."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: con una ración de 70% de concentrado y solo 30% de forraje, el bajo aporte de fibra reduce el tenor graso de la leche."
   },
   {
     "id": "agpe-2018-22",
@@ -1290,9 +1322,10 @@
     "n": 25,
     "a": "produccion-leche",
     "m": "i",
-    "c": 0,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-25.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el agua del prelavado debe estar entre 35 y 45 °C."
   },
   {
     "id": "agpe-2018-26",
@@ -1317,7 +1350,7 @@
     "n": 27,
     "a": "produccion-leche",
     "m": "t",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-27.webp"],
     "s": "La terapia para la hipocalcemia aguda postparto en vacas lecheras consiste en administrar calcio por vía endovenosa. ¿Por qué el calcio debe administrarse por goteo lento?",
     "o": [
@@ -1326,7 +1359,8 @@
       "Porque así se favorece la distribución del calcio en los músculos.",
       "Porque así se favorece el uso que las bacterias del rumen hacen del calcio."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el calcio endovenoso debe pasar lento para evitar una fibrilación cardíaca."
   },
   {
     "id": "agpe-2018-28",
@@ -1363,7 +1397,7 @@
     "n": 30,
     "a": "reproduccion-animal",
     "m": "t",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-30.webp"],
     "s": "¿Cuál de los siguientes conjuntos de síntomas corresponden a acidosis clínica en bovinos?",
     "o": [
@@ -1372,7 +1406,8 @@
       "Desplazamiento de grasa al hígado, debilidad y dolor.",
       "Postración y bajo consumo de alimento dos semanas antes de un parto."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: los signos de la acidosis clínica son laminitis, cojeras o mal desarrollo de las pezuñas."
   },
   {
     "id": "agpe-2018-31",
@@ -1380,7 +1415,7 @@
     "n": 31,
     "a": "produccion-leche",
     "m": "t",
-    "c": 1,
+    "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-31.webp"],
     "s": "¿Cuál es el momento ideal para la cosecha de maíz para ensilaje?",
     "o": [
@@ -1389,7 +1424,8 @@
       "Cuando, partida la mazorca, se observa que la línea de leche ha avanzado 1/3 en dirección a la coronta.",
       "Cuando, partida la mazorca, se observa que la línea de leche ha avanzado 2/3 en dirección a la coronta."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el maíz se cosecha para ensilaje cuando la línea de leche ha avanzado unos 2/3 hacia la coronta."
   },
   {
     "id": "agpe-2018-32",
@@ -1409,7 +1445,7 @@
     "n": 33,
     "a": "suelos-praderas",
     "m": "t",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-33.webp"],
     "s": "Si una pradera natural (85% gramíneas y 15% leguminosas) está entregando 600 kg MS/ha, ¿qué uso se debe dar a esta pradera?",
     "o": [
@@ -1418,7 +1454,8 @@
       "Someter a descanso.",
       "Realizar henificación."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: una pradera que entrega solo 600 kg MS/ha tiene muy poca disponibilidad, por lo que se debe dejar en descanso."
   },
   {
     "id": "agpe-2018-34",
@@ -1443,7 +1480,7 @@
     "n": 35,
     "a": "reproduccion-animal",
     "m": "t",
-    "c": 1,
+    "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-35.webp"],
     "s": "Al realizar una palpación rectal a una vaca con 60 días de gestación, ¿cuál de las siguientes evidencias de preñez es posible encontrar?",
     "o": [
@@ -1452,7 +1489,8 @@
       "Frémito uterino a la palpación de la arteria uterina.",
       "Signo positivo a deslizamiento de membranas en el útero."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: a los 60 días de gestación se puede detectar el deslizamiento de membranas en el útero."
   },
   {
     "id": "agpe-2018-36",
@@ -1460,7 +1498,7 @@
     "n": 36,
     "a": "reproduccion-animal",
     "m": "t",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-36.webp"],
     "s": "¿Qué aumenta en la placenta de una vaca durante la gestación?",
     "o": [
@@ -1469,7 +1507,8 @@
       "El número de capas de la placenta.",
       "La permeabilidad a las inmunoglobulinas."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: durante la gestación aumenta el tamaño de los placentomas."
   },
   {
     "id": "agpe-2018-37",
@@ -1477,7 +1516,7 @@
     "n": 37,
     "a": "produccion-leche",
     "m": "t",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-37.webp"],
     "s": "¿Qué manejo reduce la aparición de cetosis bovina en periodo posparto?",
     "o": [
@@ -1486,7 +1525,8 @@
       "Asegurar acceso al comedero a todos los animales.",
       "Extraer todo el calostro en las primeras veinticuatro horas posparto."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: asegurar que todos los animales tengan acceso al comedero ayuda a mantener el consumo y reduce el riesgo de cetosis."
   },
   {
     "id": "agpe-2018-38",
@@ -1511,7 +1551,7 @@
     "n": 39,
     "a": "reproduccion-animal",
     "m": "h",
-    "c": 1,
+    "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-39.webp"],
     "pre": "En un parto de un bovino que ha durado dos horas se ha comprobado que la cabeza del ternero está obstruyendo completamente el canal del parto, como se muestra en la siguiente imagen:",
     "s": "En la situación descrita, ¿cuál es el primer procedimiento que se debe realizar?",
@@ -1522,7 +1562,8 @@
       "Aplicar tracción forzada mediante el amarre de una cuerda a las manos del ternero."
     ],
     "ie": ["/ecep/eb-agropecuaria-pecuaria-tp/f/2018-39.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: según la imagen, el primer procedimiento es amarrar una cuerda a las manos del ternero para aplicar tracción."
   },
   {
     "id": "agpe-2018-40",
@@ -1542,7 +1583,7 @@
     "n": 41,
     "a": "zootecnia",
     "m": "t",
-    "c": 3,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-41.webp"],
     "s": "¿A qué edad se manifiesta la pubertad (madurez sexual) en machos ovinos?",
     "o": [
@@ -1551,7 +1592,8 @@
       "Entre el mes 8 y el 13.",
       "Entre el mes 14 y el 18."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: los carneros alcanzan la pubertad entre los 6 y los 9 meses."
   },
   {
     "id": "agpe-2018-42",
@@ -1583,11 +1625,12 @@
     "n": 44,
     "a": "produccion-leche",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-44.webp"],
     "s": "En el procedimiento de transferencia de embriones, ¿en qué estado fisiológico de crecimiento se transfiere el embrión a una hembra receptora?",
     "o": ["Cigoto.", "Mórula.", "Blastocisto.", "Embrión eclosionado."],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la transferencia de embriones se realiza con embriones en estado de blastocisto."
   },
   {
     "id": "agpe-2018-45",
@@ -1847,7 +1890,7 @@
     "n": 1,
     "a": "zootecnia",
     "m": "t",
-    "c": 0,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-01.webp"],
     "s": "En una nave de gallinas ponedoras, las aves se encuentran con estrés por calor, debido a un manejo de ventilación inadecuado.\nProducto de la situación anterior, ¿qué efecto se puede observar en los huevos de estas aves?",
     "o": [
@@ -1856,7 +1899,8 @@
       "Aumento de la cámara de aire.",
       "Disminución del tamaño de las yemas."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el estrés por calor debilita las cáscaras de los huevos."
   },
   {
     "id": "agpe-2019-02",
@@ -1978,7 +2022,7 @@
     "n": 9,
     "a": "produccion-leche",
     "m": "t",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-09.webp"],
     "s": "En producción intensiva de cerdos, ¿por qué se pone a disposición de los lechones alimento sólido a partir de la primera semana de vida?",
     "o": [
@@ -1987,7 +2031,8 @@
       "Porque el lechón, una vez ingerido calostro, necesita digerir alimento sólido para nivelar su déficit de hierro.",
       "Porque favorece el aprovechamiento de nutrientes que el lechón puede hacer a partir de la tercera semana."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el alimento sólido temprano ayuda a lograr un peso adecuado al destete."
   },
   {
     "id": "agpe-2019-10",
@@ -1995,7 +2040,7 @@
     "n": 10,
     "a": "produccion-leche",
     "m": "t",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-10.webp"],
     "s": "Un grupo de cerdos de engorda debe ser trasladado a la planta, que está a 53 kilómetros de distancia. ¿Qué manejo se debe realizar con los cerdos antes de ser faenados?",
     "o": [
@@ -2004,7 +2049,8 @@
       "Ayuno de 12 horas.",
       "Descanso de 36 horas."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: antes de la faena los cerdos deben tener un ayuno de unas 12 horas con acceso a agua."
   },
   {
     "id": "agpe-2019-11",
@@ -2029,7 +2075,7 @@
     "n": 12,
     "a": "zootecnia",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-12.webp"],
     "s": "¿Por qué el control de roedores en planteles de porcinos previene casos de triquinosis?",
     "o": [
@@ -2038,7 +2084,8 @@
       "Porque el consumo de roedores con larvas enquistadas en los músculos transmite la enfermedad.",
       "Porque los roedores, a través de su saliva, contaminan el alimento de los cerdos y transmiten la enfermedad."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el control de roedores previene la triquinosis, porque los cerdos se infectan al consumir roedores con larvas enquistadas en los músculos."
   },
   {
     "id": "agpe-2019-13",
@@ -2046,7 +2093,7 @@
     "n": 13,
     "a": "reproduccion-animal",
     "m": "t",
-    "c": 2,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-13.webp"],
     "s": "En sistemas de producción de carne bovina, ¿por qué se utiliza creep grazing en pastoreo de madres y crías?",
     "o": [
@@ -2055,7 +2102,8 @@
       "Porque evita la ocurrencia de enfermedades nutricionales postparto de las madres.",
       "Porque permite un consumo adecuado de nutrientes para madres en su etapa de lactancia."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el creep grazing permite aumentar la ganancia de peso de los terneros al destete."
   },
   {
     "id": "agpe-2019-14",
@@ -2063,7 +2111,7 @@
     "n": 14,
     "a": "zootecnia",
     "m": "t",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-14.webp"],
     "s": "En un plantel de bovinos de carne, criado a pastoreo con una dieta de 100% forraje, se ha decidido comenzar la engorda de novillos de término en feedlot. El manejo alimentario consistirá en un 70% de grano o subproductos.\nPara evitar enfermedades alimentarias en el caso anterior, ¿cuánto debe durar como mínimo el periodo de adaptación a este cambio de alimentación?",
     "o": [
@@ -2072,7 +2120,8 @@
       "Entre 21 y 28 días.",
       "Entre 30 y 45 días."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el período de adaptación a una dieta con 70% de grano dura entre 21 y 28 días."
   },
   {
     "id": "agpe-2019-15",
@@ -2080,7 +2129,7 @@
     "n": 15,
     "a": "zootecnia",
     "m": "t",
-    "c": 3,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-15.webp"],
     "s": "En bovinos destinados a la producción de carne en Chile, ¿cuál es la vía de administración de anabólicos?",
     "o": [
@@ -2089,7 +2138,8 @@
       "Inyección endovenosa.",
       "Inyección intramuscular."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: los anabólicos se administran mediante implante subcutáneo."
   },
   {
     "id": "agpe-2019-16",
@@ -2097,7 +2147,7 @@
     "n": 16,
     "a": "zootecnia",
     "m": "t",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-16.webp"],
     "s": "En ganados de bovinos de carne, ¿cuál es uno de los propósitos de la castración de machos?",
     "o": [
@@ -2106,7 +2156,8 @@
       "Que la carne de machos castrados tenga mejores cualidades organolépticas.",
       "Que el macho castrado tenga un mayor crecimiento de masa muscular en zonas de interés comercial."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: uno de los propósitos de la castración es obtener carne con mejores cualidades organolépticas."
   },
   {
     "id": "agpe-2019-17",
@@ -2114,7 +2165,7 @@
     "n": 17,
     "a": "produccion-leche",
     "m": "t",
-    "c": 2,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-17.webp"],
     "s": "En una lechería intensiva de la Zona Central, la dieta está constituida por 45% de forraje maduro y 55% de concentrado energético. ¿Qué se puede inferir respecto de las características de la leche producida en este plantel?",
     "o": [
@@ -2123,7 +2174,8 @@
       "Será pobre en vitamina B.",
       "Será rica en ácido linoleico conjugado."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: con 55% de concentrado y solo 45% de forraje, la leche tiene bajo tenor graso."
   },
   {
     "id": "agpe-2019-18",
@@ -2131,11 +2183,12 @@
     "n": 18,
     "a": "produccion-leche",
     "m": "t",
-    "c": 3,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-18.webp"],
     "s": "¿Cuál es la duración promedio, en días, del período de lactancia en vacas lecheras?",
     "o": ["285", "305", "330", "365"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la duración estándar del período de lactancia en vacas lecheras es de 305 días."
   },
   {
     "id": "agpe-2019-19",
@@ -2143,7 +2196,7 @@
     "n": 19,
     "a": "produccion-leche",
     "m": "t",
-    "c": 0,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-19.webp"],
     "s": "¿Qué estrategia alimenticia aumenta la probabilidad de acidosis ruminal en vacas lecheras?",
     "o": [
@@ -2152,7 +2205,8 @@
       "Pastoreo en forrajes suculentos ricos en potasio/nitrógeno.",
       "Consumo de dietas con alta concentración de sodio/potasio."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: las dietas ricas en almidones digestibles aumentan el riesgo de acidosis ruminal."
   },
   {
     "id": "agpe-2019-20",
@@ -2189,11 +2243,12 @@
     "n": 22,
     "a": "produccion-leche",
     "m": "t",
-    "c": 3,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-22.webp"],
     "s": "Durante el lavado de tuberías del equipo de ordeña, ¿qué tipo de productos debe usarse para eliminar los restos de grasa que se depositan en las tuberías?",
     "o": ["Ácidos.", "Alcalinos.", "Humectantes.", "Desinfectantes."],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: los productos alcalinos eliminan los restos de grasa de las tuberías."
   },
   {
     "id": "agpe-2019-23",
@@ -2315,11 +2370,12 @@
     "n": 30,
     "a": "zootecnia",
     "m": "t",
-    "c": 2,
+    "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-30.webp"],
     "s": "Se requiere adicionar una fuente proteica en un concentrado para cerdos de recría, ¿qué alimento se debe incorporar a la ración?",
     "o": ["Urea.", "Grano sorgo.", "Grano avena.", "Harina de soya."],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la harina de soya es la fuente proteica adecuada para el concentrado."
   },
   {
     "id": "agpe-2019-31",
@@ -2327,7 +2383,7 @@
     "n": 31,
     "a": "produccion-leche",
     "m": "h",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-31.webp"],
     "pre": "Se requiere formular un suplemento que contenga un 16% de proteína bruta (PB) para complementar la alimentación de vaquillas de reemplazo. Considerando los ingredientes disponibles de la siguiente tabla:",
     "s": "¿Qué proporción de grano de maíz y raicilla de malta se debería mezclar para obtener dicho suplemento?",
@@ -2338,7 +2394,8 @@
       "63,6% raicilla de malta y 36,4% grano de maíz."
     ],
     "ie": ["/ecep/eb-agropecuaria-pecuaria-tp/f/2019-31.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: por el cuadrado de Pearson, la proporción es 55,6% de grano de maíz y 44,4% de raicilla de malta."
   },
   {
     "id": "agpe-2019-32",
@@ -2375,7 +2432,7 @@
     "n": 34,
     "a": "produccion-leche",
     "m": "t",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-34.webp"],
     "s": "¿En qué estado debe encontrarse la ballica para conservarla mediante henificación?",
     "o": [
@@ -2384,7 +2441,8 @@
       "En estado de inicio de floración.",
       "En estado de tallo con un máximo de hoja."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la ballica se conserva como heno cuando está en inicio de floración, con un buen equilibrio entre rendimiento y valor nutritivo."
   },
   {
     "id": "agpe-2019-35",
@@ -2426,7 +2484,7 @@
     "n": 37,
     "a": "ensenanza",
     "m": "t",
-    "c": 2,
+    "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-37.webp"],
     "s": "¿Qué procedimiento sirve para predecir la fertilidad de un reproductor bovino en terreno?",
     "o": [
@@ -2435,7 +2493,8 @@
       "Medición de glándulas accesorias por medio de palpación rectal.",
       "Medición de circunferencia escrotal en la parte más convexa de los testículos."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la circunferencia escrotal es el indicador de fertilidad más usado en terreno."
   },
   {
     "id": "agpe-2019-38",
@@ -2496,11 +2555,12 @@
     "n": 42,
     "a": "produccion-leche",
     "m": "t",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-42.webp"],
     "s": "En el procedimiento de transferencia de embriones, ¿en qué estado fisiológico de crecimiento se transfiere el embrión a una hembra receptora?",
     "o": ["Cigoto.", "Mórula.", "Blastocisto.", "Embrión eclosionado."],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el embrión se transfiere en estado de blastocisto."
   },
   {
     "id": "agpe-2019-43",
@@ -2791,9 +2851,10 @@
     "n": 2,
     "a": "zootecnia",
     "m": "i",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-02.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Separar el plantel en grupos, de acuerdo a su peso»."
   },
   {
     "id": "agpe-2020-03",
@@ -2801,9 +2862,10 @@
     "n": 3,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-03.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «En el magno»."
   },
   {
     "id": "agpe-2020-04",
@@ -2811,9 +2873,10 @@
     "n": 4,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-04.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Huevo con clara líquida»."
   },
   {
     "id": "agpe-2020-05",
@@ -2831,9 +2894,10 @@
     "n": 6,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-06.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Aumento de la ventilación»."
   },
   {
     "id": "agpe-2020-07",
@@ -2851,9 +2915,10 @@
     "n": 8,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-08.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Abrir cortinas»."
   },
   {
     "id": "agpe-2020-09",
@@ -2871,9 +2936,10 @@
     "n": 10,
     "a": "produccion-leche",
     "m": "i",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-10.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: antes de la faena los cerdos deben tener un ayuno de unas 12 horas con acceso a agua."
   },
   {
     "id": "agpe-2020-11",
@@ -2881,9 +2947,10 @@
     "n": 11,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-11.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Asear corrales con agua a presión»."
   },
   {
     "id": "agpe-2020-12",
@@ -2891,9 +2958,10 @@
     "n": 12,
     "a": "zootecnia",
     "m": "i",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-12.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Porque el consumo de roedores con larvas enquistadas en los músculos transmite la enfermedad»."
   },
   {
     "id": "agpe-2020-13",
@@ -2901,9 +2969,10 @@
     "n": 13,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-13.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Porque permite aumentar la ganancia de peso de los terneros al destete»."
   },
   {
     "id": "agpe-2020-14",
@@ -2921,9 +2990,10 @@
     "n": 15,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-15.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Implante subcutáneo»."
   },
   {
     "id": "agpe-2020-16",
@@ -2931,9 +3001,10 @@
     "n": 16,
     "a": "zootecnia",
     "m": "i",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-16.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Que la carne de machos castrados tenga mejores cualidades organolépticas»."
   },
   {
     "id": "agpe-2020-17",
@@ -2951,9 +3022,10 @@
     "n": 18,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-18.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la lactancia de una vaca lechera dura en promedio 305 días."
   },
   {
     "id": "agpe-2020-19",
@@ -2961,9 +3033,10 @@
     "n": 19,
     "a": "produccion-leche",
     "m": "i",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-19.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Consumo de dietas ricas en almidones digestibles»."
   },
   {
     "id": "agpe-2020-20",
@@ -2971,9 +3044,10 @@
     "n": 20,
     "a": "produccion-leche",
     "m": "i",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-20.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Comenzar a administrarle suero glucosado»."
   },
   {
     "id": "agpe-2020-21",
@@ -2981,9 +3055,10 @@
     "n": 21,
     "a": "produccion-leche",
     "m": "i",
-    "c": 2,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-21.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Tándem»."
   },
   {
     "id": "agpe-2020-22",
@@ -2991,9 +3066,10 @@
     "n": 22,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-22.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Alcalinos»."
   },
   {
     "id": "agpe-2020-23",
@@ -3001,9 +3077,10 @@
     "n": 23,
     "a": "produccion-leche",
     "m": "i",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-23.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Ordeñar con 70 kPa de presión»."
   },
   {
     "id": "agpe-2020-24",
@@ -3011,9 +3088,10 @@
     "n": 24,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-24.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Ubre con infección en tres cuartos»."
   },
   {
     "id": "agpe-2020-25",
@@ -3021,9 +3099,10 @@
     "n": 25,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-25.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Esperar un día para ir de maternidad al sitio de destete»."
   },
   {
     "id": "agpe-2020-26",
@@ -3051,9 +3130,10 @@
     "n": 28,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-28.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Ictericia y hemoglobinuria»."
   },
   {
     "id": "agpe-2020-29",
@@ -3061,9 +3141,10 @@
     "n": 29,
     "a": "produccion-leche",
     "m": "i",
-    "c": 0,
+    "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-29.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Gancho Backshaw»."
   },
   {
     "id": "agpe-2020-30",
@@ -3071,9 +3152,10 @@
     "n": 30,
     "a": "produccion-leche",
     "m": "i",
-    "c": 2,
+    "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-30.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Harina de soya»."
   },
   {
     "id": "agpe-2020-31",
@@ -3081,9 +3163,10 @@
     "n": 31,
     "a": "produccion-leche",
     "m": "i",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-31.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: por el cuadrado de Pearson, la proporción es 55,6% de grano de maíz y 44,4% de raicilla de malta."
   },
   {
     "id": "agpe-2020-32",
@@ -3101,9 +3184,10 @@
     "n": 33,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-33.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Someter a descanso»."
   },
   {
     "id": "agpe-2020-34",
@@ -3111,9 +3195,10 @@
     "n": 34,
     "a": "produccion-leche",
     "m": "i",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-34.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «En estado de inicio de floración»."
   },
   {
     "id": "agpe-2020-35",
@@ -3121,9 +3206,10 @@
     "n": 35,
     "a": "produccion-leche",
     "m": "i",
-    "c": 2,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-35.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Utilizarla con un pastoreo intensivo a principios de primavera»."
   },
   {
     "id": "agpe-2020-36",
@@ -3131,9 +3217,10 @@
     "n": 36,
     "a": "produccion-leche",
     "m": "i",
-    "c": 0,
+    "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-36.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Provocar la involución del cuerpo lúteo en el ovario»."
   },
   {
     "id": "agpe-2020-37",
@@ -3141,9 +3228,10 @@
     "n": 37,
     "a": "produccion-leche",
     "m": "i",
-    "c": 2,
+    "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-37.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Medición de circunferencia escrotal en la parte más convexa de los testículos»."
   },
   {
     "id": "agpe-2020-38",
@@ -3151,9 +3239,10 @@
     "n": 38,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-38.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Paseando macho reproductor frente a hembras»."
   },
   {
     "id": "agpe-2020-39",
@@ -3161,9 +3250,10 @@
     "n": 39,
     "a": "produccion-leche",
     "m": "i",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-39.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la pajuela se descongela en 20 segundos."
   },
   {
     "id": "agpe-2020-40",
@@ -3171,9 +3261,10 @@
     "n": 40,
     "a": "produccion-leche",
     "m": "i",
-    "c": 0,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-40.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «12»."
   },
   {
     "id": "agpe-2020-41",
@@ -3191,9 +3282,10 @@
     "n": 42,
     "a": "produccion-leche",
     "m": "i",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-42.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Blastocisto»."
   },
   {
     "id": "agpe-2020-43",
@@ -3201,9 +3293,10 @@
     "n": 43,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2020-43.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Introducción intravaginal de solución antiséptica»."
   },
   {
     "id": "agpe-2020-44",
@@ -3391,9 +3484,10 @@
     "n": 2,
     "a": "produccion-leche",
     "m": "i",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2021-02.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «En el magno»."
   },
   {
     "id": "agpe-2021-03",
@@ -3401,9 +3495,10 @@
     "n": 3,
     "a": "produccion-leche",
     "m": "i",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2021-03.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Huevo con clara líquida»."
   },
   {
     "id": "agpe-2021-04",
@@ -3431,9 +3526,10 @@
     "n": 6,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2021-06.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Abrir cortinas»."
   },
   {
     "id": "agpe-2021-07",
@@ -3461,9 +3557,10 @@
     "n": 9,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2021-09.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Porque permite aumentar la ganancia de peso de los terneros al destete»."
   },
   {
     "id": "agpe-2021-10",
@@ -3521,9 +3618,10 @@
     "n": 15,
     "a": "produccion-leche",
     "m": "i",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2021-15.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Tándem»."
   },
   {
     "id": "agpe-2021-16",
@@ -3551,9 +3649,10 @@
     "n": 18,
     "a": "produccion-leche",
     "m": "i",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2021-18.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Esperar un día para ir de maternidad al sitio de destete»."
   },
   {
     "id": "agpe-2021-19",
@@ -3571,9 +3670,10 @@
     "n": 20,
     "a": "produccion-leche",
     "m": "i",
-    "c": 2,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2021-20.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Porque así se evita una posible fibrilación cardíaca»."
   },
   {
     "id": "agpe-2021-21",
@@ -3693,9 +3793,10 @@
     "n": 32,
     "a": "produccion-leche",
     "m": "i",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2021-32.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «En estado de inicio de floración»."
   },
   {
     "id": "agpe-2021-33",
@@ -3731,9 +3832,10 @@
     "n": 35,
     "a": "produccion-leche",
     "m": "i",
-    "c": 0,
+    "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2021-35.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Provocar la involución del cuerpo lúteo en el ovario»."
   },
   {
     "id": "agpe-2021-36",
@@ -3761,9 +3863,10 @@
     "n": 38,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2021-38.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Paseando macho reproductor frente a hembras»."
   },
   {
     "id": "agpe-2021-39",
@@ -3811,9 +3914,10 @@
     "n": 43,
     "a": "produccion-leche",
     "m": "i",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2021-43.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Introducción intravaginal de solución antiséptica»."
   },
   {
     "id": "agpe-2021-44",
@@ -3821,9 +3925,10 @@
     "n": 44,
     "a": "produccion-leche",
     "m": "i",
-    "c": 1,
+    "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2021-44.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la respuesta correcta es «Acelerar el retorno del celo»."
   },
   {
     "id": "agpe-2021-45",
@@ -4523,9 +4628,10 @@
     "n": 40,
     "a": "produccion-leche",
     "m": "i",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-40.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: un embrión de 7 días de edad es el adecuado para transferirlo de forma no quirúrgica."
   },
   {
     "id": "agpe-2022-41",
@@ -4533,9 +4639,10 @@
     "n": 41,
     "a": "produccion-leche",
     "m": "i",
-    "c": 2,
+    "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-41.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la pubertad del verraco se marca por la presencia de espermatozoides maduros en el eyaculado."
   },
   {
     "id": "agpe-2022-42",
@@ -4543,9 +4650,10 @@
     "n": 42,
     "a": "produccion-leche",
     "m": "i",
-    "c": 0,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-42.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la pubertad de las cerdas Landrace se manifiesta con mayor probabilidad entre los 5 y los 6 meses."
   },
   {
     "id": "agpe-2023-01",

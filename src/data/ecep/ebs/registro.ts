@@ -136,9 +136,9 @@ export const EBS: EbsInfo[] = [
     id: "agropecuaria-pecuaria-tp",
     slug: "agropecuaria-pecuaria-tp",
     prefijo: "agpe",
-    explicaciones: false,
+    explicaciones: true,
     avisoPruebas:
-      "Están cargadas las pruebas de 2017 a 2023 (la de 2023 tiene solo 42 preguntas oficiales, no 60). Falta 2024: el material entregado no incluye su planilla de claves. Faltan las explicaciones paso a paso, que se agregarán más adelante.",
+      "Están cargadas las pruebas de 2017 a 2023 (la de 2023 tiene solo 42 preguntas oficiales, no 60). Falta 2024: el material entregado no incluye su planilla de claves. Aún faltan las explicaciones de algunas preguntas, que se agregarán más adelante.",
   },
   {
     id: "asistencia-geologia-tp",
