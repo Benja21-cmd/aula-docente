@@ -1,0 +1,130 @@
+# Reportes de usuarios y barrido de imágenes (2026-12-16)
+
+## Correcciones hechas
+- Título de sección «Preguntas genéricas» pegado al final de la alternativa D en acui 2018/2019-45, asge 2018/2019-45, aten 2019-45 y tpr 2019-45 (y en sus explicaciones y en tcr, mau, mae, mei). Se quitó.
+- tpr 2021-45: «C+*» corregido a «C#».
+- 638 explicaciones tenían la tabla de alternativas sin la fila de la alternativa correcta (incluye tvt 2021-60, 2022-31 y 2023-31). Se agregó la fila.
+- tpr 2021-02: la imagen estaba cortada en la alternativa D; se recortó completa desde el PDF oficial.
+- Carga de imágenes en la interfaz: carga prioritaria, espacio reservado y reintento automático, para que no parezca que la imagen no carga.
+
+## Pendiente: imágenes que terminan pegadas al borde inferior
+El barrido automático (26.000 imágenes) marcó 118 que terminan con texto o dibujo en la última fila. Varias están realmente cortadas (alternativa D recortada); otras son figuras que llegan al borde. Hay que revisarlas una a una contra el PDF original:
+
+- artes/2022-09.avif
+- artes/2021-51.avif
+- artes/2022-07.avif
+- artes-visuales-media/2021-51.avif
+- artes-visuales-media/2022-51.avif
+- artes-visuales-media/2022-38.avif
+- artes-visuales-media/2022-43.avif
+- asistencia-geologia-tp/2021-01.avif
+- atencion-enfermeria-tp/2018-06.avif
+- atencion-enfermeria-tp/2018-04.avif
+- atencion-enfermeria-tp/2018-24.avif
+- conectividad-redes-tp/2021-23.avif
+- conectividad-redes-tp/2022-02.avif
+- conectividad-redes-tp/2022-05.avif
+- conectividad-redes-tp/2021-07.avif
+- conectividad-redes-tp/2022-12.avif
+- construcciones-metalicas-tp/2021-21.avif
+- construcciones-metalicas-tp/2018-46.avif
+- construcciones-metalicas-tp/2018-06.avif
+- construcciones-metalicas-tp/2023-35.avif
+- construcciones-metalicas-tp/2021-33.avif
+- construcciones-metalicas-tp/2021-19.avif
+- construcciones-metalicas-tp/2021-26.avif
+- construcciones-metalicas-tp/2022-27.avif
+- construcciones-metalicas-tp/2023-25.avif
+- construcciones-metalicas-tp/2023-27.avif
+- construcciones-metalicas-tp/2022-35.avif
+- construcciones-metalicas-tp/2021-54.avif
+- construcciones-metalicas-tp/2021-16.avif
+- construcciones-metalicas-tp/2022-25.avif
+- construcciones-metalicas-tp/2018-13.avif
+- construcciones-metalicas-tp/2021-09.avif
+- contabilidad-tp/2023-27.avif
+- contabilidad-tp/2023-09.avif
+- contabilidad-tp/2023-37.avif
+- contabilidad-tp/2023-05.avif
+- dibujo-tecnico-tp/2022-31.avif
+- edfisica/2022-01.avif
+- electricidad-tp/2021-32.avif
+- electronica-tp/2024-42.avif
+- fisica-media/2021-35.avif
+- fisica-media/2023-46.avif
+- gastronomia-tp/2019-39.avif
+- gastronomia-tp/2018-03.avif
+- gastronomia-tp/2017-42.avif
+- gastronomia-tp/2018-41.avif
+- grafica-tp/2021-16.avif
+- grafica-tp/2017-16.avif
+- historia/2022-10.avif
+- instalaciones-sanitarias-tp/2018-23.avif
+- instalaciones-sanitarias-tp/2018-28.avif
+- matematica/2020-55.avif
+- matematica/2022-04.avif
+- matematica/2022-27.avif
+- matematica/2019-55.avif
+- matematica/2021-39-b.avif
+- matematica/2022-11.avif
+- mecanica-automotiz-tp/2018-16.avif
+- mecanica-automotiz-tp/2017-08.avif
+- mecanica-de-aeronaves-tp/2018-15.avif
+- mecanica-industrial-tp/2024-60.avif
+- muebles-terminaciones-madera-tp/2017-30.avif
+- muebles-terminaciones-madera-tp/2017-51.avif
+- muebles-terminaciones-madera-tp/2017-25.avif
+- muebles-terminaciones-madera-tp/2017-17.avif
+- muebles-terminaciones-madera-tp/2017-55.avif
+- muebles-terminaciones-madera-tp/2017-28.avif
+- muebles-terminaciones-madera-tp/2017-06.avif
+- muebles-terminaciones-madera-tp/2017-45.avif
+- muebles-terminaciones-madera-tp/2017-08.avif
+- muebles-terminaciones-madera-tp/2017-34.avif
+- muebles-terminaciones-madera-tp/2017-36.avif
+- muebles-terminaciones-madera-tp/2017-35.avif
+- muebles-terminaciones-madera-tp/2017-27.avif
+- muebles-terminaciones-madera-tp/2017-21.avif
+- muebles-terminaciones-madera-tp/2017-40.avif
+- muebles-terminaciones-madera-tp/2017-39.avif
+- muebles-terminaciones-madera-tp/2017-14.avif
+- muebles-terminaciones-madera-tp/2018-29.avif
+- muebles-terminaciones-madera-tp/2017-03.avif
+- muebles-terminaciones-madera-tp/2017-41.avif
+- muebles-terminaciones-madera-tp/2017-10.avif
+- muebles-terminaciones-madera-tp/2018-36.avif
+- muebles-terminaciones-madera-tp/2018-51.avif
+- muebles-terminaciones-madera-tp/2017-32.avif
+- muebles-terminaciones-madera-tp/2018-49.avif
+- muebles-terminaciones-madera-tp/2017-58.avif
+- muebles-terminaciones-madera-tp/2017-48.avif
+- muebles-terminaciones-madera-tp/2017-22.avif
+- muebles-terminaciones-madera-tp/2017-19.avif
+- musica/2021-04.avif
+- musica-media/2022-50.avif
+- programacion-tp/2017-17.avif
+- programacion-tp/2021-02.avif
+- programacion-tp/2017-33.avif
+- quimica-industrial-tp/2024-32.avif
+- quimica-industrial-tp/2024-29.avif
+- quimica-industrial-tp/2024-55.avif
+- quimica-industrial-tp/2024-52.avif
+- quimica-industrial-tp/2024-34.avif
+- quimica-industrial-tp/2024-14.avif
+- quimica-media/2023-04.avif
+- quimica-media/2017-35.avif
+- quimica-media/2020-35.avif
+- telecomunicaciones-tp/2022-16.avif
+- telecomunicaciones-tp/2018-06.avif
+- telecomunicaciones-tp/2019-15.avif
+- telecomunicaciones-tp/2018-11.avif
+- telecomunicaciones-tp/2022-04.avif
+- telecomunicaciones-tp/2018-12.avif
+- telecomunicaciones-tp/2018-03.avif
+- telecomunicaciones-tp/2022-23.avif
+- telecomunicaciones-tp/2022-35.avif
+- telecomunicaciones-tp/2018-32.avif
+- telecomunicaciones-tp/2019-45.avif
+- telecomunicaciones-tp/2024-18.avif
+- telecomunicaciones-tp/2022-25.avif
+- telecomunicaciones-tp/2024-58.avif
