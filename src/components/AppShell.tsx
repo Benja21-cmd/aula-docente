@@ -15,7 +15,6 @@ import {
   Settings2,
   Sun,
   UserRound,
-  Target,
   Clock,
   Timer,
   TrendingUp,
@@ -528,7 +527,7 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
               onClick={guardia}
               className="flex h-9 items-center gap-2 whitespace-nowrap rounded-lg bg-highlight px-4 text-sm font-bold text-highlight-foreground transition-colors hover:bg-highlight/90"
             >
-              <Target className="h-4 w-4" aria-hidden="true" />
+              <Clock className="h-4 w-4" aria-hidden="true" />
               Practicar ahora
             </Link>
             <MenuMas />
