@@ -18,11 +18,15 @@ export function useTema() {
   const alternar = () => {
     const raiz = document.documentElement;
     const siguiente = !raiz.classList.contains("dark");
-    // Durante un instante los colores del sistema se animan juntos (ver «tema-anim» en styles.css).
-    raiz.classList.add("tema-anim");
+    // Cambio instantáneo: sin transiciones durante el cambio, que en celulares se sienten pegadas.
+    raiz.classList.add("tema-ya");
     raiz.classList.toggle("dark", siguiente);
     window.clearTimeout(temporizador);
-    temporizador = window.setTimeout(() => raiz.classList.remove("tema-anim"), 600);
+    requestAnimationFrame(() =>
+      requestAnimationFrame(() => {
+        temporizador = window.setTimeout(() => raiz.classList.remove("tema-ya"), 50);
+      }),
+    );
     setOscuro(siguiente);
     try {
       localStorage.setItem(CLAVE_TEMA, siguiente ? "oscuro" : "claro");

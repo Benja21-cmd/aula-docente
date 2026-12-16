@@ -530,69 +530,11 @@
   inherits: true;
   initial-value: oklch(0.39 0.19 263);
 }
-html.tema-anim {
-  transition:
-    --background 400ms ease,
-    --surface 400ms ease,
-    --foreground 400ms ease,
-    --card 400ms ease,
-    --card-foreground 400ms ease,
-    --popover 400ms ease,
-    --popover-foreground 400ms ease,
-    --primary 400ms ease,
-    --primary-foreground 400ms ease,
-    --primary-soft 400ms ease,
-    --secondary 400ms ease,
-    --secondary-foreground 400ms ease,
-    --muted 400ms ease,
-    --muted-foreground 400ms ease,
-    --accent 400ms ease,
-    --accent-foreground 400ms ease,
-    --sky 400ms ease,
-    --sky-ink 400ms ease,
-    --sun 400ms ease,
-    --sun-ink 400ms ease,
-    --mint 400ms ease,
-    --mint-ink 400ms ease,
-    --rose 400ms ease,
-    --rose-ink 400ms ease,
-    --lilac 400ms ease,
-    --lilac-ink 400ms ease,
-    --highlight 400ms ease,
-    --marino 400ms ease,
-    --ambar 400ms ease,
-    --ambar-soft 400ms ease,
-    --ambar-ink 400ms ease,
-    --highlight-foreground 400ms ease,
-    --flame 400ms ease,
-    --highlight-soft 400ms ease,
-    --destructive 400ms ease,
-    --destructive-foreground 400ms ease,
-    --success 400ms ease,
-    --success-foreground 400ms ease,
-    --warning 400ms ease,
-    --warning-foreground 400ms ease,
-    --border 400ms ease,
-    --input 400ms ease,
-    --ring 400ms ease,
-    --chart-1 400ms ease,
-    --chart-2 400ms ease,
-    --chart-3 400ms ease,
-    --chart-4 400ms ease,
-    --chart-5 400ms ease,
-    --sidebar 400ms ease,
-    --sidebar-foreground 400ms ease,
-    --sidebar-primary 400ms ease,
-    --sidebar-primary-foreground 400ms ease,
-    --sidebar-accent 400ms ease,
-    --sidebar-accent-foreground 400ms ease,
-    --sidebar-border 400ms ease,
-    --sidebar-ring 400ms ease;
-}
-@media (prefers-reduced-motion: reduce) {
-  html.tema-anim {
-    transition: none;
-  }
+/* Cambio de tema instantáneo: durante un instante se apagan las transiciones para que no se encadenen cientos de animaciones de color. */
+html.tema-ya *,
+html.tema-ya *::before,
+html.tema-ya *::after {
+  transition: none !important;
 }
 
 @layer base {
