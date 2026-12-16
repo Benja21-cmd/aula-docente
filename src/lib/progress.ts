@@ -156,7 +156,7 @@ export function registrarRespuesta(
     xp: estado.xp + ganado,
     dias: conDia(estado),
   });
-  evento("pregunta_respondida", { ok, repaso: !!previo && !previo.ok });
+  evento("pregunta_respondida", { id, ok, repaso: !!previo && !previo.ok });
   return ganado;
 }
 

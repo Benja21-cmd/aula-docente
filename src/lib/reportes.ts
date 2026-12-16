@@ -1,3 +1,4 @@
+import { evento } from "@/lib/analitica";
 import { useSyncExternalStore } from "react";
 import {
   celularValido,
@@ -139,6 +140,11 @@ export async function reportar(
   };
   escribir([...leer().filter((r) => r.pregunta !== pendiente.pregunta), pendiente]);
   const ok = await enviarReporte(pendiente);
+  evento("pregunta_reportada", {
+    id: pendiente.pregunta,
+    motivo: String(datos.motivo ?? ""),
+    enviado: ok,
+  });
   if (ok) {
     const final = { ...pendiente, enviado: true };
     escribir(leer().map((r) => (r.pregunta === final.pregunta ? final : r)));

@@ -1,21 +1,48 @@
 # Analítica de DeProfe!
 
-Mide visitas, personas conectadas y recorridos con PostHog (plan gratis: 1 millón de eventos al mes).
-Mientras no haya clave, el sitio no descarga ni envía nada.
+Mide cuánta gente entra, cuándo, qué especialidad prueba más, cómo le va y si la página falla, con
+PostHog (plan gratis: 1 millón de eventos al mes). Sin clave, el sitio no descarga ni envía nada.
 
 ## Activarla
-1. Crear cuenta en posthog.com y un proyecto. Copiar la **Project API Key** (empieza con `phc_`; es pública).
+1. Crear cuenta en posthog.com y un proyecto. Copiar la **Project API Key** (`phc_...`; es pública).
 2. En GitHub: Settings > Secrets and variables > Actions > **Variables** > `POSTHOG_KEY` = esa clave.
-   Si el proyecto está en la región de la UE, agregar también `POSTHOG_HOST` = `https://eu.i.posthog.com`.
-3. Publicar de nuevo (push o ejecutar el flujo "Publicar en GitHub Pages").
+   Si el proyecto está en la región de la UE: `POSTHOG_HOST` = `https://eu.i.posthog.com`.
+   (Si el sitio se compila en Cloudflare, cargar las mismas variables con prefijo `VITE_`:
+   `VITE_POSTHOG_KEY` y `VITE_POSTHOG_HOST`.)
+3. En PostHog: Project settings > **Timezone = America/Santiago** (para que las horas salgan en hora de Chile).
+4. Publicar de nuevo. Para no ensuciar los datos al probar, abrir una vez el sitio con `?sinanalitica=1`
+   en cada navegador propio (con `?sinanalitica=0` se vuelve a medir).
 
-## Qué se registra (solo datos de uso, nunca nombre, WhatsApp ni colegio)
-- `$pageview`: cada página que se abre (visitas, páginas más vistas, personas conectadas ahora).
-- `especialidad_elegida` (esp), `ensayo_iniciado` (esp, preguntas, retomado),
-  `ensayo_terminado` (esp, tipo, año, total, correctas, pct, segundos),
-  `practica_terminada` (esp, preguntas, aciertos), `pregunta_respondida` (ok, repaso),
+## Qué se registra (solo datos de uso; nunca nombre, WhatsApp ni colegio)
+Todos los eventos llevan la especialidad que se estudia (`esp`), el dispositivo, navegador, sistema,
+tamaño de pantalla, de dónde llegó la persona y la hora.
+- `$pageview`: cada página que se abre.
+- `especialidad_elegida` (esp), `ensayo_iniciado` (esp, preguntas, retomado), `ensayo_abandonado`,
+  `ensayo_terminado` (esp, tipo, año, total, correctas, pct, segundos), `practica_terminada` (esp, preguntas, aciertos),
+  `pregunta_respondida` (id, ok, repaso), `pregunta_reportada` (id, motivo, enviado),
   `tema_cambiado`, `compartir_sitio`, `registro_enviado` (origen, esp).
+- `$exception`: errores de la página. `$web_vitals`: velocidad real de carga en el dispositivo de cada persona.
+
+## Cómo monitorear (PostHog > Dashboards > New dashboard "DeProfe!")
+Cada gráfico se crea en Product analytics > New insight. Se guardan en el dashboard.
+1. **Personas por día**: Trends, evento `$pageview`, "Unique users", intervalo día.
+2. **Sesiones y duración**: pestaña Web analytics (visitantes, sesiones, páginas más vistas, dispositivos,
+   navegadores, de dónde llegan) y su tabla "Active hours" para ver **a qué hora** se conectan.
+3. **A qué hora, con detalle**: Trends, `$pageview`, "Unique users", intervalo hora, últimos 7 días.
+4. **Especialidades más probadas**: Trends, `especialidad_elegida`, desglose por `esp`, gráfico de barras.
+   Para ver las más usadas en la práctica: `pregunta_respondida` desglosada por `esp`.
+5. **Rendimiento por especialidad**: Trends, `ensayo_terminado`, valor promedio de `pct`, desglose por `esp`.
+6. **Embudo de uso**: Funnels: `especialidad_elegida` > `pregunta_respondida` > `ensayo_iniciado` > `ensayo_terminado`.
+7. **Preguntas más falladas**: Trends, `pregunta_respondida` con filtro `ok = false`, desglose por `id`,
+   tabla ordenada de mayor a menor (sirve para auditar preguntas).
+8. **Quién vuelve**: Retention, evento `$pageview`, semanal.
+9. **Fallas**: pestaña Error tracking (errores de la página) y Web analytics > Web vitals (qué tan rápido
+   carga en los celulares reales).
+10. **Reportes de preguntas**: Trends, `pregunta_reportada`, desglose por `motivo`.
+
+También conviene mirar el panel de Cloudflare (Analytics & Logs): ancho de banda y solicitudes, para decidir
+costos. PostHog mide personas y uso; Cloudflare mide tráfico del servidor.
 
 ## Privacidad
-Sin cookies, sin grabación de pantalla, sin captura automática de clics, sin guardar la IP y
-respetando "No rastrear". Si se agrega un aviso de privacidad, mencionar este uso.
+Sin cookies, sin grabación de pantalla, sin captura automática de clics, sin guardar la IP (por eso no hay
+mapa de ubicación) y respetando "No rastrear". Si se agrega un aviso de privacidad, mencionar este uso.

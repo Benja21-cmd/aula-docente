@@ -10,14 +10,42 @@ const CLAVE: string = import.meta.env["VITE_POSTHOG_KEY"] ?? "";
 const SERVIDOR: string = import.meta.env["VITE_POSTHOG_HOST"] || "https://us.i.posthog.com";
 
 type Datos = Record<string, string | number | boolean | null>;
-type Cliente = { capture: (nombre: string, datos?: Datos) => void };
+type Cliente = {
+  capture: (nombre: string, datos?: Datos) => void;
+  register: (datos: Datos) => void;
+};
 
 let cliente: Cliente | null = null;
 let cargando = false;
 const pendientes: [string, Datos | undefined][] = [];
+let propiedades: Datos | null = null;
+
+/** Quien abre el sitio con ?sinanalitica=1 deja de medirse en ese navegador (para probar sin ensuciar los datos). */
+const CLAVE_EXCLUIR = "deprofe.sinAnalitica.v1";
+function excluido(): boolean {
+  try {
+    const p = new URLSearchParams(window.location.search).get("sinanalitica");
+    if (p === "1") localStorage.setItem(CLAVE_EXCLUIR, "1");
+    if (p === "0") localStorage.removeItem(CLAVE_EXCLUIR);
+    return localStorage.getItem(CLAVE_EXCLUIR) === "1";
+  } catch {
+    return false;
+  }
+}
+
+/** Datos que acompañan a todos los eventos siguientes (por ejemplo, la especialidad que se estudia). */
+export function contexto(datos: Datos) {
+  if (!CLAVE) return;
+  propiedades = { ...propiedades, ...datos };
+  try {
+    cliente?.register(propiedades);
+  } catch {
+    /* ignorar */
+  }
+}
 
 function cargar() {
-  if (cargando || !CLAVE || typeof window === "undefined") return;
+  if (cargando || !CLAVE || typeof window === "undefined" || excluido()) return;
   cargando = true;
   const iniciar = () =>
     import("posthog-js")
@@ -28,12 +56,16 @@ function cargar() {
           capture_pageview: false,
           capture_pageleave: true,
           disable_session_recording: true,
+          // Errores de la página y velocidad real de carga en los dispositivos de la gente.
+          capture_exceptions: true,
+          capture_performance: { web_vitals: true },
           person_profiles: "identified_only",
           persistence: "localStorage",
           respect_dnt: true,
           ip: false,
         });
         cliente = posthog;
+        if (propiedades) posthog.register(propiedades);
         pendientes.splice(0).forEach(([n, d]) => posthog.capture(n, d));
       })
       .catch(() => {

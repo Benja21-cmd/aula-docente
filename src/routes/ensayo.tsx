@@ -896,6 +896,7 @@ function Rindiendo({
             type="button"
             onClick={() => {
               borrarSesion("ensayo", esp);
+              evento("ensayo_abandonado", { esp });
               alCancelar();
             }}
             className="mt-4 block w-full text-center text-sm font-semibold text-destructive"
