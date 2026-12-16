@@ -42,3 +42,7 @@ Se re-recortaron telecomunicaciones-tp 2022-04, 2022-16, 2022-23, 2022-25 y 2022
 
 ## Aclaración sobre la lista "pendientes"
 Conectividad de Redes, Construcciones Metálicas, Contabilidad, Dibujo Técnico y Construcción tienen esas preguntas cargadas como texto (modo "solo texto"), por lo que la imagen no se muestra al estudiante; el recorte defectuoso de esos archivos no se ve en la app.
+
+## Actualización: espacio en blanco al pie de las imágenes y pruebas nuevas
+- Se recortó el espacio en blanco (y el marco y número de página de la hoja) de las imágenes de pregunta que dejaban media pantalla vacía, por ejemplo Dibujo Técnico 2017-05 y 2020-11. Se revisaron todas las imágenes de todas las bases; se recortaron alrededor de 600 (sobre todo Dibujo Técnico, Contabilidad, Servicio de Hotelería, Química Industrial, Matemática, Muebles y Telecomunicaciones). Solo se corta hacia abajo; el contenido no se toca.
+- Con las pruebas entregadas se re-recortaron desde el PDF oficial Conectividad de Redes (2021-07, 2021-23, 2022-02, 2022-05, 2022-12), Construcciones Metálicas (2021-09, -16, -19, -21, -26, -33, -54), Contabilidad (2023-05, -09, -27, -37), Dibujo Técnico 2022-31 y Construcción 2018-13 y 2018-46.
