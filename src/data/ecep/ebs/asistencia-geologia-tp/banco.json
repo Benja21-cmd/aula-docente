@@ -693,6 +693,16 @@
     "v": "ok"
   },
   {
+    "id": "asge-2018-07",
+    "y": 2018,
+    "n": 7,
+    "a": "sondajes-rocas",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-asistencia-geologia-tp/q/2018-07.webp"],
+    "v": "ok"
+  },
+  {
     "id": "asge-2018-08",
     "y": 2018,
     "n": 8,
@@ -833,6 +843,16 @@
     "img": ["/ecep/eb-asistencia-geologia-tp/q/2018-17.webp"],
     "s": "Para realizar el desarme de un campamento, se debe seguir una secuencia establecida por la normativa vigente. ¿Cuál es la secuencia de operaciones en este proceso?\n1. Desmontar las instalaciones.\n2. Comunicar a las autoridades el procedimiento de desalojo.\n3. Realizar un catastro de los materiales utilizados en la exploración.",
     "o": ["3, 2, 1", "1, 3, 2", "2, 1, 3", "1, 2, 3"],
+    "v": "ok"
+  },
+  {
+    "id": "asge-2018-18",
+    "y": 2018,
+    "n": 18,
+    "a": "sondajes-rocas",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-asistencia-geologia-tp/q/2018-18.webp"],
     "v": "ok"
   },
   {
@@ -1141,6 +1161,16 @@
       "Sondaje de aire reverso.",
       "Muestreo de aguas."
     ],
+    "v": "ok"
+  },
+  {
+    "id": "asge-2018-42",
+    "y": 2018,
+    "n": 42,
+    "a": "muestreo-registros",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-asistencia-geologia-tp/q/2018-42.webp"],
     "v": "ok"
   },
   {

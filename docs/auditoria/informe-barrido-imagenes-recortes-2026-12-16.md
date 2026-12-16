@@ -27,3 +27,12 @@ Alternativas cortadas o con texto de la pregunta siguiente, que no se pueden rec
 - contabilidad 2023-05, 2023-09, 2023-27, 2023-37
 - dibujo-tecnico 2022-31
 - construcciones 2018-13, 2018-46, 2023-25
+
+## Preguntas que no estaban cargadas y ahora sí (misma fecha)
+Estaban excluidas por no haberse podido extraer, o iban pegadas dentro de la imagen de la pregunta anterior. Se cargaron con imagen recortada de la prueba oficial, clave oficial y explicación:
+- atencion-enfermeria-tp 2018-05
+- asistencia-geologia-tp 2018-07, 2018-18, 2018-42
+- programacion-tp 2018-16, 2018-17, 2018-18
+- metalurgia-extractiva-tp 2018-45, 2021-01, 2021-02, 2021-37
+
+Además, en Metalurgia 2018-44 y 2021-36 la imagen traía también la pregunta siguiente; se separaron. En 2020-45 y 2021-45 se quitó la barra "Preguntas genéricas" que quedaba al pie.

@@ -288,7 +288,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
-    resumen: { preguntas: 441, desde: 2017, hasta: 2024, ejes: 5 },
+    resumen: { preguntas: 444, desde: 2017, hasta: 2024, ejes: 5 },
   },
   {
     id: "atencion-enfermeria-tp",
@@ -297,7 +297,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
-    resumen: { preguntas: 443, desde: 2017, hasta: 2024, ejes: 7 },
+    resumen: { preguntas: 444, desde: 2017, hasta: 2024, ejes: 7 },
   },
   {
     id: "metalurgia-extractiva-tp",
@@ -306,7 +306,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
-    resumen: { preguntas: 400, desde: 2017, hasta: 2024, ejes: 7 },
+    resumen: { preguntas: 402, desde: 2017, hasta: 2024, ejes: 7 },
   },
   {
     id: "refrigeracion-climatizacion-tp",
@@ -691,7 +691,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
-    resumen: { preguntas: 409, desde: 2017, hasta: 2024, ejes: 6 },
+    resumen: { preguntas: 412, desde: 2017, hasta: 2024, ejes: 6 },
   },
   {
     id: "vestuario-confeccion-textil-tp",

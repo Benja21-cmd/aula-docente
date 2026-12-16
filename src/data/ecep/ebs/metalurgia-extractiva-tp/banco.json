@@ -2960,6 +2960,26 @@
     "v": "ok"
   },
   {
+    "id": "tme-2021-01",
+    "y": 2021,
+    "n": 1,
+    "a": "operacion-laboratorio",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2021-01.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tme-2021-02",
+    "y": 2021,
+    "n": 2,
+    "a": "operacion-laboratorio",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2021-02.webp"],
+    "v": "ok"
+  },
+  {
     "id": "tme-2021-03",
     "y": 2021,
     "n": 3,
