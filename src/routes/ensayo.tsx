@@ -1291,7 +1291,7 @@ function Resultados({
           )}
         </div>
 
-        <div className="space-y-4 rounded-2xl bg-surface p-4 sm:p-6 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:w-full lg:max-w-[34rem] lg:justify-self-center lg:self-start">
+        <div className="space-y-4 rounded-2xl bg-surface p-4 sm:p-6 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:w-full lg:max-w-[34rem] lg:mt-10 lg:justify-self-center lg:self-start">
           <HojaRespuestas
             marcas={marcasHoja}
             animar
