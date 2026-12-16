@@ -1481,7 +1481,7 @@
     "n": 39,
     "a": "procesos-fabricacion",
     "m": "t",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-39.webp"],
     "v": "ok",
     "s": "¿Cuál es el tipo de bomba que se utiliza para el transporte de líquidos inflamables?",
@@ -1614,7 +1614,8 @@
       "Residuos radiactivos de baja intensidad."
     ],
     "pre": "Observe la siguiente imagen y responda.",
-    "ie": ["/ecep/eb-quimica-industrial-tp/f/2018-47.webp"]
+    "ie": ["/ecep/eb-quimica-industrial-tp/f/2018-47.webp"],
+    "obs": "DeProfe cambió esta respuesta: el símbolo mostrado es el de riesgo biológico, por lo que corresponde «Residuos biológicos infecciosos»."
   },
   {
     "id": "tqi-2018-48",
@@ -1622,7 +1623,7 @@
     "n": 48,
     "a": "sustentabilidad-tic",
     "m": "t",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-48.webp"],
     "v": "ok",
     "s": "De acuerdo a la norma NCh 1410 Of 78, ¿frente a qué situación se debe usar el color amarillo en un letrero de seguridad?",
@@ -1689,7 +1690,7 @@
     "n": 52,
     "a": "ensenanza",
     "m": "t",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-quimica-industrial-tp/q/2018-52.webp"],
     "v": "ok",
     "s": "Si una o un docente de Formación Diferenciada Técnico Profesional necesita hallar ejemplos de actividades de evaluación, ¿en cuál de los siguientes instrumentos los encuentra?",

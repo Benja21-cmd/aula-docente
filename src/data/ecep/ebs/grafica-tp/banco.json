@@ -768,7 +768,7 @@
       "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
     ],
     "g": "tgr-r2017-49",
-    "rep": [2017, 2018, 2019, 2020, 2021]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tgr-2017-50",
@@ -794,7 +794,7 @@
     "s": "Lea la siguiente descripción:\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.\n¿A qué fuente de energía se refiere la descripción anterior?",
     "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."],
     "g": "tgr-r2017-51",
-    "rep": [2017, 2018, 2019, 2020, 2021]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tgr-2017-52",
@@ -1741,7 +1741,7 @@
       "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
     ],
     "g": "tgr-r2017-49",
-    "rep": [2017, 2018, 2019, 2020, 2021]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tgr-2018-50",
@@ -1772,7 +1772,7 @@
     "s": "Lea la siguiente descripción:\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.\n¿A qué fuente de energía se refiere la descripción anterior?",
     "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."],
     "g": "tgr-r2017-51",
-    "rep": [2017, 2018, 2019, 2020, 2021]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tgr-2018-52",
@@ -2748,7 +2748,7 @@
       "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
     ],
     "g": "tgr-r2017-49",
-    "rep": [2017, 2018, 2019, 2020, 2021]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tgr-2019-50",
@@ -2779,7 +2779,7 @@
     "s": "Lea la siguiente descripción:\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.\n¿A qué fuente de energía se refiere la descripción anterior?",
     "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."],
     "g": "tgr-r2017-51",
-    "rep": [2017, 2018, 2019, 2020, 2021]
+    "rep": [2017, 2018, 2019]
   },
   {
     "id": "tgr-2019-52",
@@ -2830,9 +2830,7 @@
       "Estudio de casos para el aprendizaje.",
       "Uso de texto guía para el aprendizaje.",
       "Aprendizaje basado en simulación."
-    ],
-    "g": "tgr-r2019-54",
-    "rep": [2019, 2020, 2021]
+    ]
   },
   {
     "id": "tgr-2019-55",
@@ -2917,9 +2915,7 @@
       "Pertinencia Curricular.",
       "Progresión Curricular.",
       "Factibilidad Curricular."
-    ],
-    "g": "tgr-r2019-59",
-    "rep": [2019, 2020, 2021]
+    ]
   },
   {
     "id": "tgr-2019-60",
@@ -2936,9 +2932,7 @@
       "La fuente debe ser de páginas web visitadas por un alto número de usuarios.",
       "La fuente debe ser de páginas web internacionales y preferentemente en inglés.",
       "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet."
-    ],
-    "g": "tgr-r2019-60",
-    "rep": [2019, 2020, 2021]
+    ]
   },
   {
     "id": "tgr-2020-01",
@@ -3710,13 +3704,10 @@
     "c": 3,
     "img": ["/ecep/eb-grafica-tp/q/2020-46.webp"],
     "v": "ok",
-    "s": "Preguntas Genéricas\n¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
-    "o": [
-      "Tiene una inversión inicial de bajo costo.",
-      "Tiene posibilidades de ser almacenada.",
-      "Se obtiene de fuentes naturales virtualmente inagotables.",
-      "Su implementación tiene un bajo impacto en la biodiversidad."
-    ]
+    "s": "Chile durante la última década se ha desafiado por incorporar las energías renovables a la matriz energética para lograr una mayor representatividad de ellas. Frente a este desafío, ¿cuál sería una desventaja de la energía geotérmica?",
+    "o": ["Ocupa grandes extensiones de terreno.", "Necesita de un lugar seguro para su almacenamiento.", "Representa un peligro para la fauna de aves de la zona.", "Tiene riesgo de contaminación de aguas con metales tóxicos."],
+    "g": "tgr-r2020-46",
+    "rep": [2020, 2021]
   },
   {
     "id": "tgr-2020-47",
@@ -3746,13 +3737,8 @@
     "c": 3,
     "img": ["/ecep/eb-grafica-tp/q/2020-48.webp"],
     "v": "ok",
-    "s": "¿Cuál de los siguientes Objetivos de Aprendizaje responde en su formulación a un enfoque en competencias laborales?",
-    "o": [
-      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y semi-industriales para confeccionar prendas de vestir.",
-      "Aplicar técnicas de alimentación y pesaje en planteles pecuarios con fines productivos, según la especie, el sistema y el destino de la producción.",
-      "Realizar mantenimiento básico, limpieza, lubricado y reemplazo de elementos fungibles, a diferentes tipos de máquinas de impresión y postimpresión.",
-      "Mantener las condiciones higiénicas y de funcionamiento de la infraestructura, utensilios y equipos manuales, mecánicos, eléctricos y electrónicos utilizados en la elaboración gastronómica."
-    ]
+    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación\".\nBasado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos.\nSegún la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
+    "o": ["Usar el gas generado por el compostaje para calentar el agua de la cafetería.", "Implementar un banco de préstamo de textos escolares para todos los niveles.", "Asociarse con el servicio técnico de la ciudad para reparar los equipos del liceo.", "Generar un banco de materiales que sea compartido por todo el curso, en vez de que se haga por estudiante."]
   },
   {
     "id": "tgr-2020-49",
@@ -3763,15 +3749,10 @@
     "c": 0,
     "img": ["/ecep/eb-grafica-tp/q/2020-49.webp"],
     "v": "ok",
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
-    "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
-      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
-      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
-    ],
-    "g": "tgr-r2017-49",
-    "rep": [2017, 2018, 2019, 2020, 2021]
+    "s": "Un docente sale en su hora de colación a pagar unas cuentas, y además aprovecha este tiempo para almorzar con un amigo. Cuando decide regresar al colegio, se da cuenta que está más de media hora atrasado. Por lo que se va corriendo y sufre un accidente en el trayecto; llama al jefe de UTP quien le indica que realice la denuncia y se dirija a la mutual más cercana. Se dirige directamente a la mutual, donde relata los hechos y es atendido, pero le informan que su seguro fue rechazado y que debe pagar la atención médica.\nSegún lo establecido en la normativa sobre accidentes laborales, ¿cuál de las siguientes situaciones generó el rechazo del pago del seguro?",
+    "o": ["Realizar trámites en horario de trabajo.", "Duración del trayecto superior al habitual.", "No contar con el parte policial del accidente.", "Comer fuera de las dependencias de la empresa."],
+    "g": "tgr-r2020-49",
+    "rep": [2020, 2021]
   },
   {
     "id": "tgr-2020-50",
@@ -3782,27 +3763,20 @@
     "c": 2,
     "img": ["/ecep/eb-grafica-tp/q/2020-50.webp"],
     "v": "ok",
-    "s": "De acuerdo con la Ley N° 16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
-    "o": [
-      "La Dirección del Trabajo.",
-      "La Mutual de Seguridad correspondiente.",
-      "La Superintendencia de Seguridad Social.",
-      "El Comité Paritario de Higiene y Seguridad de la empresa."
-    ]
+    "s": "Luego de un sismo de alta magnitud, se informa alerta de tsunami en una localidad costera.\nSegún las recomendaciones de la ONEMI frente a una alerta de tsunami, ¿qué acción deben realizar los encargados de seguridad de un establecimiento educacional que esté ubicado en esta localidad?",
+    "o": ["Instruir el retorno de los estudiantes a sus hogares.", "Conducir a los estudiantes al punto de encuentro familiar.", "Conducir a los estudiantes al área segura definida por la autoridad.", "Dirigir a los estudiantes hacia un área en altura en el establecimiento."],
+    "g": "tgr-r2020-50",
+    "rep": [2020, 2021]
   },
   {
     "id": "tgr-2020-51",
     "y": 2020,
     "n": 51,
     "a": "genericas",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-grafica-tp/q/2020-51.webp"],
-    "v": "ok",
-    "s": "Lea la siguiente descripción:\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.\n¿A qué fuente de energía se refiere la descripción anterior?",
-    "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."],
-    "g": "tgr-r2017-51",
-    "rep": [2017, 2018, 2019, 2020, 2021]
+    "v": "ok"
   },
   {
     "id": "tgr-2020-52",
@@ -3813,13 +3787,8 @@
     "c": 2,
     "img": ["/ecep/eb-grafica-tp/q/2020-52.webp"],
     "v": "ok",
-    "s": "De acuerdo con las bases curriculares de la Formación Diferenciada Técnico Profesional, ¿qué elemento deben contener los objetivos de aprendizaje que configuran el perfil de egreso de cada especialidad?",
-    "o": [
-      "Los criterios de evaluación para medir las competencias técnicas.",
-      "Las competencias genéricas requeridas para el mundo laboral y las técnicas propias de la especialidad.",
-      "Los procedimientos para lograr competencias y los medios de verificación que lo demuestran.",
-      "Los conocimientos y capacidades que debe tener un(a) estudiante de una determinada especialidad."
-    ]
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "o": ["Un tablero virtual para compartir enlaces como Symbaloo.", "Una aplicación para hacer lluvias de ideas como Stormboard.", "Un servicio de almacenamiento de datos en línea como Google Drive.", "Un sitio para intercambiar opiniones de forma visual como Marqueed."]
   },
   {
     "id": "tgr-2020-53",
@@ -3830,13 +3799,10 @@
     "c": 3,
     "img": ["/ecep/eb-grafica-tp/q/2020-53.webp"],
     "v": "ok",
-    "s": "¿Cuál de las siguientes opciones presenta un beneficio de la contextualización didáctica para el proceso de aprendizaje de los estudiantes?",
-    "o": [
-      "Permite establecer un marco temporal mínimo necesario para el logro de los aprendizajes.",
-      "Permite transformar los programas de estudios a unidades significativas de los procesos de enseñanza-aprendizaje.",
-      "Permite complementar los programas de estudios de acuerdo al requerimiento del entorno del establecimiento educativo.",
-      "Permite adaptar aprendizajes esperados y criterios de evaluación en función de las características socioeducativas de los estudiantes."
-    ]
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "o": ["Ejecutar un diagnóstico escolar.", "Efectuar una contextualización curricular.", "Formalizar el proceso de gestión curricular.", "Realizar un análisis comprensivo del currículum."],
+    "g": "tgr-r2020-53",
+    "rep": [2020, 2021]
   },
   {
     "id": "tgr-2020-54",
@@ -3847,15 +3813,10 @@
     "c": 0,
     "img": ["/ecep/eb-grafica-tp/q/2020-54.webp"],
     "v": "ok",
-    "s": "Lea la siguiente descripción:\nMetodología en la que los estudiantes elaboran un diagnóstico de aquello que desconocen y buscan aprender; fomenta el trabajo colaborativo y permite construir conocimiento de diferentes áreas.\n¿A qué estrategia metodológica se refiere el texto anterior?",
-    "o": [
-      "Aprendizaje basado en problemas.",
-      "Estudio de casos para el aprendizaje.",
-      "Uso de texto guía para el aprendizaje.",
-      "Aprendizaje basado en simulación."
-    ],
-    "g": "tgr-r2019-54",
-    "rep": [2019, 2020, 2021]
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿qué acción de los docentes corresponde a un nivel micro de la gestión curricular?",
+    "o": ["Realizar la contextualización didáctica.", "Definir indicadores de calidad educativa.", "Elaborar planes y programas propios del establecimiento.", "Diseñar proyectos de mejoramiento educativo para el liceo."],
+    "g": "tgr-r2020-54",
+    "rep": [2020, 2021]
   },
   {
     "id": "tgr-2020-55",
@@ -3866,13 +3827,8 @@
     "c": 3,
     "img": ["/ecep/eb-grafica-tp/q/2020-55.webp"],
     "v": "ok",
-    "s": "De acuerdo con las Orientaciones para la Gestión e Implementación del Curriculum de la Educación Media Técnico Profesional, el proceso de diseño de actividades de evaluación contempla varias etapas consecutivas.\n¿En qué momento del diseño se selecciona la estrategia de evaluación?",
-    "o": [
-      "Después de definir indicadores de evaluación.",
-      "Después de definir el objetivo de la evaluación.",
-      "Después de revisar la matriz de análisis didáctico.",
-      "Después de identificar los elementos de competencias clave."
-    ]
+    "s": "Según lo establecido en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿en cuál de las siguientes acciones implementadas por un establecimiento se está aplicando el principio curricular de pertinencia?",
+    "o": ["Priorización de la implementación de determinados módulos del programa siguiendo el PEI.", "Organización de los módulos desde lo más introductorio a lo más cercano al mundo productivo.", "Elaboración de un proyecto de articulación con un centro de formación técnica de nivel superior.", "Análisis de la coherencia entre las demandas de los estudiantes y las necesidades del entorno productivo."]
   },
   {
     "id": "tgr-2020-56",
@@ -3883,13 +3839,10 @@
     "c": 0,
     "img": ["/ecep/eb-grafica-tp/q/2020-56.webp"],
     "v": "ok",
-    "s": "En el año 2001 se instauró el Plan Integral de Seguridad Escolar.\n¿Cuáles fueron los elementos de mejora introducidos en el Plan Integral de Seguridad Escolar, respecto de planes anteriores?",
-    "o": [
-      "Otorga responsabilidad de los procedimientos a los profesores de Educación Física.",
-      "Entrega atribuciones a los directores de complejos educacionales para tomar decisiones en situaciones de crisis.",
-      "Permite formular planes y programas de prevención, de acuerdo a las distintas realidades de cada establecimiento educacional.",
-      "Se incluyen pautas y protocolos comunes a todos los establecimientos educacionales, independiente de las zonas geográficas en que se encuentren."
-    ]
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
+    "g": "tgr-r2020-56",
+    "rep": [2020, 2021]
   },
   {
     "id": "tgr-2020-57",
@@ -3900,13 +3853,10 @@
     "c": 1,
     "img": ["/ecep/eb-grafica-tp/q/2020-57.webp"],
     "v": "ok",
-    "s": "De acuerdo con las recomendaciones que entrega la ONEMI, si un docente está trabajando en el taller con sus estudiantes, ¿qué acción debe realizar este docente durante un sismo fuerte?",
-    "o": [
-      "Bajar objetos peligrosos a nivel del suelo.",
-      "Evacuar a los estudiantes hacia una zona segura.",
-      "Contabilizar a los estudiantes que se encuentran en el lugar.",
-      "Cortar la energía de máquinas o equipos que se estén utilizando."
-    ]
+    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
+    "o": ["Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.", "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.", "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.", "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."],
+    "g": "tgr-r2020-57",
+    "rep": [2020, 2021]
   },
   {
     "id": "tgr-2020-58",
@@ -3917,13 +3867,8 @@
     "c": 1,
     "img": ["/ecep/eb-grafica-tp/q/2020-58.webp"],
     "v": "ok",
-    "s": "De acuerdo con las orientaciones para la gestión e implementación del currículum de la FDTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
-    "o": [
-      "Ejecutar un diagnóstico escolar.",
-      "Efectuar una contextualización curricular.",
-      "Formalizar el proceso de gestión curricular.",
-      "Realizar un análisis comprensivo del currículum."
-    ]
+    "s": "El docente de una especialidad de EMTP decide trabajar un aprendizaje del módulo común de Emprendimiento y empleabilidad. En clase, comunica a los estudiantes que, reunidos en grupos, deberán elaborar una propuesta para crear una organización sindical. Les indica que será un proyecto que realizarán durante todo un mes, de manera que tendrán tiempo para revisar las normativas correspondientes, consultar a trabajadores sus experiencias al respecto y elaborar una propuesta acorde al contexto laboral que elijan.\nConsiderando el tipo de evidencia que tendrá que obtener el docente del proceso realizado por los estudiantes, ¿cuál sería el instrumento de evaluación más adecuado para aplicar?",
+    "o": ["Entrevista oral.", "Pauta de cotejo.", "Cuestionario escrito.", "Prueba de conocimientos."]
   },
   {
     "id": "tgr-2020-59",
@@ -3934,15 +3879,10 @@
     "c": 1,
     "img": ["/ecep/eb-grafica-tp/q/2020-59.webp"],
     "v": "ok",
-    "s": "En un establecimiento educacional se desarrollaron adecuaciones curriculares consistentes en incluir variables propias del contexto laboral de la especialidad.\n¿Qué principio curricular permite este tipo de decisiones?",
-    "o": [
-      "Relevancia Curricular.",
-      "Pertinencia Curricular.",
-      "Progresión Curricular.",
-      "Factibilidad Curricular."
-    ],
-    "g": "tgr-r2019-59",
-    "rep": [2019, 2020, 2021]
+    "s": "Un liceo que imparte distintas especialidades de EMTP, decide realizar consultas al sector productivo local y regional para contextualizar los objetivos de aprendizaje que se plantean en las Bases Curriculares.\nRespecto de la contextualización, ¿cuál es la información que puede aportar el sector productivo en estas consultas?",
+    "o": ["Sobre los recursos de enseñanza que ofrece el entorno productivo del establecimiento.", "Sobre las habilidades que deben desarrollar los estudiantes para ingresar a trabajar en una empresa local.", "Sobre los desafíos que enfrenta la comunidad y a los que los estudiantes pueden aportar con sus conocimientos.", "Sobre el equipamiento que requiere el establecimiento para desarrollar sus procesos de enseñanza aprendizaje."],
+    "g": "tgr-r2020-59",
+    "rep": [2020, 2021]
   },
   {
     "id": "tgr-2020-60",
@@ -3953,15 +3893,8 @@
     "c": 3,
     "img": ["/ecep/eb-grafica-tp/q/2020-60.webp"],
     "v": "ok",
-    "s": "En un liceo, la profesora solicita a los estudiantes que realicen una investigación bibliográfica con fuentes digitales y actualizadas. Los y las estudiantes deben señalar la fuente, según las indicaciones de la profesora.\n¿Qué indicaciones debe dar la docente para que los y las estudiantes resguarden la validez de la fuente seleccionada?",
-    "o": [
-      "La fuente debe provenir de redes sociales con autor conocido.",
-      "La fuente debe ser de páginas web visitadas por un alto número de usuarios.",
-      "La fuente debe ser de páginas web internacionales y preferentemente en inglés.",
-      "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet."
-    ],
-    "g": "tgr-r2019-60",
-    "rep": [2019, 2020, 2021]
+    "s": "Según las sugerencias establecidas en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál de las siguientes acciones forma parte del análisis didáctico de los módulos?",
+    "o": ["Seleccionar los objetivos genéricos que se vinculan con los aprendizajes esperados a trabajar.", "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar.", "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.", "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación. Gráfica"]
   },
   {
     "id": "tgr-2021-01",
@@ -4733,13 +4666,10 @@
     "c": 3,
     "img": ["/ecep/eb-grafica-tp/q/2021-46.webp"],
     "v": "ok",
-    "s": "Preguntas Genéricas\n¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
-    "o": [
-      "Tiene una inversión inicial de bajo costo.",
-      "Tiene posibilidades de ser almacenada.",
-      "Se obtiene de fuentes naturales virtualmente inagotables.",
-      "Su implementación tiene un bajo impacto en la biodiversidad."
-    ]
+    "s": "Chile durante la última década se ha desafiado por incorporar las energías renovables a la matriz energética para lograr una mayor representatividad de ellas. Frente a este desafío, ¿cuál sería una desventaja de la energía geotérmica?",
+    "o": ["Ocupa grandes extensiones de terreno.", "Necesita de un lugar seguro para su almacenamiento.", "Representa un peligro para la fauna de aves de la zona.", "Tiene riesgo de contaminación de aguas con metales tóxicos."],
+    "g": "tgr-r2020-46",
+    "rep": [2020, 2021]
   },
   {
     "id": "tgr-2021-47",
@@ -4793,8 +4723,8 @@
       "No contar con el parte policial del accidente.",
       "Comer fuera de las dependencias de la empresa."
     ],
-    "g": "tgr-r2017-49",
-    "rep": [2017, 2018, 2019, 2020, 2021]
+    "g": "tgr-r2020-49",
+    "rep": [2020, 2021]
   },
   {
     "id": "tgr-2021-50",
@@ -4805,27 +4735,20 @@
     "c": 2,
     "img": ["/ecep/eb-grafica-tp/q/2021-50.webp"],
     "v": "ok",
-    "s": "De acuerdo con la Ley N° 16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
-    "o": [
-      "La Dirección del Trabajo.",
-      "La Mutual de Seguridad correspondiente.",
-      "La Superintendencia de Seguridad Social.",
-      "El Comité Paritario de Higiene y Seguridad de la empresa."
-    ]
+    "s": "Luego de un sismo de alta magnitud, se informa alerta de tsunami en una localidad costera.\nSegún las recomendaciones de la ONEMI frente a una alerta de tsunami, ¿qué acción deben realizar los encargados de seguridad de un establecimiento educacional que esté ubicado en esta localidad?",
+    "o": ["Instruir el retorno de los estudiantes a sus hogares.", "Conducir a los estudiantes al punto de encuentro familiar.", "Conducir a los estudiantes al área segura definida por la autoridad.", "Dirigir a los estudiantes hacia un área en altura en el establecimiento."],
+    "g": "tgr-r2020-50",
+    "rep": [2020, 2021]
   },
   {
     "id": "tgr-2021-51",
     "y": 2021,
     "n": 51,
     "a": "genericas",
-    "m": "t",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-grafica-tp/q/2021-51.webp"],
-    "v": "ok",
-    "s": "Lea la siguiente descripción:\nEs una fuente de energía inagotable, no produce emisiones dañinas para el medio ambiente, pero su producción no es constante y es de difícil almacenamiento.\n¿A qué fuente de energía se refiere la descripción anterior?",
-    "o": ["Solar.", "Eólica.", "Biomasa.", "Geotérmica."],
-    "g": "tgr-r2017-51",
-    "rep": [2017, 2018, 2019, 2020, 2021]
+    "v": "ok"
   },
   {
     "id": "tgr-2021-52",
@@ -4853,13 +4776,10 @@
     "c": 3,
     "img": ["/ecep/eb-grafica-tp/q/2021-53.webp"],
     "v": "ok",
-    "s": "¿Cuál de las siguientes opciones presenta un beneficio de la contextualización didáctica para el proceso de aprendizaje de los estudiantes?",
-    "o": [
-      "Permite establecer un marco temporal mínimo necesario para el logro de los aprendizajes.",
-      "Permite transformar los programas de estudios a unidades significativas de los procesos de enseñanza-aprendizaje.",
-      "Permite complementar los programas de estudios de acuerdo al requerimiento del entorno del establecimiento educativo.",
-      "Permite adaptar aprendizajes esperados y criterios de evaluación en función de las características socioeducativas de los estudiantes."
-    ]
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "o": ["Ejecutar un diagnóstico escolar.", "Efectuar una contextualización curricular.", "Formalizar el proceso de gestión curricular.", "Realizar un análisis comprensivo del currículum."],
+    "g": "tgr-r2020-53",
+    "rep": [2020, 2021]
   },
   {
     "id": "tgr-2021-54",
@@ -4870,15 +4790,10 @@
     "c": 0,
     "img": ["/ecep/eb-grafica-tp/q/2021-54.webp"],
     "v": "ok",
-    "s": "Lea la siguiente descripción:\nMetodología en la que los estudiantes elaboran un diagnóstico de aquello que desconocen y buscan aprender; fomenta el trabajo colaborativo y permite construir conocimiento de diferentes áreas.\n¿A qué estrategia metodológica se refiere el texto anterior?",
-    "o": [
-      "Aprendizaje basado en problemas.",
-      "Estudio de casos para el aprendizaje.",
-      "Uso de texto guía para el aprendizaje.",
-      "Aprendizaje basado en simulación."
-    ],
-    "g": "tgr-r2019-54",
-    "rep": [2019, 2020, 2021]
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿qué acción de los docentes corresponde a un nivel micro de la gestión curricular?",
+    "o": ["Realizar la contextualización didáctica.", "Definir indicadores de calidad educativa.", "Elaborar planes y programas propios del establecimiento.", "Diseñar proyectos de mejoramiento educativo para el liceo."],
+    "g": "tgr-r2020-54",
+    "rep": [2020, 2021]
   },
   {
     "id": "tgr-2021-55",
@@ -4906,13 +4821,10 @@
     "c": 0,
     "img": ["/ecep/eb-grafica-tp/q/2021-56.webp"],
     "v": "ok",
-    "s": "En el año 2001 se instauró el Plan Integral de Seguridad Escolar.\n¿Cuáles fueron los elementos de mejora introducidos en el Plan Integral de Seguridad Escolar, respecto de planes anteriores?",
-    "o": [
-      "Otorga responsabilidad de los procedimientos a los profesores de Educación Física.",
-      "Entrega atribuciones a los directores de complejos educacionales para tomar decisiones en situaciones de crisis.",
-      "Permite formular planes y programas de prevención, de acuerdo a las distintas realidades de cada establecimiento educacional.",
-      "Se incluyen pautas y protocolos comunes a todos los establecimientos educacionales, independiente de las zonas geográficas en que se encuentren."
-    ]
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
+    "g": "tgr-r2020-56",
+    "rep": [2020, 2021]
   },
   {
     "id": "tgr-2021-57",
@@ -4923,13 +4835,10 @@
     "c": 1,
     "img": ["/ecep/eb-grafica-tp/q/2021-57.webp"],
     "v": "ok",
-    "s": "De acuerdo con las recomendaciones que entrega la ONEMI, si un docente está trabajando en el taller con sus estudiantes, ¿qué acción debe realizar este docente durante un sismo fuerte?",
-    "o": [
-      "Bajar objetos peligrosos a nivel del suelo.",
-      "Evacuar a los estudiantes hacia una zona segura.",
-      "Contabilizar a los estudiantes que se encuentran en el lugar.",
-      "Cortar la energía de máquinas o equipos que se estén utilizando."
-    ]
+    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
+    "o": ["Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.", "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.", "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.", "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."],
+    "g": "tgr-r2020-57",
+    "rep": [2020, 2021]
   },
   {
     "id": "tgr-2021-58",
@@ -4964,8 +4873,8 @@
       "Sobre los desafíos que enfrenta la comunidad y a los que los estudiantes pueden aportar con sus conocimientos.",
       "Sobre el equipamiento que requiere el establecimiento para desarrollar sus procesos de enseñanza aprendizaje."
     ],
-    "g": "tgr-r2019-59",
-    "rep": [2019, 2020, 2021]
+    "g": "tgr-r2020-59",
+    "rep": [2020, 2021]
   },
   {
     "id": "tgr-2021-60",
@@ -4982,9 +4891,7 @@
       "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar.",
       "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
       "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
-    ],
-    "g": "tgr-r2019-60",
-    "rep": [2019, 2020, 2021]
+    ]
   },
   {
     "id": "tgr-2022-01",

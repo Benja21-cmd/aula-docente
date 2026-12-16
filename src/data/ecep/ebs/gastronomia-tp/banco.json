@@ -54,13 +54,8 @@
     "c": 2,
     "img": ["/ecep/eb-gastronomia-tp/q/2017-04.webp"],
     "v": "ok",
-    "s": "¿Cuál de las siguientes medidas previene la contaminación de platos fríos por Estafilococo dorado durante su manipulación?\nA Lavado de manos con jabón desinfectante.\nB Lavado de vegetales en agua con desinfectante.\nC Uso de mascarillas que cubran boca y nariz de los manipuladores de alimentos.\nD Instalar un dispensador con alcohol gel dentro de la sala de elaboración de platos fríos. Un cocinero está a cargo de la elaboración de un desayuno americano tipo buffet, y las preparaciones que le han solicitado son las siguientes:\nHuevos scrambled\nTomates grillados\nTocino frito\nOmelettes de champiñones\nFruta fresca\nHot cake\nJugo de naranja natural",
-    "o": [
-      "La cocina cuenta solo con un visicooler de una puerta para refrigerar los alimentos, y como el servicio debe",
-      "comenzar a las 7:00 AM, el cocinero deja hecha la mise en place el día anterior. Durante el desayuno, el",
-      "cocinero prepara los omelettes a la minuta, cocinando los huevos de manera que alcancen una temperatura",
-      "de 63°C por 15 segundos."
-    ]
+    "s": "¿Cuál de las siguientes medidas previene la contaminación de platos fríos por Estafilococo dorado durante su manipulación?",
+    "o": ["Lavado de manos con jabón desinfectante.", "Lavado de vegetales en agua con desinfectante.", "Uso de mascarillas que cubran boca y nariz de los manipuladores de alimentos.", "Instalar un dispensador con alcohol gel dentro de la sala de elaboración de platos fríos."]
   },
   {
     "id": "tga-2017-05",
@@ -1862,13 +1857,8 @@
     "c": 2,
     "img": ["/ecep/eb-gastronomia-tp/q/2018-59.webp"],
     "v": "ok",
-    "s": "Una docente requiere seleccionar una estrategia para enseñar la aplicación de un procedimiento complejo, referido al uso de un equipo eléctrico. Principalmente, espera que sus estudiantes aprendan",
-    "o": [
-      "usar el equipo con especial énfasis en la seguridad propia y de terceros en su operación. ¿Cuál de las siguientes metodologías permite abordar este aprendizaje de manera más directa? A Texto guía.",
-      "Estudio de casos.",
-      "Demostración guiada.",
-      "Resolución de problemas."
-    ]
+    "s": "Una docente requiere seleccionar una estrategia para enseñar la aplicación de un procedimiento complejo, referido al uso de un equipo eléctrico. Principalmente, espera que sus estudiantes aprendan a usar el equipo con especial énfasis en la seguridad propia y de terceros en su operación.\n¿Cuál de las siguientes metodologías permite abordar este aprendizaje de manera más directa?",
+    "o": ["Texto guía.", "Estudio de casos.", "Demostración guiada.", "Resolución de problemas."]
   },
   {
     "id": "tga-2018-60",
