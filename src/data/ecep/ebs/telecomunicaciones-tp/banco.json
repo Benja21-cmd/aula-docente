@@ -2139,9 +2139,10 @@
     "n": 40,
     "a": "mantenimiento-redes",
     "m": "i",
-    "c": 0,
+    "c": 1,
     "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-40.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: BER = bits erróneos ÷ bits transmitidos = 345 ÷ 820.000.000 ≈ 420 × 10⁻⁹, que corresponde a la alternativa B."
   },
   {
     "id": "tte-2019-41",
@@ -2209,9 +2210,10 @@
     "n": 47,
     "a": "sustentabilidad-tic",
     "m": "i",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-47.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: según la clasificación de residuos sólidos municipales (NCh 3322), los residuos reciclables se disponen en contenedores diferenciados por colores según el tipo de residuo."
   },
   {
     "id": "tte-2019-48",
@@ -2239,9 +2241,10 @@
     "n": 50,
     "a": "sustentabilidad-tic",
     "m": "i",
-    "c": 0,
+    "c": 3,
     "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-50.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el artículo 70 de la Ley 16.744 y el artículo 24 del D.S. 54 establecen que le corresponde al Comité Paritario de Higiene y Seguridad decidir si hubo negligencia inexcusable del trabajador."
   },
   {
     "id": "tte-2019-51",
@@ -2279,9 +2282,10 @@
     "n": 54,
     "a": "ensenanza",
     "m": "i",
-    "c": 3,
+    "c": 0,
     "img": ["/ecep/eb-telecomunicaciones-tp/q/2019-54.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la descripción corresponde al aprendizaje basado en problemas (ABP), en que los estudiantes identifican lo que desconocen y necesitan aprender, y lo resuelven colaborativamente."
   },
   {
     "id": "tte-2019-55",
@@ -4159,9 +4163,10 @@
     "n": 33,
     "a": "instalacion-redes",
     "m": "i",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-telecomunicaciones-tp/q/2024-33.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: según el estándar del DNS, un nombre de dominio puede tener como máximo 253 caracteres en su forma de texto (255 octetos en su codificación)."
   },
   {
     "id": "tte-2024-34",

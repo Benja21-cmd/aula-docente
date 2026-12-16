@@ -282,7 +282,7 @@ export const EBS: EbsInfo[] = [
     id: "telecomunicaciones-tp",
     slug: "telecomunicaciones-tp",
     prefijo: "tte",
-    explicaciones: false,
+    explicaciones: true,
   },
   {
     id: "tea-especial",
