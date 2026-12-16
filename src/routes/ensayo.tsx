@@ -1181,50 +1181,112 @@ function Resultados({
           <p className="text-sm text-muted-foreground">
             {nombreOrigen(origen)} · {fechaTexto} · {duracionLarga(segundos)}
           </p>
-          <p
-            className="flex items-baseline gap-2 leading-none"
-            aria-label={`${correctas} de ${preguntas.length} correctas`}
-          >
-            <span className="text-6xl font-extrabold tabular-nums tracking-tighter sm:text-7xl">
-              {cuenta}
-            </span>
-            <span className="text-lg font-bold text-muted-foreground">de {preguntas.length}</span>
-          </p>
-          <h1 className="text-xl sm:text-2xl">
-            {pct} %. {veredicto}
-          </h1>
-
-          {diferencia !== null && (
-            <p
-              className={`flex items-center gap-1.5 text-sm font-bold ${
-                diferencia >= 0 ? "text-success" : "text-destructive"
-              }`}
+          <div className="flex items-center gap-5">
+            <div
+              className="relative h-28 w-28 shrink-0 sm:h-32 sm:w-32"
+              role="img"
+              aria-label={`${correctas} de ${preguntas.length} correctas`}
             >
-              {diferencia >= 0 ? (
-                <TrendingUp className="h-4 w-4" aria-hidden="true" />
-              ) : (
-                <TrendingDown className="h-4 w-4" aria-hidden="true" />
+              <svg viewBox="0 0 100 100" className="h-full w-full -rotate-90" aria-hidden="true">
+                <circle
+                  cx="50"
+                  cy="50"
+                  r="42"
+                  fill="none"
+                  strokeWidth="9"
+                  className="stroke-border"
+                />
+                <circle
+                  cx="50"
+                  cy="50"
+                  r="42"
+                  fill="none"
+                  strokeWidth="9"
+                  strokeLinecap="round"
+                  className={
+                    pct >= 60 ? "stroke-success" : pct >= 40 ? "stroke-ambar" : "stroke-destructive"
+                  }
+                  strokeDasharray={`${(2 * Math.PI * 42 * cuenta) / Math.max(1, preguntas.length)} ${2 * Math.PI * 42}`}
+                />
+              </svg>
+              <span className="absolute inset-0 flex flex-col items-center justify-center leading-none">
+                <span className="text-4xl font-extrabold tabular-nums tracking-tighter sm:text-5xl">
+                  {cuenta}
+                </span>
+                <span className="mt-1 text-xs font-bold text-muted-foreground">
+                  de {preguntas.length}
+                </span>
+              </span>
+            </div>
+            <div className="min-w-0 space-y-1.5">
+              <h1 className="text-2xl leading-tight sm:text-3xl">{veredicto}</h1>
+              <p className="text-sm font-semibold text-muted-foreground">
+                {pct} % de respuestas correctas
+              </p>
+              {diferencia !== null && (
+                <p
+                  className={`flex items-center gap-1.5 text-sm font-bold ${
+                    diferencia >= 0 ? "text-success" : "text-destructive"
+                  }`}
+                >
+                  {diferencia >= 0 ? (
+                    <TrendingUp className="h-4 w-4" aria-hidden="true" />
+                  ) : (
+                    <TrendingDown className="h-4 w-4" aria-hidden="true" />
+                  )}
+                  {diferencia === 0
+                    ? "Igual que tu ensayo anterior"
+                    : `${diferencia > 0 ? "+" : ""}${diferencia} puntos respecto al anterior`}
+                </p>
               )}
-              {diferencia === 0
-                ? "Igual que tu ensayo anterior"
-                : `${diferencia > 0 ? "+" : ""}${diferencia} puntos respecto al anterior`}
-            </p>
-          )}
+            </div>
+          </div>
 
-          <dl className="grid grid-cols-3 gap-3">
+          <div className="rounded-xl bg-surface px-4 py-3.5">
+            <div className="flex items-end justify-between gap-3">
+              <div>
+                <p className="text-xs text-muted-foreground">Puntaje estimado</p>
+                <p className="text-3xl font-extrabold tabular-nums leading-tight">
+                  {estimado.puntaje.toFixed(2).replace(".", ",")}
+                </p>
+              </div>
+              <span className="rounded-full bg-highlight-soft px-3 py-1 text-sm font-bold text-highlight">
+                Categoría {estimado.categoria}
+              </span>
+            </div>
+            <div className="mt-3 h-2 overflow-hidden rounded-full bg-border" aria-hidden="true">
+              <div
+                className="h-full rounded-full bg-highlight"
+                style={{
+                  width: `${Math.min(100, Math.max(2, ((estimado.puntaje - 1) / 6) * 100))}%`,
+                }}
+              />
+            </div>
+            <div
+              className="mt-1 flex justify-between text-xs font-semibold text-muted-foreground"
+              aria-hidden="true"
+            >
+              <span>1,0</span>
+              <span>7,0</span>
+            </div>
+          </div>
+
+          <dl className="grid grid-cols-3 gap-2.5">
             {[
+              { t: "Correctas", v: String(correctas), c: "burbuja-ok" },
+              { t: "Incorrectas", v: String(incorrectas), c: "burbuja-mal" },
               {
-                t: "Puntaje estimado",
-                v: estimado.puntaje.toFixed(2).replace(".", ","),
-                s: `Categoría ${estimado.categoria}`,
+                t: "En blanco",
+                v: String(enBlanco),
+                c: "border-2 border-dashed border-input",
               },
-              { t: "Incorrectas", v: String(incorrectas), s: null },
-              { t: "En blanco", v: String(enBlanco), s: null },
             ].map((k) => (
-              <div key={k.t} className="rounded-xl bg-surface px-3.5 py-3">
-                <dt className="text-xs text-muted-foreground">{k.t}</dt>
-                <dd className="text-2xl font-extrabold tabular-nums leading-tight">{k.v}</dd>
-                {k.s && <p className="text-xs font-semibold text-muted-foreground">{k.s}</p>}
+              <div key={k.t} className="rounded-xl bg-surface px-3 py-2.5">
+                <dt className="flex items-center gap-2 text-xs text-muted-foreground">
+                  <span className={`h-3 w-3 shrink-0 rounded-full ${k.c}`} aria-hidden="true" />
+                  {k.t}
+                </dt>
+                <dd className="mt-0.5 text-2xl font-extrabold tabular-nums leading-tight">{k.v}</dd>
               </div>
             ))}
           </dl>
@@ -1237,11 +1299,19 @@ function Resultados({
           )}
 
           {riesgo.length > 0 && (
-            <p className="text-sm leading-6 text-muted-foreground">
-              Refuerza primero:{" "}
-              <strong className="text-foreground">{riesgo.map((a) => a.nombre).join(" y ")}</strong>
-              .
-            </p>
+            <div className="rounded-xl bg-rose px-4 py-3.5 text-rose-ink">
+              <p className="text-sm font-bold">Refuerza primero</p>
+              <ul className="mt-2 flex flex-wrap gap-2">
+                {riesgo.map((a) => (
+                  <li
+                    key={a.id}
+                    className="rounded-full bg-card/70 px-3 py-1 text-sm font-semibold text-foreground"
+                  >
+                    {a.nombre}
+                  </li>
+                ))}
+              </ul>
+            </div>
           )}
         </div>
 
@@ -1274,13 +1344,13 @@ function Resultados({
         </div>
 
         <div className="space-y-2.5 lg:col-start-1 lg:row-start-2">
-          <div className="grid gap-2.5 sm:grid-cols-2">
-            <Button variant="highlight" className="h-11 text-sm font-bold" onClick={alSiguiente}>
+          <div className="grid gap-2.5">
+            <Button variant="highlight" className="h-12 text-base font-bold" onClick={alSiguiente}>
               <RotateCcw /> Rendir otro ensayo de 60 mixto
             </Button>
             <Button
               variant="outline"
-              className="h-11 text-sm"
+              className="h-11 text-sm font-semibold"
               disabled={errores.length === 0}
               onClick={() => abrirRevision(errores[0]!.i, true)}
             >
