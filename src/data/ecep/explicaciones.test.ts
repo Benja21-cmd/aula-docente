@@ -928,6 +928,22 @@ describe("Cobertura Programación TP", () => {
   });
 });
 
+describe("Cobertura Servicios de Turismo TP", () => {
+  const ids = new Set(Object.values(explicacionesServiciosTurismo).flatMap((m) => Object.keys(m)));
+  const preguntas = bancoServiciosTurismo as { id: string; m: string; s?: string; o?: string[] }[];
+
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(preguntas.filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual([]);
+  });
+
+  it("enunciado y alternativas en texto salvo las de imagen completa", () => {
+    const mal = preguntas.filter((q) =>
+      q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
+    );
+    expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
 describe("Cobertura Muebles y Terminaciones en Madera TP", () => {
   const ids = new Set(Object.values(explicacionesMuebles).flatMap((m) => Object.keys(m)));
   const preguntas = bancoMuebles as { id: string; m: string; s?: string; o?: string[] }[];
