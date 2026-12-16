@@ -4122,9 +4122,9 @@
     "c": 0,
     "img": ["/ecep/eb-construccion-tp/q/2021-20.webp"],
     "v": "ok",
-    "s": "Se está realizando una excavación en zanja de 2 m de profundidad para una instalación de tuberías\nsubterráneas. El terreno a excavar es inestable y con baja cohesión, lo que provoca un accidente,\ncomo se muestra en la siguiente imagen:\nWAN= O Ay\nny\nE\n7 MEL 5\n7\nSS A >\ny) E",
+    "s": "Se está realizando una excavación en zanja de 2 m de profundidad para una instalación de tuberías\nsubterráneas. El terreno a excavar es inestable y con baja cohesión, lo que provoca un accidente,\ncomo se muestra en la siguiente imagen:\n¿Qué técnica pudo haberse utilizado para prevenir el accidente presentado en la imagen?",
     "o": [
-      "RA ¿Qué técnica pudo haberse utilizado para prevenir el accidente presentado en la imagen? Entibación.",
+      "Entibación.",
       "Muro berlinés.",
       "Pilas de socalzado.",
       "Una barrera de shotcrete."
@@ -4169,7 +4169,7 @@
     "c": 0,
     "img": ["/ecep/eb-construccion-tp/q/2021-23.webp"],
     "v": "ok",
-    "s": "Observe las siguientes imágenes, que corresponden a dos vistas de una falla ocurrida en el encuentro\nentre una losa y un pilar, ambos de hormigón armado.\nh\nEs\nENEE\nLAA sección\nee\nplanta\n¿A qué falla corresponde la observada en las imágenes presentadas?",
+    "s": "Observe las siguientes imágenes, que corresponden a dos vistas (sección y planta) de una falla ocurrida en el encuentro\nentre una losa y un pilar, ambos de hormigón armado.\n¿A qué falla corresponde la observada en las imágenes presentadas?",
     "o": [
       "Punzonamiento.",
       "Nidos de piedra.",
@@ -4422,10 +4422,10 @@
     "c": 0,
     "img": ["/ecep/eb-construccion-tp/q/2021-40.webp"],
     "v": "ok",
-    "s": "Un muro interior construido con albañilería estucada, pasta muro y pintura látex, a dos meses de\nejecutado, presenta un craquelado en forma de fisuras, como el que se muestra en la siguiente\nimagen:\nPr , A o]\nno >. Xx\nE ] AA",
+    "s": "Un muro interior construido con albañilería estucada, pasta muro y pintura látex, a dos meses de\nejecutado, presenta un craquelado en forma de fisuras, como el que se muestra en la siguiente\nimagen:\n¿Cuál es la causa más probable del problema que se muestra en la imagen?",
     "o": [
-      "j e LaS /  Curado deficiente del estuco.",
-      "AS p y ¿ Ne DAS y A A ¿Cuál es la causa más probable del problema que se muestra en la imagen? Baja dosis de cemento en el estuco.",
+      "Curado deficiente del estuco.",
+      "Baja dosis de cemento en el estuco.",
       "Poco espesor en la capa de pasta muro.",
       "Envejecimiento prematuro de la pintura."
     ],
@@ -4457,10 +4457,10 @@
     "c": 3,
     "img": ["/ecep/eb-construccion-tp/q/2021-42.webp"],
     "v": "ok",
-    "s": "Observe el siguiente plano, que incluye la información para la instalación de pilastras en la obra.\n2,0 0,9 1,2 1,4 1,3\na a\nY [A S\nO,\nSL Po.\n2 | |\no\nMn =\nO, =\nLs\nSl S\nmm o\n== io",
+    "s": "Observe el siguiente plano, que incluye la información para la instalación de pilastras en la obra.\nCaracterísticas: pilastras de 3 m; altura de puerta: 2 m.\n¿Cuántas pilastras se requieren?",
     "o": [
-      "o 10 |10 | 15 ,09, 16 ,08 Características: n Pilastras de 3 m 5 pilastras.",
-      "Altura de puerta: 2 m ¿Cuántas pilastras se requieren? 6 pilastras.",
+      "5 pilastras.",
+      "6 pilastras.",
       "8 pilastras.",
       "10 pilastras."
     ],

@@ -1213,6 +1213,16 @@
     "v": "ok"
   },
   {
+    "id": "tme-2018-45",
+    "y": 2018,
+    "n": 45,
+    "a": "procesamiento-oxidos",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2018-45.webp"],
+    "v": "ok"
+  },
+  {
     "id": "tme-2018-46",
     "y": 2018,
     "n": 46,
@@ -3299,6 +3309,16 @@
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2021-36.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "tme-2021-37",
+    "y": 2021,
+    "n": 37,
+    "a": "conminucion",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2021-37.webp"],
     "v": "ok"
   },
   {

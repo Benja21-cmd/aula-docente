@@ -306,7 +306,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
-    resumen: { preguntas: 398, desde: 2017, hasta: 2024, ejes: 7 },
+    resumen: { preguntas: 400, desde: 2017, hasta: 2024, ejes: 7 },
   },
   {
     id: "refrigeracion-climatizacion-tp",
