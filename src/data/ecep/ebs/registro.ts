@@ -128,9 +128,9 @@ export const EBS: EbsInfo[] = [
     id: "agropecuaria-vitivinicola-tp",
     slug: "agropecuaria-vitivinicola-tp",
     prefijo: "agvi",
-    explicaciones: false,
+    explicaciones: true,
     avisoPruebas:
-      "Están cargadas todas las pruebas disponibles de esta especialidad: 2017 a 2024. La prueba de 2023 tiene solo 42 preguntas oficiales (no 60). Faltan las explicaciones paso a paso, que se agregarán más adelante.",
+      "Están cargadas todas las pruebas disponibles de esta especialidad: 2017 a 2024. La prueba de 2023 tiene solo 42 preguntas oficiales (no 60).",
   },
   {
     id: "agropecuaria-pecuaria-tp",
