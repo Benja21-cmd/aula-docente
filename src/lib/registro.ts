@@ -1,3 +1,4 @@
+import { evento } from "@/lib/analitica";
 import { useSyncExternalStore } from "react";
 
 /**
@@ -191,6 +192,7 @@ export async function enviarRegistro(r: Registro): Promise<boolean> {
         consentimiento: "sí",
       }),
     });
+    evento("registro_enviado", { origen: r.origen, esp: r.especialidad });
     return true;
   } catch {
     return false;

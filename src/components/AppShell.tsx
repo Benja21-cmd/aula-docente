@@ -23,6 +23,7 @@ import {
 import { useEffect, useState, type ReactNode } from "react";
 import { BotonCompartir } from "@/components/Compartir";
 import { Llama } from "@/components/Llama";
+import { vistaPagina } from "@/lib/analitica";
 import { Logo, LogoCompleto } from "@/components/Logo";
 import { InvitacionAutomatica, RegistroGlobal } from "@/components/Registro";
 import {
@@ -676,6 +677,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   const enPractica = pathname.startsWith("/practicar");
   const guardia = useGuardia();
   const sinEleccion = useSinEleccion();
+  useEffect(() => vistaPagina(pathname), [pathname]);
   // Sin especialidad elegida, las páginas que dependen de ella no se abren.
   const bloqueada = sinEleccion && RUTAS_CON_ESPECIALIDAD.some((r) => pathname.startsWith(r));
 

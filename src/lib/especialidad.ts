@@ -1,3 +1,4 @@
+import { evento } from "@/lib/analitica";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { useRouterState } from "@tanstack/react-router";
 import {
@@ -37,6 +38,7 @@ export function elegirEspecialidad(id: string) {
     // Sin almacenamiento disponible: la elección vale solo mientras el enlace la lleve.
   }
   oyentes.forEach((f) => f());
+  evento("especialidad_elegida", { esp: id });
 }
 
 const valida = (id: string | null | undefined) => (id && getSpecialty(id) ? id : undefined);

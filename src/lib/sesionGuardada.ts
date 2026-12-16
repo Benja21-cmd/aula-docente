@@ -1,3 +1,4 @@
+import { evento } from "@/lib/analitica";
 /**
  * Un ensayo o una ronda de práctica en curso se guarda en este dispositivo a medida que avanza.
  * Si la pestaña se cierra, el celular recarga la página o se corta el internet, al volver se
@@ -143,6 +144,11 @@ function leerUltimas(): Record<string, UltimaRonda> {
 }
 
 export function guardarUltimaRonda(r: UltimaRonda) {
+  evento("practica_terminada", {
+    esp: r.esp,
+    preguntas: r.resultados.length,
+    aciertos: r.resultados.filter((x) => x.ok).length,
+  });
   try {
     localStorage.setItem(
       CLAVE_ULTIMA,

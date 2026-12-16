@@ -1,3 +1,4 @@
+import { evento } from "@/lib/analitica";
 import { useSyncExternalStore } from "react";
 import type { AreaId } from "@/data/ecep/areas";
 import { PILOT_ID } from "@/data/specialties";
@@ -155,6 +156,7 @@ export function registrarRespuesta(
     xp: estado.xp + ganado,
     dias: conDia(estado),
   });
+  evento("pregunta_respondida", { ok, repaso: !!previo && !previo.ok });
   return ganado;
 }
 
@@ -174,6 +176,15 @@ export function guardarEnsayo(e: Omit<EnsayoGuardado, "id" | "fecha">): number {
     ensayos: [{ ...e, id: crypto.randomUUID(), fecha: Date.now() }, ...estado.ensayos].slice(0, 30),
     xp: estado.xp + xp,
     dias: conDia(estado),
+  });
+  evento("ensayo_terminado", {
+    esp: e.esp ?? "logistica",
+    tipo: e.tipo ?? "anio",
+    anio: String(e.anio),
+    total: e.total,
+    correctas: e.correctas,
+    pct: e.total ? Math.round((e.correctas / e.total) * 100) : 0,
+    segundos: e.segundos,
   });
   return xp;
 }

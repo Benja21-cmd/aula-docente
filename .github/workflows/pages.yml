@@ -40,6 +40,9 @@ jobs:
           SITE_BASE: /aula-docente/
           # Dirección donde se reciben los registros (Variables del repositorio > REGISTRO_URL). Vacía = registro oculto.
           VITE_REGISTRO_URL: ${{ vars.REGISTRO_URL || secrets.REGISTRO_URL }}
+          # Analítica (Variables del repositorio > POSTHOG_KEY). Vacía = sin analítica.
+          VITE_POSTHOG_KEY: ${{ vars.POSTHOG_KEY }}
+          VITE_POSTHOG_HOST: ${{ vars.POSTHOG_HOST }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

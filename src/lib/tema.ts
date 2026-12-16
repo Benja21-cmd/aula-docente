@@ -1,3 +1,4 @@
+import { evento } from "@/lib/analitica";
 import { useEffect, useState } from "react";
 
 /** Modo claro u oscuro. Se guarda en este navegador; sin elección, la página es clara. */
@@ -28,6 +29,7 @@ export function useTema() {
       }),
     );
     setOscuro(siguiente);
+    evento("tema_cambiado", { oscuro: siguiente });
     try {
       localStorage.setItem(CLAVE_TEMA, siguiente ? "oscuro" : "claro");
     } catch {

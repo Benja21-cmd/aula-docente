@@ -1,4 +1,5 @@
 import { createFileRoute, Link, useBlocker } from "@tanstack/react-router";
+import { evento } from "@/lib/analitica";
 import { useMarcarExamen } from "@/lib/modoExamen";
 import { useHidratado } from "@/hooks/use-hidratado";
 import {
@@ -669,6 +670,10 @@ function Rindiendo({
 }) {
   const total = preguntas.length * SEGUNDOS_POR_PREGUNTA;
   useMarcarExamen();
+  useEffect(() => {
+    evento("ensayo_iniciado", { esp, preguntas: preguntas.length, retomado: !!reanudar });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   // Un ensayo retomado conserva su hora de término: el reloj siguió corriendo mientras estuvo cerrado.
   const fin = useRef(reanudar?.fin ?? Date.now() + total * 1000);
   const [restante, setRestante] = useState(() => (reanudar ? segundosRestantes(reanudar) : total));

@@ -1,3 +1,4 @@
+import { evento } from "@/lib/analitica";
 import { BASE_ROUTER } from "@/lib/base";
 
 export const TEXTO_SITIO =
@@ -21,6 +22,7 @@ export async function copiar(texto: string): Promise<boolean> {
 /** Para el menú del celular: abre el compartir del sistema y, si no existe, copia el enlace. */
 export async function compartirDesdeCelular(): Promise<"compartido" | "copiado" | "nada"> {
   const url = enlaceDelSitio();
+  evento("compartir_sitio");
   try {
     if (typeof navigator.share === "function") {
       await navigator.share({ title: "DeProfe!", text: TEXTO_SITIO, url });
