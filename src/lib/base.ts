@@ -27,3 +27,14 @@ export function htmlConBase(html: string): string {
 
 /** Prefijo para el enrutador (vacío en la raíz). */
 export const BASE_ROUTER = BASE || "/";
+
+/**
+ * Dirección pública del sitio, con su prefijo (VITE_SITE_URL; en el dominio propio es "https://www.deprofe.cl").
+ * Las vistas previas al compartir (WhatsApp, X) exigen una dirección completa para la imagen.
+ */
+const SITIO_PUBLICO = (
+  import.meta.env["VITE_SITE_URL"] || "https://benja21-cmd.github.io/aula-docente"
+).replace(/\/$/, "");
+
+/** Imagen (1200 × 630) que aparece al compartir el enlace de la portada. */
+export const IMAGEN_COMPARTIR = `${SITIO_PUBLICO}/og/deprofe-ecep-2026.jpg`;

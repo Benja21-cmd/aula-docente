@@ -42,6 +42,8 @@ jobs:
           VITE_REGISTRO_URL: ${{ vars.REGISTRO_URL || secrets.REGISTRO_URL }}
           # Analítica (Variables del repositorio > POSTHOG_KEY). Vacía = sin analítica.
           VITE_POSTHOG_KEY: ${{ vars.POSTHOG_KEY || secrets.POSTHOG_KEY }}
+          # Dirección pública del sitio, para la imagen al compartir (Variables > SITE_URL). Con dominio: https://www.deprofe.cl
+          VITE_SITE_URL: ${{ vars.SITE_URL }}
           VITE_POSTHOG_HOST: ${{ vars.POSTHOG_HOST || secrets.POSTHOG_HOST }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

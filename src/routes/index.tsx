@@ -1,3 +1,4 @@
+import { IMAGEN_COMPARTIR } from "@/lib/base";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import {
   ArrowRight,
@@ -44,7 +45,11 @@ export const Route = createFileRoute("/")({
           "Preguntas reales de la Evaluación de Conocimientos Específicos y Pedagógicos, con corrección inmediata.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: IMAGEN_COMPARTIR },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: IMAGEN_COMPARTIR },
     ],
   }),
   component: Index,

@@ -1,8 +1,26 @@
 import { evento } from "@/lib/analitica";
 import { BASE_ROUTER } from "@/lib/base";
 
-export const TEXTO_SITIO =
-  "Estoy practicando para la ECEP con DeProfe!: preguntas reales de pruebas anteriores.";
+/**
+ * Mensaje al compartir el sitio. En WhatsApp los asteriscos ponen el texto en negrita; en las demás
+ * redes (X, etc.) se muestra la versión sin asteriscos.
+ */
+const LINEAS_MENSAJE = [
+  "Estoy practicando la *ECEP 2026* con *DeProfe!* 🚀",
+  "📚 Preguntas reales de *todas las pruebas anteriores, 100% gratis*.",
+  "¡Practiquemos juntos y lleguemos mejor preparados! 💪",
+];
+
+/** Mensaje con negritas de WhatsApp, sin el enlace. */
+export const TEXTO_SITIO_WHATSAPP = LINEAS_MENSAJE.join("\n\n");
+
+/** Mensaje sin formato, sin el enlace. */
+export const TEXTO_SITIO = TEXTO_SITIO_WHATSAPP.replaceAll("*", "");
+
+/** Mensaje completo para WhatsApp, con el enlace al final. */
+export function mensajeWhatsApp(enlace: string): string {
+  return `${TEXTO_SITIO_WHATSAPP}\n\n👉 ${enlace}`;
+}
 
 /** Dirección del sitio (no la de la pantalla en que estás): es lo que tiene sentido pasar a otra persona. */
 export function enlaceDelSitio(): string {
@@ -25,7 +43,7 @@ export async function compartirDesdeCelular(): Promise<"compartido" | "copiado" 
   evento("compartir_sitio");
   try {
     if (typeof navigator.share === "function") {
-      await navigator.share({ title: "DeProfe!", text: TEXTO_SITIO, url });
+      await navigator.share({ title: "DeProfe!", text: TEXTO_SITIO_WHATSAPP, url });
       return "compartido";
     }
   } catch {
