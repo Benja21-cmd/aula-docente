@@ -1572,7 +1572,7 @@
     "n": 47,
     "a": "algoritmos-poo",
     "m": "h",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2018-47.webp"],
     "s": "¿Cuál es el tipo de desechos que deben ser identificados con el símbolo anterior?",
     "o": [
@@ -1582,7 +1582,8 @@
       "Residuos radiactivos de baja intensidad."
     ],
     "ie": ["/ecep/eb-programacion-tp/f/2018-47.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el símbolo mostrado es el de riesgo biológico (biohazard), que identifica residuos biológicos infecciosos, por lo que la alternativa correcta es la C, no la D de la planilla oficial."
   },
   {
     "id": "tpr-2018-48",
