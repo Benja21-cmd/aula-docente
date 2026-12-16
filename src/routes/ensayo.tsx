@@ -523,11 +523,6 @@ function Portada({
                       "ambar",
                     ),
                   )}
-                {c.avisoPruebas && (
-                  <p className="px-1 pt-1 text-sm leading-6 text-muted-foreground">
-                    {c.avisoPruebas}
-                  </p>
-                )}
               </div>
             </div>
           </div>
@@ -1238,8 +1233,8 @@ function Resultados({
             </div>
           </div>
 
-          <div className="rounded-xl bg-surface px-4 py-3.5">
-            <div className="flex items-end justify-between gap-3">
+          <div className="rounded-xl bg-surface">
+            <div className="flex items-center justify-between gap-3 px-4 py-3">
               <div>
                 <p className="text-xs text-muted-foreground">Puntaje estimado</p>
                 <p className="text-3xl font-extrabold tabular-nums leading-tight">
@@ -1250,40 +1245,27 @@ function Resultados({
                 Categoría {estimado.categoria}
               </span>
             </div>
-            <div className="mt-3 h-2 overflow-hidden rounded-full bg-border" aria-hidden="true">
-              <div
-                className="h-full rounded-full bg-highlight"
-                style={{
-                  width: `${Math.min(100, Math.max(2, ((estimado.puntaje - 1) / 6) * 100))}%`,
-                }}
-              />
-            </div>
-            <div
-              className="mt-1 flex justify-between text-xs font-semibold text-muted-foreground"
-              aria-hidden="true"
-            >
-              <span>1,0</span>
-              <span>7,0</span>
-            </div>
+            <dl className="grid grid-cols-3 divide-x divide-border border-t border-border">
+              {[
+                { t: "Correctas", v: String(correctas), c: "burbuja-ok" },
+                { t: "Incorrectas", v: String(incorrectas), c: "burbuja-mal" },
+                { t: "En blanco", v: String(enBlanco), c: "border-2 border-dashed border-input" },
+              ].map((k) => (
+                <div key={k.t} className="px-3 py-2.5 text-center">
+                  <dd className="flex items-center justify-center gap-1.5 text-xl font-extrabold tabular-nums leading-tight">
+                    <span
+                      className={`h-2.5 w-2.5 shrink-0 rounded-full ${k.c}`}
+                      aria-hidden="true"
+                    />
+                    {k.v}
+                  </dd>
+                  <dt className="whitespace-nowrap text-xs font-semibold text-muted-foreground">
+                    {k.t}
+                  </dt>
+                </div>
+              ))}
+            </dl>
           </div>
-
-          <dl className="grid grid-cols-3 gap-2">
-            {[
-              { t: "Correctas", v: String(correctas), c: "burbuja-ok" },
-              { t: "Incorrectas", v: String(incorrectas), c: "burbuja-mal" },
-              { t: "En blanco", v: String(enBlanco), c: "border-2 border-dashed border-input" },
-            ].map((k) => (
-              <div key={k.t} className="rounded-xl bg-surface px-3 py-2.5">
-                <dd className="flex items-center gap-2 text-2xl font-extrabold tabular-nums leading-tight">
-                  <span className={`h-3 w-3 shrink-0 rounded-full ${k.c}`} aria-hidden="true" />
-                  {k.v}
-                </dd>
-                <dt className="mt-0.5 whitespace-nowrap text-xs font-semibold text-muted-foreground">
-                  {k.t}
-                </dt>
-              </div>
-            ))}
-          </dl>
 
           {vista?.aproximado && (
             <p className="rounded-xl bg-surface px-3.5 py-3 text-sm leading-6 text-muted-foreground">
@@ -1309,7 +1291,7 @@ function Resultados({
           )}
         </div>
 
-        <div className="space-y-4 rounded-2xl bg-surface p-4 sm:p-6 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:w-full lg:max-w-[34rem] lg:justify-self-center lg:self-center">
+        <div className="space-y-4 rounded-2xl bg-surface p-4 sm:p-6 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:w-full lg:max-w-[34rem] lg:justify-self-center lg:self-start">
           <HojaRespuestas
             marcas={marcasHoja}
             animar
@@ -1390,9 +1372,6 @@ function Resultados({
                     </Button>
                   ))}
               </div>
-              {c.avisoPruebas && (
-                <p className="text-sm leading-6 text-muted-foreground">{c.avisoPruebas}</p>
-              )}
             </div>
           )}
           <div className="flex flex-wrap items-center gap-x-7 gap-y-3 pt-1 text-base font-semibold">
