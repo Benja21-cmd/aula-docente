@@ -61,6 +61,50 @@ function Visor({ src, alt, onCerrar }: { src: string; alt: string; onCerrar: () 
 }
 
 /**
+ * Imagen de la pregunta: carga prioritaria, fondo con altura reservada mientras llega y botón de
+ * reintento si la conexión falla, para que no parezca que la imagen no cargó.
+ */
+function ImagenPregunta({ src, alt }: { src: string; alt: string }) {
+  const [estado, setEstado] = useState<"carga" | "lista" | "error">("carga");
+  const [intento, setIntento] = useState(0);
+  useEffect(() => {
+    setEstado("carga");
+    setIntento(0);
+  }, [src]);
+  return (
+    <span className="relative block">
+      {estado !== "lista" && (
+        <span
+          className={`flex min-h-48 w-full items-center justify-center rounded border border-border bg-muted/40 px-3 text-center text-sm text-muted-foreground ${estado === "carga" ? "animate-pulse" : ""}`}
+        >
+          {estado === "carga"
+            ? "Cargando imagen…"
+            : "No se pudo cargar la imagen. Revisa tu conexión y recarga la página."}
+        </span>
+      )}
+      <img
+        key={intento}
+        src={intento ? `${src}?r=${intento}` : src}
+        alt={alt}
+        loading="eager"
+        decoding="async"
+        fetchPriority="high"
+        onLoad={() => setEstado("lista")}
+        onError={() => {
+          if (intento < 3) setTimeout(() => setIntento((n) => n + 1), 1500);
+          else setEstado("error");
+        }}
+        className={
+          estado === "lista"
+            ? "mx-auto h-auto max-h-[70vh] w-full rounded border border-border bg-white object-contain lg:max-h-[60vh] lg:w-auto lg:max-w-full"
+            : "absolute h-0 w-0 opacity-0"
+        }
+      />
+    </span>
+  );
+}
+
+/**
  * Texto de contexto del enunciado: párrafos en serif, más sobrios que la pregunta. Las líneas con
  * formato propio (fuentes, títulos, listas) se dibujan aparte; ver LINEA_ESPECIAL.
  */
@@ -217,13 +261,7 @@ export function PreguntaCard({
         aria-label="Ampliar imagen de la pregunta"
         className="group block w-full cursor-zoom-in lg:mx-auto lg:w-fit lg:max-w-full"
       >
-        <img
-          src={conBase(src)}
-          alt={alt}
-          loading="lazy"
-          decoding="async"
-          className="mx-auto h-auto max-h-[70vh] w-full rounded border border-border bg-white object-contain lg:max-h-[60vh] lg:w-auto lg:max-w-full"
-        />
+        <ImagenPregunta src={conBase(src)} alt={alt} />
         <span className="mt-1.5 flex items-center justify-end gap-1.5 text-xs font-semibold text-muted-foreground group-hover:text-foreground">
           <Search className="h-3.5 w-3.5" aria-hidden="true" /> Toca para ampliar
         </span>
