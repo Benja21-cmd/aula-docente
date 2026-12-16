@@ -15,7 +15,7 @@ import {
   Settings2,
   Sun,
   UserRound,
-  Clock,
+  Pencil,
   Timer,
   TrendingUp,
   Zap,
@@ -58,7 +58,7 @@ import { abrirRegistro, diasHasta, useRegistro, useRegistroActivo } from "@/lib/
 const PRINCIPALES = [
   { to: "/" as const, label: "Resumen", icon: LayoutDashboard },
   { to: "/biblioteca" as const, label: "Estudiar", icon: BookOpen },
-  { to: "/practicar" as const, label: "Practicar", icon: Clock },
+  { to: "/practicar" as const, label: "Practicar", icon: Pencil },
   { to: "/ensayo" as const, label: "Ensayo", icon: Timer },
   { to: "/progreso" as const, label: "Progreso", icon: TrendingUp },
 ];
@@ -527,7 +527,7 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
               onClick={guardia}
               className="flex h-9 items-center gap-2 whitespace-nowrap rounded-lg bg-highlight px-4 text-sm font-bold text-highlight-foreground transition-colors hover:bg-highlight/90"
             >
-              <Clock className="h-4 w-4" aria-hidden="true" />
+              <Pencil className="h-4 w-4" aria-hidden="true" />
               Practicar ahora
             </Link>
             <MenuMas />
