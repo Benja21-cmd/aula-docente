@@ -132,7 +132,7 @@ function Niveles() {
         <label className="relative block w-full sm:max-w-md">
           <span className="sr-only">Buscar tu especialidad en todos los niveles</span>
           <Search
-            className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground"
+            className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-highlight"
             aria-hidden="true"
           />
           <input
@@ -140,7 +140,7 @@ function Niveles() {
             value={busca}
             onChange={(e) => setBusca(e.target.value)}
             placeholder="Buscar especialidad (ej. electricidad, enfermería)"
-            className="h-12 w-full rounded-xl border border-border bg-card pl-10 pr-3 text-base outline-none focus-visible:border-highlight focus-visible:ring-2 focus-visible:ring-highlight/30"
+            className="h-12 w-full rounded-xl border-2 border-highlight/40 bg-highlight-soft pl-12 pr-4 text-base font-semibold text-foreground outline-none placeholder:font-medium placeholder:text-highlight/70 hover:border-highlight focus-visible:border-highlight focus-visible:bg-card focus-visible:ring-2 focus-visible:ring-highlight/30"
           />
         </label>
         {q &&
@@ -338,10 +338,10 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
             Elige tu especialidad
           </h2>
           {disponibles.length > 3 && (
-            <label className="relative block w-full sm:w-64">
+            <label className="relative block w-full sm:w-80">
               <span className="sr-only">Buscar tu especialidad</span>
               <Search
-                className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground"
+                className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-highlight"
                 aria-hidden="true"
               />
               <input
@@ -349,7 +349,7 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
                 value={buscaEsp}
                 onChange={(e) => setBuscaEsp(e.target.value)}
                 placeholder="Buscar especialidad"
-                className="h-10 w-full rounded-xl border border-border bg-card pl-10 pr-3 text-sm outline-none focus-visible:border-highlight focus-visible:ring-2 focus-visible:ring-highlight/30"
+                className="h-12 w-full rounded-xl border-2 border-highlight/40 bg-highlight-soft pl-12 pr-4 text-base font-semibold text-foreground outline-none placeholder:font-medium placeholder:text-highlight/70 hover:border-highlight focus-visible:border-highlight focus-visible:bg-card focus-visible:ring-2 focus-visible:ring-highlight/30"
               />
             </label>
           )}
@@ -426,10 +426,10 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
               Próximamente
             </h2>
             {conBuscador && (
-              <label className="relative block w-full sm:w-64">
+              <label className="relative block w-full sm:w-80">
                 <span className="sr-only">Buscar entre las que llegan pronto</span>
                 <Search
-                  className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground"
+                  className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-highlight"
                   aria-hidden="true"
                 />
                 <input
@@ -437,7 +437,7 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
                   value={busca}
                   onChange={(e) => setBusca(e.target.value)}
                   placeholder="Buscar"
-                  className="h-10 w-full rounded-xl border border-border bg-card pl-10 pr-3 text-sm outline-none focus-visible:border-highlight focus-visible:ring-2 focus-visible:ring-highlight/30"
+                  className="h-12 w-full rounded-xl border-2 border-highlight/40 bg-highlight-soft pl-12 pr-4 text-base font-semibold text-foreground outline-none placeholder:font-medium placeholder:text-highlight/70 hover:border-highlight focus-visible:border-highlight focus-visible:bg-card focus-visible:ring-2 focus-visible:ring-highlight/30"
                 />
               </label>
             )}
