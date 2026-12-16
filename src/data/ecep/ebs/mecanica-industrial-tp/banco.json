@@ -413,9 +413,9 @@
     "v": "ok",
     "s": "¿Cuáles son las herramientas que deben usarse para realizar los procesos de mecanizado presentes en las partes A, B y C de la figura adjunta?",
     "o": [
-      "Tronzadora recta - Punzón -  Disco de sierra.",
+      "Tronzadora recta - Punzón - Disco de sierra.",
       "Tronzadora cilíndrica – Punzón – Fresa modular.",
-      "Fresa de punta  – Broca – Herramienta de forma.",
+      "Fresa de punta – Broca – Herramienta de forma.",
       "Herramienta de ranurando – Broca – Fresa de disco."
     ],
     "ie": ["/ecep/eb-mecanica-industrial-tp/f/2017-27.webp"],
@@ -612,7 +612,7 @@
     "c": 3,
     "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-40.webp"],
     "v": "ok",
-    "s": "Lea el siguiente caso y responda.\nUn sistema industrial necesita trabajar óptimamente bajo condiciones de operación que requieren una presión de 150 [bar]. Sumado a ello,  se debe diseñar un sistema de fluidos capaz de trabajar correctamente bajo este contexto.\n¿Cuál es el sistema de fluidos más adecuado para la aplicación indicada?",
+    "s": "Lea el siguiente caso y responda.\nUn sistema industrial necesita trabajar óptimamente bajo condiciones de operación que requieren una presión de 150 [bar]. Sumado a ello, se debe diseñar un sistema de fluidos capaz de trabajar correctamente bajo este contexto.\n¿Cuál es el sistema de fluidos más adecuado para la aplicación indicada?",
     "o": ["Hidráulico.", "Mecánico.", "Neumático.", "Oleohidráulico."]
   },
   {
@@ -648,7 +648,7 @@
     "c": 1,
     "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-43.webp"],
     "v": "ok",
-    "s": "Fuente: SKF (2005).\nEn el análisis de una falla de un motor eléctrico se evidencia un fenómeno en los rodamientos de este componente, el cual se encuentra representado en la figura anterior.\nSegún este contexto,  ¿a qué tipo de falla corresponde?",
+    "s": "Fuente: SKF (2005).\nEn el análisis de una falla de un motor eléctrico se evidencia un fenómeno en los rodamientos de este componente, el cual se encuentra representado en la figura anterior.\nSegún este contexto, ¿a qué tipo de falla corresponde?",
     "o": [
       "Fatiga de material.",
       "Descarga eléctrica.",
@@ -667,7 +667,7 @@
     "c": 2,
     "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-44.webp"],
     "v": "ok",
-    "s": "Un sistema de transmisión simple de banda –  polea presenta las siguientes características:\nLa polea motriz tiene un diámetro de 100 [mm] y la polea conducida tiene un diámetro de 500 [mm], sumado a ello,  el motor gira a una velocidad de 1000 [rpm].\n¿Cuál es el estado operacional de la polea sí la medición realizada con el tacómetro está girando a 450 [rpm]?",
+    "s": "Un sistema de transmisión simple de banda – polea presenta las siguientes características:\nLa polea motriz tiene un diámetro de 100 [mm] y la polea conducida tiene un diámetro de 500 [mm], sumado a ello, el motor gira a una velocidad de 1000 [rpm].\n¿Cuál es el estado operacional de la polea sí la medición realizada con el tacómetro está girando a 450 [rpm]?",
     "o": ["Floja.", "Rayada.", "Desgastada.", "Desbalanceada."]
   },
   {
@@ -682,7 +682,7 @@
     "s": "¿Cuál de las siguientes opciones representa la aplicación del procedimiento?",
     "o": ["1.", "2.", "3.", "4."],
     "ie": ["/ecep/eb-mecanica-industrial-tp/f/2017-45.webp"],
-    "pre": "Lea el siguiente caso y responda.\nSe requiere realizar la siguiente unión de dos placas (piezas).\n1.\t Soldadura del tipo arco manual con electrodo revestido.\n2.\t Preparación de la junta.\n3.\t Tipo intermitente – alternada en ambos lados.\n4.\t La ejecución se debe realizar en taller, en ningún caso en terreno."
+    "pre": "Lea el siguiente caso y responda.\nSe requiere realizar la siguiente unión de dos placas (piezas).\n1. Soldadura del tipo arco manual con electrodo revestido.\n2. Preparación de la junta.\n3. Tipo intermitente – alternada en ambos lados.\n4. La ejecución se debe realizar en taller, en ningún caso en terreno."
   },
   {
     "id": "mei-2017-46",
@@ -739,7 +739,7 @@
       "Realiza mantención de una estación monousuario para potenciar su rendimiento de acuerdo a re- querimientos de usabilidad, manuales técnicos y normativa vigente.",
       "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
       "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes  tipos de costura, con máquina recta industrial  y  máquinas industriales es- peciales."
+      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales es- peciales."
     ],
     "g": "mei-r2017-49",
     "rep": [2017, 2018, 2019]
@@ -753,7 +753,7 @@
     "c": 0,
     "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-50.webp"],
     "v": "ok",
-    "s": "Un docente  técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la  unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instru- mentos es más apropiado para evaluar el desempeño de los estudiantes?",
+    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instru- mentos es más apropiado para evaluar el desempeño de los estudiantes?",
     "o": ["Rúbrica.", "Pauta de cotejo.", "Escala de apreciación.", "Portafolio de evidencias."]
   },
   {
@@ -871,7 +871,7 @@
     "c": 2,
     "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-58.webp"],
     "v": "ok",
-    "s": "En  la  educación técnico profesional, ¿cuál  de las siguientes estrategias  metodológicas per- mite abordar de manera más directa objetivos de aprendizaje procedimentales?",
+    "s": "En la educación técnico profesional, ¿cuál de las siguientes estrategias metodológicas per- mite abordar de manera más directa objetivos de aprendizaje procedimentales?",
     "o": [
       "Juegos de roles.",
       "Salida a terreno.",
@@ -888,7 +888,7 @@
     "c": 1,
     "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-59.webp"],
     "v": "ok",
-    "s": "Un docente técnico profesional ha terminado con el diseño de las actividades de una unidad de aprendizaje.  A continuación, para el diseño de la actividad de evaluación, ha determinado cuales son los criterios de evaluación del aprendizaje. De acuerdo con las Orientaciones para la Gestión e Implementación del curriculum del MINEDUC, ¿qué debería realizar a continua- ción?",
+    "s": "Un docente técnico profesional ha terminado con el diseño de las actividades de una unidad de aprendizaje. A continuación, para el diseño de la actividad de evaluación, ha determinado cuales son los criterios de evaluación del aprendizaje. De acuerdo con las Orientaciones para la Gestión e Implementación del curriculum del MINEDUC, ¿qué debería realizar a continua- ción?",
     "o": [
       "Definir la actividad.",
       "Elaborar los indicadores.",
@@ -1086,7 +1086,7 @@
     "s": "La humedad en un motor reduce la resistencia de aislamiento del bobinado. Lo mismo pasa con el polvo depositado en el punto donde el bobinado entra en la ranura. ¿Qué medición eléctrica realizaría para confirmar el estado del motor en el caso anterior?",
     "o": [
       "Medir la resistencia de aislación, entre cada bobina y masa y entre las fases del motor analizado.",
-      "Medir la resistencia de aislación, entre cada bobina, carcaza  y masa del motor analizado.",
+      "Medir la resistencia de aislación, entre cada bobina, carcaza y masa del motor analizado.",
       "Medir la resistencia de aislación, entre las fases y la carcaza con la tierra del motor analizado.",
       "Medir la corriente en las tres fases, las resistencias de aislación y rotor del motor analizado."
     ]
@@ -1235,7 +1235,7 @@
     "c": 2,
     "img": ["/ecep/eb-mecanica-industrial-tp/q/2018-20.webp"],
     "v": "ok",
-    "s": "Lea el siguiente caso y responda.\nSe desea llevar la indicación de corriente de un motor hacia algún sistema de control, para su visualización, según  indica el fabricante. Se debe tener en cuenta que el nivel de tensión de control es de 110vac y la corriente nominal del motor es 78,8 A.\n¿Qué relación de transformación se debe seleccionar?",
+    "s": "Lea el siguiente caso y responda.\nSe desea llevar la indicación de corriente de un motor hacia algún sistema de control, para su visualización, según indica el fabricante. Se debe tener en cuenta que el nivel de tensión de control es de 110vac y la corriente nominal del motor es 78,8 A.\n¿Qué relación de transformación se debe seleccionar?",
     "o": ["380/110 V", "100/5 A", "80/ 5 A", "75/5 A"]
   },
   {
@@ -1436,7 +1436,7 @@
     "o": [
       "Conexión triángulo, ya que la bobina soporta 220 V en una red de 380 V.",
       "Conexión zig-zag, ya que la bobina soporta 220 V en una red de 380 V.",
-      "Conexión estrella,  ya que la bobina soporta 220 V en una red de 380 V.",
+      "Conexión estrella, ya que la bobina soporta 220 V en una red de 380 V.",
       "Conexión delta-triángulo, ya que la bobina soporta los 220 V en una red de 380 V."
     ]
   },
@@ -3621,9 +3621,11 @@
     "a": "matrices",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2020-46.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2020-46.webp"
+    ],
     "v": "ok",
-    "s": "Preguntas Genéricas\nChile durante la última década se ha desafiado por incorporar las energías renovables a la matriz energética para lograr una mayor representatividad de ellas. Frente a este desafío, ¿cuál sería una desventaja de la energía geotérmica?",
+    "s": "Chile durante la última década se ha desafiado por incorporar las energías renovables a la matriz energética para lograr una mayor representatividad de ellas. Frente a este desafío, ¿cuál sería una desventaja de la energía geotérmica?",
     "o": [
       "Ocupa grandes extensiones de terreno.",
       "Necesita de un lugar seguro para su almacenamiento.",

@@ -28,6 +28,7 @@ export function textoPlano(texto: string): string {
     .replace(SUBRAYADO, "$1")
     .replace(CURSIVA, "$1")
     .replace(NEGRITA, "$1")
+    .replace(/<t>#\s*/g, "<t>")
     .replace(/<\/?[rclmt]>/g, "")
     .replace(/ \| /g, " · ");
 }
@@ -42,7 +43,7 @@ export const NEGRITA = /<b>([^<]+)<\/b>/g;
  * Líneas con formato propio en el enunciado (una por línea, entre sus etiquetas):
  * «<r>…</r>» es una referencia o fuente (a la derecha, letra más chica), «<c>…</c>» un título
  * centrado en negrita, «<l>…</l>» un ítem de lista con guion y sangría y «<t>a | b | c</t>» una fila
- * de tabla (las filas seguidas forman una tabla; la primera es el encabezado).
+ * de tabla (las filas seguidas forman una tabla; si la primera celda empieza con «#», esa fila es el encabezado).
  */
 export const LINEA_ESPECIAL = /^<([rclmt])>(.*)<\/\1>$/;
 

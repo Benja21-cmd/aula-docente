@@ -120,10 +120,10 @@
     "v": "ok",
     "s": "¿Qué instrucción debe ir en los espacios subrayados en el código anterior?",
     "o": [
-      "INSERT   AFTER   ON",
-      "AFTER   INSERT   ON",
-      "BEFORE   INSERT   ON",
-      "INSERT   BEFORE   ON"
+      "INSERT AFTER ON",
+      "AFTER INSERT ON",
+      "BEFORE INSERT ON",
+      "INSERT BEFORE ON"
     ],
     "ie": ["/ecep/eb-programacion-tp/f/2017-09.webp"],
     "pre": "Analice la siguiente imagen que muestra la sentencia para insertar datos, utilizando un disparador y luego responda."
@@ -432,7 +432,7 @@
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2017-28.webp"],
     "v": "ok",
-    "s": "Observe las siguientes tablas que hacen referencia a una programación orientada a objetos (POO) y responda.\nTabla 1\nstring nombre;\n-string apellido;\n-int edad;\n\n+Persona(string n,string a,int e);\n+hablar();\n+caminar();\n+corer();\nTabla 2\n-string nombre= “    “\n-string apellido= “    “\n-int edad= nn\n\n+Persona(string n,string a,int e);\n+hablar();\n+caminar();\n+corer();\n¿Cuál es la asociación para la tabla 1 y 2, respectivamente?",
+    "s": "Observe las siguientes tablas que hacen referencia a una programación orientada a objetos (POO) y responda.\nTabla 1 string nombre;\n-string apellido;\n-int edad;\n\n+Persona(string n,string a,int e);\n+hablar();\n+caminar();\n+corer();\nTabla 2\n-string nombre= “ “\n-string apellido= “ “\n-int edad= nn\n\n+Persona(string n,string a,int e);\n+hablar();\n+caminar();\n+corer();\n¿Cuál es la asociación para la tabla 1 y 2, respectivamente?",
     "o": ["Objeto – Clase", "Clase – Objeto", "Atributo – Clase", "Clase – Atributo"]
   },
   {
@@ -1232,7 +1232,7 @@
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2018-23.webp"],
-    "s": "Lea la siguiente rutina y responda.\nPublic class main { Public static void main (string[ ] args) { Int n,p; System.out.print(“ Introduce un número:  “); n1= entrada.entero(); System.out.print(“ Introduce otro número:  “); n2= entrada.entero(); if (n1<n2) system.out.println(n1+ “ es mayor que “ + n2”); else system.out.println(n2+ “ es mayor que “ + n1”); } }\n¿Por qué la rutina anterior falló al depurar el código?",
+    "s": "Lea la siguiente rutina y responda.\nPublic class main { Public static void main (string[ ] args) { Int n,p; System.out.print(“ Introduce un número: “); n1= entrada.entero(); System.out.print(“ Introduce otro número: “); n2= entrada.entero(); if (n1<n2) system.out.println(n1+ “ es mayor que “ + n2”); else system.out.println(n2+ “ es mayor que “ + n1”); } } ¿Por qué la rutina anterior falló al depurar el código?",
     "o": [
       "Porque existe un error al plantear la sentencia IF.",
       "Porque el usuario solo podrá usar números decimales.",
@@ -1323,7 +1323,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2018-29.webp"],
-    "s": "Analice el siguiente código y responda.\n<?php class MiClase { public $prop1 = “Hola Mundo”; } $obj = new MiClase echo $obj->prop1; ?>\n¿Qué alternativa muestra la secuencia desarrollada en el código anterior?",
+    "s": "Analice el siguiente código y responda.\n<?php class MiClase { public $prop1 = “Hola Mundo”; } $obj = new MiClase echo $obj->prop1; ?> ¿Qué alternativa muestra la secuencia desarrollada en el código anterior?",
     "o": [
       "Crea la propiedad de la clase – asigna el dato a la propiedad – asigna el objeto – imprime la propiedad del objeto.",
       "Crea una clase – asigna un dato a la propiedad – crea un objeto – imprime la propiedad del objeto.",
@@ -1929,7 +1929,7 @@
     "o": [
       "CREATE TABLE VENDEDOR ( id_vendedor int primary key, rut varchar(12), nombre varchar(30) );",
       "CREATE TABLE VENDEDOR ( id_vendedor varchar identity primary key, rut int(12), nombre varchar(30) );",
-      "CREATE TABLE VENDEDOR ( id_vendedor int identity  primary key, rut varchar(12), nombre varchar(30) );",
+      "CREATE TABLE VENDEDOR ( id_vendedor int identity primary key, rut varchar(12), nombre varchar(30) );",
       "CREATE TABLE VENDEDOR ( id_vendedor num primary key, rut varchar(12), nombre varchar(30) );"
     ],
     "v": "ok"
@@ -2697,7 +2697,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2020-03.webp"],
-    "s": "Observe el siguiente código:\nexpresion 1;\nwhile (expresion 2)\n{\nInstruccion 1;\nexpresion 3;\n}\n¿A qué tipo de estructura de control corresponde?",
+    "s": "Observe el siguiente código: expresion 1; while (expresion 2)\n{\nInstruccion 1; expresion 3;\n}\n¿A qué tipo de estructura de control corresponde?",
     "o": ["Doble.", "Múltiple.", "Selectiva.", "Repetitiva."],
     "v": "ok"
   },
@@ -4479,7 +4479,7 @@
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2022-38.webp"],
-    "s": "A un técnico encargado de la red se le solicita una tarea sobre un servidor Linux. Para atender la solicitud, el técnico ejecuta la siguiente instrucción por la línea de comando: +tadduser mlab sudo\n¿Cuál es el resultado que se obtiene al ejecutar dicho comando?",
+    "s": "A un técnico encargado de la red se le solicita una tarea sobre un servidor Linux. Para atender la solicitud, el técnico ejecuta la siguiente instrucción por la línea de comando: +tadduser mlab sudo ¿Cuál es el resultado que se obtiene al ejecutar dicho comando?",
     "o": [
       "Se crea el usuario mlab.",
       "Se crean los usuarios mlab y sudo.",
@@ -5344,7 +5344,7 @@
     "m": "h",
     "c": 1,
     "img": ["/ecep/eb-programacion-tp/q/2024-15.webp"],
-    "s": "Etapa N◦2 – Registrar todos los datos en la base de datos.\n¿Qué instrumento de evaluación corresponde utilizar para evaluar el proceso seguido por sus estudiantes en la actividad presentada?",
+    "s": "Etapa N°2 – Registrar todos los datos en la base de datos.\n¿Qué instrumento de evaluación corresponde utilizar para evaluar el proceso seguido por sus estudiantes en la actividad presentada?",
     "o": ["Portafolio.", "Pauta de cotejo.", "Rúbrica analítica.", "Escala de apreciación."],
     "ie": ["/ecep/eb-programacion-tp/f/2024-15.webp"],
     "v": "ok"
@@ -5367,7 +5367,7 @@
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-programacion-tp/q/2024-17.webp"],
-    "s": "Un docente está revisando el resultado de una evaluación en la que solicitó a sus estudiantes implementar una función insertarLista para añadir un nuevo nodo en una lista enlazada simple. A continuación, se muestra el fragmento de pseudocódigo que algunos de sus estudiantes presentaron: Procedimiento InsertarEnLista(Dato entrada) NuevoNodo = CrearNodo(entrada) NuevoNodo.PonerEnlace(Anterior.ObtenerEnlace( )) Anterior.PonerEnlace(NuevoNodo) Fin Procedimiento\nA juzgar por esta evidencia, ¿qué contenido debe ser reforzado en sus estudiantes para que logren realizar correctamente la implementación de la función insertarLista?",
+    "s": "Un docente está revisando el resultado de una evaluación en la que solicitó a sus estudiantes implementar una función insertarLista para añadir un nuevo nodo en una lista enlazada simple. A continuación, se muestra el fragmento de pseudocódigo que algunos de sus estudiantes presentaron: Procedimiento InsertarEnLista(Dato entrada) NuevoNodo = CrearNodo(entrada) NuevoNodo.PonerEnlace(Anterior.ObtenerEnlace( )) Anterior.PonerEnlace(NuevoNodo) Fin Procedimiento A juzgar por esta evidencia, ¿qué contenido debe ser reforzado en sus estudiantes para que logren realizar correctamente la implementación de la función insertarLista?",
     "o": [
       "Realización de enlaces a nodos.",
       "Utilización de punteros para crear nuevos nodos.",
@@ -5384,7 +5384,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2024-18.webp"],
-    "s": "Un docente de Programación, luego de concluir la unidad de “Equipos informáticos”, aplicó a sus estudiantes una evaluación en la que debían configurar un equipo, desarrollando las siguientes acciones:\n1. Levantar una máquina virtual para CentOS ®, con los requisitos recomendados vistos en clases.\n2. Instalar sistema operativo CentOS ®, según procedimientos vistos en clases.\n3. Configurar fecha y hora correspondiente a la región latinoamericana.\n4. Configurar contraseña que se ajuste a los requerimientos mínimos de seguridad para superusuario.\n5. Configurar direccionamiento IP privado de clase C.\n6. Crear dos usuarios “User1” y “User2” con contraseñas Us3rOne y Us3rTwo, respectivamente.\nAl analizar los resultados, el docente detecta que la mayoría de sus estudiantes desarrollaron correctamente los puntos 1, 2, 3, 4 y 6 pero utilizaron la dirección 172.16.0.5 con máscara 255.255.255.0\nSegún los resultados obtenidos, ¿qué contenidos debiese seguir trabajando el docente con sus estudiantes en una próxima sesión?",
+    "s": "Un docente de Programación, luego de concluir la unidad de “Equipos informáticos”, aplicó a sus estudiantes una evaluación en la que debían configurar un equipo, desarrollando las siguientes acciones:\n1. Levantar una máquina virtual para CentOS ®, con los requisitos recomendados vistos en clases.\n2. Instalar sistema operativo CentOS ®, según procedimientos vistos en clases.\n3. Configurar fecha y hora correspondiente a la región latinoamericana.\n4. Configurar contraseña que se ajuste a los requerimientos mínimos de seguridad para superusuario.\n5. Configurar direccionamiento IP privado de clase C.\n6. Crear dos usuarios “User1” y “User2” con contraseñas Us3rOne y Us3rTwo, respectivamente.\nAl analizar los resultados, el docente detecta que la mayoría de sus estudiantes desarrollaron correctamente los puntos 1, 2, 3, 4 y 6 pero utilizaron la dirección 172.16.0.5 con máscara 255.255.255.0 Según los resultados obtenidos, ¿qué contenidos debiese seguir trabajando el docente con sus estudiantes en una próxima sesión?",
     "o": [
       "Repasar el proceso de configuración de IP en Linux ®.",
       "Reforzar el cálculo de direccionamiento IP privado y público.",
@@ -5809,7 +5809,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2024-49.webp"],
-    "s": "A un administrador de sistemas se le solicita ejecutar la siguiente instrucción por la línea de comando (cmd): w32tm/resync\n¿Qué operación realiza este comando sobre un equipo computacional con Windows ®?",
+    "s": "A un administrador de sistemas se le solicita ejecutar la siguiente instrucción por la línea de comando (cmd): w32tm/resync ¿Qué operación realiza este comando sobre un equipo computacional con Windows ®?",
     "o": [
       "Configurar la hora del equipo.",
       "Configurar la fecha del computador.",

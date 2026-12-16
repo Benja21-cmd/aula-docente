@@ -1125,7 +1125,7 @@
     "c": 3,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-10.webp"],
     "v": "ok",
-    "s": "Un diagrama puede definirse como una representación gráfica de un conjunto o sistema, indicando las diversas partes y expresando los métodos o principios de funcionamiento. Se requiere que los componentes del sistema eléctrico se observen de la mejor forma.  De las siguientes alternativas, ¿cuál de los diagramas elegirías?",
+    "s": "Un diagrama puede definirse como una representación gráfica de un conjunto o sistema, indicando las diversas partes y expresando los métodos o principios de funcionamiento. Se requiere que los componentes del sistema eléctrico se observen de la mejor forma. De las siguientes alternativas, ¿cuál de los diagramas elegirías?",
     "o": [
       "Diagrama pictórico.",
       "Diagrama de bloques.",
@@ -1469,7 +1469,7 @@
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2018-31.webp"],
     "v": "ok",
     "s": "Dos resistencias en serie, R1= 10 ohms y R2= 30 ohms, se conectan a una fuente de poder de 12 volts DC. Aplicando la ley de ohm se puede concluir que:",
-    "o": ["I = 0,3 Amp.", "I =  3 Amp.", "I = 3,3 Amp.", "I = 30 Amp."],
+    "o": ["I = 0,3 Amp.", "I = 3 Amp.", "I = 3,3 Amp.", "I = 30 Amp."],
     "obs": "DeProfe cambió esta respuesta: Aplicando la ley de Ohm con R1 + R2 = 40 Ω y V = 12 V: I = 12 ÷ 40 = 0,3 A. Por lo tanto, la alternativa correcta es A, no la C (I = 3,3 Amp.) de la planilla oficial. Fuente: FAA-H-8083-30 A capítulo 12 página 12-35"
   },
   {
@@ -1649,7 +1649,7 @@
     "s": "En un Centro de Mantenimiento Aeronáutico (CMA), se debe diseñar un programa de capacitación para satisfacer los requisitos de capacitación del personal de mantenimiento, ¿En qué consiste este programa?",
     "o": [
       "De una instrucción inicial en cada tipo de aeronave de acuerdo al tipo de habilitación del CMA.",
-      "De una inducción al CMA y una avanzada en aeronave y sistemas de acuerdo  las habilitaciones.",
+      "De una inducción al CMA y una avanzada en aeronave y sistemas de acuerdo las habilitaciones.",
       "De una instrucción inicial y recurrente para asegurar que obtengan y mantengan las competencias técnicas.",
       "De una instrucción inicial de avión y de metrología para obtener competencias básicas en el tipo de aeronaves."
     ],
@@ -2350,7 +2350,7 @@
     "c": 1,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2019-24.webp"],
     "v": "ok",
-    "s": "Lea el siguiente caso y responda.\nUn mecánico de mantenimiento de aeronaves debe realizar una inspección visual en un avión Airbus A320, específicamente, en la sección de winglet del ala derecha.  Esta labor considera trabajo en altura y deberá usar un arnés para cuerpo completo como elemento de protección personal.\nRespecto del equipo de protección personal, ¿qué debe revisar el mecánico antes de comenzar el trabajo?",
+    "s": "Lea el siguiente caso y responda.\nUn mecánico de mantenimiento de aeronaves debe realizar una inspección visual en un avión Airbus A320, específicamente, en la sección de winglet del ala derecha. Esta labor considera trabajo en altura y deberá usar un arnés para cuerpo completo como elemento de protección personal.\nRespecto del equipo de protección personal, ¿qué debe revisar el mecánico antes de comenzar el trabajo?",
     "o": [
       "Las cuerdas y enganches en el hangar.",
       "Las cintas y uniones en los puntos de fijación.",
@@ -4311,7 +4311,7 @@
     "c": 1,
     "img": ["/ecep/eb-mecanica-de-aeronaves-tp/q/2021-17.webp"],
     "v": "ok",
-    "s": "Un liceo que imparte distintas especialidades de EMTP, decide realizar consultas al sector productivo local y regional para contextualizar los objetivos de aprendizaje que se plantean en las Bases Curriculares.\nRespecto de la contextualización, ¿cuál es la información que puede aportar el sector productivo en estas consultas? A Sobre los recursos de enseñanza que ofrece el entorno productivo del establecimiento,\nB” Sobre las habilidades que deben desarrollar los estudiantes para ingresar a trabajar en una empresa local.",
+    "s": "Un liceo que imparte distintas especialidades de EMTP, decide realizar consultas al sector productivo local y regional para contextualizar los objetivos de aprendizaje que se plantean en las Bases Curriculares.\nRespecto de la contextualización, ¿cuál es la información que puede aportar el sector productivo en estas consultas? A Sobre los recursos de enseñanza que ofrece el entorno productivo del establecimiento, B” Sobre las habilidades que deben desarrollar los estudiantes para ingresar a trabajar en una empresa local.",
     "o": [
       "Sobre los recursos de enseñanza que ofrece el entorno productivo del establecimiento.",
       "Sobre las habilidades que deben desarrollar los estudiantes para ingresar a trabajar en una empresa local.",

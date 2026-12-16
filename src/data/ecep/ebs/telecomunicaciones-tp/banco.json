@@ -182,9 +182,11 @@
     "a": "mantenimiento-redes",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-telecomunicaciones-tp/q/2017-15.webp"],
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-15.webp"
+    ],
     "v": "ok",
-    "s": "Para visualizar el estado de la continuidad y aislamiento de un cable UTP a nivel básico y resultado mediante LED´s, ¿cuál es el instrumento que se debe utilizar.",
+    "s": "Para visualizar el estado de la continuidad y aislamiento de un cable UTP a nivel básico y resultado mediante LED´s, ¿cuál es el instrumento que se debe utilizar?",
     "o": [
       "Cable tester.",
       "Penta escáner.",
@@ -934,13 +936,22 @@
     "y": 2018,
     "n": 9,
     "a": "instalacion-redes",
-    "m": "h",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-telecomunicaciones-tp/q/2018-09.webp"],
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2018-09.webp"
+    ],
     "v": "ok",
     "s": "¿A qué dispositivo corresponde el equipo encerrado en el círculo?",
-    "o": ["HUBS", "ROUTER", "SWITCH", "BRIGDE"],
-    "ie": ["/ecep/eb-telecomunicaciones-tp/f/2018-09.webp"],
+    "o": [
+      "HUBS",
+      "ROUTER",
+      "SWITCH",
+      "BRIGDE"
+    ],
+    "ie": [
+      "/ecep/eb-telecomunicaciones-tp/f/2018-09.webp"
+    ],
     "pre": "Observe la imagen y responda."
   },
   {
@@ -1403,9 +1414,11 @@
     "y": 2018,
     "n": 40,
     "a": "mantenimiento-redes",
-    "m": "h",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-telecomunicaciones-tp/q/2018-40.webp"],
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2018-40.webp"
+    ],
     "v": "ok",
     "s": "Un técnico se encuentra revisando la fuente de alimentación de un switch de 24 bocas. Mide con un multitéster la salida de la fuente y observa que este le da lecturas intermitentes de 0 y 5 volts. Decide utilizar un osciloscopio para verificar el componente que podría estar dañado. Considerando el diagrama, ¿qué acción debe realizar para comparar la señal de salida de la etapa rectificadora con la señal de entrada?",
     "o": [
@@ -1414,7 +1427,9 @@
       "Medir entre el punto A y D.",
       "Medir entre el punto C y D."
     ],
-    "ie": ["/ecep/eb-telecomunicaciones-tp/f/2018-40.webp"],
+    "ie": [
+      "/ecep/eb-telecomunicaciones-tp/f/2018-40.webp"
+    ],
     "pre": "Analice el diagrama, lea el caso y responda."
   },
   {

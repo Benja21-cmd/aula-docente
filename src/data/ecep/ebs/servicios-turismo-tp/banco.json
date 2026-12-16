@@ -1517,7 +1517,7 @@
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-39.webp"],
-    "s": "Lea el siguiente texto:\n25. Beer\nChile has not historically been known for their beer, although the number of Chilean microbrews continues to grow each year. With a history of German settlers, especially in the South of Chile, there is a growing interest in making quality beers. There are several breweries in and around the Santiago area and you can now visit several of them for tours and tastings. White Microbrewery is located just outside of Santiago and is open for tours most Saturdays. Cerveza artesanal Azul is located right in Ñuñoa so stop by if you’re in the neighborhood, alternatively you can try their beers at several local restaurants. If you would rather sit back and leave the guiding to someone else check out Bebeer tours. If you don’t have time or the inclination to go on a tour, you can try some local Chilean beers at a local pub. Check out The Black Pub in Providencia, with Chilean and Australian ownership they speak English and Spanish and have a variety of Chilean beers on offer. If you don’t know what to try, just ask for their recommendations!\nTaken and adapted from: http://santiagotourist.com/30-things-to-do-when-visiting-santiago-chile/\n¿Cuál de las siguientes opciones corresponde a información entregada por el texto anterior?",
+    "s": "Lea el siguiente texto:\n25. Beer\nChile has not historically been known for their beer, although the number of Chilean microbrews continues to grow each year. With a history of German settlers, especially in the South of Chile, there is a growing interest in making quality beers. There are several breweries in and around the Santiago area and you can now visit several of them for tours and tastings. White Microbrewery is located just outside of Santiago and is open for tours most Saturdays. Cerveza artesanal Azul is located right in Ñuñoa so stop by if you’re in the neighborhood, alternatively you can try their beers at several local restaurants. If you would rather sit back and leave the guiding to someone else check out Bebeer tours. If you don’t have time or the inclination to go on a tour, you can try some local Chilean beers at a local pub. Check out The Black Pub in Providencia, with Chilean and Australian ownership they speak English and Spanish and have a variety of Chilean beers on offer. If you don’t know what to try, just ask for their recommendations!\nTaken and adapted from: http://santiagotourist.com/30-things-to-do-when-visiting-santiago-chile/ ¿Cuál de las siguientes opciones corresponde a información entregada por el texto anterior?",
     "o": [
       "Chile está empezando a ser conocido por su producción de cervezas.",
       "The Black Pub tiene solo cervezas Chilenas y Australianas para ofrecer.",
@@ -1571,7 +1571,7 @@
     "m": "t",
     "c": 0,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-43.webp"],
-    "s": "Lea el siguiente correo electrónico:\nFrom: Pamela Salas <pamela.salas@turispanam.cl> To: Katty Asem <kasem@travel.com> Date: Wed, Aug 09, 2017 at 2:58 p. m. Subjet: Aditional service.\nDear Katty: I have a couple who is interested in your tourist package to the Bahamas departure on September 21 st. They have a little son who is nine months old, and they need to know if the Sandlands Hotel have the cradle service and if it has any charge. Please let me know as soon as possible. Regards, Pamela Agencia Turispanam\nDe acuerdo con el correo descrito, ¿qué información requieren conocer los turistas en este caso?",
+    "s": "Lea el siguiente correo electrónico:\nFrom: Pamela Salas <pamela.salas@turispanam.cl> To: Katty Asem <kasem@travel.com> Date: Wed, Aug 09, 2017 at 2:58 p. m. Subjet: Aditional service.\nDear Katty: I have a couple who is interested in your tourist package to the Bahamas departure on September 21 st. They have a little son who is nine months old, and they need to know if the Sandlands Hotel have the cradle service and if it has any charge. Please let me know as soon as possible. Regards, Pamela Agencia Turispanam De acuerdo con el correo descrito, ¿qué información requieren conocer los turistas en este caso?",
     "o": [
       "Disponibilidad de servicio de cuna y su valor.",
       "Disponibilidad de servicio de guardería y su valor.",
@@ -1621,8 +1621,10 @@
     "a": "genericas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2018-46.webp"],
-    "s": "Preguntas Genéricas\nUna buena disposición de residuos busca ser amigable con el medio ambiente y evitar generar un impacto negativo inmediato o a largo plazo. Considerando lo anterior, ¿cuál es el orden correcto en el proceso de disposición de residuos?",
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2018-46.webp"
+    ],
+    "s": "Una buena disposición de residuos busca ser amigable con el medio ambiente y evitar generar un impacto negativo inmediato o a largo plazo. Considerando lo anterior, ¿cuál es el orden correcto en el proceso de disposición de residuos?",
     "o": [
       "Prevención en la generación–reutilización–reciclaje–eliminación.",
       "Prevención en la generación–reciclaje–eliminación–reutilización.",
@@ -1783,7 +1785,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-56.webp"],
-    "s": "La Norma Chilena N◦3322/2013 establece un código de colores para identificar diferentes fracciones de residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer papeles y plásticos, respectivamente?",
+    "s": "La Norma Chilena N°3322/2013 establece un código de colores para identificar diferentes fracciones de residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer papeles y plásticos, respectivamente?",
     "o": ["Café y rojo.", "Azul y amarillo.", "Beige y burdeo.", "Gris claro y verde."],
     "v": "ok"
   },
@@ -2568,7 +2570,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2019-50.webp"],
-    "s": "De acuerdo con la Ley N◦16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
+    "s": "De acuerdo con la Ley N°16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
     "o": [
       "La Dirección del Trabajo.",
       "La Mutual de Seguridad correspondiente.",
@@ -2941,7 +2943,7 @@
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2020-15.webp"],
-    "s": "De acuerdo con la siguiente información de itinerarios:\nLA 537 12SEP SCL JFK 09:10 20:55 AA 716 12SEP SCL LGA 22:45 08:10+1 UA 672 12SEP SCL EWR 22:00 07:35+1 DL 360 12SEP SCL LAG 21:45 07:10+1\n¿Qué línea aérea llega al aeropuerto de La Guardia en la ciudad de New York?",
+    "s": "De acuerdo con la siguiente información de itinerarios:\nLA 537 12SEP SCL JFK 09:10 20:55 AA 716 12SEP SCL LGA 22:45 08:10+1 UA 672 12SEP SCL EWR 22:00 07:35+1 DL 360 12SEP SCL LAG 21:45 07:10+1 ¿Qué línea aérea llega al aeropuerto de La Guardia en la ciudad de New York?",
     "o": ["DELTA AIR LINES.", "UNITED AIRLINES.", "AMERICAN AIRLINES.", "LATAM AIRLINES GROUP."],
     "v": "ok"
   },
@@ -5946,7 +5948,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2024-22.webp"],
-    "s": "El año 2022, en el marco de la ley N◦20.423/2022 se declaró la primera Zona de Interés Turístico (ZOIT) birregional en el país. ¿A qué ZOIT corresponde dicha declaración?",
+    "s": "El año 2022, en el marco de la ley N°20.423/2022 se declaró la primera Zona de Interés Turístico (ZOIT) birregional en el país. ¿A qué ZOIT corresponde dicha declaración?",
     "o": [
       "Chanco–Pelluhue.",
       "Río Bueno–Puyehue.",
@@ -6414,7 +6416,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2024-53.webp"],
-    "s": "Un grupo de turistas de entre 30 y 50 años, contrató un trekking de 4 horas y 8 km de recorrido, por un circuito en las montañas que tiene como destino la visita a un atractivo arqueológico ubicado a una altitud de 1.900 m. La ruta por la que caminarán cuenta con un sendero ancho, demarcado y con escasa pendiente. El pronóstico del tiempo indica que habrá cielos despejados, con una temperatura promedio de 28 ◦C. Las recomendaciones para el tour fueron las siguientes: llevar 1,5 L de agua, lentes de sol, zapatos cerrados, polera y pantalón delgado.\nConsiderando las características del tour, ¿qué riesgo para los turistas faltó considerar en las recomendaciones?",
+    "s": "Un grupo de turistas de entre 30 y 50 años, contrató un trekking de 4 horas y 8 km de recorrido, por un circuito en las montañas que tiene como destino la visita a un atractivo arqueológico ubicado a una altitud de 1.900 m. La ruta por la que caminarán cuenta con un sendero ancho, demarcado y con escasa pendiente. El pronóstico del tiempo indica que habrá cielos despejados, con una temperatura promedio de 28 °C. Las recomendaciones para el tour fueron las siguientes: llevar 1,5 L de agua, lentes de sol, zapatos cerrados, polera y pantalón delgado.\nConsiderando las características del tour, ¿qué riesgo para los turistas faltó considerar en las recomendaciones?",
     "o": [
       "Sufrir mal de altura.",
       "Sufrir una insolación.",

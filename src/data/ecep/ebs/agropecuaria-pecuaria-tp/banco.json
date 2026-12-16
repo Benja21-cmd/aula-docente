@@ -1012,7 +1012,7 @@
     "m": "t",
     "c": 0,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-06.webp"],
-    "s": "Durante la etapa de engorda de pollos broiler, ¿por qué la temperatura del agua de bebida debe permanecer entre 10 y 25 ◦C?",
+    "s": "Durante la etapa de engorda de pollos broiler, ¿por qué la temperatura del agua de bebida debe permanecer entre 10 y 25 °C?",
     "o": [
       "Porque previene muertes súbitas en las aves.",
       "Porque reduce el riesgo de picaje entre las aves.",
@@ -1817,7 +1817,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-56.webp"],
-    "s": "La Norma Chilena N◦3322/2013 establece un código de colores para identificar diferentes fracciones\nde residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer papeles y plásticos, respectivamente?",
+    "s": "La Norma Chilena N°3322/2013 establece un código de colores para identificar diferentes fracciones de residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer papeles y plásticos, respectivamente?",
     "o": ["Café y rojo.", "Azul y amarillo.", "Beige y burdeo.", "Gris claro y verde."],
     "v": "ok"
   },
@@ -2620,8 +2620,10 @@
     "a": "produccion-leche",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-46.webp"],
-    "s": "Preguntas Genéricas\n¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2019-46.webp"
+    ],
+    "s": "¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
     "o": [
       "Tiene una inversión inicial de bajo costo.",
       "Tiene posibilidades de ser almacenada.",
@@ -2675,7 +2677,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-50.webp"],
-    "s": "De acuerdo con la Ley N◦16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
+    "s": "De acuerdo con la Ley N°16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
     "o": [
       "La Dirección del Trabajo.",
       "La Mutual de Seguridad correspondiente.",
@@ -4317,7 +4319,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-20.webp"],
-    "s": "En una zona se ha registrado una evapotranspiración de referencia de 42 mm/semana para el período en que las plantas presentan su mayor área foliar.\nLa bibliografía indica los siguientes valores de Kc para el cultivo:\nFase desarrollo 1: 0,2 Fase desarrollo 2: 0,4 Fase desarrollo 3: 0,5 Fase desarrollo 4: 0,3\n¿Cuál es el requerimiento hídrico diario para el período indicado?",
+    "s": "En una zona se ha registrado una evapotranspiración de referencia de 42 mm/semana para el período en que las plantas presentan su mayor área foliar.\nLa bibliografía indica los siguientes valores de Kc para el cultivo:\nFase desarrollo 1: 0,2 Fase desarrollo 2: 0,4 Fase desarrollo 3: 0,5 Fase desarrollo 4: 0,3 ¿Cuál es el requerimiento hídrico diario para el período indicado?",
     "o": ["1,2 mm/día.", "1,8 mm/día.", "2,4 mm/día.", "3,0 mm/día."],
     "v": "ok"
   },
@@ -4890,12 +4892,14 @@
     "a": "produccion-leche",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2023-19.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2023-19.webp"
+    ],
     "s": "¿Qué característica debe tener un sustrato que se utilizará para la propagación de portainjertos de palto?",
     "o": [
       "Nivel de pH sobre 7,5.",
       "Salinidad superior a 2,0 dS/m.",
-      "Densidad aparente bajo 1,3 g/cm?.",
+      "Densidad aparente bajo 1,3 g/cm³.",
       "Nivel de porosidad alrededor del 40%."
     ],
     "v": "ok"

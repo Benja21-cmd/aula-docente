@@ -151,22 +151,29 @@ function Parrafos({ texto }: { texto: string }) {
           const sep = k > 0 && b.espacio ? "mt-2 " : "";
           if (b.tipo === "t") {
             const filas = b.texto.split("\n").map((f) => f.split(" | "));
-            const [cab, ...cuerpo] = filas;
+            // La fila de encabezado se marca con «#» al comienzo de su primera celda.
+            const conCabecera = (filas[0]?.[0] ?? "").startsWith("#");
+            const cab = conCabecera
+              ? (filas[0] ?? []).map((c, j) => (j === 0 ? c.replace(/^#\s*/, "") : c))
+              : null;
+            const cuerpo = conCabecera ? filas.slice(1) : filas;
             return (
               <div key={k} className={`${sep}overflow-x-auto`}>
                 <table className="w-full border-collapse text-sm leading-snug">
-                  <thead>
-                    <tr>
-                      {(cab ?? []).map((c, j) => (
-                        <th
-                          key={j}
-                          className={`border border-border bg-muted px-2 py-1.5 font-semibold ${j === 0 ? "text-left" : "text-right"}`}
-                        >
-                          <Texto>{c}</Texto>
-                        </th>
-                      ))}
-                    </tr>
-                  </thead>
+                  {cab && (
+                    <thead>
+                      <tr>
+                        {cab.map((c, j) => (
+                          <th
+                            key={j}
+                            className={`border border-border bg-muted px-2 py-1.5 font-semibold ${j === 0 ? "text-left" : "text-right"}`}
+                          >
+                            <Texto>{c}</Texto>
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                  )}
                   <tbody>
                     {cuerpo.map((f, i) => (
                       <tr key={i}>

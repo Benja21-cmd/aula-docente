@@ -221,7 +221,7 @@
     "c": 3,
     "img": ["/ecep/eb-explotacion-minera-tp/q/2017-14.webp"],
     "v": "ok",
-    "s": "Lea el siguiente texto y responda.\nEs un sistema de sostenimiento de corto tiempo (menos   de   un   año) y   se   caracteriza   porque se instala inmediatamente después  del disparo (detonación) del frente. Brinda seguridad inmediata al personal y a los equipos y evita el deterioro prematuro del macizo rocoso.\n¿A qué tipo de fortificación se hace referencia en el texto anterior?",
+    "s": "Lea el siguiente texto y responda.\nEs un sistema de sostenimiento de corto tiempo (menos de un año) y se caracteriza porque se instala inmediatamente después del disparo (detonación) del frente. Brinda seguridad inmediata al personal y a los equipos y evita el deterioro prematuro del macizo rocoso.\n¿A qué tipo de fortificación se hace referencia en el texto anterior?",
     "o": [
       "Fortificación Pasiva.",
       "Fortificación Activa.",
@@ -446,7 +446,7 @@
     "c": 2,
     "img": ["/ecep/eb-explotacion-minera-tp/q/2017-28.webp"],
     "v": "ok",
-    "s": "De acuerdo al Decreto Supremo 132, el camión CAEX es apropiado para minería a cielo abierto.  ¿Cuál de las siguientes opciones presenta una característica de este equipo de transporte?",
+    "s": "De acuerdo al Decreto Supremo 132, el camión CAEX es apropiado para minería a cielo abierto. ¿Cuál de las siguientes opciones presenta una característica de este equipo de transporte?",
     "o": [
       "Son adosados con un estanque contenedor de líquidos, usados como apoyo para el regadío de caminos, carpetas de rodado y zonas de trabajo.",
       "Es un equipo de transporte continuo para el traslado del material a granel y su principal límite es la granulometría del material a transportar.",
@@ -463,9 +463,11 @@
     "a": "chancado",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2017-29.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2017-29.webp"
+    ],
     "v": "ok",
-    "s": "Cuál de las siguientes afirmaciones hace referencia al Postulado de Bond?",
+    "s": "¿Cuál de las siguientes afirmaciones hace referencia al Postulado de Bond?",
     "o": [
       "La energía que tritura un mineral es proporcional al grado de reducción en volumen de las partículas.",
       "La energía consumida para reducir el tamaño en un 80% de un material, es inversamente proporcional a la raíz cuadrada de este tamaño.",
@@ -783,7 +785,7 @@
       "Realiza mantención de una estación monousuario para potenciar su rendimiento de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
       "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
       "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes  tipos de costura, con máquina recta industrial  y  máquinas industriales especiales."
+      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
     ],
     "g": "tmi-r2017-49",
     "rep": [2017, 2018, 2019]
@@ -797,7 +799,7 @@
     "c": 0,
     "img": ["/ecep/eb-explotacion-minera-tp/q/2017-50.webp"],
     "v": "ok",
-    "s": "Un docente  técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la  unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es más apropiado para evaluar el desempeño de los estudiantes?",
+    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es más apropiado para evaluar el desempeño de los estudiantes?",
     "o": ["Rúbrica.", "Pauta de cotejo.", "Escala de apreciación.", "Portafolio de evidencias."]
   },
   {
@@ -915,7 +917,7 @@
     "c": 2,
     "img": ["/ecep/eb-explotacion-minera-tp/q/2017-58.webp"],
     "v": "ok",
-    "s": "En  la  educación técnico profesional, ¿cuál  de las siguientes estrategias  metodológicas permite abordar de manera más directa objetivos de aprendizaje procedimentales?",
+    "s": "En la educación técnico profesional, ¿cuál de las siguientes estrategias metodológicas permite abordar de manera más directa objetivos de aprendizaje procedimentales?",
     "o": [
       "Juegos de roles.",
       "Salida a terreno.",
@@ -932,7 +934,7 @@
     "c": 1,
     "img": ["/ecep/eb-explotacion-minera-tp/q/2017-59.webp"],
     "v": "ok",
-    "s": "Un docente técnico profesional ha terminado con el diseño de las actividades de una unidad de aprendizaje.  A continuación, para el diseño de la actividad de evaluación, ha determinado cuales son los criterios de evaluación del aprendizaje. De acuerdo con las Orientaciones para la Gestión e Implementación del curriculum del MINEDUC, ¿qué debería realizar a continuación?",
+    "s": "Un docente técnico profesional ha terminado con el diseño de las actividades de una unidad de aprendizaje. A continuación, para el diseño de la actividad de evaluación, ha determinado cuales son los criterios de evaluación del aprendizaje. De acuerdo con las Orientaciones para la Gestión e Implementación del curriculum del MINEDUC, ¿qué debería realizar a continuación?",
     "o": [
       "Definir la actividad.",
       "Elaborar los indicadores.",
@@ -3089,7 +3091,7 @@
     "c": 0,
     "img": ["/ecep/eb-explotacion-minera-tp/q/2020-05.webp"],
     "v": "ok",
-    "s": "Cuando no se conoce el índice de trabajo de un mineral que va a ser tratado, se realiza un ensayo de laboratorio con un molino de referencia, utilizando la siguiente expresión propuesta por Bond: 16 P1\n· v W= t G0,82 100 bp ¿A qué variables corresponden los términos Gbp y P1 respectivamente?",
+    "s": "Cuando no se conoce el índice de trabajo de un mineral que va a ser tratado, se realiza un ensayo de laboratorio con un molino de referencia, utilizando la siguiente expresión propuesta por Bond:\n\\[W_i = \\frac{16}{G_{bp}^{0{,}82}} \\cdot \\sqrt{\\frac{P_1}{100}}\\]\n¿A qué variables corresponden los términos \\(G_{bp}\\) y \\(P_1\\) respectivamente?",
     "o": [
       "Tasa de molienda (g/vuelta) y abertura del tamiz (um).",
       "Tasa de molienda (g/vuelta) y abertura del tamiz (mm).",
@@ -4154,7 +4156,7 @@
     "c": 0,
     "img": ["/ecep/eb-explotacion-minera-tp/q/2021-05.webp"],
     "v": "ok",
-    "s": "Cuando no se conoce el índice de trabajo de un mineral que va a ser tratado, se realiza un ensayo de laboratorio con un molino de referencia, utilizando la siguiente expresión propuesta por Bond: 16 P1\n· v W= t G0,82 100 bp ¿A qué variables corresponden los términos Gbp y P1 respectivamente?",
+    "s": "Cuando no se conoce el índice de trabajo de un mineral que va a ser tratado, se realiza un ensayo de laboratorio con un molino de referencia, utilizando la siguiente expresión propuesta por Bond:\n\\[W_i = \\frac{16}{G_{bp}^{0{,}82}} \\cdot \\sqrt{\\frac{P_1}{100}}\\]\n¿A qué variables corresponden los términos \\(G_{bp}\\) y \\(P_1\\) respectivamente?",
     "o": [
       "Tasa de molienda (g/vuelta) y abertura del tamiz (um).",
       "Tasa de molienda (g/vuelta) y abertura del tamiz (mm).",
@@ -6819,7 +6821,7 @@
     "c": 0,
     "img": ["/ecep/eb-explotacion-minera-tp/q/2024-59.webp"],
     "v": "ok",
-    "s": "Observe la siguiente ecuación:\nE0 −E0= K ·  dn−1 −  1 1 dn−1\n¿A partir de qué valor de “n” se obtiene la ley de conminución de Kick?",
+    "s": "Observe la siguiente ecuación:\n\\[E_0 - E_{0i} = K \\cdot \\left(\\frac{1}{d^{\\,n-1}} - \\frac{1}{d_i^{\\,n-1}}\\right)\\]\n¿A partir de qué valor de “n” se obtiene la ley de conminución de Kick?",
     "o": ["1,00", "1,50", "2,00", "2,59"]
   },
   {

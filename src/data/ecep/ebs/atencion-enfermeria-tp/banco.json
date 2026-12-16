@@ -624,7 +624,7 @@
     "m": "t",
     "c": 0,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-02.webp"],
-    "s": "Lea el siguiente caso y responda.\nUn niño de cuatro años acude con sus padres a un Servicio de Atención Primaria de Urgencia (SAPU) debido a que presenta cefalea, diaforesis, expectoración y mialgia desde hace dos días. Al realizar el control de signos vitales, las mediciones de temperatura y frecuencia respiratoria arrojan: T°: 39,8 °C FR: 40 rxmin\nRespecto del caso anterior, ¿qué cuidados de enfermería se deben realizar con este paciente después de su evaluación?",
+    "s": "Lea el siguiente caso y responda.\nUn niño de cuatro años acude con sus padres a un Servicio de Atención Primaria de Urgencia (SAPU) debido a que presenta cefalea, diaforesis, expectoración y mialgia desde hace dos días. Al realizar el control de signos vitales, las mediciones de temperatura y frecuencia respiratoria arrojan: T°: 39,8 °C FR: 40 rxmin Respecto del caso anterior, ¿qué cuidados de enfermería se deben realizar con este paciente después de su evaluación?",
     "o": [
       "Aplicarle medidas físicas para el control de temperatura.",
       "Administrarle medicamento por vía rectal.",
@@ -855,7 +855,7 @@
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-18.webp"],
-    "s": "Lea el siguiente caso y responda.\nUna mujer adulta de 56 años está hospitalizada en el servicio de medicina interna con un diagnóstico de arritmia cardiaca por fibrilación auricular. La paciente relata que “le cuesta respirar”. En control de signos vitales aparecen los siguientes parámetros:\n•    PA: 154/90 mm. Hg.\n•    FC: 140 X´ irregular.\n•    FR: 22 X´.\n•    T°: 36,5 ° C.\n¿Cómo se deben interpretar los parámetros vitales de esta paciente?",
+    "s": "Lea el siguiente caso y responda.\nUna mujer adulta de 56 años está hospitalizada en el servicio de medicina interna con un diagnóstico de arritmia cardiaca por fibrilación auricular. La paciente relata que “le cuesta respirar”. En control de signos vitales aparecen los siguientes parámetros:\n• PA: 154/90 mm. Hg.\n• FC: 140 X´ irregular.\n• FR: 22 X´.\n• T°: 36,5 ° C.\n¿Cómo se deben interpretar los parámetros vitales de esta paciente?",
     "o": [
       "Hipertensa, eucardica, taquipneica y afebril.",
       "Normotensa, taquicardica, eupneica y afebril.",
@@ -2114,7 +2114,7 @@
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-42.webp"],
-    "s": "La American Heart Association (AHA) indica  que  para  realizar la maniobra de reanimación cardiopulmonar (RCP) en un paciente adulto, se deben ejecutar acciones de acuerdo con una secuencia. ¿Cuál de las siguientes opciones incluye, en orden, los dos primeros pasos de esta secuencia?",
+    "s": "La American Heart Association (AHA) indica que para realizar la maniobra de reanimación cardiopulmonar (RCP) en un paciente adulto, se deben ejecutar acciones de acuerdo con una secuencia. ¿Cuál de las siguientes opciones incluye, en orden, los dos primeros pasos de esta secuencia?",
     "o": [
       "Iniciar dos ventilaciones y desfribilar.",
       "Trasladar al servicio de urgencia y desfribilar.",
@@ -2679,7 +2679,7 @@
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-19.webp"],
-    "s": "Para un paciente que presenta aumento de la temperatura corporal hasta 41 ◦C, se indican medidas físicas y administración de fármacos antipiréticos.\n¿Cuál es el objetivo de bajar con urgencia la temperatura corporal?",
+    "s": "Para un paciente que presenta aumento de la temperatura corporal hasta 41 °C, se indican medidas físicas y administración de fármacos antipiréticos.\n¿Cuál es el objetivo de bajar con urgencia la temperatura corporal?",
     "o": [
       "Evitar el hipermetabolismo celular que provoca polipnea y taquicardia.",
       "Evitar la formación de coágulos producto del aumento del flujo sanguíneo.",
@@ -3116,8 +3116,10 @@
     "a": "adulto-mayor",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-46.webp"],
-    "s": "Preguntas Genéricas\nChile durante la última década se ha desafiado por incorporar las energías renovables a la matriz energética para lograr una mayor representatividad de ellas. Frente a este desafío, ¿cuál sería una desventaja de la energía geotérmica?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2020-46.webp"
+    ],
+    "s": "Chile durante la última década se ha desafiado por incorporar las energías renovables a la matriz energética para lograr una mayor representatividad de ellas. Frente a este desafío, ¿cuál sería una desventaja de la energía geotérmica?",
     "o": [
       "Ocupa grandes extensiones de terreno.",
       "Necesita de un lugar seguro para su almacenamiento.",
@@ -3646,7 +3648,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-22.webp"],
-    "s": "Al realizar el control de signos vitales a un paciente de sexo masculino de 22 años, se obtiene lo siguiente:\n= FC: 125/min\n= FR: 22/min\n= Presión arterial: 132/88 mmHg\nm T*: 39,5C\n= Saturación: 95% amb.\nConsiderando esta información, ¿cual es la actividad de enfermería que se debe realizar en primer lugar en este caso?",
+    "s": "Al realizar el control de signos vitales a un paciente de sexo masculino de 22 años, se obtiene lo siguiente:\n= FC: 125/min\n= FR: 22/min\n= Presión arterial: 132/88 mmHg m T*: 39,5C\n= Saturación: 95% amb.\nConsiderando esta información, ¿cual es la actividad de enfermería que se debe realizar en primer lugar en este caso?",
     "o": [
       "Desabrigar al paciente y administrar oxigenoterapia según indicación médica.",
       "Aplicar medidas físicas y administración de antipiréticos indicados por un médico.",
@@ -4475,7 +4477,7 @@
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2022-22.webp"],
-    "s": "Paciente de 25 años, sexo masculino, acude a urgencias debido a que lleva 48 horas de evolución de cefalea, mialgias y sensación febril. En las últimas 8 horas presenta contracciones musculares y visión borrosa. Al momento de la exploración física se encuentra con sudoración, mejillas eritematosas, piel con T” elevada, labios secos y levemente desorientado. Al control de signos vitales presenta:\n= FC: 135/min\n= FR: 25/min\nm T”:40,5*C\n= PA: 90/59\nA partir de estos antecedentes, ¿en cuál de las necesidades descritas en la tipología de Henderson se aprecian más alteraciones en este caso?",
+    "s": "Paciente de 25 años, sexo masculino, acude a urgencias debido a que lleva 48 horas de evolución de cefalea, mialgias y sensación febril. En las últimas 8 horas presenta contracciones musculares y visión borrosa. Al momento de la exploración física se encuentra con sudoración, mejillas eritematosas, piel con T” elevada, labios secos y levemente desorientado. Al control de signos vitales presenta:\n= FC: 135/min\n= FR: 25/min m T”:40,5*C\n= PA: 90/59\nA partir de estos antecedentes, ¿en cuál de las necesidades descritas en la tipología de Henderson se aprecian más alteraciones en este caso?",
     "o": [
       "Necesidad fisiológica.",
       "Necesidad de respirar normalmente.",
@@ -4492,7 +4494,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2022-23.webp"],
-    "s": "El control de los signos vitales de un paciente arroja los siguientes resultados:\n= FC: 98/min\n= FR: 33/min\nm T*:37,2*C\n= PA: 150/89 mmHg\n= Saturación O2: 86% ambiental\nSi además el paciente refiere disnea, ¿qué actividad de enfermería es prioritaria para este paciente?",
+    "s": "El control de los signos vitales de un paciente arroja los siguientes resultados:\n= FC: 98/min\n= FR: 33/min m T*:37,2*C\n= PA: 150/89 mmHg\n= Saturación O2: 86% ambiental\nSi además el paciente refiere disnea, ¿qué actividad de enfermería es prioritaria para este paciente?",
     "o": [
       "Realizar ejercicios respiratorios al paciente.",
       "Administrar medicamentos antihipertensivos.",
@@ -5619,7 +5621,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-atencion-enfermeria-tp/q/2024-16.webp"],
-    "s": "Una docente, en un taller de simulación, evalúa a una de sus estudiantes respecto de la administración de medicamentos vía intramuscular a un paciente hospitalizado. A continuación, se describe el procedimiento realizado por la estudiante:\n1. La técnico en enfermería revisa en la ficha clínica el procedimiento a realizar, entra en la habitación y se presenta.\n2. Verifica la identidad del paciente, preguntándole y viendo su brazalete.\n3. Explica el procedimiento al paciente y crea un ambiente de privacidad para éste.\n4. Realiza un lavado clínico de manos y se pone guantes de procedimiento.\n5. Aseptiza la región a puncionar con la tórula con alcohol y deja secar.\n6. Introduce la aguja formando un ángulo de 90◦con el músculo.\n7. Tira hacia atrás del émbolo para verificar que no ha penetrado con la aguja un vaso sanguíneo.\n8. Inyecta el medicamento con lentitud y retira la aguja con rapidez.\n9. Elimina la aguja en el dispensador de color amarillo.\n10. Devuelve al paciente a una posición cómoda.\n11. Realiza higiene de las manos, registra en la ficha el medicamento y el lugar de la inyección.\nDe acuerdo con la descripción anterior, ¿qué aspecto del procedimiento debe reforzar la docente para que la estudiante mejore su desempeño?",
+    "s": "Una docente, en un taller de simulación, evalúa a una de sus estudiantes respecto de la administración de medicamentos vía intramuscular a un paciente hospitalizado. A continuación, se describe el procedimiento realizado por la estudiante:\n1. La técnico en enfermería revisa en la ficha clínica el procedimiento a realizar, entra en la habitación y se presenta.\n2. Verifica la identidad del paciente, preguntándole y viendo su brazalete.\n3. Explica el procedimiento al paciente y crea un ambiente de privacidad para éste.\n4. Realiza un lavado clínico de manos y se pone guantes de procedimiento.\n5. Aseptiza la región a puncionar con la tórula con alcohol y deja secar.\n6. Introduce la aguja formando un ángulo de 90°con el músculo.\n7. Tira hacia atrás del émbolo para verificar que no ha penetrado con la aguja un vaso sanguíneo.\n8. Inyecta el medicamento con lentitud y retira la aguja con rapidez.\n9. Elimina la aguja en el dispensador de color amarillo.\n10. Devuelve al paciente a una posición cómoda.\n11. Realiza higiene de las manos, registra en la ficha el medicamento y el lugar de la inyección.\nDe acuerdo con la descripción anterior, ¿qué aspecto del procedimiento debe reforzar la docente para que la estudiante mejore su desempeño?",
     "o": [
       "La relación entre tipo de residuos y el color de contenedor para disponer de ellos.",
       "Los datos de identificación en la ficha médica, como el nombre del médico que genera la indicación.",

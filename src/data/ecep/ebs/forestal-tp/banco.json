@@ -372,7 +372,7 @@
     "c": 3,
     "img": ["/ecep/eb-forestal-tp/q/2017-24.webp"],
     "v": "ok",
-    "s": "Lea el siguiente caso y responda.\nCinco hectáreas de terreno serán intervenidas mediante faenas de cosecha forestal a tala rasa.  Este terreno presenta pendientes que varían entre 20% y 25%. Su régimen pluviométrico tiene precipitaciones anuales de 1.500 mm aproximadamente, concentradas en periodo otoño-invierno.\n¿Cuál de las siguientes opciones presenta un conjunto de medidas que contribuiría de mejor manera a prevenir la erosión por escurrimiento superficial de agua?",
+    "s": "Lea el siguiente caso y responda.\nCinco hectáreas de terreno serán intervenidas mediante faenas de cosecha forestal a tala rasa. Este terreno presenta pendientes que varían entre 20% y 25%. Su régimen pluviométrico tiene precipitaciones anuales de 1.500 mm aproximadamente, concentradas en periodo otoño-invierno.\n¿Cuál de las siguientes opciones presenta un conjunto de medidas que contribuiría de mejor manera a prevenir la erosión por escurrimiento superficial de agua?",
     "o": [
       "Iniciar la cosecha en otoño, replantar 12 a 24 meses después de la cosecha, excluir la presencia de ganado.",
       "Iniciar la cosecha en invierno, eliminar desechos mediante el uso de quemas controladas, replantar 6 a 8 meses después de la cosecha, excluir la presencia de ganado.",
@@ -563,7 +563,7 @@
     "img": ["/ecep/eb-forestal-tp/q/2017-36.webp"],
     "v": "ok",
     "s": "¿Cuántos metros cúbicos tiene el volumen aproximado de una troza de eucalipto cuyo diámetro promedio es de 20 pulgadas y un largo de 10 pies?",
-    "o": ["0,4  m³", "0,5  m³", "0,6  m³", "0,7  m³"]
+    "o": ["0,4 m³", "0,5 m³", "0,6 m³", "0,7 m³"]
   },
   {
     "id": "tfo-2017-37",
@@ -656,7 +656,7 @@
     "o": [
       "Son bosques de segundo crecimiento, que se distribuyen desde los 36°30’ a 40°30’ de latitud y entre los 100m y 1.000m sobre el nivel del mar en ambas cordilleras.",
       "Son bosques adultos, que se distribuyen desde los 45° a 52° de latitud, ocupan la zona de piedemonte en la Cordillera de los Andes y buena parte de la Depresión Intermedia.",
-      "Son bosques adultos, que se distribuyen desde los 38°30’ a 40°30’ de latitud, ocupan la parte superior de las elevaciones en la Cordillera de la Costa y no está presente en la Cordillera de los  Andes.",
+      "Son bosques adultos, que se distribuyen desde los 38°30’ a 40°30’ de latitud, ocupan la parte superior de las elevaciones en la Cordillera de la Costa y no está presente en la Cordillera de los Andes.",
       "Son bosques de segundo crecimiento, que se distribuyen desde los 32°30’ a 36°30’ de latitud, entre los 400m y 600m de altitud en la Cordillera de la Costa y por sobre los 1.000m en la Cordillera de los Andes."
     ]
   },
@@ -763,7 +763,7 @@
       "Realiza mantención de una estación monousuario para potenciar su rendimiento de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
       "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
       "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes  tipos de costura, con máquina recta industrial  y  máquinas industriales especiales."
+      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
     ],
     "g": "tfo-r2017-49",
     "rep": [2017, 2018, 2019]
@@ -777,7 +777,7 @@
     "c": 0,
     "img": ["/ecep/eb-forestal-tp/q/2017-50.webp"],
     "v": "ok",
-    "s": "Un docente  técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la  unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es más apropiado para evaluar el desempeño de los estudiantes?",
+    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es más apropiado para evaluar el desempeño de los estudiantes?",
     "o": ["Rúbrica.", "Pauta de cotejo.", "Escala de apreciación.", "Portafolio de evidencias."]
   },
   {
@@ -895,7 +895,7 @@
     "c": 2,
     "img": ["/ecep/eb-forestal-tp/q/2017-58.webp"],
     "v": "ok",
-    "s": "En  la  educación técnico profesional, ¿cuál  de las siguientes estrategias  metodológicas permite abordar de manera más directa objetivos de aprendizaje procedimentales?",
+    "s": "En la educación técnico profesional, ¿cuál de las siguientes estrategias metodológicas permite abordar de manera más directa objetivos de aprendizaje procedimentales?",
     "o": [
       "Juegos de roles.",
       "Salida a terreno.",
@@ -912,7 +912,7 @@
     "c": 1,
     "img": ["/ecep/eb-forestal-tp/q/2017-59.webp"],
     "v": "ok",
-    "s": "Un docente técnico profesional ha terminado con el diseño de las actividades de una unidad de aprendizaje.  A continuación, para el diseño de la actividad de evaluación, ha determinado cuales son los criterios de evaluación del aprendizaje. De acuerdo con las Orientaciones para la Gestión e Implementación del curriculum del MINEDUC, ¿qué debería realizar a continuación?",
+    "s": "Un docente técnico profesional ha terminado con el diseño de las actividades de una unidad de aprendizaje. A continuación, para el diseño de la actividad de evaluación, ha determinado cuales son los criterios de evaluación del aprendizaje. De acuerdo con las Orientaciones para la Gestión e Implementación del curriculum del MINEDUC, ¿qué debería realizar a continuación?",
     "o": [
       "Definir la actividad.",
       "Elaborar los indicadores.",
@@ -2101,7 +2101,7 @@
     "s": "En Chile, a pesar de la vigilancia y controles fitosanitarios llevados a cabo por el Servicio Agrícola y Ganadero (SAG) en los accesos internacionales del país, se ha registrado el ingreso al territorio nacional de diversos agentes u organismos nocivos para las condiciones ambientales y económicas.\nDurante los últimos años, ¿cuál es una de las plagas que se ha detectado en territorio chileno?",
     "o": [
       "Pissodes castaneus o gorgojo de la corteza del pino.",
-      "Sirex noctilio  o barrenador de madera de pino en pie.",
+      "Sirex noctilio o barrenador de madera de pino en pie.",
       "Hylotrupes bajulus o barrenador europeo de las casas.",
       "Lymantria dispar o polilla gitana, defoliador de Nothofagus."
     ]
@@ -2645,7 +2645,7 @@
     "o": [
       "Alnus nigra, Temu divaricatum, Weinmannia trichosperma y Fagus sylvatica.",
       "Amomyrtus mely, Acacia melanoxylon, Pseudotsuga mensiezii y Saxegothaea conspicua.",
-      "Blepharocalyx cruckshanksii, Acacia dealbata, Chamaecyparis lawsoniana y    Podocarpus salignus.",
+      "Blepharocalyx cruckshanksii, Acacia dealbata, Chamaecyparis lawsoniana y Podocarpus salignus.",
       "Eucalyptus globulus, Liriodendron tulipifera, Pseudotsuga mensiezii y Saxegothaea conspicu."
     ],
     "g": "tfo-r2017-40",

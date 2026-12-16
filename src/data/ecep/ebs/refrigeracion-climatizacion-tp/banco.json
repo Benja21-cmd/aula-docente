@@ -1252,7 +1252,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-26.webp"],
-    "s": "Lea la siguiente situación:\nSe fabricará un ducto de ventilación de 2 000 mm x 1 500 mm rectangular, en plancha de acero galvanizado de espesor 0,8 mm con un peso por m2 de 6 k/m2. Para su cubicación no se considerarán\npérdidas o traslapes.\n¿Cuántos k de plancha se requerirán?",
+    "s": "Lea la siguiente situación:\nSe fabricará un ducto de ventilación de 2 000 mm x 1 500 mm rectangular, en plancha de acero galvanizado de espesor 0,8 mm con un peso por m2 de 6 k/m2. Para su cubicación no se considerarán pérdidas o traslapes.\n¿Cuántos k de plancha se requerirán?",
     "o": ["246 k", "798 k", "1 368 k", "1 596 k"],
     "v": "ok"
   },
@@ -1428,7 +1428,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-39.webp"],
-    "s": "Lea la siguiente situación:\nAl medir la temperatura de descarga del compresor en un sistema destinado a la refrigeración de productos frescos a 2◦C , se observa una temperatura de descarga sobre los 100◦C.\n¿Cuál es la causa de la temperatura observada en la descarga?",
+    "s": "Lea la siguiente situación:\nAl medir la temperatura de descarga del compresor en un sistema destinado a la refrigeración de productos frescos a 2°C , se observa una temperatura de descarga sobre los 100°C.\n¿Cuál es la causa de la temperatura observada en la descarga?",
     "o": [
       "Migración de refrigerante.",
       "Retorno de refrigerante líquido.",
@@ -1696,7 +1696,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-56.webp"],
-    "s": "La Norma Chilena N◦3322/2013 establece un código de colores para identificar diferentes fracciones de residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer papeles y plásticos, respectivamente?",
+    "s": "La Norma Chilena N°3322/2013 establece un código de colores para identificar diferentes fracciones de residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer papeles y plásticos, respectivamente?",
     "o": ["Café y rojo.", "Azul y amarillo.", "Beige y burdeo.", "Gris claro y verde."],
     "v": "ok"
   },
@@ -1849,7 +1849,7 @@
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-06.webp"],
     "pre": "Observe la siguiente imagen:",
-    "s": "Si el sistema trabaja normalmente a 70 ◦C, ¿qué elemento debe ser manipulado en primera instancia para intentar resolver esta situación?",
+    "s": "Si el sistema trabaja normalmente a 70 °C, ¿qué elemento debe ser manipulado en primera instancia para intentar resolver esta situación?",
     "o": ["Bomba.", "Purgador.", "Separador hidráulico.", "Estanque de acumulación."],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2019-06.webp"],
     "v": "ok"
@@ -2077,7 +2077,7 @@
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-23.webp"],
     "pre": "Observe la siguiente tabla:",
-    "s": "¿En qué rango de funcionamiento está el compresor si la aspiración se encuentra a 194 ◦F y la descarga a 249 ◦F?",
+    "s": "¿En qué rango de funcionamiento está el compresor si la aspiración se encuentra a 194 °F y la descarga a 249 °F?",
     "o": ["Falla segura.", "Máximo admisible.", "Normal sin riesgo.", "Alto riesgo de falla."],
     "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2019-23.webp"],
     "v": "ok"
@@ -2298,7 +2298,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-39.webp"],
-    "s": "Un técnico inspeccionará un sistema de refrigeración de almacenamiento de productos congelados con temperatura de evaporación de -28 ◦C. El sistema opera en una ciudad con una temperatura promedio anual de 27 ◦C y H/R 75%. A partir de la observación del sistema y mediciones en diferentes puntos el técnico concluye que la aislación es insuficiente en la línea de aspiración del compresor.\n¿Qué observación lo llevó a esa conclusión?",
+    "s": "Un técnico inspeccionará un sistema de refrigeración de almacenamiento de productos congelados con temperatura de evaporación de -28 °C. El sistema opera en una ciudad con una temperatura promedio anual de 27 °C y H/R 75%. A partir de la observación del sistema y mediciones en diferentes puntos el técnico concluye que la aislación es insuficiente en la línea de aspiración del compresor.\n¿Qué observación lo llevó a esa conclusión?",
     "o": [
       "Escarchamiento en el evaporador.",
       "Agua sobre el aislante de la línea de aspiración.",
@@ -2445,7 +2445,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-50.webp"],
-    "s": "De acuerdo con la Ley N◦16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
+    "s": "De acuerdo con la Ley N°16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
     "o": [
       "La Dirección del Trabajo.",
       "La Mutual de Seguridad correspondiente.",
@@ -3449,7 +3449,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-19.webp"],
-    "s": "Para los sistemas de climatización con enfriadores de agua, se utiliza tubería de acero ASTM A53 schedule 40, cuyos datos estructurales son los siguientes:\n+ Diámetro exterior = 69 mm + Diámetro nominal = 2” + Espesor de pared = 4 mm + Capacidad de agua = 2 l/m + Peso específico = 0,02 g/mm* + Presión máxima = 2 500 psi\nSin considerar el agua en su interior, ¿cuánto pesa la tubería si cuenta con un tendido de 150 metros lineales?",
+    "s": "Para los sistemas de climatización con enfriadores de agua, se utiliza tubería de acero ASTM A53 schedule 40, cuyos datos estructurales son los siguientes:\n+ Diámetro exterior = 69 mm + Diámetro nominal = 2” + Espesor de pared = 4 mm + Capacidad de agua = 2 l/m + Peso específico = 0,02 g/mm* + Presión máxima = 2 500 psi Sin considerar el agua en su interior, ¿cuánto pesa la tubería si cuenta con un tendido de 150 metros lineales?",
     "o": ["300 kg", "780kg", "828 kg", "1028kg"],
     "v": "ok"
   },
@@ -3461,7 +3461,7 @@
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-20.webp"],
-    "s": "Se requiere instalar un ducto rectangular tipo B1, en posición horizontal recta. Se han definido los puntos de fijaciones y tirantes a utilizar. Sus dimensiones son:\n+ Largo: L + Ancho: W + Alto: A » Área de la sección transversal: S + Diámetro equivalente: e\nDe acuerdo con la norma de ductos de DITAR Chile del año 2015, ¿con qué información se puede determinar la distancia máxima entre los soportes del ducto rectangular a instalar?",
+    "s": "Se requiere instalar un ducto rectangular tipo B1, en posición horizontal recta. Se han definido los puntos de fijaciones y tirantes a utilizar. Sus dimensiones son:\n+ Largo: L + Ancho: W + Alto: A » Área de la sección transversal: S + Diámetro equivalente: e De acuerdo con la norma de ductos de DITAR Chile del año 2015, ¿con qué información se puede determinar la distancia máxima entre los soportes del ducto rectangular a instalar?",
     "o": ["L", "e", "A+W", "SxL"],
     "v": "ok"
   },
@@ -3611,7 +3611,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-32.webp"],
-    "s": "Observe el siguiente esquema, que representa un corte transversal del tubo donde se ubicará el bulbo sensor en un sistema de refrigeración: ON\nNa\nConsiderando que el tubo es de 5/8”, ¿en qué punto debe ubicarse el bulbo sensor?",
+    "s": "Observe el siguiente esquema, que representa un corte transversal del tubo donde se ubicará el bulbo sensor en un sistema de refrigeración: ON Na Considerando que el tubo es de 5/8”, ¿en qué punto debe ubicarse el bulbo sensor?",
     "o": ["Punto l.", "Punto ll.", "Punto lll.", "Punto IV."],
     "v": "ok"
   },
@@ -3737,13 +3737,15 @@
     "a": "conocimientos-tecnicos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-41.webp"],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-41.webp"
+    ],
     "s": "En un sistema de refrigeración destinado a la mantención de productos frescos que utiliza R-22, se detectó un problema de retorno de aceite, derivado de la selección incorrecta de la tubería de aspiración, dispuesta horizontalmente.\nConsiderando criterios técnicos de velocidad y caída de presión, ¿cuál de las siguientes tuberías soluciona el retorno de aceite?",
     "o": [
-      "Tubería de diámetro?***, que logra una velocidad de 5,18 m/s y una caída de presión equivalente en temperatura saturada de 0,1 K.",
-      "Tubería de diámetro*\"*, que logra una velocidad de 7,86 m/s y una caída de presión equivalente en temperatura saturada de 0,2 K.",
-      "Tubería de diámetro*”, que logra una velocidad de 18,8 m/s y una caída de presión equivalente en temperatura saturada de 1,6 K.",
-      "Tubería de diámetro*”, que logra una velocidad de 31,73 m/s y una caída de presión equivalente en temperatura saturada de 4,7 K."
+      "Tubería de diámetro 1 3/8\", que logra una velocidad de 5,18 m/s y una caída de presión equivalente en temperatura saturada de 0,1 K.",
+      "Tubería de diámetro 1 1/8\", que logra una velocidad de 7,86 m/s y una caída de presión equivalente en temperatura saturada de 0,2 K.",
+      "Tubería de diámetro 3/4\", que logra una velocidad de 18,8 m/s y una caída de presión equivalente en temperatura saturada de 1,6 K.",
+      "Tubería de diámetro 5/8\", que logra una velocidad de 31,73 m/s y una caída de presión equivalente en temperatura saturada de 4,7 K."
     ],
     "v": "ok"
   },
@@ -4248,7 +4250,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-19.webp"],
-    "s": "En un sistema de aire acondicionado cargado con R407C, el refrigerante en la entrada del evaporador se encuentra como mezcla (75% líquido y 25% vapor), a una temperatura de 7 ◦C. Considerando una presión de evaporación constante, ¿cuál es el comportamiento de la temperatura en el proceso de cambio de fase?",
+    "s": "En un sistema de aire acondicionado cargado con R407C, el refrigerante en la entrada del evaporador se encuentra como mezcla (75% líquido y 25% vapor), a una temperatura de 7 °C. Considerando una presión de evaporación constante, ¿cuál es el comportamiento de la temperatura en el proceso de cambio de fase?",
     "o": [
       "La temperatura fluctúa (sube y baja) durante el cambio de fase.",
       "La temperatura aumenta al finalizar el cambio de fase.",
@@ -4399,7 +4401,7 @@
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2024-31.webp"],
-    "s": "Al realizar soldaduras fuertes con plata al 15% en tuberías de cobre de 5/8” de diámetro, ¿cuáles son los valores de ajuste en los reguladores de oxígeno y acetileno utilizando boquilla n◦1?",
+    "s": "Al realizar soldaduras fuertes con plata al 15% en tuberías de cobre de 5/8” de diámetro, ¿cuáles son los valores de ajuste en los reguladores de oxígeno y acetileno utilizando boquilla n°1?",
     "o": [
       "Oxígeno 5 psi y acetileno 45 psi.",
       "Oxígeno 20 psi y acetileno 55 psi.",

@@ -25,7 +25,7 @@
     "c": 2,
     "img": ["/ecep/eb-gastronomia-tp/q/2017-02.webp"],
     "v": "ok",
-    "s": "En un casino, el menú de almuerzo del día martes fue arroz con pollo asado. Las preparaciones estuvieron en la línea de servicio 1 hora y 45 minutos a una temperatura de 68°C. De las 200 raciones\npreparadas solo se consumieron 160, por lo que el maestro de cocina determinó que se reutilizarían las preparaciones sobrantes al día siguiente para elaborar croquetas de arroz y ensalada de pollo.\nPara conservar los sobrantes de manera segura, ¿cuál de las siguientes acciones debe realizar el maestro antes de dejarlos en la cámara de frío?",
+    "s": "En un casino, el menú de almuerzo del día martes fue arroz con pollo asado. Las preparaciones estuvieron en la línea de servicio 1 hora y 45 minutos a una temperatura de 68°C. De las 200 raciones preparadas solo se consumieron 160, por lo que el maestro de cocina determinó que se reutilizarían las preparaciones sobrantes al día siguiente para elaborar croquetas de arroz y ensalada de pollo.\nPara conservar los sobrantes de manera segura, ¿cuál de las siguientes acciones debe realizar el maestro antes de dejarlos en la cámara de frío?",
     "o": [
       "Añadir hielo a las preparaciones.",
       "Mantener las preparaciones a 65°C hasta por dos horas.",
@@ -42,7 +42,7 @@
     "c": 0,
     "img": ["/ecep/eb-gastronomia-tp/q/2017-03.webp"],
     "v": "ok",
-    "s": "En un servicio de alimentación colectiva se recibe un pedido de tapapecho un día lunes. Al día siguiente se elaborará cazuela de vacuno. El encargado de bodega mantiene la carne a 3°C y entrega\nlos insumos a la cocina el martes a las 7:00 AM. El maestro de cocina comenzará la producción a las 9:00 AM.\nPara mantener la cadena de frío, ¿en qué rango de temperatura se debe conservar el corte de tapapecho hasta el momento de la producción?",
+    "s": "En un servicio de alimentación colectiva se recibe un pedido de tapapecho un día lunes. Al día siguiente se elaborará cazuela de vacuno. El encargado de bodega mantiene la carne a 3°C y entrega los insumos a la cocina el martes a las 7:00 AM. El maestro de cocina comenzará la producción a las 9:00 AM.\nPara mantener la cadena de frío, ¿en qué rango de temperatura se debe conservar el corte de tapapecho hasta el momento de la producción?",
     "o": ["0°C a 4°C", "4°C a 8°C", "3°C a 0°C", "4°C a 0°C"]
   },
   {
@@ -687,7 +687,7 @@
     "s": "Si la bodega utiliza el sistema FIFO para el manejo de las materias primas, ¿cuál de los lotes debe ser el último en ser usado en la producción?",
     "o": ["1°lote.", "2°lote.", "3°lote.", "4°lote."],
     "ie": ["/ecep/eb-gastronomia-tp/f/2017-44.webp"],
-    "pre": "En la bodega de un casino hay un stock de azúcar granulada correspondiente al 1°lote y que tiene\nfecha de vencimiento el 22 de enero del 2018. Hoy han llegado tres lotes más de azúcar granulada con las siguientes fechas de vencimiento:"
+    "pre": "En la bodega de un casino hay un stock de azúcar granulada correspondiente al 1°lote y que tiene fecha de vencimiento el 22 de enero del 2018. Hoy han llegado tres lotes más de azúcar granulada con las siguientes fechas de vencimiento:"
   },
   {
     "id": "tga-2017-45",
@@ -1637,9 +1637,11 @@
     "a": "genericas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-gastronomia-tp/q/2018-46.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2018-46.webp"
+    ],
     "v": "ok",
-    "s": "Preguntas Genéricas\nUna buena disposición de residuos busca ser amigable con el medio ambiente y evitar generar un impacto negativo inmediato o a largo plazo. Considerando lo anterior, ¿cuál es el orden correcto en el proceso de disposición de residuos?",
+    "s": "Una buena disposición de residuos busca ser amigable con el medio ambiente y evitar generar un impacto negativo inmediato o a largo plazo. Considerando lo anterior, ¿cuál es el orden correcto en el proceso de disposición de residuos?",
     "o": [
       "Prevención en la generación–reutilización–reciclaje–eliminación.",
       "Prevención en la generación–reciclaje–eliminación–reutilización.",
@@ -2621,9 +2623,11 @@
     "a": "genericas",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-gastronomia-tp/q/2019-46.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2019-46.webp"
+    ],
     "v": "ok",
-    "s": "Preguntas Genéricas\n¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
+    "s": "¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
     "o": [
       "Tiene una inversión inicial de bajo costo.",
       "Tiene posibilidades de ser almacenada.",
@@ -2695,7 +2699,7 @@
     "c": 3,
     "img": ["/ecep/eb-gastronomia-tp/q/2019-50.webp"],
     "v": "ok",
-    "s": "De acuerdo con la Ley N° 16744, ¿qué entidad determina si un accidente del trabajo se debió a una\nnegligencia inexcusable del trabajador?",
+    "s": "De acuerdo con la Ley N° 16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
     "o": [
       "La Dirección del Trabajo.",
       "La Mutual de Seguridad correspondiente.",

@@ -6089,9 +6089,11 @@
     "a": "despacho",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/q/2024-50.webp"],
+    "img": [
+      "/ecep/q/2024-50.webp"
+    ],
     "v": "ok",
-    "s": "Un emprendimiento que fabrica, vende y distribuye masas en porciones individuales (queques, galletas, bizcochos, etc.), debe entregar el siguiente pedido solicitado desde otra región:\n\n<t>Producto | Peso unitario | Cantidad | Empaque primario</t>\n<t>Queque de mármol | 95 g | 1.000 | Envoltorio de la marca.</t>\n<t>Muffin de arándanos | 115 g | 420 | Envoltorio de la marca.</t>\n<t>Cuchuflí de trufa | 55 g | 1.120 | Caja de 5 unidades de la marca.</t>\n<t>Galleta artesanal | 120 g | 2.250 | Envase sellado de la marca.</t>\n\nEl empaque para el traslado de estos productos debe cumplir con las siguientes condiciones:\n- Cajas de 500 gramos de carga.\n- Apilamiento inferior a 7 cajas, para no aplastar los productos.\n- Evitar el volcamiento o derrame.\n- Mantener siempre una sola posición de traslado.\n\nDe acuerdo con las condiciones descritas anteriormente, ¿cuál de los siguientes pedidos cumple con las exigencias de traslado?",
+    "s": "Un emprendimiento que fabrica, vende y distribuye masas en porciones individuales (queques, galletas, bizcochos, etc.), debe entregar el siguiente pedido solicitado desde otra región:\n\n<t># Producto | Peso unitario | Cantidad | Empaque primario</t>\n<t>Queque de mármol | 95 g | 1.000 | Envoltorio de la marca.</t>\n<t>Muffin de arándanos | 115 g | 420 | Envoltorio de la marca.</t>\n<t>Cuchuflí de trufa | 55 g | 1.120 | Caja de 5 unidades de la marca.</t>\n<t>Galleta artesanal | 120 g | 2.250 | Envase sellado de la marca.</t>\n\nEl empaque para el traslado de estos productos debe cumplir con las siguientes condiciones:\n- Cajas de 500 gramos de carga.\n- Apilamiento inferior a 7 cajas, para no aplastar los productos.\n- Evitar el volcamiento o derrame.\n- Mantener siempre una sola posición de traslado.\n\nDe acuerdo con las condiciones descritas anteriormente, ¿cuál de los siguientes pedidos cumple con las exigencias de traslado?",
     "o": [
       "Queque de mármol: en una caja de cartón de 15 unidades.\nMuffin: en una caja de cartón de 10 unidades.\nCuchuflí: en una caja de cartón de 10 unidades.\nGalleta: en una caja de cartón de 10 unidades.",
       "Queque de mármol: en una caja de cartón de 5 unidades.\nMuffin: en una caja de cartón de 10 unidades.\nCuchuflí: en una caja de cartón de 15 unidades.\nGalleta: en una caja de cartón de 10 unidades.",

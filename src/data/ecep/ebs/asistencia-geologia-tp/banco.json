@@ -654,7 +654,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-asistencia-geologia-tp/q/2018-04.webp"],
-    "s": "Al realizar un levantamiento topográfico para una exploración minera, ¿cuál es la secuencia en la que se deben ejecutar estas operaciones?\n1.  Selección del método del levantamiento.\n2.  Identificación de vértices de apoyo.\n3. Elaboración de planos y productos.",
+    "s": "Al realizar un levantamiento topográfico para una exploración minera, ¿cuál es la secuencia en la que se deben ejecutar estas operaciones?\n1. Selección del método del levantamiento.\n2. Identificación de vértices de apoyo.\n3. Elaboración de planos y productos.",
     "o": ["1, 2, 3", "3, 2, 1", "3, 1, 2", "2, 1, 3"],
     "v": "ok"
   },
@@ -899,7 +899,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-asistencia-geologia-tp/q/2018-22.webp"],
-    "s": "Lea el siguiente listado de equipos usados en la exploración y responda.\n1.  Raise borer.\n2.  Perforadora Pit Viper 351.\n3.  Excavadora frontal.\n4.  Equipo de circulación reversa.\n5.  Perforadora diamantina.\n¿Qué conjunto de equipos, del listado anterior, son necesarios para realizar recuperación de muestras de un terreno explorado?",
+    "s": "Lea el siguiente listado de equipos usados en la exploración y responda.\n1. Raise borer.\n2. Perforadora Pit Viper 351.\n3. Excavadora frontal.\n4. Equipo de circulación reversa.\n5. Perforadora diamantina.\n¿Qué conjunto de equipos, del listado anterior, son necesarios para realizar recuperación de muestras de un terreno explorado?",
     "o": ["1-2-5", "2-3-5", "2-4-3", "4-5-3"],
     "v": "ok"
   },
@@ -1856,7 +1856,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-asistencia-geologia-tp/q/2019-28.webp"],
-    "s": "En el proyecto minero en que usted trabaja, le solicitan que organice una exploración con recuperación de testigo.  Usted sabe que para ello debe:\n1. Almacenar del testigo.\n2. Posicionar el equipo.\n3. Realizar la perforación.\n4. Tomar la muestra.\n5. Marcar el punto.\n¿En qué orden deben realizarse estos procedimientos?",
+    "s": "En el proyecto minero en que usted trabaja, le solicitan que organice una exploración con recuperación de testigo. Usted sabe que para ello debe:\n1. Almacenar del testigo.\n2. Posicionar el equipo.\n3. Realizar la perforación.\n4. Tomar la muestra.\n5. Marcar el punto.\n¿En qué orden deben realizarse estos procedimientos?",
     "o": ["1, 2, 4, 3, 2", "5, 2, 3, 4, 1", "2, 5, 3, 1, 4", "1, 2, 3, 4, 5"],
     "v": "ok"
   },
@@ -1951,7 +1951,7 @@
     "m": "h",
     "c": 2,
     "img": ["/ecep/eb-asistencia-geologia-tp/q/2019-34.webp"],
-    "s": "Para el mantenimiento del equipo de perforación que se muestra en la imagen anterior se deben comprar nuevas brocas.  ¿De qué material deben ser estas brocas?",
+    "s": "Para el mantenimiento del equipo de perforación que se muestra en la imagen anterior se deben comprar nuevas brocas. ¿De qué material deben ser estas brocas?",
     "o": [
       "Carburo de tungsteno.",
       "Carburo de aluminio.",
@@ -4749,7 +4749,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-asistencia-geologia-tp/q/2023-40.webp"],
-    "s": "Se solicita un informe geológico, específicamente sobre la permeabilidad de las rocas sedimentarias existentes en un sector que se ha muestreado previamente. Las muestras fueron extraídas en una distribución lineal y equidistante, obteniéndose una muestra cada 25 metros en un tramo de 1 kilómetro.\nSe agrupan las muestran por tramos de 200 metros, se clasifican por litología y se obtiene lo siguiente:\nTramo 1: Litoarenitas y lutitas. Tramo 2: Litoarenitas y conglomerados. Tramo 3: Andesitas y basaltos. Tramo 4: Basaltos. Tramo 5: Arcosas y subarcosas\n¿Cuál de las siguientes opciones incluye todos los tramos en los que es necesario enviar las muestras a análisis de permeabilidad, de acuerdo con el requerimiento del informe?",
+    "s": "Se solicita un informe geológico, específicamente sobre la permeabilidad de las rocas sedimentarias existentes en un sector que se ha muestreado previamente. Las muestras fueron extraídas en una distribución lineal y equidistante, obteniéndose una muestra cada 25 metros en un tramo de 1 kilómetro.\nSe agrupan las muestran por tramos de 200 metros, se clasifican por litología y se obtiene lo siguiente:\nTramo 1: Litoarenitas y lutitas. Tramo 2: Litoarenitas y conglomerados. Tramo 3: Andesitas y basaltos. Tramo 4: Basaltos. Tramo 5: Arcosas y subarcosas ¿Cuál de las siguientes opciones incluye todos los tramos en los que es necesario enviar las muestras a análisis de permeabilidad, de acuerdo con el requerimiento del informe?",
     "o": ["Tramos 1 y 2.", "Tramos 1, 2 y 4.", "Tramos 3, 4 y 5.", "Tramos 1, 2 y 5."],
     "v": "ok"
   },

@@ -659,7 +659,7 @@
     "c": 1,
     "img": ["/ecep/eb-electronica-tp/q/2017-41.webp"],
     "v": "ok",
-    "s": "Observe la siguiente secuencia de programación para un Controlador Lógico Programable (PLC), la cual ha sido elaborada utilizando lenguaje de Mnemónicos. Esta corresponde a un circuito de enclavamiento o retención e incluye comandos asociados a la representación de contactos normalmente abiertos “N/A” y normalmente cerrados “N/C”: STR X1 OR Y1 AND NOT X2 OUT Y1\nDe acuerdo con la secuencia presentada, ¿qué función cumple la instrucción “AND NOT” dentro del programa?",
+    "s": "Observe la siguiente secuencia de programación para un Controlador Lógico Programable (PLC), la cual ha sido elaborada utilizando lenguaje de Mnemónicos. Esta corresponde a un circuito de enclavamiento o retención e incluye comandos asociados a la representación de contactos normalmente abiertos “N/A” y normalmente cerrados “N/C”: STR X1 OR Y1 AND NOT X2 OUT Y1 De acuerdo con la secuencia presentada, ¿qué función cumple la instrucción “AND NOT” dentro del programa?",
     "o": [
       "Inserta contacto serie N/A.",
       "Inserta contacto serie N/C.",
@@ -1232,7 +1232,7 @@
     "c": 2,
     "img": ["/ecep/eb-electronica-tp/q/2018-17.webp"],
     "v": "ok",
-    "s": "figura 2\nAl realizar mediciones con un multímetro, se obtienen los siguientes valores: VpRMS = 218[V]; VsRMS = 43,6[V]; c,DC = 392,15[mA]; Vd1 = Vd2 = Vd3 = Vd4 = 0,7[V]\nConsiderando los valores obtenidos, ¿cuál es la potencia absorbida por la carga R?",
+    "s": "Al realizar mediciones con un multímetro, se obtienen los siguientes valores: VpRMS = 218[V]; VsRMS = 43,6[V]; ic,DC = 392,15[mA]; Vd1 = Vd2 = Vd3 = Vd4 = 0,7[V] Considerando los valores obtenidos, ¿cuál es la potencia absorbida por la carga R?",
     "o": ["10,53 W", "10,88 W", "15,04 W", "15,39 W"],
     "ie": ["/ecep/eb-electronica-tp/f/2018-17.webp"],
     "pre": "A continuación se presentan dos figuras. La figura 1 representa un circuito rectificador de onda, y la figura 2 representa su señal senoidal.",
@@ -2199,7 +2199,7 @@
     "s": "¿Cuál es la cantidad de puertas lógicas básicas necesarias para implementar un circuito que describa dicha función?",
     "o": ["2", "3", "4", "5"],
     "ie": ["/ecep/eb-electronica-tp/f/2019-17.webp"],
-    "pre": "A partir de la siguiente función lógica:\ny=",
+    "pre": "A partir de la siguiente función lógica: y=",
     "g": "tec-r2019-17",
     "rep": [2019, 2020, 2021]
   },
@@ -2212,7 +2212,7 @@
     "c": 2,
     "img": ["/ecep/eb-electronica-tp/q/2019-18.webp"],
     "v": "ok",
-    "s": "Figura 2\nAl realizar mediciones con un multímetro, se obtienen los siguientes valores: VpRMS = 218[V]; VsRMS = 43,6[V]; c,DC = 392,15[mA]; Vd1 = Vd2 = Vd3 = Vd4 = 0,7[V]\nConsiderando los valores obtenidos, ¿cuál es la potencia absorbida por la carga R?",
+    "s": "Al realizar mediciones con un multímetro, se obtienen los siguientes valores: VpRMS = 218[V]; VsRMS = 43,6[V]; ic,DC = 392,15[mA]; Vd1 = Vd2 = Vd3 = Vd4 = 0,7[V] Considerando los valores obtenidos, ¿cuál es la potencia absorbida por la carga R?",
     "o": ["10,53 W", "10,88 W", "15,04 W", "15,39 W"],
     "ie": ["/ecep/eb-electronica-tp/f/2019-18.webp"],
     "pre": "A continuación se presentan dos figuras. La figura 1 representa un circuito rectificador de onda, y la figura 2 representa su señal senoidal.",
@@ -2289,7 +2289,7 @@
     "c": 1,
     "img": ["/ecep/eb-electronica-tp/q/2019-22.webp"],
     "v": "ok",
-    "s": "Al medir la temperatura de juntura de un amplificador TDA7377 en condiciones de operación, se obtuvo el siguiente resultado: Tj= 155 °C. Además, de su hoja de datos se desprende que Pmáx = 36W, Tc = 85 °C y Rjc = 1,8 °C/W\nDe acuerdo con los datos presentados, ¿cuál es el valor de potencia que está disipando el amplificador?",
+    "s": "Al medir la temperatura de juntura de un amplificador TDA7377 en condiciones de operación, se obtuvo el siguiente resultado: Tj= 155 °C. Además, de su hoja de datos se desprende que Pmáx = 36W, Tc = 85 °C y Rjc = 1,8 °C/W De acuerdo con los datos presentados, ¿cuál es el valor de potencia que está disipando el amplificador?",
     "o": ["36 W", "38,8 W", "72,2 W", "86,11 W"],
     "g": "tec-r2019-22",
     "rep": [2019, 2020, 2021]
@@ -3034,15 +3034,27 @@
     "y": 2020,
     "n": 8,
     "a": "automatizacion",
-    "m": "h",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-electronica-tp/q/2020-08.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2020-08.webp"
+    ],
     "v": "ok",
     "s": "Observe el siguiente esquema electrónico de un circuito digital compuesto por puertas básicas.",
-    "o": ["0 1 1 1 A B C S", "1 0 0 1 A B C S", "1 0 1 0 A B C S", "1 1 0 1"],
-    "ie": ["/ecep/eb-electronica-tp/f/2020-08.webp"],
+    "o": [
+      "0 1 1 1 A B C S",
+      "1 0 0 1 A B C S",
+      "1 0 1 0 A B C S",
+      "1 1 0 1"
+    ],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2020-08.webp"
+    ],
     "g": "tec-r2020-08",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tec-2020-09",
@@ -3160,7 +3172,7 @@
     "c": 3,
     "img": ["/ecep/eb-electronica-tp/q/2020-15.webp"],
     "v": "ok",
-    "s": "0 0 on off off on VDD 0 VDD off off on off 0 VDD 0 on on off off VDD VDD VDD off on on off 0\nConsiderando la información presentada, ¿cuál componente del circuito es necesario revisar?",
+    "s": "0 0 on off off on VDD 0 VDD off off on off 0 VDD 0 on on off off VDD VDD VDD off on on off 0 Considerando la información presentada, ¿cuál componente del circuito es necesario revisar?",
     "o": ["Q1", "Q2", "Q3", "Q4"],
     "ie": ["/ecep/eb-electronica-tp/f/2020-15.webp"],
     "pre": "Observe el siguiente diagrama simplificado de una compuerta NAND con tecnología CMOS. Se le han efectuado mediciones cuyos resultados se presentan en una tabla de verdad.",
@@ -3216,7 +3228,7 @@
     "s": "¿Cuál es la cantidad de puertas lógicas básicas necesarias para implementar un circuito que describa dicha función?",
     "o": ["2", "3", "4", "5"],
     "ie": ["/ecep/eb-electronica-tp/f/2020-18.webp"],
-    "pre": "A partir de la siguiente función lógica:\ny=",
+    "pre": "A partir de la siguiente función lógica: y=",
     "g": "tec-r2019-17",
     "rep": [2019, 2020, 2021]
   },
@@ -3290,7 +3302,7 @@
     "c": 1,
     "img": ["/ecep/eb-electronica-tp/q/2020-22.webp"],
     "v": "ok",
-    "s": "Al medir la temperatura de juntura de un amplificador TDA7377 en condiciones de operación, se obtuvo el siguiente resultado: Tj= 155 °C. Además, de su hoja de datos se desprende que Pmáx = 36W, Tc = 85 °C y Rjc = 1,8 °C/W\nDe acuerdo con los datos presentados, ¿cuál es el valor de potencia que está disipando el amplificador?",
+    "s": "Al medir la temperatura de juntura de un amplificador TDA7377 en condiciones de operación, se obtuvo el siguiente resultado: Tj= 155 °C. Además, de su hoja de datos se desprende que Pmáx = 36W, Tc = 85 °C y Rjc = 1,8 °C/W De acuerdo con los datos presentados, ¿cuál es el valor de potencia que está disipando el amplificador?",
     "o": ["36 W", "38,8 W", "72,2 W", "86,11 W"],
     "g": "tec-r2019-22",
     "rep": [2019, 2020, 2021]
@@ -4073,15 +4085,27 @@
     "y": 2021,
     "n": 8,
     "a": "automatizacion",
-    "m": "h",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-electronica-tp/q/2021-08.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2021-08.webp"
+    ],
     "v": "ok",
     "s": "Observe el siguiente esquema electrónico de un circuito digital compuesto por puertas básicas.",
-    "o": ["0 1 1 1 A B C S", "1 0 0 1 A B C S", "1 0 1 0 A B C S", "1 1 0 1"],
-    "ie": ["/ecep/eb-electronica-tp/f/2021-08.webp"],
+    "o": [
+      "0 1 1 1 A B C S",
+      "1 0 0 1 A B C S",
+      "1 0 1 0 A B C S",
+      "1 1 0 1"
+    ],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2021-08.webp"
+    ],
     "g": "tec-r2020-08",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tec-2021-09",
@@ -4199,7 +4223,7 @@
     "c": 3,
     "img": ["/ecep/eb-electronica-tp/q/2021-15.webp"],
     "v": "ok",
-    "s": "0 0 on off off on VDD 0 VDD off off on off 0 VDD 0 on on off off VDD VDD VDD off on on off 0\nConsiderando la información presentada, ¿cuál componente del circuito es necesario revisar?",
+    "s": "0 0 on off off on VDD 0 VDD off off on off 0 VDD 0 on on off off VDD VDD VDD off on on off 0 Considerando la información presentada, ¿cuál componente del circuito es necesario revisar?",
     "o": ["Q1", "Q2", "Q3", "Q4"],
     "ie": ["/ecep/eb-electronica-tp/f/2021-15.webp"],
     "pre": "Observe el siguiente diagrama simplificado de una compuerta NAND con tecnología CMOS. Se le han efectuado mediciones cuyos resultados se presentan en una tabla de verdad.",
@@ -4255,7 +4279,7 @@
     "s": "¿Cuál es la cantidad de puertas lógicas básicas necesarias para implementar un circuito que describa dicha función?",
     "o": ["2", "3", "4", "5"],
     "ie": ["/ecep/eb-electronica-tp/f/2021-18.webp"],
-    "pre": "A partir de la siguiente función lógica:\ny=",
+    "pre": "A partir de la siguiente función lógica: y=",
     "g": "tec-r2019-17",
     "rep": [2019, 2020, 2021]
   },
@@ -4329,7 +4353,7 @@
     "c": 1,
     "img": ["/ecep/eb-electronica-tp/q/2021-22.webp"],
     "v": "ok",
-    "s": "Al medir la temperatura de juntura de un amplificador TDA7377 en condiciones de operación, se obtuvo el siguiente resultado: Tj= 155 °C. Además, de su hoja de datos se desprende que Pmáx = 36W, Tc = 85 °C y Rjc = 1,8 °C/W\nDe acuerdo con los datos presentados, ¿cuál es el valor de potencia que está disipando el amplificador?",
+    "s": "Al medir la temperatura de juntura de un amplificador TDA7377 en condiciones de operación, se obtuvo el siguiente resultado: Tj= 155 °C. Además, de su hoja de datos se desprende que Pmáx = 36W, Tc = 85 °C y Rjc = 1,8 °C/W De acuerdo con los datos presentados, ¿cuál es el valor de potencia que está disipando el amplificador?",
     "o": ["36 W", "38,8 W", "72,2 W", "86,11 W"],
     "g": "tec-r2019-22",
     "rep": [2019, 2020, 2021]

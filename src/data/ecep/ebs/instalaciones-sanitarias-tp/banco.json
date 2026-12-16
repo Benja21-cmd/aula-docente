@@ -1289,9 +1289,11 @@
     "y": 2018,
     "n": 23,
     "a": "instalacion",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2018-23.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2018-23.webp"
+    ],
     "v": "ok",
     "s": "En los siguientes esquemas de canalizaciones subterráneas longitudinales, A representa la tubería de gas y B representa la tubería de agua potable.",
     "o": [
@@ -1604,14 +1606,16 @@
     "a": "instalacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2018-43.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2018-43.webp"
+    ],
     "v": "ok",
-    "s": "En una red de gas domiciliaria, de presión inferior a 2 kPa, se detectan problemas en el tránsito del flujo de gas.",
+    "s": "En una red de gas domiciliaria, de presión inferior a 2 kPa, se detectan problemas en el tránsito del flujo de gas.\nDe acuerdo con el DS N° 66/2007, ¿cuál de los siguientes instrumentos se debe utilizar para identificar la causa del problema?",
     "o": [
-      "De acuerdo con el DS N° 66/2007, ¿cuál de los siguientes instrumentos se debe utilizar para identificar",
-      "la causa del problema?",
-      "Barómetro. C Manómetro del tipo U.",
-      "Presostato. D Manómetro de Bourdon."
+      "Barómetro.",
+      "Presostato.",
+      "Manómetro del tipo U.",
+      "Manómetro de Bourdon."
     ]
   },
   {
@@ -1621,14 +1625,16 @@
     "a": "instalacion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2018-44.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2018-44.webp"
+    ],
     "v": "ok",
-    "s": "En una red de agua potable en base a cañería PEX, se ha detectado una filtración que debe ser reparada bajo la misma materialidad. Se decide utilizar una solución de adaptador tipo casquillo a presión.",
+    "s": "En una red de agua potable en base a cañería PEX, se ha detectado una filtración que debe ser reparada bajo la misma materialidad. Se decide utilizar una solución de adaptador tipo casquillo a presión.\nEn este procedimiento, ¿qué paso se debe realizar justo después de cortar el tubo de forma perpendicular al eje longitudinal?",
     "o": [
-      "En este procedimiento, ¿qué paso se debe realizar justo después de cortar el tubo de forma",
-      "perpendicular al eje longitudinal?",
-      "Introducir la tuerca. C Abrir los brazos del abocardador.",
-      "Introducir el anillo bicono. D Introducir el accesorio de unión de tubería."
+      "Introducir la tuerca.",
+      "Introducir el anillo bicono.",
+      "Abrir los brazos del abocardador.",
+      "Introducir el accesorio de unión de tubería."
     ]
   },
   {
@@ -2222,14 +2228,16 @@
     "a": "instalacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2019-20.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2019-20.webp"
+    ],
     "v": "ok",
-    "s": "En una instalación domiciliaria de alcantarillado se está construyendo un ramal entre las cámaras A y B. Se ha determinado que la cámara A tiene una cota de radier de salida de 98,20 m en relación con el PR de la obra (100 m) y que la distancia horizontal entre la cámara A y la cámara B es de 9 m.",
+    "s": "En una instalación domiciliaria de alcantarillado se está construyendo un ramal entre las cámaras A y B. Se ha determinado que la cámara A tiene una cota de radier de salida de 98,20 m en relación con el PR de la obra (100 m) y que la distancia horizontal entre la cámara A y la cámara B es de 9 m.\nSi el sentido de escurrimiento es de A hacia B, ¿cuál debe ser la cota de radier de entrada en la cámara B, para que el ramal cumpla con la pendiente <u>mínima</u> establecida en el RIDAA?",
     "o": [
-      "Si el sentido de escurrimiento es de A hacia B, ¿cuál debe ser la cota de radier de entrada en la cámara",
-      "B, para que el ramal cumpla con la pendiente mínima establecida en el RIDAA?",
-      "95,23 m C 97,93 m",
-      "97,57 m D 98,11 m"
+      "95,23 m",
+      "97,57 m",
+      "97,93 m",
+      "98,11 m"
     ]
   },
   {
@@ -2239,16 +2247,20 @@
     "a": "estudio",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2019-21.webp"],
-    "v": "ok",
-    "s": "Observe la siguiente sección de una fosa séptica de un proyecto de alcantarillado particular para una vivienda de 6 habitantes:",
-    "o": [
-      "De acuerdo con la imagen anterior, ¿qué se debe modificar en el proyecto para que cumpla con el DS",
-      "236?",
-      "La ventilación. C La altura de entrada.",
-      "El nivel de aguas. D El relleno compactado."
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2019-21.webp"
     ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2019-21.webp"]
+    "v": "ok",
+    "s": "Observe la siguiente sección de una fosa séptica de un proyecto de alcantarillado particular para una vivienda de 6 habitantes:\nDe acuerdo con la imagen anterior, ¿qué se debe modificar en el proyecto para que cumpla con el DS 236?",
+    "o": [
+      "La ventilación.",
+      "El nivel de aguas.",
+      "La altura de entrada.",
+      "El relleno compactado."
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2019-21.webp"
+    ]
   },
   {
     "id": "tis-2019-22",
@@ -2683,9 +2695,11 @@
     "a": "genericas",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2019-46.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2019-46.webp"
+    ],
     "v": "ok",
-    "s": "Preguntas Genéricas\n¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
+    "s": "¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
     "o": [
       "Tiene una inversión inicial de bajo costo.",
       "Tiene posibilidades de ser almacenada.",
@@ -3738,9 +3752,11 @@
     "a": "genericas",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2020-46.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2020-46.webp"
+    ],
     "v": "ok",
-    "s": "Preguntas Genéricas\nChile durante la última década se ha desafiado por incorporar las energías renovables a la matriz energética para lograr una mayor representatividad de ellas. Frente a este desafío, ¿cuál sería una desventaja de la energía geotérmica?",
+    "s": "Chile durante la última década se ha desafiado por incorporar las energías renovables a la matriz energética para lograr una mayor representatividad de ellas. Frente a este desafío, ¿cuál sería una desventaja de la energía geotérmica?",
     "o": [
       "Ocupa grandes extensiones de terreno.",
       "Necesita de un lugar seguro para su almacenamiento.",
@@ -3748,7 +3764,10 @@
       "Tiene riesgo de contaminación de aguas con metales tóxicos."
     ],
     "g": "tis-r2020-46",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tis-2020-47",
@@ -4394,7 +4413,7 @@
     "s": "Decreto N° 66, de 2 de febrero 2007 \"Aprueba Reglamento de Instalaciones Interiores y Medidores de Gas”\n¿Cuál de los siguientes valores se aproxima a la longitud máxima de la chimenea, si se instalan ambos calefones con un conducto común?",
     "o": ["18m", "25m", "30m", "80m"],
     "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2021-22.webp"],
-    "pre": "Se necesita instalar dos calefones de GLP (C1 y C2) de tiro natural con circuito abierto y descarga de gases, producto de la combustión, directo a la cubierta.\n= Potencia C1= 20 kW, Diámetro del conducto= 5” = Potencia C2= 30 kW, Diámetro del conducto= 5,5\"\nConsiderando la figura 40 del DS N° 66/2007 presentada a continuación: Figura 40. Dimensiones de chimenea para Artefactos de tiro natural a Gas Licuado de Petróleo.",
+    "pre": "Se necesita instalar dos calefones de GLP (C1 y C2) de tiro natural con circuito abierto y descarga de gases, producto de la combustión, directo a la cubierta.\n= Potencia C1= 20 kW, Diámetro del conducto= 5” = Potencia C2= 30 kW, Diámetro del conducto= 5,5\" Considerando la figura 40 del DS N° 66/2007 presentada a continuación: Figura 40. Dimensiones de chimenea para Artefactos de tiro natural a Gas Licuado de Petróleo.",
     "g": "tis-r2021-22",
     "rep": [2021, 2022]
   },
@@ -4464,14 +4483,27 @@
     "a": "instalacion",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-26.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-26.webp"
+    ],
     "v": "ok",
     "s": "Se tienen los siguientes artefactos para instalar en un recinto interior: un calefón de 20 kW, una cocina semindustrial de 16 kW y un horno de 4,0 kW.\nSi solo pueden instalarse artefactos tipo A, ¿cuánto es el volumen mínimo que debe tener el recinto?",
-    "o": ["8m?", "12m?", "20m?", "32m”"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2021-26.webp"],
+    "o": [
+      "8 m³",
+      "12 m³",
+      "20 m³",
+      "32 m³"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2021-26.webp"
+    ],
     "pre": "Observe la siguiente tabla sobre requisitos normativos de volumen en un recinto:",
     "g": "tis-r2020-38",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2021-27",
@@ -5462,14 +5494,27 @@
     "a": "instalacion",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2022-37.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2022-37.webp"
+    ],
     "v": "ok",
     "s": "Se tienen los siguientes artefactos para instalar en un recinto interior: un calefón de 20 kW, una cocina semindustrial de 16 kW y un horno de 4,0 kW.\nSi solo pueden instalarse artefactos tipo A, ¿cuánto es el volumen mínimo que debe tener el recinto?",
-    "o": ["8m3", "12m3", "20m?", "32m?"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2022-37.webp"],
+    "o": [
+      "8 m³",
+      "12 m³",
+      "20 m³",
+      "32 m³"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2022-37.webp"
+    ],
     "pre": "Observe la siguiente tabla sobre requisitos normativos de volumen en un recinto:",
     "g": "tis-r2020-38",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2022-38",

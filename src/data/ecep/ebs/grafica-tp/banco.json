@@ -300,7 +300,7 @@
     "c": 1,
     "img": ["/ecep/eb-grafica-tp/q/2017-19.webp"],
     "v": "ok",
-    "s": "Lea la siguiente definición:\nPropiedad de las tintas, definida también como falso cuerpo, que consiste en la fluidificación de la tinta mediante su agitación, volviendo por sí misma al estado coloidal cuando se deja en reposo.\nhttp://tecnicasdegrabado.es\n¿Qué propiedad de la tinta se define en el texto anterior?",
+    "s": "Lea la siguiente definición:\nPropiedad de las tintas, definida también como falso cuerpo, que consiste en la fluidificación de la tinta mediante su agitación, volviendo por sí misma al estado coloidal cuando se deja en reposo. http://tecnicasdegrabado.es ¿Qué propiedad de la tinta se define en el texto anterior?",
     "o": ["Curado.", "Tixotropía.", "Viscosidad.", "Adherencia."]
   },
   {
@@ -1851,7 +1851,7 @@
     "c": 1,
     "img": ["/ecep/eb-grafica-tp/q/2018-56.webp"],
     "v": "ok",
-    "s": "La Norma Chilena N° 3322/2013 establece un código de colores para identificar diferentes fracciones\nde residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer papeles y plásticos, respectivamente?",
+    "s": "La Norma Chilena N° 3322/2013 establece un código de colores para identificar diferentes fracciones de residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer papeles y plásticos, respectivamente?",
     "o": ["Café y rojo.", "Azul y amarillo.", "Beige y burdeo.", "Gris claro y verde."]
   },
   {
@@ -2654,7 +2654,7 @@
     "c": 1,
     "img": ["/ecep/eb-grafica-tp/q/2019-44.webp"],
     "v": "ok",
-    "s": "Se realiza la impresión de un producto tamaño carta, sobre couché de 135 g/m2 en cuatricromía por\nambos lados, en pliegos de tamaño 235 mm x 300 mm, con polilaminado mate por una sola cara más corte recto. El producto no sale en óptimas condiciones al realizar la terminación.\n¿Qué modificación al producto se debería realizar para evitar este error?",
+    "s": "Se realiza la impresión de un producto tamaño carta, sobre couché de 135 g/m2 en cuatricromía por ambos lados, en pliegos de tamaño 235 mm x 300 mm, con polilaminado mate por una sola cara más corte recto. El producto no sale en óptimas condiciones al realizar la terminación.\n¿Qué modificación al producto se debería realizar para evitar este error?",
     "o": [
       "Aumentar el tamaño del pliego.",
       "Aumentar el gramaje del sustrato.",
@@ -2685,9 +2685,11 @@
     "a": "genericas",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-grafica-tp/q/2019-46.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2019-46.webp"
+    ],
     "v": "ok",
-    "s": "Preguntas Genéricas\n¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
+    "s": "¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
     "o": [
       "Tiene una inversión inicial de bajo costo.",
       "Tiene posibilidades de ser almacenada.",
@@ -3671,7 +3673,7 @@
     "c": 1,
     "img": ["/ecep/eb-grafica-tp/q/2020-44.webp"],
     "v": "ok",
-    "s": "Se realiza la impresión de un producto tamaño carta, sobre couché de 135 g/m2 en cuatricromía por\nambos lados, en pliegos de tamaño 235 mm x 300 mm, con polilaminado mate por una sola cara más corte recto. El producto no sale en óptimas condiciones al realizar la terminación.\n¿Qué modificación al producto se debería realizar para evitar este error?",
+    "s": "Se realiza la impresión de un producto tamaño carta, sobre couché de 135 g/m2 en cuatricromía por ambos lados, en pliegos de tamaño 235 mm x 300 mm, con polilaminado mate por una sola cara más corte recto. El producto no sale en óptimas condiciones al realizar la terminación.\n¿Qué modificación al producto se debería realizar para evitar este error?",
     "o": [
       "Aumentar el tamaño del pliego.",
       "Aumentar el gramaje del sustrato.",
@@ -4633,7 +4635,7 @@
     "c": 1,
     "img": ["/ecep/eb-grafica-tp/q/2021-44.webp"],
     "v": "ok",
-    "s": "Se realiza la impresión de un producto tamaño carta, sobre couché de 135 g/m2 en cuatricromía por\nambos lados, en pliegos de tamaño 235 mm x 300 mm, con polilaminado mate por una sola cara más corte recto. El producto no sale en óptimas condiciones al realizar la terminación.\n¿Qué modificación al producto se debería realizar para evitar este error?",
+    "s": "Se realiza la impresión de un producto tamaño carta, sobre couché de 135 g/m2 en cuatricromía por ambos lados, en pliegos de tamaño 235 mm x 300 mm, con polilaminado mate por una sola cara más corte recto. El producto no sale en óptimas condiciones al realizar la terminación.\n¿Qué modificación al producto se debería realizar para evitar este error?",
     "o": [
       "Aumentar el tamaño del pliego.",
       "Aumentar el gramaje del sustrato.",

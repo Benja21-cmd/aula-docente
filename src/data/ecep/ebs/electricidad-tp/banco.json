@@ -2207,7 +2207,7 @@
     "c": 3,
     "img": ["/ecep/eb-electricidad-tp/q/2019-22.webp"],
     "v": "ok",
-    "s": "Considerando la permeabilidad del aire como 4× 10⁻⁷, y que se incorpora un núcleo ferromagnético\na la bobina mostrada en la imagen anterior, ¿cuál debe ser la permeabilidad del núcleo para obtener una inductancia de 40 mH?",
+    "s": "Considerando la permeabilidad del aire como 4× 10⁻⁷, y que se incorpora un núcleo ferromagnético a la bobina mostrada en la imagen anterior, ¿cuál debe ser la permeabilidad del núcleo para obtener una inductancia de 40 mH?",
     "o": ["0,648 mWb/A*m", "309,35 Wb/A*m", "310,077 kWb/A*m", "1 543,2 Wb/A*m"],
     "ie": ["/ecep/eb-electricidad-tp/f/2019-22.webp"],
     "pre": "Observe la siguiente imagen:",
@@ -2415,7 +2415,7 @@
     "c": 0,
     "img": ["/ecep/eb-electricidad-tp/q/2019-35.webp"],
     "v": "ok",
-    "s": "¿Qué instrumento de medición se debe seleccionar para verificar el desfase de 90°entre voltaje y\ncorriente que produce un condensador en la partida de un motor monofásico?",
+    "s": "¿Qué instrumento de medición se debe seleccionar para verificar el desfase de 90°entre voltaje y corriente que produce un condensador en la partida de un motor monofásico?",
     "o": ["Osciloscopio.", "Megóhmetro.", "Capacímetro.", "Puente de Wheatstone."]
   },
   {
@@ -2650,7 +2650,7 @@
     "c": 3,
     "img": ["/ecep/eb-electricidad-tp/q/2019-50.webp"],
     "v": "ok",
-    "s": "De acuerdo con la Ley N° 16744, ¿qué entidad determina si un accidente del trabajo se debió a una\nnegligencia inexcusable del trabajador?",
+    "s": "De acuerdo con la Ley N° 16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
     "o": [
       "La Dirección del Trabajo.",
       "La Mutual de Seguridad correspondiente.",
@@ -5041,7 +5041,7 @@
     "c": 3,
     "img": ["/ecep/eb-electricidad-tp/q/2022-10.webp"],
     "v": "ok",
-    "s": "Un docente solicita a sus estudiantes que calculen la corriente de carga (IL) en un motor trifásico, que tiene las siguientes características:\n= Voltaje de línea, VL = 380 V.\n= Potencia de entrada, Pe = 15 kW.\n= Factor de potencia, FP = 0,85.\nLos estudiantes desarrollan el ejercicio de la siguiente forma:\nPe= VL xIL x FP\nDespejando: IL = Pe/(VL xFP) y reemplazando valores: IL = 15000/(380 x0,85) = 46,4 A\n¿Qué intervención del profesor permite que los estudiantes comprendan el error cometido al desarrollar el ejercicio?",
+    "s": "Un docente solicita a sus estudiantes que calculen la corriente de carga (IL) en un motor trifásico, que tiene las siguientes características:\n= Voltaje de línea, VL = 380 V.\n= Potencia de entrada, Pe = 15 kW.\n= Factor de potencia, FP = 0,85.\nLos estudiantes desarrollan el ejercicio de la siguiente forma:\nPe= VL xIL x FP\nDespejando: IL = Pe/(VL xFP) y reemplazando valores: IL = 15000/(380 x0,85) = 46,4 A ¿Qué intervención del profesor permite que los estudiantes comprendan el error cometido al desarrollar el ejercicio?",
     "o": [
       "El docente indica la fórmula correcta que se debe usar y luego desarrolla el ejercicio y determina el resultado correcto.",
       "El docente simula el problema usando programas de la especialidad y luego pide a los estudiantes comparar el resultado obtenido con la respuesta dada anteriormente.",

@@ -198,7 +198,7 @@
     "c": 2,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-14.webp"],
     "v": "ok",
-    "s": "Para el despiece del polerón anterior, se identificaron las siguientes plantillas de una misma tela:\n1. Delantero.\n2. Bolsillo.\n3. Espalda.\n4. Manga.\n5. Cuello.\n6. \n¿Cuál es la plantilla que falta para completar el despiece anterior?",
+    "s": "Para el despiece del polerón anterior, se identificaron las siguientes plantillas de una misma tela:\n1. Delantero.\n2. Bolsillo.\n3. Espalda.\n4. Manga.\n5. Cuello.\n6.\n¿Cuál es la plantilla que falta para completar el despiece anterior?",
     "o": ["Cogotera.", "Bebedero.", "Costadillo.", "Fondo de bolsillo."],
     "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2017-14.webp"],
     "pre": "Observe la siguiente imagen:"
@@ -440,7 +440,7 @@
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-31.webp"],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nUna empresa textil debe producir 120 prendas según la siguiente orden de corte:\nTalla         40   42   44   46 Cantidad      20   20   40   40 Para optimizar el tiempo de producción, ¿cuántas capas de tela se deben tender para cumplir con la orden de corte?",
+    "s": "Lea la siguiente situación:\nUna empresa textil debe producir 120 prendas según la siguiente orden de corte:\nTalla 40 42 44 46 Cantidad 20 20 40 40 Para optimizar el tiempo de producción, ¿cuántas capas de tela se deben tender para cumplir con la orden de corte?",
     "o": ["10", "16", "18", "20"]
   },
   {
@@ -481,7 +481,7 @@
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-34.webp"],
     "v": "ok",
-    "s": "Máquinas utilizadas: recta industrial (hilo 120, aguja punta bola 90/14) y overlock (hilo 120, aguja punta bola 90/14).\nPara la confección de la falda de la ficha anterior se ejecutó la siguiente secuencia de operaciones:\n1. Entretelar pretina.\n2. Cerrar centro espalda con overlock.\n3. Pegar cierre.\n4. Cerrar costado con overlock.\n5. \n6. Hacer terminaciones.\n¿Cuál es la operación que falta en el número 5?",
+    "s": "Máquinas utilizadas: recta industrial (hilo 120, aguja punta bola 90/14) y overlock (hilo 120, aguja punta bola 90/14).\nPara la confección de la falda de la ficha anterior se ejecutó la siguiente secuencia de operaciones:\n1. Entretelar pretina.\n2. Cerrar centro espalda con overlock.\n3. Pegar cierre.\n4. Cerrar costado con overlock.\n5.\n6. Hacer terminaciones.\n¿Cuál es la operación que falta en el número 5?",
     "o": ["Montar pretina.", "Preparar presilla.", "Hacer sobrecostura.", "Hacer doble pespunte."],
     "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2017-34.webp"],
     "pre": "Observe la siguiente ficha técnica:\nFicha Técnica de confección\nCódigo: / Temporada:\nDescripción: / Tela:\nColección: / Proveedor:\nTallas: / Composición:"
@@ -495,7 +495,7 @@
     "c": 0,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2017-35.webp"],
     "v": "ok",
-    "s": "Para la confección de una camisa clásica masculina se realizó la siguiente secuencia de pasos:\n1.   Preparar cuello, pie de cuello y abotonadura de delanteros.\n2.   Fijar bolsillo en delantero.\n3.   Unir delanteros, hombros y embolsar espalda con canesú.\n4.\n5.   Preparar puños y pegar mangas.\n6.   Unir costados.\n7.   Montar puños y cuello.\n8.   Hacer terminaciones.\n¿Qué paso falta en el número 4 para completar la secuencia anterior?",
+    "s": "Para la confección de una camisa clásica masculina se realizó la siguiente secuencia de pasos:\n1. Preparar cuello, pie de cuello y abotonadura de delanteros.\n2. Fijar bolsillo en delantero.\n3. Unir delanteros, hombros y embolsar espalda con canesú.\n4.\n5. Preparar puños y pegar mangas.\n6. Unir costados.\n7. Montar puños y cuello.\n8. Hacer terminaciones.\n¿Qué paso falta en el número 4 para completar la secuencia anterior?",
     "o": [
       "Preparar tajalí.",
       "Preparar costadillo.",
@@ -1581,8 +1581,10 @@
     "a": "genericas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2018-46.webp"],
-    "s": "Preguntas Genéricas\nUna buena disposición de residuos busca ser amigable con el medio ambiente y evitar generar un impacto negativo inmediato o a largo plazo. Considerando lo anterior, ¿cuál es el orden correcto en el proceso de disposición de residuos?",
+    "img": [
+      "/ecep/eb-vestuario-confeccion-textil-tp/q/2018-46.webp"
+    ],
+    "s": "Una buena disposición de residuos busca ser amigable con el medio ambiente y evitar generar un impacto negativo inmediato o a largo plazo. Considerando lo anterior, ¿cuál es el orden correcto en el proceso de disposición de residuos?",
     "o": [
       "Prevención en la generación–reutilización–reciclaje–eliminación.",
       "Prevención en la generación–reciclaje–eliminación–reutilización.",
@@ -1742,7 +1744,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2018-56.webp"],
-    "s": "La Norma Chilena N◦3322/2013 establece un código de colores para identificar diferentes fracciones\nde residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer papeles y plásticos, respectivamente?",
+    "s": "La Norma Chilena N°3322/2013 establece un código de colores para identificar diferentes fracciones de residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer papeles y plásticos, respectivamente?",
     "o": ["Café y rojo.", "Azul y amarillo.", "Beige y burdeo.", "Gris claro y verde."],
     "v": "ok"
   },
@@ -2482,8 +2484,10 @@
     "a": "confeccion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2019-46.webp"],
-    "s": "Preguntas Genéricas\n¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
+    "img": [
+      "/ecep/eb-vestuario-confeccion-textil-tp/q/2019-46.webp"
+    ],
+    "s": "¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
     "o": [
       "Tiene una inversión inicial de bajo costo.",
       "Tiene posibilidades de ser almacenada.",
@@ -2537,7 +2541,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2019-50.webp"],
-    "s": "De acuerdo con la Ley N◦16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
+    "s": "De acuerdo con la Ley N°16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
     "o": [
       "La Dirección del Trabajo.",
       "La Mutual de Seguridad correspondiente.",
@@ -4412,8 +4416,10 @@
     "a": "materiales-maquinaria",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2022-36.webp"],
-    "s": "En un taller de confección textil se presenta un juego de plantillas para un vestido en tallas 42-44 y\n46. Según el plan de producción, se deben cortar 140 prendas de este artículo.\nLa orden de trabajo especifica el número de prendas a cortar por talla:\nT42- 40\n144- 40\n146- 60\nTotal de prendas 140 unidades.\n¿Cuántas veces se debe tizar cada juego de plantilla por talla, para lograr cortar 140 prendas en 20 Capas de tela?",
+    "img": [
+      "/ecep/eb-vestuario-confeccion-textil-tp/q/2022-36.webp"
+    ],
+    "s": "En un taller de confección textil se presenta un juego de plantillas para un vestido en tallas 42-44 y 46. Según el plan de producción, se deben cortar 140 prendas de este artículo.\nLa orden de trabajo especifica el número de prendas a cortar por talla:\nT42- 40\n144- 40\n146- 60\nTotal de prendas 140 unidades.\n¿Cuántas veces se debe tizar cada juego de plantilla por talla, para lograr cortar 140 prendas en 20 Capas de tela?",
     "o": [
       "T42/1 vez; T44 / 1 vez; T46 / 2 veces.",
       "T42/2 veces; T44 / 2 veces; T46 / 3 veces.",
@@ -5397,7 +5403,7 @@
     "m": "h",
     "c": 3,
     "img": ["/ecep/eb-vestuario-confeccion-textil-tp/q/2024-25.webp"],
-    "s": "Adaptado de catálogo Mercado Libre [Fotografía], por https://listado.mercadolibre.com\n¿Cómo se denomina la pieza de la imagen anterior?",
+    "s": "Adaptado de catálogo Mercado Libre [Fotografía], por https://listado.mercadolibre.com ¿Cómo se denomina la pieza de la imagen anterior?",
     "o": ["Carrete.", "Porta hilo.", "Lanzadera.", "Porta bobina."],
     "ie": ["/ecep/eb-vestuario-confeccion-textil-tp/f/2024-25.webp"],
     "v": "ok"

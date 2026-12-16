@@ -3623,7 +3623,9 @@
     "a": "sustentabilidad-tic",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2020-46.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2020-46.webp"
+    ],
     "v": "ok",
     "s": "Preguntas Genéricas.\n\nChile durante la última década se ha desafiado por incorporar las energías renovables a la matriz energética para lograr una mayor representatividad de ellas. Frente a este desafío, ¿cuál sería una desventaja de la energía geotérmica?",
     "o": [
@@ -3633,7 +3635,10 @@
       "Tiene riesgo de contaminación de aguas con metales tóxicos."
     ],
     "g": "tqi-r2020-46",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tqi-2020-47",
@@ -4680,7 +4685,9 @@
     "a": "sustentabilidad-tic",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2021-46.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2021-46.webp"
+    ],
     "v": "ok",
     "s": "Preguntas Genéricas.\n\nChile durante la última década se ha desafiado por incorporar las energías renovables a la matriz energética para lograr una mayor representatividad de ellas. Frente a este desafío, ¿cuál sería una desventaja de la energía geotérmica?",
     "o": [
@@ -4690,7 +4697,10 @@
       "Tiene riesgo de contaminación de aguas con metales tóxicos."
     ],
     "g": "tqi-r2020-46",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tqi-2021-47",
@@ -6769,7 +6779,7 @@
     "s": "En el análisis de agua potable, un parámetro que se debe medir para verificar la calidad física del agua, es el grado de turbiedad o pérdida de transparencia del agua. Según la NCh 409/1.Of 2005, ¿cuál es el procedimiento para calibrar el medidor de turbiedad por método nefelométrico en el análisis de agua potable?",
     "o": [
       "Se realiza una medición con patrón 0 UNT de agua libre de turbiedad y luego con patrón secundario 100 UNT obtenidos a partir de patrón primario de formazina de 4.000 UNT. Esto se debe realizar una vez al mes.",
-      "Se debe calibrar una vez por semana con solución patrón primario de formazina de 4.000 UNT y 5 patrones secundarios obtenidos por dilución de patrón primario, que una vez preparados se conservan a 5 ◦ C para futuros usos.",
+      "Se debe calibrar una vez por semana con solución patrón primario de formazina de 4.000 UNT y 5 patrones secundarios obtenidos por dilución de patrón primario, que una vez preparados se conservan a 5 ° C para futuros usos.",
       "Se debe realizar una calibración con dos patrones de UNT extremas. Para el rango superior se debe utilizar la suspensión patrón primario de formazina de 4.000 UNT y para el rango inferior, agua libre de turbiedad. Este procedimiento se realiza cada 10 mediciones de muestras problema.",
       "Se debe calibrar antes de cada uso usando patrones secundarios o suspensiones diluidas de turbiedad en todo el rango de trabajo, preparadas antes de su uso a partir de suspensión de 4.000 UNT y agua exenta de turbiedad. Una vez al mes calibración completa con suspensión estándar primaria de formazina."
     ]
@@ -6884,8 +6894,8 @@
     "o": [
       "Usar disolución de ácido sulfúrico (H2 SO4 ) como patrón primario. Valorar la disolución de NaOH con alícuota de disolución de H2 SO4 , usando indicador anaranjado de metilo.",
       "Usar ácido clorhídrico (HCl) como patrón primario. Valorar la disolución de NaOH con alícuota de HCl, usando indicador verde de bromocresol.",
-      "Usar ftalato ácido de potasio como patrón primario y secarlo en estufa a 105 ◦ C, seguido con estabilización en desecadora. Masar y disolver el ftalato en agua. Valorar la disolución de NaOH con el ftalato, usando indicador fenolftaleína.",
-      "Usar carbonato ácido de sodio como patrón primario. Secar el carbonato en estufa a 105 ◦ C, seguido de estabilización en desecadora. Masar y disolver el carbonato en agua. Valorar la disolución de NaOH con el carbonato, usando indicador rojo de metilo."
+      "Usar ftalato ácido de potasio como patrón primario y secarlo en estufa a 105 ° C, seguido con estabilización en desecadora. Masar y disolver el ftalato en agua. Valorar la disolución de NaOH con el ftalato, usando indicador fenolftaleína.",
+      "Usar carbonato ácido de sodio como patrón primario. Secar el carbonato en estufa a 105 ° C, seguido de estabilización en desecadora. Masar y disolver el carbonato en agua. Valorar la disolución de NaOH con el carbonato, usando indicador rojo de metilo."
     ]
   },
   {
@@ -7171,7 +7181,7 @@
     "c": 0,
     "img": ["/ecep/eb-quimica-industrial-tp/q/2024-45.webp"],
     "v": "ok",
-    "s": "En un laboratorio de control de calidad se debe realizar el ensayo de identidad para glucosa (PM= 180 g/mol, punto fusión = 146 ◦ C), cuya estructura química se presenta a continuación: ¿Qué equipamiento se requiere utilizar para su identificación como materia prima?",
+    "s": "En un laboratorio de control de calidad se debe realizar el ensayo de identidad para glucosa (PM= 180 g/mol, punto fusión = 146 ° C), cuya estructura química se presenta a continuación: ¿Qué equipamiento se requiere utilizar para su identificación como materia prima?",
     "o": [
       "Espectrofotómetro infrarrojo.",
       "Espectrofotómetro ultravioleta-visible.",
@@ -7192,7 +7202,7 @@
     "o": [
       "Aumentar el pH de hidrólisis a valores que se encuentren entre 8 y 9.",
       "Utilizar tiempos de fermentación menores a 6 horas, para evitar la descomposición de las levaduras en el proceso.",
-      "Favorecer la hidrólisis de almidón con enzimas amiloglucosidasas (AMG), aumentando la temperatura del reactor a 100 ◦ C.",
+      "Favorecer la hidrólisis de almidón con enzimas amiloglucosidasas (AMG), aumentando la temperatura del reactor a 100 ° C.",
       "Chequear el contenido de azúcares reductores durante la fermentación, obteniendo información del contenido alcohólico."
     ]
   },
@@ -7333,7 +7343,7 @@
     "v": "ok",
     "s": "En el proceso de producción de frutas es de gran relevancia que el producto llegue en óptimas condiciones organolépticas al consumidor. Considerando este objetivo, ¿qué tipo de medición se debe realizar para el seguimiento de la maduración de la fruta en un proceso de postcosecha?",
     "o": [
-      "Volumetría ácida para efectuar el seguimiento de azúcares (◦ Brix) y porcentaje de acidez.",
+      "Volumetría ácida para efectuar el seguimiento de azúcares (° Brix) y porcentaje de acidez.",
       "Método electroquímico para seguimiento de etileno, parámetro medido en la bomba de circulación de aire de la cámara de almacenamiento.",
       "Técnica de seguimiento colorimétrico en contraste con cartas, que, por desaparición de clorofila en el proceso de maduración, desenmascara el color de la fruta.",
       "Espectroscopía UV-Vis, para seguimiento de antocianinas y clorofila, que desaparecen a medida que avanza la maduración, y determinación de polifenoles y carotenoides, responsables del color."
@@ -7368,7 +7378,7 @@
     "s": "En una planta industrial, se requiere determinar el contenido de nitrógeno total en una muestra de aguas residuales. ¿Cuáles son los procedimientos utilizados, secuencialmente, en esta determinación?",
     "o": [
       "Filtración al vacío, digestión ácida, valoración.",
-      "Filtración al vacío, secado a 105 ◦ C, titulación por retroceso.",
+      "Filtración al vacío, secado a 105 ° C, titulación por retroceso.",
       "Digestión ácida, destilación a presión atmosférica, valoración.",
       "Alcalinización de la muestra, destilación a presión atmosférica, valoración."
     ]
@@ -7420,8 +7430,8 @@
     "o": [
       "Determinación de corrosión por medio de entornos salinos.",
       "Determinación colorimétrica de pH, identificando si es inferior a 2,0 o superior a 12,5.",
-      "Método voltamperométrico para la determinación de corrosión en cemento Portland a una tasa mayor de 5 mm por año a 55 ◦ C.",
-      "Método de la tasa de corrosión, con el que se revisa si el acero SAE 1020 se corroe a una tasa mayor de 6,35 mm por año, a una temperatura de 55 ◦ C."
+      "Método voltamperométrico para la determinación de corrosión en cemento Portland a una tasa mayor de 5 mm por año a 55 ° C.",
+      "Método de la tasa de corrosión, con el que se revisa si el acero SAE 1020 se corroe a una tasa mayor de 6,35 mm por año, a una temperatura de 55 ° C."
     ]
   }
 ]

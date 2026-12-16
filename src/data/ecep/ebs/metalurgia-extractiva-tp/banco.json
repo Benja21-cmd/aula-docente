@@ -378,7 +378,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2017-38.webp"],
-    "s": "Lea el siguiente caso y responda.\n• Un concentrado de cobre está formado por: CuFeS2, FeS2, y Cu5FeS4. El concentrado se funde según tecnología denominada Fusión-Conversión. • Este concentrado tiene la siguiente asociación: Concentrado + Fundentes + Energía ------> Mata + Escoria + Gas (5). • Además, posee las siguientes reacciones químicas:\n2Cu5 FeS4(s) + O2(g) = 5Cu2 S(l) + 2FeS(l)+SO2(g)\nFeS2(s) + O2(g) = FeS(l) + SO2(g)\n2CuFeS2(s) + O2 = Cu2S   + 2FeS + SO2\nFeS(l) + O2(g) = FeO(g) + SO2(l)\n2FeO + SiO2 = Fe2SiO4\n3FeO(l) + 1⁄2 O2(g) = Fe3O4(l)\nConsiderando los elementos del caso anterior, ¿cuál de los compuestos presentes en los productos de las reacciones forman parte de la Mata?",
+    "s": "Lea el siguiente caso y responda.\n• Un concentrado de cobre está formado por: CuFeS2, FeS2, y Cu5FeS4. El concentrado se funde según tecnología denominada Fusión-Conversión. • Este concentrado tiene la siguiente asociación: Concentrado + Fundentes + Energía ------> Mata + Escoria + Gas (5). • Además, posee las siguientes reacciones químicas:\n2Cu5 FeS4(s) + O2(g) = 5Cu2 S(l) + 2FeS(l)+SO2(g)\nFeS2(s) + O2(g) = FeS(l) + SO2(g)\n2CuFeS2(s) + O2 = Cu2S + 2FeS + SO2\nFeS(l) + O2(g) = FeO(g) + SO2(l)\n2FeO + SiO2 = Fe2SiO4\n3FeO(l) + 1⁄2 O2(g) = Fe3O4(l)\nConsiderando los elementos del caso anterior, ¿cuál de los compuestos presentes en los productos de las reacciones forman parte de la Mata?",
     "o": ["FeS y SO2.", "FeS y Cu2S.", "Cu2S y FeO.", "Fe2SiO4 y Fe3O4."],
     "v": "ok"
   },
@@ -714,7 +714,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2018-08.webp"],
-    "s": "Lea el siguiente texto y responda.\nEn la sección de molienda de bolas de una planta de beneficio se decide aumentar la dilución de la pulpa, modificando la concentración de sólidos (Cp)  de 0,65 a 0,3.\nSegún la información entregada, ¿cuál es el efecto que se producirá en el trabajo de molienda?",
+    "s": "Lea el siguiente texto y responda.\nEn la sección de molienda de bolas de una planta de beneficio se decide aumentar la dilución de la pulpa, modificando la concentración de sólidos (Cp) de 0,65 a 0,3.\nSegún la información entregada, ¿cuál es el efecto que se producirá en el trabajo de molienda?",
     "o": [
       "Disminuirá la velocidad crítica del molino.",
       "Disminuirá la segregación de gruesos y finos en el interior del molino.",
@@ -1851,7 +1851,7 @@
     "s": "La electroobtención del cobre presenta de forma simultánea dos reacciones químicas denominadas anódicas y catódicas.\n¿Cómo se expresa la ecuación anódica?",
     "o": [
       "Cu+2 + 2e- g Cu0",
-      "Fe+3 + e- g  Fe2",
+      "Fe+3 + e- g Fe2",
       "H2O g 2H+ + / O2 + 2e-",
       "/ O2 + 2H+ + 2e- g H2O"
     ],
@@ -1934,7 +1934,7 @@
     "m": "t",
     "c": 0,
     "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2019-31.webp"],
-    "s": "Observe la siguiente ecuación y responda.\nCuO  +  2H+  <=>  Cu2+ + H2O\nPara la construcción del diagrama de Pourbaix existen diferentes rectas. En la figura anterior está representada la reacción que se produce entre la tenorita y el ácido sulfúrico. ¿Cuál es una de las características que posee esta ecuación?",
+    "s": "Observe la siguiente ecuación y responda.\nCuO + 2H+ <=> Cu2+ + H2O\nPara la construcción del diagrama de Pourbaix existen diferentes rectas. En la figura anterior está representada la reacción que se produce entre la tenorita y el ácido sulfúrico. ¿Cuál es una de las características que posee esta ecuación?",
     "o": [
       "Solo depende del Ph",
       "Solo depende del potencial.",
@@ -4292,7 +4292,7 @@
     "m": "h",
     "c": 2,
     "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2024-11.webp"],
-    "s": "El docente observa que uno de los estudiantes desarrolla los siguientes pasos:\np p\n1. WI = Consumo e.e. / 10 (1/ P80 - 1/ F80) p p\n2. WI = 3 kWh/t / 10 (1/ 400 micrones - 1/ 100 micrones)\n3. WI = 3 kWh/t / 10 (1/20 - 1/10)\n4. WI = 3 kWh/t / 10 (0,05 - 0,1)\n5. WI = 3 kWh/t / 10 (-0,05)\n6. WI = 3 kWh/t / -0,5\n7. WI = -6 kWh/t\nSegún lo observado por el docente, ¿qué contenido debiese reforzar con el estudiante?",
+    "s": "El docente observa que uno de los estudiantes desarrolla los siguientes pasos: p p\n1. WI = Consumo e.e. / 10 (1/ P80 - 1/ F80) p p\n2. WI = 3 kWh/t / 10 (1/ 400 micrones - 1/ 100 micrones)\n3. WI = 3 kWh/t / 10 (1/20 - 1/10)\n4. WI = 3 kWh/t / 10 (0,05 - 0,1)\n5. WI = 3 kWh/t / 10 (-0,05)\n6. WI = 3 kWh/t / -0,5\n7. WI = -6 kWh/t\nSegún lo observado por el docente, ¿qué contenido debiese reforzar con el estudiante?",
     "o": [
       "Revisar la escritura de la fórmula usada.",
       "Practicar la transformación de unidades.",
@@ -4729,7 +4729,7 @@
     "c": 1,
     "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2024-42.webp"],
     "s": "Para obtener un producto con una humedad entre el 0,1% y 0,3% sin alterar sus características químicas y en el menor tiempo, ¿en qué rango de temperatura es posible alcanzar la humedad requerida en un secador rotatorio?",
-    "o": ["45 ◦C - 55 ◦C", "160 ◦C - 180 ◦C", "350 ◦C - 400 ◦C", "600 ◦C - 800 ◦C"],
+    "o": ["45 °C - 55 °C", "160 °C - 180 °C", "350 °C - 400 °C", "600 °C - 800 °C"],
     "v": "ok"
   },
   {

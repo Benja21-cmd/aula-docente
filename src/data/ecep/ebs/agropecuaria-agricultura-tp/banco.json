@@ -584,7 +584,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-42.webp"],
-    "s": "Se utiliza un generador de SO2 dentro de las cajas de uva de mesa que están almacenadas en una cámara de frío (0 ◦C y con un 90% a 95% de humedad relativa).\n¿Qué consecuencia se busca evitar al utilizar estas condiciones de almacenaje?",
+    "s": "Se utiliza un generador de SO2 dentro de las cajas de uva de mesa que están almacenadas en una cámara de frío (0 °C y con un 90% a 95% de humedad relativa).\n¿Qué consecuencia se busca evitar al utilizar estas condiciones de almacenaje?",
     "o": [
       "La respiración del racimo.",
       "La podredumbre del racimo.",
@@ -1001,7 +1001,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-12.webp"],
-    "s": "Para establecer 1 ha de lechugas con densidad de 12 plantas por m2 se utilizará un lote de semillas\ncon el 98% de germinación. Por otra parte, 1 g contiene 700 semillas y al momento de trasplante se seleccionará el 85% de las plántulas.\nConsiderando la información anterior, ¿cuántos gramos aproximados de semilla se deben sembrar en la almaciguera?",
+    "s": "Para establecer 1 ha de lechugas con densidad de 12 plantas por m2 se utilizará un lote de semillas con el 98% de germinación. Por otra parte, 1 g contiene 700 semillas y al momento de trasplante se seleccionará el 85% de las plántulas.\nConsiderando la información anterior, ¿cuántos gramos aproximados de semilla se deben sembrar en la almaciguera?",
     "o": ["149 g", "175 g", "202 g", "206 g"],
     "v": "ok"
   },
@@ -1400,7 +1400,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-40.webp"],
-    "s": "Se utiliza un generador de SO2 dentro de las cajas de uva de mesa que están almacenadas en una cámara de frío (0 ◦C y con un 90% a 95% de humedad relativa).\n¿Qué consecuencia se busca evitar al utilizar estas condiciones de almacenaje?",
+    "s": "Se utiliza un generador de SO2 dentro de las cajas de uva de mesa que están almacenadas en una cámara de frío (0 °C y con un 90% a 95% de humedad relativa).\n¿Qué consecuencia se busca evitar al utilizar estas condiciones de almacenaje?",
     "o": [
       "La respiración del racimo.",
       "La podredumbre del racimo.",
@@ -1501,8 +1501,10 @@
     "a": "genericas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-46.webp"],
-    "s": "Preguntas Genéricas\nUna buena disposición de residuos busca ser amigable con el medio ambiente y evitar generar un impacto negativo inmediato o a largo plazo. Considerando lo anterior, ¿cuál es el orden correcto en el proceso de disposición de residuos?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2018-46.webp"
+    ],
+    "s": "Una buena disposición de residuos busca ser amigable con el medio ambiente y evitar generar un impacto negativo inmediato o a largo plazo. Considerando lo anterior, ¿cuál es el orden correcto en el proceso de disposición de residuos?",
     "o": [
       "Prevención en la generación–reutilización–reciclaje–eliminación.",
       "Prevención en la generación–reciclaje–eliminación–reutilización.",
@@ -1663,7 +1665,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-56.webp"],
-    "s": "La Norma Chilena N◦3322/2013 establece un código de colores para identificar diferentes fracciones\nde residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer papeles y plásticos, respectivamente?",
+    "s": "La Norma Chilena N°3322/2013 establece un código de colores para identificar diferentes fracciones de residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer papeles y plásticos, respectivamente?",
     "o": ["Café y rojo.", "Azul y amarillo.", "Beige y burdeo.", "Gris claro y verde."],
     "v": "ok"
   },
@@ -1738,7 +1740,7 @@
     "m": "t",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-01.webp"],
-    "s": "Lea la siguiente descripción:\nSuelos ubicados en la precordillera andina de las regiones de O’Higgins y Maule (34◦00’ – 36◦00’\naprox.) en posición de piedmonts y coluvios, con pendientes de 5%, moderadamente profundos y francos. Presenta una permeabilidad moderada, sobre un sustrato de gravas angulares con matriz arcillosa. A causa de su relieve pueden presentar buen drenaje.\n¿A qué clase de capacidad de uso corresponden los suelos descritos?",
+    "s": "Lea la siguiente descripción:\nSuelos ubicados en la precordillera andina de las regiones de O’Higgins y Maule (34°00’ – 36°00’ aprox.) en posición de piedmonts y coluvios, con pendientes de 5%, moderadamente profundos y francos. Presenta una permeabilidad moderada, sobre un sustrato de gravas angulares con matriz arcillosa. A causa de su relieve pueden presentar buen drenaje.\n¿A qué clase de capacidad de uso corresponden los suelos descritos?",
     "o": ["Clase I.", "Clase III.", "Clase V.", "Clase VI."],
     "v": "ok"
   },
@@ -2014,7 +2016,7 @@
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-22.webp"],
-    "s": "Se tiene un cultivo de tomates en un invernadero con orientación norte-sur, ventilación cenital simple y lateral tipo cortina en ambos costados. El sistema de riego permite un buen manejo hídrico del cultivo y la fertilización es adecuada a los requerimientos. En la zona de emplazamiento, la ocurrencia de días nublados es escasa, las temperaturas medias diurnas y nocturnas, durante la floración varían entre 12 y 7 ◦C, respectivamente.\nEn este contexto, ¿qué manejo debiera realizarse para aumentar la cuaja de frutos?",
+    "s": "Se tiene un cultivo de tomates en un invernadero con orientación norte-sur, ventilación cenital simple y lateral tipo cortina en ambos costados. El sistema de riego permite un buen manejo hídrico del cultivo y la fertilización es adecuada a los requerimientos. En la zona de emplazamiento, la ocurrencia de días nublados es escasa, las temperaturas medias diurnas y nocturnas, durante la floración varían entre 12 y 7 °C, respectivamente.\nEn este contexto, ¿qué manejo debiera realizarse para aumentar la cuaja de frutos?",
     "o": [
       "Liberar abejorros.",
       "Hacer vibrar las plantas.",
@@ -2373,8 +2375,10 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-46.webp"],
-    "s": "Preguntas Genéricas\n¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2019-46.webp"
+    ],
+    "s": "¿Qué ventaja tiene el uso de la energía hidráulica respecto de otras fuentes energéticas?",
     "o": [
       "Tiene una inversión inicial de bajo costo.",
       "Tiene posibilidades de ser almacenada.",
@@ -2428,7 +2432,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-50.webp"],
-    "s": "De acuerdo con la Ley N◦16744, ¿qué entidad determina si un accidente del trabajo se debió a una\nnegligencia inexcusable del trabajador?",
+    "s": "De acuerdo con la Ley N°16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
     "o": [
       "La Dirección del Trabajo.",
       "La Mutual de Seguridad correspondiente.",
@@ -2866,7 +2870,7 @@
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-19.webp"],
-    "s": "Se tiene un cultivo de tomates en un invernadero con orientación norte-sur, ventilación cenital simple y lateral tipo cortina en ambos costados. El sistema de riego permite un buen manejo hídrico del cultivo y la fertilización es adecuada a los requerimientos. En la zona de emplazamiento, la ocurrencia de días nublados es escasa, las temperaturas medias diurnas y nocturnas, durante la floración varían entre 12 y 7 ◦C, respectivamente.\nEn este contexto, ¿qué manejo debiera realizarse para aumentar la cuaja de frutos?",
+    "s": "Se tiene un cultivo de tomates en un invernadero con orientación norte-sur, ventilación cenital simple y lateral tipo cortina en ambos costados. El sistema de riego permite un buen manejo hídrico del cultivo y la fertilización es adecuada a los requerimientos. En la zona de emplazamiento, la ocurrencia de días nublados es escasa, las temperaturas medias diurnas y nocturnas, durante la floración varían entre 12 y 7 °C, respectivamente.\nEn este contexto, ¿qué manejo debiera realizarse para aumentar la cuaja de frutos?",
     "o": [
       "Liberar abejorros.",
       "Hacer vibrar las plantas.",
@@ -3178,7 +3182,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-39.webp"],
-    "s": "Durante el transporte de duraznos y nectarines, ¿qué desorden fisiológico se puede desarrollar, si la temperatura de almacenamiento disminuye bajo los 5 ◦C en gran parte del trayecto?",
+    "s": "Durante el transporte de duraznos y nectarines, ¿qué desorden fisiológico se puede desarrollar, si la temperatura de almacenamiento disminuye bajo los 5 °C en gran parte del trayecto?",
     "o": ["Partidura.", "Entintado.", "Escaldado.", "Harinosidad."],
     "v": "ok"
   },
@@ -4571,7 +4575,7 @@
     "m": "t",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-20.webp"],
-    "s": "En una zona se ha registrado una evapotranspiración de referencia de 42 mm/semana para el período en que las plantas presentan su mayor área foliar.\nLa bibliografía indica los siguientes valores de Kc para el cultivo:\nFase desarrollo 1: 0,2 Fase desarrollo 2: 0,4 Fase desarrollo 3: 0,5 Fase desarrollo 4: 0,3\n¿Cuál es el requerimiento hídrico diario para el período indicado?",
+    "s": "En una zona se ha registrado una evapotranspiración de referencia de 42 mm/semana para el período en que las plantas presentan su mayor área foliar.\nLa bibliografía indica los siguientes valores de Kc para el cultivo:\nFase desarrollo 1: 0,2 Fase desarrollo 2: 0,4 Fase desarrollo 3: 0,5 Fase desarrollo 4: 0,3 ¿Cuál es el requerimiento hídrico diario para el período indicado?",
     "o": ["1,2 mm/día.", "1,8 mm/día.", "2,4 mm/día.", "3,0 mm/día."],
     "v": "ok"
   },
@@ -5193,12 +5197,14 @@
     "a": "cultivo-reproduccion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2023-19.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2023-19.webp"
+    ],
     "s": "¿Qué característica debe tener un sustrato que se utilizará para la propagación de portainjertos de palto?",
     "o": [
       "Nivel de pH sobre 7,5.",
       "Salinidad superior a 2,0 dS/m.",
-      "Densidad aparente bajo 1,3 g/cm?.",
+      "Densidad aparente bajo 1,3 g/cm³.",
       "Nivel de porosidad alrededor del 40%."
     ],
     "v": "ok"
