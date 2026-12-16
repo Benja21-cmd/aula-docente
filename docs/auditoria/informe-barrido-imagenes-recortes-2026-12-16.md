@@ -46,3 +46,10 @@ Conectividad de Redes, Construcciones Metálicas, Contabilidad, Dibujo Técnico 
 ## Actualización: espacio en blanco al pie de las imágenes y pruebas nuevas
 - Se recortó el espacio en blanco (y el marco y número de página de la hoja) de las imágenes de pregunta que dejaban media pantalla vacía, por ejemplo Dibujo Técnico 2017-05 y 2020-11. Se revisaron todas las imágenes de todas las bases; se recortaron alrededor de 600 (sobre todo Dibujo Técnico, Contabilidad, Servicio de Hotelería, Química Industrial, Matemática, Muebles y Telecomunicaciones). Solo se corta hacia abajo; el contenido no se toca.
 - Con las pruebas entregadas se re-recortaron desde el PDF oficial Conectividad de Redes (2021-07, 2021-23, 2022-02, 2022-05, 2022-12), Construcciones Metálicas (2021-09, -16, -19, -21, -26, -33, -54), Contabilidad (2023-05, -09, -27, -37), Dibujo Técnico 2022-31 y Construcción 2018-13 y 2018-46.
+
+## Auditoría de claves con las pruebas entregadas (Construcciones Metálicas, Contabilidad, Conectividad de Redes, Dibujo Técnico, Construcción)
+Se comparó la clave de cada pregunta cargada contra la planilla oficial de todos los años disponibles. Todas coinciden, salvo las que ya tenían nota para el estudiante (conectividad 2018-27 y 2019-27; dibujo 2017-18, 2018-47, 2020-13 y 2021-13) y dos de Construcciones Metálicas 2021 que no coincidían y se corrigieron a la clave oficial:
+- `tcm-2021-01`: de A (A tope) a C (Traslape). La figura muestra una placa apoyada sobre otra.
+- `tcm-2021-02`: de B a A, según la clave oficial; explicación reescrita.
+
+Aclaración: no faltan años en esas especialidades. Construcciones Metálicas 2021-2023 y Dibujo Técnico 2024 ya estaban cargados. Contabilidad 2021 no se carga porque su cuadernillo y su planilla de claves son idénticos a los de 2020. Conectividad de Redes 2021 (47) y 2022 (42) tienen todas las preguntas que traen las pruebas.
