@@ -1,0 +1,41 @@
+name: Reporte nocturno de analítica
+
+# Cada noche arma un Excel con todo lo que mide PostHog (últimas 24 horas y últimos 30 días).
+# 02:30 UTC = 23:30 en Chile en verano (22:30 en invierno). También se puede lanzar a mano desde la pestaña Actions.
+on:
+  schedule:
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reporte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install openpyxl pyzipper
+      - name: Generar reporte
+        run: python scripts/reporte_analitica.py
+        env:
+          POSTHOG_PERSONAL_API_KEY: ${{ secrets.POSTHOG_PERSONAL_API_KEY }}
+          POSTHOG_PROJECT_ID: ${{ vars.POSTHOG_PROJECT_ID }}
+          POSTHOG_API_HOST: ${{ vars.POSTHOG_API_HOST }}
+          # Entrega privada. El repositorio es público: nunca se sube el Excel sin cifrar.
+          REPORTE_CLAVE: ${{ secrets.REPORTE_CLAVE }}
+          REPORTE_CORREO: ${{ secrets.REPORTE_CORREO }}
+          SMTP_USUARIO: ${{ secrets.SMTP_USUARIO }}
+          SMTP_CLAVE: ${{ secrets.SMTP_CLAVE }}
+          SMTP_SERVIDOR: ${{ vars.SMTP_SERVIDOR }}
+      - name: Guardar el .zip cifrado
+        if: ${{ hashFiles('salida/*.zip') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: reporte-analitica
+          path: salida/*.zip
+          retention-days: 30

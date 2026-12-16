@@ -46,3 +46,21 @@ costos. PostHog mide personas y uso; Cloudflare mide tráfico del servidor.
 ## Privacidad
 Sin cookies, sin grabación de pantalla, sin captura automática de clics, sin guardar la IP (por eso no hay
 mapa de ubicación) y respetando "No rastrear". Si se agrega un aviso de privacidad, mencionar este uso.
+
+## Reporte nocturno en Excel
+Cada noche (≈ 23:30 hora de Chile) el flujo "Reporte nocturno de analítica" arma un Excel con todo:
+resumen de las últimas 24 horas y 30 días, por día, por hora, por día de la semana, especialidades,
+embudo, ensayos, preguntas más falladas y reportadas, páginas, dispositivos, de dónde llegan,
+quién vuelve, errores, velocidad de carga y todos los eventos.
+
+El repositorio es público, así que el archivo nunca se deja abierto. Se entrega de una de estas formas
+(o ambas):
+- **Correo:** secretos `REPORTE_CORREO` (a dónde llega), `SMTP_USUARIO` (el Gmail que envía) y
+  `SMTP_CLAVE` (contraseña de aplicación de Google).
+- **Descarga cifrada:** secreto `REPORTE_CLAVE` (la contraseña del .zip). El archivo queda en la
+  ejecución del flujo (Actions > Reporte nocturno de analítica > Artifacts), 30 días.
+
+Además se necesita el secreto `POSTHOG_PERSONAL_API_KEY`: en PostHog, foto de perfil >
+Personal API keys > Create, con permiso de lectura de consultas ("Query: Read"). El número del
+proyecto es 822172 (variable opcional `POSTHOG_PROJECT_ID`).
+Para correrlo ya: Actions > Reporte nocturno de analítica > Run workflow.
