@@ -5650,7 +5650,7 @@
     "n": 39,
     "a": "algoritmos-poo",
     "m": "t",
-    "c": 1,
+    "c": 3,
     "img": ["/ecep/eb-programacion-tp/q/2024-39.webp"],
     "s": "Un banco necesita renovar su sitio Web y este debe tener la sección de Simulación. En esta, dado un monto de crédito, una tasa de interés y una cantidad de cuotas, todas digitadas por el usuario, se calculará el monto de la cuota por pagar, usando fórmulas de matemática financiera.\n¿Qué capa se necesita para el correcto funcionamiento de esta sección?",
     "o": [
@@ -5659,7 +5659,8 @@
       "Capa de acceso a datos.",
       "Capa de lógica de negocios."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: calcular la cuota con fórmulas de matemática financiera es una regla de negocio, por lo que la alternativa correcta es la D (capa de lógica de negocios), no la B (capa de presentación) de la planilla oficial."
   },
   {
     "id": "tpr-2024-40",
