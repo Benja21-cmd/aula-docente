@@ -16,6 +16,7 @@ import {
   Sun,
   UserRound,
   Target,
+  Clock,
   Timer,
   TrendingUp,
   Zap,
@@ -58,7 +59,7 @@ import { abrirRegistro, diasHasta, useRegistro, useRegistroActivo } from "@/lib/
 const PRINCIPALES = [
   { to: "/" as const, label: "Resumen", icon: LayoutDashboard },
   { to: "/biblioteca" as const, label: "Estudiar", icon: BookOpen },
-  { to: "/practicar" as const, label: "Practicar", icon: Target },
+  { to: "/practicar" as const, label: "Practicar", icon: Clock },
   { to: "/ensayo" as const, label: "Ensayo", icon: Timer },
   { to: "/progreso" as const, label: "Progreso", icon: TrendingUp },
 ];
