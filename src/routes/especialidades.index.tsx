@@ -132,7 +132,7 @@ function Niveles() {
         <label className="relative block w-full sm:max-w-md">
           <span className="sr-only">Buscar tu especialidad en todos los niveles</span>
           <Search
-            className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-highlight"
+            className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground"
             aria-hidden="true"
           />
           <input
@@ -140,7 +140,7 @@ function Niveles() {
             value={busca}
             onChange={(e) => setBusca(e.target.value)}
             placeholder="Buscar especialidad (ej. electricidad, enfermería)"
-            className="h-12 w-full rounded-xl border-2 border-highlight/40 bg-highlight-soft pl-12 pr-4 text-base font-semibold text-foreground outline-none placeholder:font-medium placeholder:text-highlight/70 hover:border-highlight focus-visible:border-highlight focus-visible:bg-card focus-visible:ring-2 focus-visible:ring-highlight/30"
+            className="h-12 w-full rounded-xl border border-border bg-card pl-10 pr-3 text-base outline-none focus-visible:border-highlight focus-visible:ring-2 focus-visible:ring-highlight/30"
           />
         </label>
         {q &&
@@ -333,15 +333,15 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
       </div>
 
       <section aria-labelledby="disp-titulo" className="space-y-4">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <h2 id="disp-titulo" className="text-3xl">
-            Elige tu especialidad
-          </h2>
+        <h2 id="disp-titulo" className="text-3xl">
+          Elige tu especialidad
+        </h2>
+        <div className="overflow-hidden rounded-2xl border border-border bg-card">
           {disponibles.length > 3 && (
-            <label className="relative block w-full sm:w-80">
+            <label className="relative block border-b border-border bg-highlight-soft px-4 py-3 sm:px-6">
               <span className="sr-only">Buscar tu especialidad</span>
               <Search
-                className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-highlight"
+                className="pointer-events-none absolute left-8 top-1/2 h-5 w-5 -translate-y-1/2 text-highlight sm:left-10"
                 aria-hidden="true"
               />
               <input
@@ -349,74 +349,74 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
                 value={buscaEsp}
                 onChange={(e) => setBuscaEsp(e.target.value)}
                 placeholder="Buscar especialidad"
-                className="h-12 w-full rounded-xl border-2 border-highlight/40 bg-highlight-soft pl-12 pr-4 text-base font-semibold text-foreground outline-none placeholder:font-medium placeholder:text-highlight/70 hover:border-highlight focus-visible:border-highlight focus-visible:bg-card focus-visible:ring-2 focus-visible:ring-highlight/30"
+                className="h-12 w-full rounded-xl border-2 border-highlight/30 bg-card pl-12 pr-4 text-base font-semibold text-foreground outline-none placeholder:font-medium placeholder:text-muted-foreground focus-visible:border-highlight focus-visible:ring-2 focus-visible:ring-highlight/30"
               />
             </label>
           )}
-        </div>
-        {disponibles.length === 0 ? (
-          <p className="rounded-2xl border border-border bg-card p-5 text-sm leading-6 text-muted-foreground">
-            Este nivel todavía no tiene banco de preguntas. Las asignaturas de más abajo llegan
-            pronto.
-          </p>
-        ) : verDisponibles.length === 0 ? (
-          <p className="rounded-2xl border border-border bg-card p-5 text-sm leading-6 text-muted-foreground">
-            Ninguna especialidad coincide con tu búsqueda.
-          </p>
-        ) : (
-          <ul className="divide-y divide-border overflow-hidden rounded-2xl border border-border bg-card">
-            {verDisponibles.map((s) => {
-              const c = getStudyContent(s.id);
-              const esActual = s.id === actual;
-              const n = s.resumen?.preguntas ?? c.puntuables.length;
-              const ejes = s.resumen?.ejes ?? c.areas.length;
-              const desde = s.resumen?.desde;
-              const hasta = s.resumen?.hasta;
-              return (
-                <li key={s.id}>
-                  <button
-                    type="button"
-                    onClick={() => estudiar(s.id)}
-                    className="group flex w-full items-start gap-4 p-5 text-left transition-colors hover:bg-highlight-soft/60 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-highlight sm:items-center sm:gap-5 sm:p-6"
-                  >
-                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-highlight-soft text-highlight">
-                      <GraduationCap className="h-5 w-5" aria-hidden="true" />
-                    </span>
-                    <span className="min-w-0 flex-1">
-                      <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                        <span className="font-serif text-2xl font-medium leading-snug">
-                          {s.name}
+          {disponibles.length === 0 ? (
+            <p className="p-5 text-sm leading-6 text-muted-foreground">
+              Este nivel todavía no tiene banco de preguntas. Las asignaturas de más abajo llegan
+              pronto.
+            </p>
+          ) : verDisponibles.length === 0 ? (
+            <p className="p-5 text-sm leading-6 text-muted-foreground">
+              Ninguna especialidad coincide con tu búsqueda.
+            </p>
+          ) : (
+            <ul className="divide-y divide-border">
+              {verDisponibles.map((s) => {
+                const c = getStudyContent(s.id);
+                const esActual = s.id === actual;
+                const n = s.resumen?.preguntas ?? c.puntuables.length;
+                const ejes = s.resumen?.ejes ?? c.areas.length;
+                const desde = s.resumen?.desde;
+                const hasta = s.resumen?.hasta;
+                return (
+                  <li key={s.id}>
+                    <button
+                      type="button"
+                      onClick={() => estudiar(s.id)}
+                      className="group flex w-full items-start gap-4 p-5 text-left transition-colors hover:bg-highlight-soft/60 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-highlight sm:items-center sm:gap-5 sm:p-6"
+                    >
+                      <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-highlight-soft text-highlight">
+                        <GraduationCap className="h-5 w-5" aria-hidden="true" />
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                          <span className="font-serif text-2xl font-medium leading-snug">
+                            {s.name}
+                          </span>
+                          {esActual && (
+                            <span className="inline-flex items-center gap-1 rounded-full bg-highlight px-2.5 py-0.5 text-xs font-bold text-highlight-foreground">
+                              <Check className="h-3 w-3" aria-hidden="true" /> Estudiando
+                            </span>
+                          )}
                         </span>
-                        {esActual && (
-                          <span className="inline-flex items-center gap-1 rounded-full bg-highlight px-2.5 py-0.5 text-xs font-bold text-highlight-foreground">
-                            <Check className="h-3 w-3" aria-hidden="true" /> Estudiando
+                        <span className="mt-1 block text-sm tabular-nums text-muted-foreground">
+                          {n.toLocaleString("es-CL")} preguntas · {ejes} ejes
+                          {desde && hasta ? ` · ECEP ${desde}–${hasta}` : ""}
+                        </span>
+                        {c.areas.length > 0 && (
+                          <span className="mt-2 line-clamp-2 hidden text-sm leading-6 text-foreground/70 sm:block">
+                            {c.areas.map((a) => a.nombre).join(" · ")}
                           </span>
                         )}
                       </span>
-                      <span className="mt-1 block text-sm tabular-nums text-muted-foreground">
-                        {n.toLocaleString("es-CL")} preguntas · {ejes} ejes
-                        {desde && hasta ? ` · ECEP ${desde}–${hasta}` : ""}
+                      <span className="hidden h-11 shrink-0 items-center gap-2 rounded-xl bg-highlight px-5 text-sm font-bold text-highlight-foreground transition-colors group-hover:bg-highlight/90 sm:inline-flex">
+                        {esActual ? "Seguir" : "Estudiar"}
+                        <ArrowRight className="h-4 w-4" aria-hidden="true" />
                       </span>
-                      {c.areas.length > 0 && (
-                        <span className="mt-2 line-clamp-2 hidden text-sm leading-6 text-foreground/70 sm:block">
-                          {c.areas.map((a) => a.nombre).join(" · ")}
-                        </span>
-                      )}
-                    </span>
-                    <span className="hidden h-11 shrink-0 items-center gap-2 rounded-xl bg-highlight px-5 text-sm font-bold text-highlight-foreground transition-colors group-hover:bg-highlight/90 sm:inline-flex">
-                      {esActual ? "Seguir" : "Estudiar"}
-                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                    </span>
-                    <ArrowRight
-                      className="mt-3 h-5 w-5 shrink-0 text-highlight sm:hidden"
-                      aria-hidden="true"
-                    />
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-        )}
+                      <ArrowRight
+                        className="mt-3 h-5 w-5 shrink-0 text-highlight sm:hidden"
+                        aria-hidden="true"
+                      />
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </div>
       </section>
 
       {proximas.length > 0 && (
@@ -426,10 +426,10 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
               Próximamente
             </h2>
             {conBuscador && (
-              <label className="relative block w-full sm:w-80">
+              <label className="relative block w-full sm:w-64">
                 <span className="sr-only">Buscar entre las que llegan pronto</span>
                 <Search
-                  className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-highlight"
+                  className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground"
                   aria-hidden="true"
                 />
                 <input
@@ -437,7 +437,7 @@ function VistaNivel({ nivel }: { nivel: Nivel }) {
                   value={busca}
                   onChange={(e) => setBusca(e.target.value)}
                   placeholder="Buscar"
-                  className="h-12 w-full rounded-xl border-2 border-highlight/40 bg-highlight-soft pl-12 pr-4 text-base font-semibold text-foreground outline-none placeholder:font-medium placeholder:text-highlight/70 hover:border-highlight focus-visible:border-highlight focus-visible:bg-card focus-visible:ring-2 focus-visible:ring-highlight/30"
+                  className="h-12 w-full rounded-xl border border-border bg-card pl-10 pr-3 text-base outline-none focus-visible:border-highlight focus-visible:ring-2 focus-visible:ring-highlight/30"
                 />
               </label>
             )}
