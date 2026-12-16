@@ -36,7 +36,7 @@ AZUL = "1E3FA0"
 
 def consulta(sql: str):
     """Ejecuta una consulta HogQL y devuelve (columnas, filas)."""
-    host = os.environ.get("POSTHOG_API_HOST", "https://us.posthog.com").rstrip("/")
+    host = (os.environ.get("POSTHOG_API_HOST") or "https://us.posthog.com").rstrip("/")
     proyecto = os.environ.get("POSTHOG_PROJECT_ID") or "822172"
     clave = os.environ["POSTHOG_PERSONAL_API_KEY"]
     cuerpo = json.dumps({"query": {"kind": "HogQLQuery", "query": sql}}).encode()
