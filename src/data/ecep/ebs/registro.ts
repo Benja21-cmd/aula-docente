@@ -348,7 +348,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "tvt",
     explicaciones: true,
     avisoPruebas:
-      "Están cargadas las pruebas de 2017 a 2024 (2022 y 2023 tienen 42 preguntas oficiales, no 60). Las explicaciones paso a paso solo están listas para la prueba 2017; el resto se agregará más adelante.",
+      "Están cargadas las pruebas de 2017 a 2024 (2022 y 2023 tienen 42 preguntas oficiales, no 60). Todas las preguntas tienen su explicación paso a paso.",
   },
 ];
 
