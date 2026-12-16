@@ -1,4 +1,5 @@
 import { existsSync } from "node:fs";
+import { rutaImagen } from "@/lib/base";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { cargarContenido, getStudyContent, especialidadValida } from "./catalog";
@@ -67,8 +68,8 @@ describe("Specialty content", () => {
               : prefijo === "tmo"
                 ? 2023 // Montaje Industrial solo cuenta con pruebas oficiales hasta el año 2023.
                 : prefijo === "agpe"
-                    ? 2023 // Agropecuaria mención Pecuaria: no existe prueba 2024 (falta la planilla de claves).
-                    : 2024,
+                  ? 2023 // Agropecuaria mención Pecuaria: no existe prueba 2024 (falta la planilla de claves).
+                  : 2024,
       );
       expect(c.specialty?.resumen).toEqual({
         preguntas: c.puntuables.length,
@@ -86,7 +87,7 @@ describe("Specialty content", () => {
         expect(q.c).toBeLessThanOrEqual(3);
         expect(q.img.length, q.id).toBeGreaterThan(0);
         for (const f of [...q.img, ...(q.ie ?? []), ...(q.au ?? [])]) {
-          expect(existsSync(path.join(process.cwd(), "public", f)), f).toBe(true);
+          expect(existsSync(path.join(process.cwd(), "public", rutaImagen(f))), f).toBe(true);
         }
         if (q.g) porGrupo.set(q.g, (porGrupo.get(q.g) ?? new Set()).add(q.c));
         if (q.m === "i") continue;
@@ -204,7 +205,7 @@ describe("Specialty content", () => {
       expect(q.c).toBeLessThanOrEqual(3);
       expect(q.img.length, q.id).toBeGreaterThan(0);
       for (const f of [...q.img, ...(q.ie ?? [])]) {
-        expect(existsSync(path.join(process.cwd(), "public", f)), f).toBe(true);
+        expect(existsSync(path.join(process.cwd(), "public", rutaImagen(f))), f).toBe(true);
       }
       if (q.m === "i") continue;
       expect(q.o, q.id).toHaveLength(4);
@@ -250,7 +251,7 @@ describe("Specialty content", () => {
       expect(q.s?.length, q.id).toBeGreaterThan(5);
       if (q.m === "h") expect(q.ie?.length, q.id).toBeGreaterThan(0);
       for (const f of q.img) {
-        expect(existsSync(path.join(process.cwd(), "public", f)), f).toBe(true);
+        expect(existsSync(path.join(process.cwd(), "public", rutaImagen(f))), f).toBe(true);
       }
     }
     // Las repetidas comparten la letra correcta.
