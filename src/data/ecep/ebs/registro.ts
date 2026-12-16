@@ -138,7 +138,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "agpe",
     explicaciones: true,
     avisoPruebas:
-      "Están cargadas las pruebas de 2017 a 2023 (la de 2023 tiene solo 42 preguntas oficiales, no 60). Falta 2024: el material entregado no incluye su planilla de claves. Aún faltan las explicaciones de algunas preguntas, que se agregarán más adelante.",
+      "Están cargadas las pruebas de 2017 a 2023 (la de 2022 tiene 47 preguntas oficiales y la de 2023 tiene 42, no 60). Falta 2024: el material entregado no incluye su planilla de claves. Aún faltan las explicaciones de algunas preguntas, que se agregarán más adelante.",
   },
   {
     id: "asistencia-geologia-tp",

@@ -4188,7 +4188,7 @@
     "id": "agpe-2022-06",
     "y": 2022,
     "n": 6,
-    "a": "produccion-leche",
+    "a": "ensenanza",
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-06.webp"],
@@ -4282,18 +4282,10 @@
     "id": "agpe-2022-14",
     "y": 2022,
     "n": 14,
-    "a": "ensenanza",
-    "m": "h",
+    "a": "cultivo-fitosanitario",
+    "m": "i",
     "c": 3,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-14.webp"],
-    "s": "Durante una actividad, la docente ha planificado que los estudiantes realicen distintos tipos de injertos. En su planificación consideró los siguientes tipos de injertos para practicar secuencialmente:\n= Injerto en hendidura.\n= Injerto de puente.\n= Injerto en lengúeta.\n= Injerto de púa en empalme.\n= Injerto de escudete (en T).\nTras comenzar con el injerto en hendidura, notó que a los estudiantes se les hacía complejo realizar los cortes y conseguir una unión correcta, a causa de la falta de experiencia, por lo que se vio en la necesidad de repensar el orden original de los ejercicios de injertación, tomando en cuenta que debía partir por el más sencillo en cuanto al tipo y número de cortes.",
-    "o": [
-      "Injerto de puente.",
-      "Injerto en lengúeta.",
-      "Injerto de escudete (en T).",
-      "Injerto de púa en empalme."
-    ],
-    "ie": ["/ecep/eb-agropecuaria-pecuaria-tp/f/2022-14.webp"],
     "v": "ok"
   },
   {
@@ -4538,18 +4530,10 @@
     "id": "agpe-2022-33",
     "y": 2022,
     "n": 33,
-    "a": "cultivo-fitosanitario",
-    "m": "h",
+    "a": "zootecnia",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-33.webp"],
-    "s": "En un campo de vides de variedad tinta, se requiere favorecer el balance fotosintético y mejorar el microclima del cultivo.",
-    "o": [
-      "Favorecer la eficiencia fotosintética.",
-      "Estimular el crecimiento de feminelas.",
-      "Exponer los racimos a la luz directa y al viento.",
-      "Detener el crecimiento y concentrar los nutrientes en los racimos."
-    ],
-    "ie": ["/ecep/eb-agropecuaria-pecuaria-tp/f/2022-33.webp"],
     "v": "ok"
   },
   {
@@ -4566,7 +4550,7 @@
     "id": "agpe-2022-35",
     "y": 2022,
     "n": 35,
-    "a": "produccion-leche",
+    "a": "zootecnia",
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-35.webp"],
@@ -4576,7 +4560,7 @@
     "id": "agpe-2022-36",
     "y": 2022,
     "n": 36,
-    "a": "produccion-leche",
+    "a": "zootecnia",
     "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-36.webp"],
@@ -4587,11 +4571,9 @@
     "y": 2022,
     "n": 37,
     "a": "zootecnia",
-    "m": "t",
+    "m": "i",
     "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-37.webp"],
-    "s": "Durante el muestreo de bayas de una variedad tinta con 22,6” Brix se detectó que las semillas tenían color marrón oscuro. Si el vino se elabora con la fruta cosechada en este estado, ¿qué característica tendrá una vez terminado?",
-    "o": ["Bajo color.", "Acidez alta.", "Astringencia suave.", "Insuficiente grado alcohólico."],
     "v": "ok"
   },
   {
@@ -4599,17 +4581,9 @@
     "y": 2022,
     "n": 38,
     "a": "produccion-leche",
-    "m": "h",
+    "m": "i",
     "c": 1,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-38.webp"],
-    "s": "¿Qué medida permite optimizar la cosecha, evitando la excesiva oxidación enzimática?",
-    "o": [
-      "Realizar una chapoda antes de cosechar.",
-      "Realizar un deshoje severo el día de la cosecha.",
-      "Realizar un despunte de los brotes productivos antes de cosechar.",
-      "Realizar eliminación de racimos enfermos justo antes de la cosecha."
-    ],
-    "ie": ["/ecep/eb-agropecuaria-pecuaria-tp/f/2022-38.webp"],
     "v": "ok"
   },
   {
@@ -4628,10 +4602,9 @@
     "n": 40,
     "a": "produccion-leche",
     "m": "i",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-40.webp"],
-    "v": "ok",
-    "obs": "DeProfe cambió esta respuesta: un embrión de 7 días de edad es el adecuado para transferirlo de forma no quirúrgica."
+    "v": "ok"
   },
   {
     "id": "agpe-2022-41",
@@ -4639,21 +4612,70 @@
     "n": 41,
     "a": "produccion-leche",
     "m": "i",
-    "c": 1,
+    "c": 2,
     "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-41.webp"],
-    "v": "ok",
-    "obs": "DeProfe cambió esta respuesta: la pubertad del verraco se marca por la presencia de espermatozoides maduros en el eyaculado."
+    "v": "ok"
   },
   {
     "id": "agpe-2022-42",
     "y": 2022,
     "n": 42,
-    "a": "produccion-leche",
+    "a": "zootecnia",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-42.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "agpe-2022-43",
+    "y": 2022,
+    "n": 43,
+    "a": "reproduccion-animal",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-43.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "agpe-2022-44",
+    "y": 2022,
+    "n": 44,
+    "a": "reproduccion-animal",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-44.webp"],
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: la pubertad del verraco se marca por la presencia de espermatozoides maduros en el eyaculado."
+  },
+  {
+    "id": "agpe-2022-45",
+    "y": 2022,
+    "n": 45,
+    "a": "reproduccion-animal",
     "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-42.webp"],
-    "v": "ok",
-    "obs": "DeProfe cambió esta respuesta: la pubertad de las cerdas Landrace se manifiesta con mayor probabilidad entre los 5 y los 6 meses."
+    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-45.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "agpe-2022-46",
+    "y": 2022,
+    "n": 46,
+    "a": "suelos-praderas",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-46.webp"],
+    "v": "ok"
+  },
+  {
+    "id": "agpe-2022-47",
+    "y": 2022,
+    "n": 47,
+    "a": "suelos-praderas",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-47.webp"],
+    "v": "ok"
   },
   {
     "id": "agpe-2023-01",

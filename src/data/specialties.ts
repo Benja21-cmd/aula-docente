@@ -279,7 +279,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
-    resumen: { preguntas: 384, desde: 2017, hasta: 2023, ejes: 7 },
+    resumen: { preguntas: 389, desde: 2017, hasta: 2023, ejes: 7 },
   },
   {
     id: "asistencia-geologia-tp",
