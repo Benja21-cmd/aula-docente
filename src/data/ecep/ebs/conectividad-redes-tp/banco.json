@@ -4804,7 +4804,7 @@
     "m": "t",
     "c": 3,
     "v": "ok",
-    "s": "Observe la siguiente tabla:\n\nDepartamento | Host | Red | Prefijo | 1er Host Válido | Último Host Válido | Broadcast\nFinanzas | 615 | 192.168.0.0 | 22 | 192.168.0.1 | 192.168.3.254 | 192.168.3.255\nVentas | 500 | 192.168.4.0 | 23 | 192.168.4.1 | 192.168.5.254 | 192.168.5.255\nGerencia | 200 | 192.168.6.0 | 24 | 192.168.6.1 | 192.168.6.254 | 192.168.6.255\nBodega | 15 | 192.168.7.0 | 28 | 192.168.7.1 | 192.168.7.14 | 192.168.7.15\n\nSegún el plan de direccionamiento dado, ¿qué máscaras de subred corresponden a cada departamento?",
+    "s": "Observe la siguiente tabla:\n\n<t>Departamento | Host | Red | Prefijo | 1er Host Válido | Último Host Válido | Broadcast</t>\n<t>Finanzas | 615 | 192.168.0.0 | 22 | 192.168.0.1 | 192.168.3.254 | 192.168.3.255</t>\n<t>Ventas | 500 | 192.168.4.0 | 23 | 192.168.4.1 | 192.168.5.254 | 192.168.5.255</t>\n<t>Gerencia | 200 | 192.168.6.0 | 24 | 192.168.6.1 | 192.168.6.254 | 192.168.6.255</t>\n<t>Bodega | 15 | 192.168.7.0 | 28 | 192.168.7.1 | 192.168.7.14 | 192.168.7.15</t>\n\nSegún el plan de direccionamiento dado, ¿qué máscaras de subred corresponden a cada departamento?",
     "o": [
       "Finanzas:255.248.0.0/Ventas:255.252.0.0/Gerencia:255.254.0.0/Bodega:255.255.0.0",
       "Finanzas:255.252.0.0/Ventas:255.254.0.0/Gerencia:255.255.0.0/Bodega:255.255.240.0",

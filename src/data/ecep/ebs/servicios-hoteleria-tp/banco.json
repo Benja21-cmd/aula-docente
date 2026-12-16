@@ -1347,7 +1347,7 @@
     "c": 0,
     "img": ["/ecep/eb-servicios-hoteleria-tp/q/2018-25.webp"],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nSe debe servir un almuerzo con un menú de 5 tiempos para 120 personas y el horario de inicio del servicio es a las 13:00 y termina a las 15:00 horas. El menú que se servirá es el siguiente:\n1. Ensalada de frijoles verdes con una magret de pato ahumado.\n2. Pierna de cordero con salsa Diane, muselina de castañas y apio.\n3. Servicio de quesos al plato.\n4. Sorbet de piña.\n5. Servicio de bebidas calientes.\nTiming / Ítem 1 / Ítem 2 / Ítem 3 / Ítem 4 / Ítem 5\nI: 13:00 / 13:20 / 14:00 / 14:20 / 14:35\nII: 13:00 / 13:20 / 13:40 / 14:00 / 14:20\nIII: 13:00 / 13:30 / 14:00 / 14:20 / 14:45\nIV: 13:00 / 13:35 / 14:10 / 14:35 / 14:50\nDe acuerdo con lo anterior, ¿cuál de las siguientes opciones es la mejor alternativa para el timing del servicio?",
+    "s": "Lea la siguiente situación:\nSe debe servir un almuerzo con un menú de 5 tiempos para 120 personas y el horario de inicio del servicio es a las 13:00 y termina a las 15:00 horas. El menú que se servirá es el siguiente:\n1. Ensalada de frijoles verdes con una magret de pato ahumado.\n2. Pierna de cordero con salsa Diane, muselina de castañas y apio.\n3. Servicio de quesos al plato.\n4. Sorbet de piña.\n5. Servicio de bebidas calientes.\n<t>Timing | Ítem 1 | Ítem 2 | Ítem 3 | Ítem 4 | Ítem 5</t>\n<t>I | 13:00 | 13:20 | 14:00 | 14:20 | 14:35</t>\n<t>II | 13:00 | 13:20 | 13:40 | 14:00 | 14:20</t>\n<t>III | 13:00 | 13:30 | 14:00 | 14:20 | 14:45</t>\n<t>IV | 13:00 | 13:35 | 14:10 | 14:35 | 14:50</t>\nDe acuerdo con lo anterior, ¿cuál de las siguientes opciones es la mejor alternativa para el timing del servicio?",
     "o": ["I", "II", "III", "IV"]
   },
   {

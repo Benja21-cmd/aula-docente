@@ -28,7 +28,8 @@ export function textoPlano(texto: string): string {
     .replace(SUBRAYADO, "$1")
     .replace(CURSIVA, "$1")
     .replace(NEGRITA, "$1")
-    .replace(/<\/?[rclm]>/g, "");
+    .replace(/<\/?[rclmt]>/g, "")
+    .replace(/ \| /g, " · ");
 }
 
 /** Palabras en cursiva dentro del enunciado se escriben entre «<i>» y «</i>». */
@@ -40,9 +41,10 @@ export const NEGRITA = /<b>([^<]+)<\/b>/g;
 /**
  * Líneas con formato propio en el enunciado (una por línea, entre sus etiquetas):
  * «<r>…</r>» es una referencia o fuente (a la derecha, letra más chica), «<c>…</c>» un título
- * centrado en negrita y «<l>…</l>» un ítem de lista con guion y sangría.
+ * centrado en negrita, «<l>…</l>» un ítem de lista con guion y sangría y «<t>a | b | c</t>» una fila
+ * de tabla (las filas seguidas forman una tabla; la primera es el encabezado).
  */
-export const LINEA_ESPECIAL = /^<([rclm])>(.*)<\/\1>$/;
+export const LINEA_ESPECIAL = /^<([rclmt])>(.*)<\/\1>$/;
 
 /** Palabras que la prueba original subraya se escriben entre «<u>» y «</u>». */
 export const SUBRAYADO = /<u>([^<]+)<\/u>/g;

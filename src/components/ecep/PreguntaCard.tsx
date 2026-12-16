@@ -118,16 +118,18 @@ function Parrafos({ texto }: { texto: string }) {
       </p>
     );
   }
-  type Bloque = { tipo: "p" | "r" | "c" | "l" | "m"; texto: string; espacio: boolean };
+  type Bloque = { tipo: "p" | "r" | "c" | "l" | "m" | "t"; texto: string; espacio: boolean };
   const bloques: Bloque[] = [];
   let hueco = false;
   for (const l of lineas) {
     const m = LINEA_ESPECIAL.exec(l);
     const ult = bloques[bloques.length - 1];
-    if (m) {
+    if (m && m[1] === "t" && ult?.tipo === "t") {
+      ult.texto += `\n${m[2] ?? ""}`;
+    } else if (m) {
       const cierraP = ult?.tipo === "p" && /\n\s*$/.test(ult.texto);
       bloques.push({
-        tipo: m[1] as "r" | "c" | "l" | "m",
+        tipo: m[1] as "r" | "c" | "l" | "m" | "t",
         texto: m[2] ?? "",
         espacio: hueco || cierraP,
       });
@@ -147,6 +149,42 @@ function Parrafos({ texto }: { texto: string }) {
         .filter((b) => b.texto.trim() !== "")
         .map((b, k) => {
           const sep = k > 0 && b.espacio ? "mt-2 " : "";
+          if (b.tipo === "t") {
+            const filas = b.texto.split("\n").map((f) => f.split(" | "));
+            const [cab, ...cuerpo] = filas;
+            return (
+              <div key={k} className={`${sep}overflow-x-auto`}>
+                <table className="w-full border-collapse text-sm leading-snug">
+                  <thead>
+                    <tr>
+                      {(cab ?? []).map((c, j) => (
+                        <th
+                          key={j}
+                          className={`border border-border bg-muted px-2 py-1.5 font-semibold ${j === 0 ? "text-left" : "text-right"}`}
+                        >
+                          <Texto>{c}</Texto>
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {cuerpo.map((f, i) => (
+                      <tr key={i}>
+                        {f.map((c, j) => (
+                          <td
+                            key={j}
+                            className={`border border-border px-2 py-1.5 ${j === 0 ? "text-left" : "text-right tabular-nums"}`}
+                          >
+                            <Texto>{c}</Texto>
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            );
+          }
           return b.tipo === "p" ? (
             <p key={k} className={`${sep}whitespace-pre-line`}>
               <Texto>{b.texto.replace(/^\n+|\n+$/g, "")}</Texto>

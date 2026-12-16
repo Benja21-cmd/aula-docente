@@ -4220,7 +4220,7 @@
     "m": "t",
     "c": 2,
     "img": ["/ecep/eb-contabilidad-tp/q/2022-38.webp"],
-    "s": "Una empresa presenta el siguiente Estado de Resultados:\n\nEstado de Resultados al 31-12-X2:\nIngreso de explotación: $914.564.142 (X2) / $764.613.969 (X1)\nCosto de explotación: -$581.931.092 (X2) / -$464.041.496 (X1)\nMargen Bruto: $332.633.050 (X2) / $300.572.473 (X1)\nGasto de administración: -$158.287.632 (X2) / -$135.610.878 (X1)\nDepreciación: -$532.870 (X2) / -$1.032.445 (X1)\nResultado operacional: $173.812.548 (X2) / $163.929.150 (X1)\nOtros ingresos y egresos fuera de la explotación: -$3.419.354 (X2) / $7.083 (X1)\nGastos financieros: -$7.783.397 (X2) / -$7.577.983 (X1)\nUtilidad antes de impuestos: $162.609.797 (X2) / $156.358.250 (X1)\nImpuestos (27%): -$43.904.645 (X2) / -$42.216.728 (X1)\nUtilidades del ejercicio: $118.705.152 (X2) / $114.141.522 (X1)\n\nBasándose en el Estado Financiero, y según análisis vertical como porcentaje de los ingresos de explotación, ¿cuál es el ítem que más influye en que la utilidad del ejercicio del periodo 31-12-X1, sea mayor que la utilidad, como porcentaje de los ingresos de explotación al periodo 31-12-X2?",
+    "s": "Una empresa presenta el siguiente Estado de Resultados:\n\nEstado de Resultados al 31-12-X2:\n<t>Cuenta | 31-12-X2 | 31-12-X1</t>\n<t>Ingreso de explotación | $914.564.142 | $764.613.969</t>\n<t>Costo de explotación | -$581.931.092 | -$464.041.496</t>\n<t>Margen Bruto | $332.633.050 | $300.572.473</t>\n<t>Gasto de administración | -$158.287.632 | -$135.610.878</t>\n<t>Depreciación | -$532.870 | -$1.032.445</t>\n<t>Resultado operacional | $173.812.548 | $163.929.150</t>\n<t>Otros ingresos y egresos fuera de la explotación | -$3.419.354 | $7.083</t>\n<t>Gastos financieros | -$7.783.397 | -$7.577.983</t>\n<t>Utilidad antes de impuestos | $162.609.797 | $156.358.250</t>\n<t>Impuestos (27%) | -$43.904.645 | -$42.216.728</t>\n<t>Utilidades del ejercicio | $118.705.152 | $114.141.522</t>\n\nBasándose en el Estado Financiero, y según análisis vertical como porcentaje de los ingresos de explotación, ¿cuál es el ítem que más influye en que la utilidad del ejercicio del periodo 31-12-X1, sea mayor que la utilidad, como porcentaje de los ingresos de explotación al periodo 31-12-X2?",
     "o": [
       "Impuestos.",
       "Gastos financieros.",
@@ -4266,7 +4266,7 @@
     "m": "t",
     "c": 0,
     "img": ["/ecep/eb-contabilidad-tp/q/2022-41.webp"],
-    "s": "Una empresa presenta las siguientes cuentas de resultado al 31 de diciembre de 2021:\nCosto de ventas ($): (23.000.000)\nDepreciación ($): (7.500.000)\nGastos financieros ($): (1.850.000)\nGastos generales ($): (2.200.000)\nIngresos por arriendos ($): 970.000\nIngresos por intereses ($): 535.000\nRemuneraciones ($): (2.000.000)\nSeguros pagados ($): (270.000)\nUtilidad por venta de AF ($): 1.950.000\nVentas ($): 42.000.000\n\n¿Cuál es el monto de la utilidad operacional?",
+    "s": "Una empresa presenta las siguientes cuentas de resultado al 31 de diciembre de 2021:\n<t>Cuenta | Monto ($)</t>\n<t>Costo de ventas | (23.000.000)</t>\n<t>Depreciación | (7.500.000)</t>\n<t>Gastos financieros | (1.850.000)</t>\n<t>Gastos generales | (2.200.000)</t>\n<t>Ingresos por arriendos | 970.000</t>\n<t>Ingresos por intereses | 535.000</t>\n<t>Remuneraciones | (2.000.000)</t>\n<t>Seguros pagados | (270.000)</t>\n<t>Utilidad por venta de AF | 1.950.000</t>\n<t>Ventas | 42.000.000</t>\n\n¿Cuál es el monto de la utilidad operacional?",
     "o": ["$7.030.000", "$8.635.000", "$8.980.000", "$19.000.000"],
     "v": "ok"
   },
@@ -4346,7 +4346,7 @@
     "m": "t",
     "c": 0,
     "img": ["/ecep/eb-contabilidad-tp/q/2022-46.webp"],
-    "s": "Un proyecto de inversión presenta el siguiente flujo de caja neto proyectado a 3 años, considerando una tasa de descuento determinada:\n\nAño 0: -$10.000.000\nAño 1: $4.000.000\nAño 2: $4.500.000\nAño 3: $5.000.000\n\nA partir de la información anterior, ¿cuál de las siguientes alternativas describe correctamente la evaluación del proyecto?",
+    "s": "Un proyecto de inversión presenta el siguiente flujo de caja neto proyectado a 3 años, considerando una tasa de descuento determinada:\n\n<t>Año | Flujo neto</t>\n<t>Año 0 | -$10.000.000</t>\n<t>Año 1 | $4.000.000</t>\n<t>Año 2 | $4.500.000</t>\n<t>Año 3 | $5.000.000</t>\n\nA partir de la información anterior, ¿cuál de las siguientes alternativas describe correctamente la evaluación del proyecto?",
     "o": [
       "El proyecto se acepta porque el VAN es positivo, ya que la suma de los flujos descontados supera la inversión inicial.",
       "El proyecto se rechaza porque la suma simple de los flujos, sin descontar, es inferior al doble de la inversión inicial.",

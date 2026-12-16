@@ -25,6 +25,7 @@ describe("subrayado de la prueba original", () => {
 
   it("en las vistas previas se muestra sin las marcas", () => {
     expect(textoPlano("Cuál es <u>la más adecuada</u>?")).toBe("Cuál es la más adecuada?");
+    expect(textoPlano("<t>Año | Flujo</t>")).toBe("Año · Flujo");
   });
 
   it("la pregunta destacada conserva el subrayado dentro de su línea", () => {

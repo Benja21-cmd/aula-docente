@@ -2078,7 +2078,7 @@
     "c": 2,
     "img": ["/ecep/eb-construccion-tp/q/2019-12.webp"],
     "v": "ok",
-    "s": "Una obra de construcción tiene 1 575 m2 totales, con riesgo de fuego clase B, para lo cual la normativa\nchilena recomienda un potencial de extinción mínimo de 10 A.\nDe acuerdo con la siguiente tabla y los antecedentes expuestos, ¿cuál es el mínimo de extintores que\nse debiesen tener en obra?\nSuperﬁcie de cubrimiento Potencial de extinción Distancia máxima de\nmáxima por extintor (m2) mínimo traslado del extintor\n(m)\n150 4 A 9\n225 6 A 11\n375 10 A 13\n420 20 A 15",
+    "s": "Una obra de construcción tiene 1 575 m2 totales, con riesgo de fuego clase B, para lo cual la normativa\nchilena recomienda un potencial de extinción mínimo de 10 A.\nDe acuerdo con la siguiente tabla y los antecedentes expuestos, ¿cuál es el mínimo de extintores que\nse debiesen tener en obra?\n<t>Superficie de cubrimiento máxima por extintor (m2) | Potencial de extinción mínimo | Distancia máxima de traslado del extintor (m)</t>\n<t>150 | 4 A | 9</t>\n<t>225 | 6 A | 11</t>\n<t>375 | 10 A | 13</t>\n<t>420 | 20 A | 15</t>",
     "o": ["3", "4", "5", "7"]
   },
   {
