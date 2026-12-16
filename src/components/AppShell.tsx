@@ -26,14 +26,6 @@ import { Llama } from "@/components/Llama";
 import { Logo, LogoCompleto } from "@/components/Logo";
 import { InvitacionAutomatica, RegistroGlobal } from "@/components/Registro";
 import {
-  Sheet,
-  SheetClose,
-  SheetContent,
-  SheetDescription,
-  SheetTitle,
-  SheetTrigger,
-} from "@/components/ui/sheet";
-import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
@@ -254,7 +246,6 @@ function Pildoras() {
 }
 
 function MenuMas() {
-  const { oscuro, alternar } = useTema();
   const actual = useActual();
   const activo = useRegistroActivo();
   const guardia = useGuardia();
@@ -300,15 +291,6 @@ function MenuMas() {
             Mis datos
           </Link>
         </DropdownMenuItem>
-        <DropdownMenuItem
-          className="rounded-lg py-2 font-semibold"
-          onSelect={(e) => {
-            e.preventDefault();
-            alternar();
-          }}
-        >
-          {oscuro ? "Cambiar a modo claro" : "Cambiar a modo oscuro"}
-        </DropdownMenuItem>
         {activo && (
           <>
             <DropdownMenuSeparator />
@@ -326,19 +308,19 @@ function MenuMas() {
 }
 
 /** Modo claro/oscuro en el encabezado del teléfono. */
-function TemaMovil() {
+function TemaMovil({ chico = false }: { chico?: boolean }) {
   const { oscuro, alternar } = useTema();
   return (
     <button
       type="button"
       onClick={alternar}
       aria-label={oscuro ? "Activar modo claro" : "Activar modo oscuro"}
-      className="flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-card text-foreground transition-colors hover:border-foreground/40"
+      className={`flex items-center justify-center rounded-lg border border-border bg-card text-foreground transition-colors hover:border-foreground/40 ${chico ? "h-9 w-9" : "h-10 w-10"}`}
     >
       {oscuro ? (
-        <Sun className="h-5 w-5" aria-hidden="true" />
+        <Sun className={chico ? "h-4 w-4" : "h-5 w-5"} aria-hidden="true" />
       ) : (
-        <Moon className="h-5 w-5" aria-hidden="true" />
+        <Moon className={chico ? "h-4 w-4" : "h-5 w-5"} aria-hidden="true" />
       )}
     </button>
   );
@@ -358,6 +340,12 @@ function MasMovil() {
   const [copiado, setCopiado] = useState(false);
   useEffect(() => setAbierto(false), [pathname]);
   useEffect(() => {
+    if (!abierto) return;
+    const alTecla = (e: KeyboardEvent) => e.key === "Escape" && setAbierto(false);
+    window.addEventListener("keydown", alTecla);
+    return () => window.removeEventListener("keydown", alTecla);
+  }, [abierto]);
+  useEffect(() => {
     if (!copiado) return;
     const t = setTimeout(() => setCopiado(false), 2000);
     return () => clearTimeout(t);
@@ -366,115 +354,116 @@ function MasMovil() {
     "flex min-h-12 items-center rounded-xl px-3 text-base font-semibold text-foreground transition-colors hover:bg-accent";
   return (
     <li>
-      <Sheet open={abierto} onOpenChange={setAbierto}>
-        <SheetTrigger asChild>
+      <button
+        type="button"
+        aria-label="Más opciones"
+        aria-expanded={abierto}
+        onClick={() => setAbierto((v) => !v)}
+        className={`relative flex w-full flex-col items-center gap-0.5 rounded-full px-1 py-2 text-[11px] font-semibold transition-colors ${
+          abierto || enMas
+            ? "bg-highlight-soft text-highlight"
+            : "text-muted-foreground hover:text-foreground"
+        }`}
+      >
+        <MoreHorizontal className="h-5 w-5" aria-hidden="true" />
+        Más
+        {activo && !registro && (
+          <span
+            aria-hidden="true"
+            className="absolute right-3 top-1.5 h-2.5 w-2.5 rounded-full border-2 border-card bg-highlight"
+          />
+        )}
+      </button>
+      <div
+        aria-hidden="true"
+        onClick={() => setAbierto(false)}
+        className={`pointer-events-auto fixed inset-0 z-50 bg-black/50 transition-opacity duration-150 ${
+          abierto ? "opacity-100" : "pointer-events-none opacity-0"
+        }`}
+      />
+      <div
+        role="dialog"
+        aria-label="Más opciones"
+        inert={!abierto}
+        className={`pointer-events-auto fixed inset-x-0 bottom-0 z-50 flex max-h-[85vh] flex-col gap-5 overflow-y-auto overscroll-contain rounded-t-3xl border-t bg-background p-6 pb-8 shadow-lg transition-[transform,visibility] duration-200 ease-out ${
+          abierto ? "translate-y-0" : "invisible translate-y-full"
+        }`}
+      >
+        <div className="flex items-center justify-center">
+          <LogoCompleto alto={46} className="shrink-0" />
+        </div>
+
+        <Link
+          to="/especialidades"
+          search={{}}
+          data-selector-esp
+          aria-label={actual ? `Especialidad: ${actual.name}. Cambiar` : "Elegir especialidad"}
+          className="flex items-center gap-3 rounded-xl border border-border px-3 py-3 transition-colors hover:bg-accent"
+        >
+          <span
+            aria-hidden="true"
+            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-highlight-soft text-highlight"
+          >
+            <GraduationCap className="h-5 w-5" />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block text-xs text-muted-foreground">
+              {actual ? "Estás preparando" : "Aún sin especialidad"}
+            </span>
+            <span className="block text-sm font-semibold leading-snug">
+              {actual?.name ?? "Elige la tuya"}
+            </span>
+          </span>
+        </Link>
+
+        <nav aria-label="Más opciones" className="-mx-1 flex flex-col">
+          <Link to="/progreso" onClick={guardia} className={enlace}>
+            Ver mi progreso
+          </Link>
+          <Link to="/temario" onClick={guardia} className={enlace}>
+            Mapa de la prueba
+          </Link>
+          <Link to="/datos" onClick={guardia} className={enlace}>
+            Mis datos
+          </Link>
           <button
             type="button"
-            aria-label="Más opciones"
-            className={`relative flex w-full flex-col items-center gap-0.5 rounded-full px-1 py-2 text-[11px] font-semibold transition-colors ${
-              abierto || enMas
-                ? "bg-highlight-soft text-highlight"
-                : "text-muted-foreground hover:text-foreground"
-            }`}
+            onClick={() =>
+              void compartirDesdeCelular().then((r) => r === "copiado" && setCopiado(true))
+            }
+            className={`${enlace} justify-between text-left`}
           >
-            <MoreHorizontal className="h-5 w-5" aria-hidden="true" />
-            Más
-            {activo && !registro && (
-              <span
-                aria-hidden="true"
-                className="absolute right-3 top-1.5 h-2.5 w-2.5 rounded-full border-2 border-card bg-highlight"
-              />
-            )}
+            <span className="flex items-center gap-2.5">
+              <Share2 className="h-4 w-4" aria-hidden="true" />
+              {copiado ? "¡Enlace copiado!" : "Compartir DeProfe!"}
+            </span>
           </button>
-        </SheetTrigger>
-        <SheetContent
-          side="bottom"
-          className="flex max-h-[85vh] flex-col gap-5 overflow-y-auto rounded-t-3xl p-6 pb-8"
-        >
-          <div className="flex items-center justify-center">
-            <LogoCompleto alto={46} className="shrink-0" />
-            <SheetTitle className="sr-only">DeProfe!</SheetTitle>
-          </div>
-          <SheetDescription className="sr-only">Especialidad, progreso y accesos</SheetDescription>
-
-          <SheetClose asChild>
-            <Link
-              to="/especialidades"
-              search={{}}
-              data-selector-esp
-              aria-label={actual ? `Especialidad: ${actual.name}. Cambiar` : "Elegir especialidad"}
-              className="flex items-center gap-3 rounded-xl border border-border px-3 py-3 transition-colors hover:bg-accent"
-            >
-              <span
-                aria-hidden="true"
-                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-highlight-soft text-highlight"
-              >
-                <GraduationCap className="h-5 w-5" />
-              </span>
-              <span className="min-w-0 flex-1">
-                <span className="block text-xs text-muted-foreground">
-                  {actual ? "Estás preparando" : "Aún sin especialidad"}
-                </span>
-                <span className="block text-sm font-semibold leading-snug">
-                  {actual?.name ?? "Elige la tuya"}
-                </span>
-              </span>
-            </Link>
-          </SheetClose>
-
-          <nav aria-label="Más opciones" className="-mx-1 flex flex-col">
-            <SheetClose asChild>
-              <Link to="/progreso" onClick={guardia} className={enlace}>
-                Ver mi progreso
-              </Link>
-            </SheetClose>
-            <SheetClose asChild>
-              <Link to="/temario" onClick={guardia} className={enlace}>
-                Mapa de la prueba
-              </Link>
-            </SheetClose>
-            <SheetClose asChild>
-              <Link to="/datos" onClick={guardia} className={enlace}>
-                Mis datos
-              </Link>
-            </SheetClose>
+          {activo && (
             <button
               type="button"
-              onClick={() =>
-                void compartirDesdeCelular().then((r) => r === "copiado" && setCopiado(true))
-              }
+              onClick={() => {
+                setAbierto(false);
+                if (sinEleccion) avisarEleccion();
+                else abrirDespues("menu", 350);
+              }}
               className={`${enlace} justify-between text-left`}
             >
               <span className="flex items-center gap-2.5">
-                <Share2 className="h-4 w-4" aria-hidden="true" />
-                {copiado ? "¡Enlace copiado!" : "Compartir DeProfe!"}
+                <ClipboardCheck
+                  className={`h-4 w-4 ${registro ? "" : "aviso-prueba"}`}
+                  aria-hidden="true"
+                />
+                Recordatorio de mi prueba
               </span>
+              {registro && dias !== null && (
+                <span className="text-sm font-bold text-flame">
+                  {dias === 0 ? "Hoy" : `${dias} d`}
+                </span>
+              )}
             </button>
-            {activo && (
-              <SheetClose asChild>
-                <button
-                  type="button"
-                  onClick={() => (sinEleccion ? avisarEleccion() : abrirDespues("menu", 350))}
-                  className={`${enlace} justify-between text-left`}
-                >
-                  <span className="flex items-center gap-2.5">
-                    <ClipboardCheck
-                      className={`h-4 w-4 ${registro ? "" : "aviso-prueba"}`}
-                      aria-hidden="true"
-                    />
-                    Recordatorio de mi prueba
-                  </span>
-                  {registro && dias !== null && (
-                    <span className="text-sm font-bold text-flame">
-                      {dias === 0 ? "Hoy" : `${dias} d`}
-                    </span>
-                  )}
-                </button>
-              </SheetClose>
-            )}
-          </nav>
-        </SheetContent>
-      </Sheet>
+          )}
+        </nav>
+      </div>
     </li>
   );
 }
@@ -528,6 +517,7 @@ function BarraSuperior({ pathname, enEnsayo }: { pathname: string; enEnsayo: boo
         {enEnsayo && (
           <div className="hidden items-center gap-2.5 md:flex">
             <Pildoras />
+            <TemaMovil chico />
             <MenuMas />
           </div>
         )}
