@@ -2412,7 +2412,7 @@
       "string rut = FormatearRut(“111111111”);",
       "string rut = FormatearRut(111111111);",
       "string rut = FormatearRut(‘111111111’);",
-      "string FormatearRut = rut(“111111111”); Preguntas genéricas"
+      "string FormatearRut = rut(“111111111”);"
     ],
     "ie": ["/ecep/eb-programacion-tp/f/2019-45.webp"],
     "v": "ok"
@@ -3683,7 +3683,7 @@
     "m": "h",
     "c": 0,
     "img": ["/ecep/eb-programacion-tp/q/2021-45.webp"],
-    "s": "Al revisar el código en C+*, ¿cuál es la forma correcta de pasar parámetros al módulo de validación?",
+    "s": "Al revisar el código en C#, ¿cuál es la forma correcta de pasar parámetros al módulo de validación?",
     "o": [
       "string rut = FormatearRut(“111111111”);",
       "string rut = FormatearRut(111111111);",
