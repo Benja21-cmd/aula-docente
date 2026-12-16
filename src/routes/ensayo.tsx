@@ -1181,9 +1181,9 @@ function Resultados({
           <p className="text-sm text-muted-foreground">
             {nombreOrigen(origen)} · {fechaTexto} · {duracionLarga(segundos)}
           </p>
-          <div className="flex items-center gap-5">
+          <div className="flex items-center gap-4 sm:gap-5">
             <div
-              className="relative h-28 w-28 shrink-0 sm:h-32 sm:w-32"
+              className="relative h-24 w-24 shrink-0 sm:h-32 sm:w-32"
               role="img"
               aria-label={`${correctas} de ${preguntas.length} correctas`}
             >
@@ -1203,14 +1203,12 @@ function Resultados({
                   fill="none"
                   strokeWidth="9"
                   strokeLinecap="round"
-                  className={
-                    pct >= 60 ? "stroke-success" : pct >= 40 ? "stroke-ambar" : "stroke-destructive"
-                  }
+                  className="stroke-highlight"
                   strokeDasharray={`${(2 * Math.PI * 42 * cuenta) / Math.max(1, preguntas.length)} ${2 * Math.PI * 42}`}
                 />
               </svg>
               <span className="absolute inset-0 flex flex-col items-center justify-center leading-none">
-                <span className="text-4xl font-extrabold tabular-nums tracking-tighter sm:text-5xl">
+                <span className="text-3xl font-extrabold tabular-nums tracking-tighter sm:text-5xl">
                   {cuenta}
                 </span>
                 <span className="mt-1 text-xs font-bold text-muted-foreground">
@@ -1219,10 +1217,8 @@ function Resultados({
               </span>
             </div>
             <div className="min-w-0 space-y-1.5">
-              <h1 className="text-2xl leading-tight sm:text-3xl">{veredicto}</h1>
-              <p className="text-sm font-semibold text-muted-foreground">
-                {pct} % de respuestas correctas
-              </p>
+              <h1 className="text-xl leading-tight sm:text-3xl">{veredicto}</h1>
+              <p className="text-sm font-semibold text-muted-foreground">{pct} % correctas</p>
               {diferencia !== null && (
                 <p
                   className={`flex items-center gap-1.5 text-sm font-bold ${
@@ -1271,22 +1267,20 @@ function Resultados({
             </div>
           </div>
 
-          <dl className="grid grid-cols-3 gap-2.5">
+          <dl className="grid grid-cols-3 gap-2">
             {[
               { t: "Correctas", v: String(correctas), c: "burbuja-ok" },
               { t: "Incorrectas", v: String(incorrectas), c: "burbuja-mal" },
-              {
-                t: "En blanco",
-                v: String(enBlanco),
-                c: "border-2 border-dashed border-input",
-              },
+              { t: "En blanco", v: String(enBlanco), c: "border-2 border-dashed border-input" },
             ].map((k) => (
               <div key={k.t} className="rounded-xl bg-surface px-3 py-2.5">
-                <dt className="flex items-center gap-2 text-xs text-muted-foreground">
+                <dd className="flex items-center gap-2 text-2xl font-extrabold tabular-nums leading-tight">
                   <span className={`h-3 w-3 shrink-0 rounded-full ${k.c}`} aria-hidden="true" />
+                  {k.v}
+                </dd>
+                <dt className="mt-0.5 whitespace-nowrap text-xs font-semibold text-muted-foreground">
                   {k.t}
                 </dt>
-                <dd className="mt-0.5 text-2xl font-extrabold tabular-nums leading-tight">{k.v}</dd>
               </div>
             ))}
           </dl>
@@ -1299,13 +1293,13 @@ function Resultados({
           )}
 
           {riesgo.length > 0 && (
-            <div className="rounded-xl bg-rose px-4 py-3.5 text-rose-ink">
+            <div className="rounded-xl bg-highlight-soft px-4 py-3.5 text-highlight">
               <p className="text-sm font-bold">Refuerza primero</p>
               <ul className="mt-2 flex flex-wrap gap-2">
                 {riesgo.map((a) => (
                   <li
                     key={a.id}
-                    className="rounded-full bg-card/70 px-3 py-1 text-sm font-semibold text-foreground"
+                    className="rounded-full bg-card px-3 py-1 text-sm font-semibold text-foreground"
                   >
                     {a.nombre}
                   </li>
