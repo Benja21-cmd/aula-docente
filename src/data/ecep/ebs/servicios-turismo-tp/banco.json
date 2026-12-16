@@ -1637,7 +1637,7 @@
     "n": 47,
     "a": "acompanamiento-turistico",
     "m": "h",
-    "c": 3,
+    "c": 2,
     "img": ["/ecep/eb-servicios-turismo-tp/q/2018-47.webp"],
     "pre": "Observe la siguiente imagen y responda.",
     "s": "¿Cuál es el tipo de desechos que deben ser identificados con el símbolo anterior?",
@@ -1648,7 +1648,8 @@
       "Residuos radiactivos de baja intensidad."
     ],
     "ie": ["/ecep/eb-servicios-turismo-tp/f/2018-47.webp"],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el símbolo mostrado es el de riesgo biológico (biohazard), por lo que la alternativa correcta es la C, no la D de la planilla oficial."
   },
   {
     "id": "tst-2018-48",
