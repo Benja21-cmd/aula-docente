@@ -1,0 +1,29 @@
+# Barrido de imágenes cortadas por abajo (continuación) — 2026-12-16
+
+De las 118 imágenes que terminan en el borde inferior se revisaron todas a ojo.
+
+## Re-recortadas desde la prueba oficial (19)
+Opción D (o el cierre de la pregunta) estaba cortada, o la imagen arrastraba el inicio de la pregunta siguiente.
+- asistencia-geologia-tp 2021-01
+- atencion-enfermeria-tp 2018-04, 2018-06, 2018-24
+- mecanica-automotiz-tp 2018-16
+- mecanica-de-aeronaves-tp 2018-15
+- muebles-terminaciones-madera-tp 2018-29, 2018-36, 2018-49, 2018-51
+- instalaciones-sanitarias-tp 2018-23, 2018-28
+- electronica-tp 2024-42
+- mecanica-industrial-tp 2024-60
+- telecomunicaciones-tp 2018-06, 2018-11, 2019-45, 2024-18, 2024-58
+
+## Revisadas y dejadas igual
+- Figuras que llegan legítimamente al borde (artes, educación física, gastronomía, física, matemática, música, química, etc.).
+- Imágenes con solo marco o número de página al pie (muebles 2017, química industrial 2024).
+- programacion-tp 2017-33: la imagen ya estaba completa.
+
+## Pendientes por falta de la prueba oficial en el material entregado
+Alternativas cortadas o con texto de la pregunta siguiente, que no se pueden recuperar sin el PDF original:
+- telecomunicaciones-tp 2022-04, 2022-16, 2022-23, 2022-25, 2022-35 (PDF 2022 sin texto, no se pudo ubicar la pregunta con seguridad)
+- conectividad-redes-tp 2021-07, 2021-23, 2022-02, 2022-05, 2022-12
+- construcciones-metalicas-tp 2021-09, 2021-16, 2021-19, 2021-21, 2021-26, 2021-33, 2021-54
+- contabilidad 2023-05, 2023-09, 2023-27, 2023-37
+- dibujo-tecnico 2022-31
+- construcciones 2018-13, 2018-46, 2023-25
