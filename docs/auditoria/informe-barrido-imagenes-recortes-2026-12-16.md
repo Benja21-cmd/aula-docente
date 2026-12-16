@@ -36,3 +36,9 @@ Estaban excluidas por no haberse podido extraer, o iban pegadas dentro de la ima
 - metalurgia-extractiva-tp 2018-45, 2021-01, 2021-02, 2021-37
 
 Además, en Metalurgia 2018-44 y 2021-36 la imagen traía también la pregunta siguiente; se separaron. En 2020-45 y 2021-45 se quitó la barra "Preguntas genéricas" que quedaba al pie.
+
+## Actualización: telecomunicaciones 2022
+Se re-recortaron telecomunicaciones-tp 2022-04, 2022-16, 2022-23, 2022-25 y 2022-35 desde el PDF oficial (la numeración "n.-" sí tiene texto, lo que permitió ubicarlas).
+
+## Aclaración sobre la lista "pendientes"
+Conectividad de Redes, Construcciones Metálicas, Contabilidad, Dibujo Técnico y Construcción tienen esas preguntas cargadas como texto (modo "solo texto"), por lo que la imagen no se muestra al estudiante; el recorte defectuoso de esos archivos no se ve en la app.
