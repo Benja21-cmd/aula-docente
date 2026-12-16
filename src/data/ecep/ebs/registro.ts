@@ -340,7 +340,7 @@ export const EBS: EbsInfo[] = [
     prefijo: "tpr",
     explicaciones: true,
     avisoPruebas:
-      "Están cargadas las pruebas de 2017 a 2024 (2022 y 2023 tienen 42 preguntas oficiales, no 60). Las explicaciones paso a paso solo están listas para la prueba 2017; el resto se agregará más adelante. La prueba de 2021 quedó bastante incompleta (28 de 60 preguntas): el resto no se pudo extraer de forma confiable del PDF original ni como texto ni como imagen.",
+      "Están cargadas las pruebas de 2017 a 2024 (2022 y 2023 tienen 42 preguntas oficiales, no 60). Están cargadas todas las explicaciones paso a paso de esas pruebas. La prueba de 2021 quedó bastante incompleta (28 de 60 preguntas): el resto no se pudo extraer de forma confiable del PDF original ni como texto ni como imagen.",
   },
   {
     id: "vestuario-confeccion-textil-tp",
