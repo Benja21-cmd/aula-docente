@@ -693,6 +693,37 @@ html.tema-ya *::after {
   }
 }
 
+/* Botón «Reportar error»: parpadea dos veces cada pocos segundos para que se note, sin molestar. */
+@keyframes reporte-aviso {
+  0%,
+  22%,
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+    transform: scale(1);
+  }
+  6%,
+  16% {
+    box-shadow: 0 0 0 5px color-mix(in oklab, var(--ambar) 55%, transparent);
+    transform: scale(1.06);
+  }
+  11% {
+    box-shadow: 0 0 0 0 transparent;
+    transform: scale(1);
+  }
+}
+.reporte-aviso {
+  animation: reporte-aviso 4s ease-in-out 1.2s infinite;
+}
+.reporte-aviso:hover,
+.reporte-aviso:focus-visible {
+  animation: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .reporte-aviso {
+    animation: none;
+  }
+}
+
 /* Explicaciones de las preguntas ECEP (HTML generado desde los libros solucionados). */
 .prose-ecep {
   font-size: 0.95rem;

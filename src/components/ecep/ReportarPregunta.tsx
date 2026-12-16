@@ -38,7 +38,7 @@ export function ReportarPregunta({ pregunta, marco = "" }: Props) {
         className={`inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border px-3 text-sm font-bold transition-colors ${
           hecho
             ? "border-mint-ink/30 bg-mint text-mint-ink hover:border-mint-ink/60"
-            : "border-ambar bg-ambar-soft text-foreground hover:bg-ambar/25"
+            : "reporte-aviso border-ambar bg-ambar-soft text-foreground hover:bg-ambar/25"
         }`}
       >
         {hecho ? (
