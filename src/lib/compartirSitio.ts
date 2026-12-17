@@ -62,17 +62,22 @@ export async function copiar(texto: string): Promise<boolean> {
   }
 }
 
-/** Para el menú del celular: abre el compartir del sistema y, si no existe, copia el enlace. */
+/**
+ * Comparte por WhatsApp. En el celular se abre la app con el mensaje ya escrito: así WhatsApp arma
+ * él mismo la vista previa del enlace (con imagen). La hoja de compartir del iPhone, en cambio,
+ * manda el texto sin vista previa. Debe llamarse directo desde un clic.
+ */
+export function compartirPorWhatsApp(): void {
+  evento("compartir_sitio", { via: "whatsapp" });
+  abrirWhatsApp(mensajeWhatsApp(enlaceDelSitio()));
+}
+
+/** Para el menú del celular: abre el compartir del sistema (otras apps) y, si no existe, copia el enlace. */
 export async function compartirDesdeCelular(): Promise<"compartido" | "copiado" | "nada"> {
   const url = enlaceDelSitio();
-  evento("compartir_sitio");
-  if (!esMovil()) {
-    // En un computador la hoja de compartir del sistema no trae WhatsApp Web: se va directo a él.
-    abrirWhatsApp(mensajeWhatsApp(url));
-    return "compartido";
-  }
+  evento("compartir_sitio", { via: "sistema" });
   try {
-    if (typeof navigator.share === "function") {
+    if (esMovil() && typeof navigator.share === "function") {
       await navigator.share({ title: "DeProfe!", text: TEXTO_SITIO_WHATSAPP, url });
       return "compartido";
     }

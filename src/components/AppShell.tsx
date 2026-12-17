@@ -41,7 +41,8 @@ import {
 } from "@/components/EligeEspecialidad";
 import { SPECIALTIES } from "@/data/specialties";
 import { avisarEleccion } from "@/lib/avisoEleccion";
-import { compartirDesdeCelular } from "@/lib/compartirSitio";
+import { IconoWhatsApp } from "@/components/Compartir";
+import { compartirDesdeCelular, compartirPorWhatsApp } from "@/lib/compartirSitio";
 import { useEspecialidadElegida, useSinEleccion } from "@/lib/especialidad";
 import { useEnExamen } from "@/lib/modoExamen";
 import { nivelDe, rachaDias, useProgreso } from "@/lib/progress";
@@ -429,6 +430,16 @@ function MasMovil() {
           </Link>
           <button
             type="button"
+            onClick={compartirPorWhatsApp}
+            className={`${enlace} justify-between text-left`}
+          >
+            <span className="flex items-center gap-2.5">
+              <IconoWhatsApp className="h-4 w-4" />
+              Compartir por WhatsApp
+            </span>
+          </button>
+          <button
+            type="button"
             onClick={() =>
               void compartirDesdeCelular().then((r) => r === "copiado" && setCopiado(true))
             }
@@ -436,7 +447,7 @@ function MasMovil() {
           >
             <span className="flex items-center gap-2.5">
               <Share2 className="h-4 w-4" aria-hidden="true" />
-              {copiado ? "¡Enlace copiado!" : "Compartir DeProfe!"}
+              {copiado ? "¡Enlace copiado!" : "Otras apps o copiar enlace"}
             </span>
           </button>
           {activo && (
