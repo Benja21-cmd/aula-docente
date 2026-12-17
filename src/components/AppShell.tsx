@@ -137,7 +137,7 @@ function SelectorLateral() {
       data-selector-esp
       title={actual?.name}
       aria-label={actual ? `Especialidad: ${actual.name}. Cambiar` : "Elegir especialidad"}
-      className="group flex items-center overflow-hidden rounded-xl border border-border px-3.5 py-3 transition-colors hover:border-foreground/40 hover:bg-accent lat-min:border-transparent lat-min:px-px"
+      className="group flex items-center overflow-hidden rounded-xl border border-border px-3.5 py-2.5 transition-colors hover:border-foreground/40 hover:bg-accent lat-min:border-transparent lat-min:px-px"
     >
       <span
         aria-hidden="true"
@@ -576,23 +576,23 @@ function BarraLateral({ pathname }: { pathname: string }) {
     }
   };
   return (
-    <aside className="sticky top-0 hidden h-screen flex-col overflow-y-auto overflow-x-hidden border-r border-border bg-card xl:flex">
+    <aside className="sticky top-0 hidden h-screen flex-col overflow-y-auto overflow-x-hidden [scrollbar-width:none] [&::-webkit-scrollbar]:hidden border-r border-border bg-card xl:flex">
       <Link
         to="/"
-        className="lat-cabecera relative flex h-[5.25rem] shrink-0 items-center justify-center border-b border-transparent px-5 lat-min:h-16 lat-min:border-border"
+        className="lat-cabecera relative flex h-[4.25rem] shrink-0 items-center justify-center border-b border-transparent px-5 lat-min:h-16 lat-min:border-border"
         aria-label="DeProfe!, inicio"
       >
-        <LogoCompleto alto={44} className="lat-logo-completo shrink-0" />
+        <LogoCompleto alto={38} className="lat-logo-completo shrink-0" />
         <Logo
           size={36}
           className="lat-logo-simbolo absolute left-[1.3rem] top-1/2 -translate-y-1/2"
         />
       </Link>
 
-      <div className="flex flex-1 flex-col gap-6 p-4">
+      <div className="flex flex-1 flex-col gap-4 p-3">
         <SelectorLateral />
 
-        <nav aria-label="Navegación principal" className="flex flex-1 flex-col gap-1">
+        <nav aria-label="Navegación principal" className="flex flex-1 flex-col gap-0.5">
           {LATERALES.map(({ to, label, icon: Icon }) => {
             const on = activa(pathname, to);
             return (
@@ -602,7 +602,7 @@ function BarraLateral({ pathname }: { pathname: string }) {
                 onClick={guardia}
                 aria-current={on ? "page" : undefined}
                 title={min ? label : undefined}
-                className={`flex items-center whitespace-nowrap rounded-lg px-3 py-3 text-base font-semibold transition-colors ${
+                className={`flex items-center whitespace-nowrap rounded-lg px-3 py-2.5 text-[0.95rem] font-semibold transition-colors ${
                   on
                     ? "bg-primary-soft text-foreground"
                     : "text-muted-foreground hover:bg-accent hover:text-foreground"
@@ -618,7 +618,7 @@ function BarraLateral({ pathname }: { pathname: string }) {
           })}
         </nav>
 
-        <div className="flex flex-col gap-1 border-t border-border pt-4">
+        <div className="flex flex-col gap-0.5 border-t border-border pt-3">
           <nav aria-label="Cuenta" className="flex flex-col gap-1">
             {SECUNDARIAS.map(({ to, label, icon: Icon }) => {
               const on = activa(pathname, to);
@@ -629,7 +629,7 @@ function BarraLateral({ pathname }: { pathname: string }) {
                   onClick={guardia}
                   aria-current={on ? "page" : undefined}
                   title={min ? label : undefined}
-                  className={`flex items-center whitespace-nowrap rounded-lg px-3 py-3 text-base font-semibold transition-colors ${
+                  className={`flex items-center whitespace-nowrap rounded-lg px-3 py-2.5 text-[0.95rem] font-semibold transition-colors ${
                     on
                       ? "bg-primary-soft text-foreground"
                       : "text-muted-foreground hover:bg-accent hover:text-foreground"
@@ -649,7 +649,7 @@ function BarraLateral({ pathname }: { pathname: string }) {
             type="button"
             onClick={alternarTema}
             title={min ? (oscuro ? "Modo claro" : "Modo oscuro") : undefined}
-            className="flex items-center whitespace-nowrap rounded-lg px-3 py-3 text-base font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+            className="flex items-center whitespace-nowrap rounded-lg px-3 py-2.5 text-[0.95rem] font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
           >
             {oscuro ? (
               <Sun className="h-5 w-5 shrink-0" aria-hidden="true" />
@@ -665,7 +665,7 @@ function BarraLateral({ pathname }: { pathname: string }) {
             aria-expanded={!min}
             aria-label={min ? "Expandir menú lateral" : "Contraer menú lateral"}
             title={min ? "Expandir menú" : undefined}
-            className="flex items-center whitespace-nowrap rounded-lg px-3 py-3 text-base font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+            className="flex items-center whitespace-nowrap rounded-lg px-3 py-2.5 text-[0.95rem] font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
           >
             {min ? (
               <PanelLeftOpen className="h-5 w-5 shrink-0" aria-hidden="true" />

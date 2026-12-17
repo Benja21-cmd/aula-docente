@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ENLACE_COMPARTIR, IMAGEN_COMPARTIR, VERSION_VISTA_PREVIA } from "@/lib/base";
+import { ENLACE_COMPARTIR, IMAGEN_COMPARTIR } from "@/lib/base";
 import { enlaceDelSitio, mensajeWhatsApp, TEXTO_SITIO, urlWhatsApp } from "@/lib/compartirSitio";
 
 describe("mensaje al compartir el sitio", () => {
@@ -14,11 +14,10 @@ describe("mensaje al compartir el sitio", () => {
     expect(TEXTO_SITIO).toContain("ECEP 2026");
   });
 
-  it("el enlace lleva la versión de la vista previa y sale de la misma dirección que la imagen", () => {
+  it("el enlace es la dirección limpia del sitio y la imagen sale de la misma dirección", () => {
     expect(enlaceDelSitio()).toBe(ENLACE_COMPARTIR);
-    expect(ENLACE_COMPARTIR.endsWith(`/?v=${VERSION_VISTA_PREVIA}`)).toBe(true);
-    const sitio = ENLACE_COMPARTIR.replace(/\/\?v=.*$/, "");
-    expect(IMAGEN_COMPARTIR.startsWith(`${sitio}/`)).toBe(true);
+    expect(ENLACE_COMPARTIR).not.toContain("?");
+    expect(IMAGEN_COMPARTIR.startsWith(`${ENLACE_COMPARTIR}/`)).toBe(true);
   });
 
   it("en el celular abre wa.me y en el computador WhatsApp Web, con el texto codificado", () => {

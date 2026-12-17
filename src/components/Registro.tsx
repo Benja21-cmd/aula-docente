@@ -668,7 +668,14 @@ export function InvitacionAutomatica() {
             <ul className="mt-4 space-y-2 text-sm font-semibold">
               <li className="flex items-center gap-3 rounded-xl bg-muted px-3.5 py-3">
                 <ClipboardCheck className="h-4 w-4 shrink-0 text-highlight" aria-hidden="true" />
-                <span>En el menú (☰ arriba a la derecha), en «Recordatorio de mi prueba»</span>
+                {/* El panel lateral y la barra superior cambian a 1280 px (xl): el texto sigue ese mismo corte. */}
+                <span className="xl:hidden">
+                  Toca «Más» (los tres puntitos, abajo a la derecha) y elige «Recordatorio de mi
+                  prueba»
+                </span>
+                <span className="hidden xl:inline">
+                  Toca el icono que parpadea, arriba a la derecha, junto a «Compartir»
+                </span>
               </li>
               <li className="flex items-center gap-3 rounded-xl bg-muted px-3.5 py-3">
                 <CalendarDays className="h-4 w-4 shrink-0 text-highlight" aria-hidden="true" />

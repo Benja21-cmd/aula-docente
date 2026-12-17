@@ -23,6 +23,25 @@ export default defineConfig(({ command, mode }) => {
     ]),
   );
 
+  // Servicios externos que el sitio necesita contactar: la hoja de Google (registro, reportes y
+  // calificación; Apps Script redirige a googleusercontent.com) y la analítica PostHog.
+  const hostPosthog = viteEnv["VITE_POSTHOG_HOST"] || "https://us.i.posthog.com";
+  const origenPosthog = (() => {
+    try {
+      return new URL(hostPosthog).origin;
+    } catch {
+      return "https://us.i.posthog.com";
+    }
+  })();
+  const origenPosthogAssets = origenPosthog.replace(".i.posthog.com", "-assets.i.posthog.com");
+  const conectar = [
+    "'self'",
+    "https://script.google.com",
+    "https://script.googleusercontent.com",
+    origenPosthog,
+    origenPosthogAssets,
+  ].join(" ");
+
   return {
     base: BASE,
     define,
@@ -55,11 +74,11 @@ export default defineConfig(({ command, mode }) => {
                     "strict-transport-security": "max-age=31536000",
                     "content-security-policy": [
                       "default-src 'self'",
-                      "script-src 'self' 'unsafe-inline'",
+                      `script-src 'self' 'unsafe-inline' ${origenPosthogAssets}`,
                       "style-src 'self' 'unsafe-inline'",
                       "img-src 'self' data: blob:",
                       "font-src 'self' data:",
-                      "connect-src 'self'",
+                      `connect-src ${conectar}`,
                       "object-src 'none'",
                       "base-uri 'self'",
                       "form-action 'self'",

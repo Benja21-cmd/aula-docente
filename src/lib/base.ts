@@ -32,22 +32,16 @@ export const BASE_ROUTER = BASE || "/";
  * Dirección pública del sitio, con su prefijo (VITE_SITE_URL; en el dominio propio es "https://www.deprofe.cl").
  * Las vistas previas al compartir (WhatsApp, X) exigen una dirección completa para la imagen.
  */
-const SITIO_PUBLICO = (
-  import.meta.env["VITE_SITE_URL"] || "https://benja21-cmd.github.io/aula-docente"
-).replace(/\/$/, "");
+const SITIO_PUBLICO = (import.meta.env["VITE_SITE_URL"] || "https://www.deprofe.cl").replace(
+  /\/$/,
+  "",
+);
 
 /** Imagen (1200 × 630) que aparece al compartir el enlace de la portada. */
 export const IMAGEN_COMPARTIR = `${SITIO_PUBLICO}/og/deprofe-ecep-2026.jpg`;
 
 /**
- * Versión de la vista previa. WhatsApp y otras redes guardan la vista previa de cada enlace; al
- * cambiar este número el enlace compartido pasa a ser «nuevo» y se vuelve a leer la imagen.
- * Súbelo cada vez que cambie la imagen, el título o la descripción.
+ * Enlace que se comparte: la dirección pública del sitio, limpia y sin parámetros. Es la misma desde
+ * la que se pide la imagen (así no se mezclan dominios) y es también el `og:url`.
  */
-export const VERSION_VISTA_PREVIA = "2";
-
-/**
- * Enlace que se comparte: siempre la dirección pública del sitio, la misma desde la que se pide la
- * imagen (así no se mezclan dominios), con la versión de la vista previa. Es también el `og:url`.
- */
-export const ENLACE_COMPARTIR = `${SITIO_PUBLICO}/?v=${VERSION_VISTA_PREVIA}`;
+export const ENLACE_COMPARTIR = SITIO_PUBLICO;
