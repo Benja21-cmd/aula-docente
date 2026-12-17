@@ -176,14 +176,19 @@
     "y": 2017,
     "n": 12,
     "a": "habitaciones",
-    "m": "h",
+    "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2017-12.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2017-12.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuál de las siguientes opciones presenta el rango mínimo de mucamas requerido para la limpieza de las habitaciones en un turno de ocho horas?",
-    "o": ["2-4", "5-7", "8-10", "11-13"],
-    "pre": "Se requiere determinar la cantidad de mucamas necesarias para la limpieza y orden de las habitaciones de un hotel cinco estrellas de dos pisos. El piso 1 cuenta únicamente con habitaciones ejecutivas, y el piso 2, con habitaciones master suite.\nA continuación se presenta el estatus de las habitaciones del hotel:",
-    "ie": ["/ecep/eb-servicios-hoteleria-tp/f/2017-12.webp"]
+    "s": "Se requiere determinar la cantidad de mucamas necesarias para la limpieza y orden de las habitaciones de un hotel cinco estrellas de dos pisos. El piso 1 cuenta únicamente con habitaciones ejecutivas, y el piso 2, con habitaciones master suite.\nA continuación se presenta el estatus de las habitaciones del hotel:\n<t># Pisos | S | OS | VL</t>\n<t>Piso 1 | 10 | 20 | 20</t>\n<t>Piso 2 | 14 | 20 | 25</t>\n¿Cuál de las siguientes opciones presenta el rango mínimo de mucamas requerido para la limpieza de las habitaciones en un turno de ocho horas?",
+    "o": [
+      "2-4",
+      "5-7",
+      "8-10",
+      "11-13"
+    ]
   },
   {
     "id": "tsh-2017-13",
@@ -1221,10 +1226,17 @@
     "a": "habitaciones",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2018-17.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2018-17.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nLa gobernanta se encuentra supervisando la limpieza de habitaciones en uno de los pisos. Recibe un llamado de recepción a las 8:30 a.m. solicitando una habitación para un cliente que llegará alrededor de las 10:00 a.m. La gobernanta cuenta con la siguiente información:\nVL 201\nBq 202\nOC nm 203 – 9:00 a.m.\nVAC 204 – 9:00 a.m.\nConsiderando el estado de las habitaciones, ¿cuál debería ofrecer la gobernanta?",
-    "o": ["201", "202", "203", "204"]
+    "s": "Lea la siguiente situación:\nLa gobernanta se encuentra supervisando la limpieza de habitaciones en uno de los pisos. Recibe un llamado de recepción a las 8:30 a.m. solicitando una habitación para un cliente que llegará alrededor de las 10:00 a.m. La gobernanta cuenta con la siguiente información:\n<l>VL 201</l>\n<l>Bq 202</l>\n<l>OC nm 203 – 9:00 a.m.</l>\n<l>VAC 204 – 9:00 a.m.</l>\nConsiderando el estado de las habitaciones, ¿cuál debería ofrecer la gobernanta?",
+    "o": [
+      "201",
+      "202",
+      "203",
+      "204"
+    ]
   },
   {
     "id": "tsh-2018-18",
@@ -2209,9 +2221,11 @@
     "a": "habitaciones",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2019-18.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2019-18.webp"
+    ],
     "v": "ok",
-    "s": "El área de recepción de un hostal de categoría turista le entrega al ama de llaves la siguiente información:\nN° hab: 305\nN° pax: 3 (2ADT - 1INF/ +10 años)\nF.I.: 06-07\nF.S.: 08-07\nDe acuerdo con la información entregada y lo señalado en la NCh 2960:2006 sobre requisitos de calificación de hostales, ¿cuántos insumos de baño deben quedar declarados en el reporte de habitaciones para preparar la habitación?",
+    "s": "El área de recepción de un hostal de categoría turista le entrega al ama de llaves la siguiente información:\n<l>N° hab: 305</l>\n<l>N° pax: 3 (2ADT - 1INF/ +10 años)</l>\n<l>F.I.: 06-07</l>\n<l>F.S.: 08-07</l>\nDe acuerdo con la información entregada y lo señalado en la NCh 2960:2006 sobre requisitos de calificación de hostales, ¿cuántos insumos de baño deben quedar declarados en el reporte de habitaciones para preparar la habitación?",
     "o": [
       "Tres toallas de baño, tres de mano. Jabón en lavamanos y ducha, papel higiénico y un vaso.",
       "Tres toallas de baño, tres de mano. Jabón en lavamanos y ducha, papel higiénico y tres vasos.",
@@ -2219,7 +2233,11 @@
       "Tres toallas de cuerpo por huésped, una toalla de mano. Jabón en lavamanos, papel higiénico y tres vasos."
     ],
     "g": "tsh-r2019-18",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2019-19",
@@ -2262,12 +2280,23 @@
     "a": "habitaciones",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2019-21.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2019-21.webp"
+    ],
     "v": "ok",
-    "s": "El supervisor de piso acaba de elaborar el siguiente reporte de status de habitaciones:\nN° Hab / Tipo / Estado\n202 / STD / OC\n204 / STD / SU\n315 / SUITE / OC\n405 / SUITE / SU\n808 / EXEC / OC\n810 / EXEC / RS\n820 / SUITE / FS\n910 / STD / VL\n911 / STD / SU\n920 / EXEC / RS\n921 / EXEC / OC\nDe acuerdo con el reporte, ¿cuántas habitaciones están listas para vender?",
-    "o": ["1", "2", "3", "4"],
+    "s": "El supervisor de piso acaba de elaborar el siguiente reporte de status de habitaciones:\n<t># N° Hab | Tipo | Estado</t>\n<t>202 | STD | OC</t>\n<t>204 | STD | SU</t>\n<t>315 | SUITE | OC</t>\n<t>405 | SUITE | SU</t>\n<t>808 | EXEC | OC</t>\n<t>810 | EXEC | RS</t>\n<t>820 | SUITE | FS</t>\n<t>910 | STD | VL</t>\n<t>911 | STD | SU</t>\n<t>920 | EXEC | RS</t>\n<t>921 | EXEC | OC</t>\nDe acuerdo con el reporte, ¿cuántas habitaciones están listas para vender?",
+    "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
     "g": "tsh-r2019-21",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2019-22",
@@ -2411,12 +2440,23 @@
     "a": "alimentos-bebidas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2019-31.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2019-31.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente receta para un cóctel:\nCantidad / Ingrediente\n4,5 cl / Gin\n1 cl / Jarabe de goma\n3 cl / Jugo de limón fresco\n8 cl / Soda\n- / Hielo\nPreparación:\n1. Agregar gin, jarabe de goma, hielo y jugo de limón a la coctelera y batir.\n2. Servir en vaso tumbler.\n3. Rellenar con soda.\n4. Decorar con rodaja de limón.\nCon respecto a la receta anterior, ¿a qué clasificación corresponde el cóctel preparado?",
-    "o": ["Fizz.", "Sling.", "Collins.", "Coolers."],
+    "s": "Lea la siguiente receta para un cóctel:\n<t># Cantidad | Ingrediente</t>\n<t>4,5 cl | Gin</t>\n<t>1 cl | Jarabe de goma</t>\n<t>3 cl | Jugo de limón fresco</t>\n<t>8 cl | Soda</t>\n<t> | Hielo</t>\n<c>Preparación</c>\n1. Agregar gin, jarabe de goma, hielo y jugo de limón a la coctelera y batir.\n2. Servir en vaso tumbler.\n3. Rellenar con soda.\n4. Decorar con rodaja de limón.\nCon respecto a la receta anterior, ¿a qué clasificación corresponde el cóctel preparado?",
+    "o": [
+      "Fizz.",
+      "Sling.",
+      "Collins.",
+      "Coolers."
+    ],
     "g": "tsh-r2019-31",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2019-32",
@@ -3011,9 +3051,11 @@
     "a": "atencion-clientes",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-07.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2020-07.webp"
+    ],
     "v": "ok",
-    "s": "Un huésped extranjero, residente fuera de Chile ingresa el día 01 de abril a un hotel. Durante el check-in se verifica que sus documentos migratorios se encuentran en regla. El día 03 de abril se acerca a recepción a realizar su check-out. Solicita que los gastos de habitación y comidas sean facturados a su empresa con oficina en Chile y los extras a su reserva. El huésped hará el pago de forma inmediata de toda la cuenta.\nLos gastos son los siguientes:\nÍtem / Valor neto USD\nHabitación / 500\nDesayuno / 200\nServicio de habitación / 50\nRestaurante / 50\nSPA / 100\nTienda de regalos / 200\nTOTAL / 1100\n1 USD = 800 CLP\nDe acuerdo con las normativas de franquicia tributaria vigentes en Chile, ¿qué documentos y a qué montos deben ser emitidos?",
+    "s": "Un huésped extranjero, residente fuera de Chile ingresa el día 01 de abril a un hotel. Durante el check-in se verifica que sus documentos migratorios se encuentran en regla. El día 03 de abril se acerca a recepción a realizar su check-out. Solicita que los gastos de habitación y comidas sean facturados a su empresa con oficina en Chile y los extras a su reserva. El huésped hará el pago de forma inmediata de toda la cuenta.\nLos gastos son los siguientes:\n<t># Ítem | Valor neto USD</t>\n<t>Habitación | 500</t>\n<t>Desayuno | 200</t>\n<t>Servicio de habitación | 50</t>\n<t>Restaurante | 50</t>\n<t>SPA | 100</t>\n<t>Tienda de regalos | 200</t>\n<t>TOTAL | 1100</t>\n1 USD = 800 CLP\nDe acuerdo con las normativas de franquicia tributaria vigentes en Chile, ¿qué documentos y a qué montos deben ser emitidos?",
     "o": [
       "Factura de exportación a nombre de la empresa por 640 000 CLP y boleta por 240 000 CLP a nombre del huésped.",
       "Factura nacional a nombre de la empresa por 640 000 CLP y factura de exportación por 300 USD más IVA a nombre del huésped.",
@@ -3021,7 +3063,10 @@
       "Factura nacional a nombre de la empresa por 640 000 CLP más IVA y boleta por 240 000 CLP más IVA a nombre del huésped."
     ],
     "g": "tsh-r2020-07",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2020-08",
@@ -3162,9 +3207,11 @@
     "a": "habitaciones",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-16.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2020-16.webp"
+    ],
     "v": "ok",
-    "s": "El área de recepción de un hostal de categoría turista le entrega al ama de llaves la siguiente información:\nN° hab: 305\nN° pax: 3 (2ADT - 1INF/ +10 años)\nF.I.: 06-07\nF.S.: 08-07\nDe acuerdo con la información entregada y lo señalado en la NCh 2960:2006 sobre requisitos de calificación de hostales, ¿cuántos insumos de baño deben quedar declarados en el reporte de habitaciones para preparar la habitación?",
+    "s": "El área de recepción de un hostal de categoría turista le entrega al ama de llaves la siguiente información:\n<l>N° hab: 305</l>\n<l>N° pax: 3 (2ADT - 1INF/ +10 años)</l>\n<l>F.I.: 06-07</l>\n<l>F.S.: 08-07</l>\nDe acuerdo con la información entregada y lo señalado en la NCh 2960:2006 sobre requisitos de calificación de hostales, ¿cuántos insumos de baño deben quedar declarados en el reporte de habitaciones para preparar la habitación?",
     "o": [
       "Tres toallas de baño, tres de mano. Jabón en lavamanos y ducha, papel higiénico y un vaso.",
       "Tres toallas de baño, tres de mano. Jabón en lavamanos y ducha, papel higiénico y tres vasos.",
@@ -3172,7 +3219,11 @@
       "Tres toallas de cuerpo por huésped, una toalla de mano. Jabón en lavamanos, papel higiénico y tres vasos."
     ],
     "g": "tsh-r2019-18",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2020-17",
@@ -3219,14 +3270,26 @@
     "a": "habitaciones",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-19.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2020-19.webp"
+    ],
     "v": "ok",
-    "s": "¿Qué número está <u>correctamente</u> designado?",
-    "o": ["1", "2", "3", "4"],
-    "pre": "Una mucama se está preparando para su turno de pisos y aseo de habitaciones. Observe el siguiente diagrama, que representa su carro de limpieza de habitaciones junto con la respectiva simbología:\nPosición / Elemento\n1 / Artículos de limpieza\n2 / Amenidades\n3 / Toallas\n4 / Ropa de cama",
-    "ie": ["/ecep/eb-servicios-hoteleria-tp/f/2020-19.webp"],
+    "s": "<t># Posición | Elemento</t>\n<t>1 | Artículos de limpieza</t>\n<t>2 | Amenidades</t>\n<t>3 | Toallas</t>\n<t>4 | Ropa de cama</t>\n¿Qué número está <u>correctamente</u> designado?",
+    "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "pre": "Una mucama se está preparando para su turno de pisos y aseo de habitaciones. Observe el siguiente diagrama, que representa su carro de limpieza de habitaciones junto con la respectiva simbología:",
+    "ie": [
+      "/ecep/eb-servicios-hoteleria-tp/f/2020-19.webp"
+    ],
     "g": "tsh-r2020-19",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2020-20",
@@ -3273,12 +3336,23 @@
     "a": "habitaciones",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-22.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2020-22.webp"
+    ],
     "v": "ok",
-    "s": "El supervisor de piso acaba de elaborar el siguiente reporte de status de habitaciones:\nN° Hab / Tipo / Estado\n202 / STD / OC\n204 / STD / SU\n315 / SUITE / OC\n405 / SUITE / SU\n808 / EXEC / OC\n810 / EXEC / RS\n820 / SUITE / FS\n910 / STD / VL\n911 / STD / SU\n920 / EXEC / RS\n921 / EXEC / OC\nDe acuerdo con el reporte, ¿cuántas habitaciones están listas para vender?",
-    "o": ["1", "2", "3", "4"],
+    "s": "El supervisor de piso acaba de elaborar el siguiente reporte de status de habitaciones:\n<t># N° Hab | Tipo | Estado</t>\n<t>202 | STD | OC</t>\n<t>204 | STD | SU</t>\n<t>315 | SUITE | OC</t>\n<t>405 | SUITE | SU</t>\n<t>808 | EXEC | OC</t>\n<t>810 | EXEC | RS</t>\n<t>820 | SUITE | FS</t>\n<t>910 | STD | VL</t>\n<t>911 | STD | SU</t>\n<t>920 | EXEC | RS</t>\n<t>921 | EXEC | OC</t>\nDe acuerdo con el reporte, ¿cuántas habitaciones están listas para vender?",
+    "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
     "g": "tsh-r2019-21",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2020-23",
@@ -3395,7 +3469,9 @@
     "a": "alimentos-bebidas",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-29.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2020-29.webp"
+    ],
     "v": "ok",
     "s": "Si en cada puesto se coloca un set, ¿cuál de los siguientes menús se puede servir y montar con el set anterior completo?",
     "o": [
@@ -3404,10 +3480,15 @@
       "Selección de bruschettas, prosciutto, pulpo y peperonatta.\nLomo saltado con tacu tacu.\nCrema volteada, helado de plátano, salsa de tumbo.",
       "Lasaña de vegetales.\nCanelones rellenos con pollo, salsa cremosa de tomate y albahaca.\nTiramisú con helado de nutella y salsa de berries."
     ],
-    "pre": "Observe los siguientes utensilios que serán utilizados para servir un menú (ver imagen: incluye un vaso tipo shot S/I, una cucharita 11,7 cm, dos tenedores 17,6 cm, un cuchillo 17,6 cm, una cuchara 17,6 cm, un tenedor 20,4 cm y un cuchillo 20,4 cm):",
-    "ie": ["/ecep/eb-servicios-hoteleria-tp/f/2020-29.webp"],
+    "pre": "Observe los siguientes utensilios que serán utilizados para servir un menú:",
+    "ie": [
+      "/ecep/eb-servicios-hoteleria-tp/f/2020-29.webp"
+    ],
     "g": "tsh-r2020-29",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2020-30",
@@ -3429,12 +3510,23 @@
     "a": "alimentos-bebidas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-31.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2020-31.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente receta para un cóctel:\nCantidad / Ingrediente\n4,5 cl / Gin\n1 cl / Jarabe de goma\n3 cl / Jugo de limón fresco\n8 cl / Soda\n- / Hielo\nPreparación:\n1. Agregar gin, jarabe de goma, hielo y jugo de limón a la coctelera y batir.\n2. Servir en vaso tumbler.\n3. Rellenar con soda.\n4. Decorar con rodaja de limón.\nCon respecto a la receta anterior, ¿a qué clasificación corresponde el cóctel preparado?",
-    "o": ["Fizz.", "Sling.", "Collins.", "Coolers."],
+    "s": "Lea la siguiente receta para un cóctel:\n<t># Cantidad | Ingrediente</t>\n<t>4,5 cl | Gin</t>\n<t>1 cl | Jarabe de goma</t>\n<t>3 cl | Jugo de limón fresco</t>\n<t>8 cl | Soda</t>\n<t> | Hielo</t>\n<c>Preparación</c>\n1. Agregar gin, jarabe de goma, hielo y jugo de limón a la coctelera y batir.\n2. Servir en vaso tumbler.\n3. Rellenar con soda.\n4. Decorar con rodaja de limón.\nCon respecto a la receta anterior, ¿a qué clasificación corresponde el cóctel preparado?",
+    "o": [
+      "Fizz.",
+      "Sling.",
+      "Collins.",
+      "Coolers."
+    ],
     "g": "tsh-r2019-31",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2020-32",
@@ -3443,9 +3535,11 @@
     "a": "alimentos-bebidas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-32.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2020-32.webp"
+    ],
     "v": "ok",
-    "s": "Un cliente solicita al barman que le prepare un Long Island tea, quien procede a realizar la siguiente preparación:\nIngredientes:\n1,5 cl gin\n1,5 cl tequila\n1,5 cl vodka\n1,5 cl ron blanco\n1,5 cl triple sec\n2,5 cl jugo limón fresco\n1 dash de bebida cola\nAgregar todos los ingredientes directamente en un vaso highball con hielo a tope, revolver suavemente, agregar garnish de limón y servir con bombilla.\n¿Qué ajuste habría que realizar a la receta anterior para preparar correctamente un Long Island tea?",
+    "s": "Un cliente solicita al barman que le prepare un Long Island tea, quien procede a realizar la siguiente preparación:\nIngredientes:\n<l>1,5 cl gin</l>\n<l>1,5 cl tequila</l>\n<l>1,5 cl vodka</l>\n<l>1,5 cl ron blanco</l>\n<l>1,5 cl triple sec</l>\n<l>2,5 cl jugo limón fresco</l>\n<l>1 dash de bebida cola</l>\nAgregar todos los ingredientes directamente en un vaso highball con hielo a tope, revolver suavemente, agregar garnish de limón y servir con bombilla.\n¿Qué ajuste habría que realizar a la receta anterior para preparar correctamente un Long Island tea?",
     "o": [
       "Agregar jarabe de goma.",
       "Eliminar el tequila de la receta.",
@@ -3453,7 +3547,10 @@
       "Utilizar vaso mezclador para preparar el cóctel antes de servirlo."
     ],
     "g": "tsh-r2020-32",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2020-33",
@@ -3789,14 +3886,26 @@
     "a": "genericas",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2020-51.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2020-51.webp"
+    ],
     "v": "ok",
     "s": "Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
-    "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."],
-    "pre": "Observe la siguiente señalética (pictograma circular con una puerta y una persona saliendo por ella, tachado con una línea diagonal, indicando prohibición):",
-    "ie": ["/ecep/eb-servicios-hoteleria-tp/f/2020-51.webp"],
+    "o": [
+      "No ingresar.",
+      "Vía sin salida.",
+      "No correr en pasillos.",
+      "Solo personal autorizado."
+    ],
+    "pre": "Observe la siguiente señalética:",
+    "ie": [
+      "/ecep/eb-servicios-hoteleria-tp/f/2020-51.webp"
+    ],
     "g": "tsh-r2020-51",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2020-52",
@@ -4065,9 +4174,11 @@
     "a": "atencion-clientes",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2021-07.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2021-07.webp"
+    ],
     "v": "ok",
-    "s": "Un huésped extranjero, residente fuera de Chile ingresa el día 01 de abril a un hotel. Durante el check-in se verifica que sus documentos migratorios se encuentran en regla. El día 03 de abril se acerca a recepción a realizar su check-out. Solicita que los gastos de habitación y comidas sean facturados a su empresa con oficina en Chile y los extras a su reserva. El huésped hará el pago de forma inmediata de toda la cuenta.\nLos gastos son los siguientes:\nÍtem / Valor neto USD\nHabitación / 500\nDesayuno / 200\nServicio de habitación / 50\nRestaurante / 50\nSPA / 100\nTienda de regalos / 200\nTOTAL / 1100\n1 USD = 800 CLP\nDe acuerdo con las normativas de franquicia tributaria vigentes en Chile, ¿qué documentos y a qué montos deben ser emitidos?",
+    "s": "Un huésped extranjero, residente fuera de Chile ingresa el día 01 de abril a un hotel. Durante el check-in se verifica que sus documentos migratorios se encuentran en regla. El día 03 de abril se acerca a recepción a realizar su check-out. Solicita que los gastos de habitación y comidas sean facturados a su empresa con oficina en Chile y los extras a su reserva. El huésped hará el pago de forma inmediata de toda la cuenta.\nLos gastos son los siguientes:\n<t># Ítem | Valor neto USD</t>\n<t>Habitación | 500</t>\n<t>Desayuno | 200</t>\n<t>Servicio de habitación | 50</t>\n<t>Restaurante | 50</t>\n<t>SPA | 100</t>\n<t>Tienda de regalos | 200</t>\n<t>TOTAL | 1100</t>\n1 USD = 800 CLP\nDe acuerdo con las normativas de franquicia tributaria vigentes en Chile, ¿qué documentos y a qué montos deben ser emitidos?",
     "o": [
       "Factura de exportación a nombre de la empresa por 640 000 CLP y boleta por 240 000 CLP a nombre del huésped.",
       "Factura nacional a nombre de la empresa por 640 000 CLP y factura de exportación por 300 USD más IVA a nombre del huésped.",
@@ -4075,7 +4186,10 @@
       "Factura nacional a nombre de la empresa por 640 000 CLP más IVA y boleta por 240 000 CLP más IVA a nombre del huésped."
     ],
     "g": "tsh-r2020-07",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2021-08",
@@ -4216,9 +4330,11 @@
     "a": "habitaciones",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2021-16.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2021-16.webp"
+    ],
     "v": "ok",
-    "s": "El área de recepción de un hostal de categoría turista le entrega al ama de llaves la siguiente información:\nN° hab: 305\nN° pax: 3 (2ADT - 1INF/ +10 años)\nF.I.: 06-07\nF.S.: 08-07\nDe acuerdo con la información entregada y lo señalado en la NCh 2960:2006 sobre requisitos de calificación de hostales, ¿cuántos insumos de baño deben quedar declarados en el reporte de habitaciones para preparar la habitación?",
+    "s": "El área de recepción de un hostal de categoría turista le entrega al ama de llaves la siguiente información:\n<l>N° hab: 305</l>\n<l>N° pax: 3 (2ADT - 1INF/ +10 años)</l>\n<l>F.I.: 06-07</l>\n<l>F.S.: 08-07</l>\nDe acuerdo con la información entregada y lo señalado en la NCh 2960:2006 sobre requisitos de calificación de hostales, ¿cuántos insumos de baño deben quedar declarados en el reporte de habitaciones para preparar la habitación?",
     "o": [
       "Tres toallas de baño, tres de mano. Jabón en lavamanos y ducha, papel higiénico y un vaso.",
       "Tres toallas de baño, tres de mano. Jabón en lavamanos y ducha, papel higiénico y tres vasos.",
@@ -4226,7 +4342,11 @@
       "Tres toallas de cuerpo por huésped, una toalla de mano. Jabón en lavamanos, papel higiénico y tres vasos."
     ],
     "g": "tsh-r2019-18",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2021-17",
@@ -4273,14 +4393,26 @@
     "a": "habitaciones",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2021-19.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2021-19.webp"
+    ],
     "v": "ok",
-    "s": "¿Qué número está <u>correctamente</u> designado?",
-    "o": ["1", "2", "3", "4"],
-    "pre": "Una mucama se está preparando para su turno de pisos y aseo de habitaciones. Observe el siguiente diagrama, que representa su carro de limpieza de habitaciones junto con la respectiva simbología:\nPosición / Elemento\n1 / Artículos de limpieza\n2 / Amenidades\n3 / Toallas\n4 / Ropa de cama",
-    "ie": ["/ecep/eb-servicios-hoteleria-tp/f/2021-19.webp"],
+    "s": "<t># Posición | Elemento</t>\n<t>1 | Artículos de limpieza</t>\n<t>2 | Amenidades</t>\n<t>3 | Toallas</t>\n<t>4 | Ropa de cama</t>\n¿Qué número está <u>correctamente</u> designado?",
+    "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "pre": "Una mucama se está preparando para su turno de pisos y aseo de habitaciones. Observe el siguiente diagrama, que representa su carro de limpieza de habitaciones junto con la respectiva simbología:",
+    "ie": [
+      "/ecep/eb-servicios-hoteleria-tp/f/2021-19.webp"
+    ],
     "g": "tsh-r2020-19",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2021-20",
@@ -4327,12 +4459,23 @@
     "a": "habitaciones",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2021-22.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2021-22.webp"
+    ],
     "v": "ok",
-    "s": "El supervisor de piso acaba de elaborar el siguiente reporte de status de habitaciones:\nN° Hab / Tipo / Estado\n202 / STD / OC\n204 / STD / SU\n315 / SUITE / OC\n405 / SUITE / SU\n808 / EXEC / OC\n810 / EXEC / RS\n820 / SUITE / FS\n910 / STD / VL\n911 / STD / SU\n920 / EXEC / RS\n921 / EXEC / OC\nDe acuerdo con el reporte, ¿cuántas habitaciones están listas para vender?",
-    "o": ["1", "2", "3", "4"],
+    "s": "El supervisor de piso acaba de elaborar el siguiente reporte de status de habitaciones:\n<t># N° Hab | Tipo | Estado</t>\n<t>202 | STD | OC</t>\n<t>204 | STD | SU</t>\n<t>315 | SUITE | OC</t>\n<t>405 | SUITE | SU</t>\n<t>808 | EXEC | OC</t>\n<t>810 | EXEC | RS</t>\n<t>820 | SUITE | FS</t>\n<t>910 | STD | VL</t>\n<t>911 | STD | SU</t>\n<t>920 | EXEC | RS</t>\n<t>921 | EXEC | OC</t>\nDe acuerdo con el reporte, ¿cuántas habitaciones están listas para vender?",
+    "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
     "g": "tsh-r2019-21",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2021-23",
@@ -4449,7 +4592,9 @@
     "a": "alimentos-bebidas",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2021-29.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2021-29.webp"
+    ],
     "v": "ok",
     "s": "Si en cada puesto se coloca un set, ¿cuál de los siguientes menús se puede servir y montar con el set anterior completo?",
     "o": [
@@ -4458,10 +4603,15 @@
       "Selección de bruschettas, prosciutto, pulpo y peperonatta.\nLomo saltado con tacu tacu.\nCrema volteada, helado de plátano, salsa de tumbo.",
       "Lasaña de vegetales.\nCanelones rellenos con pollo, salsa cremosa de tomate y albahaca.\nTiramisú con helado de nutella y salsa de berries."
     ],
-    "pre": "Observe los siguientes utensilios que serán utilizados para servir un menú (ver imagen: incluye un vaso tipo shot S/I, una cucharita 11,7 cm, dos tenedores 17,6 cm, un cuchillo 17,6 cm, una cuchara 17,6 cm, un tenedor 20,4 cm y un cuchillo 20,4 cm):",
-    "ie": ["/ecep/eb-servicios-hoteleria-tp/f/2021-29.webp"],
+    "pre": "Observe los siguientes utensilios que serán utilizados para servir un menú:",
+    "ie": [
+      "/ecep/eb-servicios-hoteleria-tp/f/2021-29.webp"
+    ],
     "g": "tsh-r2020-29",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2021-30",
@@ -4483,12 +4633,23 @@
     "a": "alimentos-bebidas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2021-31.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2021-31.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente receta para un cóctel:\nCantidad / Ingrediente\n4,5 cl / Gin\n1 cl / Jarabe de goma\n3 cl / Jugo de limón fresco\n8 cl / Soda\n- / Hielo\nPreparación:\n1. Agregar gin, jarabe de goma, hielo y jugo de limón a la coctelera y batir.\n2. Servir en vaso tumbler.\n3. Rellenar con soda.\n4. Decorar con rodaja de limón.\nCon respecto a la receta anterior, ¿a qué clasificación corresponde el cóctel preparado?",
-    "o": ["Fizz.", "Sling.", "Collins.", "Coolers."],
+    "s": "Lea la siguiente receta para un cóctel:\n<t># Cantidad | Ingrediente</t>\n<t>4,5 cl | Gin</t>\n<t>1 cl | Jarabe de goma</t>\n<t>3 cl | Jugo de limón fresco</t>\n<t>8 cl | Soda</t>\n<t> | Hielo</t>\n<c>Preparación</c>\n1. Agregar gin, jarabe de goma, hielo y jugo de limón a la coctelera y batir.\n2. Servir en vaso tumbler.\n3. Rellenar con soda.\n4. Decorar con rodaja de limón.\nCon respecto a la receta anterior, ¿a qué clasificación corresponde el cóctel preparado?",
+    "o": [
+      "Fizz.",
+      "Sling.",
+      "Collins.",
+      "Coolers."
+    ],
     "g": "tsh-r2019-31",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2021-32",
@@ -4497,9 +4658,11 @@
     "a": "alimentos-bebidas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2021-32.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2021-32.webp"
+    ],
     "v": "ok",
-    "s": "Un cliente solicita al barman que le prepare un Long Island tea, quien procede a realizar la siguiente preparación:\nIngredientes:\n1,5 cl gin\n1,5 cl tequila\n1,5 cl vodka\n1,5 cl ron blanco\n1,5 cl triple sec\n2,5 cl jugo limón fresco\n1 dash de bebida cola\nAgregar todos los ingredientes directamente en un vaso highball con hielo a tope, revolver suavemente, agregar garnish de limón y servir con bombilla.\n¿Qué ajuste habría que realizar a la receta anterior para preparar correctamente un Long Island tea?",
+    "s": "Un cliente solicita al barman que le prepare un Long Island tea, quien procede a realizar la siguiente preparación:\nIngredientes:\n<l>1,5 cl gin</l>\n<l>1,5 cl tequila</l>\n<l>1,5 cl vodka</l>\n<l>1,5 cl ron blanco</l>\n<l>1,5 cl triple sec</l>\n<l>2,5 cl jugo limón fresco</l>\n<l>1 dash de bebida cola</l>\nAgregar todos los ingredientes directamente en un vaso highball con hielo a tope, revolver suavemente, agregar garnish de limón y servir con bombilla.\n¿Qué ajuste habría que realizar a la receta anterior para preparar correctamente un Long Island tea?",
     "o": [
       "Agregar jarabe de goma.",
       "Eliminar el tequila de la receta.",
@@ -4507,7 +4670,10 @@
       "Utilizar vaso mezclador para preparar el cóctel antes de servirlo."
     ],
     "g": "tsh-r2020-32",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2021-33",
@@ -4843,14 +5009,26 @@
     "a": "genericas",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2021-51.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2021-51.webp"
+    ],
     "v": "ok",
     "s": "Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
-    "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."],
-    "pre": "Observe la siguiente señalética (pictograma circular con una puerta y una persona saliendo por ella, tachado con una línea diagonal, indicando prohibición):",
-    "ie": ["/ecep/eb-servicios-hoteleria-tp/f/2021-51.webp"],
+    "o": [
+      "No ingresar.",
+      "Vía sin salida.",
+      "No correr en pasillos.",
+      "Solo personal autorizado."
+    ],
+    "pre": "Observe la siguiente señalética:",
+    "ie": [
+      "/ecep/eb-servicios-hoteleria-tp/f/2021-51.webp"
+    ],
     "g": "tsh-r2020-51",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tsh-2021-52",
@@ -5579,8 +5757,10 @@
     "a": "atencion-clientes",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2022-34.webp"],
-    "s": "Un huésped canadiense llega a recepción a realizar su check out. Solicita que los gastos de habitación y comidas sean facturados a su empresa con oficina en Chile y los extras a su nombre. Hará el pago de toda la cuenta de forma inmediata con tarjeta de crédito.\nLos gastos, en dólares, son los siguientes:\nItem / Valor sin IVA\nRoom service / $120\nRestaurant / $80\nMasajes / $400\nRent a car / $200\nHabitación / $1000\nTotal / $1800\nConsiderando el beneficio tributario para huéspedes extranjeros, ¿cómo se debe facturar y qué tipo de documento corresponde emitir?",
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2022-34.webp"
+    ],
+    "s": "Un huésped canadiense llega a recepción a realizar su check out. Solicita que los gastos de habitación y comidas sean facturados a su empresa con oficina en Chile y los extras a su nombre. Hará el pago de toda la cuenta de forma inmediata con tarjeta de crédito.\nLos gastos, en dólares, son los siguientes:\n<t># Item | Valor sin IVA</t>\n<t>Room service | $120</t>\n<t>Restaurant | $80</t>\n<t>Masajes | $400</t>\n<t>Rent a car | $200</t>\n<t>Habitación | $1 000</t>\n<t>Total | $1 800</t>\nConsiderando el beneficio tributario para huéspedes extranjeros, ¿cómo se debe facturar y qué tipo de documento corresponde emitir?",
     "o": [
       "Factura nacional a nombre de la empresa por $1 120 y factura de exportación por $680.",
       "Factura nacional a nombre de la empresa por $1 200 y factura de exportación por $600.",
@@ -5588,7 +5768,10 @@
       "Factura nacional a nombre de la empresa por $1 428 y factura de exportación por $600."
     ],
     "g": "tsh-r2022-34",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tsh-2022-35",
@@ -6300,8 +6483,10 @@
     "a": "atencion-clientes",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2023-34.webp"],
-    "s": "Un huésped canadiense llega a recepción a realizar su check out. Solicita que los gastos de habitación y comidas sean facturados a su empresa con oficina en Chile y los extras a su nombre. Hará el pago de toda la cuenta de forma inmediata con tarjeta de crédito.\nLos gastos, en dólares, son los siguientes:\nItem / Valor sin IVA\nRoom service / $120\nRestaurant / $80\nMasajes / $400\nRent a car / $200\nHabitación / $1000\nTotal / $1800\nConsiderando el beneficio tributario para huéspedes extranjeros, ¿cómo se debe facturar y qué tipo de documento corresponde emitir?",
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2023-34.webp"
+    ],
+    "s": "Un huésped canadiense llega a recepción a realizar su check out. Solicita que los gastos de habitación y comidas sean facturados a su empresa con oficina en Chile y los extras a su nombre. Hará el pago de toda la cuenta de forma inmediata con tarjeta de crédito.\nLos gastos, en dólares, son los siguientes:\n<t># Item | Valor sin IVA</t>\n<t>Room service | $120</t>\n<t>Restaurant | $80</t>\n<t>Masajes | $400</t>\n<t>Rent a car | $200</t>\n<t>Habitación | $1 000</t>\n<t>Total | $1 800</t>\nConsiderando el beneficio tributario para huéspedes extranjeros, ¿cómo se debe facturar y qué tipo de documento corresponde emitir?",
     "o": [
       "Factura nacional a nombre de la empresa por $1 120 y factura de exportación por $680.",
       "Factura nacional a nombre de la empresa por $1 200 y factura de exportación por $600.",
@@ -6309,7 +6494,10 @@
       "Factura nacional a nombre de la empresa por $1 428 y factura de exportación por $600."
     ],
     "g": "tsh-r2022-34",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tsh-2023-35",
@@ -6974,9 +7162,11 @@
     "a": "alimentos-bebidas",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2024-32.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2024-32.webp"
+    ],
     "v": "ok",
-    "s": "Un huésped de un hotel requiere organizar un almuerzo corporativo para 50 personas que contemple un menú único, servicio americano y de vinos.\n\nConsiderando la secuencia que debiese tener el servicio para este tipo de menú, ¿qué error existe en la siguiente secuencia entregada por el coordinador de eventos a los garzones?\n\nBienvenida y distribución de invitados.\n\nSe presenta el menú escogido a los asistentes.\n\nSe realiza servicio de vino blanco.\n\nSe lleva plato de entrada.\n\nSe realiza servicio de vino tinto.\n\nSe lleva plato principal.\n\nSe limpia la mesa.\n\nSe invita al buffet de postres.\n\nSe ofrece café o té.\n\nSe retira.\n\nSe agradece y despide.",
+    "s": "Un huésped de un hotel requiere organizar un almuerzo corporativo para 50 personas que contemple un menú único, servicio americano y de vinos.\nConsiderando la secuencia que debiese tener el servicio para este tipo de menú, ¿qué error existe en la siguiente secuencia entregada por el coordinador de eventos a los garzones?\n<l>Bienvenida y distribución de invitados.</l>\n<l>Se presenta el menú escogido a los asistentes.</l>\n<l>Se realiza servicio de vino blanco.</l>\n<l>Se lleva plato de entrada.</l>\n<l>Se realiza servicio de vino tinto.</l>\n<l>Se lleva plato principal.</l>\n<l>Se limpia la mesa.</l>\n<l>Se invita al buffet de postres.</l>\n<l>Se ofrece café o té.</l>\n<l>Se retira.</l>\n<l>Se agradece y despide.</l>",
     "o": [
       "No se debe presentar el menú, ya que es único.",
       "Se debe ofrecer café o té antes de limpiar la mesa.",
@@ -7290,10 +7480,17 @@
     "a": "habitaciones",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2024-53.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2024-53.webp"
+    ],
     "v": "ok",
-    "s": "Observe el siguiente reporte:\n\nHabitación Estatus\n\n101 O-2\n\n102 O-1\n\n103 NM\n\n104 O -3 Cx\n\n105 P\n\n106 O - ND\n\n107 F\n\n108 O -Cu\n\n109 VL\n\n110 VS\n\n111 O - 1 SE\n\n112 VL\n\nDe acuerdo con el reporte, ¿cuántas habitaciones deberán ser aseadas en el turno?",
-    "o": ["2", "3", "7", "10"]
+    "s": "Observe el siguiente reporte:\n<t># Habitación | Estatus</t>\n<t>101 | O - 2</t>\n<t>102 | O - 1</t>\n<t>103 | NM</t>\n<t>104 | O -3 Cx</t>\n<t>105 | P</t>\n<t>106 | O - ND</t>\n<t>107 | F</t>\n<t>108 | O -Cu</t>\n<t>109 | VL</t>\n<t>110 | VS</t>\n<t>111 | O - 1 SE</t>\n<t>112 | VL</t>\nDe acuerdo con el reporte, ¿cuántas habitaciones deberán ser aseadas en el turno?",
+    "o": [
+      "2",
+      "3",
+      "7",
+      "10"
+    ]
   },
   {
     "id": "tsh-2024-54",
@@ -7404,14 +7601,16 @@
     "a": "ingles",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-servicios-hoteleria-tp/q/2024-60.webp"],
+    "img": [
+      "/ecep/eb-servicios-hoteleria-tp/q/2024-60.webp"
+    ],
     "v": "ok",
     "s": "En el restaurante de un hotel, un grupo de turistas ingleses piden para cenar empanadas de pino chilenas horneadas. En inglés, ¿cómo debe describir este plato el garzón a los turistas?",
     "o": [
       "Empanada is a fried pastry filled with a mixture of minced meat and chives kneaded with cumin, which also contains pieces of soft-boiled egg and olives.",
       "Empanada is a fried pastry filled with a mixture of minced meat and onion flamed with cumin, which also contains pieces of hard-boiled egg and olives.",
       "Empanada is a baked pastry filled with a mixture of minced meat and onions seasoned with cumin, and also contains pieces of hard-boiled egg and olives.",
-      "Empanada is a baked pastry filled with a mixture of minced meat and chives steamed with cumin, which also contains pieces of hard-boiled eggs and olives.\n\n34\n\nServicios de Hotelería Educación Media Técnico Profesional\n\nNombres y apellidos:\n\nCódigo Forma: de sala:"
+      "Empanada is a baked pastry filled with a mixture of minced meat and chives steamed with cumin, which also contains pieces of hard-boiled eggs and olives."
     ]
   }
 ]

@@ -722,10 +722,17 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2017-50.webp"],
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2017-50.webp"
+    ],
     "v": "ok",
-    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es <u>más apropiado</u> para evaluar el desempeño de los estudiantes?",
-    "o": ["Rúbrica.", "Pauta de cotejo.", "Escala de apreciación.", "Portafolio de evidencias."]
+    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados.\n\n¿Cuál de los siguientes instrumentos es <u>más apropiado</u> para evaluar el desempeño de los estudiantes?",
+    "o": [
+      "Rúbrica.",
+      "Pauta de cotejo.",
+      "Escala de apreciación.",
+      "Portafolio de evidencias."
+    ]
   },
   {
     "id": "tdt-2017-51",
@@ -1868,12 +1875,12 @@
     "y": 2019,
     "n": 6,
     "a": "fundamentos",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-06.webp"],
-    "v": "ok",
-    "s": "En Dibujo técnico, ¿qué se representa con línea fina continua?",
-    "o": ["Ejes de simetría.", "Contornos vivos.", "Contornos ocultos.", "Dimensionamientos."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2019-06.webp"
+    ],
+    "v": "ok"
   },
   {
     "id": "tdt-2019-07",
@@ -1925,10 +1932,17 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-10.webp"],
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2019-10.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere utilizar un formato A2 para dibujar la planta arquitectónica de una edificación de 50 x 32 m. ¿Cuál de las siguientes escalas es la más apropiada para lograr una correcta diagramación y equilibrio del plano?",
-    "o": ["1:20", "1:50", "1:100", "1:200"]
+    "s": "Se requiere utilizar un formato A2 para dibujar la planta arquitectónica de una edificación de 50 x 32 m.\n\n¿Cuál de las siguientes escalas es la más apropiada para lograr una correcta diagramación y equilibrio del plano?",
+    "o": [
+      "1:20",
+      "1:50",
+      "1:100",
+      "1:200"
+    ]
   },
   {
     "id": "tdt-2019-11",
@@ -1965,10 +1979,17 @@
     "a": "arquitectura",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-13.webp"],
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2019-13.webp"
+    ],
     "v": "ok",
-    "s": "En un proyecto de edificación de una vivienda se solicita a un dibujante que represente, por medio de un corte, detalles constructivos que exhiban los materiales que se van a utilizar. ¿Cuál de los siguientes cortes presenta de modo más detallado esta información?",
-    "o": ["Seccional.", "Escantillón.", "Transversal.", "Longitudinal."]
+    "s": "En un proyecto de edificación de una vivienda se solicita a un dibujante que represente, por medio de un corte, detalles constructivos que exhiban los materiales que se van a utilizar.\n\n¿Cuál de los siguientes cortes presenta de modo más detallado esta información?",
+    "o": [
+      "Seccional.",
+      "Escantillón.",
+      "Transversal.",
+      "Longitudinal."
+    ]
   },
   {
     "id": "tdt-2019-14",
@@ -2056,10 +2077,17 @@
     "a": "arquitectura",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-19.webp"],
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2019-19.webp"
+    ],
     "v": "ok",
-    "s": "Para proyectar planos de una vivienda, se requiere conocer los niveles y geometría del terreno. ¿Qué procedimiento se debe utilizar?",
-    "o": ["Nivelación.", "Aerofotogrametría.", "Medición en terreno.", "Levantamiento topográfico."]
+    "s": "Para proyectar planos de una vivienda, se requiere conocer los niveles y geometría del terreno.\n\n¿Qué procedimiento se debe utilizar?",
+    "o": [
+      "Nivelación.",
+      "Aerofotogrametría.",
+      "Medición en terreno.",
+      "Levantamiento topográfico."
+    ]
   },
   {
     "id": "tdt-2019-20",
@@ -2201,14 +2229,16 @@
     "a": "redes-interiores",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-28.webp"],
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2019-28.webp"
+    ],
     "v": "ok",
     "s": "En una vivienda, ¿cuál de las siguientes opciones informa que la cámara de inspección se encuentra más cerca del colector central?",
     "o": [
-      "CN°:_ CT: 100,30 CR: 99,80 H: 0,50",
-      "CN°:_ CT: 100,10 CR: 99,60 H: 0,50",
-      "CN°:_ CT: 101,10 CR: 99,90 H: 1,20",
-      "CN°:_ CT: 101,10 CR: 100,50 H: 0,60"
+      "CN°:_\nCT: 100,30\nCR: 99,80\nH: 0,50",
+      "CN°:_\nCT: 100,10\nCR: 99,60\nH: 0,50",
+      "CN°:_\nCT: 101,10\nCR: 99,90\nH: 1,20",
+      "CN°:_\nCT: 101,10\nCR: 100,50\nH: 0,60"
     ]
   },
   {
@@ -2252,12 +2282,12 @@
     "y": 2019,
     "n": 31,
     "a": "redes-interiores",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-31.webp"],
-    "v": "ok",
-    "s": "De acuerdo con el D.S. 66/2007, en un plano de instalación de redes interiores de gas, ¿qué símbolo representa una tubería protegida bajo tierra en baja presión?",
-    "o": ["Línea continua.", "Línea segmentada.", "Línea con doble punto.", "Línea de cruces."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2019-31.webp"
+    ],
+    "v": "ok"
   },
   {
     "id": "tdt-2019-32",
@@ -2472,9 +2502,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-47.webp"],
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2019-47.webp"
+    ],
     "v": "ok",
-    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013). ¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
+    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
     "o": [
       "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
       "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
@@ -2603,9 +2635,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-55.webp"],
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2019-55.webp"
+    ],
     "v": "ok",
-    "s": "De acuerdo con las Orientaciones para la Gestión e Implementación del Curriculum de la Educación Media Técnico Profesional, el proceso de diseño de actividades de evaluación contempla varias etapas consecutivas. ¿En qué momento del diseño se selecciona la estrategia de evaluación?",
+    "s": "De acuerdo con las Orientaciones para la Gestión e Implementación del Curriculum de la Educación Media Técnico Profesional, el proceso de diseño de actividades de evaluación contempla varias etapas consecutivas.\n\n¿En qué momento del diseño se selecciona la estrategia de evaluación?",
     "o": [
       "Después de definir indicadores de evaluación.",
       "Después de definir el objetivo de la evaluación.",
@@ -2620,9 +2654,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-56.webp"],
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2019-56.webp"
+    ],
     "v": "ok",
-    "s": "En el año 2001 se instauró el Plan Integral de Seguridad Escolar. ¿Cuáles fueron los elementos de mejora introducidos en el Plan Integral de Seguridad Escolar, respecto de planes anteriores?",
+    "s": "En el año 2001 se instauró el Plan Integral de Seguridad Escolar.\n\n¿Cuáles fueron los elementos de mejora introducidos en el Plan Integral de Seguridad Escolar, respecto de planes anteriores?",
     "o": [
       "Otorga responsabilidad de los procedimientos a los profesores de Educación Física.",
       "Entrega atribuciones a los directores de complejos educacionales para tomar decisiones en situaciones de crisis.",
@@ -2671,9 +2707,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-59.webp"],
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2019-59.webp"
+    ],
     "v": "ok",
-    "s": "En un establecimiento educacional se desarrollaron adecuaciones curriculares consistentes en incluir variables propias del contexto laboral de la especialidad. ¿Qué principio curricular permite este tipo de decisiones?",
+    "s": "En un establecimiento educacional se desarrollaron adecuaciones curriculares consistentes en incluir variables propias del contexto laboral de la especialidad.\n\n¿Qué principio curricular permite este tipo de decisiones?",
     "o": [
       "Relevancia Curricular.",
       "Pertinencia Curricular.",
@@ -2688,9 +2726,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2019-60.webp"],
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2019-60.webp"
+    ],
     "v": "ok",
-    "s": "En un liceo, la profesora solicita a los estudiantes que realicen una investigación bibliográfica con fuentes digitales y actualizadas. Los y las estudiantes deben señalar la fuente, según las indicaciones de la profesora. ¿Qué indicaciones debe dar la docente para que los y las estudiantes resguarden la validez de la fuente seleccionada?",
+    "s": "En un liceo, la profesora solicita a los estudiantes que realicen una investigación bibliográfica con fuentes digitales y actualizadas. Los y las estudiantes deben señalar la fuente, según las indicaciones de la profesora.\n\n¿Qué indicaciones debe dar la docente para que los y las estudiantes resguarden la validez de la fuente seleccionada?",
     "o": [
       "La fuente debe provenir de redes sociales con autor conocido.",
       "La fuente debe ser de páginas web visitadas por un alto número de usuarios.",
@@ -2824,10 +2864,17 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2020-09.webp"],
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2020-09.webp"
+    ],
     "v": "ok",
-    "s": "Se tiene un proyecto de 20 m x 25 m, y se requiere visualizarlo en una escala de 1/50. ¿Cuál sería el formato más adecuado para el correcto orden en la diagramación?",
-    "o": ["A0", "A1", "A2", "A4"]
+    "s": "Se tiene un proyecto de 20 m x 25 m, y se requiere visualizarlo en una escala de 1/50.\n\n¿Cuál sería el formato más adecuado para el correcto orden en la diagramación?",
+    "o": [
+      "A0",
+      "A1",
+      "A2",
+      "A4"
+    ]
   },
   {
     "id": "tdt-2020-10",
@@ -2971,10 +3018,17 @@
     "a": "arquitectura",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2020-19.webp"],
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2020-19.webp"
+    ],
     "v": "ok",
-    "s": "Para proyectar planos de una vivienda, se requiere conocer los niveles y geometría del terreno. ¿Qué procedimiento se debe utilizar?",
-    "o": ["Nivelación.", "Aerofotogrametría.", "Medición en terreno.", "Levantamiento topográfico."]
+    "s": "Para proyectar planos de una vivienda, se requiere conocer los niveles y geometría del terreno.\n\n¿Qué procedimiento se debe utilizar?",
+    "o": [
+      "Nivelación.",
+      "Aerofotogrametría.",
+      "Medición en terreno.",
+      "Levantamiento topográfico."
+    ]
   },
   {
     "id": "tdt-2020-20",
@@ -3456,12 +3510,12 @@
     "y": 2020,
     "n": 51,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2020-51.webp"],
-    "v": "ok",
-    "s": "Observe la siguiente señalética:\n\nSegún lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
-    "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2020-51.webp"
+    ],
+    "v": "ok"
   },
   {
     "id": "tdt-2020-52",
@@ -3737,10 +3791,17 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2021-09.webp"],
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2021-09.webp"
+    ],
     "v": "ok",
-    "s": "Se tiene un proyecto de 20 m x 25 m, y se requiere visualizarlo en una escala de 1/50. ¿Cuál sería el formato más adecuado para el correcto orden en la diagramación?",
-    "o": ["A0", "A1", "A2", "A4"]
+    "s": "Se tiene un proyecto de 20 m x 25 m, y se requiere visualizarlo en una escala de 1/50.\n\n¿Cuál sería el formato más adecuado para el correcto orden en la diagramación?",
+    "o": [
+      "A0",
+      "A1",
+      "A2",
+      "A4"
+    ]
   },
   {
     "id": "tdt-2021-10",
@@ -3884,10 +3945,17 @@
     "a": "arquitectura",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2021-19.webp"],
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2021-19.webp"
+    ],
     "v": "ok",
-    "s": "Para proyectar planos de una vivienda, se requiere conocer los niveles y geometría del terreno. ¿Qué procedimiento se debe utilizar?",
-    "o": ["Nivelación.", "Aerofotogrametría.", "Medición en terreno.", "Levantamiento topográfico."]
+    "s": "Para proyectar planos de una vivienda, se requiere conocer los niveles y geometría del terreno.\n\n¿Qué procedimiento se debe utilizar?",
+    "o": [
+      "Nivelación.",
+      "Aerofotogrametría.",
+      "Medición en terreno.",
+      "Levantamiento topográfico."
+    ]
   },
   {
     "id": "tdt-2021-20",
@@ -4368,12 +4436,12 @@
     "y": 2021,
     "n": 51,
     "a": "ensenanza",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2021-51.webp"],
-    "v": "ok",
-    "s": "Observe la siguiente señalética:\n\nSegún lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
-    "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2021-51.webp"
+    ],
+    "v": "ok"
   },
   {
     "id": "tdt-2021-52",
@@ -4737,15 +4805,10 @@
     "y": 2022,
     "n": 15,
     "a": "arquitectura",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-15.webp"],
-    "s": "Observe la siguiente imagen: (elevación de dos edificaciones de distinta altura con líneas segmentadas en ángulo de 70° que se cruzan entre ambas, partiendo desde el borde superior de cada muro hacia el deslinde medianero)\n\nEn la imagen anterior, ¿qué representa la línea segmentada con un ángulo de 70 grados?",
-    "o": [
-      "Rasante proyectada.",
-      "Línea oficial de cierro.",
-      "Cono de sombra proyectado.",
-      "Ángulo proyectado de cubierta."
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-15.webp"
     ]
   },
   {
@@ -4753,15 +4816,10 @@
     "y": 2022,
     "n": 16,
     "a": "arquitectura",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-16.webp"],
-    "s": "Observe la siguiente imagen de un plano de elevación: (fachada de una vivienda de un piso con techumbre a dos aguas, indicando en las líneas de cumbrera la inscripción i=70% en varios tramos de la cubierta)\n\n¿Qué representa i=70% en la imagen anterior?",
-    "o": [
-      "Largo del alero.",
-      "Pendiente de la cubierta.",
-      "Dirección de caída de agua.",
-      "Ángulo de inclinación de la pendiente."
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-16.webp"
     ]
   },
   {
@@ -4769,11 +4827,11 @@
     "y": 2022,
     "n": 17,
     "a": "arquitectura",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-17.webp"],
-    "s": "Observe la siguiente imagen de una planta de edificación en altura: (planta de un departamento con baños, closets y un área marcada con un círculo sobre un recinto pequeño junto a la tina, ubicado entre dos recintos de la unidad)\n\n¿Qué representa la zona encerrada en un círculo?",
-    "o": ["Caja de escala.", "Closet de baños.", "Vacío estructural.", "Shaft de instalaciones."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-17.webp"
+    ]
   },
   {
     "id": "tdt-2022-18",
@@ -4782,20 +4840,27 @@
     "a": "arquitectura",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-18.webp"],
-    "s": "Para proyectar planos de una vivienda, se requiere conocer los niveles y geometría del terreno. ¿Qué procedimiento se debe utilizar?",
-    "o": ["Nivelación.", "Aerofotogrametría.", "Medición en terreno.", "Levantamiento topográfico."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-18.webp"
+    ],
+    "s": "Para proyectar planos de una vivienda, se requiere conocer los niveles y geometría del terreno.\n\n¿Qué procedimiento se debe utilizar?",
+    "o": [
+      "Nivelación.",
+      "Aerofotogrametría.",
+      "Medición en terreno.",
+      "Levantamiento topográfico."
+    ]
   },
   {
     "id": "tdt-2022-19",
     "y": 2022,
     "n": 19,
     "a": "arquitectura",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-19.webp"],
-    "s": "Observe la siguiente imagen que representa un extracto de un plano de planta: (extracto de planta con cotas de adosamiento poniente: ADOSAMIENTO PONIENTE 2, L=3,75 m, H máx.=3,50 m; ADOSAMIENTO TOTAL PONIENTE (1+2), L=9,45 m=34,25%, con proyecciones de viga y cielo, quincho y N.P.T. -0,45)\n\nDe acuerdo con la OGUC, ¿cuál es el porcentaje de adosamiento restante que permite incrementar el largo total del muro en el plano anterior?",
-    "o": ["5,75 %", "20,66 %", "26,41 %", "40 %"]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-19.webp"
+    ]
   },
   {
     "id": "tdt-2022-20",
@@ -4834,11 +4899,11 @@
     "y": 2022,
     "n": 22,
     "a": "arquitectura",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-22.webp"],
-    "s": "Observe la siguiente imagen que representa un plano de loteo: (plano de loteo entre las calles Los Alerces y Las Lengas, con lotes de distintas dimensiones cotados en metros: 19,21/19,36/19,5/19,64 de frente, y anchos de 12 y 18 m, además de un área verde con árboles junto a Avenida Las Encinas)\n\nDe acuerdo con OGUC, ¿cuántas subdivisiones hay en la imagen anterior?",
-    "o": ["Dos.", "Doce.", "Trece.", "Catorce."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-22.webp"
+    ]
   },
   {
     "id": "tdt-2022-23",
@@ -4856,15 +4921,10 @@
     "y": 2022,
     "n": 24,
     "a": "redes-interiores",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-24.webp"],
-    "s": "Observe el siguiente plano: (extracto de planta con arranque de agua potable en cobre de 38mm, L=2,9 mts., con un símbolo circular numerado (1) sobre la tubería, seguido de avance enterrado en PVC H C-10 de 63mm)\n\n¿Qué representa el símbolo identificado con el número 1?",
-    "o": [
-      "Unión domiciliaria.",
-      "Matriz de agua potable.",
-      "Medidor de agua potable.",
-      "Remarcador de agua potable."
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-24.webp"
     ]
   },
   {
@@ -4888,15 +4948,10 @@
     "y": 2022,
     "n": 26,
     "a": "redes-interiores",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-26.webp"],
-    "s": "De acuerdo con el D.S. 66/2007, en un plano de instalación de redes interiores de gas, ¿qué símbolo representa una tubería protegida bajo tierra en baja presión? (se muestran 4 alternativas de líneas: A) línea continua gruesa; B) línea discontinua de trazos cortos regulares; C) línea de trazo-punto-punto repetida; D) línea de cruces/signos + repetidos)",
-    "o": [
-      "(línea continua gruesa, sin interrupciones)",
-      "(línea discontinua de trazos cortos regulares, tipo guiones)",
-      "(línea de trazo largo seguido de dos puntos, repetida)",
-      "(línea formada por una secuencia de signos + repetidos)"
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-26.webp"
     ]
   },
   {
@@ -4904,81 +4959,87 @@
     "y": 2022,
     "n": 27,
     "a": "redes-interiores",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-27.webp"],
-    "s": "Observe la siguiente imagen de un plano de interruptores: (planta de un dormitorio con un interruptor junto a la puerta marcado con 'd' y el número 3, y otro interruptor junto a la cama marcado con 'd' y el número 3, ambos conectados mediante líneas curvas a la misma luminaria central del techo marcada con una X)\n\n¿Qué tipo de interruptor se muestra en la imagen anterior?",
-    "o": ["9/12", "Mixto.", "De dos efectos.", "De combinación."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-27.webp"
+    ]
   },
   {
     "id": "tdt-2022-28",
     "y": 2022,
     "n": 28,
     "a": "ingenieria",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-28.webp"],
-    "s": "Observe la siguiente imagen: (símbolo de tolerancia geométrica con un círculo (concentricidad/posición), valor Ø0,2 y letra de referencia A, aplicado sobre un dibujo de una pieza cilíndrica escalonada con una flecha indicando el eje A)\n\n¿Qué significa el símbolo de tolerancia geométrica?",
-    "o": ["Posición.", "Redondez.", "Coaxilidad.", "Cilindricidad."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-28.webp"
+    ]
   },
   {
     "id": "tdt-2022-29",
     "y": 2022,
     "n": 29,
     "a": "ingenieria",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-29.webp"],
-    "s": "Observe la siguiente imagen: (cruz formada por una línea horizontal larga continua y una línea vertical corta continua que se cruzan perpendicularmente en el centro, con dos marcas cortas adicionales a ambos lados sobre la línea horizontal, cerca del cruce)\n\n¿Qué tipo de unión de ductos industriales se muestra en la imagen anterior?",
-    "o": ["Bridada.", "Roscada.", "Soldada.", "Universal."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-29.webp"
+    ]
   },
   {
     "id": "tdt-2022-30",
     "y": 2022,
     "n": 30,
     "a": "ingenieria",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-30.webp"],
-    "s": "Observe la siguiente representación de un desarrollo de un ducto piramidal: (desarrollo plano de un ducto piramidal de sección poligonal, compuesto por varios triángulos unidos por un vértice común, abiertos en abanico)\n\n¿Qué método de trazado se utiliza en la representación anterior?",
-    "o": ["Por radios.", "Por paralelas.", "Por intersección.", "Por triangulación."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-30.webp"
+    ]
   },
   {
     "id": "tdt-2022-31",
     "y": 2022,
     "n": 31,
     "a": "ingenieria",
-    "m": "t",
+    "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-31.webp"],
-    "s": "Observe la siguiente imagen: (corte longitudinal de una viga de hormigón armado con armadura superior o suples A' y armadura inferior o de tramo A, mostrando estribos espaciados a distancia S, con A's, A'i, Ai y As identificando los refuerzos, además de rp, rs y h indicando recubrimientos y altura, y Detalle 1 y Detalle 2 señalando zonas de estribos)\n\nDe acuerdo con el Manual ICH 2009, ¿qué detalle estructural se está representando en la imagen anterior?",
-    "o": ["Corte de viga.", "Corte de muro.", "Corte de losa.", "Corte de fundación."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-31.webp"
+    ],
+    "s": "De acuerdo con el Manual ICH 2009, ¿qué detalle estructural se está representando en la imagen anterior?",
+    "o": [
+      "Corte de viga.",
+      "Corte de muro.",
+      "Corte de losa.",
+      "Corte de fundación."
+    ],
+    "pre": "Observe la siguiente imagen:",
+    "ie": [
+      "/ecep/eb-dibujo-tecnico-tp/f/2022-31.webp"
+    ]
   },
   {
     "id": "tdt-2022-32",
     "y": 2022,
     "n": 32,
     "a": "arquitectura",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-32.webp"],
-    "s": "Observe el siguiente plano de un muro de ladrillos: (elevación de un muro de albañilería de ladrillos, mostrando varias hiladas en que los ladrillos se disponen a lo largo mostrando su cara mayor (soga), con juntas verticales alternadas entre hiladas)\n\nDe acuerdo con el manual ICH 2009, ¿cuál es la configuración de la hilada del muro de ladrillos?",
-    "o": ["Soga.", "Tizón.", "Sardinel.", "Pandereta."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-32.webp"
+    ]
   },
   {
     "id": "tdt-2022-33",
     "y": 2022,
     "n": 33,
     "a": "ingenieria",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-33.webp"],
-    "s": "Observe la siguiente imagen: (perspectiva isométrica de la unión en T entre un elemento vertical y uno horizontal, con cordón de soldadura de filete continuo en la unión y cotas 6 y 13 señalando sus dimensiones)\n\n¿Cómo se representa en un plano de estructuras la unión soldada con filete de la imagen anterior? (se muestran 4 alternativas de símbolos de soldadura en T, cada uno con distinta anotación numérica junto al símbolo de filete: A) 13/13; B) 6 sobre 13; C) (6)(13); D) 8)",
-    "o": [
-      "(símbolo de soldadura de filete en unión T con anotación 13 sobre 13)",
-      "(símbolo de soldadura de filete en unión T con anotación 6 sobre 13)",
-      "(símbolo de soldadura de filete en unión T con anotación (6)(13) entre paréntesis)",
-      "(símbolo de soldadura de filete en unión T con anotación 8)"
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-33.webp"
     ]
   },
   {
@@ -4986,11 +5047,11 @@
     "y": 2022,
     "n": 34,
     "a": "fundamentos",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-34.webp"],
-    "s": "Observe la siguiente imagen: (línea compuesta por un punto seguido de un trazo largo, repetida varias veces, de tipo punto y raya)\n\n¿Qué representa el tipo de línea que se muestra en la imagen anterior?",
-    "o": ["Ejes.", "Simetrías.", "Aristas ocultas.", "Aristas visibles."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-34.webp"
+    ]
   },
   {
     "id": "tdt-2022-35",
@@ -5008,22 +5069,22 @@
     "y": 2022,
     "n": 36,
     "a": "arquitectura",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-36.webp"],
-    "s": "Observe el siguiente plano: (planta de cocina y patio de servicio con una línea de cotas general encerrada en un rectángulo bajo la planta, que indica una serie de medidas parciales y totales entre los ejes G, D, C, B y A)\n\n¿Qué elementos dimensiona la línea de cotas encerrada en un rectángulo?",
-    "o": ["Ejes.", "Totales.", "Muros y recintos.", "Vanos, puertas y ventanas."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-36.webp"
+    ]
   },
   {
     "id": "tdt-2022-37",
     "y": 2022,
     "n": 37,
     "a": "redes-interiores",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-37.webp"],
-    "s": "Observe la siguiente imagen: (corte de una instalación de agua potable domiciliaria, con llave de paso, medidor y filtro dispuestos en línea sobre un eje horizontal, indicando las distancias entre ejes: Eq 101, Eq 130, Eq 367, con cotas totales 940, 852, 1052, 1252, y alturas 645, 589, 565, 290, 86, 56)\n\nSegún la imagen anterior, ¿qué distancia, al eje, hay entre la llave de corte y el filtro?",
-    "o": ["101 mm", "130 mm", "170 mm", "340 mm"]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-37.webp"
+    ]
   },
   {
     "id": "tdt-2022-38",
@@ -5041,15 +5102,10 @@
     "y": 2022,
     "n": 39,
     "a": "fundamentos",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-39.webp"],
-    "s": "Observe el siguiente objeto representado en un método de proyección: (cubo en perspectiva con dos ejes que forman 30° con la línea horizontal a cada lado de la base, y el eje vertical sin deformación)\n\n¿Qué método de proyección se usa para representar el objeto?",
-    "o": [
-      "Proyección oblicua.",
-      "Proyección dimétrica.",
-      "Proyección trimétrica.",
-      "Proyección isométrica."
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-39.webp"
     ]
   },
   {
@@ -5057,15 +5113,10 @@
     "y": 2022,
     "n": 40,
     "a": "fundamentos",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-40.webp"],
-    "s": "Observe las siguientes imágenes: (dos diagramas de disposición de vistas de un objeto alrededor de una vista frontal A: en el primero, las vistas D, A, C, F se disponen en una fila horizontal con E arriba y B abajo de A; en el segundo, las vistas F, C, A, D se disponen en fila horizontal con B arriba y E abajo de A)\n\n¿Cuál de las siguientes opciones es correcta respecto de la comparación de los sistemas de representación?",
-    "o": [
-      "En el I cuadrante, la planta se dibuja en la parte inferior.",
-      "En el III cuadrante, la planta se dibuja en la parte inferior.",
-      "En el III cuadrante, la vista posterior se dibuja a la derecha.",
-      "En el I cuadrante, la vista C está a la izquierda de la elevación A."
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-40.webp"
     ]
   },
   {
@@ -5073,15 +5124,10 @@
     "y": 2022,
     "n": 41,
     "a": "fundamentos",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2022-41.webp"],
-    "s": "Observe la siguiente imagen de un objeto representado en un sistema de proyección: (vista F de frente mostrando una pieza con una perforación central escalonada en líneas ocultas, apoyada en una base rectangular más ancha; vista H en planta mostrando una pieza ovalada con tres perforaciones: dos laterales simples y una central concéntrica de varios diámetros)\n\n¿Qué atributo es posible identificar en la vista H?",
-    "o": [
-      "Altura de la pieza.",
-      "Perforación concéntrica.",
-      "Superficie superior oblicua.",
-      "Profundidad de la perforación."
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2022-41.webp"
     ]
   },
   {
@@ -5118,8 +5164,10 @@
     "a": "sustentabilidad-tic",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-02.webp"],
-    "s": "Una docente está trabajando con sus estudiantes contenidos de dibujo digital de proyectos de arquitectura e incorpora conceptos de eficiencia energética para un proyecto de vivienda unifamiliar. En relación con la aislación térmica en muros de hormigón armado, un estudiante le pregunta dónde conviene colocar la aislación térmica de los muros del proyecto. ¿Cuál de las siguientes respuestas de la docente permite despejar la duda del estudiante?",
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-02.webp"
+    ],
+    "s": "Una docente está trabajando con sus estudiantes contenidos de dibujo digital de proyectos de arquitectura e incorpora conceptos de eficiencia energética para un proyecto de vivienda unifamiliar. En relación con la aislación térmica en muros de hormigón armado, un estudiante le pregunta dónde conviene colocar la aislación térmica de los muros del proyecto.\n\n¿Cuál de las siguientes respuestas de la docente permite despejar la duda del estudiante?",
     "o": [
       "En su cara interior, ya que se puede instalar en viviendas ocupadas, sin alterar el funcionamiento interior de las mismas.",
       "En su cara exterior, ya que posibilita la eliminación de los puentes térmicos existentes, además de mejorar el aprovechamiento de la inercia térmica de la envolvente.",
@@ -5131,11 +5179,11 @@
     "id": "tdt-2024-03",
     "y": 2024,
     "a": "sustentabilidad-tic",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-03.webp"],
-    "s": "Un docente se encuentra explicando los detalles constructivos relacionados con la certificación de eficiencia energética en una vivienda y muestra como ejemplo una techumbre fría. ¿Cuál de las siguientes imágenes, que puede utilizar el docente, representa correctamente este concepto? (Observe las cuatro imágenes A, B, C y D de detalles de techumbre.)",
-    "o": ["Imagen A.", "Imagen B.", "Imagen C.", "Imagen D."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-03.webp"
+    ]
   },
   {
     "id": "tdt-2024-04",
@@ -5143,8 +5191,10 @@
     "a": "arquitectura",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-04.webp"],
-    "s": "Una estudiante en práctica le comenta a su docente que en su oficina no se están respetando los distanciamientos en los proyectos de vivienda, respecto de las fachadas con o sin vanos, y teme que su experiencia de práctica falle debido a un posible rechazo del proyecto. ¿Qué orientación puede entregar la docente a su estudiante para enfrentar esta situación?",
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-04.webp"
+    ],
+    "s": "Una estudiante en práctica le comenta a su docente que en su oficina no se están respetando los distanciamientos en los proyectos de vivienda, respecto de las fachadas con o sin vanos, y teme que su experiencia de práctica falle debido a un posible rechazo del proyecto.\n\n¿Qué orientación puede entregar la docente a su estudiante para enfrentar esta situación?",
     "o": [
       "Conversa con tu profesional a cargo y coméntale que, según la rasante de 70°, se deben respetar los vanos correspondientes en el proyecto.",
       "Antes de levantar una alarma, revisa las definiciones del Artículo 1.1.2 de la OGUC y compara los parámetros del proyecto con lo que se señala en la normativa.",
@@ -5173,9 +5223,16 @@
     "a": "sustentabilidad-tic",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-06.webp"],
-    "s": "Una docente, durante una clase de desarrollo de proyectos, solicita a sus estudiantes elaborar el presupuesto de instalación de cerámicas en una vivienda unifamiliar, según una serie de especificaciones técnicas. La actividad es grupal y requiere de una plataforma para editar el archivo en línea simultáneamente. ¿Qué herramienta tecnológica permite a las y los estudiantes desarrollar la actividad planteada?",
-    "o": ["Dropbox.", "Google Drive.", "Microsoft Word.", "Microsoft Excel."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-06.webp"
+    ],
+    "s": "Una docente, durante una clase de desarrollo de proyectos, solicita a sus estudiantes elaborar el presupuesto de instalación de cerámicas en una vivienda unifamiliar, según una serie de especificaciones técnicas. La actividad es grupal y requiere de una plataforma para editar el archivo en línea simultáneamente.\n\n¿Qué herramienta tecnológica permite a las y los estudiantes desarrollar la actividad planteada?",
+    "o": [
+      "Dropbox.",
+      "Google Drive.",
+      "Microsoft Word.",
+      "Microsoft Excel."
+    ]
   },
   {
     "id": "tdt-2024-07",
@@ -5183,8 +5240,10 @@
     "a": "sustentabilidad-tic",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-07.webp"],
-    "s": "Un docente incorpora la herramienta Autodesk Viewer para mejorar la colaboración y comunicación de los proyectos de su curso. Informa a sus estudiantes que deben utilizar esta aplicación para presentar las distintas etapas de un proyecto de vivienda unifamiliar. ¿Qué características de la aplicación está considerando el docente para el desarrollo de esta actividad?",
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-07.webp"
+    ],
+    "s": "Un docente incorpora la herramienta Autodesk Viewer para mejorar la colaboración y comunicación de los proyectos de su curso. Informa a sus estudiantes que deben utilizar esta aplicación para presentar las distintas etapas de un proyecto de vivienda unifamiliar.\n\n¿Qué características de la aplicación está considerando el docente para el desarrollo de esta actividad?",
     "o": [
       "Permite almacenar y compartir comentarios de las etapas del proyecto realizado.",
       "Permite dibujar proyectos en grupos y generar informes de observaciones para sus correcciones.",
@@ -5198,9 +5257,16 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-08.webp"],
-    "s": "Un docente le pide a sus estudiantes de Tercero Medio que preparen una presentación de inicio de curso en la especialidad de Dibujo Técnico, para que se interioricen con el programa de estudios que cursarán los próximos dos años. Bajo el título \"Objetivos de Aprendizaje Genéricos\", uno de los grupos presenta los siguientes objetivos: Objetivo 1: Tratar con respeto a subordinados, superiores, colegas, clientes, personas con discapacidades, sin hacer distinciones de género, de clase social, de etnias u otras. Objetivo 2: Comunicarse oralmente y por escrito con claridad, utilizando registros de habla y de escritura pertinentes a la situación laboral y a la relación con los interlocutores. Objetivo 3: Imprimir y reproducir las representaciones gráficas digitales elaboradas, definiendo los parámetros de los equipos de impresión y reproducción para garantizar reproducciones ajustadas a estándares de calidad. Objetivo 4: Realizar las tareas de manera prolija, cumpliendo con los plazos establecidos y los estándares de calidad, y buscando alternativas y soluciones cuando se presentan problemas pertinentes a las funciones desempeñadas. ¿Cuál de los objetivos presentados por el grupo no corresponde a un Objetivo de Aprendizaje Genérico del perfil de egreso de la especialidad?",
-    "o": ["Objetivo 1.", "Objetivo 2.", "Objetivo 3.", "Objetivo 4."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-08.webp"
+    ],
+    "s": "Un docente le pide a sus estudiantes de Tercero Medio que preparen una presentación de inicio de curso en la especialidad de Dibujo Técnico, para que se interioricen con el programa de estudios que cursarán los próximos dos años. Bajo el título \"Objetivos de Aprendizaje Genéricos\", uno de los grupos presenta los siguientes objetivos: Objetivo 1: Tratar con respeto a subordinados, superiores, colegas, clientes, personas con discapacidades, sin hacer distinciones de género, de clase social, de etnias u otras. Objetivo 2: Comunicarse oralmente y por escrito con claridad, utilizando registros de habla y de escritura pertinentes a la situación laboral y a la relación con los interlocutores. Objetivo 3: Imprimir y reproducir las representaciones gráficas digitales elaboradas, definiendo los parámetros de los equipos de impresión y reproducción para garantizar reproducciones ajustadas a estándares de calidad. Objetivo 4: Realizar las tareas de manera prolija, cumpliendo con los plazos establecidos y los estándares de calidad, y buscando alternativas y soluciones cuando se presentan problemas pertinentes a las funciones desempeñadas.\n\n¿Cuál de los objetivos presentados por el grupo no corresponde a un Objetivo de Aprendizaje Genérico del perfil de egreso de la especialidad?",
+    "o": [
+      "Objetivo 1.",
+      "Objetivo 2.",
+      "Objetivo 3.",
+      "Objetivo 4."
+    ]
   },
   {
     "id": "tdt-2024-09",
@@ -5208,8 +5274,10 @@
     "a": "sustentabilidad-tic",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-09.webp"],
-    "s": "Para la preparación de una clase sobre materiales de construcción y su aplicación en edificaciones, el docente decide incluir características sustentables de materiales utilizados en edificación. ¿Qué recurso puede utilizar el docente para abordar este objetivo?",
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-09.webp"
+    ],
+    "s": "Para la preparación de una clase sobre materiales de construcción y su aplicación en edificaciones, el docente decide incluir características sustentables de materiales utilizados en edificación.\n\n¿Qué recurso puede utilizar el docente para abordar este objetivo?",
     "o": [
       "Comparación de distintos materiales constructivos según su durabilidad y confiabilidad.",
       "Comparación de los materiales de edificación más utilizados a partir de su huella de carbono.",
@@ -5223,8 +5291,10 @@
     "a": "fundamentos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-10.webp"],
-    "s": "Una docente está planificando una clase que tiene como objetivo de aprendizaje \"Dibujar en la perspectiva correspondiente la solución de una red domiciliaria de agua potable\". Para ello decide diseñar una actividad para activar los conocimientos previos de axonometrías. La actividad consistirá en que las y los estudiantes dibujen un objeto paralelepipédico según las medidas otorgadas por la docente. ¿Qué tipo de perspectiva o proyección debe solicitar la docente para favorecer el logro del objetivo de aprendizaje?",
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-10.webp"
+    ],
+    "s": "Una docente está planificando una clase que tiene como objetivo de aprendizaje \"Dibujar en la perspectiva correspondiente la solución de una red domiciliaria de agua potable\". Para ello decide diseñar una actividad para activar los conocimientos previos de axonometrías. La actividad consistirá en que las y los estudiantes dibujen un objeto paralelepipédico según las medidas otorgadas por la docente.\n\n¿Qué tipo de perspectiva o proyección debe solicitar la docente para favorecer el logro del objetivo de aprendizaje?",
     "o": [
       "Perspectiva DIN-5.",
       "Proyección Militar.",
@@ -5236,11 +5306,11 @@
     "id": "tdt-2024-11",
     "y": 2024,
     "a": "redes-interiores",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-11.webp"],
-    "s": "Una docente planifica una actividad para la unidad de \"Dibujo de planos y redes eléctricas\", en la que las y los estudiantes ejercitarán la identificación de la simbología que se aplica en este tipo de dibujos técnicos. ¿Cuál de las siguientes tablas es apropiada para que las y los estudiantes ejerciten dicha simbología? (Observe las cuatro tablas de simbología A, B, C y D.)",
-    "o": ["Tabla A.", "Tabla B.", "Tabla C.", "Tabla D."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-11.webp"
+    ]
   },
   {
     "id": "tdt-2024-12",
@@ -5248,8 +5318,10 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-12.webp"],
-    "s": "Debido a que varios estudiantes de un curso suelen confundir el método de proyección del sistema americano con el método de proyección del sistema europeo (primer y tercer cuadrante), el docente solicita que desarrollen un cuadro comparativo entre ambos sistemas a partir de los resultados de una determinada actividad. ¿Cuál de las siguientes actividades permite dicha comparación?",
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-12.webp"
+    ],
+    "s": "Debido a que varios estudiantes de un curso suelen confundir el método de proyección del sistema americano con el método de proyección del sistema europeo (primer y tercer cuadrante), el docente solicita que desarrollen un cuadro comparativo entre ambos sistemas a partir de los resultados de una determinada actividad.\n\n¿Cuál de las siguientes actividades permite dicha comparación?",
     "o": [
       "Proyectar la vista frontal de un volumen geométrico básico en ambos sistemas.",
       "Generar un volumen a través del sistema de proyección ortogonal y el sistema de proyección oblicuo.",
@@ -5263,8 +5335,10 @@
     "a": "ingenieria",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-13.webp"],
-    "s": "Una docente da inicio a la unidad de \"Dibujo de piezas mecánicas\". En la primera clase espera activar los conocimientos previos que necesitan sus estudiantes para proyectar piezas largas y uniformes. ¿Cuál de las siguientes tareas, realizadas por las y los estudiantes, permite activar estos conocimientos?",
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-13.webp"
+    ],
+    "s": "Una docente da inicio a la unidad de \"Dibujo de piezas mecánicas\". En la primera clase espera activar los conocimientos previos que necesitan sus estudiantes para proyectar piezas largas y uniformes.\n\n¿Cuál de las siguientes tareas, realizadas por las y los estudiantes, permite activar estos conocimientos?",
     "o": [
       "Calcular la superficie y volumen de distintos objetos.",
       "Etiquetar los cortes por rotura en distintos objetos según su materialidad y forma.",
@@ -5293,8 +5367,10 @@
     "a": "arquitectura",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-15.webp"],
-    "s": "Una docente está planificando la evaluación correspondiente a la unidad de \"Lectura de planos y documentos técnicos\", en la que se evaluará el aprendizaje respecto del siguiente objetivo: \"Ingresar correctamente la documentación necesaria para la solicitud de permiso de edificación municipal y solicitud de recepción definitiva de obras de edificación\". La docente quiere verificar específicamente si las y los estudiantes saben completar la documentación con la información necesaria. ¿Cuál de los siguientes instrumentos de evaluación y su contenido permite evaluar este objetivo de aprendizaje?",
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-15.webp"
+    ],
+    "s": "Una docente está planificando la evaluación correspondiente a la unidad de \"Lectura de planos y documentos técnicos\", en la que se evaluará el aprendizaje respecto del siguiente objetivo: \"Ingresar correctamente la documentación necesaria para la solicitud de permiso de edificación municipal y solicitud de recepción definitiva de obras de edificación\". La docente quiere verificar específicamente si las y los estudiantes saben completar la documentación con la información necesaria.\n\n¿Cuál de los siguientes instrumentos de evaluación y su contenido permite evaluar este objetivo de aprendizaje?",
     "o": [
       "Prueba de selección múltiple, en la que se pregunte por los procedimientos para ingresos y solicitudes a la Dirección de Obras Públicas.",
       "Prueba de desarrollo, en la que se pregunte por los conceptos, documentación y procedimientos de ingresos a la Dirección de Obras Municipales.",
@@ -5321,15 +5397,10 @@
     "id": "tdt-2024-17",
     "y": 2024,
     "a": "ingenieria",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-17.webp"],
-    "s": "En la unidad de \"Dibujo digital de montaje industrial\", un docente realiza una evaluación formativa en la cual las y los estudiantes deben entregar la planimetría de un galpón de estructura metálica. Esta debe incluir los detalles de uniones soldadas y apernadas, además de su respectivo montaje. Una de las entregas contiene una imagen de un corte de galpón con cercha metálica, cotas de alturas (EL. 3810,335; EL. 3807,755; EL. 3799,075) y ancho 14000, sin detalles de las uniones soldadas. En relación al trabajo de este estudiante, ¿qué aspecto de la planimetría debería reforzar el docente con él, para reorientarlo en su aprendizaje?",
-    "o": [
-      "El acotado del ancho del proyecto.",
-      "El acotado de alturas del eje e información de elementos estructurales.",
-      "Los detalles de las uniones de soldaduras para el montaje estructural del proyecto.",
-      "La consideración de nivel de referencias y medidas de acotado de ancho del proyecto."
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-17.webp"
     ]
   },
   {
@@ -5338,8 +5409,10 @@
     "a": "fundamentos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-18.webp"],
-    "s": "A partir de las actividades desarrolladas en una clase introductoria sobre dibujo digital de piezas y conjuntos mecánicos, una docente se da cuenta de que sus estudiantes tienen conocimientos insuficientes respecto de valoración de líneas y simbología de presentación de dibujos técnicos. ¿Qué ajuste al proceso de enseñanza-aprendizaje permite a la docente abordar las dificultades observadas?",
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-18.webp"
+    ],
+    "s": "A partir de las actividades desarrolladas en una clase introductoria sobre dibujo digital de piezas y conjuntos mecánicos, una docente se da cuenta de que sus estudiantes tienen conocimientos insuficientes respecto de valoración de líneas y simbología de presentación de dibujos técnicos.\n\n¿Qué ajuste al proceso de enseñanza-aprendizaje permite a la docente abordar las dificultades observadas?",
     "o": [
       "Agregar una clase de reforzamiento sobre los tipos y valoración de líneas, según NCh 15/5, Of.2000.",
       "Proseguir con la planificación inicial, relacionando los nuevos conocimientos con la normativa de la NCh 15/5, Of.2000.",
@@ -5351,41 +5424,41 @@
     "id": "tdt-2024-19",
     "y": 2024,
     "a": "arquitectura",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-19.webp"],
-    "s": "Observe la siguiente imagen, que corresponde a una vista arquitectónica (corte de un muro con detalle de materialidad, cotas de coronación +5.55, radier, etc.). ¿A qué tipo de vista arquitectónica corresponde la imagen anterior?",
-    "o": ["Planta.", "Elevación.", "Escantillón.", "Corte total."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-19.webp"
+    ]
   },
   {
     "id": "tdt-2024-20",
     "y": 2024,
     "a": "arquitectura",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-20.webp"],
-    "s": "Observe la siguiente planimetría de una planta (recinto ESTAR con una flecha indicando +0.15). ¿Qué significa la simbología indicada con una flecha?",
-    "o": ["Nivel de piso.", "Espesor de losa.", "Pendiente de piso.", "Ángulo de techumbre."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-20.webp"
+    ]
   },
   {
     "id": "tdt-2024-21",
     "y": 2024,
     "a": "arquitectura",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-21.webp"],
-    "s": "Observe la siguiente imagen de un corte de vivienda cuyas rasantes están indicadas con un número encerrado en un círculo (1, 2, 3 y 4, en distintas posiciones del corte). ¿Cuál es la rasante designada por adosamiento en la imagen anterior?",
-    "o": ["1", "2", "3", "4"]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-21.webp"
+    ]
   },
   {
     "id": "tdt-2024-22",
     "y": 2024,
     "a": "arquitectura",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-22.webp"],
-    "s": "Observe la siguiente imagen que representa un plano de proyección de sombras (cono de sombra proyectado, con cotas 56.4m, 43m, 10.2m, 33.7m, 17.9m, 15m, 44.3m y ángulos 26° y 57°). ¿Cuánto mide el área de sombra proyectada al sur de la propiedad que se muestra en la imagen anterior?",
-    "o": ["153 m².", "645 m².", "1.449,1 m².", "1.904,9 m²."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-22.webp"
+    ]
   },
   {
     "id": "tdt-2024-23",
@@ -5410,93 +5483,66 @@
     "c": 2,
     "img": [
       "/ecep/eb-dibujo-tecnico-tp/q/2024-24.webp"
-    ],
-    "s": "Observe el siguiente cuadro extraído de un certificado de informes previos (Usos de suelos permitidos: Coef. de Constructibilidad 2,50; Coef. de ocupación de suelo 0,40; Ocupación de pisos superiores 0,40; Rasante 70%; Adosamiento 0,40; Distanciamiento 2,50; Cierros altura 2,10 transparencia 30%; Ochavos 3). Si el terreno mide 380 m², ¿cuál es el máximo de m² que se puede construir en él?",
-    "o": [
-      "152 m².",
-      "266 m².",
-      "950 m².",
-      "1.180 m²."
     ]
   },
   {
     "id": "tdt-2024-25",
     "y": 2024,
     "a": "arquitectura",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-25.webp"],
-    "s": "Observe la siguiente elevación de arquitectura, con líneas de proyección numeradas 01, 02 y 03 a cada lado de la vivienda. De acuerdo con la normativa de la OGUC (2020), ¿a qué corresponde la línea de proyección numerada 03?",
-    "o": [
-      "Línea de cierro.",
-      "Eje de vivienda.",
-      "Proyección de rasante.",
-      "Distanciamiento mínimo."
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-25.webp"
     ]
   },
   {
     "id": "tdt-2024-26",
     "y": 2024,
     "a": "arquitectura",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-26.webp"],
-    "s": "Observe la siguiente imagen de un loteo con lotes edificados entre Pasaje Sausalito, Pasaje Colbún y Av. Los Cóndores. ¿A qué tipo de plano de urbanismo corresponde la imagen anterior?",
-    "o": [
-      "Altimetría.",
-      "Plano de loteo.",
-      "Plano de superficie.",
-      "Perfil tipo de espacios de circulación."
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-26.webp"
     ]
   },
   {
     "id": "tdt-2024-27",
     "y": 2024,
     "a": "arquitectura",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-27.webp"],
-    "s": "Observe la siguiente imagen que representa un plano de emplazamiento, con cotas de 4,5m, 3,5m, 3m y 5m respecto del eje de calzada y de los deslindes. De acuerdo con la imagen anterior, ¿cuál es la separación de deslinde de la propiedad al predio particular respecto de la construcción proyectada?",
-    "o": ["3,0 m.", "3,5 m.", "4,5 m.", "5,0 m."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-27.webp"
+    ]
   },
   {
     "id": "tdt-2024-28",
     "y": 2024,
     "a": "arquitectura",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-28.webp"],
-    "s": "Observe el siguiente plano de zonificación (zonas EA1, EA2 y EA3) y su respectivo cuadro de norma de edificación N°15 (EA3: zona de edificación aislada, máximo 3 pisos; subdivisión mínima 800 m²; edificación aislada 3 pisos, 10.00 m de altura; coeficiente de constructibilidad 0,70; coeficiente de ocupación de suelo edificación aislada 0,40 en 1° piso y pisos superiores). A partir de esta información, ¿cuál de los siguientes proyectos se puede ejecutar en la zona EA3?",
-    "o": [
-      "Condominio de ocho viviendas unifamiliares pareadas de tres pisos, en predios de 500 m² cada uno.",
-      "Condominio de cinco viviendas unifamiliares pareadas de tres pisos en predios de 800 m² cada uno.",
-      "Condominio de cuatro viviendas unifamiliares separadas de dos pisos en predios de 1.000 m² cada uno.",
-      "Condominio de dos viviendas unifamiliares separadas de cuatro pisos en predios de 2.000 m² cada uno."
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-28.webp"
     ]
   },
   {
     "id": "tdt-2024-29",
     "y": 2024,
     "a": "fundamentos",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-29.webp"],
-    "s": "Observe el siguiente plano de zona rural (sector de Laguna Torca y Lago Vichuquén, con un símbolo en forma de flecha gruesa en la esquina inferior derecha). ¿Qué indica el símbolo graficado en la esquina inferior derecha en plano de zona rural?",
-    "o": ["Localidad.", "Aeródromo.", "Acceso a comuna.", "Acceso a pavimentación."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-29.webp"
+    ]
   },
   {
     "id": "tdt-2024-30",
     "y": 2024,
     "a": "redes-interiores",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-30.webp"],
-    "s": "Observe la siguiente imagen de un símbolo de tubería (línea achurada con trazos diagonales). Según el Reglamento de instalaciones domiciliarias de Agua Potable y Alcantarillado (RIDAA), ¿a qué tipo de tubería corresponde el símbolo mostrado en la imagen?",
-    "o": [
-      "Agua fría existente por radier o tierra.",
-      "Agua fría proyectada por radier o tierra.",
-      "Agua caliente existente por radier o tierra.",
-      "Agua caliente proyectada por radier o tierra."
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-30.webp"
     ]
   },
   {
@@ -5507,63 +5553,46 @@
     "c": 1,
     "img": [
       "/ecep/eb-dibujo-tecnico-tp/q/2024-31.webp"
-    ],
-    "s": "Observe la siguiente tabla de cálculo QI (Inodoro corriente: agua fría 10; Baño lluvia: agua fría 10, agua caliente 10; Baño tina: agua fría 15, agua caliente 15; Lavatorio: agua fría 8, agua caliente 8; Bidet: agua fría 6; Urinario corriente: agua fría 6). Según la tabla anterior, ¿cuánto es el cálculo de consumo QI de los artefactos proyectados en el plano, que muestra dos baños con WC, lavatorio (Lº) y llave de paso (Llp) cada uno?",
-    "o": [
-      "28 L/min.",
-      "36 L/min.",
-      "38 L/min.",
-      "40 L/min."
     ]
   },
   {
     "id": "tdt-2024-32",
     "y": 2024,
     "a": "redes-interiores",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-32.webp"],
-    "s": "Lea y observe la siguiente imagen que representa el plano de agua potable de una vivienda, con una cañería de cobre (CU ø19 mm, L: 4.00 m) que alimenta un lavamanos (Lº) y un inodoro (WC), cada uno con su propia llave de paso (Llp). ¿Qué característica de la instalación del agua potable se ilustra en el plano presentado?",
-    "o": [
-      "Una instalación de baño conectada a través de una cañería de cobre, alimentando el lavamanos, considerando dos llaves de paso.",
-      "Una instalación de baño conectada a través de una cañería de PVC, alimentando el lavamanos, considerando dos llaves de paso.",
-      "Una instalación de baño conectada a través de una cañería de cobre, alimentando el lavamanos e inodoro, considerando una llave de paso.",
-      "Una instalación de baño conectada a través de una cañería de PVC, alimentando el lavamanos y el inodoro, considerando una llave de paso."
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-32.webp"
     ]
   },
   {
     "id": "tdt-2024-33",
     "y": 2024,
     "a": "redes-interiores",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-33.webp"],
-    "s": "Observe la siguiente imagen (un círculo inscrito en un cuadrado). En una instalación domiciliaria de alcantarillado, ¿qué significa el símbolo mostrado en la imagen anterior?",
-    "o": ["Bebedero.", "Pileta piso.", "Pileta botagua.", "Cámara de inspección."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-33.webp"
+    ]
   },
   {
     "id": "tdt-2024-34",
     "y": 2024,
     "a": "redes-interiores",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-34.webp"],
-    "s": "Observe las imágenes que representan un plano de alcantarillado (camarines y baños de mujeres y hombres, cada uno con WC y lavatorio) y un cuadro de cálculo UEH (Inodoro: Clase 1, UEH 3; Lavatorio: Clase 1, UEH 1; Baño Tina: Clase 1, UEH 2). ¿Cuánto sería el total de UEH de los recintos proyectados?",
-    "o": ["4 UEH.", "6 UEH.", "8 UEH.", "12 UEH."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-34.webp"
+    ]
   },
   {
     "id": "tdt-2024-35",
     "y": 2024,
     "a": "redes-interiores",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-35.webp"],
-    "s": "Observe la siguiente imagen de una proyección de cañería (M.G.N., con un tramo 1 embutido en el muro y otro tramo de 1/2\" visto sobre la losa). De acuerdo con el Reglamento de Instalaciones Interiores y Medidores de Gas (RIIG) D.S. N° 66/2007, ¿qué requisito de instalación se representa en la imagen anterior?",
-    "o": [
-      "Embutida en muros.",
-      "Embutida por tubos.",
-      "Protegida bajo tierra (en baja presión).",
-      "Protegida bajo tierra (en media presión)."
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-35.webp"
     ]
   },
   {
@@ -5580,66 +5609,61 @@
     "id": "tdt-2024-37",
     "y": 2024,
     "a": "redes-interiores",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-37.webp"],
-    "s": "En un plano de electricidad se solicita considerar el siguiente detalle de zona de seguridad (vista de planta y vista isométrica de una tina/bañera, con cota de 225 cm de altura y una medida X desde el borde de la tina). Según la NCh Eléctrica 4/2003, ¿cuál debería ser el valor de X?",
-    "o": ["30 cm.", "50 cm.", "60 cm.", "100 cm."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-37.webp"
+    ]
   },
   {
     "id": "tdt-2024-38",
     "y": 2024,
     "a": "redes-interiores",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-38.webp"],
-    "s": "Observe la siguiente imagen de un corte de plano eléctrico, con cuatro enchufes a distintas alturas respecto del N.P.T. 0.00: Enchufe N°1 a 0.15 m, Enchufe N°2 a 0.45 m, Enchufe N°3 a 0.95 m y Enchufe N°4 a 1.20 m. Según la NCh Eléctrica 4/2003, ¿qué altura debe tener el enchufe?",
-    "o": ["15 cm.", "45 cm.", "95 cm.", "120 cm."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-38.webp"
+    ]
   },
   {
     "id": "tdt-2024-39",
     "y": 2024,
     "a": "ingenieria",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-39.webp"],
-    "s": "Observe la siguiente imagen de dos circunferencias concéntricas tangentes entre sí, en vista frontal y lateral de corte, propia de un tren de engranajes. ¿Qué tipo de engranaje representa la imagen anterior?",
-    "o": [
-      "Engranaje cónico recto.",
-      "Engranaje cilíndrico recto.",
-      "Engranaje cónico helicoidal.",
-      "Engranaje cilíndrico helicoidal."
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-39.webp"
     ]
   },
   {
     "id": "tdt-2024-40",
     "y": 2024,
     "a": "ingenieria",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-40.webp"],
-    "s": "Observe la siguiente imagen del conjunto polea-cable, con diez piezas numeradas del 1 al 10. ¿Qué representa el número 4 en la imagen anterior?",
-    "o": ["Eje.", "Rueda.", "Arandela.", "Placa de fijación."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-40.webp"
+    ]
   },
   {
     "id": "tdt-2024-41",
     "y": 2024,
     "a": "ingenieria",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-41.webp"],
-    "s": "Observe la siguiente imagen de una unión estructural viga-columna, representada con un símbolo de apoyo fijo (triángulo) y un círculo en el extremo de la viga, indicando giro libre en la unión. ¿Qué tipo de unión estructural, viga-columna, se representa en la imagen anterior?",
-    "o": ["Rígida.", "Flexible.", "Articulada.", "Semiflexible."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-41.webp"
+    ]
   },
   {
     "id": "tdt-2024-42",
     "y": 2024,
     "a": "ingenieria",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-42.webp"],
-    "s": "Observe el siguiente esquema de ductos que representa una intersección de cilindro con cilindro (un cilindro vertical atravesado por un cilindro horizontal de menor diámetro, visto en alzado con una circunferencia). ¿Cuál es la proyección correcta de un abatimiento lateral derecho del esquema anterior de ductos? (Observe las cuatro opciones gráficas A, B, C y D.)",
-    "o": ["Opción A.", "Opción B.", "Opción C.", "Opción D."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-42.webp"
+    ]
   },
   {
     "id": "tdt-2024-43",
@@ -5647,8 +5671,10 @@
     "a": "fundamentos",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-43.webp"],
-    "s": "Antes de iniciar el desarrollo geométrico de un cilindro recto, se deben identificar los siguientes elementos: eje generatriz, base recta, línea de medición y transformada de base. ¿Qué otro elemento se debe considerar para iniciar el desarrollo geométrico?",
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-43.webp"
+    ],
+    "s": "Antes de iniciar el desarrollo geométrico de un cilindro recto, se deben identificar los siguientes elementos: eje generatriz, base recta, línea de medición y transformada de base.\n\n¿Qué otro elemento se debe considerar para iniciar el desarrollo geométrico?",
     "o": [
       "Línea de costura.",
       "Línea de remaches.",
@@ -5660,65 +5686,50 @@
     "id": "tdt-2024-44",
     "y": 2024,
     "a": "arquitectura",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-44.webp"],
-    "s": "Observe el siguiente detalle graficado, que muestra la intersección de dos muros con montantes achurados en forma de X, con cotas de 0.80 m y 1.20 m. ¿Qué tipo de material se utiliza en el detalle de unión de los muros?",
-    "o": ["Unión de acero.", "Unión de madera.", "Unión de metalcon.", "Unión de hormigón armado."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-44.webp"
+    ]
   },
   {
     "id": "tdt-2024-45",
     "y": 2024,
     "a": "ingenieria",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-45.webp"],
-    "s": "Observe el siguiente plano de la fachada de una vivienda de madera, en el que se muestra una cercha triangular con diagonales que forman una W invertida entre el par y el tirante, con un pendolón central. ¿Qué tipo de cercha se observa en la imagen anterior?",
-    "o": ["Fink.", "Pratt.", "Howe.", "Abanico."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-45.webp"
+    ]
   },
   {
     "id": "tdt-2024-46",
     "y": 2024,
     "a": "ingenieria",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-46.webp"],
-    "s": "Observe la siguiente imagen que corresponde a un detalle estructural, con armaduras db1, db2, db3, db4 y db5, una reserva hecha con encofrado de madera o poliestireno expandido, y un separador, entre dos elementos de hormigón armado. ¿A qué detalle estructural corresponde la imagen anterior?",
-    "o": [
-      "Enlace de vano de puerta.",
-      "Enlace de viga a muro pantalla.",
-      "Enlace de pilar a muro de hormigón.",
-      "Enlace a estructura de muro con doble malla."
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-46.webp"
     ]
   },
   {
     "id": "tdt-2024-47",
     "y": 2024,
     "a": "ingenieria",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-47.webp"],
-    "s": "Observe la siguiente imagen de la unión soldada entre dos vigas IPE240, cuya simbología indica un cordón de soldadura de filete de 1/4\" con medida 30-50, en un solo lado y con bandera de soldadura en terreno, y lea la especificación técnica: \"Unión soldada: Se ejecutará en obra con cordones de 30 milímetros y separación entre ellos de 50 milímetros, en una de sus caras unidas entre sus almas, de tipo filete de 1/4 de pulgada con terminación cóncava.\" Considerando la imagen anterior y la especificación técnica descrita, ¿qué error presenta la simbología?",
-    "o": [
-      "Muestra soldadura en taller.",
-      "El tipo de soldadura es en V.",
-      "Indica soldadura por todo el rededor.",
-      "La separación y cordón se indican de forma invertida."
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-47.webp"
     ]
   },
   {
     "id": "tdt-2024-48",
     "y": 2024,
     "a": "ingenieria",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-48.webp"],
-    "s": "Observe la siguiente imagen de un detalle estructural de la base de un pilar metálico anclado a una fundación, en la que se identifican con líneas de llamada el pilar metálico, el perfil de arriostramiento, el bisel estructural, el cordón de soldadura, la fundación y los pernos de anclaje. En el detalle de la imagen anterior, ¿qué elemento estructural está erróneamente identificado?",
-    "o": [
-      "Pilar metálico.",
-      "Bisel estructural.",
-      "Pernos de anclaje.",
-      "Perfil de arriostramiento."
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-48.webp"
     ]
   },
   {
@@ -5750,31 +5761,31 @@
     "id": "tdt-2024-51",
     "y": 2024,
     "a": "ingenieria",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-51.webp"],
-    "s": "Observe el siguiente dibujo de un perno, con el segmento A total de 150 mm, dividido en dos segmentos EQ (iguales) y el segmento B de 40 mm que forma parte del segundo segmento EQ, además del segmento C de 17 mm y D de 5 mm en la cabeza del perno. De acuerdo con la imagen anterior, ¿cuánto mide el segmento EQ encerrado en el círculo?",
-    "o": ["40 mm.", "45 mm.", "50 mm.", "55 mm."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-51.webp"
+    ]
   },
   {
     "id": "tdt-2024-52",
     "y": 2024,
     "a": "fundamentos",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-52.webp"],
-    "s": "Observe la siguiente imagen de un escalímetro, en la que su parte inferior está graduada en escala 1:100 (con los números 0, 1, 2, 3, 4 representando metros) y su parte superior está graduada con los números 130, 140 y 150 escritos en forma invertida. ¿En qué escala está graduada la parte superior del escalímetro?",
-    "o": ["1:5", "1:50", "1:500", "1:5.000"]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-52.webp"
+    ]
   },
   {
     "id": "tdt-2024-53",
     "y": 2024,
     "a": "fundamentos",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-53.webp"],
-    "s": "Observe la siguiente imagen de una Sección M-N de una pieza circular con cuatro orificios dispuestos en cruz alrededor de un orificio central, y una línea de corte M-N que pasa por el centro con un quiebre hacia uno de los orificios laterales. ¿Qué tipo de corte está representado en la imagen anterior?",
-    "o": ["Parcial.", "Total con giro.", "Por planos paralelos.", "Total por un solo plano."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-53.webp"
+    ]
   },
   {
     "id": "tdt-2024-54",
@@ -5790,60 +5801,60 @@
     "id": "tdt-2024-55",
     "y": 2024,
     "a": "fundamentos",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-55.webp"],
-    "s": "Observe la siguiente imagen de una pieza isométrica en forma de L invertida con un rebaje en la cara frontal indicado con línea de referencia punteada. ¿Cuál de las siguientes imágenes muestra la vista correctamente proyectada? (Observe las cuatro opciones gráficas A, B, C y D.)",
-    "o": ["Opción A.", "Opción B.", "Opción C.", "Opción D."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-55.webp"
+    ]
   },
   {
     "id": "tdt-2024-56",
     "y": 2024,
     "a": "fundamentos",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-56.webp"],
-    "s": "Observe la siguiente figura de un objeto representado con un método de proyección, mostrado dentro de un triedro con los planos de proyección abiertos y las vistas A, B, C, D, E y F dispuestas alrededor de la vista frontal, sobre una superficie de dibujo. De acuerdo con la NCh.2268/2 Of.1996 - ISO 5456/2, ¿en qué método de proyección está representado el objeto?",
-    "o": ["Primer diedro.", "Tercer diedro.", "Proyección central.", "Perspectiva de dos puntos."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-56.webp"
+    ]
   },
   {
     "id": "tdt-2024-57",
     "y": 2024,
     "a": "fundamentos",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-57.webp"],
-    "s": "Observe la siguiente imagen, que muestra un punto A ubicado en el primer cuadrante del sistema de planos PV-PH, con sus proyecciones A1 (horizontal) y A2 (vertical). Según su ubicación en la imagen anterior, ¿cómo se vería representado el punto A en el tercer cuadrante? (Observe las cuatro opciones gráficas A, B, C y D.)",
-    "o": ["Opción A.", "Opción B.", "Opción C.", "Opción D."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-57.webp"
+    ]
   },
   {
     "id": "tdt-2024-58",
     "y": 2024,
     "a": "fundamentos",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-58.webp"],
-    "s": "Se solicita desarrollar la proyección de un cuadrado ABCD que sea perpendicular a PV-PH y sea paralelo a PP. ¿Cuál de las siguientes proyecciones corresponde a lo solicitado? (Observe las cuatro opciones gráficas A, B, C y D, con las proyecciones del cuadrado en PV, PH y PP.)",
-    "o": ["Opción A.", "Opción B.", "Opción C.", "Opción D."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-58.webp"
+    ]
   },
   {
     "id": "tdt-2024-59",
     "y": 2024,
     "a": "ingenieria",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-59.webp"],
-    "s": "Observe la siguiente planta que muestra la ubicación de los pilotes de una construcción, dispuesta en una grilla de 4 ejes (1,2,3,4) por 3 ejes (A,B,C), con un total de 12 pilotes. Nota: cada pilote es de 20 x 20 x 50 cm. ¿Cuántos metros cúbicos de hormigón se necesitan para el total de pilotes?",
-    "o": ["0,022 m³.", "0,20 m³.", "0,22 m³.", "2,2 m³."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-59.webp"
+    ]
   },
   {
     "id": "tdt-2024-60",
     "y": 2024,
     "a": "arquitectura",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-dibujo-tecnico-tp/q/2024-60.webp"],
-    "s": "Observe la siguiente imagen que representa un recinto de baño, con cotas generales de 195 cm de ancho (28+167, o 85+110) por 275 cm de largo (44+202, o una franja de 28+202+terminación), que contiene una tina, inodoro y lavamanos. Considerando que las medidas de la imagen anterior están en centímetros, ¿cuántos metros lineales de guardapolvo cerámico se requieren para el recinto?",
-    "o": ["7,09 m.", "7,94 m.", "7,96 m.", "9,40 m."]
+    "img": [
+      "/ecep/eb-dibujo-tecnico-tp/q/2024-60.webp"
+    ]
   }
 ]

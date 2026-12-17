@@ -613,19 +613,19 @@
     "y": 2017,
     "n": 41,
     "a": "montaje",
-    "m": "h",
+    "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2017-41.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2017-41.webp"
+    ],
     "v": "ok",
-    "pre": "Para realizar un anclaje por adherencia tipo inyección, se realizó la siguiente secuencia de procedimientos:",
-    "s": "¿A qué procedimiento corresponde el paso 4?",
+    "s": "Para realizar un anclaje por adherencia tipo inyección, se realizó la siguiente secuencia de procedimientos:\n<t>1 | Taladrar el agujero con broca y limpiar.</t>\n<t>2 | Inyectar mortero desde el fondo del agujero.</t>\n<t>3 | Introducir el perno mediante un movimiento de rotación.</t>\n<t>4 | </t>\n<t>5 | Instalar pieza de estructura.</t>\n¿A qué procedimiento corresponde el paso 4?",
     "o": [
       "Aplicar apriete.",
       "Comprobar endurecimiento.",
       "Golpear el perno hasta enrasarlo.",
       "Realizar anclaje con útil de colocación."
-    ],
-    "ie": ["/ecep/eb-montaje-industrial-tp/f/2017-41.webp"]
+    ]
   },
   {
     "id": "tmo-2017-42",
@@ -938,12 +938,21 @@
     "a": "planos-medicion-calculo",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2018-02.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2018-02.webp"
+    ],
     "v": "ok",
     "pre": "Observe el siguiente plano de una fundación:",
-    "s": "Según el plano anterior, ¿qué distancia hay entre la fundación aislada y la línea oficial de cierro?",
-    "o": ["1,0 m", "1,3 m", "2,3 m", "2,48 m"],
-    "ie": ["/ecep/eb-montaje-industrial-tp/f/2018-02.webp"]
+    "s": "Según el plano anterior, ¿qué distancia hay entre la fundación aislada y la línea oficial de cierre?",
+    "o": [
+      "1,0 m",
+      "1,3 m",
+      "2,3 m",
+      "2,48 m"
+    ],
+    "ie": [
+      "/ecep/eb-montaje-industrial-tp/f/2018-02.webp"
+    ]
   },
   {
     "id": "tmo-2018-03",
@@ -1525,9 +1534,11 @@
     "a": "montaje",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2018-39.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2018-39.webp"
+    ],
     "v": "ok",
-    "s": "Para realizar un anclaje por adherencia tipo inyección, se realizó la siguiente secuencia de procedimientos:\n1. Taladrar el agujero con broca y limpiar.\n2. Inyectar mortero desde el fondo del agujero.\n3. Introducir el perno mediante un movimiento de rotación.\n4. ___\n5. Instalar pieza de estructura.\n¿A qué procedimiento corresponde el paso 4?",
+    "s": "Para realizar un anclaje por adherencia tipo inyección, se realizó la siguiente secuencia de procedimientos:\n<t>1 | Taladrar el agujero con broca y limpiar.</t>\n<t>2 | Inyectar mortero desde el fondo del agujero.</t>\n<t>3 | Introducir el perno mediante un movimiento de rotación.</t>\n<t>4 | </t>\n<t>5 | Instalar pieza de estructura.</t>\n¿A qué procedimiento corresponde el paso 4?",
     "o": [
       "Aplicar apriete.",
       "Comprobar endurecimiento.",
@@ -1646,17 +1657,12 @@
     "y": 2018,
     "n": 47,
     "a": "genericas",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2018-47.webp"],
-    "v": "ok",
-    "s": "Observe la siguiente imagen y responda.\n¿Cuál es el tipo de desechos que deben ser identificados con el símbolo anterior?",
-    "o": [
-      "Residuos inflamables.",
-      "Residuos químicos peligrosos.",
-      "Residuos biológicos infecciosos.",
-      "Residuos radiactivos de baja intensidad."
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2018-47.webp"
     ],
+    "v": "ok",
     "obs": "DeProfe cambió esta respuesta: el símbolo mostrado es el de riesgo biológico, por lo que corresponde «Residuos biológicos infecciosos»."
   },
   {
@@ -1886,12 +1892,21 @@
     "a": "planos-medicion-calculo",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-02.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2019-02.webp"
+    ],
     "v": "ok",
     "pre": "Observe el siguiente plano de una fundación:",
-    "s": "Según el plano anterior, ¿qué distancia hay entre la fundación aislada y la línea oficial de cierro?",
-    "o": ["1,0 m", "1,3 m", "2,3 m", "2,48 m"],
-    "ie": ["/ecep/eb-montaje-industrial-tp/f/2019-02.webp"]
+    "s": "Según el plano anterior, ¿qué distancia hay entre la fundación aislada y la línea oficial de cierre?",
+    "o": [
+      "1,0 m",
+      "1,3 m",
+      "2,3 m",
+      "2,48 m"
+    ],
+    "ie": [
+      "/ecep/eb-montaje-industrial-tp/f/2019-02.webp"
+    ]
   },
   {
     "id": "tmo-2019-03",
@@ -2002,9 +2017,11 @@
     "a": "soldadura",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-10.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2019-10.webp"
+    ],
     "v": "ok",
-    "s": "Un equipo de oxicorte presentó un retroceso ligero de llama, caracterizado por una serie de \"petardeos\" seguidos por una extinción de la llama. Al desmontar la boquilla con la tobera, se observó que esta no tenía daño.\n¿Qué mantenimiento correctivo se requiere en este caso?",
+    "s": "Un equipo de oxicorte presentó un retroceso ligero de llama, caracterizado por una serie de “petardeos” seguidos por una extinción de la llama. Al desmontar la boquilla con la tobera, se observó que esta no tenía daño.\n¿Qué mantenimiento correctivo se requiere en este caso?",
     "o": [
       "Limpiar la boquilla con aire a presión.",
       "Limpiar la boquilla con una aguja especial.",
@@ -2281,9 +2298,11 @@
     "a": "tratamiento-superficie-residuos",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-27.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2019-27.webp"
+    ],
     "v": "ok",
-    "s": "En una faena se cuenta con una bodega con las siguientes características:\n•Cierre perimetral: 2 m de altura.\n•Distancia de los deslindes de la propiedad: 20 m.\n•Material del piso: hormigón bruto.\n•Tiempo de almacenamiento de los residuos más antiguos: 4 meses.\nDe las características mencionadas, ¿cuál <u>no</u> cumple con el Reglamento Sanitario sobre Manejo de Residuos Peligrosos (DS 148/2003)?",
+    "s": "En una faena se cuenta con una bodega con las siguientes características:\n• Cierre perimetral: 2 m de altura.\n• Distancia de los deslindes de la propiedad: 20 m.\n• Material del piso: hormigón bruto.\n• Tiempo de almacenamiento de los residuos más antiguos: 4 meses.\nDe las características mencionadas, ¿cuál <u>no</u> cumple con el Reglamento Sanitario sobre Manejo de Residuos Peligrosos (DS 148/2003)?",
     "o": [
       "El material del piso.",
       "La altura del cierre de la bodega.",
@@ -2400,9 +2419,11 @@
     "a": "montaje",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2019-35.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2019-35.webp"
+    ],
     "v": "ok",
-    "s": "Como parte de un plan de mantenimiento, se ha revisado el estado de un cable de acero de una grúa telescópica, que medía originalmente 100 pies (30,5 m) de largo. Luego de su inspección, se han observado los siguientes cambios:\n•Estiramiento de 4 pulgadas (10 cm) del largo del cable.\n•Presencia de un alambre cortado en la cima exterior de un torón en un lay.\n•Disminución del 15 % respecto de su diámetro original.\n•Presencia de grasa acumulada endurecida en los surcos de un torón.\nDebido a los resultados de la inspección, se optó por cambiar el cable.\n¿Qué factor fue el determinante para tomar esa decisión?",
+    "s": "Como parte de un plan de mantenimiento, se ha revisado el estado de un cable de acero de una grúa telescópica, que medía originalmente 100 pies (30,5 m) de largo. Luego de su inspección, se han observado los siguientes cambios:\n• Estiramiento de 4 pulgadas (10 cm) del largo del cable.\n• Presencia de un alambre cortado en la cima exterior de un torón en un lay.\n• Disminución del 15 % respecto de su diámetro original.\n• Presencia de grasa acumulada endurecida en los surcos de un torón.\nDebido a los resultados de la inspección, se optó por cambiar el cable.\n¿Qué factor fue el determinante para tomar esa decisión?",
     "o": [
       "Alargamiento del cable.",
       "Disminución del diámetro.",
@@ -2845,12 +2866,21 @@
     "a": "planos-medicion-calculo",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2020-02.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2020-02.webp"
+    ],
     "v": "ok",
     "pre": "Observe el siguiente plano de una fundación:",
-    "s": "Según el plano anterior, ¿qué distancia hay entre la fundación aislada y la línea oficial de cierro?",
-    "o": ["1,0 m", "1,3 m", "2,3 m", "2,48 m"],
-    "ie": ["/ecep/eb-montaje-industrial-tp/f/2020-02.webp"]
+    "s": "Según el plano anterior, ¿qué distancia hay entre la fundación aislada y la línea oficial de cierre?",
+    "o": [
+      "1,0 m",
+      "1,3 m",
+      "2,3 m",
+      "2,48 m"
+    ],
+    "ie": [
+      "/ecep/eb-montaje-industrial-tp/f/2020-02.webp"
+    ]
   },
   {
     "id": "tmo-2020-03",
@@ -2961,9 +2991,11 @@
     "a": "soldadura",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2020-10.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2020-10.webp"
+    ],
     "v": "ok",
-    "s": "Un equipo de oxicorte presentó un retroceso ligero de llama, caracterizado por una serie de \"petardeos\" seguidos por una extinción de la llama. Al desmontar la boquilla con la tobera, se observó que esta no tenía daño.\n¿Qué mantenimiento correctivo se requiere en este caso?",
+    "s": "Un equipo de oxicorte presentó un retroceso ligero de llama, caracterizado por una serie de “petardeos” seguidos por una extinción de la llama. Al desmontar la boquilla con la tobera, se observó que esta no tenía daño.\n¿Qué mantenimiento correctivo se requiere en este caso?",
     "o": [
       "Limpiar la boquilla con aire a presión.",
       "Limpiar la boquilla con una aguja especial.",
@@ -3240,9 +3272,11 @@
     "a": "tratamiento-superficie-residuos",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2020-27.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2020-27.webp"
+    ],
     "v": "ok",
-    "s": "En una faena se cuenta con una bodega con las siguientes características:\n•Cierre perimetral: 2 m de altura.\n•Distancia de los deslindes de la propiedad: 20 m.\n•Material del piso: hormigón bruto.\n•Tiempo de almacenamiento de los residuos más antiguos: 4 meses.\nDe las características mencionadas, ¿cuál <u>no</u> cumple con el Reglamento Sanitario sobre Manejo de Residuos Peligrosos (DS 148/2003)?",
+    "s": "En una faena se cuenta con una bodega con las siguientes características:\n• Cierre perimetral: 2 m de altura.\n• Distancia de los deslindes de la propiedad: 20 m.\n• Material del piso: hormigón bruto.\n• Tiempo de almacenamiento de los residuos más antiguos: 4 meses.\nDe las características mencionadas, ¿cuál <u>no</u> cumple con el Reglamento Sanitario sobre Manejo de Residuos Peligrosos (DS 148/2003)?",
     "o": [
       "El material del piso.",
       "La altura del cierre de la bodega.",
@@ -3359,9 +3393,11 @@
     "a": "montaje",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2020-35.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2020-35.webp"
+    ],
     "v": "ok",
-    "s": "Como parte de un plan de mantenimiento, se ha revisado el estado de un cable de acero de una grúa telescópica, que medía originalmente 100 pies (30,5 m) de largo. Luego de su inspección, se han observado los siguientes cambios:\n•Estiramiento de 4 pulgadas (10 cm) del largo del cable.\n•Presencia de un alambre cortado en la cima exterior de un torón en un lay.\n•Disminución del 15 % respecto de su diámetro original.\n•Presencia de grasa acumulada endurecida en los surcos de un torón.\nDebido a los resultados de la inspección, se optó por cambiar el cable.\n¿Qué factor fue el determinante para tomar esa decisión?",
+    "s": "Como parte de un plan de mantenimiento, se ha revisado el estado de un cable de acero de una grúa telescópica, que medía originalmente 100 pies (30,5 m) de largo. Luego de su inspección, se han observado los siguientes cambios:\n• Estiramiento de 4 pulgadas (10 cm) del largo del cable.\n• Presencia de un alambre cortado en la cima exterior de un torón en un lay.\n• Disminución del 15 % respecto de su diámetro original.\n• Presencia de grasa acumulada endurecida en los surcos de un torón.\nDebido a los resultados de la inspección, se optó por cambiar el cable.\n¿Qué factor fue el determinante para tomar esa decisión?",
     "o": [
       "Alargamiento del cable.",
       "Disminución del diámetro.",
@@ -3574,9 +3610,11 @@
     "a": "genericas",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2020-48.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2020-48.webp"
+    ],
     "v": "ok",
-    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación\". Basado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos. Según la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
+    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, “La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación”. Basado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos. Según la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
     "o": [
       "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
       "Implementar un banco de préstamo de textos escolares para todos los niveles.",
@@ -3801,12 +3839,21 @@
     "a": "planos-medicion-calculo",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2021-02.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2021-02.webp"
+    ],
     "v": "ok",
     "pre": "Observe el siguiente plano de una fundación:",
-    "s": "Según el plano anterior, ¿qué distancia hay entre la fundación aislada y la línea oficial de cierro?",
-    "o": ["1,0 m", "1,3 m", "2,3 m", "2,48 m"],
-    "ie": ["/ecep/eb-montaje-industrial-tp/f/2021-02.webp"]
+    "s": "Según el plano anterior, ¿qué distancia hay entre la fundación aislada y la línea oficial de cierre?",
+    "o": [
+      "1,0 m",
+      "1,3 m",
+      "2,3 m",
+      "2,48 m"
+    ],
+    "ie": [
+      "/ecep/eb-montaje-industrial-tp/f/2021-02.webp"
+    ]
   },
   {
     "id": "tmo-2021-03",
@@ -3917,9 +3964,11 @@
     "a": "soldadura",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2021-10.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2021-10.webp"
+    ],
     "v": "ok",
-    "s": "Un equipo de oxicorte presentó un retroceso ligero de llama, caracterizado por una serie de \"petardeos\" seguidos por una extinción de la llama. Al desmontar la boquilla con la tobera, se observó que esta no tenía daño.\n¿Qué mantenimiento correctivo se requiere en este caso?",
+    "s": "Un equipo de oxicorte presentó un retroceso ligero de llama, caracterizado por una serie de “petardeos” seguidos por una extinción de la llama. Al desmontar la boquilla con la tobera, se observó que esta no tenía daño.\n¿Qué mantenimiento correctivo se requiere en este caso?",
     "o": [
       "Limpiar la boquilla con aire a presión.",
       "Limpiar la boquilla con una aguja especial.",
@@ -4196,9 +4245,11 @@
     "a": "tratamiento-superficie-residuos",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2021-27.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2021-27.webp"
+    ],
     "v": "ok",
-    "s": "En una faena se cuenta con una bodega con las siguientes características:\n•Cierre perimetral: 2 m de altura.\n•Distancia de los deslindes de la propiedad: 20 m.\n•Material del piso: hormigón bruto.\n•Tiempo de almacenamiento de los residuos más antiguos: 4 meses.\nDe las características mencionadas, ¿cuál <u>no</u> cumple con el Reglamento Sanitario sobre Manejo de Residuos Peligrosos (DS 148/2003)?",
+    "s": "En una faena se cuenta con una bodega con las siguientes características:\n• Cierre perimetral: 2 m de altura.\n• Distancia de los deslindes de la propiedad: 20 m.\n• Material del piso: hormigón bruto.\n• Tiempo de almacenamiento de los residuos más antiguos: 4 meses.\nDe las características mencionadas, ¿cuál <u>no</u> cumple con el Reglamento Sanitario sobre Manejo de Residuos Peligrosos (DS 148/2003)?",
     "o": [
       "El material del piso.",
       "La altura del cierre de la bodega.",
@@ -4315,9 +4366,11 @@
     "a": "montaje",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2021-35.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2021-35.webp"
+    ],
     "v": "ok",
-    "s": "Como parte de un plan de mantenimiento, se ha revisado el estado de un cable de acero de una grúa telescópica, que medía originalmente 100 pies (30,5 m) de largo. Luego de su inspección, se han observado los siguientes cambios:\n•Estiramiento de 4 pulgadas (10 cm) del largo del cable.\n•Presencia de un alambre cortado en la cima exterior de un torón en un lay.\n•Disminución del 15 % respecto de su diámetro original.\n•Presencia de grasa acumulada endurecida en los surcos de un torón.\nDebido a los resultados de la inspección, se optó por cambiar el cable.\n¿Qué factor fue el determinante para tomar esa decisión?",
+    "s": "Como parte de un plan de mantenimiento, se ha revisado el estado de un cable de acero de una grúa telescópica, que medía originalmente 100 pies (30,5 m) de largo. Luego de su inspección, se han observado los siguientes cambios:\n• Estiramiento de 4 pulgadas (10 cm) del largo del cable.\n• Presencia de un alambre cortado en la cima exterior de un torón en un lay.\n• Disminución del 15 % respecto de su diámetro original.\n• Presencia de grasa acumulada endurecida en los surcos de un torón.\nDebido a los resultados de la inspección, se optó por cambiar el cable.\n¿Qué factor fue el determinante para tomar esa decisión?",
     "o": [
       "Alargamiento del cable.",
       "Disminución del diámetro.",
@@ -4530,9 +4583,11 @@
     "a": "genericas",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2021-48.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2021-48.webp"
+    ],
     "v": "ok",
-    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación\". Basado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos. Según la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
+    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, “La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación”. Basado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos. Según la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
     "o": [
       "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
       "Implementar un banco de préstamo de textos escolares para todos los niveles.",
@@ -4800,11 +4855,18 @@
     "n": 5,
     "a": "ensenanza",
     "c": 1,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-05.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2022-05.webp"
+    ],
     "v": "ok",
     "m": "t",
-    "s": "Un docente solicita a los estudiantes que realicen una presentación grupal del tema \"Unión y reparación de elementos metálicos\". Para esto deberán coordinarse remotamente, incorporando cada alumno una parte de la presentación a un archivo que generará el estudiante encargado de la introducción. ¿Cuál de las siguientes herramientas online permite a los alumnos guardar la presentación en un vínculo compartido, para posteriormente elaborar la presentación definitiva?",
-    "o": ["Zoom.", "Dropbox.", "Edmodo.", "Google Meet."]
+    "s": "Un docente solicita a los estudiantes que realicen una presentación grupal del tema “Unión y reparación de elementos metálicos”. Para esto deberán coordinarse remotamente, incorporando cada alumno una parte de la presentación a un archivo que generará el estudiante encargado de la introducción. ¿Cuál de las siguientes herramientas online permite a los alumnos guardar la presentación en un vínculo compartido, para posteriormente elaborar la presentación definitiva?",
+    "o": [
+      "Zoom.",
+      "Dropbox.",
+      "Edmodo.",
+      "Google Meet."
+    ]
   },
   {
     "id": "tmo-2022-06",
@@ -4875,10 +4937,12 @@
     "n": 10,
     "a": "planos-medicion-calculo",
     "c": 2,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-10.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2022-10.webp"
+    ],
     "v": "ok",
     "m": "t",
-    "s": "Un docente planifica una actividad para sus estudiantes que consiste en elaborar un presupuesto por el montaje de una estructura metálica tipo mecano, que cuenta con varios componentes. El presupuesto debe considerar que todo será pintado con dos manos de anticorrosivo alquídico de diferente color, y dos manos de esmalte sintético. El docente planifica poner especial atención al cálculo de la pintura de la obra y para ello, orientará de manera directa la actividad, señalando la siguiente especificación: \"para el cálculo de los m² de pintura, consideren una relación de superficie a pintar de 2,5 m² por cada 30 kg\". Para ajustarse a las especificaciones técnicas dadas, ¿qué orientación respecto de la cubicación puede dar el docente a sus estudiantes para guiarlos en la actividad?",
+    "s": "Un docente planifica una actividad para sus estudiantes que consiste en elaborar un presupuesto por el montaje de una estructura metálica tipo mecano, que cuenta con varios componentes. El presupuesto debe considerar que todo será pintado con dos manos de anticorrosivo alquídico de diferente color, y dos manos de esmalte sintético. El docente planifica poner especial atención al cálculo de la pintura de la obra y para ello, orientará de manera directa la actividad, señalando la siguiente especificación: “para el cálculo de los m² de pintura, consideren una relación de superficie a pintar de 2,5 m² por cada 30 kg”. Para ajustarse a las especificaciones técnicas dadas, ¿qué orientación respecto de la cubicación puede dar el docente a sus estudiantes para guiarlos en la actividad?",
     "o": [
       "Recuerden que deben cubicar una serie de planos de montaje y obtener los kg totales de estructura, para luego hacer la relación de m² por kg.",
       "Recuerden que deben cubicar una serie de planos de montaje y obtener los m² totales de estructura, para luego hacer la relación de m² por kg.",
@@ -4892,11 +4956,18 @@
     "n": 11,
     "a": "soldadura",
     "c": 2,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-11.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2022-11.webp"
+    ],
     "v": "ok",
     "m": "t",
-    "s": "Un docente tratará en una clase el siguiente contenido: \"Prevención de riesgos en los trabajos de corte y soldadura con gases\". ¿Qué norma chilena es importante que conozcan los estudiantes en relación con este tema?",
-    "o": ["NCh 170", "NCh 859", "NCh 1466", "NCh 1928"]
+    "s": "Un docente tratará en una clase el siguiente contenido: “Prevención de riesgos en los trabajos de corte y soldadura con gases”. ¿Qué norma chilena es importante que conozcan los estudiantes en relación con este tema?",
+    "o": [
+      "NCh 170",
+      "NCh 859",
+      "NCh 1466",
+      "NCh 1928"
+    ]
   },
   {
     "id": "tmo-2022-12",
@@ -4921,10 +4992,12 @@
     "n": 13,
     "a": "ensenanza",
     "c": 1,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-13.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2022-13.webp"
+    ],
     "v": "ok",
     "m": "t",
-    "s": "Un docente solicita a los estudiantes que realicen una unión a tope en una plancha de acero de bajo contenido de carbono, de 8 mm de espesor con un 100 % de penetración, utilizando electrodos de arco manual. Los estudiantes tomaron las planchas, las ubicaron separadas 1 mm una de la otra, seleccionaron el electrodo E6011 diámetro 1/8\" para realizar el cordón de raíz y el electrodo E7018 diámetro 1/8\" para el cordón de presentación, y ambos fueron depositados con amperajes de entre 80 y 120 A y entre 100 y 150 A, respectivamente. Al finalizar la actividad, el docente observa que el 30 % de estudiantes alcanzaron solo una penetración parcial y ninguno logró una penetración 100 % de las planchas, por ello, planifica una actividad para reorientar y reforzar el aprendizaje de sus estudiantes. ¿Cuál de las siguientes actividades permite al docente reforzar el aprendizaje del proceso de unión a tope de planchas con un 100 % de penetración?",
+    "s": "Un docente solicita a los estudiantes que realicen una unión a tope en una plancha de acero de bajo contenido de carbono, de 8 mm de espesor con un 100 % de penetración, utilizando electrodos de arco manual. Los estudiantes tomaron las planchas, las ubicaron separadas 1 mm una de la otra, seleccionaron el electrodo E6011 diámetro 1/8” para realizar el cordón de raíz y el electrodo E7018 diámetro 1/8” para el cordón de presentación, y ambos fueron depositados con amperajes de entre 80 y 120 A y entre 100 y 150 A, respectivamente. Al finalizar la actividad, el docente observa que el 30 % de estudiantes alcanzaron solo una penetración parcial y ninguno logró una penetración 100 % de las planchas, por ello, planifica una actividad para reorientar y reforzar el aprendizaje de sus estudiantes. ¿Cuál de las siguientes actividades permite al docente reforzar el aprendizaje del proceso de unión a tope de planchas con un 100 % de penetración?",
     "o": [
       "Una clase práctica en la que los estudiantes ensayen los movimientos oscilatorios del portaelectrodos.",
       "Una clase práctica en la que los estudiantes hagan biseles y separación de planchas de forma óptima para el posterior soldeo.",
@@ -5364,10 +5437,12 @@
     "n": 42,
     "a": "montaje",
     "c": 0,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2022-42.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2022-42.webp"
+    ],
     "v": "ok",
     "m": "t",
-    "s": "Para mejorar los refuerzos de un estanque se debe ampliar su fundación de hormigón, donde se instalará la estructura de acero de refuerzo. Se realiza la extensión de las fundaciones realizando una unión de hormigón endurecido con hormigón fresco, para esto se \"pica\" la superficie endurecida, se aplica un componente epóxico y luego del moldaje se aplica hormigón fresco. ¿Qué nombre se le da al procedimiento descrito?",
+    "s": "Para mejorar los refuerzos de un estanque se debe ampliar su fundación de hormigón, donde se instalará la estructura de acero de refuerzo. Se realiza la extensión de las fundaciones realizando una unión de hormigón endurecido con hormigón fresco, para esto se “pica” la superficie endurecida, se aplica un componente epóxico y luego del moldaje se aplica hormigón fresco. ¿Qué nombre se le da al procedimiento descrito?",
     "o": [
       "Puente adherente.",
       "Aplicación de grout.",
@@ -5439,11 +5514,18 @@
     "n": 5,
     "a": "ensenanza",
     "c": 1,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-05.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2023-05.webp"
+    ],
     "v": "ok",
     "m": "t",
-    "s": "Un docente solicita a los estudiantes que realicen una presentación grupal del tema \"Unión y reparación de elementos metálicos\". Para esto deberán coordinarse remotamente, incorporando cada alumno una parte de la presentación a un archivo que generará el estudiante encargado de la introducción. ¿Cuál de las siguientes herramientas online permite a los alumnos guardar la presentación en un vínculo compartido, para posteriormente elaborar la presentación definitiva?",
-    "o": ["Zoom.", "Dropbox.", "Edmodo.", "Google Meet."]
+    "s": "Un docente solicita a los estudiantes que realicen una presentación grupal del tema “Unión y reparación de elementos metálicos”. Para esto deberán coordinarse remotamente, incorporando cada alumno una parte de la presentación a un archivo que generará el estudiante encargado de la introducción. ¿Cuál de las siguientes herramientas online permite a los alumnos guardar la presentación en un vínculo compartido, para posteriormente elaborar la presentación definitiva?",
+    "o": [
+      "Zoom.",
+      "Dropbox.",
+      "Edmodo.",
+      "Google Meet."
+    ]
   },
   {
     "id": "tmo-2023-06",
@@ -5514,10 +5596,12 @@
     "n": 10,
     "a": "planos-medicion-calculo",
     "c": 2,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-10.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2023-10.webp"
+    ],
     "v": "ok",
     "m": "t",
-    "s": "Un docente planifica una actividad para sus estudiantes que consiste en elaborar un presupuesto por el montaje de una estructura metálica tipo mecano, que cuenta con varios componentes. El presupuesto debe considerar que todo será pintado con dos manos de anticorrosivo alquídico de diferente color, y dos manos de esmalte sintético. El docente planifica poner especial atención al cálculo de la pintura de la obra y para ello, orientará de manera directa la actividad, señalando la siguiente especificación: \"para el cálculo de los m² de pintura, consideren una relación de superficie a pintar de 2,5 m² por cada 30 kg\". Para ajustarse a las especificaciones técnicas dadas, ¿qué orientación respecto de la cubicación puede dar el docente a sus estudiantes para guiarlos en la actividad?",
+    "s": "Un docente planifica una actividad para sus estudiantes que consiste en elaborar un presupuesto por el montaje de una estructura metálica tipo mecano, que cuenta con varios componentes. El presupuesto debe considerar que todo será pintado con dos manos de anticorrosivo alquídico de diferente color, y dos manos de esmalte sintético. El docente planifica poner especial atención al cálculo de la pintura de la obra y para ello, orientará de manera directa la actividad, señalando la siguiente especificación: “para el cálculo de los m² de pintura, consideren una relación de superficie a pintar de 2,5 m² por cada 30 kg”. Para ajustarse a las especificaciones técnicas dadas, ¿qué orientación respecto de la cubicación puede dar el docente a sus estudiantes para guiarlos en la actividad?",
     "o": [
       "Recuerden que deben cubicar una serie de planos de montaje y obtener los kg totales de estructura, para luego hacer la relación de m² por kg.",
       "Recuerden que deben cubicar una serie de planos de montaje y obtener los m² totales de estructura, para luego hacer la relación de m² por kg.",
@@ -5531,11 +5615,18 @@
     "n": 11,
     "a": "soldadura",
     "c": 2,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-11.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2023-11.webp"
+    ],
     "v": "ok",
     "m": "t",
-    "s": "Un docente tratará en una clase el siguiente contenido: \"Prevención de riesgos en los trabajos de corte y soldadura con gases\". ¿Qué norma chilena es importante que conozcan los estudiantes en relación con este tema?",
-    "o": ["NCh 170", "NCh 859", "NCh 1466", "NCh 1928"]
+    "s": "Un docente tratará en una clase el siguiente contenido: “Prevención de riesgos en los trabajos de corte y soldadura con gases”. ¿Qué norma chilena es importante que conozcan los estudiantes en relación con este tema?",
+    "o": [
+      "NCh 170",
+      "NCh 859",
+      "NCh 1466",
+      "NCh 1928"
+    ]
   },
   {
     "id": "tmo-2023-12",
@@ -5560,10 +5651,12 @@
     "n": 13,
     "a": "ensenanza",
     "c": 1,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-13.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2023-13.webp"
+    ],
     "v": "ok",
     "m": "t",
-    "s": "Un docente solicita a los estudiantes que realicen una unión a tope en una plancha de acero de bajo contenido de carbono, de 8 mm de espesor con un 100 % de penetración, utilizando electrodos de arco manual. Los estudiantes tomaron las planchas, las ubicaron separadas 1 mm una de la otra, seleccionaron el electrodo E6011 diámetro 1/8\" para realizar el cordón de raíz y el electrodo E7018 diámetro 1/8\" para el cordón de presentación, y ambos fueron depositados con amperajes de entre 80 y 120 A y entre 100 y 150 A, respectivamente. Al finalizar la actividad, el docente observa que el 30 % de estudiantes alcanzaron solo una penetración parcial y ninguno logró una penetración 100 % de las planchas, por ello, planifica una actividad para reorientar y reforzar el aprendizaje de sus estudiantes. ¿Cuál de las siguientes actividades permite al docente reforzar el aprendizaje del proceso de unión a tope de planchas con un 100 % de penetración?",
+    "s": "Un docente solicita a los estudiantes que realicen una unión a tope en una plancha de acero de bajo contenido de carbono, de 8 mm de espesor con un 100 % de penetración, utilizando electrodos de arco manual. Los estudiantes tomaron las planchas, las ubicaron separadas 1 mm una de la otra, seleccionaron el electrodo E6011 diámetro 1/8” para realizar el cordón de raíz y el electrodo E7018 diámetro 1/8” para el cordón de presentación, y ambos fueron depositados con amperajes de entre 80 y 120 A y entre 100 y 150 A, respectivamente. Al finalizar la actividad, el docente observa que el 30 % de estudiantes alcanzaron solo una penetración parcial y ninguno logró una penetración 100 % de las planchas, por ello, planifica una actividad para reorientar y reforzar el aprendizaje de sus estudiantes. ¿Cuál de las siguientes actividades permite al docente reforzar el aprendizaje del proceso de unión a tope de planchas con un 100 % de penetración?",
     "o": [
       "Una clase práctica en la que los estudiantes ensayen los movimientos oscilatorios del portaelectrodos.",
       "Una clase práctica en la que los estudiantes hagan biseles y separación de planchas de forma óptima para el posterior soldeo.",
@@ -6003,10 +6096,12 @@
     "n": 42,
     "a": "montaje",
     "c": 0,
-    "img": ["/ecep/eb-montaje-industrial-tp/q/2023-42.webp"],
+    "img": [
+      "/ecep/eb-montaje-industrial-tp/q/2023-42.webp"
+    ],
     "v": "ok",
     "m": "t",
-    "s": "Para mejorar los refuerzos de un estanque se debe ampliar su fundación de hormigón, donde se instalará la estructura de acero de refuerzo. Se realiza la extensión de las fundaciones realizando una unión de hormigón endurecido con hormigón fresco, para esto se \"pica\" la superficie endurecida, se aplica un componente epóxico y luego del moldaje se aplica hormigón fresco. ¿Qué nombre se le da al procedimiento descrito?",
+    "s": "Para mejorar los refuerzos de un estanque se debe ampliar su fundación de hormigón, donde se instalará la estructura de acero de refuerzo. Se realiza la extensión de las fundaciones realizando una unión de hormigón endurecido con hormigón fresco, para esto se “pica” la superficie endurecida, se aplica un componente epóxico y luego del moldaje se aplica hormigón fresco. ¿Qué nombre se le da al procedimiento descrito?",
     "o": [
       "Puente adherente.",
       "Aplicación de grout.",

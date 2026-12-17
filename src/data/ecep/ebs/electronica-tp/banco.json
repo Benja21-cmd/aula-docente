@@ -210,10 +210,17 @@
     "a": "circuitos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-electronica-tp/q/2017-13.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2017-13.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere utilizar un resistor de 10 Ωen el montaje de un circuito electrónico, por el cual circulará una corriente de 0,9 A, con una caída de tensión entre sus terminales de 9 V. Además, se debe definir el valor de potencia nominal de trabajo, para asegurar su correcto funcionamiento dentro del sistema.\nSegún los códigos comerciales existentes, ¿cuál es valor de potencia nominal adecuado para el resistor?",
-    "o": ["1 W", "2 W", "5 W", "10 W"]
+    "s": "Se requiere utilizar un resistor de 10 Ω en el montaje de un circuito electrónico, por el cual circulará una corriente de 0,9 A, con una caída de tensión entre sus terminales de 9 V. Además, se debe definir el valor de potencia nominal de trabajo, para asegurar su correcto funcionamiento dentro del sistema.\nSegún los códigos comerciales existentes, ¿cuál es valor de potencia nominal adecuado para el resistor?",
+    "o": [
+      "1 W",
+      "2 W",
+      "5 W",
+      "10 W"
+    ]
   },
   {
     "id": "tec-2017-14",
@@ -234,12 +241,23 @@
     "a": "circuitos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-electronica-tp/q/2017-15.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2017-15.webp"
+    ],
     "v": "ok",
-    "s": "La primera resistencia, de un divisor de tensión puramente resistivo, presenta las siguientes especificaciones técnicas: valor resistivo de 45 Ωy potencia de trabajo 5 W; el voltaje de entrada del divisor de tensión es de 24 V y se requiere alimentar una carga de 9 V.\nDe acuerdo con la información anterior, ¿qué especificaciones técnicas debe tener la segunda resistencia para que el divisor de tensión entregue el voltaje de salida que se requiere?",
-    "o": ["9 Ω a 5 W", "18 Ω a 3 W", "27 Ω a 3 W", "45 Ω a 5 W"],
+    "s": "La primera resistencia, de un divisor de tensión puramente resistivo, presenta las siguientes especificaciones técnicas: valor resistivo de 45 Ω y potencia de trabajo 5 W; el voltaje de entrada del divisor de tensión es de 24 V y se requiere alimentar una carga de 9 V.\nDe acuerdo con la información anterior, ¿qué especificaciones técnicas debe tener la segunda resistencia para que el divisor de tensión entregue el voltaje de salida que se requiere?",
+    "o": [
+      "9 Ω a 5 W",
+      "18 Ω a 3 W",
+      "27 Ω a 3 W",
+      "45 Ω a 5 W"
+    ],
     "g": "tec-r2017-15",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tec-2017-16",
@@ -260,10 +278,17 @@
     "a": "circuitos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-electronica-tp/q/2017-17.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2017-17.webp"
+    ],
     "v": "ok",
-    "s": "En la salida de un circuito electrónico se conecta un resistor de valor igual a 22 Ω, por el cual circula una corriente de 2 A.\nPara evitar que se dañe por exceso de temperatura, ¿cuál es el valor de potencia de disipación que debe poseer el elemento resistivo?",
-    "o": ["24 W", "26 W", "44 W", "88 W"]
+    "s": "En la salida de un circuito electrónico se conecta un resistor de valor igual a 22 Ω, por el cual circula una corriente de 2 A.\nPara evitar que se dañe por exceso de temperatura, ¿cuál es el valor de potencia de disipación que debe poseer el elemento resistivo?",
+    "o": [
+      "24 W",
+      "26 W",
+      "44 W",
+      "88 W"
+    ]
   },
   {
     "id": "tec-2017-18",
@@ -310,16 +335,20 @@
     "a": "circuitos",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-electronica-tp/q/2017-20.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2017-20.webp"
+    ],
     "v": "ok",
     "s": "Considerando los voltios medidos en V out, ¿qué componente electrónico resultó dañado en el equipo?",
     "o": [
-      "Resistencia R2 4 kΩ",
+      "Resistencia R2 4 kΩ",
       "Transistor Q2 2N2222A",
-      "Resistencia R1 3 kΩ",
+      "Resistencia R1 3 kΩ",
       "Condensador C1 1 μF"
     ],
-    "ie": ["/ecep/eb-electronica-tp/f/2017-20.webp"],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2017-20.webp"
+    ],
     "pre": "La etapa preamplificadora de un equipo de audio se dañó por una alza de tensión en la red pública. Se le aplicó una tensión Vcc muy superior a los 12 V de alimentación. Al energizar nuevamente, se midieron 12 V en V Out. En la siguiente imagen se muestra el circuito correspondiente:"
   },
   {
@@ -369,19 +398,27 @@
     "a": "automatizacion",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-electronica-tp/q/2017-23.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2017-23.webp"
+    ],
     "v": "ok",
-    "s": "Al detectarse luz en el sensor Rt, se encienden las LED en la salida del circuito. ¿Cuál de las siguientes opciones explica lo que ocurre en el amplificador operacional para que se enciendan las LED?",
+    "s": "Al detectarse luz en el sensor Rt, se encienden las LED en la salida del circuito.\n¿Cuál de las siguientes opciones explica lo que ocurre en el amplificador operacional para que se enciendan las LED?",
     "o": [
       "Va es igual a Vb, entonces Vo es negativo.",
       "Va es mayor que Vb, entonces Vo es positivo.",
       "Vb es mayor que Va, entonces Vo es negativo.",
       "Va es menor que Vb, entonces Vo es positivo."
     ],
-    "ie": ["/ecep/eb-electronica-tp/f/2017-23.webp"],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2017-23.webp"
+    ],
     "pre": "Observe el siguiente circuito, que tiene como salida una luz LED:",
     "g": "tec-r2017-23",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tec-2017-24",
@@ -657,9 +694,11 @@
     "a": "automatizacion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-electronica-tp/q/2017-41.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2017-41.webp"
+    ],
     "v": "ok",
-    "s": "Observe la siguiente secuencia de programación para un Controlador Lógico Programable (PLC), la cual ha sido elaborada utilizando lenguaje de Mnemónicos. Esta corresponde a un circuito de enclavamiento o retención e incluye comandos asociados a la representación de contactos normalmente abiertos “N/A” y normalmente cerrados “N/C”: STR X1 OR Y1 AND NOT X2 OUT Y1 De acuerdo con la secuencia presentada, ¿qué función cumple la instrucción “AND NOT” dentro del programa?",
+    "s": "Observe la siguiente secuencia de programación para un Controlador Lógico Programable (PLC), la cual ha sido elaborada utilizando lenguaje de Mnemónicos. Esta corresponde a un circuito de enclavamiento o retención e incluye comandos asociados a la representación de contactos normalmente abiertos “N/A” y normalmente cerrados “N/C”:\nSTR X1\nOR Y1\nAND NOT X2\nOUT Y1\nDe acuerdo con la secuencia presentada, ¿qué función cumple la instrucción “AND NOT” dentro del programa?",
     "o": [
       "Inserta contacto serie N/A.",
       "Inserta contacto serie N/C.",
@@ -667,7 +706,10 @@
       "Inserta contacto inicio serie N/C."
     ],
     "g": "tec-r2017-41",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tec-2017-42",
@@ -803,10 +845,17 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-electronica-tp/q/2017-50.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2017-50.webp"
+    ],
     "v": "ok",
-    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es más apropiado para evaluar el desempeño de los estudiantes?",
-    "o": ["Rúbrica.", "Pauta de cotejo.", "Escala de apreciación.", "Portafolio de evidencias."]
+    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados.\n¿Cuál de los siguientes instrumentos es más apropiado para evaluar el desempeño de los estudiantes?",
+    "o": [
+      "Rúbrica.",
+      "Pauta de cotejo.",
+      "Escala de apreciación.",
+      "Portafolio de evidencias."
+    ]
   },
   {
     "id": "tec-2017-51",
@@ -1202,12 +1251,23 @@
     "a": "circuitos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-electronica-tp/q/2018-15.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2018-15.webp"
+    ],
     "v": "ok",
-    "s": "La primera resistencia de un divisor de tensión puramente resistivo, presenta las siguientes especificaciones técnicas: valor resistivo de 45 Ωy potencia de trabajo 5 W; el voltaje de entrada del divisor de tensión es de 24 V y se requiere alimentar una carga de 9 V.\nDe acuerdo con la información anterior, ¿qué especificaciones técnicas debe tener la segunda resistencia para que el divisor de tensión entregue el voltaje de salida que se requiere?",
-    "o": ["9 Ω a 5 W", "18 Ω a 3 W", "27 Ω a 3 W", "45 Ω a 5 W"],
+    "s": "La primera resistencia de un divisor de tensión puramente resistivo, presenta las siguientes especificaciones técnicas: valor resistivo de 45 Ω y potencia de trabajo 5 W; el voltaje de entrada del divisor de tensión es de 24 V y se requiere alimentar una carga de 9 V.\nDe acuerdo con la información anterior, ¿qué especificaciones técnicas debe tener la segunda resistencia para que el divisor de tensión entregue el voltaje de salida que se requiere?",
+    "o": [
+      "9 Ω a 5 W",
+      "18 Ω a 3 W",
+      "27 Ω a 3 W",
+      "45 Ω a 5 W"
+    ],
     "g": "tec-r2017-15",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tec-2018-16",
@@ -1230,14 +1290,26 @@
     "a": "circuitos",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-electronica-tp/q/2018-17.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2018-17.webp"
+    ],
     "v": "ok",
-    "s": "Al realizar mediciones con un multímetro, se obtienen los siguientes valores: VpRMS = 218[V]; VsRMS = 43,6[V]; ic,DC = 392,15[mA]; Vd1 = Vd2 = Vd3 = Vd4 = 0,7[V] Considerando los valores obtenidos, ¿cuál es la potencia absorbida por la carga R?",
-    "o": ["10,53 W", "10,88 W", "15,04 W", "15,39 W"],
-    "ie": ["/ecep/eb-electronica-tp/f/2018-17.webp"],
+    "s": "Al realizar mediciones con un multímetro, se obtienen los siguientes valores:\nVpRMS = 218[V]; VsRMS = 43,6[V]; ic,DC = 392,15[mA]; Vd1 = Vd2 = Vd3 = Vd4 = 0,7[V]\nConsiderando los valores obtenidos, ¿cuál es la potencia absorbida por la carga R?",
+    "o": [
+      "10,53 W",
+      "10,88 W",
+      "15,04 W",
+      "15,39 W"
+    ],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2018-17.webp"
+    ],
     "pre": "A continuación se presentan dos figuras. La figura 1 representa un circuito rectificador de onda, y la figura 2 representa su señal senoidal.",
     "g": "tec-r2018-17",
-    "rep": [2018, 2019]
+    "rep": [
+      2018,
+      2019
+    ]
   },
   {
     "id": "tec-2018-18",
@@ -1286,11 +1358,20 @@
     "a": "circuitos",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-electronica-tp/q/2018-20.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2018-20.webp"
+    ],
     "v": "ok",
     "s": "A partir de la información anterior, ¿qué valor debe tener la resistencia señalada para que tenga una caída de tensión de 1,2 V?",
-    "o": ["120,0 Ω", "214,2 Ω", "333,3 Ω", "1 500 Ω"],
-    "ie": ["/ecep/eb-electronica-tp/f/2018-20.webp"],
+    "o": [
+      "120,0 Ω",
+      "214,2 Ω",
+      "333,3 Ω",
+      "1 500 Ω"
+    ],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2018-20.webp"
+    ],
     "pre": "Observe el siguiente diagrama de un circuito y la curva de auto-polarización de su JFET."
   },
   {
@@ -1314,19 +1395,27 @@
     "a": "automatizacion",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-electronica-tp/q/2018-22.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2018-22.webp"
+    ],
     "v": "ok",
-    "s": "Al detectarse luz en el sensor Rt, se enciende la LED en la salida del circuito. ¿Cuál de las siguientes opciones explica lo que ocurre en el amplificador operacional para que se encienda la LED?",
+    "s": "Al detectarse luz en el sensor Rt, se enciende la LED en la salida del circuito.\n¿Cuál de las siguientes opciones explica lo que ocurre en el amplificador operacional para que se encienda la LED?",
     "o": [
       "Va es igual a Vb, entonces Vo es negativo.",
       "Va es mayor que Vb, entonces Vo es positivo.",
       "Vb es mayor que Va, entonces Vo es negativo.",
       "Va es menor que Vb, entonces Vo es positivo."
     ],
-    "ie": ["/ecep/eb-electronica-tp/f/2018-22.webp"],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2018-22.webp"
+    ],
     "pre": "Observe el siguiente circuito, que tiene como salida una luz LED:",
     "g": "tec-r2017-23",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tec-2018-23",
@@ -1448,16 +1537,20 @@
     "a": "automatizacion",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-electronica-tp/q/2018-30.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2018-30.webp"
+    ],
     "v": "ok",
-    "s": "Según el programa anterior, ¿qué sucede con% Q0.0 si%I0.4 se activa por 1 segundo?",
+    "s": "Según el programa anterior, ¿qué sucede con %Q0.0 si %I0.4 se activa por 1 segundo?",
     "o": [
       "Queda activado siempre.",
       "Se activa cada 5 segundos.",
       "Se desactiva cada 10 segundos.",
       "Se desactiva cada 25 segundos."
     ],
-    "ie": ["/ecep/eb-electronica-tp/f/2018-30.webp"],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2018-30.webp"
+    ],
     "pre": "Observe la siguiente imagen de un programa que controla un motor:"
   },
   {
@@ -1633,9 +1726,11 @@
     "a": "automatizacion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-electronica-tp/q/2018-42.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2018-42.webp"
+    ],
     "v": "ok",
-    "s": "Observe la siguiente secuencia de programación para un Controlador Lógico Programable (PLC), la cual ha sido elaborada utilizando lenguaje de Mnemónicos. Esta corresponde a un circuito de enclavamiento o retención e incluye comandos asociados a la representación de contactos normalmente abiertos “N/A” y normalmente cerrados “N/C”:\nSTR X1 OR Y1 AND NOT X2 OUT Y1\nDe acuerdo con la secuencia presentada, ¿qué función cumple la instrucción “AND NOT” dentro del programa?",
+    "s": "Observe la siguiente secuencia de programación para un Controlador Lógico Programable (PLC), la cual ha sido elaborada utilizando lenguaje de Mnemónicos. Esta corresponde a un circuito de enclavamiento o retención e incluye comandos asociados a la representación de contactos normalmente abiertos “N/A” y normalmente cerrados “N/C”:\nSTR X1\nOR Y1\nAND NOT X2\nOUT Y1\nDe acuerdo con la secuencia presentada, ¿qué función cumple la instrucción “AND NOT” dentro del programa?",
     "o": [
       "Inserta contacto serie N/A.",
       "Inserta contacto serie N/C.",
@@ -1643,7 +1738,10 @@
       "Inserta contacto inicio serie N/C."
     ],
     "g": "tec-r2017-41",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tec-2018-43",
@@ -2106,12 +2204,23 @@
     "a": "circuitos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-electronica-tp/q/2019-11.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2019-11.webp"
+    ],
     "v": "ok",
-    "s": "La primera resistencia de un divisor de tensión puramente resistivo, presenta las siguientes especificaciones técnicas: valor resistivo de 45 Ωy potencia de trabajo 5 W; el voltaje de entrada del divisor de tensión es de 24 V y se requiere alimentar una carga de 9 V.\nDe acuerdo con la información anterior, ¿qué especificaciones técnicas debe tener la segunda resistencia para que el divisor de tensión entregue el voltaje de salida que se requiere?",
-    "o": ["9 Ω a 5 W", "18 Ω a 3 W", "27 Ω a 3 W", "45 Ω a 5 W"],
+    "s": "La primera resistencia de un divisor de tensión puramente resistivo, presenta las siguientes especificaciones técnicas: valor resistivo de 45 Ω y potencia de trabajo 5 W; el voltaje de entrada del divisor de tensión es de 24 V y se requiere alimentar una carga de 9 V.\nDe acuerdo con la información anterior, ¿qué especificaciones técnicas debe tener la segunda resistencia para que el divisor de tensión entregue el voltaje de salida que se requiere?",
+    "o": [
+      "9 Ω a 5 W",
+      "18 Ω a 3 W",
+      "27 Ω a 3 W",
+      "45 Ω a 5 W"
+    ],
     "g": "tec-r2017-15",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tec-2019-12",
@@ -2192,16 +2301,18 @@
     "y": 2019,
     "n": 17,
     "a": "automatizacion",
-    "m": "h",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-electronica-tp/q/2019-17.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2019-17.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuál es la cantidad de puertas lógicas básicas necesarias para implementar un circuito que describa dicha función?",
-    "o": ["2", "3", "4", "5"],
-    "ie": ["/ecep/eb-electronica-tp/f/2019-17.webp"],
-    "pre": "A partir de la siguiente función lógica: y=",
     "g": "tec-r2019-17",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tec-2019-18",
@@ -2210,14 +2321,26 @@
     "a": "circuitos",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-electronica-tp/q/2019-18.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2019-18.webp"
+    ],
     "v": "ok",
-    "s": "Al realizar mediciones con un multímetro, se obtienen los siguientes valores: VpRMS = 218[V]; VsRMS = 43,6[V]; ic,DC = 392,15[mA]; Vd1 = Vd2 = Vd3 = Vd4 = 0,7[V] Considerando los valores obtenidos, ¿cuál es la potencia absorbida por la carga R?",
-    "o": ["10,53 W", "10,88 W", "15,04 W", "15,39 W"],
-    "ie": ["/ecep/eb-electronica-tp/f/2019-18.webp"],
+    "s": "Al realizar mediciones con un multímetro, se obtienen los siguientes valores:\nVpRMS = 218[V]; VsRMS = 43,6[V]; ic,DC = 392,15[mA]; Vd1 = Vd2 = Vd3 = Vd4 = 0,7[V]\nConsiderando los valores obtenidos, ¿cuál es la potencia absorbida por la carga R?",
+    "o": [
+      "10,53 W",
+      "10,88 W",
+      "15,04 W",
+      "15,39 W"
+    ],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2019-18.webp"
+    ],
     "pre": "A continuación se presentan dos figuras. La figura 1 representa un circuito rectificador de onda, y la figura 2 representa su señal senoidal.",
     "g": "tec-r2018-17",
-    "rep": [2018, 2019]
+    "rep": [
+      2018,
+      2019
+    ]
   },
   {
     "id": "tec-2019-19",
@@ -2247,19 +2370,27 @@
     "a": "automatizacion",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-electronica-tp/q/2019-20.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2019-20.webp"
+    ],
     "v": "ok",
-    "s": "Al detectarse luz en el sensor Rt, se enciende la LED en la salida del circuito. ¿Cuál de las siguientes opciones explica lo que ocurre en el amplificador operacional para que se encienda la LED?",
+    "s": "Al detectarse luz en el sensor Rt, se enciende la LED en la salida del circuito.\n¿Cuál de las siguientes opciones explica lo que ocurre en el amplificador operacional para que se encienda la LED?",
     "o": [
       "Va es igual a Vb, entonces Vo es negativo.",
       "Va es mayor que Vb, entonces Vo es positivo.",
       "Vb es mayor que Va, entonces Vo es negativo.",
       "Va es menor que Vb, entonces Vo es positivo."
     ],
-    "ie": ["/ecep/eb-electronica-tp/f/2019-20.webp"],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2019-20.webp"
+    ],
     "pre": "Observe el siguiente circuito, que tiene como salida una luz LED:",
     "g": "tec-r2017-23",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tec-2019-21",
@@ -2287,12 +2418,23 @@
     "a": "circuitos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-electronica-tp/q/2019-22.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2019-22.webp"
+    ],
     "v": "ok",
-    "s": "Al medir la temperatura de juntura de un amplificador TDA7377 en condiciones de operación, se obtuvo el siguiente resultado: Tj= 155 °C. Además, de su hoja de datos se desprende que Pmáx = 36W, Tc = 85 °C y Rjc = 1,8 °C/W De acuerdo con los datos presentados, ¿cuál es el valor de potencia que está disipando el amplificador?",
-    "o": ["36 W", "38,8 W", "72,2 W", "86,11 W"],
+    "s": "Al medir la temperatura de juntura de un amplificador TDA7377 en condiciones de operación, se obtuvo el siguiente resultado: Tj= 155 °C. Además, de su hoja de datos se desprende que Pmáx = 36 W, Tc = 85 °C y Rjc = 1,8 °C/W\nDe acuerdo con los datos presentados, ¿cuál es el valor de potencia que está disipando el amplificador?",
+    "o": [
+      "36 W",
+      "38,8 W",
+      "72,2 W",
+      "86,11 W"
+    ],
     "g": "tec-r2019-22",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tec-2019-23",
@@ -2541,19 +2683,27 @@
     "a": "automatizacion",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-electronica-tp/q/2019-39.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2019-39.webp"
+    ],
     "v": "ok",
     "s": "¿Qué se debe realizar para detener el motor después de ser activado?",
     "o": [
       "Interruptor = ON",
       "Interruptor = ON-OFF",
       "Interruptor = ON y Partida = ON",
-      "Interruptor = ON y Partida= ON-OFF"
+      "Interruptor = ON y Partida = ON-OFF"
     ],
-    "ie": ["/ecep/eb-electronica-tp/f/2019-39.webp"],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2019-39.webp"
+    ],
     "pre": "Observe la secuencia de programación presentada en el siguiente diagrama:",
     "g": "tec-r2019-39",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tec-2019-40",
@@ -3040,16 +3190,6 @@
       "/ecep/eb-electronica-tp/q/2020-08.webp"
     ],
     "v": "ok",
-    "s": "Observe el siguiente esquema electrónico de un circuito digital compuesto por puertas básicas.",
-    "o": [
-      "0 1 1 1 A B C S",
-      "1 0 0 1 A B C S",
-      "1 0 1 0 A B C S",
-      "1 1 0 1"
-    ],
-    "ie": [
-      "/ecep/eb-electronica-tp/f/2020-08.webp"
-    ],
     "g": "tec-r2020-08",
     "rep": [
       2020,
@@ -3170,14 +3310,26 @@
     "a": "automatizacion",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-electronica-tp/q/2020-15.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2020-15.webp"
+    ],
     "v": "ok",
-    "s": "0 0 on off off on VDD 0 VDD off off on off 0 VDD 0 on on off off VDD VDD VDD off on on off 0 Considerando la información presentada, ¿cuál componente del circuito es necesario revisar?",
-    "o": ["Q1", "Q2", "Q3", "Q4"],
-    "ie": ["/ecep/eb-electronica-tp/f/2020-15.webp"],
+    "s": "<t># VA | VB | Q1 | Q2 | Q3 | Q4 | Vsal</t>\n<t>0 | 0 | on | off | off | on | VDD</t>\n<t>0 | VDD | off | off | on | off | 0</t>\n<t>VDD | 0 | on | on | off | off | VDD</t>\n<t>VDD | VDD | off | on | on | off | 0</t>\nConsiderando la información presentada, ¿cuál componente del circuito es necesario revisar?",
+    "o": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2020-15.webp"
+    ],
     "pre": "Observe el siguiente diagrama simplificado de una compuerta NAND con tecnología CMOS. Se le han efectuado mediciones cuyos resultados se presentan en una tabla de verdad.",
     "g": "tec-r2020-15",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tec-2020-16",
@@ -3221,16 +3373,18 @@
     "y": 2020,
     "n": 18,
     "a": "automatizacion",
-    "m": "h",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-electronica-tp/q/2020-18.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2020-18.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuál es la cantidad de puertas lógicas básicas necesarias para implementar un circuito que describa dicha función?",
-    "o": ["2", "3", "4", "5"],
-    "ie": ["/ecep/eb-electronica-tp/f/2020-18.webp"],
-    "pre": "A partir de la siguiente función lógica: y=",
     "g": "tec-r2019-17",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tec-2020-19",
@@ -3300,12 +3454,23 @@
     "a": "circuitos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-electronica-tp/q/2020-22.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2020-22.webp"
+    ],
     "v": "ok",
-    "s": "Al medir la temperatura de juntura de un amplificador TDA7377 en condiciones de operación, se obtuvo el siguiente resultado: Tj= 155 °C. Además, de su hoja de datos se desprende que Pmáx = 36W, Tc = 85 °C y Rjc = 1,8 °C/W De acuerdo con los datos presentados, ¿cuál es el valor de potencia que está disipando el amplificador?",
-    "o": ["36 W", "38,8 W", "72,2 W", "86,11 W"],
+    "s": "Al medir la temperatura de juntura de un amplificador TDA7377 en condiciones de operación, se obtuvo el siguiente resultado: Tj= 155 °C. Además, de su hoja de datos se desprende que Pmáx = 36 W, Tc = 85 °C y Rjc = 1,8 °C/W\nDe acuerdo con los datos presentados, ¿cuál es el valor de potencia que está disipando el amplificador?",
+    "o": [
+      "36 W",
+      "38,8 W",
+      "72,2 W",
+      "86,11 W"
+    ],
     "g": "tec-r2019-22",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tec-2020-23",
@@ -3572,19 +3737,27 @@
     "a": "automatizacion",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-electronica-tp/q/2020-39.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2020-39.webp"
+    ],
     "v": "ok",
     "s": "¿Qué se debe realizar para detener el motor después de ser activado?",
     "o": [
       "Interruptor = ON",
       "Interruptor = ON-OFF",
       "Interruptor = ON y Partida = ON",
-      "Interruptor = ON y Partida= ON-OFF"
+      "Interruptor = ON y Partida = ON-OFF"
     ],
-    "ie": ["/ecep/eb-electronica-tp/f/2020-39.webp"],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2020-39.webp"
+    ],
     "pre": "Observe la secuencia de programación presentada en el siguiente diagrama:",
     "g": "tec-r2019-39",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tec-2020-40",
@@ -3593,9 +3766,11 @@
     "a": "automatizacion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-electronica-tp/q/2020-40.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2020-40.webp"
+    ],
     "v": "ok",
-    "s": "Observe la siguiente secuencia de programación para un PLC:\nSTR X0 AND NOT X1 STR NOT X0 AND X1 OR STR OUT Y0\nDe acuerdo con la rutina presentada, ¿qué tipo de función cumple dentro del programa la instrucción STR NOT?",
+    "s": "Observe la siguiente secuencia de programación para un PLC:\nSTR X0\nAND NOT X1\nSTR NOT X0\nAND X1\nOR STR\nOUT Y0\nDe acuerdo con la rutina presentada, ¿qué tipo de función cumple dentro del programa la instrucción STR NOT?",
     "o": [
       "Inserta contacto serie N/A.",
       "Inserta contacto serie N/C.",
@@ -3603,7 +3778,10 @@
       "Inserta contacto inicio serie N/C."
     ],
     "g": "tec-r2020-40",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tec-2020-41",
@@ -4091,16 +4269,6 @@
       "/ecep/eb-electronica-tp/q/2021-08.webp"
     ],
     "v": "ok",
-    "s": "Observe el siguiente esquema electrónico de un circuito digital compuesto por puertas básicas.",
-    "o": [
-      "0 1 1 1 A B C S",
-      "1 0 0 1 A B C S",
-      "1 0 1 0 A B C S",
-      "1 1 0 1"
-    ],
-    "ie": [
-      "/ecep/eb-electronica-tp/f/2021-08.webp"
-    ],
     "g": "tec-r2020-08",
     "rep": [
       2020,
@@ -4221,14 +4389,26 @@
     "a": "automatizacion",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-electronica-tp/q/2021-15.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2021-15.webp"
+    ],
     "v": "ok",
-    "s": "0 0 on off off on VDD 0 VDD off off on off 0 VDD 0 on on off off VDD VDD VDD off on on off 0 Considerando la información presentada, ¿cuál componente del circuito es necesario revisar?",
-    "o": ["Q1", "Q2", "Q3", "Q4"],
-    "ie": ["/ecep/eb-electronica-tp/f/2021-15.webp"],
+    "s": "<t># VA | VB | Q1 | Q2 | Q3 | Q4 | Vsal</t>\n<t>0 | 0 | on | off | off | on | VDD</t>\n<t>0 | VDD | off | off | on | off | 0</t>\n<t>VDD | 0 | on | on | off | off | VDD</t>\n<t>VDD | VDD | off | on | on | off | 0</t>\nConsiderando la información presentada, ¿cuál componente del circuito es necesario revisar?",
+    "o": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2021-15.webp"
+    ],
     "pre": "Observe el siguiente diagrama simplificado de una compuerta NAND con tecnología CMOS. Se le han efectuado mediciones cuyos resultados se presentan en una tabla de verdad.",
     "g": "tec-r2020-15",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tec-2021-16",
@@ -4272,16 +4452,18 @@
     "y": 2021,
     "n": 18,
     "a": "automatizacion",
-    "m": "h",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-electronica-tp/q/2021-18.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2021-18.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuál es la cantidad de puertas lógicas básicas necesarias para implementar un circuito que describa dicha función?",
-    "o": ["2", "3", "4", "5"],
-    "ie": ["/ecep/eb-electronica-tp/f/2021-18.webp"],
-    "pre": "A partir de la siguiente función lógica: y=",
     "g": "tec-r2019-17",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tec-2021-19",
@@ -4351,12 +4533,23 @@
     "a": "circuitos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-electronica-tp/q/2021-22.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2021-22.webp"
+    ],
     "v": "ok",
-    "s": "Al medir la temperatura de juntura de un amplificador TDA7377 en condiciones de operación, se obtuvo el siguiente resultado: Tj= 155 °C. Además, de su hoja de datos se desprende que Pmáx = 36W, Tc = 85 °C y Rjc = 1,8 °C/W De acuerdo con los datos presentados, ¿cuál es el valor de potencia que está disipando el amplificador?",
-    "o": ["36 W", "38,8 W", "72,2 W", "86,11 W"],
+    "s": "Al medir la temperatura de juntura de un amplificador TDA7377 en condiciones de operación, se obtuvo el siguiente resultado: Tj= 155 °C. Además, de su hoja de datos se desprende que Pmáx = 36 W, Tc = 85 °C y Rjc = 1,8 °C/W\nDe acuerdo con los datos presentados, ¿cuál es el valor de potencia que está disipando el amplificador?",
+    "o": [
+      "36 W",
+      "38,8 W",
+      "72,2 W",
+      "86,11 W"
+    ],
     "g": "tec-r2019-22",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tec-2021-23",
@@ -4623,19 +4816,27 @@
     "a": "automatizacion",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-electronica-tp/q/2021-39.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2021-39.webp"
+    ],
     "v": "ok",
     "s": "¿Qué se debe realizar para detener el motor después de ser activado?",
     "o": [
       "Interruptor = ON",
       "Interruptor = ON-OFF",
       "Interruptor = ON y Partida = ON",
-      "Interruptor = ON y Partida= ON-OFF"
+      "Interruptor = ON y Partida = ON-OFF"
     ],
-    "ie": ["/ecep/eb-electronica-tp/f/2021-39.webp"],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2021-39.webp"
+    ],
     "pre": "Observe la secuencia de programación presentada en el siguiente diagrama:",
     "g": "tec-r2019-39",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tec-2021-40",
@@ -4644,9 +4845,11 @@
     "a": "automatizacion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-electronica-tp/q/2021-40.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2021-40.webp"
+    ],
     "v": "ok",
-    "s": "Observe la siguiente secuencia de programación para un PLC:\nSTR X0 AND NOT X1 STR NOT X0 AND X1 OR STR OUT Y0\nDe acuerdo con la rutina presentada, ¿qué tipo de función cumple dentro del programa la instrucción STR NOT?",
+    "s": "Observe la siguiente secuencia de programación para un PLC:\nSTR X0\nAND NOT X1\nSTR NOT X0\nAND X1\nOR STR\nOUT Y0\nDe acuerdo con la rutina presentada, ¿qué tipo de función cumple dentro del programa la instrucción STR NOT?",
     "o": [
       "Inserta contacto serie N/A.",
       "Inserta contacto serie N/C.",
@@ -4654,7 +4857,10 @@
       "Inserta contacto inicio serie N/C."
     ],
     "g": "tec-r2020-40",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tec-2021-41",
@@ -5113,9 +5319,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-electronica-tp/q/2022-07.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2022-07.webp"
+    ],
     "v": "ok",
-    "s": "En clases se aborda el conexionado de equipos electrónicos para el control de potencia, como el variador de frecuencia. ¿Cuál es el recurso adecuado que puede utilizar el docente para identificar el tipo de conexionado de este equipo en particular?",
+    "s": "En clases se aborda el conexionado de equipos electrónicos para el control de potencia, como el variador de frecuencia.\n¿Cuál es el recurso adecuado que puede utilizar el docente para identificar el tipo de conexionado de este equipo en particular?",
     "o": [
       "Manual del equipo.",
       "Vídeos explicativos en la Web.",
@@ -5232,16 +5440,20 @@
     "a": "ensenanza",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-electronica-tp/q/2022-14.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2022-14.webp"
+    ],
     "v": "ok",
     "s": "Por ello, el profesor solicita a los estudiantes determinar la corriente base, y un grupo presenta el siguiente cálculo:\nIb = (Vcc – Vbe) / Rb = (12 – 0) / 240 k = 50 μA\nAtendiendo a esta respuesta, ¿cuál de las siguientes intervenciones del docente permite retroalimentar formativamente a este grupo de estudiantes?",
     "o": [
       "No todo el ejercicio está mal desarrollado, pero se equivocaron al no considerar la caída de tensión de Vbe. Para solucionarlo, guíense por el material entregado en la clase anterior.",
       "Cometieron un error al aplicar la fórmula que permite calcular la corriente base. Revisen la documentación entregada como material de apoyo y consideren todos los datos presentados en clase.",
       "Es importante que revisen todo el ejercicio desde el principio, ya que para saber el estado de trabajo del transistor, es relevante conocer la corriente base. Deben prestar atención a las caídas de tensión que se producen en el transistor; así, no volverán a cometer el mismo error.",
-      "Recuerden que para conocer el punto de operación del transistor, es importante determinar correctamente la corriente base. En este caso, plantearon bien la fórmula, pero cometieron un error al considerar como O la tensión Vbe. Piensen que entre esos puntos se encuentra un diodo, el cual produce una caída de tensión."
+      "Recuerden que para conocer el punto de operación del transistor, es importante determinar correctamente la corriente base. En este caso, plantearon bien la fórmula, pero cometieron un error al considerar como 0 la tensión Vbe. Piensen que entre esos puntos se encuentra un diodo, el cual produce una caída de tensión."
     ],
-    "ie": ["/ecep/eb-electronica-tp/f/2022-14.webp"],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2022-14.webp"
+    ],
     "pre": "Un docente está analizando con sus estudiantes el punto de operación del transistor BJT, en el siguiente circuito:"
   },
   {
@@ -5423,16 +5635,20 @@
     "a": "automatizacion",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-electronica-tp/q/2022-26.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2022-26.webp"
+    ],
     "v": "ok",
-    "s": "Control 2 hilos (5) Control por PC o PLC\nConsiderando el esquema anterior, ¿qué función cumple el contactor KM3?",
+    "s": "Considerando el esquema anterior, ¿qué función cumple el contactor KM3?",
     "o": [
       "Este elemento siempre está activo, permitiendo energizar el partidor suave por los terminales A2, B2 y C2.",
       "Este elemento se activa cuando se da la orden de detención al partidor suave, permitiendo realizar el frenado del motor.",
       "Este elemento se activa cuando el motor alcanza la velocidad máxima, reduciendo el trabajo de los componentes internos del partidor suave.",
       "Este elemento se cierra al momento de comenzar a funcionar el partidor suave, y se mantendrá así hasta que se produzca una falla y se detenga el motor."
     ],
-    "ie": ["/ecep/eb-electronica-tp/f/2022-26.webp"],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2022-26.webp"
+    ],
     "pre": "Observe el siguiente circuito de un partidor suave:"
   },
   {
@@ -5461,7 +5677,9 @@
     "a": "circuitos",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-electronica-tp/q/2022-28.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2022-28.webp"
+    ],
     "v": "ok",
     "s": "Considerando que la señal de salida no posee la forma de onda adecuada, ¿cuál de las etapas del circuito presenta una falla en su funcionamiento?",
     "o": [
@@ -5470,8 +5688,10 @@
       "Salida del transformador.",
       "Salida del puente rectificador."
     ],
-    "ie": ["/ecep/eb-electronica-tp/f/2022-28.webp"],
-    "pre": "Observe el siguiente esquema de una fuente de alimentación. Q"
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2022-28.webp"
+    ],
+    "pre": "Observe el siguiente esquema de una fuente de alimentación."
   },
   {
     "id": "tec-2022-29",
@@ -5494,10 +5714,17 @@
     "a": "circuitos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-electronica-tp/q/2022-30.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2022-30.webp"
+    ],
     "v": "ok",
-    "s": "Un técnico necesita conocer el valor de ganancia de corriente en DC hFE, en un transistor BjT de propósito general. Para esto, requiere medir las intensidades que circulan por el colector y la base del componente al momento de su operación.\n¿Qué instrumento de medición debe utilizar el técnico para lograr dicho propósito?",
-    "o": ["Óhmetro.", "Voltímetro.", "Wáttmetro.", "Amperímetro."]
+    "s": "Un técnico necesita conocer el valor de ganancia de corriente en DC hFE, en un transistor BJT de propósito general. Para esto, requiere medir las intensidades que circulan por el colector y la base del componente al momento de su operación.\n¿Qué instrumento de medición debe utilizar el técnico para lograr dicho propósito?",
+    "o": [
+      "Óhmetro.",
+      "Voltímetro.",
+      "Wáttmetro.",
+      "Amperímetro."
+    ]
   },
   {
     "id": "tec-2022-31",
@@ -5530,14 +5757,16 @@
     "a": "circuitos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-electronica-tp/q/2022-33.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2022-33.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de los siguientes modelos atómicos determina que el átomo esté estructuralmente compuesto por un núcleo que posee carga positiva?",
     "o": [
       "Modelo de Dalton.",
       "Modelo de Thomson.",
       "Modelo de Rutherford.",
-      "Modelo de Schródinger."
+      "Modelo de Schrödinger."
     ]
   },
   {
@@ -5559,9 +5788,11 @@
     "a": "automatizacion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-electronica-tp/q/2022-35.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2022-35.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere transportar agua desde un nivel de planta inferior a un nivel de planta superior, para llenar un estanque hasta su nivel máximo. El esquema de control considera los siguientes elementos físicos:\n= Pulsador contacto abierto de partida.\n= Pulsador contacto cerrado de detención.\n= Bobina de activación para bomba eléctrica de agua con retención mediante enclavamiento eléctrico.\n= Sensor contacto cerrado de nivel máximo.\nAdemás, el vaciado del tanque es de forma manual, no programable.\nConsiderando el uso de un PLC y una programación Ladder, ¿qué cantidad de entrada(s) y salida(s) se requieren para realizar el proceso?",
+    "s": "Se requiere transportar agua desde un nivel de planta inferior a un nivel de planta superior, para llenar un estanque hasta su nivel máximo. El esquema de control considera los siguientes elementos físicos:\n• Pulsador contacto abierto de partida.\n• Pulsador contacto cerrado de detención.\n• Bobina de activación para bomba eléctrica de agua con retención mediante enclavamiento eléctrico.\n• Sensor contacto cerrado de nivel máximo.\nAdemás, el vaciado del tanque es de forma manual, no programable.\nConsiderando el uso de un PLC y una programación Ladder, ¿qué cantidad de entrada(s) y salida(s) se requieren para realizar el proceso?",
     "o": [
       "2 entradas y 2 salidas.",
       "3 entradas y 2 salidas.",
@@ -5984,9 +6215,11 @@
     "a": "circuitos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-electronica-tp/q/2024-20.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2024-20.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere utilizar un circuito integrado como amplificador de audio, el que se conecta directamente a un parlante de 0,5 W a 8 Ωy a un micrófono.\n¿Qué impedancias debe tener este circuito integrado para funcionar como amplificador?",
+    "s": "Se requiere utilizar un circuito integrado como amplificador de audio, el que se conecta directamente a un parlante de 0,5 W a 8 Ω y a un micrófono.\n¿Qué impedancias debe tener este circuito integrado para funcionar como amplificador?",
     "o": [
       "Entrada baja y salida alta.",
       "Entrada alta y salida baja.",
@@ -6015,11 +6248,20 @@
     "a": "circuitos",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-electronica-tp/q/2024-22.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2024-22.webp"
+    ],
     "v": "ok",
-    "s": "A partir del diagrama expuesto, ¿cuál es el valor del resistor R2 que permite una amplificación de 3 veces en v_out para una entrada v_in?",
-    "o": ["6 kΩ", "9 kΩ", "54 kΩ", "81 kΩ"],
-    "ie": ["/ecep/eb-electronica-tp/f/2024-22.webp"],
+    "s": "A partir del diagrama expuesto, ¿cuál es el valor del resistor R2 que permite una amplificación de 3 veces en \\(v_{out}\\) para una entrada \\(v_{in}\\)?",
+    "o": [
+      "6 kΩ",
+      "9 kΩ",
+      "54 kΩ",
+      "81 kΩ"
+    ],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2024-22.webp"
+    ],
     "pre": "Observe el siguiente diagrama electrónico correspondiente a un amplificador operacional en configuración de inversor:"
   },
   {
@@ -6086,9 +6328,11 @@
     "a": "automatizacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-electronica-tp/q/2024-27.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2024-27.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere montar un contador de eventos de 0 a 9 decimales, con un decodificador BCD a 7 segmentos, en una placa de circuito impreso. ¿Qué par de elementos es imprescindible para realizar el montaje?",
+    "s": "Se requiere montar un contador de eventos de 0 a 9 decimales, con un decodificador BCD a 7 segmentos, en una placa de circuito impreso.\n¿Qué par de elementos es imprescindible para realizar el montaje?",
     "o": [
       "Multímetro y pistola de calor.",
       "Cautín de 30 W y estaño líquido.",
@@ -6103,16 +6347,20 @@
     "a": "circuitos",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-electronica-tp/q/2024-28.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2024-28.webp"
+    ],
     "v": "ok",
-    "s": "Se realizan las siguientes mediciones:\nVp(pri) = 120 Vac Vp(sec) = 12 Vac Vrl = 9,91 Vdc\nConsiderando diodos de silicio, con una caída de tensión de 0,7 V.\nDe acuerdo con la información anterior, ¿qué podría estar fallando en el circuito?",
+    "s": "Se realizan las siguientes mediciones:\nVp(pri) = 120 Vac\nVp(sec) = 12 Vac\nVrl = 9,91 Vdc\nConsiderando diodos de silicio, con una caída de tensión de 0,7 V.\nDe acuerdo con la información anterior, ¿qué podría estar fallando en el circuito?",
     "o": [
       "El condensador (C) está abierto.",
       "La carga (RL) está en cortocircuito.",
       "El transformador no reduce correctamente.",
       "Uno de los diodos (D) está en cortocircuito."
     ],
-    "ie": ["/ecep/eb-electronica-tp/f/2024-28.webp"],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2024-28.webp"
+    ],
     "pre": "Observe el siguiente circuito rectificador:"
   },
   {
@@ -6160,11 +6408,21 @@
     "a": "circuitos",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-electronica-tp/q/2024-31.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2024-31.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere reparar un circuito que controla el brillo de una lámpara en relación con la intensidad de la luz solar. Se sabe que los componentes a reemplazar son resistencias de 10 kOhm y de 100 Ohm y una fotorresistencia. A continuación, se presenta el diagrama del circuito:",
-    "o": ["I", "II", "III", "IV"],
-    "ie": ["/ecep/eb-electronica-tp/f/2024-31.webp"]
+    "s": "Según la tabla que se presenta a continuación, ¿cuál es la configuración que han de tener los componentes en el diagrama para reparar el circuito y que opere correctamente?\n<t># Configuración | Posición A | Posición B | Posición C</t>\n<t>I | 10 kOhm | Fotorresistencia | 100 Ohm</t>\n<t>II | Fotorresistencia | 100 Ohm | 10 kOhm</t>\n<t>III | Fotorresistencia | 10 kOhm | 100 Ohm</t>\n<t>IV | 10 kOhm | 100 Ohm | Fotorresistencia</t>",
+    "o": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "ie": [
+      "/ecep/eb-electronica-tp/f/2024-31.webp"
+    ],
+    "pre": "Se requiere reparar un circuito que controla el brillo de una lámpara en relación con la intensidad de la luz solar. Se sabe que los componentes a reemplazar son resistencias de 10 kOhm y de 100 Ohm y una fotorresistencia. A continuación, se presenta el diagrama del circuito:"
   },
   {
     "id": "tec-2024-32",
@@ -6225,10 +6483,17 @@
     "a": "circuitos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-electronica-tp/q/2024-35.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2024-35.webp"
+    ],
     "v": "ok",
-    "s": "Un componente electrónico recibe una intensidad de 3 A y una tensión de 12 Vcc durante tres horas. ¿Cuál es la energía disipada por el componente?",
-    "o": ["2.700 J", "48.000 J", "43.200 J", "388.800 J"]
+    "s": "Un componente electrónico recibe una intensidad de 3 A y una tensión de 12 Vcc durante tres horas.\n¿Cuál es la energía disipada por el componente?",
+    "o": [
+      "2.700 J",
+      "48.000 J",
+      "43.200 J",
+      "388.800 J"
+    ]
   },
   {
     "id": "tec-2024-36",
@@ -6354,10 +6619,17 @@
     "a": "circuitos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-electronica-tp/q/2024-44.webp"],
+    "img": [
+      "/ecep/eb-electronica-tp/q/2024-44.webp"
+    ],
     "v": "ok",
-    "s": "Por un conductor pasan 20 x 1020 electrones libres en 10 ms. ¿Cuál es la corriente eléctrica que circula por el conductor? Nota: un coulomb equivale a 6,25 x 1018 electrones libres.",
-    "o": ["32 mA", "32 kA", "32 A", "3,2 A"]
+    "s": "Por un conductor pasan \\(20 \\times 10^{20}\\) electrones libres en 10 ms.\n¿Cuál es la corriente eléctrica que circula por el conductor? Nota: un coulomb equivale a \\(6{,}25 \\times 10^{18}\\) electrones libres.",
+    "o": [
+      "32 mA",
+      "32 kA",
+      "32 A",
+      "3,2 A"
+    ]
   },
   {
     "id": "tec-2024-45",

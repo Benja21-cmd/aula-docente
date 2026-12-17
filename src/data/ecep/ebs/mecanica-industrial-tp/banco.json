@@ -6,10 +6,17 @@
     "a": "fabricacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-01.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-01.webp"
+    ],
     "v": "ok",
-    "s": "Tanto para la representación como para la interpretación de un plano normalizado es importan- te relacionar las vistas normalizadas y las vistas de apoyo.\n¿Cuál es la representación o vista que entrega mayor información a las vistas normalizadas?",
-    "o": ["Alzado.", "Planta.", "Perspectiva.", "Perfil Derecho."]
+    "s": "Tanto para la representación como para la interpretación de un plano normalizado es importante relacionar las vistas normalizadas y las vistas de apoyo.\n¿Cuál es la representación o vista que entrega mayor información a las vistas normalizadas?",
+    "o": [
+      "Alzado.",
+      "Planta.",
+      "Perspectiva.",
+      "Perfil Derecho."
+    ]
   },
   {
     "id": "mei-2017-02",
@@ -35,16 +42,20 @@
     "a": "medicion",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-03.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-03.webp"
+    ],
     "v": "ok",
-    "s": "Considerando la descripción anterior y la imagen adjunta, ¿cuál es el instrumento adecuado para rea- lizar este trabajo?",
+    "s": "Considerando la descripción anterior y la imagen adjunta, ¿cuál es el instrumento adecuado para realizar este trabajo?",
     "o": [
       "Reloj comparador.",
       "Escuadra mecánica.",
       "Micrómetros de interior y exteriores.",
       "Pie de metro con escala móvil “nonio” de 50 divisiones."
     ],
-    "ie": ["/ecep/eb-mecanica-industrial-tp/f/2017-03.webp"],
+    "ie": [
+      "/ecep/eb-mecanica-industrial-tp/f/2017-03.webp"
+    ],
     "pre": "Lea el siguiente caso y responda."
   },
   {
@@ -148,10 +159,17 @@
     "a": "fabricacion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-10.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-10.webp"
+    ],
     "v": "ok",
-    "s": "Lea el siguiente texto y responda.\nPara un mantenimiento adecuado, así como para la localización de problemas y servicio, es necesa- rio interpretar la representación normalizada de válvulas y componentes de sistemas hidráulicos y neumáticos que son semejantes.\n¿Cuál es el estándar de referencia para esta interpretación y representación?",
-    "o": ["Sistema ISO.", "Sistema DIN.", "Sistema SAE.", "Sistema NPTF."]
+    "s": "Lea el siguiente texto y responda.\nPara un mantenimiento adecuado, así como para la localización de problemas y servicio, es necesario interpretar la representación normalizada de válvulas y componentes de sistemas hidráulicos y neumáticos que son semejantes.\n¿Cuál es el estándar de referencia para esta interpretación y representación?",
+    "o": [
+      "Sistema ISO.",
+      "Sistema DIN.",
+      "Sistema SAE.",
+      "Sistema NPTF."
+    ]
   },
   {
     "id": "mei-2017-11",
@@ -160,12 +178,21 @@
     "a": "medicion",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-11.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-11.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál es el instrumento más adecuado para realizar esta verificación?",
-    "o": ["Pie de metro.", "Goniómetro.", "Micrómetro.", "Escuadras 30°, 60° y 90°."],
-    "ie": ["/ecep/eb-mecanica-industrial-tp/f/2017-11.webp"],
-    "pre": "Lea el siguiente caso y responda.\nSi se tiene como objetivo verificar el estado de una pieza por medio de mediciones, comparan- do estos datos con las pautas del fabricante y la especificación indica lo siguiente referente a la posición: Eje de perforaciones a 30° con respecto al eje de la placa, tal como muestra la figura adjunta."
+    "o": [
+      "Pie de metro.",
+      "Goniómetro.",
+      "Micrómetro.",
+      "Escuadras 30°, 60° y 90°."
+    ],
+    "ie": [
+      "/ecep/eb-mecanica-industrial-tp/f/2017-11.webp"
+    ],
+    "pre": "Lea el siguiente caso y responda.\nSi se tiene como objetivo verificar el estado de una pieza por medio de mediciones, comparando estos datos con las pautas del fabricante y la especificación indica lo siguiente referente a la posición: Eje de perforaciones a 30° con respecto al eje de la placa, tal como muestra la figura adjunta."
   },
   {
     "id": "mei-2017-12",
@@ -250,16 +277,20 @@
     "a": "electromecanicos",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-17.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-17.webp"
+    ],
     "v": "ok",
-    "s": "Fuente: E-ducativa Aragonesa (2017).\nDe acuerdo a lo observado en la figura anterior, ¿qué herramientas se deben utilizar para cambiar el rodamiento?",
+    "s": "<r>Fuente: E-ducativa Aragonesa (2017).</r>\nDe acuerdo a lo observado en la figura anterior, ¿qué herramientas se deben utilizar para cambiar el rodamiento?",
     "o": [
       "Llave hexagonal – Destornillador cruz – Llave stilson – Maceta.",
       "Llave Allen – Destornillador de cruz – Llave francesa – Martillo.",
       "Llave punta corona – Destornillador plano – Llave de gancho – Maceta.",
       "Llave dinamométrica - Destornillador plano - Llave pico de loro - Martillo."
     ],
-    "ie": ["/ecep/eb-mecanica-industrial-tp/f/2017-17.webp"],
+    "ie": [
+      "/ecep/eb-mecanica-industrial-tp/f/2017-17.webp"
+    ],
     "pre": "Observe la siguiente figura y responda."
   },
   {
@@ -317,16 +348,20 @@
     "a": "fabricacion",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-21.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-21.webp"
+    ],
     "v": "ok",
-    "s": "Fuente: Direct Industry. (2017).\nEn un plan de reparación, según los datos de la figura adjunta, ¿cuál es el orden numérico correcto para desmontar la bomba?",
+    "s": "<r>Fuente: Direct Industry. (2017).</r>\nEn un plan de reparación, según los datos de la figura adjunta, ¿cuál es el orden numérico correcto para desmontar la bomba?",
     "o": [
       "1 – 3 – 2 – 5 – 6 – 4 – 7.",
       "1 – 2 – 3 – 4 – 5 – 6 – 7.",
       "7 – 4 – 6 – 5 – 2 – 3 – 1.",
       "7 – 6 – 5 – 4 – 3 – 2 – 1."
     ],
-    "ie": ["/ecep/eb-mecanica-industrial-tp/f/2017-21.webp"],
+    "ie": [
+      "/ecep/eb-mecanica-industrial-tp/f/2017-21.webp"
+    ],
     "pre": "Observe la siguiente figura y responda."
   },
   {
@@ -336,12 +371,14 @@
     "a": "fabricacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-22.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-22.webp"
+    ],
     "v": "ok",
     "s": "En el etiquetado de un aceite se indica SAE 20W – 50, ¿qué representa la cifra 20?",
     "o": [
       "Punto mínimo de fluidez.",
-      "Densidad absoluta (20 cm3/g).",
+      "Densidad absoluta (20 cm³/g).",
       "Viscosidad a baja temperatura.",
       "Temperatura de congelamiento (–20°C)."
     ]
@@ -381,11 +418,20 @@
     "a": "fabricacion",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-25.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-25.webp"
+    ],
     "v": "ok",
-    "s": "Si ocurre una falla en el pistón, ¿cuál es la ruta lógica de inspección en el sistema hidráulico que se pre- senta en la figura?",
-    "o": ["1 – 2 – 3 – 4.", "4 – 3 – 2 – 1.", "3 – 4 – 1 – 2.", "2 – 1 – 4 – 3."],
-    "ie": ["/ecep/eb-mecanica-industrial-tp/f/2017-25.webp"],
+    "s": "Si ocurre una falla en el pistón, ¿cuál es la ruta lógica de inspección en el sistema hidráulico que se presenta en la figura?",
+    "o": [
+      "1 – 2 – 3 – 4.",
+      "4 – 3 – 2 – 1.",
+      "3 – 4 – 1 – 2.",
+      "2 – 1 – 4 – 3."
+    ],
+    "ie": [
+      "/ecep/eb-mecanica-industrial-tp/f/2017-25.webp"
+    ],
     "pre": "Observe la siguiente figura y responda."
   },
   {
@@ -395,11 +441,20 @@
     "a": "fabricacion",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-26.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-26.webp"
+    ],
     "v": "ok",
-    "s": "Si el vástago del cilindro no retorna, ¿qué par de válvulas representadas en la figura anterior están fa- llando?",
-    "o": ["2 y 3.", "4 y 5.", "3 y 4.", "5 y 6."],
-    "ie": ["/ecep/eb-mecanica-industrial-tp/f/2017-26.webp"],
+    "s": "Si el vástago del cilindro no retorna, ¿qué par de válvulas representadas en la figura anterior están fallando?",
+    "o": [
+      "2 y 3.",
+      "4 y 5.",
+      "3 y 4.",
+      "5 y 6."
+    ],
+    "ie": [
+      "/ecep/eb-mecanica-industrial-tp/f/2017-26.webp"
+    ],
     "pre": "Observe la siguiente figura y responda"
   },
   {
@@ -447,12 +502,23 @@
     "a": "fabricacion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-29.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-29.webp"
+    ],
     "v": "ok",
-    "s": "Si se necesita fabricar un cono en toda la longitud de una pieza de 120 [mm], con un diáme- tro mayor y menor de 50 [mm] y 48 [mm] respectivamente. ¿Cuánto se debe desplazar el cabezal móvil en milímetros para realizar esta operación?",
-    "o": ["1,0.", "1,8.", "2,0.", "2,5."],
+    "s": "Si se necesita fabricar un cono en toda la longitud de una pieza de 120 [mm], con un diámetro mayor y menor de 50 [mm] y 48 [mm] respectivamente. ¿Cuánto se debe desplazar el cabezal móvil en milímetros para realizar esta operación?",
+    "o": [
+      "1,0.",
+      "1,8.",
+      "2,0.",
+      "2,5."
+    ],
     "g": "mei-r2017-29",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "mei-2017-30",
@@ -461,14 +527,26 @@
     "a": "fabricacion",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-30.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-30.webp"
+    ],
     "v": "ok",
-    "s": "Según la figura y cuadro presentado, ¿cuál es el orden más adecuado para ejecutar el proceso de fabri- cación de la pieza?",
-    "o": ["1 – 5 – 2 – 3 – 4.", "5 – 1 – 2 – 3 – 4.", "5 – 2 – 1 – 4 – 3.", "1 – 2 – 4 – 5 – 3."],
-    "ie": ["/ecep/eb-mecanica-industrial-tp/f/2017-30.webp"],
+    "s": "Según la figura y cuadro presentado, ¿cuál es el orden más adecuado para ejecutar el proceso de fabricación de la pieza?",
+    "o": [
+      "1 – 5 – 2 – 3 – 4.",
+      "5 – 1 – 2 – 3 – 4.",
+      "5 – 2 – 1 – 4 – 3.",
+      "1 – 2 – 4 – 5 – 3."
+    ],
+    "ie": [
+      "/ecep/eb-mecanica-industrial-tp/f/2017-30.webp"
+    ],
     "pre": "Observe la siguiente figura y cuadro de actividades.",
     "g": "mei-r2017-30",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "mei-2017-31",
@@ -477,10 +555,17 @@
     "a": "fabricacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-31.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-31.webp"
+    ],
     "v": "ok",
-    "s": "¿Qué componente se utiliza para absorber las alzas excesivas de presión en un sistema oleo- hidráulico?",
-    "o": ["Filtro regulador.", "Actuador lineal.", "Válvula de alivio.", "Válvula restricta."]
+    "s": "¿Qué componente se utiliza para absorber las alzas excesivas de presión en un sistema oleohidráulico?",
+    "o": [
+      "Filtro regulador.",
+      "Actuador lineal.",
+      "Válvula de alivio.",
+      "Válvula restricta."
+    ]
   },
   {
     "id": "mei-2017-32",
@@ -489,9 +574,11 @@
     "a": "fabricacion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-32.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-32.webp"
+    ],
     "v": "ok",
-    "s": "Si una central oleohidráulica está generando demasiadas burbujas, ¿qué operación de man- tenimiento se recomienda realizar?",
+    "s": "Si una central oleohidráulica está generando demasiadas burbujas, ¿qué operación de mantenimiento se recomienda realizar?",
     "o": [
       "Rellenar con un aceite.",
       "Revisar estado de la bomba.",
@@ -622,10 +709,17 @@
     "a": "corte",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-41.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-41.webp"
+    ],
     "v": "ok",
-    "s": "Lea el siguiente texto y responda.\nSe debe construir una estructura metálica con perfiles comerciales, la cual debe tener la caracterís- tica de soportar vibraciones y movimientos propios de la operación. Según condiciones de diseño se ha especificado generar las uniones con soldadura al arco eléctrico.\nSegún lo descrito en el texto, ¿qué tipo de electrodo debe utilizarse en este caso?",
-    "o": ["E 6011.", "E 7018.", "AWS 9888.", "Soldadura de Plata."]
+    "s": "Lea el siguiente texto y responda.\nSe debe construir una estructura metálica con perfiles comerciales, la cual debe tener la característica de soportar vibraciones y movimientos propios de la operación. Según condiciones de diseño se ha especificado generar las uniones con soldadura al arco eléctrico.\nSegún lo descrito en el texto, ¿qué tipo de electrodo debe utilizarse en este caso?",
+    "o": [
+      "E 6011.",
+      "E 7018.",
+      "AWS 9888.",
+      "Soldadura de Plata."
+    ]
   },
   {
     "id": "mei-2017-42",
@@ -634,10 +728,17 @@
     "a": "fabricacion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-42.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-42.webp"
+    ],
     "v": "ok",
-    "s": "Según norma UNA 1026 -2 (ISO 5457), ¿cuáles son las dimensiones normalizadas en milíme- tros de un formato A3?",
-    "o": ["210 x 297.", "297 x 420.", "597 x 655.", "601 x 695."]
+    "s": "Según norma UNA 1026 -2 (ISO 5457), ¿cuáles son las dimensiones normalizadas en milímetros de un formato A3?",
+    "o": [
+      "210 x 297.",
+      "297 x 420.",
+      "597 x 655.",
+      "601 x 695."
+    ]
   },
   {
     "id": "mei-2017-43",
@@ -646,16 +747,20 @@
     "a": "electromecanicos",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-43.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-43.webp"
+    ],
     "v": "ok",
-    "s": "Fuente: SKF (2005).\nEn el análisis de una falla de un motor eléctrico se evidencia un fenómeno en los rodamientos de este componente, el cual se encuentra representado en la figura anterior.\nSegún este contexto, ¿a qué tipo de falla corresponde?",
+    "s": "<r>Fuente: SKF (2005).</r>\nEn el análisis de una falla de un motor eléctrico se evidencia un fenómeno en los rodamientos de este componente, el cual se encuentra representado en la figura anterior.\nSegún este contexto, ¿a qué tipo de falla corresponde?",
     "o": [
       "Fatiga de material.",
       "Descarga eléctrica.",
       "Desgaste adhesivo.",
       "Corrosión mecánica."
     ],
-    "ie": ["/ecep/eb-mecanica-industrial-tp/f/2017-43.webp"],
+    "ie": [
+      "/ecep/eb-mecanica-industrial-tp/f/2017-43.webp"
+    ],
     "pre": "Observe la siguiente figura y responda."
   },
   {
@@ -703,14 +808,16 @@
     "a": "genericas",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-47.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-47.webp"
+    ],
     "v": "ok",
     "s": "De acuerdo a la Norma 16.744, ¿en cuál de los siguientes casos un accidente de trayecto deja de considerarse como tal?",
     "o": [
       "Al circular en auto u otro medio de transporte particular.",
       "Al tropezar o tener una caída al salir del domicilio rumbo al trabajo.",
       "Al cambiar el camino habitual entre la casa y el trabajo, para realizar trámites personales.",
-      "Al acudir a un centro asistencial privado, antes que al centro asistencial determinado por institu- ción de seguridad."
+      "Al acudir a un centro asistencial privado, antes que al centro asistencial determinado por institución de seguridad."
     ]
   },
   {
@@ -720,10 +827,17 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-48.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-48.webp"
+    ],
     "v": "ok",
-    "s": "Un docente necesita crear un espacio virtual para interactuar con sus estudiantes y publicar materiales de manera inmediata, que les permita acceder a información o a recursos necesa- rios para realizar proyectos y actividades de aula; en el cual puedan intervenir enriquecién- dolo con elementos multimediales como videos, sonido, imágenes u otros.\n¿Cuál de las siguientes herramientas tecnológicas debería utilizar el docente para este propósito?",
-    "o": ["Blogs.", "Cloud.", "Flickr.", "MySpace."]
+    "s": "Un docente necesita crear un espacio virtual para interactuar con sus estudiantes y publicar materiales de manera inmediata, que les permita acceder a información o a recursos necesarios para realizar proyectos y actividades de aula; en el cual puedan intervenir enriqueciéndolo con elementos multimediales como videos, sonido, imágenes u otros.\n¿Cuál de las siguientes herramientas tecnológicas debería utilizar el docente para este propósito?",
+    "o": [
+      "Blogs.",
+      "Cloud.",
+      "Flickr.",
+      "MySpace."
+    ]
   },
   {
     "id": "mei-2017-49",
@@ -732,17 +846,23 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-49.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-49.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de com- petencias laborales?",
+    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
     "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento de acuerdo a re- querimientos de usabilidad, manuales técnicos y normativa vigente.",
+      "Realiza mantención de una estación monousuario para potenciar su rendimiento de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
       "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
       "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales es- peciales."
+      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
     ],
     "g": "mei-r2017-49",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "mei-2017-50",
@@ -751,10 +871,17 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-50.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-50.webp"
+    ],
     "v": "ok",
-    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instru- mentos es más apropiado para evaluar el desempeño de los estudiantes?",
-    "o": ["Rúbrica.", "Pauta de cotejo.", "Escala de apreciación.", "Portafolio de evidencias."]
+    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es más apropiado para evaluar el desempeño de los estudiantes?",
+    "o": [
+      "Rúbrica.",
+      "Pauta de cotejo.",
+      "Escala de apreciación.",
+      "Portafolio de evidencias."
+    ]
   },
   {
     "id": "mei-2017-51",
@@ -835,14 +962,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-56.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-56.webp"
+    ],
     "v": "ok",
-    "s": "En los Planes y Programas de la Formación Diferenciada Técnico Profesional, ¿qué opción presen- ta correctamente los elementos que componen la estructura de un módulo de la especialidad?",
+    "s": "En los Planes y Programas de la Formación Diferenciada Técnico Profesional, ¿qué opción presenta correctamente los elementos que componen la estructura de un módulo de la especialidad?",
     "o": [
-      "Introducción del módulo, objetivos de aprendizaje, criterios de evaluación, perfil de Egreso y bi- bliografía.",
+      "Introducción del módulo, objetivos de aprendizaje, criterios de evaluación, perfil de Egreso y bibliografía.",
       "Introducción del módulo, contexto laboral de la especialidad, criterios de evaluación, perfil de egreso, y descripción de las menciones.",
-      "Introducción del módulo, proyecto curricular, criterios de evaluación, planificaciones de aula y es- tándares indicativos de desempeño.",
-      "Introducción del módulo, aprendizaje esperado, criterios de evaluación, actividades de aprendiza- je, actividades de evaluación, bibliografía y sitios web."
+      "Introducción del módulo, proyecto curricular, criterios de evaluación, planificaciones de aula y estándares indicativos de desempeño.",
+      "Introducción del módulo, aprendizaje esperado, criterios de evaluación, actividades de aprendizaje, actividades de evaluación, bibliografía y sitios web."
     ]
   },
   {
@@ -869,9 +998,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-58.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-58.webp"
+    ],
     "v": "ok",
-    "s": "En la educación técnico profesional, ¿cuál de las siguientes estrategias metodológicas per- mite abordar de manera más directa objetivos de aprendizaje procedimentales?",
+    "s": "En la educación técnico profesional, ¿cuál de las siguientes estrategias metodológicas permite abordar de manera más directa objetivos de aprendizaje procedimentales?",
     "o": [
       "Juegos de roles.",
       "Salida a terreno.",
@@ -886,9 +1017,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-59.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-59.webp"
+    ],
     "v": "ok",
-    "s": "Un docente técnico profesional ha terminado con el diseño de las actividades de una unidad de aprendizaje. A continuación, para el diseño de la actividad de evaluación, ha determinado cuales son los criterios de evaluación del aprendizaje. De acuerdo con las Orientaciones para la Gestión e Implementación del curriculum del MINEDUC, ¿qué debería realizar a continua- ción?",
+    "s": "Un docente técnico profesional ha terminado con el diseño de las actividades de una unidad de aprendizaje. A continuación, para el diseño de la actividad de evaluación, ha determinado cuales son los criterios de evaluación del aprendizaje. De acuerdo con las Orientaciones para la Gestión e Implementación del curriculum del MINEDUC, ¿qué debería realizar a continuación?",
     "o": [
       "Definir la actividad.",
       "Elaborar los indicadores.",
@@ -903,14 +1036,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2017-60.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2017-60.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuál es el propósito principal de los “Concursos de Fortalecimiento y Articulación de la Educa- ción Técnico Profesional”, organizados por el Ministerio de Educación?",
+    "s": "¿Cuál es el propósito principal de los “Concursos de Fortalecimiento y Articulación de la Educación Técnico Profesional”, organizados por el Ministerio de Educación?",
     "o": [
       "Limitar la oferta de especialidades de los liceos a las necesidades del contexto.",
       "Regular la tasa de titulación en los liceos técnicos-profesionales, para ajustarse a la oferta laboral.",
       "Vincular el currículum de las especialidades con las necesidades de capital humano del sector productivo.",
-      "Promover la continuidad de estudios de los egresados de liceos técnicos profesionales en institu- ciones de educación superior."
+      "Promover la continuidad de estudios de los egresados de liceos técnicos profesionales en instituciones de educación superior."
     ]
   },
   {
@@ -1595,9 +1730,11 @@
     "a": "fabricacion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2018-44.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2018-44.webp"
+    ],
     "v": "ok",
-    "s": "Para un correcto arranque del motor a gas de una grúa horquilla se deben considerar los siguientes pasos:\n•\tPonga el freno de estacionamiento.\n•\tPase la palanca de cambios a NEUTRAL en máquinas con transmisión mecánica.\n•\tAbra la válvula de combustible girándola lentamente a la izquierda.\n•\tGire la llave de ignición a arranque. Suéltela cuando el motor arranque.\nEn caso de que el motor no arranque, ¿qué acción se debe realizar?",
+    "s": "Para un correcto arranque del motor a gas de una grúa horquilla se deben considerar los siguientes pasos:\n<l>Ponga el freno de estacionamiento.</l>\n<l>Pase la palanca de cambios a NEUTRAL en máquinas con transmisión mecánica.</l>\n<l>Abra la válvula de combustible girándola lentamente a la izquierda.</l>\n<l>Gire la llave de ignición a arranque. Suéltela cuando el motor arranque.</l>\nEn caso de que el motor no arranque, ¿qué acción se debe realizar?",
     "o": [
       "Dar arranque hasta agotar la batería.",
       "Verificar si hay presión de gas en el manómetro.",
@@ -1605,7 +1742,10 @@
       "Abrir la válvula de combustible para cerciorase de que tiene gas."
     ],
     "g": "mei-r2018-44",
-    "rep": [2018, 2019]
+    "rep": [
+      2018,
+      2019
+    ]
   },
   {
     "id": "mei-2018-45",
@@ -1833,9 +1973,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2018-58.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2018-58.webp"
+    ],
     "v": "ok",
-    "s": "El equipo de gestión de un liceo técnico profesional, junto con los docentes, está trabajando en los siguientes procesos:\n• Análisis de requerimientos que provienen desde el Proyecto Educativo Institucional.\n• Análisis de requerimientos del entorno productivo local.\n• Análisis de dinámica del empleo y las características socioculturales de los estudiantes y de la comunidad educativa.\n¿En qué etapa de la gestión curricular está trabajando este liceo?",
+    "s": "El equipo de gestión de un liceo técnico profesional, junto con los docentes, está trabajando en los siguientes procesos:\n<l>Análisis de requerimientos que provienen desde el Proyecto Educativo Institucional.</l>\n<l>Análisis de requerimientos del entorno productivo local.</l>\n<l>Análisis de dinámica del empleo y las características socioculturales de los estudiantes y de la comunidad educativa.</l>\n¿En qué etapa de la gestión curricular está trabajando este liceo?",
     "o": [
       "Pertinencia de criterios de evaluación.",
       "Diagnóstico de unidades.",
@@ -2590,9 +2732,11 @@
     "a": "fabricacion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2019-44.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2019-44.webp"
+    ],
     "v": "ok",
-    "s": "Para un correcto arranque del motor a gas de una grúa horquilla se deben considerar los siguientes pasos:\n- Ponga el freno de estacionamiento.\n- Pase la palanca de cambios a NEUTRAL en máquinas con transmisión mecánica.\n- Abra la válvula de combustible girándola lentamente a la izquierda.\n- Gire la llave de ignición a arranque. Suéltela cuando el motor arranque.\nEn caso de que el motor no arranque, ¿qué acción se debe realizar?",
+    "s": "Para un correcto arranque del motor a gas de una grúa horquilla se deben considerar los siguientes pasos:\n<l>Ponga el freno de estacionamiento.</l>\n<l>Pase la palanca de cambios a NEUTRAL en máquinas con transmisión mecánica.</l>\n<l>Abra la válvula de combustible girándola lentamente a la izquierda.</l>\n<l>Gire la llave de ignición a arranque. Suéltela cuando el motor arranque.</l>\nEn caso de que el motor no arranque, ¿qué acción se debe realizar?",
     "o": [
       "Dar arranque hasta agotar la batería.",
       "Verificar si hay presión de gas en el manómetro.",
@@ -2600,7 +2744,10 @@
       "Abrir la válvula de combustible para cerciorase de que tiene gas."
     ],
     "g": "mei-r2018-44",
-    "rep": [2018, 2019]
+    "rep": [
+      2018,
+      2019
+    ]
   },
   {
     "id": "mei-2019-45",
@@ -2664,11 +2811,13 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-industrial-tp/q/2019-48.webp"],
+    "img": [
+      "/ecep/eb-mecanica-industrial-tp/q/2019-48.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de los siguientes Objetivos de Aprendizaje responde en su formulación a un enfoque en competencias laborales?",
     "o": [
-      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y semi- industriales para confeccionar prendas de vestir.",
+      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y semi-industriales para confeccionar prendas de vestir.",
       "Aplicar técnicas de alimentación y pesaje en planteles pecuarios con fines productivos, según la especie, el sistema y el destino de la producción.",
       "Realizar mantenimiento básico, limpieza, lubricado y reemplazo de elementos fungibles, a diferentes tipos de máquinas de impresión y postimpresión.",
       "Mantener las condiciones higiénicas y de funcionamiento de la infraestructura, utensilios y equipos manuales, mecánicos, eléctricos y electrónicos utilizados en la elaboración gastronómica."

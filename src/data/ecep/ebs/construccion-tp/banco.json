@@ -265,12 +265,22 @@
     "a": "albanileria",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-construccion-tp/q/2017-17.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2017-17.webp"
+    ],
     "v": "ok",
-    "s": "De acuerdo con las especificaciones técnicas de un proyecto, se debe realizar un muro perimetral de albañilería confinada compuesta por ladrillos artesanales de 28,5 x 14 x 5 cm, posición a soga con mortero de pega en tendel y llaga de 2 cm.\n¿Cuántos ladrillos se necesitan para cubrir 1 m2 de muro, sin considerar pérdidas?",
-    "o": ["47", "50", "66", "71"],
+    "s": "De acuerdo con las especificaciones técnicas de un proyecto, se debe realizar un muro perimetral de albañilería confinada compuesta por ladrillos artesanales de 28,5 x 14 x 5 cm, posición a soga con mortero de pega en tendel y llaga de 2 cm.\n¿Cuántos ladrillos se necesitan para cubrir 1 m² de muro, sin considerar pérdidas?",
+    "o": [
+      "47",
+      "50",
+      "66",
+      "71"
+    ],
     "g": "tco-r2017-17",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tco-2017-18",
@@ -334,12 +344,23 @@
     "a": "hormigon",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-construccion-tp/q/2017-22.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2017-22.webp"
+    ],
     "v": "ok",
-    "s": "Las especificaciones técnicas de un proyecto indican que se deben construir 12 columnas iguales de hormigón armado, cada una de las cuales tiene sección transversal rectangular de 30 cm x 40 cm, con una altura de 3 m y sus caras opuestas son todas paralelas.\n¿Cuántos m3 geométricos de hormigón son necesarios para la construcción de todas las columnas señaladas?",
-    "o": ["0,36", "0,43", "1,44", "4,32"],
+    "s": "Las especificaciones técnicas de un proyecto indican que se deben construir 12 columnas iguales de hormigón armado, cada una de las cuales tiene sección transversal rectangular de 30 cm x 40 cm, con una altura de 3 m y sus caras opuestas son todas paralelas.\n¿Cuántos m³ geométricos de hormigón son necesarios para la construcción de todas las columnas señaladas?",
+    "o": [
+      "0,36",
+      "0,43",
+      "1,44",
+      "4,32"
+    ],
     "g": "tco-r2017-22",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tco-2017-23",
@@ -434,12 +455,22 @@
     "a": "hormigon",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-construccion-tp/q/2017-28.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2017-28.webp"
+    ],
     "v": "ok",
     "s": "Se requiere construir una fundación corrida de hormigón sobre emplantillado, de altura total 80 cm y contra moldaje en ambas caras.\n¿Cuánto moldaje se requiere para 1 m lineal de esta fundación?",
-    "o": ["1 m", "2 m", "0,8 m2", "1,6 m2"],
+    "o": [
+      "1 m",
+      "2 m",
+      "0,8 m²",
+      "1,6 m²"
+    ],
     "g": "tco-r2017-28",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tco-2017-29",
@@ -745,17 +776,23 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-construccion-tp/q/2017-49.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2017-49.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
     "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a",
-      "requerimientos de usabilidad, manuales técnicos y normativa vigente. Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el",
-      "área de la salud. Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes",
-      "formas de tratamiento y disposición. Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
+      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
+      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
+      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
+      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
     ],
     "g": "tco-r2017-49",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tco-2017-50",
@@ -848,14 +885,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-construccion-tp/q/2017-56.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2017-56.webp"
+    ],
     "v": "ok",
     "s": "En los Planes y Programas de la Formación Diferenciada Técnico Profesional, ¿qué opción presenta correctamente los elementos que componen la estructura de un módulo de la especialidad?",
     "o": [
-      "Introducción del módulo, objetivos de aprendizaje, criterios de evaluación, perfil de Egreso y",
-      "bibliografía. Introducción del módulo, contexto laboral de la especialidad, criterios de evaluación, perfil de",
-      "egreso, y descripción de las menciones. Introducción del módulo, proyecto curricular, criterios de evaluación, planificaciones de aula y",
-      "estándares indicativos de desempeño. Introducción del módulo, aprendizaje esperado, criterios de evaluación, actividades de aprendizaje, actividades de evaluación, bibliografía y sitios web."
+      "Introducción del módulo, objetivos de aprendizaje, criterios de evaluación, perfil de Egreso y bibliografía.",
+      "Introducción del módulo, contexto laboral de la especialidad, criterios de evaluación, perfil de egreso, y descripción de las menciones.",
+      "Introducción del módulo, proyecto curricular, criterios de evaluación, planificaciones de aula y estándares indicativos de desempeño.",
+      "Introducción del módulo, aprendizaje esperado, criterios de evaluación, actividades de aprendizaje, actividades de evaluación, bibliografía y sitios web."
     ]
   },
   {
@@ -916,14 +955,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2017-60.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2017-60.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál es el propósito principal de los “Concursos de Fortalecimiento y Articulación de la Educación Técnico Profesional”, organizados por el Ministerio de Educación?",
     "o": [
       "Limitar la oferta de especialidades de los liceos a las necesidades del contexto.",
-      "Regular la tasa de titulación en los liceos técnicos-profesionales, para ajustarse a la oferta",
-      "laboral. Vincular el currículum de las especialidades con las necesidades de capital humano del sector",
-      "productivo. Promover la continuidad de estudios de los egresados de liceos técnicos profesionales en instituciones de educación superior."
+      "Regular la tasa de titulación en los liceos técnicos-profesionales, para ajustarse a la oferta laboral.",
+      "Vincular el currículum de las especialidades con las necesidades de capital humano del sector productivo.",
+      "Promover la continuidad de estudios de los egresados de liceos técnicos profesionales en instituciones de educación superior."
     ]
   },
   {
@@ -1016,19 +1057,26 @@
     "a": "hormigon",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-construccion-tp/q/2018-06.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2018-06.webp"
+    ],
     "v": "ok",
-    "s": "malla N° 4 = 25 % malla N° 10 = 22 % malla N° 40 = 16 % malla N° 200 = 11 % límite líquido = 45 % límite plástico = 30 % índice de plasticidad = 15 % Considerando la tabla de clasificación AASHTO que se presenta a continuación , ¿a qué tipo de suelo corresponde el resultado del tamizado?",
+    "s": "Malla N° 4 = 25 %\nMalla N° 10 = 22 %\nMalla N° 40 = 16 %\nMalla N° 200 = 11 %\nLímite líquido = 45 %\nLímite plástico = 30 %\nÍndice de plasticidad = 15 %\nConsiderando la tabla de clasificación AASHTO que se presenta a continuación, ¿a qué tipo de suelo corresponde el resultado del tamizado?",
     "o": [
       "Suelos limosos.",
       "Gravas y arenas.",
       "Suelos arcillosos.",
       "Gravas y arenas limosas y arcillosas."
     ],
-    "ie": ["/ecep/eb-construccion-tp/f/2018-06.webp"],
+    "ie": [
+      "/ecep/eb-construccion-tp/f/2018-06.webp"
+    ],
     "pre": "Se obtiene el siguiente resultado del tamizado de un suelo:",
     "g": "tco-r2018-06",
-    "rep": [2018, 2019]
+    "rep": [
+      2018,
+      2019
+    ]
   },
   {
     "id": "tco-2018-07",
@@ -1085,14 +1133,16 @@
     "a": "muestras",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-construccion-tp/q/2018-10.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2018-10.webp"
+    ],
     "v": "ok",
     "s": "Se requiere verificar la perpendicularidad de 2 ejes trazados en terreno. ¿Qué procedimiento permite una correcta verificación usando el método de la escuadra?",
     "o": [
-      "Se mide y marca sobre un eje 3 m, sobre el otro eje se marca 4 m y luego se mide la distancia",
-      "entre las marcas, que debe ser 5 m. Se mide y marca sobre un eje 3 m, sobre el otro eje se marca 5 m y luego se mide la distancia",
-      "entre las marcas, que debe ser 4 m. Se mide y marca sobre un eje 3 m, sobre el otro eje se marca 3 m y luego se mide la distancia",
-      "entre las marcas, que debe ser 6 m. Se mide y marca sobre un eje 4 m, sobre el otro eje se marca 4 m y luego se mide la distancia entre las marcas, que debe ser 5 m."
+      "Se mide y marca sobre un eje 3 m, sobre el otro eje se marca 4 m y luego se mide la distancia entre las marcas, que debe ser 5 m.",
+      "Se mide y marca sobre un eje 3 m, sobre el otro eje se marca 5 m y luego se mide la distancia entre las marcas, que debe ser 4 m.",
+      "Se mide y marca sobre un eje 3 m, sobre el otro eje se marca 3 m y luego se mide la distancia entre las marcas, que debe ser 6 m.",
+      "Se mide y marca sobre un eje 4 m, sobre el otro eje se marca 4 m y luego se mide la distancia entre las marcas, que debe ser 5 m."
     ]
   },
   {
@@ -1179,12 +1229,22 @@
     "a": "albanileria",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-construccion-tp/q/2018-16.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2018-16.webp"
+    ],
     "v": "ok",
-    "s": "De acuerdo con las especificaciones técnicas de un proyecto, se debe realizar un muro perimetral de albañilería confinada compuesta por ladrillos artesanales de 28,5 x 14 x 5 cm, posición a soga con mortero de pega en tendel y llaga de 2 cm.\n¿Cuántos ladrillos se necesitan para cubrir 1 m2 de muro, sin considerar pérdidas?",
-    "o": ["47", "50", "66", "71"],
+    "s": "De acuerdo con las especificaciones técnicas de un proyecto, se debe realizar un muro perimetral de albañilería confinada compuesta por ladrillos artesanales de 28,5 x 14 x 5 cm, posición a soga con mortero de pega en tendel y llaga de 2 cm.\n¿Cuántos ladrillos se necesitan para cubrir 1 m² de muro, sin considerar pérdidas?",
+    "o": [
+      "47",
+      "50",
+      "66",
+      "71"
+    ],
     "g": "tco-r2017-17",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tco-2018-17",
@@ -1254,7 +1314,7 @@
       "/ecep/eb-construccion-tp/q/2018-21.webp"
     ],
     "v": "ok",
-    "s": "Se requiere dosificar un hormigón de cono 7, tamaño máximo del árido 40 mm. La razón entre el agua y el cemento es 0,45 y la dosis de agua se indica en la siguiente tabla:\nDosis media tentativa de agua, para áridos chancados, l/m3 (asentamiento de cono, en cm)\n<t># Tamaño máximo | <2 | 3-5 | 6-9 | 10-12</t>\n<t>50 | 150 | 160 | 170 | 180</t>\n<t>40 | 155 | 165 | 175 | 185</t>\n<t>20 | 175 | 185 | 195 | 205</t>\nSegún la información anterior, ¿cuántos kilogramos de cemento se requieren para 1 m3 de hormigón?",
+    "s": "Se requiere dosificar un hormigón de cono 7, tamaño máximo del árido 40 mm. La razón entre el agua y el cemento es 0,45 y la dosis de agua se indica en la siguiente tabla:\nDosis media tentativa de agua, para áridos chancados, l/m³ (asentamiento de cono, en cm)\n<t># Tamaño máximo | <2 | 3-5 | 6-9 | 10-12</t>\n<t>50 | 150 | 160 | 170 | 180</t>\n<t>40 | 155 | 165 | 175 | 185</t>\n<t>20 | 175 | 185 | 195 | 205</t>\nSegún la información anterior, ¿cuántos kilogramos de cemento se requieren para 1 m³ de hormigón?",
     "o": [
       "79 kg",
       "257 kg",
@@ -1269,12 +1329,23 @@
     "a": "hormigon",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-construccion-tp/q/2018-22.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2018-22.webp"
+    ],
     "v": "ok",
-    "s": "Las especificaciones técnicas de un proyecto indican que se deben construir 12 columnas iguales de hormigón armado, cada una de las cuales tiene sección transversal rectangular de 30 cm x 40 cm, con una altura de 3 m y sus caras opuestas son todas paralelas.\n¿Cuántos m3 geométricos de hormigón son necesarios para la construcción de todas las columnas señaladas?",
-    "o": ["0,36", "0,43", "1,44", "4,32"],
+    "s": "Las especificaciones técnicas de un proyecto indican que se deben construir 12 columnas iguales de hormigón armado, cada una de las cuales tiene sección transversal rectangular de 30 cm x 40 cm, con una altura de 3 m y sus caras opuestas son todas paralelas.\n¿Cuántos m³ geométricos de hormigón son necesarios para la construcción de todas las columnas señaladas?",
+    "o": [
+      "0,36",
+      "0,43",
+      "1,44",
+      "4,32"
+    ],
     "g": "tco-r2017-22",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tco-2018-23",
@@ -1322,14 +1393,26 @@
     "a": "hormigon",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2018-25.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2018-25.webp"
+    ],
     "v": "ok",
     "s": "Considerando que la viga de la imagen tiene una longitud de 6,20 m, ¿cuál es la cubicación de la partida de moldajes para esta viga?",
-    "o": ["6,51 m2", "7,75 m2", "11,78 m2", "13,02 m2"],
-    "ie": ["/ecep/eb-construccion-tp/f/2018-25.webp"],
+    "o": [
+      "6,51 m²",
+      "7,75 m²",
+      "11,78 m²",
+      "13,02 m²"
+    ],
+    "ie": [
+      "/ecep/eb-construccion-tp/f/2018-25.webp"
+    ],
     "pre": "Observe la siguiente viga, con cotas expresadas en centímetros:",
     "g": "tco-r2018-25",
-    "rep": [2018, 2019]
+    "rep": [
+      2018,
+      2019
+    ]
   },
   {
     "id": "tco-2018-26",
@@ -1338,12 +1421,22 @@
     "a": "hormigon",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-construccion-tp/q/2018-26.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2018-26.webp"
+    ],
     "v": "ok",
     "s": "Se requiere construir una fundación corrida de hormigón sobre emplantillado, de altura total 80 cm y contra moldaje en ambas caras.\n¿Cuánto moldaje se requiere para 1 m lineal de esta fundación?",
-    "o": ["1 m", "2 m", "0,8 m2", "1,6 m2"],
+    "o": [
+      "1 m",
+      "2 m",
+      "0,8 m²",
+      "1,6 m²"
+    ],
     "g": "tco-r2017-28",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tco-2018-27",
@@ -1703,17 +1796,23 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-construccion-tp/q/2018-49.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2018-49.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
     "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a",
-      "requerimientos de usabilidad, manuales técnicos y normativa vigente. Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el",
-      "área de la salud. Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes",
-      "formas de tratamiento y disposición. Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
+      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
+      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
+      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
+      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
     ],
     "g": "tco-r2017-49",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tco-2018-50",
@@ -1722,14 +1821,16 @@
     "a": "genericas",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2018-50.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2018-50.webp"
+    ],
     "v": "ok",
     "s": "Considerando los principios de la ergonomía, ¿de qué manera se puede obtener una mayor producción y cuidar la salud de trabajadores y trabajadoras?",
     "o": [
       "Organizando insumos y materiales de trabajo y cumpliendo la extensión de la jornada laboral.",
-      "Disponiendo de manera correcta los desechos que se generan en la actividad productiva de la",
-      "empresa. Adaptando el diseño del espacio de trabajo a la actividad desarrollada y a las características",
-      "físicas de las personas. Mejorando las condiciones ambientales y equilibrando las demandas de las tareas, con las capacidades del trabajador."
+      "Disponiendo de manera correcta los desechos que se generan en la actividad productiva de la empresa.",
+      "Adaptando el diseño del espacio de trabajo a la actividad desarrollada y a las características físicas de las personas.",
+      "Mejorando las condiciones ambientales y equilibrando las demandas de las tareas, con las capacidades del trabajador."
     ]
   },
   {
@@ -1879,14 +1980,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-construccion-tp/q/2018-60.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2018-60.webp"
+    ],
     "v": "ok",
     "s": "Para realizar el análisis didáctico de un aprendizaje esperado, ¿qué elemento se debe identificar?",
     "o": [
       "El perfil de egreso.",
       "El contexto laboral.",
       "El sector productivo.",
-      "La competencia y sus dimensiones. Construcción"
+      "La competencia y sus dimensiones."
     ]
   },
   {
@@ -2050,11 +2153,20 @@
     "a": "carpinteria",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-construccion-tp/q/2019-10.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-10.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuántos m2 se requieren para la cubierta de la bodega de materiales?",
-    "o": ["33,44 m2", "64 m2", "64,66 m2", "66,88 m2"],
-    "ie": ["/ecep/eb-construccion-tp/f/2019-10.webp"],
+    "s": "¿Cuántos m² se requieren para la cubierta de la bodega de materiales?",
+    "o": [
+      "33,44 m²",
+      "64 m²",
+      "64,66 m²",
+      "66,88 m²"
+    ],
+    "ie": [
+      "/ecep/eb-construccion-tp/f/2019-10.webp"
+    ],
     "pre": "Observe el siguiente bosquejo de una bodega de materiales:"
   },
   {
@@ -2064,17 +2176,22 @@
     "a": "carpinteria",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2019-11.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-11.webp"
+    ],
     "v": "ok",
     "s": "En una obra de edificación se utilizará oxígeno, gas propano, butano y acetileno. Se deberá mantener un stock de cada producto para asegurar el proceso constructivo. Se cuenta con el lugar de acopio, pero se debe escoger la materialidad de la caseta en donde se almacenarán estos elementos.\n¿Cuál de las siguientes instalaciones cumple con las condiciones ambientales y de seguridad necesarias para el almacenamiento de estos materiales?",
     "o": [
-      "Una caseta con suelo natural correctamente apisonado, tres paredes de yeso cartón, una pared",
-      "de hormigón, techumbre con plancha de poliestireno, OSB y teja asfáltica. Una caseta con pavimento de radier de hormigón pobre, dos paredes de hormigón y una de",
-      "ladrillo, una pared de plancha de OSB y techumbre de planchas de OSB y fibrocemento. Una caseta con pavimento de radier confeccionado con hormigón pobre, dos paredes de",
-      "tabiquería yeso cartón, dos paredes de reja con malla electrosoldada y techumbre con plancha de poliestireno, OSB y zinc. Una caseta con pavimento de plancha de OSB sobre pilotes, dos paredes de ladrillo, dos paredes de acero de container y techumbre de planchas de OSB y zinc."
+      "Una caseta con suelo natural correctamente apisonado, tres paredes de yeso cartón, una pared de hormigón, techumbre con plancha de poliestireno, OSB y teja asfáltica.",
+      "Una caseta con pavimento de radier de hormigón pobre, dos paredes de hormigón y una de ladrillo, una pared de plancha de OSB y techumbre de planchas de OSB y fibrocemento.",
+      "Una caseta con pavimento de radier confeccionado con hormigón pobre, dos paredes de tabiquería yeso cartón, dos paredes de reja con malla electrosoldada y techumbre con plancha de poliestireno, OSB y zinc.",
+      "Una caseta con pavimento de plancha de OSB sobre pilotes, dos paredes de ladrillo, dos paredes de acero de container y techumbre de planchas de OSB y zinc."
     ],
     "g": "tco-r2019-11",
-    "rep": [2019, 2020]
+    "rep": [
+      2019,
+      2020
+    ]
   },
   {
     "id": "tco-2019-12",
@@ -2087,7 +2204,7 @@
       "/ecep/eb-construccion-tp/q/2019-12.webp"
     ],
     "v": "ok",
-    "s": "Una obra de construcción tiene 1 575 m2 totales, con riesgo de fuego clase B, para lo cual la normativa chilena recomienda un potencial de extinción mínimo de 10 A.\nDe acuerdo con la siguiente tabla y los antecedentes expuestos, ¿cuál es el mínimo de extintores que se debiesen tener en obra?\n<t># Superficie de cubrimiento máxima por extintor (m2) | Potencial de extinción mínimo | Distancia máxima de traslado del extintor (m)</t>\n<t>150 | 4 A | 9</t>\n<t>225 | 6 A | 11</t>\n<t>375 | 10 A | 13</t>\n<t>420 | 20 A | 15</t>",
+    "s": "Una obra de construcción tiene 1 575 m² totales, con riesgo de fuego clase B, para lo cual la normativa chilena recomienda un potencial de extinción mínimo de 10 A.\nDe acuerdo con la siguiente tabla y los antecedentes expuestos, ¿cuál es el mínimo de extintores que se debiesen tener en obra?\n<t># Superficie de cubrimiento máxima por extintor (m²) | Potencial de extinción mínimo | Distancia máxima de traslado del extintor (m)</t>\n<t>150 | 4 A | 9</t>\n<t>225 | 6 A | 11</t>\n<t>375 | 10 A | 13</t>\n<t>420 | 20 A | 15</t>",
     "o": [
       "3",
       "4",
@@ -2142,12 +2259,22 @@
     "a": "albanileria",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-construccion-tp/q/2019-15.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-15.webp"
+    ],
     "v": "ok",
-    "s": "Considerando un ladrillo de 6 cm x 14 cm x 29 cm y cantería de 2 cm, ¿cuántos litros de mortero de pega son necesarios para 1 m2 de muro con aparejo de pandereta?",
-    "o": ["0,54 L", "11,34 L", "42,48 L", "100,80 L"],
+    "s": "Considerando un ladrillo de 6 cm x 14 cm x 29 cm y cantería de 2 cm, ¿cuántos litros de mortero de pega son necesarios para 1 m² de muro con aparejo de pandereta?",
+    "o": [
+      "0,54 L",
+      "11,34 L",
+      "42,48 L",
+      "100,80 L"
+    ],
     "g": "tco-r2019-15",
-    "rep": [2019, 2020]
+    "rep": [
+      2019,
+      2020
+    ]
   },
   {
     "id": "tco-2019-16",
@@ -2156,10 +2283,17 @@
     "a": "albanileria",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-construccion-tp/q/2019-16.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-16.webp"
+    ],
     "v": "ok",
-    "s": "De acuerdo con las especificaciones técnicas de un proyecto, se debe realizar un muro perimetral de albañilería confinada compuesta por ladrillos artesanales de 28,5 cm x 14 cm x 5 cm, posición a soga con mortero de pega en tendel y llaga de 2 cm.\n¿Cuántos ladrillos se necesitan para cubrir 1 m2 de muro, sin considerar pérdidas?",
-    "o": ["47", "50", "66", "71"]
+    "s": "De acuerdo con las especificaciones técnicas de un proyecto, se debe realizar un muro perimetral de albañilería confinada compuesta por ladrillos artesanales de 28,5 cm x 14 cm x 5 cm, posición a soga con mortero de pega en tendel y llaga de 2 cm.\n¿Cuántos ladrillos se necesitan para cubrir 1 m² de muro, sin considerar pérdidas?",
+    "o": [
+      "47",
+      "50",
+      "66",
+      "71"
+    ]
   },
   {
     "id": "tco-2019-17",
@@ -2168,11 +2302,20 @@
     "a": "albanileria",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-construccion-tp/q/2019-17.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-17.webp"
+    ],
     "v": "ok",
-    "s": "El descuento de vanos de muros de ladrillos es el siguiente:\nSuperficie del vano m2 Descuento vano sin Descuento vano con pilar de H.A. % pilar de H.A. % <1,5 0 50 >1,5 y <3,0 50 75 >3,0 100 100 Considerando la tabla de descuento de vano, ¿cuál es la superficie de albañilería que se utilizará para la construcción del muro?",
-    "o": ["9,87 m2", "10,02 m2", "11,43 m2", "11,64 m2"],
-    "ie": ["/ecep/eb-construccion-tp/f/2019-17.webp"],
+    "s": "El descuento de vanos de muros de ladrillos es el siguiente:\n<t># Superficie del vano m² | Descuento vano sin pilar de H.A. % | Descuento vano con pilar de H.A. %</t>\n<t><1,5 | 0 | 50</t>\n<t>>1,5 y <3,0 | 50 | 75</t>\n<t>>3,0 | 100 | 100</t>\nConsiderando la tabla de descuento de vano, ¿cuál es la superficie de albañilería que se utilizará para la construcción del muro?",
+    "o": [
+      "9,87 m²",
+      "10,02 m²",
+      "11,43 m²",
+      "11,64 m²"
+    ],
+    "ie": [
+      "/ecep/eb-construccion-tp/f/2019-17.webp"
+    ],
     "pre": "Se requiere construir el siguiente muro de albañilería armada con ladrillos Titán de 29 cm x 14 cm x 7 cm:"
   },
   {
@@ -2227,7 +2370,7 @@
       "/ecep/eb-construccion-tp/q/2019-21.webp"
     ],
     "v": "ok",
-    "s": "Se requiere dosificar un hormigón de cono 7, tamaño máximo del árido 40 mm. La razón entre el agua y el cemento es 0,45 y la dosis de agua se indica en la siguiente tabla:\nDosis media tentativa de agua, para áridos chancados, l/m3 (asentamiento de cono, en cm)\n<t># Tamaño máximo | <2 | 3-5 | 6-9 | 10-12</t>\n<t>50 | 150 | 160 | 170 | 180</t>\n<t>40 | 155 | 165 | 175 | 185</t>\n<t>20 | 175 | 185 | 195 | 205</t>\nSegún la información anterior, ¿cuántos kg de cemento se requieren para 1 m3 de hormigón?",
+    "s": "Se requiere dosificar un hormigón de cono 7, tamaño máximo del árido 40 mm. La razón entre el agua y el cemento es 0,45 y la dosis de agua se indica en la siguiente tabla:\nDosis media tentativa de agua, para áridos chancados, l/m³ (asentamiento de cono, en cm)\n<t># Tamaño máximo | <2 | 3-5 | 6-9 | 10-12</t>\n<t>50 | 150 | 160 | 170 | 180</t>\n<t>40 | 155 | 165 | 175 | 185</t>\n<t>20 | 175 | 185 | 195 | 205</t>\nSegún la información anterior, ¿cuántos kg de cemento se requieren para 1 m³ de hormigón?",
     "o": [
       "79 kg",
       "257 kg",
@@ -2242,12 +2385,23 @@
     "a": "hormigon",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-construccion-tp/q/2019-22.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-22.webp"
+    ],
     "v": "ok",
-    "s": "Las especificaciones técnicas de un proyecto indican que se deben construir 12 columnas iguales de hormigón armado, cada una de las cuales tiene sección transversal rectangular de 30 cm x 40 cm, con una altura de 3 m y sus caras opuestas son todas paralelas.\n¿Cuántos m3 geométricos de hormigón son necesarios para la construcción de todas las columnas señaladas?",
-    "o": ["0,36", "0,43", "1,44", "4,32"],
+    "s": "Las especificaciones técnicas de un proyecto indican que se deben construir 12 columnas iguales de hormigón armado, cada una de las cuales tiene sección transversal rectangular de 30 cm x 40 cm, con una altura de 3 m y sus caras opuestas son todas paralelas.\n¿Cuántos m³ geométricos de hormigón son necesarios para la construcción de todas las columnas señaladas?",
+    "o": [
+      "0,36",
+      "0,43",
+      "1,44",
+      "4,32"
+    ],
     "g": "tco-r2017-22",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tco-2019-23",
@@ -2295,17 +2449,22 @@
     "a": "hormigon",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-construccion-tp/q/2019-25.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-25.webp"
+    ],
     "v": "ok",
-    "s": "Se confeccionará un radier de hormigón de 25 m x 6 m x 0,12 m. Para ello, se utilizarán las siguientes dosificaciones:\nCemento: 250 kg/m3\nGrava: 0,78 m3\nArena: 0,48 m3\nConsiderando que cada saco de cemento contiene 25 kg, ¿cuál es la cantidad de sacos de cemento, volumen de grava y volumen de arena que se requiere?",
+    "s": "Se confeccionará un radier de hormigón de 25 m x 6 m x 0,12 m. Para ello, se utilizarán las siguientes dosificaciones:\nCemento: 250 kg/m³\nGrava: 0,78 m³\nArena: 0,48 m³\nConsiderando que cada saco de cemento contiene 25 kg, ¿cuál es la cantidad de sacos de cemento, volumen de grava y volumen de arena que se requiere?",
     "o": [
-      "18 sacos de cemento, 1,404 m3 de grava y 0,86 m3 de arena.",
-      "18 sacos de cemento, 14,04 m3 de grava y 8,64 m3 de arena.",
-      "180 sacos de cemento, 1,404 m3 de grava y 0,86 m3 de arena.",
-      "180 sacos de cemento, 14,04 m3 de grava y 8,64 m3 de arena."
+      "18 sacos de cemento, 1,404 m³ de grava y 0,86 m³ de arena.",
+      "18 sacos de cemento, 14,04 m³ de grava y 8,64 m³ de arena.",
+      "180 sacos de cemento, 1,404 m³ de grava y 0,86 m³ de arena.",
+      "180 sacos de cemento, 14,04 m³ de grava y 8,64 m³ de arena."
     ],
     "g": "tco-r2019-25",
-    "rep": [2019, 2020]
+    "rep": [
+      2019,
+      2020
+    ]
   },
   {
     "id": "tco-2019-26",
@@ -2314,14 +2473,26 @@
     "a": "hormigon",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2019-26.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-26.webp"
+    ],
     "v": "ok",
-    "s": "Se han cubicado 58,6 m de largo de excavación y se contempla moldaje de acuerdo con la siguiente tabla:\nAltura de la fundación Aumento del ancho de la excavación\nHasta 0,5 m 0,20 m a cada lado\nHasta 1,0 m 0,40 m a cada lado\nHasta 1,5 m 0,50 m a cada lado\nHasta 2,5 m 0,70 m a cada lado\nSuperior a 2,5 m 0,80 m a cada lado\nConsiderando la información anterior, ¿cuál es el volumen a excavar para la fundación?",
-    "o": ["35,16 m3", "42,19 m3", "52,74 m3", "63,28 m3"],
-    "ie": ["/ecep/eb-construccion-tp/f/2019-26.webp"],
+    "s": "Se han cubicado 58,6 m de largo de excavación y se contempla moldaje de acuerdo con la siguiente tabla:\n<t># Altura de la fundación | Aumento del ancho de la excavación</t>\n<t>Hasta 0,5 m | 0,20 m a cada lado</t>\n<t>Hasta 1,0 m | 0,40 m a cada lado</t>\n<t>Hasta 1,5 m | 0,50 m a cada lado</t>\n<t>Hasta 2,5 m | 0,70 m a cada lado</t>\n<t>Superior a 2,5 m | 0,80 m a cada lado</t>\nConsiderando la información anterior, ¿cuál es el volumen a excavar para la fundación?",
+    "o": [
+      "35,16 m³",
+      "42,19 m³",
+      "52,74 m³",
+      "63,28 m³"
+    ],
+    "ie": [
+      "/ecep/eb-construccion-tp/f/2019-26.webp"
+    ],
     "pre": "Observe el siguiente plano de una fundación que llevará moldaje:",
     "g": "tco-r2019-26",
-    "rep": [2019, 2020]
+    "rep": [
+      2019,
+      2020
+    ]
   },
   {
     "id": "tco-2019-27",
@@ -2351,14 +2522,26 @@
     "a": "hormigon",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2019-28.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-28.webp"
+    ],
     "v": "ok",
     "s": "Considerando que la viga de la imagen tiene una longitud de 6,20 m, ¿cuál es la cubicación de la partida de moldajes para esta viga?",
-    "o": ["6,51 m2", "7,75 m2", "11,78 m2", "13,02 m2"],
-    "ie": ["/ecep/eb-construccion-tp/f/2019-28.webp"],
+    "o": [
+      "6,51 m²",
+      "7,75 m²",
+      "11,78 m²",
+      "13,02 m²"
+    ],
+    "ie": [
+      "/ecep/eb-construccion-tp/f/2019-28.webp"
+    ],
     "pre": "Observe la siguiente viga, con cotas expresadas en centímetros:",
     "g": "tco-r2018-25",
-    "rep": [2018, 2019]
+    "rep": [
+      2018,
+      2019
+    ]
   },
   {
     "id": "tco-2019-29",
@@ -2396,14 +2579,26 @@
     "a": "faenas_seguridad",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-construccion-tp/q/2019-31.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-31.webp"
+    ],
     "v": "ok",
-    "s": "Para la impermeabilización del piso del camarín señalado en el croquis anterior, se requiere una pintura asfáltica impermeable con una aplicación de 2 manos.\nLa información del catálogo del proveedor del material indica:\nFormato de venta: tineta de 16 L.\nRendimiento: 0,25 L/m2 por mano.\nDe acuerdo con las especificaciones técnicas señaladas, ¿cuántas tinetas de pintura asfáltica impermeable se deben comprar para la ejecución de este trabajo?",
-    "o": ["2 tinetas.", "3 tinetas.", "4 tinetas.", "6 tinetas."],
-    "ie": ["/ecep/eb-construccion-tp/f/2019-31.webp"],
+    "s": "Para la impermeabilización del piso del camarín señalado en el croquis anterior, se requiere una pintura asfáltica impermeable con una aplicación de 2 manos.\nLa información del catálogo del proveedor del material indica:\nFormato de venta: tineta de 16 L.\nRendimiento: 0,25 L/m² por mano.\nDe acuerdo con las especificaciones técnicas señaladas, ¿cuántas tinetas de pintura asfáltica impermeable se deben comprar para la ejecución de este trabajo?",
+    "o": [
+      "2 tinetas.",
+      "3 tinetas.",
+      "4 tinetas.",
+      "6 tinetas."
+    ],
+    "ie": [
+      "/ecep/eb-construccion-tp/f/2019-31.webp"
+    ],
     "pre": "Lea el siguiente extracto de especificaciones técnicas:",
     "g": "tco-r2019-31",
-    "rep": [2019, 2020]
+    "rep": [
+      2019,
+      2020
+    ]
   },
   {
     "id": "tco-2019-32",
@@ -2549,10 +2744,17 @@
     "a": "muebles",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2019-41.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-41.webp"
+    ],
     "v": "ok",
-    "s": "Se instalará una puerta de acceso de dimensiones 2,10 m de alto y 0,80 m de ancho. El marco será de raulí de 2” x 7” .\nConsiderando la información anterior, ¿cuántas pulgadas madereras teóricas se requieren para el marco?",
-    "o": ["1,40”", "1,94”", "2,02”", "2,28”"]
+    "s": "Se instalará una puerta de acceso de dimensiones 2,10 m de alto y 0,80 m de ancho. El marco será de raulí de 2” x 7”.\nConsiderando la información anterior, ¿cuántas pulgadas madereras teóricas se requieren para el marco?",
+    "o": [
+      "1,40”",
+      "1,94”",
+      "2,02”",
+      "2,28”"
+    ]
   },
   {
     "id": "tco-2019-42",
@@ -2642,17 +2844,22 @@
     "a": "genericas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-construccion-tp/q/2019-47.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-47.webp"
+    ],
     "v": "ok",
     "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
     "o": [
-      "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de",
-      "residuo. Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de",
-      "recolección municipal de basura. Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro",
-      "para residuos inorgánicos. Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
+      "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
+      "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
+      "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
+      "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
     ],
     "g": "tco-r2019-47",
-    "rep": [2019, 2020]
+    "rep": [
+      2019,
+      2020
+    ]
   },
   {
     "id": "tco-2019-48",
@@ -2661,14 +2868,16 @@
     "a": "genericas",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-construccion-tp/q/2019-48.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-48.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de los siguientes Objetivos de Aprendizaje responde en su formulación a un enfoque en competencias laborales?",
     "o": [
-      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y",
-      "semi-industriales para confeccionar prendas de vestir. Aplicar técnicas de alimentación y pesaje en planteles pecuarios con fines productivos, según la",
-      "especie, el sistema y el destino de la producción. Realizar mantenimiento básico, limpieza, lubricado y reemplazo de elementos fungibles, a",
-      "diferentes tipos de máquinas de impresión y postimpresión. Mantener las condiciones higiénicas y de funcionamiento de la infraestructura, utensilios y equipos manuales, mecánicos, eléctricos y electrónicos utilizados en la elaboración gastronómica."
+      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y semi-industriales para confeccionar prendas de vestir.",
+      "Aplicar técnicas de alimentación y pesaje en planteles pecuarios con fines productivos, según la especie, el sistema y el destino de la producción.",
+      "Realizar mantenimiento básico, limpieza, lubricado y reemplazo de elementos fungibles, a diferentes tipos de máquinas de impresión y postimpresión.",
+      "Mantener las condiciones higiénicas y de funcionamiento de la infraestructura, utensilios y equipos manuales, mecánicos, eléctricos y electrónicos utilizados en la elaboración gastronómica."
     ]
   },
   {
@@ -2678,17 +2887,23 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-construccion-tp/q/2019-49.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-49.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
     "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a",
-      "requerimientos de usabilidad, manuales técnicos y normativa vigente. Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el",
-      "área de la salud. Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes",
-      "formas de tratamiento y disposición. Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
+      "Realiza mantención de una estación monousuario para potenciar su rendimiento, de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
+      "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
+      "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
+      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
     ],
     "g": "tco-r2017-49",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tco-2019-50",
@@ -2728,13 +2943,15 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-construccion-tp/q/2019-52.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-52.webp"
+    ],
     "v": "ok",
     "s": "De acuerdo con las bases curriculares de la Formación Diferenciada Técnico Profesional, ¿qué elemento deben contener los objetivos de aprendizaje que configuran el perfil de egreso de cada especialidad?",
     "o": [
       "Los criterios de evaluación para medir las competencias técnicas.",
-      "Las competencias genéricas requeridas para el mundo laboral y las técnicas propias de la",
-      "especialidad. Los procedimientos para lograr competencias y los medios de verificación que lo demuestran.",
+      "Las competencias genéricas requeridas para el mundo laboral y las técnicas propias de la especialidad.",
+      "Los procedimientos para lograr competencias y los medios de verificación que lo demuestran.",
       "Los conocimientos y capacidades que debe tener un(a) estudiante de una determinada especialidad."
     ]
   },
@@ -2745,14 +2962,16 @@
     "a": "genericas",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-construccion-tp/q/2019-53.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-53.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de las siguientes opciones presenta un beneficio de la contextualización didáctica para el proceso de aprendizaje de los estudiantes?",
     "o": [
       "Permite establecer un marco temporal mínimo necesario para el logro de los aprendizajes.",
-      "Permite transformar los programas de estudios a unidades significativas de los procesos de",
-      "enseñanza-aprendizaje. Permite complementar los programas de estudios de acuerdo al requerimiento del entorno del",
-      "establecimiento educativo. Permite adaptar aprendizajes esperados y criterios de evaluación en función de las características socioeducativas de los estudiantes."
+      "Permite transformar los programas de estudios a unidades significativas de los procesos de enseñanza-aprendizaje.",
+      "Permite complementar los programas de estudios de acuerdo al requerimiento del entorno del establecimiento educativo.",
+      "Permite adaptar aprendizajes esperados y criterios de evaluación en función de las características socioeducativas de los estudiantes."
     ]
   },
   {
@@ -2796,14 +3015,16 @@
     "a": "genericas",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2019-56.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-56.webp"
+    ],
     "v": "ok",
     "s": "En el año 2001 se instauró el Plan Integral de Seguridad Escolar.\n¿Cuáles fueron los elementos de mejora introducidos en el Plan Integral de Seguridad Escolar, respecto de planes anteriores?",
     "o": [
       "Otorga responsabilidad de los procedimientos a los profesores de Educación Física.",
-      "Entrega atribuciones a los directores de complejos educacionales para tomar decisiones en",
-      "situaciones de crisis. Permite formular planes y programas de prevención, de acuerdo a las distintas realidades de",
-      "cada establecimiento educacional. Se incluyen pautas y protocolos comunes a todos los establecimientos educacionales, independiente de las zonas geográficas en que se encuentren."
+      "Entrega atribuciones a los directores de complejos educacionales para tomar decisiones en situaciones de crisis.",
+      "Permite formular planes y programas de prevención, de acuerdo a las distintas realidades de cada establecimiento educacional.",
+      "Se incluyen pautas y protocolos comunes a todos los establecimientos educacionales, independiente de las zonas geográficas en que se encuentren."
     ]
   },
   {
@@ -2864,14 +3085,16 @@
     "a": "genericas",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-construccion-tp/q/2019-60.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2019-60.webp"
+    ],
     "v": "ok",
     "s": "En un liceo, la profesora solicita a los estudiantes que realicen una investigación bibliográfica con fuentes digitales y actualizadas. Los y las estudiantes deben señalar la fuente, según las indicaciones de la profesora.\n¿Qué indicaciones debe dar la docente para que los y las estudiantes resguarden la validez de la fuente seleccionada?",
     "o": [
       "La fuente debe provenir de redes sociales con autor conocido.",
       "La fuente debe ser de páginas web visitadas por un alto número de usuarios.",
       "La fuente debe ser de páginas web internacionales y preferentemente en inglés.",
-      "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet. Construcción 11 A B C D 36 A B C D 12 A B C D 37 A B C D 13 A B C D 38 A B C D Rut 14 A B C D 39 A B C D 15 A B C D 40 A B C D 16 A B C D 41 A B C D 0 0 0 0 0 0 0 0 0 17 A B C D 42 A B C D 1 1 1 1 1 1 1 1 1 2 2 2 2 2 2 2 2 2 18 A B C D 43 A B C D 3 3 3 3 3 3 3 3 3 19 A B C D 44 A B C D 4 4 4 4 4 4 4 4 4 20 A B C D 45 A B C D 5 5 5 5 5 5 5 5 5 21 A B C D 46 A B C D D 6 6 6 6 6 6 6 6 6 7 7 7 7 7 7 7 7 7 22 A B C D 47 A B C D 8 8 8 8 8 8 8 8 8 23 A B C D 48 A B C D 9 9 9 9 9 9 9 9 9 24 A B C D 49 A B C D K A B D A B C D 25 C 50 1 A B C D 26 A B C D 51 A B C D 2 A B C D 27 A B C D 52 A B C D 3 A B C D 28 A B C D 53 A B C D 4 A B C D 29 A B C D 54 A B C D 5 A B C D 30 A B C D 55 A B C D 6 A B C D 31 A B C D 56 A B C D 7 A B C D 32 A B C D 57 A B C D 8 A B C D 33 A B C D 58 A B C D 9 A B C D 34 A B C D 59 A B C D 10 A B C D 35 A B C D 60 A B C D"
+      "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet."
     ]
   },
   {
@@ -2964,7 +3187,9 @@
     "a": "muestras",
     "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-construccion-tp/q/2020-06.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2020-06.webp"
+    ],
     "v": "ok"
   },
   {
@@ -2974,11 +3199,20 @@
     "a": "faenas_seguridad",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2020-07.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2020-07.webp"
+    ],
     "v": "ok",
-    "s": "En una instalación de faenas se está construyendo el comedor para los trabajadores de acuerdo con el siguiente croquis:\nSi el radier tiene un espesor de 12 cm, ¿cuántos m3 de hormigón geométricos se utilizarán para construirlo?",
-    "o": ["3,24 m3", "13,52 m3", "19,44 m3", "39,00 m3"],
-    "ie": ["/ecep/eb-construccion-tp/f/2020-07.webp"]
+    "s": "En una instalación de faenas se está construyendo el comedor para los trabajadores de acuerdo con el siguiente croquis:\nSi el radier tiene un espesor de 12 cm, ¿cuántos m³ de hormigón geométricos se utilizarán para construirlo?",
+    "o": [
+      "3,24 m³",
+      "13,52 m³",
+      "19,44 m³",
+      "39,00 m³"
+    ],
+    "ie": [
+      "/ecep/eb-construccion-tp/f/2020-07.webp"
+    ]
   },
   {
     "id": "tco-2020-08",
@@ -3033,17 +3267,22 @@
     "a": "carpinteria",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2020-11.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2020-11.webp"
+    ],
     "v": "ok",
     "s": "En una obra de edificación se utilizará oxígeno, gas propano, butano y acetileno. Se deberá mantener un stock de cada producto para asegurar el proceso constructivo. Se cuenta con el lugar de acopio, pero se debe escoger la materialidad de la caseta en donde se almacenarán estos elementos.\n¿Cuál de las siguientes instalaciones cumple con las condiciones ambientales y de seguridad necesarias para el almacenamiento de estos materiales?",
     "o": [
-      "Una caseta con suelo natural correctamente apisonado, tres paredes de yeso cartón, una pared",
-      "de hormigón, techumbre con plancha de poliestireno, OSB y teja asfáltica. Una caseta con pavimento de radier de hormigón pobre, dos paredes de hormigón y una de",
-      "ladrillo, una pared de plancha de OSB y techumbre de planchas de OSB y fibrocemento. Una caseta con pavimento de radier confeccionado con hormigón pobre, dos paredes de",
-      "tabiquería yeso cartón, dos paredes de reja con malla electrosoldada y techumbre con plancha de poliestireno, OSB y zinc. Una caseta con pavimento de plancha de OSB sobre pilotes, dos paredes de ladrillo, dos paredes de acero de container y techumbre de planchas de OSB y zinc."
+      "Una caseta con suelo natural correctamente apisonado, tres paredes de yeso cartón, una pared de hormigón, techumbre con plancha de poliestireno, OSB y teja asfáltica.",
+      "Una caseta con pavimento de radier de hormigón pobre, dos paredes de hormigón y una de ladrillo, una pared de plancha de OSB y techumbre de planchas de OSB y fibrocemento.",
+      "Una caseta con pavimento de radier confeccionado con hormigón pobre, dos paredes de tabiquería yeso cartón, dos paredes de reja con malla electrosoldada y techumbre con plancha de poliestireno, OSB y zinc.",
+      "Una caseta con pavimento de plancha de OSB sobre pilotes, dos paredes de ladrillo, dos paredes de acero de container y techumbre de planchas de OSB y zinc."
     ],
     "g": "tco-r2019-11",
-    "rep": [2019, 2020]
+    "rep": [
+      2019,
+      2020
+    ]
   },
   {
     "id": "tco-2020-12",
@@ -3052,11 +3291,13 @@
     "a": "carpinteria",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2020-12.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2020-12.webp"
+    ],
     "v": "ok",
-    "s": "Lea las siguientes especificaciones técnicas para la construcción de una oficina en una instalación de faenas:\nLos tabiques estructurales serán de madera pino bruto seco de 2”x 4”, los pies derechos se ubicarán cada 0,8 m y las cadenetas cada 0,4 m. Como revestimiento interior se utilizarán planchas de yeso-cartón de 15 mm.\nConsiderando las especificaciones técnicas del tabique, ¿qué error se advierte en las especificaciones técnicas presentadas?",
+    "s": "Lea las siguientes especificaciones técnicas para la construcción de una oficina en una instalación de faenas:\nLos tabiques estructurales serán de madera pino bruto seco de 2” x 4”, los pies derechos se ubicarán cada 0,8 m y las cadenetas cada 0,4 m. Como revestimiento interior se utilizarán planchas de yeso-cartón de 15 mm.\nConsiderando las especificaciones técnicas del tabique, ¿qué error se advierte en las especificaciones técnicas presentadas?",
     "o": [
-      "Utilización de pino seco bruto 2” x 4” .",
+      "Utilización de pino seco bruto 2” x 4”.",
       "Ubicación de las cadenetas cada 0,4 m.",
       "Ubicación de los pies derechos cada 0,8 m.",
       "Utilización de yeso-cartón de 15 mm como revestimiento."
@@ -3128,12 +3369,22 @@
     "a": "albanileria",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-construccion-tp/q/2020-16.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2020-16.webp"
+    ],
     "v": "ok",
-    "s": "Considerando un ladrillo de 6 cm x 14 cm x 29 cm y cantería de 2 cm, ¿cuántos litros de mortero de pega son necesarios para 1 m2 de muro con aparejo de pandereta?",
-    "o": ["0,54 L", "11,34 L", "42,48 L", "100,80 L"],
+    "s": "Considerando un ladrillo de 6 cm x 14 cm x 29 cm y cantería de 2 cm, ¿cuántos litros de mortero de pega son necesarios para 1 m² de muro con aparejo de pandereta?",
+    "o": [
+      "0,54 L",
+      "11,34 L",
+      "42,48 L",
+      "100,80 L"
+    ],
     "g": "tco-r2019-15",
-    "rep": [2019, 2020]
+    "rep": [
+      2019,
+      2020
+    ]
   },
   {
     "id": "tco-2020-17",
@@ -3154,7 +3405,9 @@
     "a": "albanileria",
     "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2020-18.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2020-18.webp"
+    ],
     "v": "ok"
   },
   {
@@ -3193,7 +3446,9 @@
     "a": "hormigon",
     "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2020-21.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2020-21.webp"
+    ],
     "v": "ok"
   },
   {
@@ -3242,11 +3497,20 @@
     "a": "hormigon",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-construccion-tp/q/2020-24.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2020-24.webp"
+    ],
     "v": "ok",
-    "s": "Considerando el plano anterior, ¿cuántos m2 son necesarios para confeccionar los moldajes para la cadena de fundación completa?",
-    "o": ["36,80 m2", "38,60 m2", "73,60 m2", "77,20 m2"],
-    "ie": ["/ecep/eb-construccion-tp/f/2020-24.webp"],
+    "s": "Considerando el plano anterior, ¿cuántos m² son necesarios para confeccionar los moldajes para la cadena de fundación completa?",
+    "o": [
+      "36,80 m²",
+      "38,60 m²",
+      "73,60 m²",
+      "77,20 m²"
+    ],
+    "ie": [
+      "/ecep/eb-construccion-tp/f/2020-24.webp"
+    ],
     "pre": "Observe el siguiente plano de una fundación:"
   },
   {
@@ -3256,17 +3520,22 @@
     "a": "hormigon",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-construccion-tp/q/2020-25.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2020-25.webp"
+    ],
     "v": "ok",
-    "s": "Se confeccionará un radier de hormigón de 25 m x 6 m x 0,12 m. Para ello, se utilizarán las siguientes dosificaciones:\nCemento: 250 kg/m3\nGrava: 0,78 m3\nArena: 0,48 m3\nConsiderando que cada saco de cemento contiene 25 kg, ¿cuál es la cantidad de sacos de cemento, volumen de grava y volumen de arena que se requiere?",
+    "s": "Se confeccionará un radier de hormigón de 25 m x 6 m x 0,12 m. Para ello, se utilizarán las siguientes dosificaciones:\nCemento: 250 kg/m³\nGrava: 0,78 m³\nArena: 0,48 m³\nConsiderando que cada saco de cemento contiene 25 kg, ¿cuál es la cantidad de sacos de cemento, volumen de grava y volumen de arena que se requiere?",
     "o": [
-      "18 sacos de cemento, 1,404 m3 de grava y 0,86 m3 de arena.",
-      "18 sacos de cemento, 14,04 m3 de grava y 8,64 m3 de arena.",
-      "180 sacos de cemento, 1,404 m3 de grava y 0,86 m3 de arena.",
-      "180 sacos de cemento, 14,04 m3 de grava y 8,64 m3 de arena."
+      "18 sacos de cemento, 1,404 m³ de grava y 0,86 m³ de arena.",
+      "18 sacos de cemento, 14,04 m³ de grava y 8,64 m³ de arena.",
+      "180 sacos de cemento, 1,404 m³ de grava y 0,86 m³ de arena.",
+      "180 sacos de cemento, 14,04 m³ de grava y 8,64 m³ de arena."
     ],
     "g": "tco-r2019-25",
-    "rep": [2019, 2020]
+    "rep": [
+      2019,
+      2020
+    ]
   },
   {
     "id": "tco-2020-26",
@@ -3275,14 +3544,26 @@
     "a": "hormigon",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2020-26.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2020-26.webp"
+    ],
     "v": "ok",
-    "s": "Se han cubicado 58,6 m de largo de excavación y se contempla moldaje de acuerdo con la siguiente tabla:\nAltura de la fundación Aumento del ancho de la excavación\nHasta 0,5 m 0,20 m a cada lado\nHasta 1,0 m 0,40 m a cada lado\nHasta 1,5 m 0,50 m a cada lado\nHasta 2,5 m 0,70 m a cada lado\nSuperior a 2,5 m 0,80 m a cada lado\nConsiderando la información anterior, ¿cuál es el volumen a excavar para la fundación?",
-    "o": ["35,16 m3", "42,19 m3", "52,74 m3", "63,28 m3"],
-    "ie": ["/ecep/eb-construccion-tp/f/2020-26.webp"],
+    "s": "Se han cubicado 58,6 m de largo de excavación y se contempla moldaje de acuerdo con la siguiente tabla:\n<t># Altura de la fundación | Aumento del ancho de la excavación</t>\n<t>Hasta 0,5 m | 0,20 m a cada lado</t>\n<t>Hasta 1,0 m | 0,40 m a cada lado</t>\n<t>Hasta 1,5 m | 0,50 m a cada lado</t>\n<t>Hasta 2,5 m | 0,70 m a cada lado</t>\n<t>Superior a 2,5 m | 0,80 m a cada lado</t>\nConsiderando la información anterior, ¿cuál es el volumen a excavar para la fundación?",
+    "o": [
+      "35,16 m³",
+      "42,19 m³",
+      "52,74 m³",
+      "63,28 m³"
+    ],
+    "ie": [
+      "/ecep/eb-construccion-tp/f/2020-26.webp"
+    ],
     "pre": "Observe el siguiente plano de una fundación que llevará moldaje:",
     "g": "tco-r2019-26",
-    "rep": [2019, 2020]
+    "rep": [
+      2019,
+      2020
+    ]
   },
   {
     "id": "tco-2020-27",
@@ -3352,14 +3633,26 @@
     "a": "faenas_seguridad",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-construccion-tp/q/2020-31.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2020-31.webp"
+    ],
     "v": "ok",
-    "s": "Para la impermeabilización del piso del camarín señalado en el croquis anterior, se requiere una pintura asfáltica impermeable con una aplicación de 2 manos.\nLa información del catálogo del proveedor del material indica:\nFormato de venta: tineta de 16 L.\nRendimiento: 0,25 L/m2 por mano.\nDe acuerdo con las especificaciones técnicas señaladas, ¿cuántas tinetas de pintura asfáltica impermeable se deben comprar para la ejecución de este trabajo?",
-    "o": ["2 tinetas.", "3 tinetas.", "4 tinetas.", "6 tinetas."],
-    "ie": ["/ecep/eb-construccion-tp/f/2020-31.webp"],
+    "s": "Para la impermeabilización del piso del camarín señalado en el croquis anterior, se requiere una pintura asfáltica impermeable con una aplicación de 2 manos.\nLa información del catálogo del proveedor del material indica:\nFormato de venta: tineta de 16 L.\nRendimiento: 0,25 L/m² por mano.\nDe acuerdo con las especificaciones técnicas señaladas, ¿cuántas tinetas de pintura asfáltica impermeable se deben comprar para la ejecución de este trabajo?",
+    "o": [
+      "2 tinetas.",
+      "3 tinetas.",
+      "4 tinetas.",
+      "6 tinetas."
+    ],
+    "ie": [
+      "/ecep/eb-construccion-tp/f/2020-31.webp"
+    ],
     "pre": "Lea el siguiente extracto de especificaciones técnicas:",
     "g": "tco-r2019-31",
-    "rep": [2019, 2020]
+    "rep": [
+      2019,
+      2020
+    ]
   },
   {
     "id": "tco-2020-32",
@@ -3416,10 +3709,17 @@
     "a": "impermeabilizacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2020-35.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2020-35.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere impermeabilizar dos terrazas de dimensiones 3,5 m x 20 m cada una. Las especificaciones técnicas consideran usar rollos de membrana de dimensiones 1,2 m x 40 m, con un traslape de 20 cm en la instalación.\nSegún las especificaciones señaladas, ¿cuántos m2 de membrana se requiere instalar?",
-    "o": ["140 m2", "148 m2", "164 m2", "172 m2"]
+    "s": "Se requiere impermeabilizar dos terrazas de dimensiones 3,5 m x 20 m cada una. Las especificaciones técnicas consideran usar rollos de membrana de dimensiones 1,2 m x 40 m, con un traslape de 20 cm en la instalación.\nSegún las especificaciones señaladas, ¿cuántos m² de membrana se requiere instalar?",
+    "o": [
+      "140 m²",
+      "148 m²",
+      "164 m²",
+      "172 m²"
+    ]
   },
   {
     "id": "tco-2020-36",
@@ -3459,7 +3759,9 @@
     "a": "revestimientos",
     "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2020-38.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2020-38.webp"
+    ],
     "v": "ok"
   },
   {
@@ -3601,17 +3903,22 @@
     "a": "genericas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-construccion-tp/q/2020-47.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2020-47.webp"
+    ],
     "v": "ok",
     "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
     "o": [
-      "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de",
-      "residuo. Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de",
-      "recolección municipal de basura. Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro",
-      "para residuos inorgánicos. Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
+      "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
+      "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
+      "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
+      "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
     ],
     "g": "tco-r2019-47",
-    "rep": [2019, 2020]
+    "rep": [
+      2019,
+      2020
+    ]
   },
   {
     "id": "tco-2020-48",
@@ -3781,14 +4088,16 @@
     "a": "genericas",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-construccion-tp/q/2020-57.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2020-57.webp"
+    ],
     "v": "ok",
     "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
     "o": [
-      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de",
-      "trabajo. Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas",
-      "que permitan efectuar un aporte. Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada",
-      "contexto sociolaboral y disciplinar. Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
+      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
+      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
+      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
+      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
     ]
   },
   {
@@ -3817,17 +4126,22 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-construccion-tp/q/2020-59.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2020-59.webp"
+    ],
     "v": "ok",
     "s": "Un liceo que imparte distintas especialidades de EMTP, decide realizar consultas al sector productivo local y regional para contextualizar los objetivos de aprendizaje que se plantean en las Bases Curriculares.\nRespecto de la contextualización, ¿cuál es la información que puede aportar el sector productivo en estas consultas?",
     "o": [
       "Sobre los recursos de enseñanza que ofrece el entorno productivo del establecimiento.",
-      "Sobre las habilidades que deben desarrollar los estudiantes para ingresar a trabajar en una",
-      "empresa local. Sobre los desafíos que enfrenta la comunidad y a los que los estudiantes pueden aportar con",
-      "sus conocimientos. Sobre el equipamiento que requiere el establecimiento para desarrollar sus procesos de enseñanza aprendizaje."
+      "Sobre las habilidades que deben desarrollar los estudiantes para ingresar a trabajar en una empresa local.",
+      "Sobre los desafíos que enfrenta la comunidad y a los que los estudiantes pueden aportar con sus conocimientos.",
+      "Sobre el equipamiento que requiere el establecimiento para desarrollar sus procesos de enseñanza aprendizaje."
     ],
     "g": "tco-r2020-59",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tco-2020-60",
@@ -3836,14 +4150,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-construccion-tp/q/2020-60.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2020-60.webp"
+    ],
     "v": "ok",
     "s": "Según las sugerencias establecidas en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál de las siguientes acciones forma parte del análisis didáctico de los módulos?",
     "o": [
       "Seleccionar los objetivos genéricos que se vinculan con los aprendizajes esperados a trabajar.",
-      "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a",
-      "trabajar. Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que",
-      "refieren. Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación. Construcción"
+      "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar.",
+      "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
+      "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
     ]
   },
   {
@@ -3932,7 +4248,9 @@
     "a": "muestras",
     "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-construccion-tp/q/2021-06.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2021-06.webp"
+    ],
     "v": "ok"
   },
   {
@@ -4019,11 +4337,13 @@
     "a": "carpinteria",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2021-12.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2021-12.webp"
+    ],
     "v": "ok",
-    "s": "Lea las siguientes especificaciones técnicas para la construcción de una oficina en una instalación de faenas:\nLos tabiques estructurales serán de madera pino bruto seco de 2”x 4”, los pies derechos se ubicarán cada 0,8 m y las cadenetas cada 0,4 m. Como revestimiento interior se utilizarán planchas de yeso-cartón de 15 mm.\nConsiderando las especificaciones técnicas del tabique, ¿qué error se advierte en las especificaciones técnicas presentadas?",
+    "s": "Lea las siguientes especificaciones técnicas para la construcción de una oficina en una instalación de faenas:\nLos tabiques estructurales serán de madera pino bruto seco de 2” x 4”, los pies derechos se ubicarán cada 0,8 m y las cadenetas cada 0,4 m. Como revestimiento interior se utilizarán planchas de yeso-cartón de 15 mm.\nConsiderando las especificaciones técnicas del tabique, ¿qué error se advierte en las especificaciones técnicas presentadas?",
     "o": [
-      "Utilización de pino seco bruto 2” x 4” .",
+      "Utilización de pino seco bruto 2” x 4”.",
       "Ubicación de las cadenetas cada 0,4 m.",
       "Ubicación de los pies derechos cada 0,8 m.",
       "Utilización de yeso-cartón de 15 mm como revestimiento."
@@ -4117,7 +4437,9 @@
     "a": "albanileria",
     "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2021-18.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2021-18.webp"
+    ],
     "v": "ok"
   },
   {
@@ -4159,7 +4481,9 @@
     "a": "hormigon",
     "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2021-21.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2021-21.webp"
+    ],
     "v": "ok"
   },
   {
@@ -4237,7 +4561,9 @@
     "a": "hormigon",
     "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2021-26.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2021-26.webp"
+    ],
     "v": "ok"
   },
   {
@@ -4419,7 +4745,9 @@
     "a": "revestimientos",
     "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2021-38.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2021-38.webp"
+    ],
     "v": "ok"
   },
   {
@@ -4874,14 +5202,16 @@
     "a": "muestras",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2024-05.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2024-05.webp"
+    ],
     "v": "ok",
     "s": "Los estudiantes de un curso se encuentran practicando el ensayo con el cono de Abrams. El docente observa que uno de los grupos de estudiantes llena el cono de una sola vez y procede a compactarlo con golpes de varilla pisón.\n¿Qué pregunta del docente puede reorientar a sus estudiantes a una ejecución correcta del ensayo?",
     "o": [
       "De acuerdo con la norma del ensayo, ¿qué paso viene luego de la compactación?",
       "Luego de enrasar, ¿podrían indicarme qué paso sigue de acuerdo con la norma?",
-      "Han pasado por alto un aspecto del llenado del cono. ¿Podrían indicarme lo que dice la norma",
-      "sobre este paso del ensayo? He observado cómo ejecutan el proceso y me gustaría verificarlo. ¿Podrían indicarme qué dice la norma sobre la compactación con el pisón?"
+      "Han pasado por alto un aspecto del llenado del cono. ¿Podrían indicarme lo que dice la norma sobre este paso del ensayo?",
+      "He observado cómo ejecutan el proceso y me gustaría verificarlo. ¿Podrían indicarme qué dice la norma sobre la compactación con el pisón?"
     ]
   },
   {
@@ -4891,10 +5221,17 @@
     "a": "planos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-construccion-tp/q/2024-06.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2024-06.webp"
+    ],
     "v": "ok",
-    "s": "Una docente planifica una actividad grupal en la que los estudiantes tendrán que cubicar los materiales de obra gruesa para la construcción de una vivienda de 60m2 construida sobre un radier y de estructura de madera, basándose en un set de imágenes de planos en formato .jpg. Para ello, deberán entregar un informe con todo el desarrollo y respaldo del trabajo realizado. Dada la envergadura del trabajo, la docente les da un plazo de dos semanas, en que deberán trabajar fuera del horario escolar, desde sus casas, colaborando en línea.\n¿Cuál de las siguientes plataformas tecnológicas propuesta por la docente permite que los estudiantes desarrollen la actividad y facilita la entrega del informe?",
-    "o": ["Powerpoint ®.", "Project ®.", "Autocad®.", "Google Sheets ®."]
+    "s": "Una docente planifica una actividad grupal en la que los estudiantes tendrán que cubicar los materiales de obra gruesa para la construcción de una vivienda de 60 m² construida sobre un radier y de estructura de madera, basándose en un set de imágenes de planos en formato .jpg. Para ello, deberán entregar un informe con todo el desarrollo y respaldo del trabajo realizado. Dada la envergadura del trabajo, la docente les da un plazo de dos semanas, en que deberán trabajar fuera del horario escolar, desde sus casas, colaborando en línea.\n¿Cuál de las siguientes plataformas tecnológicas propuesta por la docente permite que los estudiantes desarrollen la actividad y facilita la entrega del informe?",
+    "o": [
+      "Powerpoint ®.",
+      "Project ®.",
+      "Autocad®.",
+      "Google Sheets ®."
+    ]
   },
   {
     "id": "tco-2024-07",
@@ -4949,14 +5286,16 @@
     "a": "muestras",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-construccion-tp/q/2024-10.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2024-10.webp"
+    ],
     "v": "ok",
     "s": "Una docente le está enseñando a los estudiantes a aplicar una pintura esmalte sintético sobre una reja metálica. Un estudiante indica que en su casa pintaron una reja sobre la pintura existente, sin usar antióxido y ha quedado muy bien, por lo que no entiende la razón de invertir tanto trabajo en limpiar el óxido antes de pintar ni el uso de antióxido.\n¿Qué respuesta de la docente entrega información correcta y precisa al estudiante para que comprenda la relevancia de la limpieza de la superficie y el uso de antióxido al pintar con el esmalte sintético?",
     "o": [
-      "Es factible que no le haya pasado nada a la reja todavía, pero el antióxido evita la corrosión y",
-      "mejora la impermeabilidad del esmalte protegiéndolo de la humedad. Es posible que aún no presente fallas en la pintura, pero pintar sobre un material suelto",
-      "y oxidado cambia las propiedades físicas del esmalte sintético y pierde su resistencia a la Es muy usual que se realice así, pero con el paso del tiempo se verán manchas de óxido en",
-      "intemperie. la reja, ya que el proceso mecánico de oxidación no es retrasado de forma importante por el esmalte, como lo hace el antióxido que tiene pigmentos de zinc. Es posible que aún no se observe la corrosión en la reja pintada porque queda cubierta por el esmalte usado, pero al no retirar el óxido existente en la superficie, este sigue avanzando, lo que limita el efecto protector contra el mismo óxido del antioxidante."
+      "Es factible que no le haya pasado nada a la reja todavía, pero el antióxido evita la corrosión y mejora la impermeabilidad del esmalte protegiéndolo de la humedad.",
+      "Es posible que aún no presente fallas en la pintura, pero pintar sobre un material suelto y oxidado cambia las propiedades físicas del esmalte sintético y pierde su resistencia a la intemperie.",
+      "Es muy usual que se realice así, pero con el paso del tiempo se verán manchas de óxido en la reja, ya que el proceso mecánico de oxidación no es retrasado de forma importante por el esmalte, como lo hace el antióxido que tiene pigmentos de zinc.",
+      "Es posible que aún no se observe la corrosión en la reja pintada porque queda cubierta por el esmalte usado, pero al no retirar el óxido existente en la superficie, este sigue avanzando, lo que limita el efecto protector contra el mismo óxido del antioxidante."
     ]
   },
   {
@@ -4966,7 +5305,9 @@
     "a": "muestras",
     "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-construccion-tp/q/2024-11.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2024-11.webp"
+    ],
     "v": "ok"
   },
   {
@@ -4976,14 +5317,16 @@
     "a": "muestras",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2024-12.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2024-12.webp"
+    ],
     "v": "ok",
     "s": "En un ejercicio en terreno, los estudiantes debían mover un metro cúbico de áridos. Para esta labor se utilizaron palas completamente metálicas, tanto su plancha como cabo y mango. Una de las palas se partió en la plancha, separándose del cabo en su punto de unión, después de palear casi 3/4 partes del total de áridos a usar. Uno de los estudiantes atribuye la rotura de la pala a que al mover tantos áridos perdió rigidez por el exceso de peso que tuvo que mover.\nEl docente advierte una imprecisión conceptual en la explicación dada y se propone explicar con un ejemplo el error de su estudiante. ¿Cuál de las siguientes explicaciones es precisa conceptualmente para comprender la rotura de la pala?",
     "o": [
-      "La pala más que por rigidez, se rompe por el exceso de elasticidad del metal que lo compone. Es",
-      "lo que sucede con un lápiz apoyado en sus extremos, al que se le ejerce una carga en el medio No se debe a que la pala pierda rigidez. La explicación correcta es que se rompe porque al ser",
-      "de manera constante. completamente metálica impide que el mango se flexione ya que el metal es poco plástico. Es La pala, más que por rigidez, se rompe por las repetidas cargas a las que fue sometida en el",
-      "lo que sucede con una pelota de goma al hacerla rebotar. trabajo, lo que genera pequeñas fisuras en el material, que lo llevan a un punto en que falla. Es lo que sucede al someter a un alambre a acciones repetidas de doblado y desdoblado. La pala no se rompe por la rigidez. Lo que sucede, es que la pala funciona como una palanca y su punto de apoyo es el más elástico. Al ser la unión entre plancha y cabo ese punto de apoyo, se rompe por el exceso de peso que ha movido. Es lo que ocurriría con una pinza que al apretar un objeto se deforma o rompe al cargarlo de forma excesiva."
+      "La pala más que por rigidez, se rompe por el exceso de elasticidad del metal que lo compone. Es lo que sucede con un lápiz apoyado en sus extremos, al que se le ejerce una carga en el medio de manera constante.",
+      "No se debe a que la pala pierda rigidez. La explicación correcta es que se rompe porque al ser completamente metálica impide que el mango se flexione ya que el metal es poco plástico. Es lo que sucede con una pelota de goma al hacerla rebotar.",
+      "La pala, más que por rigidez, se rompe por las repetidas cargas a las que fue sometida en el trabajo, lo que genera pequeñas fisuras en el material, que lo llevan a un punto en que falla. Es lo que sucede al someter a un alambre a acciones repetidas de doblado y desdoblado.",
+      "La pala no se rompe por la rigidez. Lo que sucede, es que la pala funciona como una palanca y su punto de apoyo es el más elástico. Al ser la unión entre plancha y cabo ese punto de apoyo, se rompe por el exceso de peso que ha movido. Es lo que ocurriría con una pinza que al apretar un objeto se deforma o rompe al cargarlo de forma excesiva."
     ]
   },
   {
@@ -5045,14 +5388,16 @@
     "a": "planos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2024-16.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2024-16.webp"
+    ],
     "v": "ok",
     "s": "Un docente se encuentra trabajando con sus estudiantes en cubicación de materiales e insumos.\nSolicita a los estudiantes la elaboración de un reporte de cubicación de materiales para la construcción de la partida de tabiques. El reporte deben realizarlo en una planilla Excel, de acuerdo a formato entregado, aplicando correctamente fórmulas de cálculo y unidades de medida. En este contexto, ¿cuál de los siguientes instrumentos permite evaluar el reporte de forma ágil para el docente y dando a los estudiantes la oportunidad de identificar claramente sus errores?",
     "o": [
-      "Rúbrica analítica que desglose el uso del formato, aplicación de formulas en Excel y unidades",
-      "de medida, en dos o tres indicadores con seis niveles de desempeño. Rúbrica holística que aborde uso del formato, aplicación de formulas en Excel y unidades de",
-      "medida, con cuatro niveles de desempeño. Lista de cotejo que desglose el uso del formato, aplicación de formulas en Excel y unidades de",
-      "medida en dos o tres indicadores para cada uno. Escala de apreciación que desglose el uso de formato, aplicación de formulas en Excel y unidades de medida, en dos o tres indicadores, cada uno con cinco niveles de graduación."
+      "Rúbrica analítica que desglose el uso del formato, aplicación de formulas en Excel y unidades de medida, en dos o tres indicadores con seis niveles de desempeño.",
+      "Rúbrica holística que aborde uso del formato, aplicación de formulas en Excel y unidades de medida, con cuatro niveles de desempeño.",
+      "Lista de cotejo que desglose el uso del formato, aplicación de formulas en Excel y unidades de medida en dos o tres indicadores para cada uno.",
+      "Escala de apreciación que desglose el uso de formato, aplicación de formulas en Excel y unidades de medida, en dos o tres indicadores, cada uno con cinco niveles de graduación."
     ]
   },
   {
@@ -5266,7 +5611,9 @@
     "a": "muestras",
     "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2024-30.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2024-30.webp"
+    ],
     "v": "ok"
   },
   {
@@ -5290,11 +5637,20 @@
     "a": "planos",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-construccion-tp/q/2024-32.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2024-32.webp"
+    ],
     "v": "ok",
-    "s": "La siguiente figura muestra un perfil transversal de una losa de pavimento rígido, dibujada en escala 1:100. Se sabe que la longitud total del pavimento es de 50 metros y el espesor de la losa es de 20 centímetros. Al medir sobre el plano con una regla graduada en centímetros se obtiene una longitud de 7 centímetros de ancho del pavimento.\n¿Cuántos m3 de hormigón se necesitan para la construcción de la losa de pavimento indicada en la figura?",
-    "o": ["7 m3", "70 m3", "700 m3", "7.000 m3"],
-    "ie": ["/ecep/eb-construccion-tp/f/2024-32.webp"]
+    "s": "La siguiente figura muestra un perfil transversal de una losa de pavimento rígido, dibujada en escala 1:100. Se sabe que la longitud total del pavimento es de 50 metros y el espesor de la losa es de 20 centímetros. Al medir sobre el plano con una regla graduada en centímetros se obtiene una longitud de 7 centímetros de ancho del pavimento.\n¿Cuántos m³ de hormigón se necesitan para la construcción de la losa de pavimento indicada en la figura?",
+    "o": [
+      "7 m³",
+      "70 m³",
+      "700 m³",
+      "7.000 m³"
+    ],
+    "ie": [
+      "/ecep/eb-construccion-tp/f/2024-32.webp"
+    ]
   },
   {
     "id": "tco-2024-33",
@@ -5303,11 +5659,20 @@
     "a": "faenas_seguridad",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-construccion-tp/q/2024-33.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2024-33.webp"
+    ],
     "v": "ok",
     "s": "En la siguiente figura se muestra un piso que debe ser revestido. Las dimensiones fueron medidas con una regla graduada. El lado más largo midió 16 cm y el más corto 10 cm, como muestra la figura.\nConsiderando el dibujo a escala 1:50, ¿cuál es el área del piso que se revestirá?",
-    "o": ["6,4 m2", "32 m2", "40 m2", "80 m2"],
-    "ie": ["/ecep/eb-construccion-tp/f/2024-33.webp"]
+    "o": [
+      "6,4 m²",
+      "32 m²",
+      "40 m²",
+      "80 m²"
+    ],
+    "ie": [
+      "/ecep/eb-construccion-tp/f/2024-33.webp"
+    ]
   },
   {
     "id": "tco-2024-34",
@@ -5439,10 +5804,17 @@
     "a": "hormigon",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-construccion-tp/q/2024-42.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2024-42.webp"
+    ],
     "v": "ok",
-    "s": "Se debe confeccionar un hormigón para una fundación de sección 0,4 m x 0,6 m x 39,83 m. Será confeccionado in situ, con una dosificación de 225 kg de cemento/m3. Además, se deberá considerar 20 % de bolón desplazado.\nConsiderando que cada saco de cemento tiene 25 kg de material, ¿cuántos sacos de cemento se deben utilizar para confeccionar el hormigón de la fundación?",
-    "o": ["69", "86", "104", "239"]
+    "s": "Se debe confeccionar un hormigón para una fundación de sección 0,4 m x 0,6 m x 39,83 m. Será confeccionado in situ, con una dosificación de 225 kg de cemento/m³. Además, se deberá considerar 20 % de bolón desplazado.\nConsiderando que cada saco de cemento tiene 25 kg de material, ¿cuántos sacos de cemento se deben utilizar para confeccionar el hormigón de la fundación?",
+    "o": [
+      "69",
+      "86",
+      "104",
+      "239"
+    ]
   },
   {
     "id": "tco-2024-43",
@@ -5725,14 +6097,16 @@
     "a": "genericas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-construccion-tp/q/2024-60.webp"],
+    "img": [
+      "/ecep/eb-construccion-tp/q/2024-60.webp"
+    ],
     "v": "ok",
     "s": "Los elementos de segregación en obras son aquellos que permiten separar el flujo vehicular entre sí o de los peatones y ciclistas, de acuerdo con el Manual de Carreteras.\nPara trabajos en una carretera cuya velocidad de tránsito es de 100 km/h, ¿cuál de las siguientes alternativas puede ser usada como un elemento de segregación vial?",
     "o": [
       "Barreras simples.",
       "Conos de tránsito.",
       "Señalización vertical.",
-      "Señalización horizontal. Construcción Educación Media Técnico Profesional"
+      "Señalización horizontal."
     ]
   }
 ]

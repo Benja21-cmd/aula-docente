@@ -439,9 +439,16 @@
     "a": "muestreo-registros",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-asistencia-geologia-tp/q/2017-44.webp"],
-    "s": "En el muestreo geológico, ¿cuál de estos instrumentos permite la clasificación granulométri- ca de los sedimentos muestreados?",
-    "o": ["Lupa.", "Riffle.", "Tamiz Serie Tyler.", "Martillo geológico."],
+    "img": [
+      "/ecep/eb-asistencia-geologia-tp/q/2017-44.webp"
+    ],
+    "s": "En el muestreo geológico, ¿cuál de estos instrumentos permite la clasificación granulométrica de los sedimentos muestreados?",
+    "o": [
+      "Lupa.",
+      "Riffle.",
+      "Tamiz Serie Tyler.",
+      "Martillo geológico."
+    ],
     "v": "ok"
   },
   {
@@ -471,13 +478,15 @@
     "a": "campamentos-exploracion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-asistencia-geologia-tp/q/2017-47.webp"],
+    "img": [
+      "/ecep/eb-asistencia-geologia-tp/q/2017-47.webp"
+    ],
     "s": "De acuerdo a la Norma 16.744, ¿en cuál de los siguientes casos un accidente de trayecto deja de considerarse como tal?",
     "o": [
       "Al circular en auto u otro medio de transporte particular.",
       "Al tropezar o tener una caída al salir del domicilio rumbo al trabajo.",
       "Al cambiar el camino habitual entre la casa y el trabajo, para realizar trámites personales.",
-      "Al acudir a un centro asistencial privado, antes que al centro asistencial determinado por institu- ción de seguridad."
+      "Al acudir a un centro asistencial privado, antes que al centro asistencial determinado por institución de seguridad."
     ],
     "v": "ok"
   },
@@ -651,11 +660,11 @@
     "y": 2018,
     "n": 4,
     "a": "campamentos-exploracion",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-asistencia-geologia-tp/q/2018-04.webp"],
-    "s": "Al realizar un levantamiento topográfico para una exploración minera, ¿cuál es la secuencia en la que se deben ejecutar estas operaciones?\n1. Selección del método del levantamiento.\n2. Identificación de vértices de apoyo.\n3. Elaboración de planos y productos.",
-    "o": ["1, 2, 3", "3, 2, 1", "3, 1, 2", "2, 1, 3"],
+    "img": [
+      "/ecep/eb-asistencia-geologia-tp/q/2018-04.webp"
+    ],
     "v": "ok"
   },
   {
@@ -758,11 +767,11 @@
     "y": 2018,
     "n": 11,
     "a": "sondajes-rocas",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-asistencia-geologia-tp/q/2018-11.webp"],
-    "s": "En una perforación con diamantina, ¿cuál es la secuencia correcta de las acciones a realizar?\n1. Traslado maquinaria de diamantina.\n2. Instalación de maquinaria en el punto.\n3. Operación de perforación.\n4. Tratamiento de muestras.\n5. Almacenamiento de muestras.\n6. Replanteo de malla de sondaje.",
-    "o": ["1, 2, 3, 4, 5, 6", "6, 1, 4, 3, 2, 5", "6, 1, 2, 3, 4, 5", "6, 2, 1, 3, 4, 5"],
+    "img": [
+      "/ecep/eb-asistencia-geologia-tp/q/2018-11.webp"
+    ],
     "v": "ok"
   },
   {
@@ -838,11 +847,11 @@
     "y": 2018,
     "n": 17,
     "a": "campamentos-exploracion",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-asistencia-geologia-tp/q/2018-17.webp"],
-    "s": "Para realizar el desarme de un campamento, se debe seguir una secuencia establecida por la normativa vigente. ¿Cuál es la secuencia de operaciones en este proceso?\n1. Desmontar las instalaciones.\n2. Comunicar a las autoridades el procedimiento de desalojo.\n3. Realizar un catastro de los materiales utilizados en la exploración.",
-    "o": ["3, 2, 1", "1, 3, 2", "2, 1, 3", "1, 2, 3"],
+    "img": [
+      "/ecep/eb-asistencia-geologia-tp/q/2018-17.webp"
+    ],
     "v": "ok"
   },
   {
@@ -3287,8 +3296,10 @@
     "a": "sondajes-rocas",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-asistencia-geologia-tp/q/2021-35.webp"],
-    "s": "| Durante la realización de un sondaje con diamantina, el perforador escucha atentamente la máquina de sondaje mientras se está ejecutando la operación.\n¿Qué inconveniente puede detectar el perforador al realizar esta acción durante el proceso de sondeo?",
+    "img": [
+      "/ecep/eb-asistencia-geologia-tp/q/2021-35.webp"
+    ],
+    "s": "Durante la realización de un sondaje con diamantina, el perforador escucha atentamente la máquina de sondaje mientras se está ejecutando la operación.\n¿Qué inconveniente puede detectar el perforador al realizar esta acción durante el proceso de sondeo?",
     "o": [
       "La presencia de agua.",
       "El calentamiento del cabezal diamantado.",
@@ -3384,9 +3395,16 @@
     "a": "muestreo-registros",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-asistencia-geologia-tp/q/2021-44.webp"],
-    "s": "| Enel muestreo geológico, ¿cuál de estos instrumentos permite la clasificación granulométrica de los sedimentos muestreados?",
-    "o": ["Lupa.", "Riffle.", "Tamiz serie Tyler.", "Martillo geológico."],
+    "img": [
+      "/ecep/eb-asistencia-geologia-tp/q/2021-44.webp"
+    ],
+    "s": "En el muestreo geológico, ¿cuál de estos instrumentos permite la clasificación granulométrica de los sedimentos muestreados?",
+    "o": [
+      "Lupa.",
+      "Riffle.",
+      "Tamiz serie Tyler.",
+      "Martillo geológico."
+    ],
     "v": "ok"
   },
   {
@@ -3416,8 +3434,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-asistencia-geologia-tp/q/2021-47.webp"],
-    "s": "| En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
+    "img": [
+      "/ecep/eb-asistencia-geologia-tp/q/2021-47.webp"
+    ],
+    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
     "o": [
       "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
       "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
@@ -3473,8 +3493,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-asistencia-geologia-tp/q/2021-52.webp"],
-    "s": "| Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "img": [
+      "/ecep/eb-asistencia-geologia-tp/q/2021-52.webp"
+    ],
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
     "o": [
       "Un tablero virtual para compartir enlaces como Symbaloo.",
       "Una aplicación para hacer lluvias de ideas como Stormboard.",
@@ -3969,16 +3991,20 @@
     "a": "sondajes-rocas",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-asistencia-geologia-tp/q/2022-29.webp"],
+    "img": [
+      "/ecep/eb-asistencia-geologia-tp/q/2022-29.webp"
+    ],
     "pre": "En la imagen se muestra de manera esquemática un sector en el que se han realizado perforaciones con fines exploratorios.",
-    "s": "Vista planta de muestreo\nAnalizando la imagen, ¿qué tipo de malla de sondajes se ha utilizado en este sector?",
+    "s": "Analizando la imagen, ¿qué tipo de malla de sondajes se ha utilizado en este sector?",
     "o": [
       "Malla regular.",
       "Malla aleatoria.",
       "Malla estratificada.",
       "Malla sistemática aleatoria."
     ],
-    "ie": ["/ecep/eb-asistencia-geologia-tp/f/2022-29.webp"],
+    "ie": [
+      "/ecep/eb-asistencia-geologia-tp/f/2022-29.webp"
+    ],
     "v": "ok"
   },
   {
@@ -4574,16 +4600,20 @@
     "a": "sondajes-rocas",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-asistencia-geologia-tp/q/2023-29.webp"],
+    "img": [
+      "/ecep/eb-asistencia-geologia-tp/q/2023-29.webp"
+    ],
     "pre": "En la imagen se muestra de manera esquemática un sector en el que se han realizado perforaciones con fines exploratorios.",
-    "s": "Vista planta de muestreo Analizando la imagen, ¿qué tipo de malla de sondajes se ha utilizado en este sector?",
+    "s": "Analizando la imagen, ¿qué tipo de malla de sondajes se ha utilizado en este sector?",
     "o": [
       "Malla regular.",
       "Malla aleatoria.",
       "Malla estratificada.",
       "Malla sistemática aleatoria."
     ],
-    "ie": ["/ecep/eb-asistencia-geologia-tp/f/2023-29.webp"],
+    "ie": [
+      "/ecep/eb-asistencia-geologia-tp/f/2023-29.webp"
+    ],
     "v": "ok"
   },
   {
@@ -4834,8 +4864,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-asistencia-geologia-tp/q/2024-05.webp"],
-    "s": "Un docente planifica una salida a terreno con el objetivo de que sus estudiantes construyan un mapa geológico, y además desea aprovechar la instancia para fortalecer las habilidades de trabajo en equipo. Para tal efecto, el docente junto con un grupo de estudiantes realizan una tarea de campo para la construcción de un mapa geológico de un sector de 10 km2, con una duración de 7 días en terreno. En dicha tarea de campo deben evaluar: logística, ubicación del campamento, tareas diarias y conceptos geológicos.\nConsiderando lo anterior, ¿cuál de las siguientes tareas asignadas a las y los estudiantes permite fortalecer las habilidades de trabajo en equipo?",
+    "img": [
+      "/ecep/eb-asistencia-geologia-tp/q/2024-05.webp"
+    ],
+    "s": "Un docente planifica una salida a terreno con el objetivo de que sus estudiantes construyan un mapa geológico, y además desea aprovechar la instancia para fortalecer las habilidades de trabajo en equipo. Para tal efecto, el docente junto con un grupo de estudiantes realizan una tarea de campo para la construcción de un mapa geológico de un sector de 10 km², con una duración de 7 días en terreno. En dicha tarea de campo deben evaluar: logística, ubicación del campamento, tareas diarias y conceptos geológicos.\nConsiderando lo anterior, ¿cuál de las siguientes tareas asignadas a las y los estudiantes permite fortalecer las habilidades de trabajo en equipo?",
     "o": [
       "Coordinar las tareas diarias a realizar durante los días del terreno.",
       "Describir las muestras de rocas que se obtengan para la elaboración del mapa geológico.",

@@ -482,10 +482,17 @@
     "a": "chancado",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2017-30.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2017-30.webp"
+    ],
     "v": "ok",
     "s": "¿Qué tamaños de partículas (P80), aproximados, entregan como producto los chancadores primarios?",
-    "o": ["De 1” a 2”.", "De ½” a ¾”.", "De 6” a 8”.", "De 30” a 40”."]
+    "o": [
+      "De 1″ a 2″.",
+      "De ½″ a ¾″.",
+      "De 6″ a 8″.",
+      "De 30″ a 40″."
+    ]
   },
   {
     "id": "tmi-2017-31",
@@ -1464,12 +1471,22 @@
     "a": "chancado",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2018-30.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2018-30.webp"
+    ],
     "v": "ok",
     "s": "¿Qué tamaño aproximado de partículas (P80) entregan como producto los chancadores primarios?",
-    "o": ["De 1’’ a 2’’", "De ½’’ a ¾’’", "De 6’’ a 8’’", "De 30’’ a 40’’"],
+    "o": [
+      "De 1″ a 2″",
+      "De ½″ a ¾″",
+      "De 6″ a 8″",
+      "De 30″ a 40″"
+    ],
     "g": "tmi-r2018-30",
-    "rep": [2018, 2019]
+    "rep": [
+      2018,
+      2019
+    ]
   },
   {
     "id": "tmi-2018-31",
@@ -2335,10 +2352,17 @@
     "a": "tronadura",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2019-21.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2019-21.webp"
+    ],
     "v": "ok",
-    "s": "El principio fundamental del muestreo minero es obtener una muestra equiprobable, en donde todas las partículas del lote tienen la misma probabilidad de ser elegidas.\n¿Qué se obtiene cuando no se cumple esta condición?:",
-    "o": ["Una pila.", "Un bolón.", "Un espécimen.", "Una mala muestra."],
+    "s": "El principio fundamental del muestreo minero es obtener una muestra equiprobable, en donde todas las partículas del lote tienen la misma probabilidad de ser elegidas.\n¿Qué se obtiene cuando no se cumple esta condición?",
+    "o": [
+      "Una pila.",
+      "Un bolón.",
+      "Un espécimen.",
+      "Una mala muestra."
+    ],
     "g": "tmi-r2018-39"
   },
   {
@@ -2465,9 +2489,11 @@
     "a": "tronadura",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2019-29.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2019-29.webp"
+    ],
     "v": "ok",
-    "s": "Las vibraciones producidas por voladuras pueden provocar esfuerzos internos sobre estructuras y edificaciones presentes en los alrededores de estas y, dependiendo de la combinación amplitudfrecuencia, producir algún tipo de daño.\n¿Qué acción es posible realizar para reducir las vibraciones generadas por la voladura?",
+    "s": "Las vibraciones producidas por voladuras pueden provocar esfuerzos internos sobre estructuras y edificaciones presentes en los alrededores de estas y, dependiendo de la combinación amplitud-frecuencia, producir algún tipo de daño.\n¿Qué acción es posible realizar para reducir las vibraciones generadas por la voladura?",
     "o": [
       "Aumentar el número de detonadores y microretardos.",
       "Aumentar el grado de confinamiento de las cargas.",
@@ -2482,12 +2508,22 @@
     "a": "chancado",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2019-30.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2019-30.webp"
+    ],
     "v": "ok",
     "s": "¿Qué tamaño aproximado de partículas (P80) entregan como producto los chancadores primarios?",
-    "o": ["De 1’’ a 2’’", "De ½’’ a ¾’’", "De 6’’ a 8’’", "De 30’’ a 40’’"],
+    "o": [
+      "De 1″ a 2″",
+      "De ½″ a ¾″",
+      "De 6″ a 8″",
+      "De 30″ a 40″"
+    ],
     "g": "tmi-r2018-30",
-    "rep": [2018, 2019]
+    "rep": [
+      2018,
+      2019
+    ]
   },
   {
     "id": "tmi-2019-31",
@@ -3336,14 +3372,27 @@
     "a": "desarrollo",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2020-19.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2020-19.webp"
+    ],
     "v": "ok",
-    "s": "¿Qué referencia topográfica representa el área segmentada?.",
-    "o": ["Rainura.", "Split line.", "Línea de centro.", "Línea de gradiente."],
-    "ie": ["/ecep/eb-explotacion-minera-tp/f/2020-19.webp"],
+    "s": "¿Qué referencia topográfica representa el área segmentada?",
+    "o": [
+      "Rainura.",
+      "Split line.",
+      "Línea de centro.",
+      "Línea de gradiente."
+    ],
+    "ie": [
+      "/ecep/eb-explotacion-minera-tp/f/2020-19.webp"
+    ],
     "pre": "Observe el siguiente diagrama de mina subterránea:",
     "g": "tmi-r2020-19",
-    "rep": [2020, 2021, 2024]
+    "rep": [
+      2020,
+      2021,
+      2024
+    ]
   },
   {
     "id": "tmi-2020-20",
@@ -3844,9 +3893,11 @@
     "a": "genericas",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2020-48.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2020-48.webp"
+    ],
     "v": "ok",
-    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación\".\nBasado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos.\nSegún la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
+    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, “La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación”.\nBasado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos.\nSegún la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
     "o": [
       "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
       "Implementar un banco de préstamo de textos escolares para todos los niveles.",
@@ -3854,7 +3905,10 @@
       "Generar un banco de materiales que sea compartido por todo el curso, en vez de que se haga por estudiante."
     ],
     "g": "tmi-r2020-48",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tmi-2020-49",
@@ -4401,14 +4455,27 @@
     "a": "desarrollo",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2021-19.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2021-19.webp"
+    ],
     "v": "ok",
-    "s": "¿Qué referencia topográfica representa el área segmentada?.",
-    "o": ["Rainura.", "Split line.", "Línea de centro.", "Línea de gradiente."],
-    "ie": ["/ecep/eb-explotacion-minera-tp/f/2021-19.webp"],
+    "s": "¿Qué referencia topográfica representa el área segmentada?",
+    "o": [
+      "Rainura.",
+      "Split line.",
+      "Línea de centro.",
+      "Línea de gradiente."
+    ],
+    "ie": [
+      "/ecep/eb-explotacion-minera-tp/f/2021-19.webp"
+    ],
     "pre": "Observe el siguiente diagrama de mina subterránea:",
     "g": "tmi-r2020-19",
-    "rep": [2020, 2021, 2024]
+    "rep": [
+      2020,
+      2021,
+      2024
+    ]
   },
   {
     "id": "tmi-2021-20",
@@ -4909,9 +4976,11 @@
     "a": "genericas",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2021-48.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2021-48.webp"
+    ],
     "v": "ok",
-    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación\".\nBasado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos.\nSegún la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
+    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, “La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación”.\nBasado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos.\nSegún la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
     "o": [
       "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
       "Implementar un banco de préstamo de textos escolares para todos los niveles.",
@@ -4919,7 +4988,10 @@
       "Generar un banco de materiales que sea compartido por todo el curso, en vez de que se haga por estudiante."
     ],
     "g": "tmi-r2020-48",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tmi-2021-49",
@@ -5209,14 +5281,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2022-05.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2022-05.webp"
+    ],
     "v": "ok",
     "s": "En una clase de topografía, un profesor explicará a sus alumnos el concepto de curvas de nivel.\n¿Qué herramienta tecnológica es apropiada que el docente utilice en la clase para que los estudiantes logren visualizar y comprender dicho concepto?",
     "o": [
-      "Rocrallé), programa de análisis estadístico 2D.",
-      "Blastware), aplicación para operaciones de monitoreo.",
-      "AutoCADK, software de diseño asistido por computadora.",
-      "JKSimBlast(», sistema modular para el diseño de tronaduras."
+      "RocFall®, programa de análisis estadístico 2D.",
+      "Blastware®, aplicación para operaciones de monitoreo.",
+      "AutoCAD®, software de diseño asistido por computadora.",
+      "JKSimBlast®, sistema modular para el diseño de tronaduras."
     ]
   },
   {
@@ -5272,9 +5346,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2022-09.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2022-09.webp"
+    ],
     "v": "ok",
-    "s": "Un docente abordará en una clase el aprendizaje esperado \"Prepara el sector de carga de explosivos en forma prolija, previniendo situaciones de riesgo, en una mina a cielo abierto\". Para la actividad, planifica presentar una situación real de explotación a cielo abierto de una faena de Codelco en Chile.\nConsiderando la actividad planificada por el docente, ¿qué conocimientos deben manejar previamente los estudiantes para trabajar este aprendizaje esperado?",
+    "s": "Un docente abordará en una clase el aprendizaje esperado “Prepara el sector de carga de explosivos en forma prolija, previniendo situaciones de riesgo, en una mina a cielo abierto”. Para la actividad, planifica presentar una situación real de explotación a cielo abierto de una faena de Codelco en Chile.\nConsiderando la actividad planificada por el docente, ¿qué conocimientos deben manejar previamente los estudiantes para trabajar este aprendizaje esperado?",
     "o": [
       "P80, control de calidad y reducción de daños de equipos e instalaciones.",
       "Propiedades de las rocas, patios de perforación, uso de agentes explosivos y sistemas de iniciación.",
@@ -5545,10 +5621,17 @@
     "a": "tronadura",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2022-25.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2022-25.webp"
+    ],
     "v": "ok",
-    "s": "Se debe realizar una tronadura en un lugar de alta sismicidad, por tanto es necesario controlar la vibración durante la operación. Para ello se requiere conocer la potencia relativa en peso del explosivo B, teniendo en cuenta los siguientes datos:\n= Calor desarrollado de ANFO: 902 (kcal/kg)\n= Calor desarrollado de B: 934 (kcal/kg)\n= Volumen de gases de ANFO: 960 (L/kg)\n= Volumen de gases de B: 583 (L/kg)\n¿Cuánto sería la potencia relativa en peso del explosivo B?",
-    "o": ["0,67", "0,96", "1,06", "1,52"]
+    "s": "Se debe realizar una tronadura en un lugar de alta sismicidad, por tanto es necesario controlar la vibración durante la operación. Para ello se requiere conocer la potencia relativa en peso del explosivo B, teniendo en cuenta los siguientes datos:\n• Calor desarrollado de ANFO: 902 (kcal/kg)\n• Calor desarrollado de B: 934 (kcal/kg)\n• Volumen de gases de ANFO: 960 (L/kg)\n• Volumen de gases de B: 583 (L/kg)\n¿Cuánto sería la potencia relativa en peso del explosivo B?",
+    "o": [
+      "0,67",
+      "0,96",
+      "1,06",
+      "1,52"
+    ]
   },
   {
     "id": "tmi-2022-26",
@@ -5821,9 +5904,11 @@
     "a": "chancado",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2022-41.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2022-41.webp"
+    ],
     "v": "ok",
-    "s": "Cuando no se conoce el índice de trabajo de un mineral que va a ser tratado, se realiza un ensayo de laboratorio con un molino de referencia, utilizando la siguiente expresión propuesta por Bond:\n16 P1 Wi= 0.52 *N 100 bp ¿A qué variables corresponden los términos Gpp y P1 respectivamente?",
+    "s": "Cuando no se conoce el índice de trabajo de un mineral que va a ser tratado, se realiza un ensayo de laboratorio con un molino de referencia, utilizando la siguiente expresión propuesta por Bond:\n\\[W_i = \\frac{16}{G_{bp}^{0{,}82}} \\cdot \\sqrt{\\frac{P_1}{100}}\\]\n¿A qué variables corresponden los términos \\(G_{bp}\\) y \\(P_1\\) respectivamente?",
     "o": [
       "Tasa de molienda (g/vuelta) y abertura del tamiz (um).",
       "Tasa de molienda (g/vuelta) y abertura del tamiz (mm).",
@@ -5831,7 +5916,11 @@
       "Consumo de energía (kWh/g) y diámetro 80% pasante inicial (mm)."
     ],
     "g": "tmi-r2020-05",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tmi-2022-42",
@@ -6077,16 +6166,20 @@
     "a": "ensenanza",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2024-14.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2024-14.webp"
+    ],
     "v": "ok",
-    "s": "Sin embargo, al pasar por sus puestos, la docente nota que la mayoría de las y los estudiantes realiza los cálculos de la siguiente forma:\n1 1 E = 10 × 2 × ( − 12,500μm) = 0, 0784kWh 250μm\n¿Qué actividad le permite a la docente abordar el error y mejorar el desempeño de las y los estudiantes?",
+    "s": "Sin embargo, al pasar por sus puestos, la docente nota que la mayoría de las y los estudiantes realiza los cálculos de la siguiente forma:\n\\[E = 10 \\times 2 \\times \\left(\\frac{1}{250\\,\\mu m} - \\frac{1}{12{,}500\\,\\mu m}\\right) = 0{,}0784\\,kWh\\]\n¿Qué actividad le permite a la docente abordar el error y mejorar el desempeño de las y los estudiantes?",
     "o": [
       "Realizar breves ejercicios sobre resta de fracciones.",
       "Repasar la forma de expresar correctamente la unidad resultante del índice trabajo (Wi).",
       "Revisar con los estudiantes tablas de equivalencias para la conversión de las unidades usadas.",
       "Repasar de forma teórica la relación entre los elementos de las fórmulas de la teoría de conminución."
     ],
-    "ie": ["/ecep/eb-explotacion-minera-tp/f/2024-14.webp"],
+    "ie": [
+      "/ecep/eb-explotacion-minera-tp/f/2024-14.webp"
+    ],
     "pre": "Una docente se encuentra reforzando las teorías de conminución con sus estudiantes y les pide que calculen la energía consumida, mediante la teoría de Bond con los siguientes datos:"
   },
   {
@@ -6130,9 +6223,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2024-17.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2024-17.webp"
+    ],
     "v": "ok",
-    "s": "Un docente realiza una actividad de evaluación abordando los conceptos de ventilación y drenaje en minas subterráneas. Solicita a los estudiantes calcular la velocidad del aire mediante un anemómetro y la sección de la galería. Los resultados arrojaron velocidades de aproximadamente 9 m/s con una sección de 3x3 m2 . Sin embargo, los estudiantes al momento de calcular el caudal de aire obtienen resultados de 1 m³/s.\nConsiderando lo anterior, ¿qué aprendizaje debería reforzar el docente para que los estudiantes identifiquen y corrijan el error?",
+    "s": "Un docente realiza una actividad de evaluación abordando los conceptos de ventilación y drenaje en minas subterráneas. Solicita a los estudiantes calcular la velocidad del aire mediante un anemómetro y la sección de la galería. Los resultados arrojaron velocidades de aproximadamente 9 m/s con una sección de 3x3 m². Sin embargo, los estudiantes al momento de calcular el caudal de aire obtienen resultados de 1 m³/s.\nConsiderando lo anterior, ¿qué aprendizaje debería reforzar el docente para que los estudiantes identifiquen y corrijan el error?",
     "o": [
       "El cálculo de caudal a partir de la multiplicación del área de galería y los resultados entregados por el anemómetro.",
       "El cálculo de caudal para una sección según la cantidad de personas y equipos que operan en la frente de trabajo.",
@@ -6147,16 +6242,20 @@
     "a": "ensenanza",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2024-18.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2024-18.webp"
+    ],
     "v": "ok",
-    "s": "ambiente laboral.\nPor lo anterior, planifica una actividad para abordar y superar dichas dificultades.\n¿Cuál de las siguientes actividades es pertinente que realicen los estudiantes para reforzar aquellos aprendizajes en los que presentan dificultades?",
+    "s": "Por lo anterior, planifica una actividad para abordar y superar dichas dificultades.\n¿Cuál de las siguientes actividades es pertinente que realicen los estudiantes para reforzar aquellos aprendizajes en los que presentan dificultades?",
     "o": [
       "Elaborar un resumen de las distintas normativas locales describiendo cómo han ido variando en el tiempo, y luego se presentan a los compañeros quienes reflexionan sobres los avances en la seguridad minera.",
       "Hacer una revisión bibliográfica de revistas de divulgación con proyectos a futuro en materia de seguridad laboral donde los estudiantes realizan un análisis de las mejores propuestas y las presentan a sus compañeros.",
       "Realizar presentaciones grupales en las que se exponen estudios del Sernageomin referidos a la tasa de accidentabilidad y su clasificación, al final de cada una se desarrolla una reflexión asociada a la seguridad minera.",
       "Construir un cuadro comparativo con los distintos procedimientos de seguridad emitidos por mutuales de seguridad vinculadas al ámbito minero, luego los estudiantes los presentan a sus compañeros y comparan resultados."
     ],
-    "ie": ["/ecep/eb-explotacion-minera-tp/f/2024-18.webp"],
+    "ie": [
+      "/ecep/eb-explotacion-minera-tp/f/2024-18.webp"
+    ],
     "pre": "Una docente, luego de una evaluación referida a seguridad minera, observa que la mayoría de sus alumnos presenta dificultades en los siguientes aprendizajes esperados:"
   },
   {
@@ -6199,11 +6298,20 @@
     "a": "tronadura",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-explotacion-minera-tp/q/2024-21.webp"],
+    "img": [
+      "/ecep/eb-explotacion-minera-tp/q/2024-21.webp"
+    ],
     "v": "ok",
-    "s": "Carro SmartROC T45 de Atlas Copco®. Imagen de Atlas-Copco web (2015) ¿A qué tipo de perforadora corresponde la imagen anterior?",
-    "o": ["Escareo.", "Rotativa.", "Rotopercutiva.", "Perforación continua."],
-    "ie": ["/ecep/eb-explotacion-minera-tp/f/2024-21.webp"],
+    "s": "Carro SmartROC T45 de Atlas Copco®. Imagen de Atlas-Copco web (2015)\n¿A qué tipo de perforadora corresponde la imagen anterior?",
+    "o": [
+      "Escareo.",
+      "Rotativa.",
+      "Rotopercutiva.",
+      "Perforación continua."
+    ],
+    "ie": [
+      "/ecep/eb-explotacion-minera-tp/f/2024-21.webp"
+    ],
     "pre": "Observe la siguiente imagen:"
   },
   {

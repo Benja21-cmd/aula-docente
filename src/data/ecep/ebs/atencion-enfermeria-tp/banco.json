@@ -623,8 +623,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-02.webp"],
-    "s": "Lea el siguiente caso y responda.\nUn niño de cuatro años acude con sus padres a un Servicio de Atención Primaria de Urgencia (SAPU) debido a que presenta cefalea, diaforesis, expectoración y mialgia desde hace dos días. Al realizar el control de signos vitales, las mediciones de temperatura y frecuencia respiratoria arrojan: T°: 39,8 °C FR: 40 rxmin Respecto del caso anterior, ¿qué cuidados de enfermería se deben realizar con este paciente después de su evaluación?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2018-02.webp"
+    ],
+    "s": "Lea el siguiente caso y responda.\nUn niño de cuatro años acude con sus padres a un Servicio de Atención Primaria de Urgencia (SAPU) debido a que presenta cefalea, diaforesis, expectoración y mialgia desde hace dos días. Al realizar el control de signos vitales, las mediciones de temperatura y frecuencia respiratoria arrojan:\n• T°: 39,8 °C\n• FR: 40 rxmin\nRespecto del caso anterior, ¿qué cuidados de enfermería se deben realizar con este paciente después de su evaluación?",
     "o": [
       "Aplicarle medidas físicas para el control de temperatura.",
       "Administrarle medicamento por vía rectal.",
@@ -1251,9 +1253,11 @@
     "y": 2018,
     "n": 46,
     "a": "adulto-mayor",
-    "m": "h",
+    "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-46.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2018-46.webp"
+    ],
     "s": "Una buena disposición de residuos busca ser amigable con el medioambiente y evitar un impacto negativo inmediato o en el largo plazo. Considerando lo anterior, ¿cuál es el orden correcto en el proceso de disposición de residuos?",
     "o": [
       "Prevención en la generación–reutilización–reciclaje–eliminación.",
@@ -1261,7 +1265,6 @@
       "Prevención en la generación–eliminación–reciclaje–reutilización.",
       "Prevención en la generación–reciclaje–reutilización–eliminación."
     ],
-    "ie": ["/ecep/eb-atencion-enfermeria-tp/f/2018-46.webp"],
     "v": "ok"
   },
   {
@@ -1271,7 +1274,9 @@
     "a": "adulto-mayor",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2018-47.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2018-47.webp"
+    ],
     "s": "¿Cuál es el tipo de desechos que deben ser identificados con el símbolo anterior?",
     "o": [
       "Residuos inflamables.",
@@ -1279,9 +1284,12 @@
       "Residuos biológicos infecciosos.",
       "Residuos radiactivos de baja intensidad."
     ],
-    "ie": ["/ecep/eb-atencion-enfermeria-tp/f/2018-47.webp"],
+    "ie": [
+      "/ecep/eb-atencion-enfermeria-tp/f/2018-47.webp"
+    ],
     "v": "ok",
-    "obs": "DeProfe cambió esta respuesta: el símbolo mostrado es el de riesgo biológico, por lo que corresponde «Residuos biológicos infecciosos»."
+    "obs": "DeProfe cambió esta respuesta: el símbolo mostrado es el de riesgo biológico, por lo que corresponde «Residuos biológicos infecciosos».",
+    "pre": "Observe la siguiente imagen y responda."
   },
   {
     "id": "aten-2018-48",
@@ -1742,10 +1750,12 @@
     "a": "parametros-salud",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-18.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2019-18.webp"
+    ],
     "s": "Lea el siguiente caso y responda.\nUna mujer adulta de 56 años está hospitalizada en el servicio de medicina interna con un diagnóstico de arritmia cardiaca por fibrilación auricular. La paciente relata que “le cuesta respirar”. Durante el control de signos vitales aparecen los siguientes parámetros:\n• PA: 154/90 mmHg\n• FC: 140 por minuto, irregular\n• FR: 22 por minuto\n• T°: 36,5°C\n¿Cómo se deben interpretar los parámetros vitales de esta paciente?",
     "o": [
-      "Hipertensa, epicárdica., taquipneica y afebril.",
+      "Hipertensa, epicárdica, taquipneica y afebril.",
       "Normotensa, taquicárdica, eupneica y afebril.",
       "Hipertensa, taquicárdica, taquipneica y afebril.",
       "Hipertensa, taquicárdica, bradipneica y afebril."
@@ -2069,10 +2079,12 @@
     "a": "atencion-enfermeria",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-39.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2019-39.webp"
+    ],
     "s": "De acuerdo con el manual de la American Heart Association (AHA), si un lactante presenta O.V.A.C.E. y no puede respirar, ¿qué acciones de primeros auxilios se deben aplicar?",
     "o": [
-      "Golpes en la espalda y comprensiones abdominales.",
+      "Golpes en la espalda y compresiones abdominales.",
       "Golpes en la espalda y compresiones torácicas.",
       "Golpes en la espalda y ventilación boca a boca.",
       "Golpes en la espalda y despejar vía aérea."
@@ -2113,13 +2125,15 @@
     "a": "atencion-enfermeria",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2019-42.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2019-42.webp"
+    ],
     "s": "La American Heart Association (AHA) indica que para realizar la maniobra de reanimación cardiopulmonar (RCP) en un paciente adulto, se deben ejecutar acciones de acuerdo con una secuencia. ¿Cuál de las siguientes opciones incluye, en orden, los dos primeros pasos de esta secuencia?",
     "o": [
-      "Iniciar dos ventilaciones y desfribilar.",
-      "Trasladar al servicio de urgencia y desfribilar.",
-      "Llamar al 131 e iniciar 30 comprensiones en el tórax.",
-      "Iniciar 30 comprensiones en el tórax e iniciar dos ventilaciones."
+      "Iniciar dos ventilaciones y desfibrilar.",
+      "Trasladar al servicio de urgencia y desfibrilar.",
+      "Llamar al 131 e iniciar 30 compresiones en el tórax.",
+      "Iniciar 30 compresiones en el tórax e iniciar dos ventilaciones."
     ],
     "v": "ok"
   },
@@ -2513,8 +2527,10 @@
     "a": "parametros-salud",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-08.webp"],
-    "s": "¿Cuál de los siguientes signos no corresponde a hipotensión?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2020-08.webp"
+    ],
+    "s": "¿Cuál de los siguientes signos <u>no corresponde</u> a hipotensión?",
     "o": [
       "Tinnitus.",
       "Desmayos.",
@@ -2719,16 +2735,20 @@
     "a": "parametros-salud",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-22.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2020-22.webp"
+    ],
     "pre": "Al realizar el control de signos vitales a un paciente de sexo masculino de 22 años, se obtiene lo siguiente:",
-    "s": "Considerando esta información, ¿cual es la actividad de enfermería que se debe realizar en primer lugar en este caso?",
+    "s": "Considerando esta información, ¿cuál es la actividad de enfermería que se debe realizar en <u>primer lugar</u> en este caso?",
     "o": [
       "Desabrigar al paciente y administrar oxigenoterapia según indicación médica.",
       "Aplicar medidas físicas y administración de antipiréticos indicados por un médico.",
       "Aplicar medidas físicas, administración de fármacos betabloqueantes según indicación médica.",
       "Administrar abundante líquido, colocar en posición semifowler, administración de oxigenoterapia."
     ],
-    "ie": ["/ecep/eb-atencion-enfermeria-tp/f/2020-22.webp"],
+    "ie": [
+      "/ecep/eb-atencion-enfermeria-tp/f/2020-22.webp"
+    ],
     "v": "ok"
   },
   {
@@ -2808,8 +2828,10 @@
     "a": "higiene-bioseguridad",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-28.webp"],
-    "s": "En relación con los cinco momentos del lavado de manos clínico, ¿en cuál de las siguientes situaciones no se considera necesario este procedimiento?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2020-28.webp"
+    ],
+    "s": "En relación con los cinco momentos del lavado de manos clínico, ¿en cuál de las siguientes situaciones <u>no se considera necesario</u> este procedimiento?",
     "o": [
       "Después de tomar contacto con el paciente.",
       "Antes de entrar en contacto con el paciente.",
@@ -2825,8 +2847,10 @@
     "a": "higiene-bioseguridad",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-29.webp"],
-    "s": "Con el objetivo de prevenir IAAS, ¿qué procedimiento sería el más adecuado y suficiente para el manejo del equipo y ropas del paciente?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2020-29.webp"
+    ],
+    "s": "Con el objetivo de prevenir IAAS, ¿qué procedimiento sería el más <u>adecuado y suficiente</u> para el manejo del equipo y ropas del paciente?",
     "o": [
       "Esterilización.",
       "Limpieza por arrastre y uso de antisépticos.",
@@ -2995,10 +3019,12 @@
     "a": "atencion-enfermeria",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-39.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2020-39.webp"
+    ],
     "s": "De acuerdo con el manual de la American Heart Association (AHA), si un lactante presenta O.V.A.C.E. y no puede respirar, ¿qué acciones de primeros auxilios se deben aplicar?",
     "o": [
-      "Golpes en la espalda y comprensiones abdominales.",
+      "Golpes en la espalda y compresiones abdominales.",
       "Golpes en la espalda y compresiones torácicas.",
       "Golpes en la espalda y ventilación boca a boca.",
       "Golpes en la espalda y despejar vía aérea."
@@ -3065,8 +3091,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-43.webp"],
-    "s": "Un auxiliar de enfermería atiende a un pasajero en un accidente automovilístico. Este se muestra reactivo ante estímulos, taquicárdico, eupneico, hipertenso, afebril, saturación 98%. Presenta hemorragia moderada en extremidad inferior izquierda. Se observa pálido y con piel fría.\nPara comenzar la atención en el lugar, ¿qué procedimiento sería prioritario para este paciente?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2020-43.webp"
+    ],
+    "s": "Un auxiliar de enfermería atiende a un pasajero en un accidente automovilístico. Este se muestra reactivo ante estímulos, taquicárdico, eupneico, hipertenso, afebril, saturación 98%. Presenta hemorragia moderada en extremidad inferior izquierda. Se observa pálido y con piel fría.\nPara comenzar la atención en el lugar, ¿qué procedimiento sería <u>prioritario</u> para este paciente?",
     "o": [
       "Evaluación neurológica.",
       "Control del llene capilar y de pulsos distales.",
@@ -3203,11 +3231,21 @@
     "a": "adulto-mayor",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-51.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2020-51.webp"
+    ],
     "s": "Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
-    "o": ["No ingresar.", "Vía sin salida.", "No correr en pasillos.", "Solo personal autorizado."],
-    "ie": ["/ecep/eb-atencion-enfermeria-tp/f/2020-51.webp"],
-    "v": "ok"
+    "o": [
+      "No ingresar.",
+      "Vía sin salida.",
+      "No correr en pasillos.",
+      "Solo personal autorizado."
+    ],
+    "ie": [
+      "/ecep/eb-atencion-enfermeria-tp/f/2020-51.webp"
+    ],
+    "v": "ok",
+    "pre": "Observe la siguiente señalética:"
   },
   {
     "id": "aten-2020-52",
@@ -3216,8 +3254,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-52.webp"],
-    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2020-52.webp"
+    ],
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que <u>mejor</u> cumple los requerimientos de la docente?",
     "o": [
       "Un tablero virtual para compartir enlaces como Symbaloo.",
       "Una aplicación para hacer lluvias de ideas como Stormboard.",
@@ -3233,8 +3273,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-53.webp"],
-    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2020-53.webp"
+    ],
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la <u>primera</u> tarea a realizar por los docentes para la apropiación del currículum?",
     "o": [
       "Ejecutar un diagnóstico escolar.",
       "Efectuar una contextualización curricular.",
@@ -3284,9 +3326,16 @@
     "a": "adulto-mayor",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2020-56.webp"],
-    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
-    "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2020-56.webp"
+    ],
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico.</u>\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": [
+      "A la actitud.",
+      "A la destreza.",
+      "A la habilidad.",
+      "Al conocimiento."
+    ],
     "v": "ok"
   },
   {
@@ -3450,8 +3499,10 @@
     "a": "parametros-salud",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-08.webp"],
-    "s": "¿Cuál de los siguientes signos no corresponde a hipotensión?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2021-08.webp"
+    ],
+    "s": "¿Cuál de los siguientes signos <u>no corresponde</u> a hipotensión?",
     "o": [
       "Tinnitus.",
       "Desmayos.",
@@ -3467,8 +3518,10 @@
     "a": "atencion-enfermeria",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-09.webp"],
-    "s": "La ficha clínica de un paciente con una estadía prolongada en el servicio indica que presenta una úlcera por presión Grado Il en zona sacra.\n¿Qué se espera encontrar en el examen físico de este paciente?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2021-09.webp"
+    ],
+    "s": "La ficha clínica de un paciente con una estadía prolongada en el servicio indica que presenta una úlcera por presión Grado II en zona sacra.\n¿Qué se espera encontrar en el examen físico de este paciente?",
     "o": [
       "Herida con pérdida de epidermis y dermis.",
       "Piel eritematosa sin pérdida de la continuidad.",
@@ -3523,9 +3576,16 @@
     "a": "adulto-mayor",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-13.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2021-13.webp"
+    ],
     "s": "Al someter a un paciente adulto a una aspiración con tubo endotraqueal utilizando el sistema cerrado, ¿cuántos centímetros se debe introducir la sonda desde el extremo del tubo?",
-    "o": ["Entre 10a15 cm.", "Entre 15 a 20 cm.", "Entre 25 a 35 cm.", "Entre 35 a 40 cm."],
+    "o": [
+      "Entre 10 a 15 cm.",
+      "Entre 15 a 20 cm.",
+      "Entre 25 a 35 cm.",
+      "Entre 35 a 40 cm."
+    ],
     "v": "ok"
   },
   {
@@ -3552,13 +3612,15 @@
     "a": "parametros-salud",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-15.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2021-15.webp"
+    ],
     "s": "Para aplicar un electrocardiograma, ¿en qué ubicación corresponde situar el electrodo V4?",
     "o": [
-      "4” espacio intercostal derecho (línea paraesternal derecha).",
-      "4” espacio intercostal izquierdo (línea paraesternal izquierda).",
-      "5” espacio intercostal izquierdo (línea media clavicular).",
-      "5” espacio intercostal derecho (línea axilar anterior)."
+      "4° espacio intercostal derecho (línea paraesternal derecha).",
+      "4° espacio intercostal izquierdo (línea paraesternal izquierda).",
+      "5° espacio intercostal izquierdo (línea media clavicular).",
+      "5° espacio intercostal derecho (línea axilar anterior)."
     ],
     "v": "ok"
   },
@@ -3569,8 +3631,10 @@
     "a": "adulto-mayor",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-16.webp"],
-    "s": "A un paciente le han prescrito O2 con una FiO2 de 50%.\n¿Qué dispositivo es el más adecuado para esa FiO>?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2021-16.webp"
+    ],
+    "s": "A un paciente le han prescrito O2 con una FiO2 de 50%.\n¿Qué dispositivo es el más adecuado para esa FiO2?",
     "o": [
       "Naricera.",
       "Mascarilla con reservorio.",
@@ -3608,8 +3672,10 @@
     "a": "atencion-enfermeria",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-19.webp"],
-    "s": "Para un paciente que presenta aumento de la temperatura corporal hasta 41 *C, se indican medidas físicas y administración de fármacos antipiréticos.\n¿Cuál es el objetivo de bajar con urgencia la temperatura corporal?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2021-19.webp"
+    ],
+    "s": "Para un paciente que presenta aumento de la temperatura corporal hasta 41 °C, se indican medidas físicas y administración de fármacos antipiréticos.\n¿Cuál es el objetivo de bajar con urgencia la temperatura corporal?",
     "o": [
       "Evitar el hipermetabolismo celular que provoca polipnea y taquicardia.",
       "Evitar la formación de coágulos producto del aumento del flujo sanguíneo.",
@@ -3647,8 +3713,10 @@
     "a": "parametros-salud",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-22.webp"],
-    "s": "Al realizar el control de signos vitales a un paciente de sexo masculino de 22 años, se obtiene lo siguiente:\n= FC: 125/min\n= FR: 22/min\n= Presión arterial: 132/88 mmHg m T*: 39,5C\n= Saturación: 95% amb.\nConsiderando esta información, ¿cual es la actividad de enfermería que se debe realizar en primer lugar en este caso?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2021-22.webp"
+    ],
+    "s": "Al realizar el control de signos vitales a un paciente de sexo masculino de 22 años, se obtiene lo siguiente:\n• FC: 125/min\n• FR: 22/min\n• Presión arterial: 132/88 mmHg\n• T°: 39,5 °C\n• Saturación: 95% amb.\nConsiderando esta información, ¿cuál es la actividad de enfermería que se debe realizar en <u>primer lugar</u> en este caso?",
     "o": [
       "Desabrigar al paciente y administrar oxigenoterapia según indicación médica.",
       "Aplicar medidas físicas y administración de antipiréticos indicados por un médico.",
@@ -3674,13 +3742,15 @@
     "a": "adulto-mayor",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-24.webp"],
-    "s": "Lea el siguiente caso y responda:\nNiña de nueve años presenta una temperatura de 39,5”C con seis días de evolución, cefalea frontal intermitente que ha empeorado en las últimas 48 horas. Además, presenta fotofobia, dolor cervical y vómitos desde un día antes. No ha usado ningún tipo de antibiótico en este período.\nSegún los signos y síntomas del caso anterior, ¿qué tipo de alteración presenta la paciente?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2021-24.webp"
+    ],
+    "s": "Lea el siguiente caso y responda:\nNiña de nueve años presenta una temperatura de 39,5 °C con seis días de evolución, cefalea frontal intermitente que ha empeorado en las últimas 48 horas. Además, presenta fotofobia, dolor cervical y vómitos desde un día antes. No ha usado ningún tipo de antibiótico en este período.\nSegún los signos y síntomas del caso anterior, ¿qué tipo de alteración presenta la paciente?",
     "o": [
-      "Hipertermia, ya que presenta una temperatura de 39,5”C y cefalea frontal intermitente.",
-      "Fiebre, ya que presenta una temperatura de 39,5*C y cefalea frontal intermitente.",
-      "Febrícula, ya que presenta una temperatura de 39,5”C y cefalea frontal intermitente.",
-      "Hiperpirexia, ya que presenta una temperatura de 39,5”C y cefalea frontal intermitente."
+      "Hipertermia, ya que presenta una temperatura de 39,5 °C y cefalea frontal intermitente.",
+      "Fiebre, ya que presenta una temperatura de 39,5 °C y cefalea frontal intermitente.",
+      "Febrícula, ya que presenta una temperatura de 39,5 °C y cefalea frontal intermitente.",
+      "Hiperpirexia, ya que presenta una temperatura de 39,5 °C y cefalea frontal intermitente."
     ],
     "v": "ok"
   },
@@ -3701,8 +3771,10 @@
     "a": "atencion-enfermeria",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-26.webp"],
-    "s": "Un paciente acude al servicio de urgencias con cefalea y disnea. Al realizar el control de signos vitales, se obtienen los siguientes resultados:\n= FC: 150/min\n= FR: 18/min\n= Presión Arterial: 154/96 mmHg\n= Temperatura: 36,9*C\n= Saturación: 93% amb.\n¿Cuáles de estos parámetros están alterados?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2021-26.webp"
+    ],
+    "s": "Un paciente acude al servicio de urgencias con cefalea y disnea. Al realizar el control de signos vitales, se obtienen los siguientes resultados:\n• FC: 150/min\n• FR: 18/min\n• Presión Arterial: 154/96 mmHg\n• Temperatura: 36,9 °C\n• Saturación: 93% amb.\n¿Cuáles de estos parámetros están alterados?",
     "o": [
       "Frecuencia cardiaca, presión arterial, temperatura.",
       "Frecuencia cardiaca, presión arterial, saturación de oxígeno.",
@@ -3730,8 +3802,10 @@
     "a": "higiene-bioseguridad",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-28.webp"],
-    "s": "En relación con los cinco momentos del lavado de manos clínico, ¿en cuál de las siguientes situaciones no se considera necesario este procedimiento?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2021-28.webp"
+    ],
+    "s": "En relación con los cinco momentos del lavado de manos clínico, ¿en cuál de las siguientes situaciones <u>no se considera necesario</u> este procedimiento?",
     "o": [
       "Después de tomar contacto con el paciente.",
       "Antes de entrar en contacto con el paciente.",
@@ -3747,8 +3821,10 @@
     "a": "higiene-bioseguridad",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-29.webp"],
-    "s": "Con el objetivo de prevenir lAAS, ¿qué procedimiento sería el más adecuado y suficiente para el manejo del equipo y ropas del paciente?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2021-29.webp"
+    ],
+    "s": "Con el objetivo de prevenir IAAS, ¿qué procedimiento sería el más <u>adecuado y suficiente</u> para el manejo del equipo y ropas del paciente?",
     "o": [
       "Esterilización.",
       "Limpieza por arrastre y uso de antisépticos.",
@@ -3818,13 +3894,15 @@
     "a": "higiene-bioseguridad",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-34.webp"],
-    "s": "Según las recomendaciones de aseo y desinfección de superficies ambientales para lAAS, dispuestas por MINSAL, ¿cuál es la principal desventaja del amonio cuaternario?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2021-34.webp"
+    ],
+    "s": "Según las recomendaciones de aseo y desinfección de superficies ambientales para IAAS, dispuestas por MINSAL, ¿cuál es la principal desventaja del amonio cuaternario?",
     "o": [
       "Altera superficies de silicona.",
       "Tiene efecto corrosivo sobre metal.",
       "Presenta baja eficacia sobre esporas.",
-      "Aconcentración mayor a 5% causa irritabilidad ocular y en vías aéreas."
+      "A concentración mayor a 5% causa irritabilidad ocular y en vías aéreas."
     ],
     "v": "ok"
   },
@@ -3889,10 +3967,12 @@
     "a": "atencion-enfermeria",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-39.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2021-39.webp"
+    ],
     "s": "De acuerdo con el manual de la American Heart Association (AHA), si un lactante presenta O.V.A.C.E. y no puede respirar, ¿qué acciones de primeros auxilios se deben aplicar?",
     "o": [
-      "Golpes en la espalda y comprensiones abdominales.",
+      "Golpes en la espalda y compresiones abdominales.",
       "Golpes en la espalda y compresiones torácicas.",
       "Golpes en la espalda y ventilación boca a boca.",
       "Golpes en la espalda y despejar vía aérea."
@@ -4070,8 +4150,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2021-52.webp"],
-    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo. ¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2021-52.webp"
+    ],
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo. ¿Cuál de las siguientes herramientas es la que <u>mejor</u> cumple los requerimientos de la docente?",
     "o": [
       "Un tablero virtual para compartir enlaces como Symbaloo.",
       "Una aplicación para hacer lluvias de ideas como Stormboard.",
@@ -4464,9 +4546,16 @@
     "a": "parametros-salud",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2022-21.webp"],
-    "s": "Para realizar un electrocardiograma de 12 derivadas, estas fueron ubicadas de la siguiente forma:\n= V1: sexto espacio intercostal derecho, línea media axilar.\n= V2: primer espacio intercostal derecho, línea media clavicular.\n= V5: sexto espacio intercostal derecho, línea media axilar anterior.\n= V8: quinto espacio intercostal izquierdo, línea media clavicular posterior y medio escapular.\n¿Cuál de las derivaciones está correctamente ubicada?",
-    "o": ["vVvl.", "v2.", "V5.", "V8."],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2022-21.webp"
+    ],
+    "s": "Para realizar un electrocardiograma de 12 derivadas, estas fueron ubicadas de la siguiente forma:\n• V1: sexto espacio intercostal derecho, línea media axilar.\n• V2: primer espacio intercostal derecho, línea media clavicular.\n• V5: sexto espacio intercostal derecho, línea media axilar anterior.\n• V8: quinto espacio intercostal izquierdo, línea media clavicular posterior y medio escapular.\n¿Cuál de las derivaciones está correctamente ubicada?",
+    "o": [
+      "V1.",
+      "V2.",
+      "V5.",
+      "V8."
+    ],
     "v": "ok"
   },
   {
@@ -4476,8 +4565,10 @@
     "a": "atencion-enfermeria",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2022-22.webp"],
-    "s": "Paciente de 25 años, sexo masculino, acude a urgencias debido a que lleva 48 horas de evolución de cefalea, mialgias y sensación febril. En las últimas 8 horas presenta contracciones musculares y visión borrosa. Al momento de la exploración física se encuentra con sudoración, mejillas eritematosas, piel con T” elevada, labios secos y levemente desorientado. Al control de signos vitales presenta:\n= FC: 135/min\n= FR: 25/min m T”:40,5*C\n= PA: 90/59\nA partir de estos antecedentes, ¿en cuál de las necesidades descritas en la tipología de Henderson se aprecian más alteraciones en este caso?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2022-22.webp"
+    ],
+    "s": "Paciente de 25 años, sexo masculino, acude a urgencias debido a que lleva 48 horas de evolución de cefalea, mialgias y sensación febril. En las últimas 8 horas presenta contracciones musculares y visión borrosa. Al momento de la exploración física se encuentra con sudoración, mejillas eritematosas, piel con T° elevada, labios secos y levemente desorientado. Al control de signos vitales presenta:\n• FC: 135/min\n• FR: 25/min\n• T°: 40,5 °C\n• PA: 90/59\nA partir de estos antecedentes, ¿en cuál de las necesidades descritas en la tipología de Henderson se aprecian más alteraciones en este caso?",
     "o": [
       "Necesidad fisiológica.",
       "Necesidad de respirar normalmente.",
@@ -4493,8 +4584,10 @@
     "a": "parametros-salud",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2022-23.webp"],
-    "s": "El control de los signos vitales de un paciente arroja los siguientes resultados:\n= FC: 98/min\n= FR: 33/min m T*:37,2*C\n= PA: 150/89 mmHg\n= Saturación O2: 86% ambiental\nSi además el paciente refiere disnea, ¿qué actividad de enfermería es prioritaria para este paciente?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2022-23.webp"
+    ],
+    "s": "El control de los signos vitales de un paciente arroja los siguientes resultados:\n• FC: 98/min\n• FR: 33/min\n• T°: 37,2 °C\n• PA: 150/89 mmHg\n• Saturación O₂: 86% ambiental\nSi además el paciente refiere disnea, ¿qué actividad de enfermería es <u>prioritaria</u> para este paciente?",
     "o": [
       "Realizar ejercicios respiratorios al paciente.",
       "Administrar medicamentos antihipertensivos.",
@@ -4639,13 +4732,15 @@
     "a": "adulto-mayor",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2022-32.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2022-32.webp"
+    ],
     "s": "Mujer de 48 años, ingresa al servicio de medicina, con cuadro de tos con expectoración hace más de 15 días, disnea y fatiga. Se realiza radiografía de tórax y BK de confirmación para tuberculosis pulmonar. Se indica aislamiento respiratorio.\n¿En qué condiciones la paciente debe mantener su aislamiento?",
     "o": [
       "En pieza individual obligatoria y extractor de aire.",
       "En habitación en cohorte y aseo de unidad cada 2 días.",
       "En sala con separación de 1 metro entre camas y puerta cerrada.",
-      "En sala de paredes desinfectadas con alcohol 70* y visitas restringidas."
+      "En sala de paredes desinfectadas con alcohol 70% y visitas restringidas."
     ],
     "v": "ok"
   },
@@ -4724,8 +4819,10 @@
     "a": "atencion-enfermeria",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2022-37.webp"],
-    "s": "Una paramédica observa el colapso repentino de un joven de aproximadamente 25 años, en la vereda cerca de su hogar. Inmediatamente acude a socorrerlo. Comprueba seguridad del lugar, reconoce precozmente un PCR y activa el sistema de emergencia. Luego procede a iniciar RCP: hiperextiende el cuello del paciente, retrae la mandíbula, ventila y realiza las compresiones torácicas a una profundidad de 5 cm y una frecuencia de 100/m. Finalmente, llega la ambulancia y los profesionales se hacen cargo de la situación.\nSegún las recomendaciones actualizadas del AHA para SVB/BLS, ¿qué error cometió la paramédica en esta situación?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2022-37.webp"
+    ],
+    "s": "Una paramédica observa el colapso repentino de un joven de aproximadamente 25 años, en la vereda cerca de su hogar. Inmediatamente acude a socorrerlo. Comprueba seguridad del lugar, reconoce precozmente un PCR y activa el sistema de emergencia. Luego procede a iniciar RCP: hiperextiende el cuello del paciente, retrae la mandíbula, ventila y realiza las compresiones torácicas a una profundidad de 5 cm y una frecuencia de 100/m. Finalmente, llega la ambulancia y los profesionales se hacen cargo de la situación.\nSegún las recomendaciones actualizadas del AHA para SVB/BLS, ¿qué <u>error</u> cometió la paramédica en esta situación?",
     "o": [
       "Secuencia de RCP.",
       "Frecuencia de las compresiones.",
@@ -4758,8 +4855,10 @@
     "a": "atencion-enfermeria",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2022-39.webp"],
-    "s": "Una persona de 20 años, con antecedentes de dolor en epigastrio irradiado a hipocondrio derecho de 4 días de evolución, consulta en el Servicio de Urgencia por intensificación del dolor 8/10 EVA en las últimas horas y temperatura de 38 *C. El paciente luce pálido y sudoroso, constatándose, al control de signos vitales, taquicardia, taquipnea e hipotensión. Al examen físico se observan extremidades frías y con moteado. Entre los exámenes tomados destacan leucocitos en 12.000 y PCR 3,0 mg/dL. El ecocardiograma presenta un gasto cardiaco normal. El diagnóstico inicial: shock.\nSegún estos antecedentes, ¿qué tipo de shock estaría afectando al paciente?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2022-39.webp"
+    ],
+    "s": "Una persona de 20 años, con antecedentes de dolor en epigastrio irradiado a hipocondrio derecho de 4 días de evolución, consulta en el Servicio de Urgencia por intensificación del dolor 8/10 EVA en las últimas horas y temperatura de 38 °C. El paciente luce pálido y sudoroso, constatándose, al control de signos vitales, taquicardia, taquipnea e hipotensión. Al examen físico se observan extremidades frías y con moteado. Entre los exámenes tomados destacan leucocitos en 12.000 y PCR 3,0 mg/dL. El ecocardiograma presenta un gasto cardiaco normal. El diagnóstico inicial: shock.\nSegún estos antecedentes, ¿qué tipo de shock estaría afectando al paciente?",
     "o": [
       "Shock distributivo.",
       "Shock obstructivo.",
@@ -4877,9 +4976,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-04.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2023-04.webp"
+    ],
     "s": "Como actividad de fin de año, una docente organiza un seminario en línea en el que estudiantes de ciertos liceos técnicos podrán compartir sus proyectos de promoción de salud en contextos locales. La audiencia de este seminario son los docentes y estudiantes que participan del proyecto. ¿Qué plataforma es adecuada para realizar este seminario?",
-    "o": ["YouTubeú).", "Facebook Live().", "Instagram Live().", "Microsoft Teams)."],
+    "o": [
+      "YouTube®.",
+      "Facebook Live®.",
+      "Instagram Live®.",
+      "Microsoft Teams®."
+    ],
     "v": "ok"
   },
   {
@@ -4889,9 +4995,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-05.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2023-05.webp"
+    ],
     "s": "Una docente planifica una actividad en la que sus estudiantes deberán aplicar una encuesta de seguimiento acerca de la sobrecarga de cuidadores de pacientes del programa de postrados de un Centro de Salud Familiar (CESFAM). ¿Cuál de las siguientes herramientas tecnológicas puede sugerir la docente a las y los estudiantes para la actividad mencionada?",
-    "o": ["Google docsí:).", "Google forms().", "Google slidesús).", "Google sheets)."],
+    "o": [
+      "Google docs®.",
+      "Google forms®.",
+      "Google slides®.",
+      "Google sheets®."
+    ],
     "v": "ok"
   },
   {
@@ -4911,8 +5024,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-07.webp"],
-    "s": "Una docente está trabajando con sus estudiantes el concepto de desinfección, con la finalidad de explicar los fundamentos asociados con la prevención de lAAS. ¿Cuál de los siguientes ejemplos de la vida cotidiana le permite ilustrar a la docente el concepto de desinfección, favoreciendo la comprensión de las y los estudiantes?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2023-07.webp"
+    ],
+    "s": "Una docente está trabajando con sus estudiantes el concepto de desinfección, con la finalidad de explicar los fundamentos asociados con la prevención de IAAS. ¿Cuál de los siguientes ejemplos de la vida cotidiana le permite ilustrar a la docente el concepto de desinfección, favoreciendo la comprensión de las y los estudiantes?",
     "o": [
       "Limpiar un WC con soda cáustica y agua caliente.",
       "Trapear el piso del baño con una solución de cloro.",
@@ -4928,8 +5043,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-08.webp"],
-    "s": "Un docente planifica una demostración guiada de postura y retiro de elementos de protección personal en la unidad de “Prevención y control de lAAS”. ¿Qué contenidos deben manejar previamente las y los estudiantes para abordar el aprendizaje de dicho procedimiento?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2023-08.webp"
+    ],
+    "s": "Un docente planifica una demostración guiada de postura y retiro de elementos de protección personal en la unidad de “Prevención y control de IAAS”. ¿Qué contenidos deben manejar previamente las y los estudiantes para abordar el aprendizaje de dicho procedimiento?",
     "o": [
       "Lavado de manos.",
       "Área limpia y sucia.",
@@ -5042,12 +5159,14 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-18.webp"],
-    "s": "Un niño de 7 años llega con sus padres al servicio de urgencia debido a presencia de diarrea con más de 12 horas de evolución, irritable y con peak febril de 38 *C, sin antecedentes de alergias ni patologías asociadas. El estado nutricional es normal para su edad y tolera la alimentación por boca. Ha tenido 6 deposiciones liquidas abundantes sin productos patológicos en las últimas 12 horas, la última de estas deposiciones durante la espera en la urgencia. Á la evaluación clínica, presenta lágrimas ausentes y elasticidad cutánea disminuida. Diagnóstico inicial: deshidratación moderada. Según el rol del técnico en enfermería, ¿qué manejo debería realizar frente a este cuadro?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2023-18.webp"
+    ],
+    "s": "Un niño de 7 años llega con sus padres al servicio de urgencia debido a presencia de diarrea con más de 12 horas de evolución, irritable y con peak febril de 38 °C, sin antecedentes de alergias ni patologías asociadas. El estado nutricional es normal para su edad y tolera la alimentación por boca. Ha tenido 6 deposiciones líquidas abundantes sin productos patológicos en las últimas 12 horas, la última de estas deposiciones durante la espera en la urgencia. A la evaluación clínica, presenta lágrimas ausentes y elasticidad cutánea disminuida. Diagnóstico inicial: deshidratación moderada. Según el rol del técnico en enfermería, ¿qué manejo debería realizar frente a este cuadro?",
     "o": [
       "Administración inmediata de fármaco antidiarreico.",
       "Administración inmediata de 100 ml/kg de líquido intravenoso.",
-      "Administración de 2.000 mil de líquido intravenoso por las primeras 24 horas.",
+      "Administración de 2.000 ml de líquido intravenoso por las primeras 24 horas.",
       "Administración de 50-100 ml/kg de sales de rehidratación oral por las primeras 4 horas."
     ],
     "v": "ok"
@@ -5126,11 +5245,13 @@
     "a": "adulto-mayor",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-25.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2023-25.webp"
+    ],
     "s": "¿Cuál de las siguientes medidas es efectiva y recomendada por el MINSAL para la prevención de infecciones de tracto urinario (ITU) asociada al uso de catéter urinario permanente (CUP)?",
     "o": [
       "Irrigación vesical.",
-      "Uso de antimicrobiamo profiláctico.",
+      "Uso de antimicrobiano profiláctico.",
       "Conservación de un sistema cerrado.",
       "Catéter impregnado con antimicrobiano."
     ],
@@ -5175,8 +5296,10 @@
     "a": "adulto-mayor",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-29.webp"],
-    "s": "Un paciente de sexo masculino de 50 años que se encuentra hospitalizado para la realización de un procedimiento médico, repentinamente sufre compromiso brusco de conciencia y contracciones tónico clónicas. Frente a esta situación, ¿cuál de las siguientes acciones debe realizar la técnico en enfermeria?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2023-29.webp"
+    ],
+    "s": "Un paciente de sexo masculino de 50 años que se encuentra hospitalizado para la realización de un procedimiento médico, repentinamente sufre compromiso brusco de conciencia y contracciones tónico clónicas. Frente a esta situación, ¿cuál de las siguientes acciones debe realizar la técnico en enfermería?",
     "o": [
       "Aspirar las secreciones.",
       "Administrar benzodiacepinas.",
@@ -5263,8 +5386,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-35.webp"],
-    "s": "Una adulta mayor de 69 años asiste al control de salud y se le realiza la siguiente evaluación:\n= Timed Up and Go: 24 segundos. = Estación Unipodal: 2 segundos.\nEn función de estos resultados, ¿cuál de las siguientes acciones debe realizar el técnico en enfermería?",
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2023-35.webp"
+    ],
+    "s": "Una adulta mayor de 69 años asiste al control de salud y se le realiza la siguiente evaluación:\n• Timed Up and Go: 24 segundos.\n• Estación Unipodal: 2 segundos.\nEn función de estos resultados, ¿cuál de las siguientes acciones debe realizar el técnico en enfermería?",
     "o": [
       "Entregar educación sobre autocuidado.",
       "Entregar educación sobre riesgo de caídas.",
@@ -5314,10 +5439,12 @@
     "a": "adulto-mayor",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-38.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2023-38.webp"
+    ],
     "s": "Un adulto mayor llega inconsciente desde el servicio de urgencias para ser hospitalizado, con alimentación enteral por sonda nasogástrica. El paciente utiliza prótesis dental superior e inferior y además presenta mucosas deshidratadas, lengua fisurada y saburral. ¿Cómo se debe realizar el aseo bucal de este paciente?",
     "o": [
-      "Limpiar prótesis en boca con dentifrico y enjuagar con suero fisiológico.",
+      "Limpiar prótesis en boca con dentífrico y enjuagar con suero fisiológico.",
       "Retirar prótesis, limpiar cavidad bucal y lengua con gasa con antiséptico.",
       "Retirar prótesis, lavar con dentífrico, enjuagar y volver a colocar en la boca.",
       "Retirar placa saburral con pinzas, limpiar la prótesis dental con suero fisiológico."
@@ -5343,13 +5470,15 @@
     "a": "adulto-mayor",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-40.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2023-40.webp"
+    ],
     "s": "A una adulta mayor se le han realizado pruebas para evaluar su motricidad y equilibro. ¿Cuál de los siguientes resultados indica que su equilibrio está alterado?",
     "o": [
-      "5e puede parar en un pie por 6 segundos.",
+      "Se puede parar en un pie por 6 segundos.",
       "Levanta un objeto sobre su cabeza con los brazos estirados y lo deja caer rápidamente.",
       "Se levanta de una silla, camina tres metros y se vuelve a sentar en un tiempo de 15 segundos.",
-      "5e agacha y recoge un objeto desde el suelo sin ayuda de terceros; luego de realizar esta acción debe sentarse."
+      "Se agacha y recoge un objeto desde el suelo sin ayuda de terceros; luego de realizar esta acción debe sentarse."
     ],
     "v": "ok"
   },
@@ -5370,11 +5499,13 @@
     "a": "adulto-mayor",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2023-42.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2023-42.webp"
+    ],
     "s": "Un paciente adulto mayor de 79 años es ingresado a la unidad de cuidados intensivos por descompensación hemodinámica, sin diagnóstico claro. Tras revisar al paciente, la médico indica realizar un hemocultivo de manera urgente para tomar decisiones respecto del diagnóstico y tratamiento a seguir. El procedimiento lo realizará un enfermero con la colaboración de una técnico en enfermería. Según el caso expuesto, ¿qué acción es exclusiva de la técnico en enfermería en la asistencia de este procedimiento?",
     "o": [
       "Puncionar al paciente.",
-      "llevar las muestras extraídas al laboratorio.",
+      "Llevar las muestras extraídas al laboratorio.",
       "Asear la extremidad de donde se tomará la muestra.",
       "Limpiar la tapa de los frascos de hemocultivo con suero fisiológico."
     ],
@@ -6103,11 +6234,13 @@
     "a": "parametros-salud",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2024-48.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2024-48.webp"
+    ],
     "s": "En la unidad de cuidados intensivos se recibirá un ingreso, quien al momento de llegar a la unidad, requerirá de la instalación de un catéter venoso central, por lo que el técnico en enfermería prepara: el monitor de signos vitales, el catéter venoso central y un campo estéril. ¿Qué otro insumo debe preparar el técnico para ser utilizado por el médico?",
     "o": [
       "Sutura.",
-      "Clorhexidina al 0,12% .",
+      "Clorhexidina al 0,12%.",
       "Transductor de presión.",
       "Guantes de procedimientos."
     ],
@@ -6154,11 +6287,13 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-enfermeria-tp/q/2024-51.webp"],
+    "img": [
+      "/ecep/eb-atencion-enfermeria-tp/q/2024-51.webp"
+    ],
     "s": "Un técnico en enfermería monitorea a una adulta mayor de 70 años que acaba de participar de una clase de baile en su junta de vecinos, lo que se considera una actividad física moderada. ¿Qué frecuencia cardiaca es un signo de buena tolerancia cardiovascular?",
     "o": [
       "Entre 60 - 79 latidos por minuto.",
-      "Entre 80 -110 latidos por minuto.",
+      "Entre 80 - 110 latidos por minuto.",
       "Entre 112 – 135 latidos por minuto.",
       "Entre 120 – 140 latidos por minuto."
     ],

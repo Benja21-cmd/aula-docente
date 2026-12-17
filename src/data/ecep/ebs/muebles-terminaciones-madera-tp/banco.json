@@ -201,14 +201,16 @@
     "a": "caracteristicas-madera",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2017-14.webp"],
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2017-14.webp"
+    ],
     "v": "ok",
     "s": "Según NCh 176/1 Of. 1984, ¿cuál es la fórmula de cálculo del contenido de humedad de la madera?",
     "o": [
-      "% Contenido de humedad = ( Peso del agua x 10 ) / Peso de madera húmeda.",
-      "% Contenido de humedad = ( Peso del agua x 100 ) / Peso de madera húmeda.",
-      "% Contenido de humedad = ( Peso del agua x 10 ) / Peso de madera seca en cámara.",
-      "% Contenido de humedad = ( Peso del agua x 100 ) / Peso de madera seca en cámara."
+      "% Contenido de humedad = (Peso del agua x 10) / Peso de madera húmeda.",
+      "% Contenido de humedad = (Peso del agua x 100) / Peso de madera húmeda.",
+      "% Contenido de humedad = (Peso del agua x 10) / Peso de madera seca en cámara.",
+      "% Contenido de humedad = (Peso del agua x 100) / Peso de madera seca en cámara."
     ]
   },
   {
@@ -264,10 +266,17 @@
     "a": "produccion-instalacion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2017-18.webp"],
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2017-18.webp"
+    ],
     "v": "ok",
-    "s": "Lea el siguiente caso y responda.\n\nSi una tabla tiene las siguientes dimensiones.\n• Largo: 244 cm\n• Ancho: 4 pulgadas\n• Espesor: 40 mm\n\n¿Cuál es su volumen en m3?",
-    "o": ["0,009 m3", "2,325 m3", "15,76 m3", "390,4 m3"]
+    "s": "Lea el siguiente caso y responda.\n\nSi una tabla tiene las siguientes dimensiones.\n• Largo: 244 cm\n• Ancho: 4 pulgadas\n• Espesor: 40 mm\n\n¿Cuál es su volumen en m³?",
+    "o": [
+      "0,009 m³",
+      "2,325 m³",
+      "15,76 m³",
+      "390,4 m³"
+    ]
   },
   {
     "id": "tmu-2017-19",
@@ -957,9 +966,16 @@
     "a": "diseno-planos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2018-02.webp"],
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2018-02.webp"
+    ],
     "s": "Lea el siguiente caso y responda.\nEn un plano impreso desde Layout de AutoCAD, en formato A1, encontramos la vista frontal de una silla, que sabemos es de 95 cm de alto. Al medir con una regla común vemos que la altura máxima corresponde a 19 cm y que esta misma vista en detalle corresponde a 45 cm.\n¿En qué escalas están dibujadas las vistas?",
-    "o": ["1:10 y 1:5", "1: 25 y 1:10", "1:5 y 1:2", "1: 10 y 1: 2"]
+    "o": [
+      "1:10 y 1:5",
+      "1:25 y 1:10",
+      "1:5 y 1:2",
+      "1:10 y 1:2"
+    ]
   },
   {
     "id": "tmu-2018-03",
@@ -1063,11 +1079,11 @@
     "y": 2018,
     "n": 10,
     "a": "diseno-planos",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2018-10.webp"],
-    "s": "Observe la siguiente imagen y responda.\nEn la lectura de interpretación de planos, ¿cuál es el nombre de la representación anterior?",
-    "o": ["Corte.", "Planta.", "Elevación.", "Perspectiva."]
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2018-10.webp"
+    ]
   },
   {
     "id": "tmu-2018-11",
@@ -1186,11 +1202,11 @@
     "y": 2018,
     "n": 18,
     "a": "diseno-planos",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2018-18.webp"],
-    "s": "Dada la imagen 1 de un cuerpo en el espacio, ¿a qué plano corresponde la imagen 2?",
-    "o": ["Plano XZ.", "Plano XY.", "Plano YZ.", "Plano ZY."]
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2018-18.webp"
+    ]
   },
   {
     "id": "tmu-2018-19",
@@ -1215,9 +1231,16 @@
     "a": "produccion-instalacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2018-20.webp"],
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2018-20.webp"
+    ],
     "s": "En carpintería se utilizan tarugos de madera para ensamblar dos piezas de madera. Para calcular el diámetro de la broca, se debe utilizar la siguiente función: B = D – P (sistema métrico mm), donde B es el diámetro de la broca, D es el diámetro del tarugo y P es el paso del tarugo. ¿Qué dimensiones debe tener la broca a utilizar si el diámetro del tarugo es de ½” y el paso es de 1mm?",
-    "o": ["12, 5 mm.", "11, 9 mm.", "11, 7 mm.", "10, 8 mm."]
+    "o": [
+      "12,5 mm.",
+      "11,9 mm.",
+      "11,7 mm.",
+      "10,8 mm."
+    ]
   },
   {
     "id": "tmu-2018-21",
@@ -1283,15 +1306,10 @@
     "y": 2018,
     "n": 25,
     "a": "caracteristicas-madera",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2018-25.webp"],
-    "s": "Considerando que la madera es un material anisotrópico, es muy importante dominar su comportamiento en sus distintas orientaciones.\nObserve las tres direcciones de la imagen, ¿qué relación existe entre las tres direcciones y cada eje?",
-    "o": [
-      "X = Longitudinal; Y = Tangencial; Z = Radial.",
-      "X = Longitudinal; Y = Radial; Z= Tangencial.",
-      "X = Radial; Y = Longitudinal; Z = Tangencial.",
-      "X = Tangencial; Y = Longitudinal; Z = Radiar."
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2018-25.webp"
     ]
   },
   {
@@ -1299,11 +1317,11 @@
     "y": 2018,
     "n": 26,
     "a": "diseno-planos",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2018-26.webp"],
-    "s": "De acuerdo con la imagen que muestra la unión a tope para un determinado mueble, ¿a qué escala se debe dibujar el detalle que permita visualizar el espesor y las dimensiones de los elementos de la unión?",
-    "o": ["1:2", "1:50", "1:100", "1:500"]
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2018-26.webp"
+    ]
   },
   {
     "id": "tmu-2018-27",
@@ -1326,15 +1344,10 @@
     "y": 2018,
     "n": 28,
     "a": "diseno-planos",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2018-28.webp"],
-    "s": "Observe la siguiente imagen y responda.\nSegún NCh 355, ¿cuáles son los elementos identificados con los números 1, 2, 3 y 4 respectivamente?",
-    "o": [
-      "Moldura, marco lateral, batiente y marco inferior.",
-      "Palillo para vidrios, marco lateral, moldura y marco inferior.",
-      "Bota-agua, marco lateral, moldura y cabezal inferior del marco.",
-      "Palillo para vidrios, travesaño inferior, bota-agua y cabezal inferior del marco."
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2018-28.webp"
     ]
   },
   {
@@ -1408,9 +1421,16 @@
     "a": "produccion-instalacion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2018-33.webp"],
-    "s": "Una fábrica de muebles de madera sólida cuenta con varios flujos en la elaboración de sus variados productos. A grandes rasgos se pueden determinar cinco etapas operacionales en la fabricación.\n1. Ensamblado 2. Corte y dimensionado 3. Acabado 4. Terminaciones 5. Lijado\nDe acuerdo con la línea de producción de un mueble, ¿cuál de las siguientes opciones presenta la secuencia correcta de estas cinco etapas?",
-    "o": ["2 – 3 – 5 – 1 – 3", "3 – 5 – 4 – 1 – 2", "5 – 2 – 1 – 3 – 4", "2 – 5 – 3 – 1 – 4"]
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2018-33.webp"
+    ],
+    "s": "Una fábrica de muebles de madera sólida cuenta con varios flujos en la elaboración de sus variados productos. A grandes rasgos se pueden determinar cinco etapas operacionales en la fabricación.\n1. Ensamblado\n2. Corte y dimensionado\n3. Acabado\n4. Terminaciones\n5. Lijado\nDe acuerdo con la línea de producción de un mueble, ¿cuál de las siguientes opciones presenta la secuencia correcta de estas cinco etapas?",
+    "o": [
+      "2 – 3 – 5 – 1 – 3",
+      "3 – 5 – 4 – 1 – 2",
+      "5 – 2 – 1 – 3 – 4",
+      "2 – 5 – 3 – 1 – 4"
+    ]
   },
   {
     "id": "tmu-2018-34",
@@ -1428,15 +1448,10 @@
     "y": 2018,
     "n": 35,
     "a": "produccion-instalacion",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2018-35.webp"],
-    "s": "Observe la siguiente imagen y responda.\n¿Qué función cumple la herramienta representada en la imagen anterior en una pieza de madera?",
-    "o": [
-      "Calar piezas para realizar uniones a media madera.",
-      "Cortar piezas de madera según tamaño y ancho especificado.",
-      "Eliminar defectos como nudos y hongos por efecto de la pudrición.",
-      "Elaborar superficies planas, acanalamientos y/u otras formas geométricas en las piezas."
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2018-35.webp"
     ]
   },
   {
@@ -1444,15 +1459,10 @@
     "y": 2018,
     "n": 36,
     "a": "produccion-instalacion",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2018-36.webp"],
-    "s": "Observe el siguiente gráfico y responda.\nEn relación con una lijadora utilizada para mueblería, ¿qué representa el gráfico anterior?",
-    "o": [
-      "Fallas tardías de la lijadora.",
-      "Secuencia de uso de la lijadora.",
-      "Etapas de mantención de la máquina.",
-      "Instrucciones para minimizar riesgos en el uso de la máquina."
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2018-36.webp"
     ]
   },
   {
@@ -1476,15 +1486,10 @@
     "y": 2018,
     "n": 38,
     "a": "produccion-instalacion",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2018-38.webp"],
-    "s": "Durante la fabricación del tablero para una mesa de madera se intercambia el sentido de las piezas, tal como lo muestra la figura. ¿Cuál es el objetivo de aplicar esta técnica?",
-    "o": [
-      "Optimizar el adhesivo.",
-      "Darle mayor valor estético.",
-      "Disminuir el tiempo de prensado.",
-      "Compensar los cambios dimensionales."
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2018-38.webp"
     ]
   },
   {
@@ -1562,15 +1567,10 @@
     "y": 2018,
     "n": 44,
     "a": "caracteristicas-madera",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2018-44.webp"],
-    "s": "Lea el texto y observe las imágenes.\nEn la sección transversal de un árbol, se aprecian capas concéntricas de células leñosas periódicamente formadas. Estos son los anillos de crecimiento que registran el desarrollo de un árbol en una estación de crecimiento.\nAl comparar ambas imágenes, ¿a qué diferencia corresponde el ancho de los anillos?",
-    "o": [
-      "De madera madura y madera juvenil.",
-      "De humedad que existe entre las capas.",
-      "De especie, edad y condiciones abióticas y bióticas.",
-      "De densidades dentro de la especie y entre especies."
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2018-44.webp"
     ]
   },
   {
@@ -1578,15 +1578,10 @@
     "y": 2018,
     "n": 45,
     "a": "produccion-instalacion",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2018-45.webp"],
-    "s": "La siguiente figura tiene sus respectivas dimensiones expresadas en pulgadas, transfórmelas en metros y cubique.\n¿Cuántas planchas de melanina de 1,52 x 2,44 m serán necesarias para fabricar el mueble individualizado?",
-    "o": [
-      "[(0,50 x 0,6)*3 + (1,00 x 0,50)*2 + (0,60 x 1,00)*1] = 2,50 m2. Se necesita media plancha de melamina.",
-      "[(0,50 x 0,75)*3 + (1,00 x 0,50)*2 + (0,75 x 1,00)*1] = 2,875 m2. Se necesita solo una plancha de melamina.",
-      "[(0,50 x 1,00)*3 + (2,00 x 1,00)*2 + (1,00 x 2,00)*1] = 7,5 m2. Se necesitan dos planchas de melamina.",
-      "[(0,50 x 0,6) + (1,00 x 0,50) + (0,60 x 1,00)] = 1,25 m2. Se necesita un cuarto de plancha de melamina."
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2018-45.webp"
     ]
   },
   {
@@ -1610,15 +1605,10 @@
     "y": 2018,
     "n": 47,
     "a": "sustentabilidad-tic",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2018-47.webp"],
-    "s": "Observe la siguiente imagen y responda.\n¿Cuál es el tipo de desechos que deben ser identificados con el símbolo anterior?",
-    "o": [
-      "Residuos inflamables.",
-      "Residuos químicos peligrosos.",
-      "Residuos biológicos infecciosos.",
-      "Residuos radiactivos de baja intensidad."
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2018-47.webp"
     ],
     "obs": "DeProfe cambió esta respuesta: el símbolo mostrado corresponde al símbolo internacional de riesgo biológico (tres círculos entrelazados), no al símbolo de radiación ionizante (que usa aspas triangulares), por lo que la alternativa correcta es C) Residuos biológicos infecciosos, no la D) de la planilla oficial."
   },
@@ -1833,24 +1823,26 @@
     "a": "diseno-planos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2019-02.webp"],
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2019-02.webp"
+    ],
     "s": "Lea el siguiente caso y responda.\nEn un plano impreso desde Layout de AutoCAD, en formato A1, encontramos la vista frontal de una silla, que sabemos es de 95 cm de alto. Al medir con una regla común vemos que la altura máxima corresponde a 19 cm y que esta misma vista en detalle corresponde a 45 cm.\n¿En qué escalas están dibujadas las vistas?",
-    "o": ["1:10 y 1:5", "1: 25 y 1:10", "1:5 y 1:2", "1: 10 y 1: 2"]
+    "o": [
+      "1:10 y 1:5",
+      "1:25 y 1:10",
+      "1:5 y 1:2",
+      "1:10 y 1:2"
+    ]
   },
   {
     "id": "tmu-2019-03",
     "y": 2019,
     "n": 3,
     "a": "diseno-planos",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2019-03.webp"],
-    "s": "Observe la siguiente imagen y conteste.\nEl plano de la mesa de la imagen anterior está hecho a una escala 1:20. Para que el Detalle 1 entregue la información requerida de las dimensiones de la unión de las piezas, ¿esta debe plasmarse en el plano a una escala mayor o menor?",
-    "o": [
-      "A la misma escala con sus respectivas dimensiones.",
-      "A una escala mayor con sus respectivas dimensiones.",
-      "A una escala menor con sus respectivas dimensiones.",
-      "No se requiere mostrar el detalle ni las dimensiones."
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2019-03.webp"
     ]
   },
   {
@@ -1917,11 +1909,11 @@
     "y": 2019,
     "n": 8,
     "a": "produccion-instalacion",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2019-08.webp"],
-    "s": "Observe la siguiente imagen y conteste.\nLa figura anterior representa una pieza de madera cepillada, cuyas dimensiones principales están dadas por el largo, ancho y espesor. ¿Qué técnica de cubicación aplicaría para obtener el volumen exacto de la pieza?",
-    "o": ["Volumen JAS.", "Volumen Doyle.", "Volumen Smalian.", "Volumen por unidad."]
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2019-08.webp"
+    ]
   },
   {
     "id": "tmu-2019-09",
@@ -1944,11 +1936,11 @@
     "y": 2019,
     "n": 10,
     "a": "diseno-planos",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2019-10.webp"],
-    "s": "Observe la siguiente imagen y responda.\nEn la lectura de interpretación de planos, ¿cuál es el nombre de la representación anterior?",
-    "o": ["Corte.", "Planta.", "Elevación.", "Perspectiva."]
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2019-10.webp"
+    ]
   },
   {
     "id": "tmu-2019-11",
@@ -2058,11 +2050,11 @@
     "y": 2019,
     "n": 18,
     "a": "diseno-planos",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2019-18.webp"],
-    "s": "Dada la Imagen 1 de un cuerpo en el espacio, ¿a qué plano corresponde la Imagen 2?",
-    "o": ["Plano XZ", "Plano XY", "Plano YZ", "Plano ZY"]
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2019-18.webp"
+    ]
   },
   {
     "id": "tmu-2019-19",
@@ -2071,9 +2063,16 @@
     "a": "diseno-planos",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2019-19.webp"],
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2019-19.webp"
+    ],
     "s": "De acuerdo con los procedimientos estándar para la correcta interpretación de un plano de uniones de partes y piezas de un mueble de madera, ¿a qué escala se deben representar los detalles de dichas uniones?",
-    "o": ["1: 5", "1:50", "1:200", "1:500"]
+    "o": [
+      "1:5",
+      "1:50",
+      "1:200",
+      "1:500"
+    ]
   },
   {
     "id": "tmu-2019-20",
@@ -2161,37 +2160,32 @@
     "y": 2019,
     "n": 26,
     "a": "diseno-planos",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2019-26.webp"],
-    "s": "De acuerdo con la imagen que muestra la unión a tope para un determinado mueble, ¿a qué escala se debe dibujar el detalle, de tal manera que permita visualizar el espesor y las dimensiones de los elementos de la unión?",
-    "o": ["1:2", "1:50", "1:100", "1:500"]
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2019-26.webp"
+    ]
   },
   {
     "id": "tmu-2019-27",
     "y": 2019,
     "n": 27,
     "a": "logistica-abastecimiento",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2019-27.webp"],
-    "s": "Para minimizar los costos de inventario y mantener siempre cubierta la demanda hay que valorizar las existencias de las bodegas.\nExisten varios métodos de valorización, entre los más comunes está el precio medio ponderado (PMP). Su objetivo es calcular un costo en el cual queden valoradas todas las existencias de ese producto, aunque hayan sido producidas a distintos costos. Matemáticamente se expresa de la siguiente forma:\nPMP = (ΣPi * Qi) / Σ Qi), donde ΣPi= Suma del costo de cada bien; Qi= Cantidad de bienes producidos; ΣQi= Cantidad total de bienes.\nTeniendo en cuenta la información anterior, ¿cuál es el PMP al que se han de valorar las unidades de sillas fabricadas que fueron producidas durante el mes de marzo y que se detallan en el Cuadro 1 (100 unidades a $30.000, 200 unidades a $20.000, 500 unidades a $10.000)?",
-    "o": ["60.000", "20.000", "15.000", "7.500"]
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2019-27.webp"
+    ]
   },
   {
     "id": "tmu-2019-28",
     "y": 2019,
     "n": 28,
     "a": "diseno-planos",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2019-28.webp"],
-    "s": "Observe la siguiente imagen y responda.\nDe acuerdo con la imagen, ¿cuál de las siguientes opciones describe correctamente en orden correlativo las vistas de cada figura (1, 2, 3 y 4)?",
-    "o": [
-      "1 isométrica unión a media madera; 2 isométrica unión caja y espiga; 3 vista superior unión caja y espiga; 4 elevación unión a media madera.",
-      "1 isométrica unión caja y espiga; 2 isométrica unión a media madera; 3 vista superior unión caja y espiga; 4 elevación unión a media madera.",
-      "1 isométrica unión caja y espiga; 2 isométrica unión a media madera; 3 elevación unión a media madera; 4 vista superior unión caja y espiga.",
-      "1 elevación unión caja y espiga; 2 isométrica unión caja y espiga; 3 elevación unión a media madera; 4 isométrica unión a media madera."
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2019-28.webp"
     ]
   },
   {
@@ -2260,9 +2254,16 @@
     "a": "produccion-instalacion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2019-33.webp"],
-    "s": "Una fábrica de muebles de madera sólida cuenta con varios flujos en la elaboración de sus variados productos. A grandes rasgos se pueden determinar cinco etapas operacionales en la fabricación.\n1. Ensamblado 2. Corte y dimensionado 3. Acabado 4. Terminaciones 5. Lijado\nDe acuerdo con la línea de producción de un mueble, ¿cuál de las siguientes opciones presenta la secuencia correcta de estas cinco etapas?",
-    "o": ["2 – 3 – 5 – 1 – 3", "3 – 5 – 4 – 1 – 2", "5 – 2 – 1 – 3 – 4", "2 – 5 – 3 – 1 – 4"]
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2019-33.webp"
+    ],
+    "s": "Una fábrica de muebles de madera sólida cuenta con varios flujos en la elaboración de sus variados productos. A grandes rasgos se pueden determinar cinco etapas operacionales en la fabricación.\n1. Ensamblado\n2. Corte y dimensionado\n3. Acabado\n4. Terminaciones\n5. Lijado\nDe acuerdo con la línea de producción de un mueble, ¿cuál de las siguientes opciones presenta la secuencia correcta de estas cinco etapas?",
+    "o": [
+      "2 – 3 – 5 – 1 – 3",
+      "3 – 5 – 4 – 1 – 2",
+      "5 – 2 – 1 – 3 – 4",
+      "2 – 5 – 3 – 1 – 4"
+    ]
   },
   {
     "id": "tmu-2019-34",
@@ -2419,15 +2420,10 @@
     "y": 2019,
     "n": 44,
     "a": "caracteristicas-madera",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2019-44.webp"],
-    "s": "Lea el texto y observe las imágenes.\nEn la sección transversal de un árbol, se aprecian capas concéntricas de células leñosas periódicamente formadas. Estos son los anillos de crecimiento que registran el desarrollo de un árbol en una estación de crecimiento.\nAl comparar ambas imágenes, ¿a qué diferencia corresponde el ancho de los anillos?",
-    "o": [
-      "De madera madura y madera juvenil.",
-      "De humedad que existe entre las capas.",
-      "De especie, edad y condiciones abióticas y bióticas.",
-      "De densidades dentro de la especie y entre especies."
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2019-44.webp"
     ]
   },
   {

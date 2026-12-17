@@ -232,9 +232,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2017-16.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2017-16.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nUn equipo técnico de un grupo NT2 ha notado que los niños y niñas muestran interés por la lectura y escritura. Frente a este interés, planifican trabajar el aprendizaje esperado específico: “Asociar algunos grafemas a sus correspondientes fonemas”.\n¿Cuál de los siguientes juegos es el más adecuado para abordar el aprendizaje descrito anteriormente?",
+    "s": "Lea la siguiente situación:\nUn equipo técnico de un grupo NT2 ha notado que los niños y niñas muestran interés por la lectura y escritura. Frente a este interés, planifican trabajar el aprendizaje esperado específico: “Asociar algunos grafemas a sus correspondientes fonemas”.\n¿Cuál de los siguientes juegos es el <u>más adecuado</u> para abordar el aprendizaje descrito anteriormente?",
     "o": [
       "Sopa de letras: los niños y niñas buscan y encierran las palabras que se les muestran.",
       "Juego de naipes: los niños y niñas asocian dos imágenes de los naipes que tienen igual sonido final.",
@@ -242,7 +244,10 @@
       "Lotería de imágenes: se les muestra a los niños y niñas una imagen con cierta cantidad de sílabas y deben marcar las figuras que tienen la misma cantidad."
     ],
     "g": "tap-r2017-16",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tap-2017-17",
@@ -251,9 +256,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2017-17.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2017-17.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nEl equipo técnico de un grupo de NT1 tiene que seleccionar un material para desarrollar progresivamente la conciencia fonológica de las niñas y niños. Se busca que sea un material que puedan utilizar de manera individual o dirigida.\n¿Cuál de los siguientes recursos es el más adecuado para cumplir con dicho objetivo?",
+    "s": "Lea la siguiente situación:\nEl equipo técnico de un grupo de NT1 tiene que seleccionar un material para desarrollar progresivamente la conciencia fonológica de las niñas y niños. Se busca que sea un material que puedan utilizar de manera individual o dirigida.\n¿Cuál de los siguientes recursos es el <u>más adecuado</u> para cumplir con dicho objetivo?",
     "o": [
       "Diario mural.",
       "Abecedario con imágenes.",
@@ -261,7 +268,10 @@
       "Una variada biblioteca de aula."
     ],
     "g": "tap-r2017-17",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tap-2017-18",
@@ -311,9 +321,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2017-21.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2017-21.webp"
+    ],
     "v": "ok",
-    "s": "Lea el siguiente contexto:\nEn un jardín infantil se ha incorporado un niño Síndrome de Down al nivel Medio Mayor. El equipo pedagógico se reúne para analizar la manera de trabajar con él.\n¿Cuál de las siguientes opciones corresponde a una estrategia inclusiva para trabajar con el niño?",
+    "s": "Lea el siguiente contexto:\nEn un jardín infantil se ha incorporado un niño Síndrome de Down al nivel Medio Mayor. El equipo pedagógico se reúne para analizar la manera de trabajar con él.\n¿Cuál de las siguientes opciones corresponde a una estrategia <u>inclusiva</u> para trabajar con el niño?",
     "o": [
       "Construir indicadores de evaluación menos complejos para este niño.",
       "Diversificar las actividades del aula permitiendo al niño trabajar con otros compañeros.",
@@ -488,9 +500,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2017-31.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2017-31.webp"
+    ],
     "v": "ok",
-    "s": "Según lo señalado por la Organización Mundial de la Salud, ¿cuál de las siguientes opciones corresponde al concepto más actual de salud?",
+    "s": "Según lo señalado por la Organización Mundial de la Salud, ¿cuál de las siguientes opciones corresponde al concepto <u>más actual</u> de salud?",
     "o": [
       "Ausencia de enfermedades y trastornos.",
       "Ausencia de alteraciones físicas y psicológicas.",
@@ -498,7 +512,10 @@
       "Estado de bienestar en el cual el individuo es consciente de sus propias capacidades."
     ],
     "g": "tap-r2017-31",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tap-2017-32",
@@ -507,9 +524,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2017-32.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2017-32.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nEn una sala cuna existe un brote de rotavirus. Durante la última semana, ocho de los doce lactantes se han contagiado y se encuentran con licencia médica a causa de dicha enfermedad.\nEn la situación anterior, ¿cuál es la causa más probable de este contagio masivo?",
+    "s": "Lea la siguiente situación:\nEn una sala cuna existe un brote de rotavirus. Durante la última semana, ocho de los doce lactantes se han contagiado y se encuentran con licencia médica a causa de dicha enfermedad.\nEn la situación anterior, ¿cuál es la causa <u>más probable</u> de este contagio masivo?",
     "o": [
       "Escasa ventilación de los espacios.",
       "Mala higienización de los mudadores.",
@@ -558,9 +577,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2017-35.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2017-35.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nAndrés es un niño de dos años que asiste a nivel Medio Menor. Al llegar al jardín, su madre informa que al despertarlo, su hijo presentaba deposiciones blandas. En el transcurso de la mañana, el equipo educativo nota otros síntomas: intranquilidad, irritabilidad, dolor abdominal, vómitos y aumento de sus deposiciones en frecuencia y cantidad.\n¿Qué procedimiento inmediato debe seguir el equipo educativo frente a esta situación?",
+    "s": "Lea la siguiente situación:\nAndrés es un niño de dos años que asiste a nivel Medio Menor. Al llegar al jardín, su madre informa que al despertarlo, su hijo presentaba deposiciones blandas. En el transcurso de la mañana, el equipo educativo nota otros síntomas: intranquilidad, irritabilidad, dolor abdominal, vómitos y aumento de sus deposiciones en frecuencia y cantidad.\n¿Qué procedimiento <u>inmediato</u> debe seguir el equipo educativo frente a esta situación?",
     "o": [
       "Administrarle sales hidratantes.",
       "Trasladarlo a un centro de salud.",
@@ -611,9 +632,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2017-38.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2017-38.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nEmilia se encuentra jugando en el patio. Luego de un tiempo, se acerca a la técnico en atención de párvulos y le dice: “Tía, me está saliendo sangre de la nariz ”. Es primera vez que le pasa.\nDe acuerdo con el Manual de Salud, ¿cuál es la primera acción que debe realizar la técnico ante esta situación?",
+    "s": "Lea la siguiente situación:\nEmilia se encuentra jugando en el patio. Luego de un tiempo, se acerca a la técnico en atención de párvulos y le dice: “Tía, me está saliendo sangre de la nariz ”. Es primera vez que le pasa.\nDe acuerdo con el Manual de Salud, ¿cuál es la <u>primera</u> acción que debe realizar la técnico ante esta situación?",
     "o": [
       "Derivarla al consultorio.",
       "Taponearle la fosa nasal.",
@@ -628,9 +651,11 @@
     "a": "salud",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2017-39.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2017-39.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nSebastián, durante la hora de patio, está jugando a colgarse de las barras que tienen diferentes alturas. Al pasar de una a otra, cae al suelo quejándose de mucho dolor en su brazo izquierdo. Al evaluar la gravedad del accidente, se observa que hay inflamación y deformidad en la extremidad, y que el dolor aumenta a la palpación.\nLuego de esta evaluación, ¿qué acción inmediata se debe realizar frente al accidente descrito?",
+    "s": "Lea la siguiente situación:\nSebastián, durante la hora de patio, está jugando a colgarse de las barras que tienen diferentes alturas. Al pasar de una a otra, cae al suelo quejándose de mucho dolor en su brazo izquierdo. Al evaluar la gravedad del accidente, se observa que hay inflamación y deformidad en la extremidad, y que el dolor aumenta a la palpación.\nLuego de esta evaluación, ¿qué <u>acción inmediata</u> se debe realizar frente al accidente descrito?",
     "o": [
       "Aplicar frío en la zona afectada.",
       "Inmovilizar la extremidad afectada.",
@@ -638,7 +663,10 @@
       "Realizar reducción en la extremidad afectada."
     ],
     "g": "tap-r2017-39",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tap-2017-40",
@@ -647,9 +675,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2017-40.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2017-40.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nEn una sala cuna, en el momento de juego, un lactante accidentalmente desprende uno de los botones de su ropa, lo toma, lo pone dentro de su boca y se atora con este.\nDe acuerdo con el Manual de Salud, ¿cuál es la acción inmediata que se debe realizar ante esta situación?",
+    "s": "Lea la siguiente situación:\nEn una sala cuna, en el momento de juego, un lactante accidentalmente desprende uno de los botones de su ropa, lo toma, lo pone dentro de su boca y se atora con este.\nDe acuerdo con el Manual de Salud, ¿cuál es la <u>acción inmediata</u> que se debe realizar ante esta situación?",
     "o": [
       "Masajearle la espalda para intentar mover el objeto.",
       "Poner al lactante boca abajo para permitir el drenaje postural.",
@@ -809,10 +839,17 @@
     "a": "fundamentos",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2017-50.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2017-50.webp"
+    ],
     "v": "ok",
-    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es más apropiado para evaluar el desempeño de los estudiantes?",
-    "o": ["Rúbrica.", "Pauta de cotejo.", "Escala de apreciación.", "Portafolio de evidencias."]
+    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es <u>más apropiado</u> para evaluar el desempeño de los estudiantes?",
+    "o": [
+      "Rúbrica.",
+      "Pauta de cotejo.",
+      "Escala de apreciación.",
+      "Portafolio de evidencias."
+    ]
   },
   {
     "id": "tap-2017-51",
@@ -835,9 +872,11 @@
     "a": "genericas",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2017-52.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2017-52.webp"
+    ],
     "v": "ok",
-    "s": "¿Qué opción refiere correctamente a la naturaleza y destino de los residuos industriales?",
+    "s": "¿Qué opción refiere correctamente a la naturaleza y destino de los <u>residuos industriales</u>?",
     "o": [
       "Son elementos tóxicos que no pueden ser eliminados o valorizados.",
       "Son elementos inorgánicos que no permiten ser tratados por la propia industria.",
@@ -927,9 +966,11 @@
     "a": "genericas",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2017-58.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2017-58.webp"
+    ],
     "v": "ok",
-    "s": "En la educación técnico profesional, ¿cuál de las siguientes estrategias metodológicas permite abordar de manera más directa objetivos de aprendizaje procedimentales?",
+    "s": "En la educación técnico profesional, ¿cuál de las siguientes estrategias metodológicas permite abordar de manera <u>más directa</u> objetivos de aprendizaje procedimentales?",
     "o": [
       "Juegos de roles.",
       "Salida a terreno.",
@@ -1126,9 +1167,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2018-10.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2018-10.webp"
+    ],
     "v": "ok",
-    "s": "En un nivel Sala Cuna, el equipo educativo busca que los niños y niñas trabajen la expresión plástica a través de sus primeros garabateos espontáneos.\n¿Cuál es la estrategia más apropiada para desarrollar este objetivo de aprendizaje?",
+    "s": "En un nivel Sala Cuna, el equipo educativo busca que los niños y niñas trabajen la expresión plástica a través de sus primeros garabateos espontáneos.\n¿Cuál es la estrategia <u>más apropiada</u> para desarrollar este objetivo de aprendizaje?",
     "o": [
       "Colorear imágenes de su animal favorito.",
       "Pintar con témpera materiales reciclados.",
@@ -1179,9 +1222,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2018-13.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2018-13.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nEl equipo técnico de un grupo de NT1 tiene que seleccionar un material para desarrollar progresivamente la conciencia fonológica de las niñas y niños. Se busca que sea un material que puedan utilizar de manera individual o dirigida.\n¿Cuál de los siguientes recursos es el más adecuado para cumplir con dicho objetivo?",
+    "s": "Lea la siguiente situación:\nEl equipo técnico de un grupo de NT1 tiene que seleccionar un material para desarrollar progresivamente la conciencia fonológica de las niñas y niños. Se busca que sea un material que puedan utilizar de manera individual o dirigida.\n¿Cuál de los siguientes recursos es el <u>más adecuado</u> para cumplir con dicho objetivo?",
     "o": [
       "Diario mural.",
       "Abecedario con imágenes.",
@@ -1189,7 +1234,10 @@
       "Una variada biblioteca de aula."
     ],
     "g": "tap-r2017-17",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tap-2018-14",
@@ -1198,9 +1246,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2018-14.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2018-14.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nUn equipo técnico de un grupo NT2 ha notado que los niños y niñas muestran interés por la lectura y escritura. Frente a este interés, planifican trabajar el aprendizaje esperado específico: “Asociar algunos grafemas a sus correspondientes fonemas”.\n¿Cuál de los siguientes juegos es el más adecuado para abordar el aprendizaje descrito anteriormente?",
+    "s": "Lea la siguiente situación:\nUn equipo técnico de un grupo NT2 ha notado que los niños y niñas muestran interés por la lectura y escritura. Frente a este interés, planifican trabajar el aprendizaje esperado específico: “Asociar algunos grafemas a sus correspondientes fonemas”.\n¿Cuál de los siguientes juegos es el <u>más adecuado</u> para abordar el aprendizaje descrito anteriormente?",
     "o": [
       "Sopa de letras: los niños y niñas buscan y encierran las palabras que se les muestran.",
       "Juego de naipes: los niños y niñas asocian dos imágenes de los naipes que tienen igual sonido final.",
@@ -1208,7 +1258,10 @@
       "Lotería de imágenes: se les muestra a los niños y niñas una imagen con cierta cantidad de sílabas y deben marcar las figuras que tienen la misma cantidad."
     ],
     "g": "tap-r2017-16",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tap-2018-15",
@@ -1229,9 +1282,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2018-16.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2018-16.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nUn equipo educativo de un NT2 se propone como objetivo de aprendizaje que los párvulos manifiesten interés por realizar experiencias de indagación, a través de la observación de un cambio físico de la materia.\n¿Cuál de las siguientes experiencias es más pertinente para alcanzar el objetivo propuesto?",
+    "s": "Lea la siguiente situación:\nUn equipo educativo de un NT2 se propone como objetivo de aprendizaje que los párvulos manifiesten interés por realizar experiencias de indagación, a través de la observación de un cambio físico de la materia.\n¿Cuál de las siguientes experiencias es <u>más pertinente</u> para alcanzar el objetivo propuesto?",
     "o": [
       "Observar los cambios en un chocolate que se expone al sol.",
       "Observar un huevo crudo y compararlo con un huevo cocido.",
@@ -1260,13 +1315,25 @@
     "a": "fundamentos",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2018-18.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2018-18.webp"
+    ],
     "v": "ok",
-    "s": "Un equipo educativo de un NT2 busca trabajar habilidades de clasificación con su grupo. Para ello, cuenta con el siguiente material:\n¿Con cuántos criterios de clasificación se puede trabajar como máximo con este material?",
-    "o": ["1", "2", "3", "4"],
-    "ie": ["/ecep/eb-atencion-parvulos-tp/f/2018-18.webp"],
+    "s": "Un equipo educativo de un NT2 busca trabajar habilidades de clasificación con su grupo. Para ello, cuenta con el siguiente material:\n¿Con cuántos criterios de clasificación se puede trabajar <u>como máximo</u> con este material?",
+    "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "ie": [
+      "/ecep/eb-atencion-parvulos-tp/f/2018-18.webp"
+    ],
     "g": "tap-r2018-18",
-    "rep": [2018, 2019]
+    "rep": [
+      2018,
+      2019
+    ]
   },
   {
     "id": "tap-2018-19",
@@ -1287,9 +1354,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2018-20.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2018-20.webp"
+    ],
     "v": "ok",
-    "s": "Observe los siguientes resultados de la evaluación de Pedro, de 4 años, en el núcleo de Relaciones lógico matemáticas.\nIndicador Siempre A veces Nunca\n- Identifica semejanzas entre objetos. X\n- Identifica diferencias entre objetos. X\n- Identifica el criterio de semejanza y X diferencia detectado.\n¿Cuál es el siguiente objetivo de aprendizaje que debe alcanzar Pedro?",
+    "s": "Observe los siguientes resultados de la evaluación de Pedro, de 4 años, en el núcleo de Relaciones lógico matemáticas.\n<t># Indicador | Siempre | A veces | Nunca</t>\n<t>- Identifica semejanzas entre objetos. | X |  | </t>\n<t>- Identifica diferencias entre objetos. | X |  | </t>\n<t>- Identifica el criterio de semejanza y diferencia detectado. | X |  | </t>\n¿Cuál es el siguiente objetivo de aprendizaje que debe alcanzar Pedro?",
     "o": [
       "Escribir el símbolo numérico del total de objetos que observa.",
       "Realizar conteo exacto de objetos que pertenecen a un mismo grupo.",
@@ -1304,10 +1373,17 @@
     "a": "fundamentos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2018-21.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2018-21.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nEn un nivel Medio Mayor, la educadora se encuentra realizando una actividad orientada a la clasificación de elementos. Para esto, le entrega a cada niño un set de figuras geométricas de distintos colores, tamaños y formas. Mientras todos trabajan en la actividad, Pablo se frustra porque no consigue disponer el material de la forma que él quiere, por lo que bota todos los materiales al suelo, negándose a seguir trabajando. Nunca antes había manifestado una conducta de este tipo.\n¿Cuál de los siguientes instrumentos de evaluación es el más pertinente para consignar la reacción del niño?",
-    "o": ["Rúbrica.", "Registro anecdótico.", "Escala de apreciación.", "Registro de observación."]
+    "s": "Lea la siguiente situación:\nEn un nivel Medio Mayor, la educadora se encuentra realizando una actividad orientada a la clasificación de elementos. Para esto, le entrega a cada niño un set de figuras geométricas de distintos colores, tamaños y formas. Mientras todos trabajan en la actividad, Pablo se frustra porque no consigue disponer el material de la forma que él quiere, por lo que bota todos los materiales al suelo, negándose a seguir trabajando. Nunca antes había manifestado una conducta de este tipo.\n¿Cuál de los siguientes instrumentos de evaluación es el <u>más pertinente</u> para consignar la reacción del niño?",
+    "o": [
+      "Rúbrica.",
+      "Registro anecdótico.",
+      "Escala de apreciación.",
+      "Registro de observación."
+    ]
   },
   {
     "id": "tap-2018-22",
@@ -1347,9 +1423,11 @@
     "a": "cuidado",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2018-24.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2018-24.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nEn un jardín infantil se ha detectado un alto porcentaje de obesidad infantil. El equipo educativo ha tenido que tomar medidas, junto al apoyo de un nutricionista, para ajustar la dieta y proporcionar una alimentación más adecuada a las necesidades de los niños y niñas.\n¿Cuál de las siguientes medidas es la más efectiva y directa para disminuir el nivel de obesidad de los niños y niñas del curso?",
+    "s": "Lea la siguiente situación:\nEn un jardín infantil se ha detectado un alto porcentaje de obesidad infantil. El equipo educativo ha tenido que tomar medidas, junto al apoyo de un nutricionista, para ajustar la dieta y proporcionar una alimentación más adecuada a las necesidades de los niños y niñas.\n¿Cuál de las siguientes medidas es <u>la más efectiva y directa</u> para disminuir el nivel de obesidad de los niños y niñas del curso?",
     "o": [
       "Disminuir la cantidad de aderezos y sal en la minuta semanal.",
       "Disminuir la cantidad de grasas y azúcares en la minuta semanal.",
@@ -1493,9 +1571,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2018-32.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2018-32.webp"
+    ],
     "v": "ok",
-    "s": "Según lo señalado por la Organización Mundial de la Salud, ¿cuál de las siguientes opciones corresponde al concepto más actual de salud?",
+    "s": "Según lo señalado por la Organización Mundial de la Salud, ¿cuál de las siguientes opciones corresponde al concepto <u>más actual</u> de salud?",
     "o": [
       "Ausencia de enfermedades y trastornos.",
       "Ausencia de alteraciones físicas y psicológicas.",
@@ -1503,7 +1583,10 @@
       "Estado de bienestar en el cual el individuo es consciente de sus propias capacidades."
     ],
     "g": "tap-r2017-31",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tap-2018-33",
@@ -1577,9 +1660,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2018-37.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2018-37.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nEn un jardín infantil, una niña de nivel Medio Mayor presenta repentinamente vómitos y diarrea aguda.\nEl equipo educativo atiende a la niña e informa a los padres de la situación.\n¿Qué medida inmediata debe tomar el personal frente a los síntomas presentados por la niña para evitar que empeore su situación?",
+    "s": "Lea la siguiente situación:\nEn un jardín infantil, una niña de nivel Medio Mayor presenta repentinamente vómitos y diarrea aguda.\nEl equipo educativo atiende a la niña e informa a los padres de la situación.\n¿Qué <u>medida inmediata</u> debe tomar el personal frente a los síntomas presentados por la niña para evitar que empeore su situación?",
     "o": [
       "Darle dieta blanda.",
       "Darle agua.",
@@ -1628,9 +1713,11 @@
     "a": "salud",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2018-40.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2018-40.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nSebastián, durante la hora de patio, está jugando a colgarse de las barras que tienen diferentes alturas. Al pasar de una a otra, cae al suelo quejándose de mucho dolor en su brazo izquierdo. Al evaluar la gravedad del accidente, se observa que hay inflamación y deformidad en la extremidad, y que el dolor aumenta a la palpación.\nLuego de esta evaluación, ¿qué acción inmediata se debe realizar frente al accidente descrito?",
+    "s": "Lea la siguiente situación:\nSebastián, durante la hora de patio, está jugando a colgarse de las barras que tienen diferentes alturas. Al pasar de una a otra, cae al suelo quejándose de mucho dolor en su brazo izquierdo. Al evaluar la gravedad del accidente, se observa que hay inflamación y deformidad en la extremidad, y que el dolor aumenta a la palpación.\nLuego de esta evaluación, ¿qué <u>acción inmediata</u> se debe realizar frente al accidente descrito?",
     "o": [
       "Aplicar frío en la zona afectada.",
       "Inmovilizar la extremidad afectada.",
@@ -1638,7 +1725,10 @@
       "Realizar reducción en la extremidad afectada."
     ],
     "g": "tap-r2017-39",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tap-2018-41",
@@ -1647,9 +1737,11 @@
     "a": "salud",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2018-41.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2018-41.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nUn niño de nivel Medio Mayor, mientras corre por el patio, tropieza y resulta herido en el mentón. La técnico en atención de párvulos es alertada de esta situación por el llanto del niño. Mientras trata de calmarlo y consolarlo, se percata de que la herida es cortante, poco profunda y con sangrado.\nEn la situación descrita, ¿cuál es la primera acción de primeros auxilios que debe realizar la técnico en atención de párvulos para asistirlo?",
+    "s": "Lea la siguiente situación:\nUn niño de nivel Medio Mayor, mientras corre por el patio, tropieza y resulta herido en el mentón. La técnico en atención de párvulos es alertada de esta situación por el llanto del niño. Mientras trata de calmarlo y consolarlo, se percata de que la herida es cortante, poco profunda y con sangrado.\nEn la situación descrita, ¿cuál es la <u>primera acción</u> de primeros auxilios que debe realizar la técnico en atención de párvulos para asistirlo?",
     "o": [
       "Aplicar solución antiséptica.",
       "Poner parche de afrontamiento.",
@@ -1717,9 +1809,11 @@
     "a": "salud",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2018-45.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2018-45.webp"
+    ],
     "v": "ok",
-    "s": "Según el Protocolo Detección e Intervención en Situaciones de Maltrato Infantil, ¿cuál debe ser la primera medida que debe tomar el equipo educativo al detectar indicadores evidentes de maltrato infantil en un párvulo?",
+    "s": "Según el Protocolo Detección e Intervención en Situaciones de Maltrato Infantil, ¿cuál debe ser la <u>primera medida</u> que debe tomar el equipo educativo al detectar indicadores evidentes de maltrato infantil en un párvulo?",
     "o": [
       "Indagar en el contexto de maltrato abordando la situación con el párvulo.",
       "Denunciar el maltrato detectado a la Unidad de protección y buen trato correspondiente.",
@@ -1950,10 +2044,17 @@
     "a": "genericas",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2018-59.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2018-59.webp"
+    ],
     "v": "ok",
-    "s": "Una docente requiere seleccionar una estrategia para enseñar la aplicación de un procedimiento complejo, referido al uso de un equipo eléctrico. Principalmente, espera que sus estudiantes aprendan a usar el equipo con especial énfasis en la seguridad propia y de terceros en su operación.\n¿Cuál de las siguientes metodologías permite abordar este aprendizaje de manera más directa?",
-    "o": ["Texto guía.", "Estudio de casos.", "Demostración guiada.", "Resolución de problemas."]
+    "s": "Una docente requiere seleccionar una estrategia para enseñar la aplicación de un procedimiento complejo, referido al uso de un equipo eléctrico. Principalmente, espera que sus estudiantes aprendan a usar el equipo con especial énfasis en la seguridad propia y de terceros en su operación.\n¿Cuál de las siguientes metodologías permite abordar este aprendizaje de manera <u>más directa</u>?",
+    "o": [
+      "Texto guía.",
+      "Estudio de casos.",
+      "Demostración guiada.",
+      "Resolución de problemas."
+    ]
   },
   {
     "id": "tap-2018-60",
@@ -2175,9 +2276,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2019-13.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2019-13.webp"
+    ],
     "v": "ok",
-    "s": "Un equipo técnico de un grupo NT2 ha notado que los niños y niñas muestran interés por la lectura y escritura. Frente a este interés, planifican trabajar el aprendizaje esperado específico: “Asociar algunos grafemas a sus correspondientes fonemas”.\n¿Cuál de los siguientes juegos es el más adecuado para abordar el aprendizaje descrito anteriormente?",
+    "s": "Un equipo técnico de un grupo NT2 ha notado que los niños y niñas muestran interés por la lectura y escritura. Frente a este interés, planifican trabajar el aprendizaje esperado específico: “Asociar algunos grafemas a sus correspondientes fonemas”.\n¿Cuál de los siguientes juegos es el <u>más adecuado</u> para abordar el aprendizaje descrito anteriormente?",
     "o": [
       "Sopa de letras: los niños y niñas buscan y encierran las palabras que se les muestran.",
       "Juego de naipes: los niños y niñas asocian dos imágenes de los naipes que tienen igual sonido final.",
@@ -2209,12 +2312,23 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2019-15.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2019-15.webp"
+    ],
     "v": "ok",
-    "s": "En un nivel de transición, con el objetivo de trabajar la expresión plástica, el equipo educativo lee a los niños y niñas un cuento. Luego tendrán que representar los personajes del relato aplicando los elementos plásticos de forma, color y volumen.\n¿Cuál es el recurso más apropiado para el logro de este objetivo de aprendizaje?",
-    "o": ["Greda.", "Témpera.", "Plasticina.", "Lápices de cera."],
+    "s": "En un nivel de transición, con el objetivo de trabajar la expresión plástica, el equipo educativo lee a los niños y niñas un cuento. Luego tendrán que representar los personajes del relato aplicando los elementos plásticos de forma, color y volumen.\n¿Cuál es el recurso <u>más apropiado</u> para el logro de este objetivo de aprendizaje?",
+    "o": [
+      "Greda.",
+      "Témpera.",
+      "Plasticina.",
+      "Lápices de cera."
+    ],
     "g": "tap-r2019-15",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2019-16",
@@ -2223,9 +2337,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2019-16.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2019-16.webp"
+    ],
     "v": "ok",
-    "s": "El equipo educativo del nivel Sala Cuna Menor está buscando estrategias didácticas para desarrollar el siguiente objetivo de aprendizaje del núcleo Pensamiento Matemático: “Explorar a través de sus experiencias sensoriales y motrices, atributos de los objetos, tales como tamaño, textura y dureza”.\nDe acuerdo con la información anterior, ¿cuál de las siguientes estrategias planteadas sería la más adecuada para desarrollar este objetivo de aprendizaje?",
+    "s": "El equipo educativo del nivel Sala Cuna Menor está buscando estrategias didácticas para desarrollar el siguiente objetivo de aprendizaje del núcleo Pensamiento Matemático: “Explorar a través de sus experiencias sensoriales y motrices, atributos de los objetos, tales como tamaño, textura y dureza”.\nDe acuerdo con la información anterior, ¿cuál de las siguientes estrategias planteadas sería la <u>más adecuada</u> para desarrollar este objetivo de aprendizaje?",
     "o": [
       "Mostrarle al bebé su juguete favorito y luego cubrirlo con una tela y preguntarle: ¿dónde está?",
       "Entregarle al bebé una torre de bloques y pedirle que ponga otros para construir una torre más alta.",
@@ -2233,7 +2349,11 @@
       "Facilitarle al bebé telas de colores y cascabeles donde siga el ritmo con movimientos de arriba y abajo, adelante y atrás."
     ],
     "g": "tap-r2019-16",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2019-17",
@@ -2271,13 +2391,25 @@
     "a": "fundamentos",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2019-19.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2019-19.webp"
+    ],
     "v": "ok",
-    "s": "Un equipo educativo de un NT2 busca trabajar habilidades de clasificación con su grupo. Para ello, cuenta con el siguiente material:\n¿Con cuántos criterios de clasificación se puede trabajar como máximo con este material?",
-    "o": ["1", "2", "3", "4"],
-    "ie": ["/ecep/eb-atencion-parvulos-tp/f/2019-19.webp"],
+    "s": "Un equipo educativo de un NT2 busca trabajar habilidades de clasificación con su grupo. Para ello, cuenta con el siguiente material:\n¿Con cuántos criterios de clasificación se puede trabajar <u>como máximo</u> con este material?",
+    "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "ie": [
+      "/ecep/eb-atencion-parvulos-tp/f/2019-19.webp"
+    ],
     "g": "tap-r2018-18",
-    "rep": [2018, 2019]
+    "rep": [
+      2018,
+      2019
+    ]
   },
   {
     "id": "tap-2019-20",
@@ -2317,10 +2449,17 @@
     "a": "fundamentos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2019-22.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2019-22.webp"
+    ],
     "v": "ok",
-    "s": "En un nivel Medio Mayor, la educadora se encuentra realizando una actividad orientada a la clasificación de elementos. Para esto, le entrega a cada niño un set de figuras geométricas de distintos colores, tamaños y formas. Mientras todos trabajan en la actividad, Pablo se frustra porque no consigue disponer el material de la forma que él quiere, por lo que bota todos los materiales al suelo, negándose a seguir trabajando. Nunca antes había manifestado una conducta de este tipo.\n¿Cuál de los siguientes instrumentos de evaluación es el más pertinente para consignar la reacción del niño?",
-    "o": ["Rúbrica.", "Registro anecdótico.", "Escala de apreciación.", "Registro de observación."]
+    "s": "En un nivel Medio Mayor, la educadora se encuentra realizando una actividad orientada a la clasificación de elementos. Para esto, le entrega a cada niño un set de figuras geométricas de distintos colores, tamaños y formas. Mientras todos trabajan en la actividad, Pablo se frustra porque no consigue disponer el material de la forma que él quiere, por lo que bota todos los materiales al suelo, negándose a seguir trabajando. Nunca antes había manifestado una conducta de este tipo.\n¿Cuál de los siguientes instrumentos de evaluación es el <u>más pertinente</u> para consignar la reacción del niño?",
+    "o": [
+      "Rúbrica.",
+      "Registro anecdótico.",
+      "Escala de apreciación.",
+      "Registro de observación."
+    ]
   },
   {
     "id": "tap-2019-23",
@@ -2329,10 +2468,17 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2019-23.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2019-23.webp"
+    ],
     "v": "ok",
-    "s": "¿A qué tipo de instrumento de evaluación corresponde el siguiente ejemplo?\nIndicadores Categorías\nSiempre Muchas Algunas Nunca veces veces\nRespeta turnos.\nExpone sus propias ideas.\nEscucha atentamente a los demás.\nRespeta la opinión de sus compañeros y compañeras.\nParticipa activamente en la toma de decisiones del grupo.",
-    "o": ["Rúbrica.", "Lista de cotejo.", "Escala de apreciación.", "Registro de observación."]
+    "s": "Observe el siguiente ejemplo de instrumento de evaluación:\n<t># Indicadores | Siempre | Muchas veces | Algunas veces | Nunca</t>\n<t>Respeta turnos. |  |  |  | </t>\n<t>Expone sus propias ideas. |  |  |  | </t>\n<t>Escucha atentamente a los demás. |  |  |  | </t>\n<t>Respeta la opinión de sus compañeros y compañeras. |  |  |  | </t>\n<t>Participa activamente en la toma de decisiones del grupo. |  |  |  | </t>\n¿A qué tipo de instrumento de evaluación corresponde el ejemplo anterior?",
+    "o": [
+      "Rúbrica.",
+      "Lista de cotejo.",
+      "Escala de apreciación.",
+      "Registro de observación."
+    ]
   },
   {
     "id": "tap-2019-24",
@@ -2387,9 +2533,11 @@
     "a": "cuidado",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2019-27.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2019-27.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuál de los siguientes procesos del desarrollo de niños y niñas de entre 6 y 11 meses permite iniciar una adecuada alimentación complementaria?",
+    "s": "¿Cuál de los siguientes procesos del desarrollo de niños y niñas de entre 6 y 11 meses permite <u>iniciar</u> una adecuada alimentación complementaria?",
     "o": [
       "Erupción dentaria.",
       "Extinción del reflejo de extrusión.",
@@ -2397,7 +2545,11 @@
       "Disminución fisiológica del apetito."
     ],
     "g": "tap-r2019-27",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2019-28",
@@ -2613,9 +2765,11 @@
     "a": "salud",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2019-40.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2019-40.webp"
+    ],
     "v": "ok",
-    "s": "En un nivel de Sala Cuna, un lactante se atora con un objeto extraño, impidiéndole respirar y toser.\n¿Cuál es la técnica de primeros auxilios inmediata que debe aplicarse frente a esta situación?",
+    "s": "En un nivel de Sala Cuna, un lactante se atora con un objeto extraño, impidiéndole respirar y toser.\n¿Cuál es la técnica de primeros auxilios <u>inmediata</u> que debe aplicarse frente a esta situación?",
     "o": [
       "Tomar al lactante de los tobillos y colgarlo para facilitar la salida del cuerpo extraño.",
       "Dar al lactante cuatro golpes fuertes entre los omóplatos, utilizando el talón de la mano.",
@@ -2907,9 +3061,11 @@
     "a": "salud",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2019-57.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2019-57.webp"
+    ],
     "v": "ok",
-    "s": "De acuerdo con las recomendaciones que entrega la ONEMI, si un docente está trabajando en el taller con sus estudiantes, ¿qué acción debe realizar este docente durante un sismo fuerte?",
+    "s": "De acuerdo con las recomendaciones que entrega la ONEMI, si un docente está trabajando en el taller con sus estudiantes, ¿qué acción debe realizar este docente <u>durante</u> un sismo fuerte?",
     "o": [
       "Bajar objetos peligrosos a nivel del suelo.",
       "Evacuar a los estudiantes hacia una zona segura.",
@@ -2924,9 +3080,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2019-58.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2019-58.webp"
+    ],
     "v": "ok",
-    "s": "De acuerdo con las orientaciones para la gestión e implementación del currículum de la FDTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "s": "De acuerdo con las orientaciones para la gestión e implementación del currículum de la FDTP, ¿cuál es la <u>primera</u> tarea a realizar por los docentes para la apropiación del currículum?",
     "o": [
       "Ejecutar un diagnóstico escolar.",
       "Efectuar una contextualización curricular.",
@@ -2958,14 +3116,16 @@
     "a": "fundamentos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2019-60.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2019-60.webp"
+    ],
     "v": "ok",
     "s": "En un liceo, la profesora solicita a los estudiantes que realicen una investigación bibliográfica con fuentes digitales y actualizadas. Los y las estudiantes deben señalar la fuente, según las indicaciones de la profesora.\n¿Qué indicaciones debe dar la docente para que los y las estudiantes resguarden la validez de la fuente seleccionada?",
     "o": [
       "La fuente debe provenir de redes sociales con autor conocido.",
       "La fuente debe ser de páginas web visitadas por un alto número de usuarios.",
       "La fuente debe ser de páginas web internacionales y preferentemente en inglés.",
-      "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet. Atención de Párvulos 11 A B C D 36 A B C D 12 A B C D 37 A B C D 13 A B C D 38 A B C D Rut 14 A B C D 39 A B C D 15 A B C D 40 A B C D 16 A B C D 41 A B C D 0 0 0 0 0 0 0 0 0 17 A B C D 42 A B C D 1 1 1 1 1 1 1 1 1 2 2 2 2 2 2 2 2 2 18 A B C D 43 A B C D 3 3 3 3 3 3 3 3 3 19 A B C D 44 A B C D 4 4 4 4 4 4 4 4 4 20 A B C D 45 A B C D 5 5 5 5 5 5 5 5 5 21 A B C D 46 A B C D D 6 6 6 6 6 6 6 6 6 7 7 7 7 7 7 7 7 7 22 A B C D 47 A B C D 8 8 8 8 8 8 8 8 8 23 A B C D 48 A B C D 9 9 9 9 9 9 9 9 9 24 A B C D 49 A B C D K A B D A B C D 25 C 50 1 A B C D 26 A B C D 51 A B C D 2 A B C D 27 A B C D 52 A B C D 3 A B C D 28 A B C D 53 A B C D 4 A B C D 29 A B C D 54 A B C D 5 A B C D 30 A B C D 55 A B C D 6 A B C D 31 A B C D 56 A B C D 7 A B C D 32 A B C D 57 A B C D 8 A B C D 33 A B C D 58 A B C D 9 A B C D 34 A B C D 59 A B C D 10 A B C D 35 A B C D 60 A B C D"
+      "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet."
     ]
   },
   {
@@ -3192,12 +3352,23 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2020-13.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2020-13.webp"
+    ],
     "v": "ok",
-    "s": "En un nivel de transición, con el objetivo de trabajar la expresión plástica, el equipo educativo lee a los niños y niñas un cuento. Luego tendrán que representar los personajes del relato aplicando los elementos plásticos de forma, color y volumen.\n¿Cuál es el recurso más apropiado para el logro de este objetivo de aprendizaje?",
-    "o": ["Greda.", "Témpera.", "Plasticina.", "Lápices de cera."],
+    "s": "En un nivel de transición, con el objetivo de trabajar la expresión plástica, el equipo educativo lee a los niños y niñas un cuento. Luego tendrán que representar los personajes del relato aplicando los elementos plásticos de forma, color y volumen.\n¿Cuál es el recurso <u>más apropiado</u> para el logro de este objetivo de aprendizaje?",
+    "o": [
+      "Greda.",
+      "Témpera.",
+      "Plasticina.",
+      "Lápices de cera."
+    ],
     "g": "tap-r2019-15",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2020-14",
@@ -3242,9 +3413,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2020-16.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2020-16.webp"
+    ],
     "v": "ok",
-    "s": "El equipo educativo del nivel Sala Cuna Menor está buscando estrategias didácticas para desarrollar el siguiente objetivo de aprendizaje del núcleo Pensamiento Matemático: “Explorar a través de sus experiencias sensoriales y motrices, atributos de los objetos, tales como tamaño, textura y dureza”.\nDe acuerdo con la información anterior, ¿cuál de las siguientes estrategias planteadas sería la más adecuada para desarrollar este objetivo de aprendizaje?",
+    "s": "El equipo educativo del nivel Sala Cuna Menor está buscando estrategias didácticas para desarrollar el siguiente objetivo de aprendizaje del núcleo Pensamiento Matemático: “Explorar a través de sus experiencias sensoriales y motrices, atributos de los objetos, tales como tamaño, textura y dureza”.\nDe acuerdo con la información anterior, ¿cuál de las siguientes estrategias planteadas sería la <u>más adecuada</u> para desarrollar este objetivo de aprendizaje?",
     "o": [
       "Mostrarle al bebé su juguete favorito y luego cubrirlo con una tela y preguntarle: ¿dónde está?",
       "Entregarle al bebé una torre de bloques y pedirle que ponga otros para construir una torre más alta.",
@@ -3252,7 +3425,11 @@
       "Facilitarle al bebé telas de colores y cascabeles donde siga el ritmo con movimientos de arriba y abajo, adelante y atrás."
     ],
     "g": "tap-r2019-16",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2020-17",
@@ -3368,9 +3545,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2020-23.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2020-23.webp"
+    ],
     "v": "ok",
-    "s": "La evaluación aplicada por un equipo pedagógico del Nivel de Transición, al finalizar el primer semestre, muestra que en el núcleo de Lenguaje Verbal se evidencian avances en conciencia fonológica y escritura, en cambio, se observa bajo progreso en la expresión oral al utilizar frases completas, así como en comprensión explícita de textos.\nEl segundo semestre la educadora tiene planificado comenzar con la unidad \"Los insectos\". ¿Cuál de las siguientes experiencias de aprendizaje del núcleo Lenguaje Verbal sería más pertinente desarrollar con este grupo de párvulos, atendiendo el resultado de la evaluación anterior?",
+    "s": "La evaluación aplicada por un equipo pedagógico del Nivel de Transición, al finalizar el primer semestre, muestra que en el núcleo de Lenguaje Verbal se evidencian avances en conciencia fonológica y escritura, en cambio, se observa bajo progreso en la expresión oral al utilizar frases completas, así como en comprensión explícita de textos.\nEl segundo semestre la educadora tiene planificado comenzar con la unidad \"Los insectos\". ¿Cuál de las siguientes experiencias de aprendizaje del núcleo Lenguaje Verbal sería <u>más pertinente</u> desarrollar con este grupo de párvulos, atendiendo el resultado de la evaluación anterior?",
     "o": [
       "Clasificación de insectos según el sonido inicial. Descripción de rasgos de los insectos observados en láminas.",
       "Disertación sobre clasificación de insectos. Escritura espontánea sobre las características de los insectos y su clasificación.",
@@ -3404,9 +3583,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2020-25.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2020-25.webp"
+    ],
     "v": "ok",
-    "s": "Siguiendo la planificación de un NT2, en la última unidad se trabajó la seriación de cinco elementos según su longitud. A lo largo del proceso se hicieron evaluaciones formativas considerando cómo realizaba la tarea cada uno de los niños y niñas. Al finalizar la unidad, la educadora requiere distinguir entre los siguientes desempeños:\nLogra seriar correctamente los cinco elementos.\nNo logra seriar correctamente los cinco elementos.\nConsiderando la situación anterior, ¿cuál es el instrumento más adecuado para recoger la información que necesita la educadora?",
+    "s": "Siguiendo la planificación de un NT2, en la última unidad se trabajó la seriación de cinco elementos según su longitud. A lo largo del proceso se hicieron evaluaciones formativas considerando cómo realizaba la tarea cada uno de los niños y niñas. Al finalizar la unidad, la educadora requiere distinguir entre los siguientes desempeños:\nLogra seriar correctamente los cinco elementos.\nNo logra seriar correctamente los cinco elementos.\nConsiderando la situación anterior, ¿cuál es el instrumento <u>más adecuado</u> para recoger la información que necesita la educadora?",
     "o": [
       "Rúbrica.",
       "Lista o pauta de cotejo.",
@@ -3435,9 +3616,11 @@
     "a": "cuidado",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2020-27.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2020-27.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuál de los siguientes procesos del desarrollo de niños y niñas de entre 6 y 11 meses permite iniciar una adecuada alimentación complementaria?",
+    "s": "¿Cuál de los siguientes procesos del desarrollo de niños y niñas de entre 6 y 11 meses permite <u>iniciar</u> una adecuada alimentación complementaria?",
     "o": [
       "Erupción dentaria.",
       "Extinción del reflejo de extrusión.",
@@ -3445,7 +3628,11 @@
       "Disminución fisiológica del apetito."
     ],
     "g": "tap-r2019-27",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2020-28",
@@ -3496,7 +3683,7 @@
       "/ecep/eb-atencion-parvulos-tp/q/2020-30.webp"
     ],
     "v": "ok",
-    "s": "Laura asiste a un nivel Medio Menor, donde todos sus compañeros aún usan pañal. El equipo educativo ha notado que Laura ha comenzando a avisar cuando siente ganas de orinar.\nA partir de la situación descrita, ¿cuál de las siguientes decisiones es la más adecuada frente al incipiente control de esfínteres que muestra Laura?",
+    "s": "Laura asiste a un nivel Medio Menor, donde todos sus compañeros aún usan pañal. El equipo educativo ha notado que Laura ha comenzando a avisar cuando siente ganas de orinar.\nA partir de la situación descrita, ¿cuál de las siguientes decisiones es la <u>más adecuada</u> frente al incipiente control de esfínteres que muestra Laura?",
     "o": [
       "Comenzar el proceso de control de esfínteres de manera individual con Laura.",
       "Dar inicio al proceso de control de esfínteres con Laura y los párvulos de mayor edad.",
@@ -3516,9 +3703,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2020-31.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2020-31.webp"
+    ],
     "v": "ok",
-    "s": "En las Bases Curriculares para la Educación Parvularia, en el núcleo Identidad y Autonomía, se plantea el siguiente Objetivo de Aprendizaje: “Cuidar su bienestar personal, llevando a cabo sus prácticas de higiene con independencia y progresiva responsabilidad”.\nConsiderando las características de los párvulos de NT2 y centrándose en el cuidado bucal, ¿cuál de las siguientes experiencias de aprendizaje sería la más adecuada para trabajar este objetivo?",
+    "s": "En las Bases Curriculares para la Educación Parvularia, en el núcleo Identidad y Autonomía, se plantea el siguiente Objetivo de Aprendizaje: “Cuidar su bienestar personal, llevando a cabo sus prácticas de higiene con independencia y progresiva responsabilidad”.\nConsiderando las características de los párvulos de NT2 y centrándose en el cuidado bucal, ¿cuál de las siguientes experiencias de aprendizaje sería la <u>más adecuada</u> para trabajar este objetivo?",
     "o": [
       "Guiar el correcto cepillado de dientes, moviendo el cepillo y mano de cada párvulo.",
       "Representar acciones que realizan los odontólogos/as en sus consultas, creando un rincón para ello con juguetes.",
@@ -3600,9 +3789,11 @@
     "a": "salud",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2020-36.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2020-36.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuál de las siguientes opciones muestra un error en el control de peso en un niño de dos años?",
+    "s": "¿Cuál de las siguientes opciones muestra un <u>error</u> en el control de peso en un niño de dos años?",
     "o": [
       "Sostener al niño, para evitar caídas durante la medición.",
       "Pesar al niño vestido con ropa ligera, para resguardar su privacidad.",
@@ -3610,7 +3801,10 @@
       "Colocar la pesa en una superficie homogénea, para evitar que se descalibre."
     ],
     "g": "tap-r2020-36",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2020-37",
@@ -3619,9 +3813,11 @@
     "a": "salud",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2020-37.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2020-37.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuál es la primera acción que se debe realizar en caso de una luxación en un niño o niña?",
+    "s": "¿Cuál es la <u>primera</u> acción que se debe realizar en caso de una luxación en un niño o niña?",
     "o": [
       "Aplicar frío local seco.",
       "Inmovilizar comprimiendo con vendaje la zona lesionada.",
@@ -3629,7 +3825,10 @@
       "Inmovilizar con vendaje, manteniendo la zona lesionada en la misma posición."
     ],
     "g": "tap-r2020-37",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2020-38",
@@ -3690,9 +3889,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2020-41.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2020-41.webp"
+    ],
     "v": "ok",
-    "s": "¿Qué acción es un error al momento de inhalar a un niño de 2 años con mascarilla valvulada?",
+    "s": "¿Qué acción es un <u>error</u> al momento de inhalar a un niño de 2 años con mascarilla valvulada?",
     "o": [
       "Sentar al párvulo en la falda del adulto.",
       "Mantener la cámara ligeramente inclinada hacia arriba.",
@@ -3700,7 +3901,10 @@
       "Introducir más de una dosis en la cámara mientras se inhala al párvulo."
     ],
     "g": "tap-r2020-41",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2020-42",
@@ -3894,9 +4098,11 @@
     "a": "genericas",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2020-52.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2020-52.webp"
+    ],
     "v": "ok",
-    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que <u>mejor</u> cumple los requerimientos de la docente?",
     "o": [
       "Un tablero virtual para compartir enlaces como Symbaloo.",
       "Una aplicación para hacer lluvias de ideas como Stormboard.",
@@ -3904,7 +4110,10 @@
       "Un sitio para intercambiar opiniones de forma visual como Marqueed."
     ],
     "g": "tap-r2020-52",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2020-53",
@@ -3913,9 +4122,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2020-53.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2020-53.webp"
+    ],
     "v": "ok",
-    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la <u>primera</u> tarea a realizar por los docentes para la apropiación del currículum?",
     "o": [
       "Ejecutar un diagnóstico escolar.",
       "Efectuar una contextualización curricular.",
@@ -3923,7 +4134,10 @@
       "Realizar un análisis comprensivo del currículum."
     ],
     "g": "tap-r2020-53",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2020-54",
@@ -3970,12 +4184,22 @@
     "a": "genericas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2020-56.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2020-56.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
-    "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico.</u>\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": [
+      "A la actitud.",
+      "A la destreza.",
+      "A la habilidad.",
+      "Al conocimiento."
+    ],
     "g": "tap-r2020-56",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2020-57",
@@ -4182,15 +4406,15 @@
     "y": 2021,
     "n": 8,
     "a": "cuidado",
-    "m": "i",
+    "m": "h",
     "c": 0,
     "img": [
       "/ecep/eb-atencion-parvulos-tp/q/2021-08.webp"
     ],
     "v": "ok",
-    "s": "En el siguiente esquema se presentan las ideas centrales de dos autores precursores en el desarrollo del campo de la Educación Parvularia:\nIdeas principales de precursores de la\nEducación Parvularia\nPropuso que la finalidad principal de la",
+    "s": "En el siguiente esquema se presentan las ideas centrales de dos autores precursores en el desarrollo del campo de la Educación Parvularia:\n¿A qué precursores de la Educación Parvularia corresponden los aportes descritos en los números 1 y 2, respectivamente?",
     "o": [
-      "A enseñanza no consistía en hacer que el Propuso que los centros de interés ES A ALA AA h ñ A niño adquiera conocimientos y a aptitudes, sino en desarrollar las necesidades de alimentación, higiene, AAA E fui tecció def fuerzas de su inteligencia, tomando en refugio protección y etensa. cuenta al individuo como una unidad Consideraba que las necesidades AO E E básicas de | h de inteligencia, sentimiento y AS A A moralidad. — Incluyó también la similares, por lo tanto, los centros de a a interés tendrían validez general, siend educación física como un medio de fortaleza y resistencia corporal, igual de útiles para el aprendizaje de A An OaES OSLO cerrando así el ciclo de una educación E integral, que va desde lo más espiritual a lo puramente corporal. ¿A qué precursores de la Educación Parvularia corresponden los aportes descritos en los números 1 y 2, respectivamente? Decroly y Pestalozzi.",
+      "Decroly y Pestalozzi.",
       "Montessori y Froebel.",
       "Froebel y hermanas Agazzi.",
       "Hermanas Agazzi y Decroly."
@@ -4260,9 +4484,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2021-12.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2021-12.webp"
+    ],
     "v": "ok",
-    "s": "EnunNT2 el equipo educativo se propone desarrollar la conciencia fonológica de los niños y niñas, en el ámbito de Lenguaje verbal. Para ello, planifican actividades orientadas a la realización de síntesis fonémica de palabras conocidas.\nPara la situación descrita, ¿cuál de las siguientes actividades permite abordar el propósito pedagógico del equipo educativo?",
+    "s": "En un NT2 el equipo educativo se propone desarrollar la conciencia fonológica de los niños y niñas, en el ámbito de Lenguaje verbal. Para ello, planifican actividades orientadas a la realización de síntesis fonémica de palabras conocidas.\nPara la situación descrita, ¿cuál de las siguientes actividades permite abordar el propósito pedagógico del equipo educativo?",
     "o": [
       "Identificar palabras que riman dentro de una canción.",
       "Jugar a descubrir palabras escuchando los sonidos que las componen.",
@@ -4277,12 +4503,23 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2021-13.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2021-13.webp"
+    ],
     "v": "ok",
-    "s": "En un nivel de transición, con el objetivo de trabajar la expresión plástica, el equipo educativo lee a los niños y niñas un cuento. Luego tendrán que representar los personajes del relato aplicando los elementos plásticos de forma, color y volumen.\n¿Cuál es el recurso más apropiado para el logro de este objetivo de aprendizaje?",
-    "o": ["Greda.", "Témpera.", "Plasticina.", "Lápices de cera."],
+    "s": "En un nivel de transición, con el objetivo de trabajar la expresión plástica, el equipo educativo lee a los niños y niñas un cuento. Luego tendrán que representar los personajes del relato aplicando los elementos plásticos de forma, color y volumen.\n¿Cuál es el recurso <u>más apropiado</u> para el logro de este objetivo de aprendizaje?",
+    "o": [
+      "Greda.",
+      "Témpera.",
+      "Plasticina.",
+      "Lápices de cera."
+    ],
     "g": "tap-r2019-15",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2021-14",
@@ -4327,9 +4564,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2021-16.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2021-16.webp"
+    ],
     "v": "ok",
-    "s": "El equipo educativo del nivel Sala Cuna Menor está buscando estrategias didácticas para desarrollar el siguiente objetivo de aprendizaje del núcleo Pensamiento Matemático: “Explorar a través de sus experiencias sensoriales y motrices, atributos de los objetos, tales como tamaño, textura y dureza”.\nDe acuerdo con la información anterior, ¿cuál de las siguientes estrategias planteadas sería la más adecuada para desarrollar este objetivo de aprendizaje?",
+    "s": "El equipo educativo del nivel Sala Cuna Menor está buscando estrategias didácticas para desarrollar el siguiente objetivo de aprendizaje del núcleo Pensamiento Matemático: “Explorar a través de sus experiencias sensoriales y motrices, atributos de los objetos, tales como tamaño, textura y dureza”.\nDe acuerdo con la información anterior, ¿cuál de las siguientes estrategias planteadas sería la <u>más adecuada</u> para desarrollar este objetivo de aprendizaje?",
     "o": [
       "Mostrarle al bebé su juguete favorito y luego cubrirlo con una tela y preguntarle: ¿dónde está?",
       "Entregarle al bebé una torre de bloques y pedirle que ponga otros para construir una torre más alta.",
@@ -4337,7 +4576,11 @@
       "Facilitarle al bebé telas de colores y cascabeles donde siga el ritmo con movimientos de arriba y abajo, adelante y atrás."
     ],
     "g": "tap-r2019-16",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2021-17",
@@ -4449,9 +4692,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2021-23.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2021-23.webp"
+    ],
     "v": "ok",
-    "s": "La evaluación aplicada por un equipo pedagógico del Nivel de Transición, al finalizar el primer semestre, muestra que en el núcleo de Lenguaje Verbal se evidencian avances en conciencia fonológica y escritura, en cambio, se observa bajo progreso en la expresión oral al utilizar frases completas, así como en comprensión explícita de textos.\nEl segundo semestre la educadora tiene planificado comenzar con la unidad \"Los insectos\". ¿Cuál de las siguientes experiencias de aprendizaje del núcleo Lenguaje Verbal sería más pertinente desarrollar con este grupo de párvulos, atendiendo el resultado de la evaluación anterior?",
+    "s": "La evaluación aplicada por un equipo pedagógico del Nivel de Transición, al finalizar el primer semestre, muestra que en el núcleo de Lenguaje Verbal se evidencian avances en conciencia fonológica y escritura, en cambio, se observa bajo progreso en la expresión oral al utilizar frases completas, así como en comprensión explícita de textos.\nEl segundo semestre la educadora tiene planificado comenzar con la unidad \"Los insectos\". ¿Cuál de las siguientes experiencias de aprendizaje del núcleo Lenguaje Verbal sería <u>más pertinente</u> desarrollar con este grupo de párvulos, atendiendo el resultado de la evaluación anterior?",
     "o": [
       "Clasificación de insectos según el sonido inicial. Descripción de rasgos de los insectos observados en láminas.",
       "Disertación sobre clasificación de insectos. Escritura espontánea sobre las características de los insectos y su clasificación.",
@@ -4485,9 +4730,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2021-25.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2021-25.webp"
+    ],
     "v": "ok",
-    "s": "Siguiendo la planificación de un NT2, en la última unidad se trabajó la seriación de cinco elementos según su longitud. A lo largo del proceso se hicieron evaluaciones formativas considerando cómo realizaba la tarea cada uno de los niños y niñas. Al finalizar la unidad, la educadora requiere distinguir entre los siguientes desempeños:\n= Logra seriar correctamente los cinco elementos.\n= No logra seriar correctamente los cinco elementos.\nConsiderando la situación anterior, ¿cuál es el instrumento más adecuado para recoger la información que necesita la educadora?",
+    "s": "Siguiendo la planificación de un NT2, en la última unidad se trabajó la seriación de cinco elementos según su longitud. A lo largo del proceso se hicieron evaluaciones formativas considerando cómo realizaba la tarea cada uno de los niños y niñas. Al finalizar la unidad, la educadora requiere distinguir entre los siguientes desempeños:\n= Logra seriar correctamente los cinco elementos.\n= No logra seriar correctamente los cinco elementos.\nConsiderando la situación anterior, ¿cuál es el instrumento <u>más adecuado</u> para recoger la información que necesita la educadora?",
     "o": [
       "Rúbrica.",
       "Lista o pauta de cotejo.",
@@ -4516,9 +4763,11 @@
     "a": "cuidado",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2021-27.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2021-27.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuál de los siguientes procesos del desarrollo de niños y niñas de entre 6 y 11 meses permite iniciar una adecuada alimentación complementaria?",
+    "s": "¿Cuál de los siguientes procesos del desarrollo de niños y niñas de entre 6 y 11 meses permite <u>iniciar</u> una adecuada alimentación complementaria?",
     "o": [
       "Erupción dentaria.",
       "Extinción del reflejo de extrusión.",
@@ -4526,7 +4775,11 @@
       "Disminución fisiológica del apetito."
     ],
     "g": "tap-r2019-27",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2021-28",
@@ -4554,9 +4807,11 @@
     "a": "cuidado",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2021-29.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2021-29.webp"
+    ],
     "v": "ok",
-    "s": "Enuna sala cuna planifican implementar una sala de amamantamiento con el propósito de fomentar la lactancia materna satisfactoria, promoviendo que madre e hijo tengan un momento en que puedan intercambiar miradas y caricias, prolongar movimientos armónicos de succión y el acople efectivo entre ellos.\nConsiderando la situación anterior, ¿qué característica debe tener la sala de amamantamiento para lograr este propósito?",
+    "s": "En una sala cuna planifican implementar una sala de amamantamiento con el propósito de fomentar la lactancia materna satisfactoria, promoviendo que madre e hijo tengan un momento en que puedan intercambiar miradas y caricias, prolongar movimientos armónicos de succión y el acople efectivo entre ellos.\nConsiderando la situación anterior, ¿qué característica debe tener la sala de amamantamiento para lograr este propósito?",
     "o": [
       "Contar con iluminación suave.",
       "Contar con ventilación natural.",
@@ -4575,7 +4830,7 @@
       "/ecep/eb-atencion-parvulos-tp/q/2021-30.webp"
     ],
     "v": "ok",
-    "s": "Laura asiste a un nivel Medio Menor, donde todos sus compañeros aún usan pañal. El equipo educativo ha notado que Laura ha comenzando a avisar cuando siente ganas de orinar.\nA partir de la situación descrita, ¿cuál de las siguientes decisiones es la más adecuada frente al incipiente control de esfínteres que muestra Laura?",
+    "s": "Laura asiste a un nivel Medio Menor, donde todos sus compañeros aún usan pañal. El equipo educativo ha notado que Laura ha comenzando a avisar cuando siente ganas de orinar.\nA partir de la situación descrita, ¿cuál de las siguientes decisiones es la <u>más adecuada</u> frente al incipiente control de esfínteres que muestra Laura?",
     "o": [
       "Comenzar el proceso de control de esfínteres de manera individual con Laura.",
       "Dar inicio al proceso de control de esfínteres con Laura y los párvulos de mayor edad.",
@@ -4595,9 +4850,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2021-31.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2021-31.webp"
+    ],
     "v": "ok",
-    "s": "Enlas Bases Curriculares para la Educación Parvularia, en el núcleo Identidad y Autonomía, se plantea el siguiente Objetivo de Aprendizaje: “Cuidar su bienestar personal, llevando a cabo sus prácticas de higiene con independencia y progresiva responsabilidad”.\nConsiderando las características de los párvulos de NT2 y centrándose en el cuidado bucal, ¿cuál de las siguientes experiencias de aprendizaje sería la más adecuada para trabajar este objetivo?",
+    "s": "En las Bases Curriculares para la Educación Parvularia, en el núcleo Identidad y Autonomía, se plantea el siguiente Objetivo de Aprendizaje: “Cuidar su bienestar personal, llevando a cabo sus prácticas de higiene con independencia y progresiva responsabilidad”.\nConsiderando las características de los párvulos de NT2 y centrándose en el cuidado bucal, ¿cuál de las siguientes experiencias de aprendizaje sería la <u>más adecuada</u> para trabajar este objetivo?",
     "o": [
       "Guiar el correcto cepillado de dientes, moviendo el cepillo y mano de cada párvulo.",
       "Representar acciones que realizan los odontólogos/as en sus consultas, creando un rincón para ello con juguetes.",
@@ -4629,15 +4886,15 @@
     "y": 2021,
     "n": 33,
     "a": "cuidado",
-    "m": "i",
+    "m": "h",
     "c": 0,
     "img": [
       "/ecep/eb-atencion-parvulos-tp/q/2021-33.webp"
     ],
     "v": "ok",
-    "s": "El equipo pedagógico de los niveles Sala Cuna Mayor y Medio Menor se proponen orientar a los padres para favorecer el desarrollo de la autonomía de sus hijos. Deciden hacerlo a partir de un boletín.\nBOLETÍN\nSugerencias para iniciar el control de esfínteres en casa.\n¡Chao pañales! ¡Vamos al baño!\nApenastu hijo | | [1 7 ) avise que SS paa. PEA] Ofrece distintos\nÑ gpaña implementos que ul\nAOTÓE listo para | | | ayuden a usar el báño SN]\nGS dejarlos. | | | (Bacinica, piso, adapta po\nE 3 paraelWC et). | [22",
+    "s": "El equipo pedagógico de los niveles Sala Cuna Mayor y Medio Menor se proponen orientar a los padres para favorecer el desarrollo de la autonomía de sus hijos. Deciden hacerlo a partir de un boletín.\nBOLETÍN\nSugerencias para iniciar el control de esfínteres en casa.\n¿Cuál de las sugerencias entregadas en el boletín es incorrecta con relación al proceso de control de esfínteres en niños y niñas?",
     "o": [
-      "AS Tak ae === =>==8 ¡Un Gccid ll ¡Conoce tu cuerpo! +.“ Accident Enseñarle a nombrar má . 9 correctamente —— sin palabras HE las partes sagradables, 7 del cuerpo ni involucradas (a en el proceso. ¿Cuál de las sugerencias entregadas en el boletín es incorrecta con relación al proceso de control de esfínteres en niños y niñas? Sugerencia 1.",
+      "Sugerencia 1.",
       "Sugerencia 2.",
       "Sugerencia 3.",
       "Sugerencia 4."
@@ -4692,9 +4949,11 @@
     "a": "salud",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2021-36.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2021-36.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuál de las siguientes opciones muestra un error en el control de peso en un niño de dos años?",
+    "s": "¿Cuál de las siguientes opciones muestra un <u>error</u> en el control de peso en un niño de dos años?",
     "o": [
       "Sostener al niño, para evitar caídas durante la medición.",
       "Pesar al niño vestido con ropa ligera, para resguardar su privacidad.",
@@ -4702,7 +4961,10 @@
       "Colocar la pesa en una superficie homogénea, para evitar que se descalibre."
     ],
     "g": "tap-r2020-36",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2021-37",
@@ -4711,9 +4973,11 @@
     "a": "salud",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2021-37.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2021-37.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuál es la primera acción que se debe realizar en caso de una luxación en un niño o niña?",
+    "s": "¿Cuál es la <u>primera</u> acción que se debe realizar en caso de una luxación en un niño o niña?",
     "o": [
       "Aplicar frío local seco.",
       "Inmovilizar comprimiendo con vendaje la zona lesionada.",
@@ -4721,7 +4985,10 @@
       "Inmovilizar con vendaje, manteniendo la zona lesionada en la misma posición."
     ],
     "g": "tap-r2020-37",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2021-38",
@@ -4780,9 +5047,11 @@
     "a": "fundamentos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2021-41.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2021-41.webp"
+    ],
     "v": "ok",
-    "s": "¿Qué acción es un error al momento de inhalar a un niño de 2 años con mascarilla valvulada?",
+    "s": "¿Qué acción es un <u>error</u> al momento de inhalar a un niño de 2 años con mascarilla valvulada?",
     "o": [
       "Sentar al párvulo en la falda del adulto.",
       "Mantener la cámara ligeramente inclinada hacia arriba.",
@@ -4790,7 +5059,10 @@
       "Introducir más de una dosis en la cámara mientras se inhala al párvulo."
     ],
     "g": "tap-r2020-41",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2021-42",
@@ -4818,17 +5090,22 @@
     "a": "salud",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2021-43.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2021-43.webp"
+    ],
     "v": "ok",
     "s": "En caso de quemaduras con agua caliente en un establecimiento educacional, ¿cuál es la técnica de primeros auxilios que se debe aplicar?",
     "o": [
-      "Dejar correr el agua sobre la quemadura, secar con una gasa o paño y luego aplicar crema o ungúento especial para quemaduras.",
+      "Dejar correr el agua sobre la quemadura, secar con una gasa o paño y luego aplicar crema o ungüento especial para quemaduras.",
       "Dejar correr el agua sobre la zona quemada hasta que pase el dolor, secar con una gasa y cubrir la quemadura con una compresa o gasa húmeda.",
       "Dejar correr el agua sobre la zona quemada, sin secar ni cubrir con gasas o compresas, y aplicar hielo en la zona afectada.",
       "Dejar correr el agua sobre la zona quemada hasta que pase el dolor, retirar la ropa de la zona, sobre todo si está pegada, usando vaselina, y luego secar con una gasa húmeda."
     ],
     "g": "tap-r2020-43",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2021-44",
@@ -4982,9 +5259,11 @@
     "a": "genericas",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2021-52.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2021-52.webp"
+    ],
     "v": "ok",
-    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que <u>mejor</u> cumple los requerimientos de la docente?",
     "o": [
       "Un tablero virtual para compartir enlaces como Symbaloo.",
       "Una aplicación para hacer lluvias de ideas como Stormboard.",
@@ -4992,7 +5271,10 @@
       "Un sitio para intercambiar opiniones de forma visual como Marqueed."
     ],
     "g": "tap-r2020-52",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2021-53",
@@ -5001,9 +5283,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2021-53.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2021-53.webp"
+    ],
     "v": "ok",
-    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la <u>primera</u> tarea a realizar por los docentes para la apropiación del currículum?",
     "o": [
       "Ejecutar un diagnóstico escolar.",
       "Efectuar una contextualización curricular.",
@@ -5011,7 +5295,10 @@
       "Realizar un análisis comprensivo del currículum."
     ],
     "g": "tap-r2020-53",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2021-54",
@@ -5058,12 +5345,22 @@
     "a": "genericas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2021-56.webp"],
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2021-56.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
-    "o": ["Ala actitud.", "Ala destreza.", "Ala habilidad.", "Al conocimiento."],
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico.</u>\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": [
+      "Ala actitud.",
+      "Ala destreza.",
+      "Ala habilidad.",
+      "Al conocimiento."
+    ],
     "g": "tap-r2020-56",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tap-2021-57",
@@ -6590,15 +6887,21 @@
     "y": 2022,
     "n": 32,
     "a": "fundamentos",
-    "m": "t",
+    "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2022-32.webp"],
-    "s": "Observe el siguiente recurso educativo: cuatro tarjetas con gestos corporales (Chasquidos, Rodilla, Aplauso, Pies) y dos filas de seis tarjetas cada una que presentan secuencias de estos gestos a modo de patrón (la primera fila alterna chasquido-rodilla; la segunda fila intercala también la tarjeta de pies).\n\n¿Qué objetivo de aprendizaje permite trabajar este recurso?",
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2022-32.webp"
+    ],
+    "s": "¿Qué objetivo de aprendizaje permite trabajar este recurso?",
     "o": [
       "Reproducir patrones de dos o tres elementos.",
       "Emplear cuantificadores, al comparar cantidades.",
       "Establecer relaciones de seriación utilizando material pictórico.",
       "Describir posiciones respecto de un punto u objeto de referencia."
+    ],
+    "pre": "Observe el siguiente recurso educativo: cuatro tarjetas con gestos corporales (Chasquidos, Rodilla, Aplauso, Pies) y dos filas de seis tarjetas cada una que presentan secuencias de estos gestos a modo de patrón.",
+    "ie": [
+      "/ecep/eb-atencion-parvulos-tp/f/2022-32.webp"
     ]
   },
   {
@@ -6606,15 +6909,21 @@
     "y": 2022,
     "n": 33,
     "a": "fundamentos",
-    "m": "t",
+    "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2022-33.webp"],
-    "s": "Un equipo educativo de nivel Transición Mayor necesita seleccionar un material concreto que les permita trabajar con los niños y niñas la clasificación y que entre sus características contenga al menos tres criterios de agrupación.\n\n¿Cuál de los siguientes materiales permite cumplir con los requerimientos del equipo educativo? (se muestran 4 fotografías de materiales: A) figuras geométricas planas de colores y formas variadas; B) botones de distintos colores, tamaños y cantidad de orificios; C) ositos de goma apilables de distintos colores; D) cubos encajables de colores sobre una base con pirámide armada)",
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2022-33.webp"
+    ],
+    "s": "¿Cuál de los siguientes materiales permite cumplir con los requerimientos del equipo educativo?",
     "o": [
-      "(fotografía A: figuras geométricas de diversas formas, tamaños y colores, amontonadas)",
-      "(fotografía B: botones de distintos colores, tamaños y cantidad de orificios, ordenados en filas)",
-      "(fotografía C: ositos de goma apilables de distintos colores, formando un arco)",
-      "(fotografía D: cubos encajables de colores, armados en una pirámide sobre una base cuadriculada)"
+      "Material A.",
+      "Material B.",
+      "Material C.",
+      "Material D."
+    ],
+    "pre": "Un equipo educativo de nivel Transición Mayor necesita seleccionar un material concreto que les permita trabajar con los niños y niñas la clasificación y que entre sus características contenga al menos tres criterios de agrupación.",
+    "ie": [
+      "/ecep/eb-atencion-parvulos-tp/f/2022-33.webp"
     ]
   },
   {
@@ -6908,8 +7217,10 @@
     "a": "genericas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-01.webp"],
-    "s": "En un establecimiento Técnico Profesional se está realizando un concurso institucional de innovación. Los docentes de la especialidad Atención de Párvulos desafían a los estudiantes a crear propuestas, de bajo costo, relacionadas con el manejo de los desechos y residuos generados en el establecimiento educacional durante el año escolar.\n\n¿Cuál de las siguientes propuestas cumple con el desafío planteado por los docentes?",
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2023-01.webp"
+    ],
+    "s": "En un establecimiento Técnico Profesional se está realizando un concurso institucional de innovación. Los docentes de la especialidad Atención de Párvulos desafían a sus estudiantes a crear propuestas, de bajo costo, relacionadas con el manejo de los desechos y residuos generados en el establecimiento educacional durante el año escolar.\n\n¿Cuál de las siguientes propuestas cumple con el desafío planteado por los docentes?",
     "o": [
       "Crear un proyecto de reutilización de residuos generados por los integrantes de la comunidad educativa, con el fin de elaborar material didáctico que será donado a jardines infantiles.",
       "Desarrollar un proyecto de educación ambiental a través de talleres para la comunidad educativa, que permitan reconocer la importancia de reducir, reciclar y reutilizar residuos.",
@@ -6994,8 +7305,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-07.webp"],
-    "s": "Un docente planifica iniciar con las estudiantes de la especialidad el trabajo con el siguiente objetivo de clase: “Ofrecer actividades recreativas con una intención pedagógica clara y pertinente para niños y niñas menores de seis años”.\n\n¿Cuál de las siguientes estrategias permite al docente abordar el objetivo planteado?",
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2023-07.webp"
+    ],
+    "s": "Un docente planifica iniciar con las y los estudiantes de la especialidad el trabajo con el siguiente objetivo de clase: “Ofrecer actividades recreativas con una intención pedagógica clara y pertinente para niños y niñas menores de seis años”.\n\n¿Cuál de las siguientes estrategias permite al docente abordar el objetivo planteado?",
     "o": [
       "Pedir a las estudiantes caracterizar a un grupo de párvulos, para definir actividades recreativas acordes a sus intereses y etapa de desarrollo.",
       "Pedir a las estudiantes elaborar un set de actividades recreativas, especificando los materiales necesarios y la edad recomendada para su aplicación.",
@@ -7136,15 +7449,10 @@
     "y": 2023,
     "n": 16,
     "a": "fundamentos",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-16.webp"],
-    "s": "De acuerdo con los hitos del desarrollo motor fino, ¿cuál de las siguientes imágenes muestra el tipo de prensión del lápiz esperable para un niño o niña entre 24 y 36 meses de edad? (se muestran 4 ilustraciones de distintas formas de sujetar un lápiz: A) prensión en puño con el lápiz hacia abajo; B) prensión trípode madura, con el lápiz apoyado entre el pulgar, índice y medio; C) prensión digital con dedos extendidos sobre el lápiz; D) prensión palmar con el lápiz atravesado en la palma)",
-    "o": [
-      "(ilustración A: prensión en puño, lápiz sujeto con todos los dedos cerrados y apuntando hacia abajo)",
-      "(ilustración B: prensión trípode, lápiz sostenido entre el pulgar, el índice y el dedo medio, con apoyo adecuado)",
-      "(ilustración C: prensión digital, lápiz sostenido con los dedos extendidos sin apoyo trípode)",
-      "(ilustración D: prensión palmar, lápiz sujeto de forma transversal dentro de la palma de la mano)"
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2023-16.webp"
     ]
   },
   {
@@ -7367,15 +7675,10 @@
     "y": 2023,
     "n": 32,
     "a": "salud",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-atencion-parvulos-tp/q/2023-32.webp"],
-    "s": "Un equipo educativo tiene como tarea medir la talla de su grupo de párvulos. Para ello, utilizarán un tallímetro, ubicado en la pared, y una escuadra. Durante la medición, cada párvulo deberá ubicarse de pie apoyando la espalda en la pared.\n\n¿Cuál de las siguientes imágenes representa la posición correcta en la que se debe poner la escuadra para medir, de manera precisa, la talla de los párvulos? (se muestran 4 ilustraciones de un niño de perfil junto a una pared con tallímetro y una escuadra en distintas posiciones sobre la cabeza: A, B, C y D)",
-    "o": [
-      "(ilustración A: escuadra apoyada sobre el cabello, inclinada hacia adelante, sin contacto pleno con la pared)",
-      "(ilustración B: escuadra apoyada sobre el cabello, inclinada hacia atrás, sin formar un ángulo recto con la pared)",
-      "(ilustración C: escuadra apoyada sobre el cabello pero separada de la pared, en diagonal)",
-      "(ilustración D: escuadra apoyada horizontalmente sobre la coronilla, en ángulo recto y en contacto pleno con la pared)"
+    "img": [
+      "/ecep/eb-atencion-parvulos-tp/q/2023-32.webp"
     ]
   },
   {

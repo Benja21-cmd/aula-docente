@@ -18,10 +18,17 @@
     "a": "motores",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-02.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-02.webp"
+    ],
     "v": "ok",
-    "s": "Una de las formas de conocer el estado de funcionamiento del motor es a través de la rea- lización de un escáner. Si tras la realización de un escáner a un vehículo, este presenta el código de avería “PO304”, ¿cuál es el sistema que se encuentra con problema?",
-    "o": ["Inyección.", "Encendido.", "Distribución.", "Refrigeración."]
+    "s": "Una de las formas de conocer el estado de funcionamiento del motor es a través de la realización de un escáner. Si tras la realización de un escáner a un vehículo, este presenta el código de avería “PO304”, ¿cuál es el sistema que se encuentra con problema?",
+    "o": [
+      "Inyección.",
+      "Encendido.",
+      "Distribución.",
+      "Refrigeración."
+    ]
   },
   {
     "id": "mau-2017-03",
@@ -30,16 +37,20 @@
     "a": "electricos",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-03.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-03.webp"
+    ],
     "v": "ok",
-    "s": "Fuente: Nissan (2003).\n¿Qué componente eléctrico representa el esquema?",
+    "s": "<r>Fuente: Nissan (2003).</r>\n¿Qué componente eléctrico representa el esquema?",
     "o": [
       "Motor de Arranque.",
       "Motor de Calefacción.",
       "Motor del alza vidrios.",
       "Motor de limpiaparabrisas."
     ],
-    "ie": ["/ecep/eb-mecanica-automotiz-tp/f/2017-03.webp"],
+    "ie": [
+      "/ecep/eb-mecanica-automotiz-tp/f/2017-03.webp"
+    ],
     "pre": "Observe la siguiente figura y responda."
   },
   {
@@ -61,10 +72,17 @@
     "a": "electricos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-05.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-05.webp"
+    ],
     "v": "ok",
-    "s": "Durante la prueba al sistema de arranque, al activar el motor de partida, se procede a veri- ficar el consumo de corriente. Conocido el valor de amperes hora de la batería que utiliza el vehículo, se podría estimar este consumo.\n¿Qué valor, en corriente nominal, consume el motor de arranque al activar la partida en frío?",
-    "o": ["De 7 a 8 veces.", "De 5 a 6 veces.", "De 3 a 4 veces.", "De 1 a 2 veces."]
+    "s": "Durante la prueba al sistema de arranque, al activar el motor de partida, se procede a verificar el consumo de corriente. Conocido el valor de amperes hora de la batería que utiliza el vehículo, se podría estimar este consumo.\n¿Qué valor, en corriente nominal, consume el motor de arranque al activar la partida en frío?",
+    "o": [
+      "De 7 a 8 veces.",
+      "De 5 a 6 veces.",
+      "De 3 a 4 veces.",
+      "De 1 a 2 veces."
+    ]
   },
   {
     "id": "mau-2017-06",
@@ -109,9 +127,11 @@
     "a": "control",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-09.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-09.webp"
+    ],
     "v": "ok",
-    "s": "En un sistema de transmisión mecánica de un Mitsubishi Lancer, ¿qué elemento del embra- gue debe ser apretado con torque?",
+    "s": "En un sistema de transmisión mecánica de un Mitsubishi Lancer, ¿qué elemento del embrague debe ser apretado con torque?",
     "o": [
       "La caja de velocidades.",
       "La prensa de embrague.",
@@ -126,9 +146,11 @@
     "a": "control",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-10.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-10.webp"
+    ],
     "v": "ok",
-    "s": "Al hacer referencia al sistema de transmisión mecánica, normalmente hablamos de la caja de velocidad que se utiliza en el vehículo. Al referirnos a una caja de velocidades convencio- nal, ¿qué engranaje helicoidal, en el eje intermedio, permitirá acoplar la primera marcha?",
+    "s": "Al hacer referencia al sistema de transmisión mecánica, normalmente hablamos de la caja de velocidad que se utiliza en el vehículo. Al referirnos a una caja de velocidades convencional, ¿qué engranaje helicoidal, en el eje intermedio, permitirá acoplar la primera marcha?",
     "o": [
       "El engranaje flotante.",
       "El engranaje intermedio.",
@@ -136,7 +158,10 @@
       "El engranaje más pequeño."
     ],
     "g": "mau-r2017-10",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "mau-2017-11",
@@ -162,9 +187,11 @@
     "a": "control",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-12.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-12.webp"
+    ],
     "v": "ok",
-    "s": "Lea el siguiente caso y responda.\nLos sistemas de suspensión de vehículos livianos utilizan en el tren delantero puntales de tipo Mc Pherson con espirales helicoidales y cazoletas de pivoteo, respecto de la torre de la carrocería. Para extraer la cazoleta del puntal de suspensión se debe desmontar el espiral. Esta actividad debe con- templar siempre la reducción de riegos procedimentales, a la vez que se debe considerar el desecho de la cazoleta en mal estado.\nSi uno de los puntales delanteros de suspensión pierde el gas y gran parte del aceite que contiene en su interior y, además de ello, presenta un golpeteo mecánico en la torre de la carrocería, ¿qué proce- dimiento de mantención se debe contemplar después de cambiar todas las piezas afectadas?",
+    "s": "Lea el siguiente caso y responda.\nLos sistemas de suspensión de vehículos livianos utilizan en el tren delantero puntales de tipo Mc Pherson con espirales helicoidales y cazoletas de pivoteo, respecto de la torre de la carrocería. Para extraer la cazoleta del puntal de suspensión se debe desmontar el espiral. Esta actividad debe contemplar siempre la reducción de riegos procedimentales, a la vez que se debe considerar el desecho de la cazoleta en mal estado.\nSi uno de los puntales delanteros de suspensión pierde el gas y gran parte del aceite que contiene en su interior y, además de ello, presenta un golpeteo mecánico en la torre de la carrocería, ¿qué procedimiento de mantención se debe contemplar después de cambiar todas las piezas afectadas?",
     "o": [
       "Cambiar ambos puntales y cazoletas.",
       "Torquear ambos puntales de suspensión.",
@@ -179,11 +206,20 @@
     "a": "control",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-13.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-13.webp"
+    ],
     "v": "ok",
-    "s": "Fuente: Meganeboy (2017).\nEn un sistema de transmisión automática, la caja de velocidades puede funcionar con un tren de engranajes planetarios para generar las distintas marchas que presenta la transmisión. ¿Cuál es el tipo de engranajes epicicloidal que muestra la figura?",
-    "o": ["ZF.", "Wilson.", "Simpson.", "Ravigneaux."],
-    "ie": ["/ecep/eb-mecanica-automotiz-tp/f/2017-13.webp"],
+    "s": "<r>Fuente: Meganeboy (2017).</r>\nEn un sistema de transmisión automática, la caja de velocidades puede funcionar con un tren de engranajes planetarios para generar las distintas marchas que presenta la transmisión. ¿Cuál es el tipo de engranajes epicicloidal que muestra la figura?",
+    "o": [
+      "ZF.",
+      "Wilson.",
+      "Simpson.",
+      "Ravigneaux."
+    ],
+    "ie": [
+      "/ecep/eb-mecanica-automotiz-tp/f/2017-13.webp"
+    ],
     "pre": "Observe la siguiente figura y responda."
   },
   {
@@ -193,11 +229,20 @@
     "a": "motores",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-14.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-14.webp"
+    ],
     "v": "ok",
-    "s": "Según lo que muestra el despiece de un manual de reparación, ¿qué componente en la imagen ante- rior aumenta la fuerza de conexión entre el volante y el eje piloto?",
-    "o": ["1.", "6.", "3.", "2."],
-    "ie": ["/ecep/eb-mecanica-automotiz-tp/f/2017-14.webp"],
+    "s": "Según lo que muestra el despiece de un manual de reparación, ¿qué componente en la imagen anterior aumenta la fuerza de conexión entre el volante y el eje piloto?",
+    "o": [
+      "1.",
+      "6.",
+      "3.",
+      "2."
+    ],
+    "ie": [
+      "/ecep/eb-mecanica-automotiz-tp/f/2017-14.webp"
+    ],
     "pre": "Observe la siguiente imagen y responda."
   },
   {
@@ -207,11 +252,20 @@
     "a": "control",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-15.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-15.webp"
+    ],
     "v": "ok",
-    "s": "Las anteriores imágenes corresponden a un componente de un sistema de transmisión de un auto- móvil que se debe revisar para determinar si funciona adecuadamente. Al observar las imágenes y al realizar una prueba de ruta, ¿cuántas marchas debe chequear para ase- gurar que la transmisión está trabajando adecuadamente?",
-    "o": ["7.", "4.", "5.", "6."],
-    "ie": ["/ecep/eb-mecanica-automotiz-tp/f/2017-15.webp"],
+    "s": "Las anteriores imágenes corresponden a un componente de un sistema de transmisión de un automóvil que se debe revisar para determinar si funciona adecuadamente. Al observar las imágenes y al realizar una prueba de ruta, ¿cuántas marchas debe chequear para asegurar que la transmisión está trabajando adecuadamente?",
+    "o": [
+      "7.",
+      "4.",
+      "5.",
+      "6."
+    ],
+    "ie": [
+      "/ecep/eb-mecanica-automotiz-tp/f/2017-15.webp"
+    ],
     "pre": "Lea el siguiente caso y responda."
   },
   {
@@ -269,11 +323,20 @@
     "a": "control",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-19.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-19.webp"
+    ],
     "v": "ok",
-    "s": "Fuente: Mazda (2002).\nLa figura anterior muestra información técnica del sistema de frenos ABS de un Mazda 6 del año 2002. ¿Qué instrumento, señalado en la imagen, permite analizar la depresión generada en el colector de admisión?",
-    "o": ["4.", "3.", "2.", "1."],
-    "ie": ["/ecep/eb-mecanica-automotiz-tp/f/2017-19.webp"],
+    "s": "<r>Fuente: Mazda (2002).</r>\nLa figura anterior muestra información técnica del sistema de frenos ABS de un Mazda 6 del año 2002. ¿Qué instrumento, señalado en la imagen, permite analizar la depresión generada en el colector de admisión?",
+    "o": [
+      "4.",
+      "3.",
+      "2.",
+      "1."
+    ],
+    "ie": [
+      "/ecep/eb-mecanica-automotiz-tp/f/2017-19.webp"
+    ],
     "pre": "Observe la siguiente imagen y responda."
   },
   {
@@ -297,11 +360,20 @@
     "a": "electricos",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-21.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-21.webp"
+    ],
     "v": "ok",
-    "s": "Adaptado de North American Subaru Impreza Owners Club [NASIOC] (2017).\nUn aceite de motor multigrado posee la anterior especificación técnica, representada en el gráfico de viscosidad versus tiempo.\n¿A qué viscosidad hace mención el gráfico?",
-    "o": ["Relativa.", "Dinámica.", "Específica.", "Cinemática."],
-    "ie": ["/ecep/eb-mecanica-automotiz-tp/f/2017-21.webp"],
+    "s": "<r>Adaptado de North American Subaru Impreza Owners Club [NASIOC] (2017).</r>\nUn aceite de motor multigrado posee la anterior especificación técnica, representada en el gráfico de viscosidad versus tiempo.\n¿A qué viscosidad hace mención el gráfico?",
+    "o": [
+      "Relativa.",
+      "Dinámica.",
+      "Específica.",
+      "Cinemática."
+    ],
+    "ie": [
+      "/ecep/eb-mecanica-automotiz-tp/f/2017-21.webp"
+    ],
     "pre": "Observe el siguiente gráfico y responda"
   },
   {
@@ -311,11 +383,20 @@
     "a": "hidraulica",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-22.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-22.webp"
+    ],
     "v": "ok",
-    "s": "Fuente: Komatsu (1997).\nEl plano muestra el circuito de la transmisión hidráulica de un cargador frontal Komatsu. Según la nor- ma ISO 1219, las válvulas tienen designaciones asociadas a sus posiciones y vías. ¿Cuál es la denominación de la válvula de accionamiento manual marcada con una X en el esquema anterior?",
-    "o": ["3/2", "4/2", "4/3", "7/3"],
-    "ie": ["/ecep/eb-mecanica-automotiz-tp/f/2017-22.webp"],
+    "s": "<r>Fuente: Komatsu (1997).</r>\nEl plano muestra el circuito de la transmisión hidráulica de un cargador frontal Komatsu. Según la norma ISO 1219, las válvulas tienen designaciones asociadas a sus posiciones y vías. ¿Cuál es la denominación de la válvula de accionamiento manual marcada con una X en el esquema anterior?",
+    "o": [
+      "3/2",
+      "4/2",
+      "4/3",
+      "7/3"
+    ],
+    "ie": [
+      "/ecep/eb-mecanica-automotiz-tp/f/2017-22.webp"
+    ],
     "pre": "Observe el esquema y responda."
   },
   {
@@ -344,10 +425,17 @@
     "a": "hidraulica",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-24.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-24.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de los siguientes sistemas es de inyección indirecta de caudal constante?",
-    "o": ["L-JETRONIC.", "KE – JETRONIC.", "LE2- JETRONIC.", "MONO JETRONIC."]
+    "o": [
+      "L-JETRONIC.",
+      "KE – JETRONIC.",
+      "LE2-JETRONIC.",
+      "MONO JETRONIC."
+    ]
   },
   {
     "id": "mau-2017-25",
@@ -423,12 +511,14 @@
     "a": "motores",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-29.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-29.webp"
+    ],
     "v": "ok",
-    "s": "Lea el siguiente caso y responda.\nAl medir con los instrumentos, se observa que existe una distancia de “once centésimas de milíme- tro” entre la falda del pistón y la pared del cilindro. El fabricante del motor nos entrega la siguiente información:\n• Tolerancia de montaje entre el pistón y el cilindro: 0,03 mm.\n• Desgaste admisible del cilindro: 0,10 mm.\n• Sobre-medida de rectificado: 0,25 mm.\n• Conicidad máxima permitida: 0,03 mm.\n• Ovalación máxima permitida: 0,03 mm.\nConsiderando los datos anteriores, ¿en qué estado se encuentra la calibración entre el pistón y el cilindro?",
+    "s": "Lea el siguiente caso y responda.\nAl medir con los instrumentos, se observa que existe una distancia de “once centésimas de milímetro” entre la falda del pistón y la pared del cilindro. El fabricante del motor nos entrega la siguiente información:\n<l>Tolerancia de montaje entre el pistón y el cilindro: 0,03 mm.</l>\n<l>Desgaste admisible del cilindro: 0,10 mm.</l>\n<l>Sobre-medida de rectificado: 0,25 mm.</l>\n<l>Conicidad máxima permitida: 0,03 mm.</l>\n<l>Ovalación máxima permitida: 0,03 mm.</l>\nConsiderando los datos anteriores, ¿en qué estado se encuentra la calibración entre el pistón y el cilindro?",
     "o": [
-      "Se encuentra dentro del rango permitido, sólo se debe bruñir el cilindro y montar los mismos pis- tones junto a los anillos nuevos en medida estándar.",
-      "Se encuentra fuera del rango permitido, se deben montar pistones nuevos en sobre-medida y rec- tificar el cilindro a sobre-medida.",
+      "Se encuentra dentro del rango permitido, sólo se debe bruñir el cilindro y montar los mismos pistones junto a los anillos nuevos en medida estándar.",
+      "Se encuentra fuera del rango permitido, se deben montar pistones nuevos en sobre-medida y rectificar el cilindro a sobre-medida.",
       "Se encuentra dentro del rango permitido, se deben montar los mismos pistones junto a los anillos nuevos en sobre medida.",
       "Se encuentra fuera del rango permitido, se deben mantener los pistones y reemplazar las camisas por unas nuevas en medida estándar."
     ]
@@ -440,9 +530,11 @@
     "a": "motores",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-30.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-30.webp"
+    ],
     "v": "ok",
-    "s": "Lea el siguiente párrafo y responda. Producto de la combustión que se realiza al interior del cilindro en los motores a gasolina se producen distintos agentes contaminantes, entre los que encontramos: emisiones de hidrocarburos, monóxido de carbono, óxidos de nitrógeno, entre otros; los cuales se forman producto de las distintas propor- ciones y temperaturas que alcance el motor. ¿Bajo qué condición de la combustión se generan más Óxidos de Nitrógeno (NOX)?",
+    "s": "Lea el siguiente párrafo y responda. Producto de la combustión que se realiza al interior del cilindro en los motores a gasolina se producen distintos agentes contaminantes, entre los que encontramos: emisiones de hidrocarburos, monóxido de carbono, óxidos de nitrógeno, entre otros; los cuales se forman producto de las distintas proporciones y temperaturas que alcance el motor. ¿Bajo qué condición de la combustión se generan más Óxidos de Nitrógeno (NOX)?",
     "o": [
       "Cuando la cámara de combustión está muy fría (Arranque en frío).",
       "Cuando la cámara de combustión está muy caliente (alto N° de R.P.M.).",
@@ -450,7 +542,10 @@
       "Cuando existe una mezcla pobre (menor cantidad de combustible de lo ideal)."
     ],
     "g": "mau-r2017-30",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "mau-2017-31",
@@ -459,12 +554,22 @@
     "a": "motores",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-31.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-31.webp"
+    ],
     "v": "ok",
-    "s": "¿Qué nombre recibe la diferencia de medida entre el punto muerto superior e inferior, al in- terior del cilindro?",
-    "o": ["Rebarba.", "Conicidad.", "Ovalación.", "Excentricidad."],
+    "s": "¿Qué nombre recibe la diferencia de medida entre el punto muerto superior e inferior, al interior del cilindro?",
+    "o": [
+      "Rebarba.",
+      "Conicidad.",
+      "Ovalación.",
+      "Excentricidad."
+    ],
     "g": "mau-r2017-31",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "mau-2017-32",
@@ -509,9 +614,11 @@
     "a": "hidraulica",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-34.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-34.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente descripción y responda.\nEn los procesos de mantenimiento, diagnóstico o reparación de un sistema de frenos neumáticos, aplicado en un camión de carga, se han ejecutado las siguientes acciones:\n• Apagado del accionamiento del compresor del aire comprimido cuando el manómetro principal marco 90 psi.\n• Conexión de la energía eléctrica (llave de contacto en ON) y a su vez se presionó y soltó el pedal de freno para disminuir la presión de tanque(s) de aire, hasta llegar a los 30 psi.\nConsiderando la información anterior, ¿qué componentes están expuestos a la acción del principio físico de Pascal (p = F/A), para evidenciar su condición de trabajo óptimo?",
+    "s": "Lea la siguiente descripción y responda.\nEn los procesos de mantenimiento, diagnóstico o reparación de un sistema de frenos neumáticos, aplicado en un camión de carga, se han ejecutado las siguientes acciones:\n<l>Apagado del accionamiento del compresor del aire comprimido cuando el manómetro principal marco 90 psi.</l>\n<l>Conexión de la energía eléctrica (llave de contacto en ON) y a su vez se presionó y soltó el pedal de freno para disminuir la presión de tanque(s) de aire, hasta llegar a los 30 psi.</l>\nConsiderando la información anterior, ¿qué componentes están expuestos a la acción del principio físico de Pascal (p = F/A), para evidenciar su condición de trabajo óptimo?",
     "o": [
       "Pedal de freno y resortes dinamométricos.",
       "Pedal de freno y tanque(s) de aire(s) neumáticos.",
@@ -519,7 +626,11 @@
       "Sensor de presión mínima y válvula de freno de estacionamiento."
     ],
     "g": "mau-r2017-34",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "mau-2017-35",
@@ -542,9 +653,11 @@
     "a": "control",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-36.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-36.webp"
+    ],
     "v": "ok",
-    "s": "¿Cómo se comporta la asistencia a la dirección cuando el vehículo circula a una alta veloci- dad?",
+    "s": "¿Cómo se comporta la asistencia a la dirección cuando el vehículo circula a una alta velocidad?",
     "o": [
       "Será siempre igual, pues no varía en función de la velocidad.",
       "Será mayor la asistencia que cuando circule a baja velocidad.",
@@ -552,7 +665,11 @@
       "Depende del fabricante del vehículo la asistencia a proporcionar."
     ],
     "g": "mau-r2017-36",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "mau-2017-37",
@@ -561,9 +678,11 @@
     "a": "hidraulica",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-37.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-37.webp"
+    ],
     "v": "ok",
-    "s": "Lea el siguiente caso y responda.\nEn los procesos de mantenimiento, diagnóstico o reparación de un sistema de frenos neumáticos, al hacer funcionar el climatizador del automóvil el mecánico se encuentra con que el sistema no enfría lo suficiente. Ante esto, realiza diversas pruebas al circuito de frío, por ejemplo:\n• Midió la carga del circuito (carga en buen estado).\n• Realizó pruebas de fuga (No existe fuga).\n• Comprobó el estado de activación del relé del embrague electromagnético (buen estado).\n• Comprobó el estado de los interruptores de baja y alta presión (buen estado).\n• Midió la presión del circuito a la salida del compresor (presión deficiente).\n• Desmontó y desarmó el compresor para ver su estado mecánico (buen estado).\nSegún los antecedentes presentados, ¿qué elemento se encuentra defectuoso?",
+    "s": "Lea el siguiente caso y responda.\nEn los procesos de mantenimiento, diagnóstico o reparación de un sistema de frenos neumáticos, al hacer funcionar el climatizador del automóvil el mecánico se encuentra con que el sistema no enfría lo suficiente. Ante esto, realiza diversas pruebas al circuito de frío, por ejemplo:\n<l>Midió la carga del circuito (carga en buen estado).</l>\n<l>Realizó pruebas de fuga (No existe fuga).</l>\n<l>Comprobó el estado de activación del relé del embrague electromagnético (buen estado).</l>\n<l>Comprobó el estado de los interruptores de baja y alta presión (buen estado).</l>\n<l>Midió la presión del circuito a la salida del compresor (presión deficiente).</l>\n<l>Desmontó y desarmó el compresor para ver su estado mecánico (buen estado).</l>\nSegún los antecedentes presentados, ¿qué elemento se encuentra defectuoso?",
     "o": [
       "El moto-ventilador del condensador no enciende.",
       "El evaporador del circuito se encuentra obstruido.",
@@ -612,9 +731,11 @@
     "a": "motores",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-40.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-40.webp"
+    ],
     "v": "ok",
-    "s": "Teniendo en cuenta que no existen fugas de aceite de la caja de velocidades automática y siguiendo los protocolos de seguridad, ¿qué procedimientos se llevan a cabo en la determi- nación del estado de los discos de la marcha directa?",
+    "s": "Teniendo en cuenta que no existen fugas de aceite de la caja de velocidades automática y siguiendo los protocolos de seguridad, ¿qué procedimientos se llevan a cabo en la determinación del estado de los discos de la marcha directa?",
     "o": [
       "Efectuar prueba Stall, con aceite a temperatura entre 80° y 90° Celsius, por máximo 6 segundos.",
       "Efectuar prueba Stall, con aceite a temperatura ambiente, por un período máximo de 6 segundos.",
@@ -622,7 +743,11 @@
       "Efectuar prueba a 4000 rpm, estando el aceite a temperatura ambiente y pasar marcha D."
     ],
     "g": "mau-r2017-40",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "mau-2017-41",
@@ -631,19 +756,26 @@
     "a": "motores",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-41.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-41.webp"
+    ],
     "v": "ok",
-    "s": "Fuente: Autingo (2017).\nDe acuerdo a la imagen, ¿es posible disponer de un valor aproximado de la presión de vacío, que se mide en la cámara de presión, cuando el motor está funcionando en ralentí?",
+    "s": "<r>Fuente: Autingo (2017).</r>\nDe acuerdo a la imagen, ¿es posible disponer de un valor aproximado de la presión de vacío, que se mide en la cámara de presión, cuando el motor está funcionando en ralentí?",
     "o": [
       "Sí, valores entre 16 a 20 in Hg.",
       "Sí, valor constante de 16 a -20 psi.",
       "No, es imposible identificar dichos valores.",
       "No, porque la presión en esa situación es cero."
     ],
-    "ie": ["/ecep/eb-mecanica-automotiz-tp/f/2017-41.webp"],
+    "ie": [
+      "/ecep/eb-mecanica-automotiz-tp/f/2017-41.webp"
+    ],
     "pre": "Observe la siguiente imagen y responda.",
     "g": "mau-r2017-41",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "mau-2017-42",
@@ -652,14 +784,26 @@
     "a": "hidraulica",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-42.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-42.webp"
+    ],
     "v": "ok",
-    "s": "Fuente: Queen’s Printer for Ontario (2016),\nEn el diagrama adjunto del sistema de frenos neumáticos de un camión de doble puente trasero, se indican con números los ítems a revisar en el plan de mantenimiento preventivo.\nBajo este contexto, ¿qué componentes se deben inspeccionar y al mismo tiempo mantener para que se produzca una buena distribución del aire en el instante de frenar el camión?",
-    "o": ["1 y 5.", "2 y 4.", "3 y 5.", "6 y 3."],
-    "ie": ["/ecep/eb-mecanica-automotiz-tp/f/2017-42.webp"],
+    "s": "<r>Fuente: Queen’s Printer for Ontario (2016).</r>\nEn el diagrama adjunto del sistema de frenos neumáticos de un camión de doble puente trasero, se indican con números los ítems a revisar en el plan de mantenimiento preventivo.\nBajo este contexto, ¿qué componentes se deben inspeccionar y al mismo tiempo mantener para que se produzca una buena distribución del aire en el instante de frenar el camión?",
+    "o": [
+      "1 y 5.",
+      "2 y 4.",
+      "3 y 5.",
+      "6 y 3."
+    ],
+    "ie": [
+      "/ecep/eb-mecanica-automotiz-tp/f/2017-42.webp"
+    ],
     "pre": "Observe la siguiente imagen y responda.",
     "g": "mau-r2017-42",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "mau-2017-43",
@@ -704,11 +848,20 @@
     "a": "electricos",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-45.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-45.webp"
+    ],
     "v": "ok",
-    "s": "Fuente: FIAT (2013).\nEl circuito de la imagen adjunta muestra que se enciende la lámpara “L” cuando se cierra el interrup- tor y la corriente desde la batería circula por el interior del circuito del regulador. El circuito permite que la lámpara “L” se encienda solo cuando se da contacto desde la chapa del vehículo.\nConsiderando la información anterior, ¿cuál es el elemento que cierra el circuito?",
-    "o": ["R2 y R1.", "R8 y TS2.", "R8 y TS4.", "DF y TS4."],
-    "ie": ["/ecep/eb-mecanica-automotiz-tp/f/2017-45.webp"],
+    "s": "<r>Fuente: FIAT (2013).</r>\nEl circuito de la imagen adjunta muestra que se enciende la lámpara “L” cuando se cierra el interruptor y la corriente desde la batería circula por el interior del circuito del regulador. El circuito permite que la lámpara “L” se encienda solo cuando se da contacto desde la chapa del vehículo.\nConsiderando la información anterior, ¿cuál es el elemento que cierra el circuito?",
+    "o": [
+      "R2 y R1.",
+      "R8 y TS2.",
+      "R8 y TS4.",
+      "DF y TS4."
+    ],
+    "ie": [
+      "/ecep/eb-mecanica-automotiz-tp/f/2017-45.webp"
+    ],
     "pre": "Observe el siguiente diagrama y responda."
   },
   {
@@ -730,14 +883,16 @@
     "a": "genericas",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-47.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-47.webp"
+    ],
     "v": "ok",
     "s": "De acuerdo a la Norma 16.744, ¿en cuál de los siguientes casos un accidente de trayecto deja de considerarse como tal?",
     "o": [
       "Al circular en auto u otro medio de transporte particular.",
       "Al tropezar o tener una caída al salir del domicilio rumbo al trabajo.",
       "Al cambiar el camino habitual entre la casa y el trabajo, para realizar trámites personales.",
-      "Al acudir a un centro asistencial privado, antes que al centro asistencial determinado por institu- ción de seguridad."
+      "Al acudir a un centro asistencial privado, antes que al centro asistencial determinado por institución de seguridad."
     ]
   },
   {
@@ -747,10 +902,17 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-48.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-48.webp"
+    ],
     "v": "ok",
-    "s": "Un docente necesita crear un espacio virtual para interactuar con sus estudiantes y publicar materiales de manera inmediata, que les permita acceder a información o a recursos necesa- rios para realizar proyectos y actividades de aula; en el cual puedan intervenir enriquecién- dolo con elementos multimediales como videos, sonido, imágenes u otros.\n¿Cuál de las siguientes herramientas tecnológicas debería utilizar el docente para este propósito?",
-    "o": ["Blogs.", "Cloud.", "Flickr.", "MySpace."]
+    "s": "Un docente necesita crear un espacio virtual para interactuar con sus estudiantes y publicar materiales de manera inmediata, que les permita acceder a información o a recursos necesarios para realizar proyectos y actividades de aula; en el cual puedan intervenir enriqueciéndolo con elementos multimediales como videos, sonido, imágenes u otros.\n¿Cuál de las siguientes herramientas tecnológicas debería utilizar el docente para este propósito?",
+    "o": [
+      "Blogs.",
+      "Cloud.",
+      "Flickr.",
+      "MySpace."
+    ]
   },
   {
     "id": "mau-2017-49",
@@ -759,17 +921,23 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-49.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-49.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de com- petencias laborales?",
+    "s": "¿Cuál de las siguientes opciones corresponde a un aprendizaje esperado con enfoque de competencias laborales?",
     "o": [
-      "Realiza mantención de una estación monousuario para potenciar su rendimiento de acuerdo a re- querimientos de usabilidad, manuales técnicos y normativa vigente.",
+      "Realiza mantención de una estación monousuario para potenciar su rendimiento de acuerdo a requerimientos de usabilidad, manuales técnicos y normativa vigente.",
       "Aplica medidas de bioseguridad y métodos de esterilización propios de la atención clínica en el área de la salud.",
       "Reconoce residuos sólidos, líquidos y gaseosos provenientes de la agroindustria y sus diferentes formas de tratamiento y disposición.",
-      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales es- peciales."
+      "Reconoce diferentes tipos de costura, con máquina recta industrial y máquinas industriales especiales."
     ],
     "g": "mau-r2017-49",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "mau-2017-50",
@@ -778,10 +946,17 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-50.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-50.webp"
+    ],
     "v": "ok",
-    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instru- mentos es más apropiado para evaluar el desempeño de los estudiantes?",
-    "o": ["Rúbrica.", "Pauta de cotejo.", "Escala de apreciación.", "Portafolio de evidencias."]
+    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es más apropiado para evaluar el desempeño de los estudiantes?",
+    "o": [
+      "Rúbrica.",
+      "Pauta de cotejo.",
+      "Escala de apreciación.",
+      "Portafolio de evidencias."
+    ]
   },
   {
     "id": "mau-2017-51",
@@ -862,14 +1037,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-56.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-56.webp"
+    ],
     "v": "ok",
-    "s": "En los Planes y Programas de la Formación Diferenciada Técnico Profesional, ¿qué opción presen- ta correctamente los elementos que componen la estructura de un módulo de la especialidad?",
+    "s": "En los Planes y Programas de la Formación Diferenciada Técnico Profesional, ¿qué opción presenta correctamente los elementos que componen la estructura de un módulo de la especialidad?",
     "o": [
       "Introducción del módulo, objetivos de aprendizaje, criterios de evaluación, perfil de egreso y bibliografía.",
       "Introducción del módulo, contexto laboral de la especialidad, criterios de evaluación, perfil de egreso, y descripción de las menciones.",
-      "Introducción del módulo, proyecto curricular, criterios de evaluación, planificaciones de aula y es- tándares indicativos de desempeño.",
-      "Introducción del módulo, aprendizaje esperado, criterios de evaluación, actividades de aprendiza- je, actividades de evaluación, bibliografía y sitios web."
+      "Introducción del módulo, proyecto curricular, criterios de evaluación, planificaciones de aula y estándares indicativos de desempeño.",
+      "Introducción del módulo, aprendizaje esperado, criterios de evaluación, actividades de aprendizaje, actividades de evaluación, bibliografía y sitios web."
     ]
   },
   {
@@ -896,9 +1073,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-58.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-58.webp"
+    ],
     "v": "ok",
-    "s": "En la educación técnico profesional, ¿cuál de las siguientes estrategias metodológicas per- mite abordar de manera más directa objetivos de aprendizaje procedimentales?",
+    "s": "En la educación técnico profesional, ¿cuál de las siguientes estrategias metodológicas permite abordar de manera más directa objetivos de aprendizaje procedimentales?",
     "o": [
       "Juegos de roles.",
       "Salida a terreno.",
@@ -913,9 +1092,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-59.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-59.webp"
+    ],
     "v": "ok",
-    "s": "Un docente técnico profesional ha terminado con el diseño de las actividades de una unidad de aprendizaje. A continuación, para el diseño de la actividad de evaluación, ha determinado cuales son los criterios de evaluación del aprendizaje. De acuerdo con las Orientaciones para la Gestión e Implementación del curriculum del MINEDUC, ¿qué debería realizar a continua- ción?",
+    "s": "Un docente técnico profesional ha terminado con el diseño de las actividades de una unidad de aprendizaje. A continuación, para el diseño de la actividad de evaluación, ha determinado cuales son los criterios de evaluación del aprendizaje. De acuerdo con las Orientaciones para la Gestión e Implementación del curriculum del MINEDUC, ¿qué debería realizar a continuación?",
     "o": [
       "Definir la actividad.",
       "Elaborar los indicadores.",
@@ -930,14 +1111,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2017-60.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2017-60.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuál es el propósito principal de los “Concursos de Fortalecimiento y Articulación de la Edu- cación Técnico Profesional”, organizados por el Ministerio de Educación?",
+    "s": "¿Cuál es el propósito principal de los “Concursos de Fortalecimiento y Articulación de la Educación Técnico Profesional”, organizados por el Ministerio de Educación?",
     "o": [
       "Limitar la oferta de especialidades de los liceos a las necesidades del contexto.",
       "Regular la tasa de titulación en los liceos técnicos-profesionales, para ajustarse a la oferta laboral.",
       "Vincular el currículum de las especialidades con las necesidades de capital humano del sector productivo.",
-      "Promover la continuidad de estudios de los egresados de liceos técnicos profesionales en institu- ciones de educación superior."
+      "Promover la continuidad de estudios de los egresados de liceos técnicos profesionales en instituciones de educación superior."
     ]
   },
   {
@@ -1388,17 +1571,23 @@
     "a": "motores",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2018-27.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2018-27.webp"
+    ],
     "v": "ok",
     "s": "Lea el siguiente texto y responda.\nDe acuerdo con el funcionamiento de los motores policilíndricos, mientras unos pistones se encuentran en carreras ascendentes, otros están en carreras descendentes. Por otra parte, y de acuerdo al orden de encendido del motor, los ciclos en los que se encuentra cada pistón al interior del cilindro van variando. Si tenemos un motor de 4 cilindros, con orden de encendido 1-3-4-2, el pistón que corre al interior del cilindro número 1 se encuentra en fase ascendente de compresión.\n¿En qué condición se encuentra el pistón que corre por el cilindro número 3?",
     "o": [
       "Fase ascendente en ciclo de escape.",
       "Fase descendente en ciclo de trabajo.",
       "Fase descendente en ciclo de admisión.",
-      "Fase ascendente en ciclo de compresión"
+      "Fase ascendente en ciclo de compresión."
     ],
     "g": "mau-r2017-27",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "mau-2018-28",
@@ -1462,12 +1651,22 @@
     "a": "motores",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2018-31.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2018-31.webp"
+    ],
     "v": "ok",
     "s": "¿Qué nombre recibe la diferencia de medida entre el punto muerto superior e inferior al interior del cilindro?",
-    "o": ["Rebarba.", "Conicidad.", "Ovalación.", "Excentricidad"],
+    "o": [
+      "Rebarba.",
+      "Conicidad.",
+      "Ovalación.",
+      "Excentricidad."
+    ],
     "g": "mau-r2017-31",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "mau-2018-32",
@@ -1507,9 +1706,11 @@
     "a": "hidraulica",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2018-34.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2018-34.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente descripción y responda.\nEn los procesos de mantenimiento, diagnóstico o reparación de un sistema de frenos neumáticos, aplicado a un camión de carga, se han ejecutado las siguientes acciones:\n• Apagado del accionamiento del compresor del aire comprimido cuando el manómetro principal marcó 90 psi.\n• Conexión de la energía eléctrica (llave de contacto en ON), al mismo tiempo que se presionó y soltó el pedal de freno para disminuir la presión del tanque(s) de aire hasta llegar a los 30 psi.\nConsiderando la información anterior, ¿qué componentes están expuestos a la acción del principio físico de Pascal (p = F/A), para evidenciar su condición de trabajo óptimo?",
+    "s": "Lea la siguiente descripción y responda.\nEn los procesos de mantenimiento, diagnóstico o reparación de un sistema de frenos neumáticos, aplicado a un camión de carga, se han ejecutado las siguientes acciones:\n<l>Apagado del accionamiento del compresor del aire comprimido cuando el manómetro principal marcó 90 psi.</l>\n<l>Conexión de la energía eléctrica (llave de contacto en ON), al mismo tiempo que se presionó y soltó el pedal de freno para disminuir la presión del tanque(s) de aire hasta llegar a los 30 psi.</l>\nConsiderando la información anterior, ¿qué componentes están expuestos a la acción del principio físico de Pascal (p = F/A), para evidenciar su condición de trabajo óptimo?",
     "o": [
       "Pedal de freno y resortes dinamométricos.",
       "Pedal de freno y tanque(s) de aire(s) neumáticos.",
@@ -1517,7 +1718,11 @@
       "Sensor de presión mínima y válvula de freno de estacionamiento."
     ],
     "g": "mau-r2017-34",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "mau-2018-35",
@@ -1917,9 +2122,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2018-58.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2018-58.webp"
+    ],
     "v": "ok",
-    "s": "El equipo de gestión de un liceo técnico profesional, junto con los docentes, está trabajando en los siguientes procesos:\n• Análisis de requerimientos que provienen desde el Proyecto Educativo Institucional.\n• Análisis de requerimientos del entorno productivo local.\n• Análisis de dinámica del empleo y las características socioculturales de los estudiantes y de la comunidad educativa.\n¿En qué etapa de la gestión curricular está trabajando este liceo?",
+    "s": "El equipo de gestión de un liceo técnico profesional, junto con los docentes, está trabajando en los siguientes procesos:\n<l>Análisis de requerimientos que provienen desde el Proyecto Educativo Institucional.</l>\n<l>Análisis de requerimientos del entorno productivo local.</l>\n<l>Análisis de dinámica del empleo y las características socioculturales de los estudiantes y de la comunidad educativa.</l>\n¿En qué etapa de la gestión curricular está trabajando este liceo?",
     "o": [
       "Pertinencia de criterios de evaluación.",
       "Diagnóstico de unidades.",
@@ -2029,17 +2236,23 @@
     "a": "electricos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2019-05.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2019-05.webp"
+    ],
     "v": "ok",
     "s": "Lea el siguiente caso y responda.\nEn el análisis de emisiones contaminantes realizado en la función 25/15 a un vehículo marca Citroën DS con motor EPG, se evidencia un parámetro elevado en la generación de monóxido de carbono, una clara irregularidad en su ralentí y una lectura errónea de temperatura del refrigerante motor. Debido a esta condición, dicho vehículo requiere de un diagnóstico electrónico que indique la correcta generación de señal hacia el calculador de inyección.\n¿Cuál es el sensor y los procesos de diagnóstico que corresponde aplicar ante esta falla, respectivamente?",
     "o": [
       "Sensor TPS, medición estática (5v – 5V– 01-05 v), dinámica (voltaje oscilante NTC o PTC).",
-      "Sensor IAT, medición estática (5v – 01- 05 v), dinámica (voltaje oscilante NTC o PTC).",
-      "Sensor ECT, medición estática (5v – 01- 05 v), dinámica (voltaje oscilante NTC o PTC).",
-      "Sensor KS, medición estática (5V– 01- 05 v), dinámica (voltaje oscilante NTC o PTC)."
+      "Sensor IAT, medición estática (5v – 01-05 v), dinámica (voltaje oscilante NTC o PTC).",
+      "Sensor ECT, medición estática (5v – 01-05 v), dinámica (voltaje oscilante NTC o PTC).",
+      "Sensor KS, medición estática (5V– 01-05 v), dinámica (voltaje oscilante NTC o PTC)."
     ],
     "g": "mau-r2019-05",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "mau-2019-06",
@@ -2171,10 +2384,17 @@
     "a": "motores",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2019-13.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2019-13.webp"
+    ],
     "v": "ok",
-    "s": "Lea el siguiente caso y responda.\nEn un taller se analiza la válvula EGR de un vehículo, cuya señal de control medida con un multímetro indica 9,8 volts. Al respecto:\n- El técnico A indica que la válvula se encuentra prácticamente abierta.\n- El técnico B dice que se encuentra casi cerrada.\n- El técnico C indica que no se puede saber el estado de apertura de la válvula con ese dato.\n- El técnico D dice que este dato solo se puede verificar con un scanner.\n¿Cuál de los técnicos está en lo correcto sobre el funcionamiento de la válvula EGR?",
-    "o": ["El técnico A.", "El técnico B.", "El técnico C.", "El técnico D."]
+    "s": "Lea el siguiente caso y responda.\nEn un taller se analiza la válvula EGR de un vehículo, cuya señal de control medida con un multímetro indica 9,8 volts. Al respecto:\n<l>El técnico A indica que la válvula se encuentra prácticamente abierta.</l>\n<l>El técnico B dice que se encuentra casi cerrada.</l>\n<l>El técnico C indica que no se puede saber el estado de apertura de la válvula con ese dato.</l>\n<l>El técnico D dice que este dato solo se puede verificar con un scanner.</l>\n¿Cuál de los técnicos está en lo correcto sobre el funcionamiento de la válvula EGR?",
+    "o": [
+      "El técnico A.",
+      "El técnico B.",
+      "El técnico C.",
+      "El técnico D."
+    ]
   },
   {
     "id": "mau-2019-14",
@@ -2538,9 +2758,11 @@
     "a": "hidraulica",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2019-34.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2019-34.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente descripción y responda.\nEn los procesos de mantenimiento, diagnóstico o reparación de un sistema de frenos neumáticos, aplicado a un camión de carga, se han ejecutado las siguientes acciones:\n- Apagado del accionamiento del compresor del aire comprimido cuando el manómetro principal marcó 90 psi.\n- Conexión de la energía eléctrica (llave de contacto en ON), al mismo tiempo que se presionó y soltó el pedal de freno para disminuir la presión del tanque(s) de aire hasta llegar a los 30 psi.\nConsiderando la información anterior, ¿qué componentes están expuestos a la acción del principio físico de Pascal (p = F/A), para evidenciar su condición de trabajo óptimo?",
+    "s": "Lea la siguiente descripción y responda.\nEn los procesos de mantenimiento, diagnóstico o reparación de un sistema de frenos neumáticos, aplicado a un camión de carga, se han ejecutado las siguientes acciones:\n<l>Apagado del accionamiento del compresor del aire comprimido cuando el manómetro principal marcó 90 psi.</l>\n<l>Conexión de la energía eléctrica (llave de contacto en ON), al mismo tiempo que se presionó y soltó el pedal de freno para disminuir la presión del tanque(s) de aire hasta llegar a los 30 psi.</l>\nConsiderando la información anterior, ¿qué componentes están expuestos a la acción del principio físico de Pascal (p = F/A), para evidenciar su condición de trabajo óptimo?",
     "o": [
       "Pedal de freno y resortes dinamométricos.",
       "Pedal de freno y tanque(s) de aire(s) neumáticos.",
@@ -2548,7 +2770,11 @@
       "Sensor de presión mínima y válvula de freno de estacionamiento."
     ],
     "g": "mau-r2017-34",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "mau-2019-35",
@@ -2610,12 +2836,23 @@
     "a": "motores",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2019-38.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2019-38.webp"
+    ],
     "v": "ok",
-    "s": "En el mantenimiento preventivo del sistema PHEV, el cual trabaja con un sistema hibrido, ¿cuánto es la reducción de emisiones contaminantes?",
-    "o": ["15%", "25%", "50%", "75%"],
+    "s": "En el mantenimiento preventivo del sistema PHEV, el cual trabaja con un sistema híbrido, ¿cuánto es la reducción de emisiones contaminantes?",
+    "o": [
+      "15%",
+      "25%",
+      "50%",
+      "75%"
+    ],
     "g": "mau-r2019-38",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "mau-2019-39",
@@ -2690,12 +2927,23 @@
     "a": "hidraulica",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2019-43.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2019-43.webp"
+    ],
     "v": "ok",
     "s": "Los vehículos con transmisión automática tienen componentes particulares. Al respecto, ¿qué elemento hace girar la bomba hidráulica?",
-    "o": ["La polea.", "El cardan", "El eje de levas.", "El cigüeñal del motor."],
+    "o": [
+      "La polea.",
+      "El cardán.",
+      "El eje de levas.",
+      "El cigüeñal del motor."
+    ],
     "g": "mau-r2019-43",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "mau-2019-44",
@@ -2778,11 +3026,13 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2019-48.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2019-48.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de los siguientes Objetivos de Aprendizaje responde en su formulación a un enfoque en competencias laborales?",
     "o": [
-      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y semi- industriales para confeccionar prendas de vestir.",
+      "Operar diferentes tipos de máquinas de coser, cortar, fusionar, planchar, industriales y semi-industriales para confeccionar prendas de vestir.",
       "Aplicar técnicas de alimentación y pesaje en planteles pecuarios con fines productivos, según la especie, el sistema y el destino de la producción.",
       "Realizar mantenimiento básico, limpieza, lubricado y reemplazo de elementos fungibles, a diferentes tipos de máquinas de impresión y postimpresión.",
       "Mantener las condiciones higiénicas y de funcionamiento de la infraestructura, utensilios y equipos manuales, mecánicos, eléctricos y electrónicos utilizados en la elaboración gastronómica."
@@ -3076,17 +3326,23 @@
     "a": "electricos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2020-05.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2020-05.webp"
+    ],
     "v": "ok",
     "s": "Lea el siguiente caso y responda.\nEn el análisis de emisiones contaminantes realizado en la función 25/15 a un vehículo marca Citroën DS con motor EPG, se evidencia un parámetro elevado en la generación de monóxido de carbono, una clara irregularidad en su ralentí y una lectura errónea de temperatura del refrigerante motor. Debido a esta condición, dicho vehículo requiere de un diagnóstico electrónico que indique la correcta generación de señal hacia el calculador de inyección.\n¿Cuál es el sensor y los procesos de diagnóstico que corresponde aplicar ante esta falla, respectivamente?",
     "o": [
       "Sensor TPS, medición estática (5v – 5V– 01-05 v), dinámica (voltaje oscilante NTC o PTC).",
-      "Sensor IAT, medición estática (5v – 01- 05 v), dinámica (voltaje oscilante NTC o PTC).",
-      "Sensor ECT, medición estática (5v – 01- 05 v), dinámica (voltaje oscilante NTC o PTC).",
-      "Sensor KS, medición estática (5V– 01- 05 v), dinámica (voltaje oscilante NTC o PTC)."
+      "Sensor IAT, medición estática (5v – 01-05 v), dinámica (voltaje oscilante NTC o PTC).",
+      "Sensor ECT, medición estática (5v – 01-05 v), dinámica (voltaje oscilante NTC o PTC).",
+      "Sensor KS, medición estática (5V– 01-05 v), dinámica (voltaje oscilante NTC o PTC)."
     ],
     "g": "mau-r2019-05",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "mau-2020-06",
@@ -4168,17 +4424,23 @@
     "a": "electricos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2021-05.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2021-05.webp"
+    ],
     "v": "ok",
     "s": "Lea el siguiente caso y responda.\nEn el análisis de emisiones contaminantes realizado en la función 25/15 a un vehículo marca Citroën DS con motor EPG, se evidencia un parámetro elevado en la generación de monóxido de carbono, una clara irregularidad en su ralentí y una lectura errónea de temperatura del refrigerante motor. Debido a esta condición, dicho vehículo requiere de un diagnóstico electrónico que indique la correcta generación de señal hacia el calculador de inyección.\n¿Cuál es el sensor y los procesos de diagnóstico que corresponde aplicar ante esta falla, respectivamente?",
     "o": [
       "Sensor TPS, medición estática (5v – 5V– 01-05 v), dinámica (voltaje oscilante NTC o PTC).",
-      "Sensor IAT, medición estática (5v – 01- 05 v), dinámica (voltaje oscilante NTC o PTC).",
-      "Sensor ECT, medición estática (5v – 01- 05 v), dinámica (voltaje oscilante NTC o PTC).",
-      "Sensor KS, medición estática (5V– 01- 05 v), dinámica (voltaje oscilante NTC o PTC)."
+      "Sensor IAT, medición estática (5v – 01-05 v), dinámica (voltaje oscilante NTC o PTC).",
+      "Sensor ECT, medición estática (5v – 01-05 v), dinámica (voltaje oscilante NTC o PTC).",
+      "Sensor KS, medición estática (5V– 01-05 v), dinámica (voltaje oscilante NTC o PTC)."
     ],
     "g": "mau-r2019-05",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "mau-2021-06",
@@ -5437,12 +5699,21 @@
     "a": "motores",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2022-17.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2022-17.webp"
+    ],
     "v": "ok",
     "s": "¿En cuál de los siguientes sistemas de distribución los árboles de levas trabajan directamente sobre las válvulas que se encuentran montadas en la culata?",
-    "o": ["sv", "OHV", "€ SOHC", "DOHC"],
+    "o": [
+      "SV",
+      "OHV",
+      "SOHC",
+      "DOHC"
+    ],
     "g": "mau-r2022-17",
-    "rep": [2022]
+    "rep": [
+      2022
+    ]
   },
   {
     "id": "mau-2022-18",
@@ -5582,11 +5853,13 @@
     "a": "motores",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2022-26.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2022-26.webp"
+    ],
     "v": "ok",
     "s": "En el mantenimiento de un motor diésel, ¿por qué en los vehículos equipados con FAP solo se utilizan lubricantes Low SAPS?",
     "o": [
-      "Porque cuentan con bajo contenido en cenizas sulfatadas, fósforo y azufre,",
+      "Porque cuentan con bajo contenido en cenizas sulfatadas, fósforo y azufre.",
       "Porque enfrían la cámara de combustión, bajando las emisiones contaminantes.",
       "Porque reducen las emisiones de óxidos de nitrógeno, contaminando menos el medio ambiente.",
       "Porque evitan la salida de hidrocarburos por el escape, por su alto contenido de fósforo y azufre."
@@ -5599,16 +5872,20 @@
     "a": "electricos",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2022-27.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2022-27.webp"
+    ],
     "v": "ok",
     "s": "¿Qué componente falta entre el relé y las ampolletas, y en qué parte debería ir ubicado?",
     "o": [
       "Un fusible entre las ampolletas y el terminal 87 del relé.",
-      "Untransistor entre el interruptor y el terminal 85 del relé,",
+      "Un transistor entre el interruptor y el terminal 85 del relé.",
       "Un diodo entre el positivo de la batería y el terminal 30 del relé.",
       "Una conexión a pila entre la unión a la masa y el terminal 86 del relé."
     ],
-    "ie": ["/ecep/eb-mecanica-automotiz-tp/f/2022-27.webp"],
+    "ie": [
+      "/ecep/eb-mecanica-automotiz-tp/f/2022-27.webp"
+    ],
     "pre": "Observe el siguiente circuito eléctrico de un vehículo:"
   },
   {
@@ -5785,9 +6062,11 @@
     "a": "hidraulica",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2022-37.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2022-37.webp"
+    ],
     "v": "ok",
-    "s": "Lea el siguiente listado de componentes que integran un sistema de transmisión de movimiento a las ruedas direccionales:\n= Válvula rotatoria.\n= Eje sector rodillo.\n= Eje sinfín.\n= Conjunto de palancas y tirantes conformados por la barra de acoplamiento, caja auxiliar y terminales de dirección.\n¿A qué sistema de dirección hidráulico corresponden los componentes mencionados?",
+    "s": "Lea el siguiente listado de componentes que integran un sistema de transmisión de movimiento a las ruedas direccionales:\n<l>Válvula rotatoria.</l>\n<l>Eje sector rodillo.</l>\n<l>Eje sinfín.</l>\n<l>Conjunto de palancas y tirantes conformados por la barra de acoplamiento, caja auxiliar y terminales de dirección.</l>\n¿A qué sistema de dirección hidráulico corresponden los componentes mencionados?",
     "o": [
       "Hidráulica por cremallera.",
       "Hidráulica con válvula orbitrol.",
@@ -5795,7 +6074,10 @@
       "Hidráulica sinfín-bolas recirculantes."
     ],
     "g": "mau-r2022-37",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "mau-2022-38",
@@ -6002,17 +6284,22 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2023-08.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2023-08.webp"
+    ],
     "v": "ok",
     "s": "En una clase práctica de taller, los estudiantes realizan un cambio de embrague con sistema de accionamiento hidráulico. Sin embargo, al revisar el trabajo realizado, la docente observa que los cambios de marcha no se pueden realizar.\nEn esta situación, ¿cuál de las siguientes estrategias de la docente es apropiada para orientar a los estudiantes en la solución del problema?",
     "o": [
       "Buscar en el manual de servicio el cuadro de fallas y entregarles la solución.",
-      "Permitir a los alumnos usar el buscador en Google) como herramienta para encontrar la falla.",
+      "Permitir a los alumnos usar el buscador en Google como herramienta para encontrar la falla.",
       "Indicar a los estudiantes que desarmen el sistema de embrague nuevamente para que puedan reconocer cuál fue el error cometido.",
       "Indicar a los estudiantes que listen todos los pasos que siguieron utilizando el manual de servicio en el desarme y armado de los componentes y lo revisen para que puedan reconocer cuál fue el error cometido."
     ],
     "g": "mau-r2022-09",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "mau-2023-09",
@@ -6184,13 +6471,15 @@
     "a": "motores",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2023-19.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2023-19.webp"
+    ],
     "v": "ok",
     "s": "Durante la inspección visual de una camioneta diésel, se detectan filtraciones y corrosión en los sellos de agua del motor de forma prematura. ¿Cuál es una causa probable de este desgaste prematuro?",
     "o": [
       "Presencia de combustible en el refrigerante.",
       "Uso de anticongelante con exceso de etilenglicol.",
-      "CE Uso de agua potable en el sistema de refrigeración.",
+      "Uso de agua potable en el sistema de refrigeración.",
       "Funcionamiento en un ambiente de alta humedad ambiental."
     ]
   },
@@ -6382,17 +6671,22 @@
     "a": "hidraulica",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2023-30.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2023-30.webp"
+    ],
     "v": "ok",
-    "s": "Lea el siguiente listado de componentes que integran un sistema de transmisión de movimiento a las ruedas direccionales:\n» Válvula rotatoria. » Eje sector rodillo. = Eje sinfín. = Conjunto de palancas y tirantes conformados por la barra de acoplamiento, caja auxiliar y terminales de dirección.\n¿A qué sistema de dirección hidráulico corresponden los componentes mencionados?",
+    "s": "Lea el siguiente listado de componentes que integran un sistema de transmisión de movimiento a las ruedas direccionales:\n<l>Válvula rotatoria.</l>\n<l>Eje sector rodillo.</l>\n<l>Eje sinfín.</l>\n<l>Conjunto de palancas y tirantes conformados por la barra de acoplamiento, caja auxiliar y terminales de dirección.</l>\n¿A qué sistema de dirección hidráulico corresponden los componentes mencionados?",
     "o": [
       "Hidráulica por cremallera.",
       "Hidráulica con válvula orbitrol.",
-      "CC Hidráulica por caja sinfin-sector.",
-      "Hidráulica sinfin-bolas recirculantes."
+      "Hidráulica por caja sinfín-sector.",
+      "Hidráulica sinfín-bolas recirculantes."
     ],
     "g": "mau-r2022-37",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "mau-2023-31",
@@ -6401,13 +6695,15 @@
     "a": "hidraulica",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2023-31.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2023-31.webp"
+    ],
     "v": "ok",
     "s": "Un cliente lleva su vehículo a un taller y relata que este no sigue una trayectoria recta, pues no se endereza al salir de una curva. Para realizar un diagnóstico certero, ¿qué procedimiento se debe realizar?",
     "o": [
       "Revisar los ángulos de dirección.",
       "Verificar el balanceo del vehículo.",
-      "CC Examinar el desgaste de los neumáticos TWI.",
+      "Examinar el desgaste de los neumáticos TWI.",
       "Comprobar el nivel de la dirección hidráulica."
     ]
   },
@@ -6449,13 +6745,15 @@
     "a": "hidraulica",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2023-34.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2023-34.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de estos principios de funcionamiento corresponde al de una transmisión automática DSG?",
     "o": [
       "Mecánico e hidráulico.",
       "B— Mecánico y electrónico.",
-      "CC Hidráulico y neumático.",
+      "Hidráulico y neumático.",
       "Hidráulico y electrónico."
     ]
   },
@@ -6582,13 +6880,15 @@
     "a": "hidraulica",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2023-42.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2023-42.webp"
+    ],
     "v": "ok",
     "s": "Si el sistema de frenos de aire de un vehículo pesado acumula sobre 140 PS] de presión de aire en el tanque, ¿qué componente se debe reemplazar?",
     "o": [
       "El compresor de aire.",
       "La válvula de cuatro vías.",
-      "CC El drenaje del tanque de aire.",
+      "El drenaje del tanque de aire.",
       "El gobernador del compresor."
     ]
   },
@@ -7194,14 +7494,16 @@
     "a": "hidraulica",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2024-37.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2024-37.webp"
+    ],
     "v": "ok",
     "s": "¿Qué acción se debe realizar para llevar a cabo un procedimiento de diagnóstico en las válvulas de la unidad hidráulica de un sistema ABS?",
     "o": [
       "Medición de voltaje de 12 volts de la electroválvula de escape estando abierta.",
       "Medición de voltaje de 12 volts de la electroválvula de admisión estando abierta.",
       "Comprobación por sobre los 12 in/hg vacío en la línea de succión de aire del servo.",
-      "Comprobación de la presión de entrada de la válvula dosificadora de frenos por sobre los 80 kg/cm2."
+      "Comprobación de la presión de entrada de la válvula dosificadora de frenos por sobre los 80 kg/cm²."
     ]
   },
   {
@@ -7257,16 +7559,20 @@
     "a": "control",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-mecanica-automotiz-tp/q/2024-41.webp"],
+    "img": [
+      "/ecep/eb-mecanica-automotiz-tp/q/2024-41.webp"
+    ],
     "v": "ok",
-    "s": "Fuente: Adaptado de Duoc UC ¿A qué componente corresponde la pieza indicada con la letra J?",
+    "s": "<r>Fuente: Adaptado de Duoc UC.</r>\n¿A qué componente corresponde la pieza indicada con la letra J?",
     "o": [
       "Piñón sin fin.",
       "Media luna de ajuste.",
       "Cubre polvo de dirección.",
       "Buje de soporte de cremallera."
     ],
-    "ie": ["/ecep/eb-mecanica-automotiz-tp/f/2024-41.webp"],
+    "ie": [
+      "/ecep/eb-mecanica-automotiz-tp/f/2024-41.webp"
+    ],
     "pre": "Observe la siguiente imagen de una cremallera de dirección mecánica:"
   },
   {

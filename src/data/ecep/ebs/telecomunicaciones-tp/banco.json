@@ -186,7 +186,7 @@
       "/ecep/eb-telecomunicaciones-tp/q/2017-15.webp"
     ],
     "v": "ok",
-    "s": "Para visualizar el estado de la continuidad y aislamiento de un cable UTP a nivel básico y resultado mediante LED´s, ¿cuál es el instrumento que se debe utilizar?",
+    "s": "Para visualizar el estado de la continuidad y aislamiento de un cable UTP a nivel básico y resultado mediante LEDs, ¿cuál es el instrumento que se debe utilizar?",
     "o": [
       "Cable tester.",
       "Penta escáner.",
@@ -259,10 +259,17 @@
     "a": "operacion-sistemas",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-telecomunicaciones-tp/q/2017-20.webp"],
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-20.webp"
+    ],
     "v": "ok",
-    "s": "Durante las pruebas a un enlace ADSL se mide la SNR obteniendo un valor de 23 db para un ancho de banda de 1MHz.\n\nSegún el Teorema de Shanon-Hartley, ¿cuál es la capacidad de información de dicho enlace en bps?",
-    "o": ["4.584 bps", "7.647 bps", "4,584 Mbps", "7,647 Mbps"]
+    "s": "Durante las pruebas a un enlace ADSL se mide la SNR obteniendo un valor de 23 db para un ancho de banda de 1MHz.\n\nSegún el Teorema de Shannon-Hartley, ¿cuál es la capacidad de información de dicho enlace en bps?",
+    "o": [
+      "4.584 bps",
+      "7.647 bps",
+      "4,584 Mbps",
+      "7,647 Mbps"
+    ]
   },
   {
     "id": "tte-2017-21",
@@ -565,10 +572,17 @@
     "a": "operacion-sistemas",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-telecomunicaciones-tp/q/2017-45.webp"],
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2017-45.webp"
+    ],
     "v": "ok",
-    "s": "Al medir una línea AWG-24 para ser asignada a un ADSL, obtiene los siguientes resultados:\n\n•\tLongitud real de la línea: 1.400 metros.\n•\tResistencia de loop medida: 238Ω\n•\tCapacidad mutua medida de 72,8 nF\n\nDe acuerdo con los datos obtenidos, ¿cuál es la impedancia característica para este caso?",
-    "o": ["1.030 Ω", "806 Ω", "643 Ω", "454 Ω"]
+    "s": "Al medir una línea AWG-24 para ser asignada a un ADSL, obtiene los siguientes resultados:\n\n• Longitud real de la línea: 1.400 metros.\n• Resistencia de loop medida: 238Ω\n• Capacidad mutua medida de 72,8 nF\n\nDe acuerdo con los datos obtenidos, ¿cuál es la impedancia característica para este caso?",
+    "o": [
+      "1.030 Ω",
+      "806 Ω",
+      "643 Ω",
+      "454 Ω"
+    ]
   },
   {
     "id": "tte-2017-46",
@@ -819,9 +833,11 @@
     "a": "sustentabilidad-tic",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-telecomunicaciones-tp/q/2018-02.webp"],
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2018-02.webp"
+    ],
     "v": "ok",
-    "s": "Una compañía minera ha solicitado implementar un proyecto de comunicación basado en la instalación de dos antenas.\nDe acuerdo con la Ley Nº 19.300 de Bases del Medio Ambiente, ¿cuál de los siguientes parámetros se debe resguardar para evitar que este proyecto pueda generar daños al medioambiente?",
+    "s": "Una compañía minera ha solicitado implementar un proyecto de comunicación basado en la instalación de dos antenas.\nDe acuerdo con la Ley N° 19.300 de Bases del Medio Ambiente, ¿cuál de los siguientes parámetros se debe resguardar para evitar que este proyecto pueda generar daños al medioambiente?",
     "o": [
       "Irradiación de señal.",
       "Saturación de señal.",
@@ -941,18 +957,7 @@
     "img": [
       "/ecep/eb-telecomunicaciones-tp/q/2018-09.webp"
     ],
-    "v": "ok",
-    "s": "¿A qué dispositivo corresponde el equipo encerrado en el círculo?",
-    "o": [
-      "HUBS",
-      "ROUTER",
-      "SWITCH",
-      "BRIGDE"
-    ],
-    "ie": [
-      "/ecep/eb-telecomunicaciones-tp/f/2018-09.webp"
-    ],
-    "pre": "Observe la imagen y responda."
+    "v": "ok"
   },
   {
     "id": "tte-2018-10",
@@ -1051,14 +1056,16 @@
     "a": "operacion-sistemas",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-telecomunicaciones-tp/q/2018-16.webp"],
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2018-16.webp"
+    ],
     "v": "ok",
     "s": "¿Qué característica del swicht es la que permite reducir los dominios de colisión en la red?",
     "o": [
       "Sus puertos operan de manera full dúplex.",
       "Sus puertos operan como un microcanal independiente.",
       "Cada puerto posee una alta tasa de transferencia de datos.",
-      "Cada puerto puede operar como transmisor y receptor de dato."
+      "Cada puerto puede operar como transmisor y receptor de datos."
     ]
   },
   {
@@ -1419,18 +1426,7 @@
     "img": [
       "/ecep/eb-telecomunicaciones-tp/q/2018-40.webp"
     ],
-    "v": "ok",
-    "s": "Un técnico se encuentra revisando la fuente de alimentación de un switch de 24 bocas. Mide con un multitéster la salida de la fuente y observa que este le da lecturas intermitentes de 0 y 5 volts. Decide utilizar un osciloscopio para verificar el componente que podría estar dañado. Considerando el diagrama, ¿qué acción debe realizar para comparar la señal de salida de la etapa rectificadora con la señal de entrada?",
-    "o": [
-      "Medir entre el punto A y B.",
-      "Medir entre el punto B y C.",
-      "Medir entre el punto A y D.",
-      "Medir entre el punto C y D."
-    ],
-    "ie": [
-      "/ecep/eb-telecomunicaciones-tp/f/2018-40.webp"
-    ],
-    "pre": "Analice el diagrama, lea el caso y responda."
+    "v": "ok"
   },
   {
     "id": "tte-2018-41",
@@ -1439,9 +1435,11 @@
     "a": "instalacion-redes",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-telecomunicaciones-tp/q/2018-41.webp"],
+    "img": [
+      "/ecep/eb-telecomunicaciones-tp/q/2018-41.webp"
+    ],
     "v": "ok",
-    "s": "En una orden de trabajo se solicita fusionar varias fibras ópticas. Cuando el técnico lee la descripción de las fibras a fusionar, detecta que debe comenzar con la fibra Nº 21. De acuerdo con el Estándar EIA/TIA 598A, ¿cuál es esta fibra?",
+    "s": "En una orden de trabajo se solicita fusionar varias fibras ópticas. Cuando el técnico lee la descripción de las fibras a fusionar, detecta que debe comenzar con la fibra N° 21. De acuerdo con el Estándar EIA/TIA 598A, ¿cuál es esta fibra?",
     "o": [
       "Minitubo café – fibra roja.",
       "Minitubo verde– fibra roja.",

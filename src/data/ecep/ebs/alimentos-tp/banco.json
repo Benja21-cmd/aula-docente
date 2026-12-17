@@ -611,21 +611,18 @@
     "y": 2017,
     "n": 41,
     "a": "recepcion",
-    "m": "h",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-alimentos-tp/q/2017-41.webp"],
-    "v": "ok",
-    "s": "Fecha de vencimiento: 25 de Julio del 2017.\nDe acuerdo con lo referido, ¿por qué la carne fue rechazada?",
-    "o": [
-      "Porque la acidez es mayor a la reglamentaria.",
-      "Porque la fecha de vencimiento es muy próxima a la de recepción.",
-      "Porque la temperatura de conservación es mayor a la reglamentaria.",
-      "Porque el peso recepcionado es distinto al señalado en la guía de compra."
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2017-41.webp"
     ],
-    "ie": ["/ecep/eb-alimentos-tp/f/2017-41.webp"],
-    "pre": "El 25 de mayo de 2017 llegó, a la zona de recepción de la bodega, carne roja fresca, como materia prima. Al aplicar el protocolo de recepción, el encargado rechazó la carne luego de registrar la siguiente información:\nTemperatura 7,7°C",
+    "v": "ok",
     "g": "tal-r2017-41",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tal-2017-42",
@@ -1586,21 +1583,18 @@
     "y": 2018,
     "n": 40,
     "a": "recepcion",
-    "m": "h",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-alimentos-tp/q/2018-40.webp"],
-    "v": "ok",
-    "s": "Fecha de vencimiento: 25 de Julio del 2017.\nDe acuerdo con lo referido, ¿por qué la carne fue rechazada?",
-    "o": [
-      "Porque la acidez es mayor a la reglamentaria.",
-      "Porque la fecha de vencimiento es muy próxima a la de recepción.",
-      "Porque la temperatura de conservación es mayor a la reglamentaria.",
-      "Porque el peso recepcionado es distinto al señalado en la guía de compra."
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2018-40.webp"
     ],
-    "ie": ["/ecep/eb-alimentos-tp/f/2018-40.webp"],
-    "pre": "El 25 de mayo de 2017 llegó a la zona de recepción de la bodega carne roja fresca como materia prima. Al aplicar el protocolo de recepción, el encargado rechazó la carne luego de registrar la siguiente información:\nTemperatura: 7,7 °C",
+    "v": "ok",
     "g": "tal-r2017-41",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tal-2018-41",
@@ -2413,12 +2407,23 @@
     "a": "elaboracion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-alimentos-tp/q/2019-30.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2019-30.webp"
+    ],
     "v": "ok",
-    "s": "En el envasado en atmósfera modificada de productos cárnicos se utiliza una combinación de O2, CO2 y N2.\n¿En cuál de los siguientes productos se requiere utilizar <u>mayor</u> proporción de O2 en la mezcla?",
-    "o": ["Jamón cocido.", "Chorizo curado.", "Salchicha cocida.", "Carne fresca trozada."],
+    "s": "En el envasado en atmósfera modificada de productos cárnicos se utiliza una combinación de O₂, CO₂ y N₂.\n¿En cuál de los siguientes productos se requiere utilizar <u>mayor</u> proporción de O₂ en la mezcla?",
+    "o": [
+      "Jamón cocido.",
+      "Chorizo curado.",
+      "Salchicha cocida.",
+      "Carne fresca trozada."
+    ],
     "g": "tal-r2019-30",
-    "rep": [2019, 2020, 2024]
+    "rep": [
+      2019,
+      2020,
+      2024
+    ]
   },
   {
     "id": "tal-2019-31",
@@ -2600,21 +2605,18 @@
     "y": 2019,
     "n": 41,
     "a": "recepcion",
-    "m": "h",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-alimentos-tp/q/2019-41.webp"],
-    "v": "ok",
-    "s": "Fecha de vencimiento: 25 de julio del 2017.\nDe acuerdo con lo referido, ¿por qué la carne fue rechazada?",
-    "o": [
-      "Porque la acidez es mayor a la reglamentaria.",
-      "Porque la fecha de vencimiento es muy próxima a la de recepción.",
-      "Porque la temperatura de conservación es mayor a la reglamentaria.",
-      "Porque el peso recepcionado es distinto al señalado en la guía de compra."
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2019-41.webp"
     ],
-    "ie": ["/ecep/eb-alimentos-tp/f/2019-41.webp"],
-    "pre": "El 25 de mayo de 2017 llegó a la zona de recepción de la bodega carne roja fresca como materia prima. Al aplicar el protocolo de recepción, el encargado rechazó la carne luego de registrar la siguiente información:\nTemperatura: 7,7 °C",
+    "v": "ok",
     "g": "tal-r2017-41",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tal-2019-42",
@@ -3048,19 +3050,26 @@
     "a": "elaboracion",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-alimentos-tp/q/2020-07.webp"],
-    "v": "ok",
-    "s": "De acuerdo con la información de la tabla anterior, ¿cuál es la humedad crítica expresada como kg H2O/kg de sólido seco?",
-    "o": [
-      "0,21 kg H2O/kg de sólido seco.",
-      "0,59 kg H2O/kg de sólido seco.",
-      "0,70 kg H2O/kg de sólido seco.",
-      "0,95 kg H2O/kg de sólido seco."
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2020-07.webp"
     ],
-    "ie": ["/ecep/eb-alimentos-tp/f/2020-07.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la información de la tabla anterior, ¿cuál es la humedad crítica expresada como kg H₂O/kg de sólido seco?",
+    "o": [
+      "0,21 kg H₂O/kg de sólido seco.",
+      "0,59 kg H₂O/kg de sólido seco.",
+      "0,70 kg H₂O/kg de sólido seco.",
+      "0,95 kg H₂O/kg de sólido seco."
+    ],
+    "ie": [
+      "/ecep/eb-alimentos-tp/f/2020-07.webp"
+    ],
     "pre": "Se deshidratan hojuelas de plátano a 50 °C y velocidad del aire de 2,5 m/seg. Los datos de la cinética de secado se presentan en la siguiente tabla:",
     "g": "tal-r2020-07",
-    "rep": [2020, 2024]
+    "rep": [
+      2020,
+      2024
+    ]
   },
   {
     "id": "tal-2020-08",
@@ -3297,21 +3306,17 @@
     "y": 2020,
     "n": 21,
     "a": "control",
-    "m": "h",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-alimentos-tp/q/2020-21.webp"],
-    "v": "ok",
-    "s": "Considerando los resultados del estudio y lo prescrito por el Reglamento Sanitario de los Alimentos, ¿qué decisión se debe tomar respecto de la aceptación o rechazo de los lotes T1 y T2?",
-    "o": [
-      "Ambos lotes deben ser aceptados.",
-      "Ambos lotes deben ser rechazados.",
-      "El lote T1 debe ser aceptado y el lote T2 rechazado.",
-      "El lote T1 debe ser rechazado y el lote T2 aceptado."
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2020-21.webp"
     ],
-    "ie": ["/ecep/eb-alimentos-tp/f/2020-21.webp"],
-    "pre": "En un estudio se evaluó si el envasado con atmósfera modificada permite mantener la inocuidad en lechugas de IV gama, en comparación con el envasado con aire. Para este estudio, se realizó el plan de muestreo indicado por el Reglamento Sanitario de los Alimentos en su artículo 173, como se presenta a continuación:\n14.2.1- Vegetales comestibles pre-elaborados listos para el consumo: Plan de muestreo Límite por gramo",
+    "v": "ok",
     "g": "tal-r2020-21",
-    "rep": [2020, 2024]
+    "rep": [
+      2020,
+      2024
+    ]
   },
   {
     "id": "tal-2020-22",
@@ -3440,17 +3445,23 @@
     "a": "elaboracion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-alimentos-tp/q/2020-29.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2020-29.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de los siguientes procesos de envasado se recomienda para uso en la industria de repostería y bollería?",
     "o": [
-      "Envasado al vacío, usando materiales con bajas propiedades de barrera al O2.",
+      "Envasado al vacío, usando materiales con bajas propiedades de barrera al O₂.",
       "Envasado al vacío, usando materiales con altas propiedades de barrera al vapor de agua.",
-      "Envasado en atmósfera modificada, usando materiales con bajas propiedades de barrera al O2.",
+      "Envasado en atmósfera modificada, usando materiales con bajas propiedades de barrera al O₂.",
       "Envasado en atmósfera modificada, usando materiales con altas propiedades de barrera al vapor de agua."
     ],
     "g": "tal-r2020-29",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tal-2020-30",
@@ -3459,12 +3470,23 @@
     "a": "elaboracion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-alimentos-tp/q/2020-30.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2020-30.webp"
+    ],
     "v": "ok",
-    "s": "En el envasado en atmósfera modificada de productos cárnicos se utiliza una combinación de O2, CO2 y N2.\n¿En cuál de los siguientes productos se requiere utilizar <u>mayor</u> proporción de O2 en la mezcla?",
-    "o": ["Jamón cocido.", "Chorizo curado.", "Salchicha cocida.", "Carne fresca trozada."],
+    "s": "En el envasado en atmósfera modificada de productos cárnicos se utiliza una combinación de O₂, CO₂ y N₂.\n¿En cuál de los siguientes productos se requiere utilizar <u>mayor</u> proporción de O₂ en la mezcla?",
+    "o": [
+      "Jamón cocido.",
+      "Chorizo curado.",
+      "Salchicha cocida.",
+      "Carne fresca trozada."
+    ],
     "g": "tal-r2019-30",
-    "rep": [2019, 2020, 2024]
+    "rep": [
+      2019,
+      2020,
+      2024
+    ]
   },
   {
     "id": "tal-2020-31",
@@ -3721,20 +3743,17 @@
     "y": 2020,
     "n": 45,
     "a": "recepcion",
-    "m": "h",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-alimentos-tp/q/2020-45.webp"],
-    "v": "ok",
-    "s": "Para elaborar yogur, una empresa debe mezclar 7 000 L de leche con 4% de grasa y 4 000 L de leche con 1,5% de grasa.\nDe acuerdo con la cantidad a procesar y la ficha de existencias que se presenta a continuación, ¿cómo deberían ser los retiros de leche si la empresa trabaja con el sistema FIFO?",
-    "o": [
-      "21-ago 1 500 1,5% 22-ago 7 000 4% 23-ago 4 000 1,5% Fecha de ingreso Cantidad (L) Tipo de leche 20-ago 2 000 4%",
-      "21-ago 1 500 1,5% 22-ago 5 000 4% 23-ago 2 500 1,5% Fecha de ingreso Cantidad (L) Tipo de leche",
-      "22-ago 7 000 4% 23-ago 4 000 1,5% Fecha de ingreso Cantidad (L) Tipo de leche",
-      "26-ago 7 000 4% 25-ago 4 000 1,5%"
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2020-45.webp"
     ],
-    "ie": ["/ecep/eb-alimentos-tp/f/2020-45.webp"],
+    "v": "ok",
     "g": "tal-r2019-45",
-    "rep": [2019, 2020]
+    "rep": [
+      2019,
+      2020
+    ]
   },
   {
     "id": "tal-2020-46",
@@ -4034,12 +4053,24 @@
     "a": "elaboracion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-alimentos-tp/q/2021-02.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2021-02.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere producir un concentrado de tomate mediante evaporación a partir de jugo de tomate. Al evaporador ingresan 1 000 kg de jugo con 4 *Brix y se desea obtener un concentrado con 26 *Brix.\nPara obtener este concentrado, ¿cuánta cantidad de agua se necesita evaporar?",
-    "o": ["154 kg", "260 kg", "846 kg", "960kg"],
+    "s": "Se requiere producir un concentrado de tomate mediante evaporación a partir de jugo de tomate. Al evaporador ingresan 1 000 kg de jugo con 4 °Brix y se desea obtener un concentrado con 26 °Brix.\nPara obtener este concentrado, ¿cuánta cantidad de agua se necesita evaporar?",
+    "o": [
+      "154 kg",
+      "260 kg",
+      "846 kg",
+      "960 kg"
+    ],
     "g": "tal-r2019-02",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tal-2021-03",
@@ -4062,17 +4093,22 @@
     "a": "elaboracion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-alimentos-tp/q/2021-04.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2021-04.webp"
+    ],
     "v": "ok",
     "s": "En una planta de conservas de pescado se está procesando jurel en salmuera al 1%, en envases de hojalata.\n¿Qué pretratamiento se aplica al pescado <u>inmediatamente antes</u> de envasar y sellar el envase?",
     "o": [
-      "Enfriamiento a 4 *C.",
+      "Enfriamiento a 4 °C.",
       "Cocción en salmuera.",
       "Inmersión en ácido cítrico.",
       "Precalentamiento y drenado."
     ],
     "g": "tal-r2020-05",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tal-2021-05",
@@ -4081,17 +4117,24 @@
     "a": "elaboracion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-alimentos-tp/q/2021-05.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2021-05.webp"
+    ],
     "v": "ok",
     "s": "Una productora del sur de Chile elabora jugos de maqui y calafate, y requiere mantener en sus productos los valiosos componentes antioxidantes de estas frutas, además del color, aroma y sabor característicos.\n¿Qué proceso de conservación permite cumplir con este requerimiento?",
     "o": [
       "Pulsos lumínicos (PL).",
       "Altas presiones hidrostáticas (APH).",
-      "Pasteurización a 70 ”C durante 30 s.",
-      "Ultra high temperature (UHT) a 140 *C por 4 s."
+      "Pasteurización a 70 °C durante 30 s.",
+      "Ultra high temperature (UHT) a 140 °C por 4 s."
     ],
     "g": "tal-r2019-06",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tal-2021-06",
@@ -4220,14 +4263,28 @@
     "a": "control",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-alimentos-tp/q/2021-13.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2021-13.webp"
+    ],
     "v": "ok",
     "s": "De acuerdo con la información presentada, ¿cuáles de los siguientes PCC están mal establecidos en el diagrama?",
-    "o": ["PCC1yPCC2.", "PCC 2yPCC3.", "PCC 3 y PCC A.", "PCC1yPCC A."],
-    "ie": ["/ecep/eb-alimentos-tp/f/2021-13.webp"],
+    "o": [
+      "PCC 1 y PCC 2.",
+      "PCC 2 y PCC 3.",
+      "PCC 3 y PCC 4.",
+      "PCC 1 y PCC 4."
+    ],
+    "ie": [
+      "/ecep/eb-alimentos-tp/f/2021-13.webp"
+    ],
     "pre": "Observe el siguiente diagrama respecto de las etapas que se consideran Puntos Críticos de Control (PCC) durante la elaboración de un producto hecho a base de verduras.",
     "g": "tal-r2019-17",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tal-2021-14",
@@ -4295,21 +4352,19 @@
     "y": 2021,
     "n": 17,
     "a": "control",
-    "m": "h",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-alimentos-tp/q/2021-17.webp"],
-    "v": "ok",
-    "s": "3 2.3x10? 4x10? Coliformes fec. en 100 g 4 3 5 Salmonella en 25 g 10 2 5 0 0 -\nCon los resultados obtenidos se debe decidir si se acepta o se rechaza el lote. De acuerdo con el Reglamento Sanitario de los Alimentos, ¿qué decisión se debe tomar y por qué?",
-    "o": [
-      "Se acepta el lote porque hay 3 unidades de muestra que superan m, pero no M.",
-      "Se rechaza el lote porque hay 3 unidades de muestra con alta contaminación de coliformes.",
-      "Se acepta el lote porque el recuento de Salmonella es de cero en todas las unidades de muestra.",
-      "Se rechaza el lote porque hay unidades de muestra que superan el valor m en recuento de aerobios mesófilos."
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2021-17.webp"
     ],
-    "ie": ["/ecep/eb-alimentos-tp/f/2021-17.webp"],
-    "pre": "En el control de calidad de un lote de moluscos bivalvos frescos se realizó un análisis microbiológico, que arrojó los siguientes resultados:",
+    "v": "ok",
     "g": "tal-r2019-22",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tal-2021-18",
@@ -4443,14 +4498,28 @@
     "a": "elaboracion",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-alimentos-tp/q/2021-25.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2021-25.webp"
+    ],
     "v": "ok",
     "s": "De acuerdo con el Reglamento Sanitario de los Alimentos, ¿qué componente de este producto se puede rotular con el descriptor LIBRE?",
-    "o": ["Sodio.", "Colesterol.", "Ácidos grasos trans.", "Grasas totales."],
-    "ie": ["/ecep/eb-alimentos-tp/f/2021-25.webp"],
-    "pre": "Una pequeña planta de procesamiento está envasando mantequilla en porciones de 59. La información nutricional de este producto es la que se muestra en la siguiente tabla:",
+    "o": [
+      "Sodio.",
+      "Colesterol.",
+      "Ácidos grasos trans.",
+      "Grasas totales."
+    ],
+    "ie": [
+      "/ecep/eb-alimentos-tp/f/2021-25.webp"
+    ],
+    "pre": "Una pequeña planta de procesamiento está envasando mantequilla en porciones de 5 g. La información nutricional de este producto es la que se muestra en la siguiente tabla:",
     "g": "tal-r2019-34",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tal-2021-26",
@@ -4478,17 +4547,24 @@
     "a": "control",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-alimentos-tp/q/2021-27.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2021-27.webp"
+    ],
     "v": "ok",
     "s": "Una planta procesadora de conservas de frutas se ubica en una zona rural a las orillas de un río. Los mayores volúmenes de residuos líquidos que elimina esta planta provienen de las etapas de escaldado, exhausting y autoclavado.\nConsiderando la información presentada y las regulaciones que establece el Decreto Supremo 609/98 para la descarga de contaminantes, ¿cómo se deben eliminar los residuos de esta planta?",
     "o": [
       "Se eliminan en el río, previa separación de sólidos.",
       "Se eliminan en el río, previo enfriamiento a temperatura ambiente.",
       "Se eliminan en redes de alcantarillado, previa acidificación a pH menor a 3.",
-      "Se eliminan en redes de alcantarillado, previo enfriamiento a temperatura menor a 35 *C."
+      "Se eliminan en redes de alcantarillado, previo enfriamiento a temperatura menor a 35 °C."
     ],
     "g": "tal-r2019-39",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tal-2021-28",
@@ -4851,14 +4927,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-alimentos-tp/q/2022-02.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2022-02.webp"
+    ],
     "v": "ok",
     "s": "Una docente intenta explicar a sus estudiantes las nuevas técnicas de extracción de aceites comestibles que tienen como objetivo ser sustentables con el medio ambiente.\nSi requiere representar una producción con un alto rendimiento en aceite y un bajo impacto ambiental, ¿cuál de los siguientes procesos puede utilizar de ejemplo?",
     "o": [
       "1. Molienda, tamización y aglomeración de la semilla. 2. Extracción continua mediante percolación. 3. Liofilización.",
-      "1. Molienda, tamización y ultrasonicación de la semilla. 2. Extracción con CO» supercrítico. 3. Separación por centrifugación.",
+      "1. Molienda, tamización y ultrasonicación de la semilla. 2. Extracción con CO₂ supercrítico. 3. Separación por centrifugación.",
       "1. Molienda, tamización y ultrasonicación de la semilla. 2. Extracción continua mediante percolación. 3. Liofilización.",
-      "1. Molienda, tamización y aglomeración de la semilla. 2. Extracción con CO» supercrítico. 3. Separación por centrifugación."
+      "1. Molienda, tamización y aglomeración de la semilla. 2. Extracción con CO₂ supercrítico. 3. Separación por centrifugación."
     ]
   },
   {
@@ -4941,19 +5019,12 @@
     "y": 2022,
     "n": 8,
     "a": "ensenanza",
-    "m": "h",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-alimentos-tp/q/2022-08.webp"],
-    "v": "ok",
-    "s": "Tiempo (min)\n¿Qué explicación debe dar el docente para aclarar el error en la interpretación del gráfico?",
-    "o": [
-      "El tramo a-c no comprende el periodo de cambio de fase, sino que solo considera el periodo de post-enfriamiento.",
-      "El tramo a-c no comprende el periodo de cambio de fase, sino que solo considera el periodo de pre y post enfriamiento.",
-      "El tramo a-c no solo comprende el periodo de cambio de fase, sino que también considera el periodo de pre-enfriamiento.",
-      "El tramo a-c no solo comprende el periodo de cambio de fase, sino que también considera el periodo de pre y post-enfriamiento."
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2022-08.webp"
     ],
-    "ie": ["/ecep/eb-alimentos-tp/f/2022-08.webp"],
-    "pre": "Un docente realiza una actividad grupal de laboratorio, centrada en procesos de congelación de alimentos. En la clase, el grupo congeló bastones de zanahoria, tabulando las variables de temperatura de congelación versus tiempo.\nUna vez terminado el laboratorio, el profesor les solicitó a sus estudiantes construir un gráfico de congelación en base a los datos recopilados, señalando el tramo en el cuál ocurre el cambio de fase líquida a sólida dentro del producto.\nLos estudiantes construyeron correctamente el gráfico e identificaron que el cambio de fase ocurrió en el tramo a-c, como se presenta a continuación:"
+    "v": "ok"
   },
   {
     "id": "tal-2022-09",
@@ -5073,12 +5144,24 @@
     "a": "elaboracion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-alimentos-tp/q/2022-16.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2022-16.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere producir un concentrado de tomate mediante evaporación a partir de jugo de tomate. Al evaporador ingresan 1 000 kg de jugo con 4 *Brix y se desea obtener un concentrado con 26 *Brix.\nPara obtener este concentrado, ¿cuánta cantidad de agua se necesita evaporar?",
-    "o": ["154kg", "260 kg", "846 kg", "960 kg"],
+    "s": "Se requiere producir un concentrado de tomate mediante evaporación a partir de jugo de tomate. Al evaporador ingresan 1 000 kg de jugo con 4 °Brix y se desea obtener un concentrado con 26 °Brix.\nPara obtener este concentrado, ¿cuánta cantidad de agua se necesita evaporar?",
+    "o": [
+      "154 kg",
+      "260 kg",
+      "846 kg",
+      "960 kg"
+    ],
     "g": "tal-r2019-02",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tal-2022-17",
@@ -5101,17 +5184,24 @@
     "a": "elaboracion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-alimentos-tp/q/2022-18.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2022-18.webp"
+    ],
     "v": "ok",
     "s": "Una productora del sur de Chile elabora jugos de maqui y calafate, y requiere mantener en sus productos los valiosos componentes antioxidantes de estas frutas, además del color, aroma y sabor característicos.\n¿Qué proceso de conservación permite cumplir con este requerimiento?",
     "o": [
       "Pulsos lumínicos (PL).",
       "Altas presiones hidrostáticas (APH).",
-      "Pasteurización a 70 *C durante 30 s.",
-      "Ultra high temperature (UHT) a 140 *C por 4 s."
+      "Pasteurización a 70 °C durante 30 s.",
+      "Ultra high temperature (UHT) a 140 °C por 4 s."
     ],
     "g": "tal-r2019-06",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tal-2022-19",
@@ -5223,14 +5313,28 @@
     "a": "elaboracion",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-alimentos-tp/q/2022-25.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2022-25.webp"
+    ],
     "v": "ok",
     "s": "De acuerdo con el Reglamento Sanitario de los Alimentos, ¿qué componente de este producto se puede rotular con el descriptor LIBRE?",
-    "o": ["Sodio.", "Colesterol.", "Ácidos grasos trans.", "Grasas totales."],
-    "ie": ["/ecep/eb-alimentos-tp/f/2022-25.webp"],
-    "pre": "Una pequeña planta de procesamiento está envasando mantequilla en porciones de 59. La información nutricional de este producto es la que se muestra en la siguiente tabla:",
+    "o": [
+      "Sodio.",
+      "Colesterol.",
+      "Ácidos grasos trans.",
+      "Grasas totales."
+    ],
+    "ie": [
+      "/ecep/eb-alimentos-tp/f/2022-25.webp"
+    ],
+    "pre": "Una pequeña planta de procesamiento está envasando mantequilla en porciones de 5 g. La información nutricional de este producto es la que se muestra en la siguiente tabla:",
     "g": "tal-r2019-34",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tal-2022-26",
@@ -5275,21 +5379,19 @@
     "y": 2022,
     "n": 28,
     "a": "control",
-    "m": "h",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-alimentos-tp/q/2022-28.webp"],
-    "v": "ok",
-    "s": "Coliformes fec. en 100 y 4 3 5 3 2.3x10? 4x102 Salmonella en 25 g 10 2 5 0 0 -\nCon los resultados obtenidos se debe decidir si se acepta o se rechaza el lote. De acuerdo con el Reglamento Sanitario de los Alimentos, ¿qué decisión se debe tomar y por qué?",
-    "o": [
-      "Se acepta el lote porque hay 3 unidades de muestra que superan m, pero no M.",
-      "Se rechaza el lote porque hay 3 unidades de muestra con alta contaminación de coliformes.",
-      "Se acepta el lote porque el recuento de Salmonella es de cero en todas las unidades de muestra.",
-      "Se rechaza el lote porque hay unidades de muestra que superan el valor m en recuento de aerobios mesófilos."
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2022-28.webp"
     ],
-    "ie": ["/ecep/eb-alimentos-tp/f/2022-28.webp"],
-    "pre": "En el control de calidad de un lote de moluscos bivalvos frescos se realizó un análisis microbiológico, que arrojó los siguientes resultados:\nUnidades de | Recuento Coliformes fecales | Salmonella en 10 g",
+    "v": "ok",
     "g": "tal-r2019-22",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tal-2022-29",
@@ -5391,17 +5493,24 @@
     "a": "control",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-alimentos-tp/q/2022-34.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2022-34.webp"
+    ],
     "v": "ok",
     "s": "Una planta procesadora de conservas de frutas se ubica en una zona rural a las orillas de un río. Los mayores volúmenes de residuos líquidos que elimina esta planta provienen de las etapas de escaldado, exhausting y autoclavado.\nConsiderando la información presentada y las regulaciones que establece el Decreto Supremo 609/98 para la descarga de contaminantes, ¿cómo se deben eliminar los residuos de esta planta?",
     "o": [
       "Se eliminan en el río, previa separación de sólidos.",
       "Se eliminan en el río, previo enfriamiento a temperatura ambiente.",
       "Se eliminan en redes de alcantarillado, previa acidificación a pH menor a 3.",
-      "Se eliminan en redes de alcantarillado, previo enfriamiento a temperatura menor a 35 *C."
+      "Se eliminan en redes de alcantarillado, previo enfriamiento a temperatura menor a 35 °C."
     ],
     "g": "tal-r2019-39",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tal-2022-35",
@@ -5514,20 +5623,17 @@
     "y": 2022,
     "n": 41,
     "a": "recepcion",
-    "m": "h",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-alimentos-tp/q/2022-41.webp"],
-    "v": "ok",
-    "s": "Una empresa que trabaja con el método de registro FIFO para determinar el costo de mercadería, tiene los siguientes movimientos de un producto:",
-    "o": [
-      "25-10 53 670 30 110 80 8300 25-10 5675 60 120 140 15 500 26-10 350 50 100 90 10 500 Valor Unidades Stock Fecha | Factura/Guía | Entrada | Salida Entrada Salida | Unidades | Valor Unitario | Total 24-10 53 653 50 100 50 5 000",
-      "25-10 53 670 30 110 80 8300 25-10 5 675 60 120 140 15 500 26-10 350 50 120 90 9 500 Unidades Valor Stock Fecha | Factura/Guía | Entrada | Salida Entrada Salida | Unidades | Valor Unitario Total 24-10 53 653 50 100 50 5000",
-      "25-10 53 670 30 110 80 103,75 8 300 25-10 5675 60 120 140 110,71 15 499 26-10 350 50 103,75 90 10 311,5 Unidades Valor Stock Fecha | Factura/Guía | Entrada | Salida Entrada Salida | Unidades | Valor Unitario Total 24-10 53 653 50 100 50 5000",
-      "25-10 53 670 30 110 80 103,75 8 300 110,71 | 15499 25-10 5675 60 120 140 26-10 350 50 110,71 90 9 963,5"
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2022-41.webp"
     ],
-    "ie": ["/ecep/eb-alimentos-tp/f/2022-41.webp"],
+    "v": "ok",
     "g": "tal-r2020-44",
-    "rep": [2020, 2022]
+    "rep": [
+      2020,
+      2022
+    ]
   },
   {
     "id": "tal-2022-42",
@@ -5652,14 +5758,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-alimentos-tp/q/2024-08.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2024-08.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de los siguientes objetivos de aprendizaje pertenece al perfil de egreso de la especialidad de Elaboración Industrial de Alimentos?",
     "o": [
       "Definir variables de control de los procesos productivos de acuerdo a las características propias del producto y de acuerdo a la reglamentación vigente.",
       "Diseñar procedimientos de mantenimiento de máquinas, equipos, instrumentos y utensilios utilizados en la industria alimentaria, asegurando la continuidad del proceso de acuerdo a procedimientos establecidos.",
       "Elaborar, conservar y envasar alimentos, aplicando los tratamientos y procedimientos de control de calidad que correspondan, utilizando los equipos pertinentes a los procesos de acuerdo con el producto a obtener.",
-      "Realizar análisis de laboratorio físicoquímicos, microbiológicos y sensoriales básicos de los mismos, de materias primas e insumos, aplicando técnicas y procedimientos de aseguramiento de calidad de los análisis, que permitan cumplir con los estándares de calidad e inocuidad establecidos, conforme a la normativa vigente."
+      "Realizar análisis de laboratorio fisicoquímicos, microbiológicos y sensoriales básicos de los mismos, de materias primas e insumos, aplicando técnicas y procedimientos de aseguramiento de calidad de los análisis, que permitan cumplir con los estándares de calidad e inocuidad establecidos, conforme a la normativa vigente."
     ]
   },
   {
@@ -5880,19 +5988,26 @@
     "a": "elaboracion",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-alimentos-tp/q/2024-22.webp"],
-    "v": "ok",
-    "s": "De acuerdo con la información de la tabla anterior, ¿cuál es la humedad crítica expresada como kg H2O/kg de sólido seco?",
-    "o": [
-      "0,21 kg H2O/kg de sólido seco.",
-      "0,59 kg H2O/kg de sólido seco.",
-      "0,70 kg H2O/kg de sólido seco.",
-      "0,95 kg H2O/kg de sólido seco."
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2024-22.webp"
     ],
-    "ie": ["/ecep/eb-alimentos-tp/f/2024-22.webp"],
+    "v": "ok",
+    "s": "De acuerdo con la información de la tabla anterior, ¿cuál es la humedad crítica expresada como kg H₂O/kg de sólido seco?",
+    "o": [
+      "0,21 kg H₂O/kg de sólido seco.",
+      "0,59 kg H₂O/kg de sólido seco.",
+      "0,70 kg H₂O/kg de sólido seco.",
+      "0,95 kg H₂O/kg de sólido seco."
+    ],
+    "ie": [
+      "/ecep/eb-alimentos-tp/f/2024-22.webp"
+    ],
     "pre": "Se deshidratan hojuelas de plátano a 50 °C y velocidad del aire de 2,5 m/seg. Los datos de la cinética de secado se presentan en la siguiente tabla:",
     "g": "tal-r2020-07",
-    "rep": [2020, 2024]
+    "rep": [
+      2020,
+      2024
+    ]
   },
   {
     "id": "tal-2024-23",
@@ -6057,19 +6172,26 @@
     "a": "elaboracion",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-alimentos-tp/q/2024-33.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2024-33.webp"
+    ],
     "v": "ok",
     "s": "Considere que la dosis diaria recomendada (DDR) de fibra dietética es de 25 g/día.\nSegún el RSA, ¿cuál de los siguientes descriptores se podrá utilizar en la rotulación de estos productos?",
     "o": [
-      "“Buena fuente de fibra”en ambos productos.",
-      "“Excelente fuente de fibra”en ambos productos.",
-      "“Buena fuente de fibra”en la granola y “Excelente fuente de fibra”en la avena.",
-      "“Excelente fuente de fibra”en la granola y “Buena fuente de fibra”en la avena."
+      "“Buena fuente de fibra” en ambos productos.",
+      "“Excelente fuente de fibra” en ambos productos.",
+      "“Buena fuente de fibra” en la granola y “Excelente fuente de fibra” en la avena.",
+      "“Excelente fuente de fibra” en la granola y “Buena fuente de fibra” en la avena."
     ],
-    "ie": ["/ecep/eb-alimentos-tp/f/2024-33.webp"],
+    "ie": [
+      "/ecep/eb-alimentos-tp/f/2024-33.webp"
+    ],
     "pre": "En la siguiente tabla se presenta la información nutricional de dos productos comerciales:",
     "g": "tal-r2020-33",
-    "rep": [2020, 2024]
+    "rep": [
+      2020,
+      2024
+    ]
   },
   {
     "id": "tal-2024-34",
@@ -6114,12 +6236,23 @@
     "a": "elaboracion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-alimentos-tp/q/2024-36.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2024-36.webp"
+    ],
     "v": "ok",
-    "s": "En el envasado en atmósfera modificada de productos cárnicos se utiliza una combinación de O2, CO2 y N2.\n¿En cuál de los siguientes productos se requiere utilizar <u>mayor</u> proporción de O2 en la mezcla?",
-    "o": ["Jamón cocido.", "Chorizo curado.", "Salchicha cocida.", "Carne fresca trozada."],
+    "s": "En el envasado en atmósfera modificada de productos cárnicos se utiliza una combinación de O₂, CO₂ y N₂.\n¿En cuál de los siguientes productos se requiere utilizar <u>mayor</u> proporción de O₂ en la mezcla?",
+    "o": [
+      "Jamón cocido.",
+      "Chorizo curado.",
+      "Salchicha cocida.",
+      "Carne fresca trozada."
+    ],
     "g": "tal-r2019-30",
-    "rep": [2019, 2020, 2024]
+    "rep": [
+      2019,
+      2020,
+      2024
+    ]
   },
   {
     "id": "tal-2024-37",
@@ -6145,21 +6278,17 @@
     "y": 2024,
     "n": 38,
     "a": "control",
-    "m": "h",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-alimentos-tp/q/2024-38.webp"],
-    "v": "ok",
-    "s": "Considerando los resultados del estudio y lo prescrito por el Reglamento Sanitario de los Alimentos, ¿qué decisión se debe tomar respecto de la aceptación o rechazo de los lotes T1 y T2?",
-    "o": [
-      "Ambos lotes deben ser aceptados.",
-      "Ambos lotes deben ser rechazados.",
-      "El lote T1 debe ser aceptado y el lote T2 rechazado.",
-      "El lote T1 debe ser rechazado y el lote T2 aceptado."
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2024-38.webp"
     ],
-    "ie": ["/ecep/eb-alimentos-tp/f/2024-38.webp"],
-    "pre": "En un estudio se evaluó si el envasado con atmósfera modificada permite mantener la inocuidad en lechugas de IV gama, en comparación con el envasado con aire. Para este estudio, se realizó el plan de muestreo indicado por el RSA en su artículo 173, como se presenta a continuación:\n14.2.1- Vegetales comestibles pre-elaborados listos para el consumo: Plan de muestreo Límite por gramo",
+    "v": "ok",
     "g": "tal-r2020-21",
-    "rep": [2020, 2024]
+    "rep": [
+      2020,
+      2024
+    ]
   },
   {
     "id": "tal-2024-39",
@@ -6185,14 +6314,16 @@
     "a": "elaboracion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-alimentos-tp/q/2024-40.webp"],
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2024-40.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere seleccionar un proceso de envasado de pan de molde individual (paquete de 800 g) el cual, según el RSA, debe contar con un número de mohos entre 102 y 103.\n¿Qué tipo de envasado permite cumplir con el requerimiento del RSA?",
+    "s": "Se requiere seleccionar un proceso de envasado de pan de molde individual (paquete de 800 g) el cual, según el RSA, debe contar con un número de mohos entre 10² y 10³.\n¿Qué tipo de envasado permite cumplir con el requerimiento del RSA?",
     "o": [
-      "Envasado en atmósfera controlada con una concentración de gases de 40% N2 y 60% O2.",
-      "Envasado en atmósfera modificada con una concentración de gases de 40% N2 y 60% O2.",
-      "Envasado en atmósfera controlada con una concentración de gases de 40% N2 y 60% CO2.",
-      "Envasado en atmósfera modificada con una concentración de gases de 40% N2 y 60% CO2."
+      "Envasado en atmósfera controlada con una concentración de gases de 40% N₂ y 60% O₂.",
+      "Envasado en atmósfera modificada con una concentración de gases de 40% N₂ y 60% O₂.",
+      "Envasado en atmósfera controlada con una concentración de gases de 40% N₂ y 60% CO₂.",
+      "Envasado en atmósfera modificada con una concentración de gases de 40% N₂ y 60% CO₂."
     ]
   },
   {
@@ -6509,18 +6640,16 @@
     "y": 2024,
     "n": 60,
     "a": "recepcion",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-alimentos-tp/q/2024-60.webp"],
-    "v": "ok",
-    "s": "Considerando los sistemas de almacenaje FIFO y Last In First Out (LIFO), ¿en cuál de las siguientes opciones está asignado correctamente el sistema de almacenaje para el producto?",
-    "o": [
-      "Sistema de almacenaje del huevo: Unidades Valor Stock Fecha Factura/Guía Entrada Salida Entrada Salida Unidades Total 31-may 5465 100 1.000 100 $ 100.000 01-jun 5466 50 1.100 150 $ 155.000 02-jun 5470 40 1.000 110 $ 115.000",
-      "Sistema de almacenaje del azúcar: Unidades Valor Stock Fecha Factura/Guía Entrada Salida Entrada Salida Unidades Total 31-may 5465 100 1.000 100 $ 100.000 01-jun 5466 50 1.100 150 $ 155.000 02-jun 5470 40 1.000 110 $ 115.000",
-      "Sistema de almacenaje del pollo fresco: Unidades Valor Stock Fecha Factura/Guía Entrada Salida Entrada Salida Unidades Total 31-may 5465 100 1.000 100 $ 100.000 01-jun 5466 50 1.100 150 $ 155.000 02-jun 5470 40 1.100 110 $ 111.000",
-      "Sistema de almacenaje de la zanahoria fresca:"
+    "img": [
+      "/ecep/eb-alimentos-tp/q/2024-60.webp"
     ],
+    "v": "ok",
     "g": "tal-r2020-43",
-    "rep": [2020, 2024]
+    "rep": [
+      2020,
+      2024
+    ]
   }
 ]

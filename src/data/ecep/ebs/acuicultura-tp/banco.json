@@ -243,8 +243,10 @@
     "a": "cosecha",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-acuicultura-tp/q/2017-17.webp"],
-    "s": "En el manejo de la cosecha de Mytilus chilensis es clave la determinación del rendimiento, para la cual se pesa 1 kg de individuos con concha y luego se lo vuelve a pesar cocido y desconchado. ¿Cuál es el objetivo de este procedimiento?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2017-17.webp"
+    ],
+    "s": "En el manejo de la cosecha de Mytilus chilensis es clave la determinación del rendimiento, para la cual se pesa 1 kg de individuos con concha y luego se lo vuelve a pesar cocido y desconchado.\n¿Cuál es el objetivo de este procedimiento?",
     "o": [
       "Calcular la talla de cosecha.",
       "Estimar la relación peso/carne.",
@@ -664,9 +666,16 @@
     "a": "reproduccion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-acuicultura-tp/q/2017-45.webp"],
-    "s": "La presión absoluta es aquella a la cual están sometidos los cuerpos bajo el agua. ¿Cuál es la presión absoluta a la que está sometido un buzo que realiza una inspección de tensores a 20 metros de profundidad?",
-    "o": ["40 atmósferas.", "30 atmósferas.", "20 atmósferas.", "10 atmósferas."],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2017-45.webp"
+    ],
+    "s": "La presión absoluta es aquella a la cual están sometidos los cuerpos bajo el agua.\n¿Cuál es la presión absoluta a la que está sometido un buzo que realiza una inspección de tensores a 20 metros de profundidad?",
+    "o": [
+      "40 atmósferas.",
+      "30 atmósferas.",
+      "20 atmósferas.",
+      "10 atmósferas."
+    ],
     "v": "ok"
   },
   {
@@ -785,9 +794,16 @@
     "a": "seguridad",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-acuicultura-tp/q/2017-54.webp"],
-    "s": "“Forma circular con fondo de color azul, los bordes y pictograma de color blanco”. ¿A qué tipo de señal de seguridad alude la descripción anterior?",
-    "o": ["Peligro.", "Obligación.", "Prohibición.", "Advertencia."],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2017-54.webp"
+    ],
+    "s": "“Forma circular con fondo de color azul, los bordes y pictograma de color blanco”.\n¿A qué tipo de señal de seguridad alude la descripción anterior?",
+    "o": [
+      "Peligro.",
+      "Obligación.",
+      "Prohibición.",
+      "Advertencia."
+    ],
     "v": "ok"
   },
   {
@@ -957,9 +973,16 @@
     "a": "reproduccion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-acuicultura-tp/q/2018-06.webp"],
-    "s": "De acuerdo con la Resolución Exenta N º 65 del Ministerio de Economía, Fomento y Turismo, durante la recepción de ovas en salmones se debe realizar su desinfección con solución yodada en el centro de destino. Respecto de esta solución, ¿cuál es la concentración que se debe aplicar?",
-    "o": ["100 ppm", "120 ppm", "150 ppm", "200 ppm"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2018-06.webp"
+    ],
+    "s": "De acuerdo con la Resolución Exenta N° 65 del Ministerio de Economía, Fomento y Turismo, durante la recepción de ovas en salmones se debe realizar su desinfección con solución yodada en el centro de destino. Respecto de esta solución, ¿cuál es la concentración que se debe aplicar?",
+    "o": [
+      "100 ppm",
+      "120 ppm",
+      "150 ppm",
+      "200 ppm"
+    ],
     "v": "ok"
   },
   {
@@ -1078,12 +1101,14 @@
     "a": "crecimiento",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-acuicultura-tp/q/2018-14.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2018-14.webp"
+    ],
     "s": "La condición no infecciosa denominada nefrocalcinosis afecta a los cultivos de salmónidos en la fase de agua dulce. Se presentan signos como exoftalmia, dilatación abdominal, ascitis y eventualmente hemorragias. Al respecto, ¿cuál de las siguientes situaciones produce esta patología en una piscicultura?",
     "o": [
-      "Aumento de dióxido de carbono (Co2) en el agua.",
-      "Aumento de amoníaco (NH3) en el agua.",
-      "Disminución de oxígeno (O2) en el agua.",
+      "Aumento de dióxido de carbono (CO₂) en el agua.",
+      "Aumento de amoníaco (NH₃) en el agua.",
+      "Disminución de oxígeno (O₂) en el agua.",
       "Disminución de pH en el agua."
     ],
     "v": "ok"
@@ -1112,8 +1137,10 @@
     "a": "reproduccion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-acuicultura-tp/q/2018-16.webp"],
-    "s": "La mayoría de los bivalvos son dioicos. Una de las variantes de esta estrategia reproductiva es que durante el primer periodo de maduración gonádica los ejemplares se presentan como machos para luego, durante el mismo periodo o en uno posterior, revertir su sexo y funcionar como hembras. ¿Cuál es el tipo de variante a la que corresponde?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2018-16.webp"
+    ],
+    "s": "La mayoría de los bivalvos son dioicos. Una de las variantes de esta estrategia reproductiva es que durante el primer periodo de maduración gonádica los ejemplares se presentan como machos para luego, durante el mismo periodo o en uno posterior, revertir su sexo y funcionar como hembras.\n¿Cuál es el tipo de variante a la que corresponde?",
     "o": [
       "Hermafrodita.",
       "Sexualidad alternante.",
@@ -1141,9 +1168,16 @@
     "a": "reproduccion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2018-18.webp"],
-    "s": "En un estanque donde se cultivan alevines de Oncorhynchus mykiss, se observa que algunos individuos presentan la siguiente sintomatología: nado superficial, exoftalmia, oscurecimiento de la piel, aletargamiento, úlceras en la piel. ¿Qué agente patógeno es el causante de estos síntomas?",
-    "o": ["Virus.", "Hongos.", "Parásitos.", "Bacterias."],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2018-18.webp"
+    ],
+    "s": "En un estanque donde se cultivan alevines de Oncorhynchus mykiss, se observa que algunos individuos presentan la siguiente sintomatología: nado superficial, exoftalmia, oscurecimiento de la piel, aletargamiento, úlceras en la piel.\n¿Qué agente patógeno es el causante de estos síntomas?",
+    "o": [
+      "Virus.",
+      "Hongos.",
+      "Parásitos.",
+      "Bacterias."
+    ],
     "v": "ok"
   },
   {
@@ -1165,8 +1199,10 @@
     "a": "crecimiento",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-acuicultura-tp/q/2018-20.webp"],
-    "s": "La necrosis pancreática infecciosa (IPNv) es una enfermedad viral que causa mortalidad, principalmente, en la trucha arcoíris y el salmón del Atlántico en fase de agua dulce. ¿Cuáles son los signos característicos de esta enfermedad?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2018-20.webp"
+    ],
+    "s": "La necrosis pancreática infecciosa (IPNv) es una enfermedad viral que causa mortalidad, principalmente, en la trucha arcoíris y el salmón del Atlántico en fase de agua dulce.\n¿Cuáles son los signos característicos de esta enfermedad?",
     "o": [
       "Boca roja y exoftalmia.",
       "Hígado amarillo y pseudofecas.",
@@ -1199,8 +1235,10 @@
     "a": "seguridad",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-acuicultura-tp/q/2018-22.webp"],
-    "s": "Los equipos de buceo pueden ser clasificados de acuerdo con la función que permiten desarrollar. ¿Cuál de los siguientes equipos es el indicado para realizar labores de inspección de redes peceras hasta 20 metros de profundidad?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2018-22.webp"
+    ],
+    "s": "Los equipos de buceo pueden ser clasificados de acuerdo con la función que permiten desarrollar.\n¿Cuál de los siguientes equipos es el indicado para realizar labores de inspección de redes peceras hasta 20 metros de profundidad?",
     "o": [
       "Semiautónomo mediano.",
       "Semiautónomo pesado.",
@@ -1384,7 +1422,9 @@
     "a": "crecimiento",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-acuicultura-tp/q/2018-35.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2018-35.webp"
+    ],
     "s": "En relación con la presencia de floraciones algales nocivas (FAN) en un centro de cultivo de Argopecten purpuratus (ostión del norte), ¿qué nivel de toxina VPM (veneno paralizante de moluscos) determina el cierre de un área de cultivo?",
     "o": [
       "Niveles de toxina superior a los 70 µg/ g de carne.",
@@ -1568,7 +1608,9 @@
     "a": "reproduccion",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-acuicultura-tp/q/2018-47.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2018-47.webp"
+    ],
     "s": "¿Cuál es el tipo de desechos que deben ser identificados con el símbolo anterior?",
     "o": [
       "Residuos inflamables.",
@@ -1576,9 +1618,12 @@
       "Residuos biológicos infecciosos.",
       "Residuos radiactivos de baja intensidad."
     ],
-    "ie": ["/ecep/eb-acuicultura-tp/f/2018-47.webp"],
+    "ie": [
+      "/ecep/eb-acuicultura-tp/f/2018-47.webp"
+    ],
     "v": "ok",
-    "obs": "DeProfe cambió esta respuesta: el símbolo mostrado es el de riesgo biológico (biohazard), que identifica los residuos biológicos infecciosos, por lo que la alternativa correcta es C, no la D de la planilla oficial."
+    "obs": "DeProfe cambió esta respuesta: el símbolo mostrado es el de riesgo biológico (biohazard), que identifica los residuos biológicos infecciosos, por lo que la alternativa correcta es C, no la D de la planilla oficial.",
+    "pre": "Observe la siguiente imagen y responda."
   },
   {
     "id": "acui-2018-48",
@@ -1723,8 +1768,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-acuicultura-tp/q/2018-57.webp"],
-    "s": "Lea el siguiente Objetivo Genérico de la Formación Diferenciada Técnico Profesional:\n“Prevenir situaciones de riesgo y enfermedades ocupacionales, evaluando las condiciones del entorno del trabajo y utilizando los elementos de protección personal según la normativa correspondiente”.\nUn docente debe diseñar una actividad que le permita abordar este Objetivo Genérico, contextualizándola de la forma más real posible en alguna tarea propia de la especialidad. ¿Cuál de las siguientes herramientas tecnológicas le permitirá cumplir con este propósito?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2018-57.webp"
+    ],
+    "s": "Lea el siguiente Objetivo Genérico de la Formación Diferenciada Técnico Profesional:\n“Prevenir situaciones de riesgo y enfermedades ocupacionales, evaluando las condiciones del entorno del trabajo y utilizando los elementos de protección personal según la normativa correspondiente”.\nUn docente debe diseñar una actividad que le permita abordar este Objetivo Genérico, contextualizándola de la forma más real posible en alguna tarea propia de la especialidad.\n¿Cuál de las siguientes herramientas tecnológicas le permitirá cumplir con este propósito?",
     "o": [
       "Conferencia web.",
       "Narración digital.",
@@ -1740,8 +1787,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2018-58.webp"],
-    "s": "El equipo de gestión de un liceo técnico profesional, junto con los docentes, está trabajando en los siguientes procesos:\n• Análisis de requerimientos que provienen desde el Proyecto Educativo Institucional.\n• Análisis de requerimientos del entorno productivo local.\n• Análisis de dinámica del empleo y las características socioculturales de los estudiantes y de la comunidad educativa.\n¿En qué etapa de la gestión curricular está trabajando este liceo?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2018-58.webp"
+    ],
+    "s": "El equipo de gestión de un liceo técnico profesional, junto con los docentes, está trabajando en los siguientes procesos:\n<l>Análisis de requerimientos que provienen desde el Proyecto Educativo Institucional.</l>\n<l>Análisis de requerimientos del entorno productivo local.</l>\n<l>Análisis de dinámica del empleo y las características socioculturales de los estudiantes y de la comunidad educativa.</l>\n¿En qué etapa de la gestión curricular está trabajando este liceo?",
     "o": [
       "Pertinencia de criterios de evaluación.",
       "Diagnóstico de unidades.",
@@ -1861,9 +1910,16 @@
     "a": "reproduccion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-acuicultura-tp/q/2019-06.webp"],
-    "s": "De acuerdo con la Resolución Exenta Nº 65 del Ministerio de Economía, Fomento y Turismo, durante la recepción de ovas en salmones se debe realizar su desinfección con solución yodada en el centro de destino. Respecto de esta solución, ¿cuál es la concentración que se debe aplicar?",
-    "o": ["100 ppm", "120 ppm", "150 ppm", "200 ppm"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2019-06.webp"
+    ],
+    "s": "De acuerdo con la Resolución Exenta N° 65 del Ministerio de Economía, Fomento y Turismo, durante la recepción de ovas en salmones se debe realizar su desinfección con solución yodada en el centro de destino. Respecto de esta solución, ¿cuál es la concentración que se debe aplicar?",
+    "o": [
+      "100 ppm",
+      "120 ppm",
+      "150 ppm",
+      "200 ppm"
+    ],
     "v": "ok"
   },
   {
@@ -2581,8 +2637,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2019-57.webp"],
-    "s": "De acuerdo con las recomendaciones que entrega la ONEMI, si un docente está trabajando en el taller con sus estudiantes, ¿qué acción debe realizar este docente durante un sismo fuerte?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2019-57.webp"
+    ],
+    "s": "De acuerdo con las recomendaciones que entrega la ONEMI, si un docente está trabajando en el taller con sus estudiantes, ¿qué acción debe realizar este docente <u>durante</u> un sismo fuerte?",
     "o": [
       "Bajar objetos peligrosos a nivel del suelo.",
       "Evacuar a los estudiantes hacia una zona segura.",
@@ -2598,8 +2656,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2019-58.webp"],
-    "s": "De acuerdo con las orientaciones para la gestión e implementación del currículum de la FDTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2019-58.webp"
+    ],
+    "s": "De acuerdo con las orientaciones para la gestión e implementación del currículum de la FDTP, ¿cuál es la <u>primera</u> tarea a realizar por los docentes para la apropiación del currículum?",
     "o": [
       "Ejecutar un diagnóstico escolar.",
       "Efectuar una contextualización curricular.",
@@ -2700,9 +2760,16 @@
     "a": "reproduccion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2020-04.webp"],
-    "s": "Los abalones son moluscos dioicos que en condiciones silvestres liberan sus gametos a la columna de agua para la fecundación. Luego de ello, inmediatamente emergen los estados larvarios. En cultivo, es necesario contar con determinados estándares sanitarios para obtener éxito en la fecundación.\nConsiderando el proceso descrito, ¿qué variable es la más importante de controlar para que el agua utilizada sea apropiada para la fecundación?",
-    "o": ["pH.", "Salinidad.", "Concentración de amonio.", "Concentración bacteriana."],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2020-04.webp"
+    ],
+    "s": "Los abalones son moluscos dioicos que en condiciones silvestres liberan sus gametos a la columna de agua para la fecundación. Luego de ello, inmediatamente emergen los estados larvarios. En cultivo, es necesario contar con determinados estándares sanitarios para obtener éxito en la fecundación.\nConsiderando el proceso descrito, ¿qué variable es la <u>más importante</u> de controlar para que el agua utilizada sea apropiada para la fecundación?",
+    "o": [
+      "pH.",
+      "Salinidad.",
+      "Concentración de amonio.",
+      "Concentración bacteriana."
+    ],
     "v": "ok"
   },
   {
@@ -2761,8 +2828,10 @@
     "a": "reproduccion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-acuicultura-tp/q/2020-09.webp"],
-    "s": "Los reproductores de choritos (Mytilus chilensis) maduran anualmente en el ambiente silvestre.\n¿Cuál de las siguientes variables marinas está relacionada directamente con el desarrollo gonadal de Mytilus chilensis?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2020-09.webp"
+    ],
+    "s": "Los reproductores de choritos (Mytilus chilensis) maduran anualmente en el ambiente silvestre.\n¿Cuál de las siguientes variables marinas está relacionada <u>directamente</u> con el desarrollo gonadal de Mytilus chilensis?",
     "o": [
       "Fitoplancton.",
       "Zooplancton.",
@@ -2788,8 +2857,10 @@
     "a": "crecimiento",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2020-11.webp"],
-    "s": "Para un óptimo desarrollo del cultivo de bivalvos hay que considerar la disponibilidad de alimento y la resistencia a las condiciones físicas y ambientales, así como el costo de mantenimiento y producción total, entre otros.\nDe acuerdo a lo anterior, ¿cuál sería el sistema de cultivo más recomendable para bivalvos ostreideos, en la costa expuesta, en una zona profunda (25 m)?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2020-11.webp"
+    ],
+    "s": "Para un óptimo desarrollo del cultivo de bivalvos hay que considerar la disponibilidad de alimento y la resistencia a las condiciones físicas y ambientales, así como el costo de mantenimiento y producción total, entre otros.\nDe acuerdo a lo anterior, ¿cuál sería el sistema de cultivo <u>más recomendable</u> para bivalvos ostreideos, en la costa expuesta, en una zona profunda (25 m)?",
     "o": [
       "Cultivo de fondo.",
       "Cultivo superficial.",
@@ -2839,8 +2910,10 @@
     "a": "crecimiento",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-acuicultura-tp/q/2020-14.webp"],
-    "s": "Un centro de cultivo de Salmón del Atlántico se encuentra en etapa de engorda, con una capacidad total sembrada de 2 millones de ejemplares, sobre la base de una densidad de siembra de 17 kg/m3, con un ACS con clasificación de bioseguridad alto en jaulas de 30 x 30 m.\nConsiderando las características descritas, ¿qué técnica de alimentación se debe utilizar?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2020-14.webp"
+    ],
+    "s": "Un centro de cultivo de Salmón del Atlántico se encuentra en etapa de engorda, con una capacidad total sembrada de 2 millones de ejemplares, sobre la base de una densidad de siembra de 17 kg/m³, con un ACS con clasificación de bioseguridad alto en jaulas de 30 x 30 m.\nConsiderando las características descritas, ¿qué técnica de alimentación se debe utilizar?",
     "o": [
       "Manual o poruña.",
       "De demanda o vástago.",
@@ -3108,12 +3181,14 @@
     "a": "seguridad",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2020-33.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2020-33.webp"
+    ],
     "s": "Para que un mecanismo de luz ultravioleta logre el nivel de desinfección que se requiere en el efluente de una piscicultura, y cumpla los estándares de calidad del agua que establece la normativa vigente, ¿qué variable del agua se debe medir?",
     "o": [
       "Valor del pH del agua.",
-      "Concentración de CO2.",
-      "Concentración de O2 en el agua.",
+      "Concentración de CO₂.",
+      "Concentración de O₂ en el agua.",
       "Concentración de sólidos suspendidos totales."
     ],
     "v": "ok"
@@ -3212,8 +3287,10 @@
     "a": "reproduccion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-acuicultura-tp/q/2020-40.webp"],
-    "s": "Se requiere efectuar tareas de extracción de mortalidad usando un equipo semiautónomo liviano. De acuerdo con la Directemar, ¿a qué profundidad máxima puede llegar el buzo?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2020-40.webp"
+    ],
+    "s": "Se requiere efectuar tareas de extracción de mortalidad usando un equipo semiautónomo liviano. De acuerdo con la Directemar, ¿a qué profundidad <u>máxima</u> puede llegar el buzo?",
     "o": [
       "20 m de profundidad.",
       "30 m de profundidad.",
@@ -3398,8 +3475,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-acuicultura-tp/q/2020-52.webp"],
-    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2020-52.webp"
+    ],
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que <u>mejor</u> cumple los requerimientos de la docente?",
     "o": [
       "Un tablero virtual para compartir enlaces como Symbaloo.",
       "Una aplicación para hacer lluvias de ideas como Stormboard.",
@@ -3415,8 +3494,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2020-53.webp"],
-    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2020-53.webp"
+    ],
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la <u>primera</u> tarea a realizar por los docentes para la apropiación del currículum?",
     "o": [
       "Ejecutar un diagnóstico escolar.",
       "Efectuar una contextualización curricular.",
@@ -3466,9 +3547,16 @@
     "a": "reproduccion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-acuicultura-tp/q/2020-56.webp"],
-    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
-    "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2020-56.webp"
+    ],
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico</u>.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": [
+      "A la actitud.",
+      "A la destreza.",
+      "A la habilidad.",
+      "Al conocimiento."
+    ],
     "v": "ok"
   },
   {
@@ -3549,11 +3637,13 @@
     "a": "reproduccion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2021-02.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2021-02.webp"
+    ],
     "s": "Considerando que la ostricultura comienza con la captación de larvas desde el medio natural, ¿mediante qué técnica se asegura una eficiente captación de larvas?",
     "o": [
       "Mediante cuerdas.",
-      "Mediante pearl] nets.",
+      "Mediante <i>pearl nets</i>.",
       "Mediante placas de polietileno.",
       "Mediante conchas de moluscos."
     ],
@@ -3620,12 +3710,14 @@
     "a": "reproduccion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-acuicultura-tp/q/2021-07.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2021-07.webp"
+    ],
     "s": "La incubación de las ovas de salmón se realiza en agua dulce, donde estas completan su desarrollo hasta la eclosión. El buen desarrollo en los embriones depende en gran parte del control de parámetros ambientales, ya que si la especie está expuesta a cambios muy bruscos en estos parámetros se generan principalmente malformaciones en la columna.\nEn este contexto, ¿cuál de las siguientes acciones permite mantener las condiciones apropiadas para evitar que se produzcan malformaciones durante el desarrollo?",
     "o": [
       "Controlar que la temperatura no supere los 12 °C.",
       "Controlar que la dureza del agua sea menor a 200 mg/l.",
-      "Controlar que el CO2 no suba de 20 mg/l.",
+      "Controlar que el CO₂ no suba de 20 mg/l.",
       "Controlar que el pH esté entre 6,8 y 7,2."
     ],
     "v": "ok"
@@ -3647,8 +3739,10 @@
     "a": "reproduccion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-acuicultura-tp/q/2021-09.webp"],
-    "s": "Los reproductores de choritos (Mytilus chilensis) maduran anualmente en el ambiente silvestre.\n¿Cuál de las siguientes variables marinas está relacionada directamente con el desarrollo gonadal de Mytilus chilensis?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2021-09.webp"
+    ],
+    "s": "Los reproductores de choritos (Mytilus chilensis) maduran anualmente en el ambiente silvestre.\n¿Cuál de las siguientes variables marinas está relacionada <u>directamente</u> con el desarrollo gonadal de Mytilus chilensis?",
     "o": [
       "Fitoplancton.",
       "Zooplancton.",
@@ -3674,8 +3768,10 @@
     "a": "crecimiento",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2021-11.webp"],
-    "s": "Para un óptimo desarrollo del cultivo de bivalvos hay que considerar la disponibilidad de alimento y la resistencia a las condiciones físicas y ambientales, así como el costo de mantenimiento y producción total, entre otros.\nDe acuerdo a lo anterior, ¿cuál sería el sistema de cultivo más recomendable para bivalvos ostreideos, en la costa expuesta, en una zona profunda (25 m)?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2021-11.webp"
+    ],
+    "s": "Para un óptimo desarrollo del cultivo de bivalvos hay que considerar la disponibilidad de alimento y la resistencia a las condiciones físicas y ambientales, así como el costo de mantenimiento y producción total, entre otros.\nDe acuerdo a lo anterior, ¿cuál sería el sistema de cultivo <u>más recomendable</u> para bivalvos ostreideos, en la costa expuesta, en una zona profunda (25 m)?",
     "o": [
       "Cultivo de fondo.",
       "Cultivo superficial.",
@@ -3740,9 +3836,16 @@
     "a": "seguridad",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2021-16.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2021-16.webp"
+    ],
     "s": "La Norma de Calidad del Salmón Congelado BPC detalla los requisitos microbiológicos, físicos, químicos, sensoriales y toxicológicos que deben cumplir los lotes de salmón congelado que se transarán en la Bolsa de Productos de Chile.\nAl respecto, ¿cuál es la temperatura mínima permitida para evitar que el lote completo sea rechazado por las entidades certificadoras?",
-    "o": ["26*C", "24*C", "22*C", "18*C"],
+    "o": [
+      "-26 °C",
+      "-24 °C",
+      "-22 °C",
+      "-18 °C"
+    ],
     "v": "ok"
   },
   {
@@ -3830,9 +3933,16 @@
     "a": "reproduccion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2021-24.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2021-24.webp"
+    ],
     "s": "Para la fijación de las semillas de Ostra del Pacífico (Crassostrea gigas) se utilizan conchas como sustrato, las que deben estar desinfectadas.\nSi se necesita realizar un tratamiento de desinfección contra Polidora sp., ¿cuánto producto se necesitaría para un estanque de 1 000 litros efectivos y utilizando una dosis del 10% de hipoclorito de sodio?",
-    "o": ["01L", "8L", "10L", "100L"],
+    "o": [
+      "0,1 L",
+      "8 L",
+      "10 L",
+      "100 L"
+    ],
     "v": "ok"
   },
   {
@@ -3869,8 +3979,10 @@
     "a": "crecimiento",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-acuicultura-tp/q/2021-27.webp"],
-    "s": "El Reglamento Ambiental para la Acuicultura (Ley N” 18.892) establece las profundidades a las cuales deben mantenerse las artes de cultivo, indicando que no deben exceder el 90% de la altura de la columna de agua. Debido a esto, la flotabilidad de un sistema de cultivo es un factor básico para su funcionalidad.\nAl respecto, ¿cuál es el factor primario que se debe considerar para una óptima flotabilidad en un cultivo?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2021-27.webp"
+    ],
+    "s": "El Reglamento Ambiental para la Acuicultura (Ley N° 18.892) establece las profundidades a las cuales deben mantenerse las artes de cultivo, indicando que no deben exceder el 90% de la altura de la columna de agua. Debido a esto, la flotabilidad de un sistema de cultivo es un factor básico para su funcionalidad.\nAl respecto, ¿cuál es el factor primario que se debe considerar para una óptima flotabilidad en un cultivo?",
     "o": [
       "El empuje hidrostático.",
       "La capacidad de carga.",
@@ -3952,12 +4064,14 @@
     "a": "seguridad",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2021-33.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2021-33.webp"
+    ],
     "s": "Para que un mecanismo de luz ultravioleta logre el nivel de desinfección que se requiere en el efluente de una piscicultura, y cumpla los estándares de calidad del agua que establece la normativa vigente, ¿qué variable del agua se debe medir?",
     "o": [
       "Valor del pH del agua.",
-      "Concentración de CO2.",
-      "Concentración de O2 en el agua.",
+      "Concentración de CO₂.",
+      "Concentración de O₂ en el agua.",
       "Concentración de sólidos suspendidos totales."
     ],
     "v": "ok"
@@ -4045,8 +4159,10 @@
     "a": "reproduccion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-acuicultura-tp/q/2021-40.webp"],
-    "s": "Se requiere efectuar tareas de extracción de mortalidad usando un equipo semiautónomo liviano. De acuerdo con la Directemar, ¿a qué profundidad máxima puede llegar el buzo?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2021-40.webp"
+    ],
+    "s": "Se requiere efectuar tareas de extracción de mortalidad usando un equipo semiautónomo liviano. De acuerdo con la Directemar, ¿a qué profundidad <u>máxima</u> puede llegar el buzo?",
     "o": [
       "20 m de profundidad.",
       "30 m de profundidad.",
@@ -4111,9 +4227,16 @@
     "a": "crecimiento",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-acuicultura-tp/q/2021-45.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2021-45.webp"
+    ],
     "s": "¿En qué etapa del cultivo de pectínidos la sustitución del 50% o más de la ración de microalgas vivas por algas secas produce una pérdida de crecimiento y altas mortalidades?",
-    "o": ["En postlarvas.", "Enjuveniles.", "En engorda.", "Enlarvas."],
+    "o": [
+      "En postlarvas.",
+      "En juveniles.",
+      "En engorda.",
+      "En larvas."
+    ],
     "v": "ok"
   },
   {
@@ -4215,8 +4338,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-acuicultura-tp/q/2021-52.webp"],
-    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2021-52.webp"
+    ],
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que <u>mejor</u> cumple los requerimientos de la docente?",
     "o": [
       "Un tablero virtual para compartir enlaces como Symbaloo.",
       "Una aplicación para hacer lluvias de ideas como Stormboard.",
@@ -4232,8 +4357,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2021-53.webp"],
-    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2021-53.webp"
+    ],
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la <u>primera</u> tarea a realizar por los docentes para la apropiación del currículum?",
     "o": [
       "Ejecutar un diagnóstico escolar.",
       "Efectuar una contextualización curricular.",
@@ -4276,9 +4403,16 @@
     "a": "reproduccion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-acuicultura-tp/q/2021-56.webp"],
-    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
-    "o": ["Ala actitud.", "Ala destreza.", "Ala habilidad.", "Al conocimiento."],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2021-56.webp"
+    ],
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico</u>.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": [
+      "Ala actitud.",
+      "Ala destreza.",
+      "Ala habilidad.",
+      "Al conocimiento."
+    ],
     "v": "ok"
   },
   {
@@ -4410,9 +4544,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-acuicultura-tp/q/2022-05.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2022-05.webp"
+    ],
     "s": "Un docente enseñará a los estudiantes el uso de AquaSim, que es una plataforma digital integrada que combina biología, calidad y economía junto con sensores, alimentadores y otras tecnologías conectadas en un sofisticado kit de herramientas. Con respecto a lo anterior, ¿cuál de las siguientes herramientas informáticas debe considerar el docente como recurso básico o introductorio a esta actividad?",
-    "o": ["Excel (2).", "Word ().", "Publisher ().", "PowerPoint (1)."],
+    "o": [
+      "Excel ®.",
+      "Word ®.",
+      "Publisher ®.",
+      "PowerPoint ®."
+    ],
     "v": "ok"
   },
   {
@@ -4493,13 +4634,15 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2022-11.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2022-11.webp"
+    ],
     "s": "Un docente de la especialidad está preparando una lista de cotejo para evaluar el conocimiento que tienen los estudiantes respecto de los procedimientos necesarios para la vacunación de especies salmonídeas, acorde con los protocolos de preparación de vacunas y peces.\n¿Cuál de las siguientes secuencias, correspondiente a los puntos de control del proceso en la etapa de preparación, debe contener esta pauta de cotejo?",
     "o": [
-      "Tr de la vacuna, tipo de vacuna, apariencia de la vacuna, número de lote, formulario de control.",
+      "T° de la vacuna, tipo de vacuna, apariencia de la vacuna, número de lote, formulario de control.",
       "Bioseguridad en el área de vacunación, preparación e higiene del equipo, estado sanitario de los peces.",
       "Homogenización de la vacuna, almacenaje y uso de envases abiertos, cambio de agujas, retirada de escamas.",
-      "Separación de las fases de la vacuna, T* de la vacuna, clasificación de peces, tamaño del pez, estado sanitario, ayuno previo."
+      "Separación de las fases de la vacuna, T° de la vacuna, clasificación de peces, tamaño del pez, estado sanitario, ayuno previo."
     ],
     "v": "ok"
   },
@@ -4584,11 +4727,13 @@
     "a": "reproduccion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-acuicultura-tp/q/2022-18.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2022-18.webp"
+    ],
     "s": "¿Qué variable resguarda la calidad de los gametos de los reproductores de salmón del Atlántico (Salmo salar), y por lo tanto, debe mantenerse durante la etapa de gametogénesis?",
     "o": [
       "Nivel de pH en el agua de 5,65.",
-      "Temperatura del agua por debajo de 12 ”C.",
+      "Temperatura del agua por debajo de 12°C.",
       "Oxigenación del agua por sobre 100% de saturación.",
       "Nivel de amoníaco en el agua por sobre 0,0125 ppm."
     ],
@@ -4667,13 +4812,15 @@
     "a": "crecimiento",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2022-24.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2022-24.webp"
+    ],
     "s": "El piure (Pyura chilensis) es un recurso que tiene una gran capacidad para colonizar sustratos artificiales, afectando los sistemas de cultivo. Sin embargo, en la pesca artesanal, es creciente el interés en su desarrollo, pues su cultivo posee baja complejidad, requiere pocos cuidados y la fijación de larvas sucede de manera natural en colectores a lo largo de Chile.\nPara la instalación y operación de un cultivo de piure a escala comercial, basado en la fijación natural, ¿qué tipo de material es el de mejor rendimiento para la captación de larvas?",
     "o": [
       "Bolsas plásticas.",
       "Placas de policarbonato.",
       "Cordel de polipropileno verde.",
-      "Redo malla anchovetera negra."
+      "Red o malla anchovetera negra."
     ],
     "v": "ok"
   },
@@ -4684,12 +4831,14 @@
     "a": "crecimiento",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-acuicultura-tp/q/2022-25.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2022-25.webp"
+    ],
     "s": "Se debe realizar la supervisión del manejo de salida a primera alimentación de salmón del Atlántico (Salmo salar). ¿Qué metodología o equipamiento técnico se requiere para definir la biomasa de la unidad de cultivo de destino?",
     "o": [
       "Bioestimador.",
       "Pesaje volumétrico.",
-      "Pesaje grawimétrico.",
+      "Pesaje gravimétrico.",
       "Seleccionadora de rodillo."
     ],
     "v": "ok"
@@ -4701,13 +4850,15 @@
     "a": "crecimiento",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-acuicultura-tp/q/2022-26.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2022-26.webp"
+    ],
     "s": "En centros de cultivos de especies como choritos u ostras, ¿cómo se debe instalar la señalización para que la navegación sea segura?",
     "o": [
       "En el sector que se oriente hacia el canalizo de navegación.",
       "En su parte más alta, con balizas cuya luz debe ser visible desde los 360\".",
       "En sus extremos más cercanos al área de navegación y a lo largo de su extensión, cada 50 metros.",
-      "Enlos extremos hacia el track de navegación, de acuerdo con la orientación que tengan respecto del canal utilizado."
+      "En los extremos hacia el track de navegación, de acuerdo con la orientación que tengan respecto del canal utilizado."
     ],
     "v": "ok"
   },
@@ -4728,11 +4879,13 @@
     "a": "crecimiento",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-acuicultura-tp/q/2022-28.webp"],
-    "s": "Lea la siguiente descripción:\nEs una patología crónica que afecta a los salmónidos. Los peces enfermos i icialmente pueden no presentar signos externos, como también mostrar uno o más de los mencionados a continuación: palidez branquial, exoftalmia, distensión abdominal, ampollas con un fluido turbio en la piel, úlceras dérmicas, cavernas musculares llenas de material caseoso o necrótico. Internamente puede presentar inflamación granulomatosa sistémica y/o múltiples nódulos de color blanco en los órganos afectados.\n¿A qué enfermedad corresponde esta descripción?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2022-28.webp"
+    ],
+    "s": "Lea la siguiente descripción:\nEs una patología crónica que afecta a los salmónidos. Los peces enfermos inicialmente pueden no presentar signos externos, como también mostrar uno o más de los mencionados a continuación: palidez branquial, exoftalmia, distensión abdominal, ampollas con un fluido turbio en la piel, úlceras dérmicas, cavernas musculares llenas de material caseoso o necrótico. Internamente puede presentar inflamación granulomatosa sistémica y/o múltiples nódulos de color blanco en los órganos afectados.\n¿A qué enfermedad corresponde esta descripción?",
     "o": [
       "Caligidosis.",
-      "Septicemia hemorrágica viral (WHS).",
+      "Septicemia hemorrágica viral (VHS).",
       "Enfermedad bacteriana del riñón (BKD).",
       "Virus de la necrosis pancreática infecciosa (IPN)."
     ],
@@ -4849,11 +5002,13 @@
     "a": "crecimiento",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-acuicultura-tp/q/2022-39.webp"],
-    "s": "Para el cuidado del ambiente, es crucial el manejo de residuos y desechos sólidos y liquidos en los centros de cultivo, tales como mortalidades, compuestos sanguíneos, sustancias químicas, lodos, entre otros. Por ello, en el Reglamento ambiental para la acuicultura (DS N* 320-01), se obliga el traslado y disposición de dichos residuos y desechos, en contenedores herméticos. ¿Cuál es el foco de esta indicación?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2022-39.webp"
+    ],
+    "s": "Para el cuidado del ambiente, es crucial el manejo de residuos y desechos sólidos y líquidos en los centros de cultivo, tales como mortalidades, compuestos sanguíneos, sustancias químicas, lodos, entre otros. Por ello, en el Reglamento ambiental para la acuicultura (DS N° 320-01), se obliga el traslado y disposición de dichos residuos y desechos, en contenedores herméticos. ¿Cuál es el foco de esta indicación?",
     "o": [
       "Controlar la cantidad de residuos que se eliminan.",
-      "Evitar que sean comidos por aves y mamiferos marinos.",
+      "Evitar que sean comidos por aves y mamíferos marinos.",
       "Evitar su derrame o escurrimiento al ambiente.",
       "Concentrar los desechos y residuos en un espacio menor."
     ],
@@ -4886,9 +5041,16 @@
     "a": "reproduccion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-acuicultura-tp/q/2022-42.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2022-42.webp"
+    ],
     "s": "Si un sindicato de pescadores tiene una AMERB (Áreas de Manejo y Explotación de Recursos Bentónicos) y quiere iniciar actividades de acuicultura, ¿a cuál institución debe presentar la solicitud?",
-    "o": ["IFOR", "SUBPESCA.", "DIRECTEMAR.", "SERNAPESCA."],
+    "o": [
+      "IFOP",
+      "SUBPESCA.",
+      "DIRECTEMAR.",
+      "SERNAPESCA."
+    ],
     "v": "ok"
   },
   {
@@ -4966,9 +5128,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-acuicultura-tp/q/2023-05.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2023-05.webp"
+    ],
     "s": "Un docente enseñará a los estudiantes el uso de AquaSim, que es una plataforma digital integrada que combina biología, calidad y economía junto con sensores, alimentadores y otras tecnologías conectadas en un sofisticado kit de herramientas. Con respecto a lo anterior, ¿cuál de las siguientes herramientas informáticas debe considerar el docente como recurso básico o introductorio a esta actividad?",
-    "o": ["Excel (2).", "Word ().", "Publisher ().", "PowerPoint (1)."],
+    "o": [
+      "Excel ®.",
+      "Word ®.",
+      "Publisher ®.",
+      "PowerPoint ®."
+    ],
     "v": "ok"
   },
   {
@@ -5049,13 +5218,15 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2023-11.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2023-11.webp"
+    ],
     "s": "Un docente de la especialidad está preparando una lista de cotejo para evaluar el conocimiento que tienen los estudiantes respecto de los procedimientos necesarios para la vacunación de especies salmonídeas, acorde con los protocolos de preparación de vacunas y peces.\n¿Cuál de las siguientes secuencias, correspondiente a los puntos de control del proceso en la etapa de preparación, debe contener esta pauta de cotejo?",
     "o": [
-      "Tr de la vacuna, tipo de vacuna, apariencia de la vacuna, número de lote, formulario de control.",
+      "T° de la vacuna, tipo de vacuna, apariencia de la vacuna, número de lote, formulario de control.",
       "Bioseguridad en el área de vacunación, preparación e higiene del equipo, estado sanitario de los peces.",
       "Homogenización de la vacuna, almacenaje y uso de envases abiertos, cambio de agujas, retirada de escamas.",
-      "Separación de las fases de la vacuna, T* de la vacuna, clasificación de peces, tamaño del pez, estado sanitario, ayuno previo."
+      "Separación de las fases de la vacuna, T° de la vacuna, clasificación de peces, tamaño del pez, estado sanitario, ayuno previo."
     ],
     "v": "ok"
   },
@@ -5140,11 +5311,13 @@
     "a": "reproduccion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-acuicultura-tp/q/2023-18.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2023-18.webp"
+    ],
     "s": "¿Qué variable resguarda la calidad de los gametos de los reproductores de salmón del Atlántico (Salmo salar), y por lo tanto, debe mantenerse durante la etapa de gametogénesis?",
     "o": [
       "Nivel de pH en el agua de 5,65.",
-      "Temperatura del agua por debajo de 12 ”C.",
+      "Temperatura del agua por debajo de 12°C.",
       "Oxigenación del agua por sobre 100% de saturación.",
       "Nivel de amoníaco en el agua por sobre 0,0125 ppm."
     ],
@@ -5223,13 +5396,15 @@
     "a": "crecimiento",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-acuicultura-tp/q/2023-24.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2023-24.webp"
+    ],
     "s": "El piure (Pyura chilensis) es un recurso que tiene una gran capacidad para colonizar sustratos artificiales, afectando los sistemas de cultivo. Sin embargo, en la pesca artesanal, es creciente el interés en su desarrollo, pues su cultivo posee baja complejidad, requiere pocos cuidados y la fijación de larvas sucede de manera natural en colectores a lo largo de Chile.\nPara la instalación y operación de un cultivo de piure a escala comercial, basado en la fijación natural, ¿qué tipo de material es el de mejor rendimiento para la captación de larvas?",
     "o": [
       "Bolsas plásticas.",
       "Placas de policarbonato.",
       "Cordel de polipropileno verde.",
-      "Redo malla anchovetera negra."
+      "Red o malla anchovetera negra."
     ],
     "v": "ok"
   },
@@ -5240,12 +5415,14 @@
     "a": "crecimiento",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-acuicultura-tp/q/2023-25.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2023-25.webp"
+    ],
     "s": "Se debe realizar la supervisión del manejo de salida a primera alimentación de salmón del Atlántico (Salmo salar). ¿Qué metodología o equipamiento técnico se requiere para definir la biomasa de la unidad de cultivo de destino?",
     "o": [
       "Bioestimador.",
       "Pesaje volumétrico.",
-      "Pesaje grawimétrico.",
+      "Pesaje gravimétrico.",
       "Seleccionadora de rodillo."
     ],
     "v": "ok"
@@ -5257,13 +5434,15 @@
     "a": "crecimiento",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-acuicultura-tp/q/2023-26.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2023-26.webp"
+    ],
     "s": "En centros de cultivos de especies como choritos u ostras, ¿cómo se debe instalar la señalización para que la navegación sea segura?",
     "o": [
       "En el sector que se oriente hacia el canalizo de navegación.",
       "En su parte más alta, con balizas cuya luz debe ser visible desde los 360\".",
       "En sus extremos más cercanos al área de navegación y a lo largo de su extensión, cada 50 metros.",
-      "Enlos extremos hacia el track de navegación, de acuerdo con la orientación que tengan respecto del canal utilizado."
+      "En los extremos hacia el track de navegación, de acuerdo con la orientación que tengan respecto del canal utilizado."
     ],
     "v": "ok"
   },
@@ -5284,11 +5463,13 @@
     "a": "crecimiento",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-acuicultura-tp/q/2023-28.webp"],
-    "s": "Lea la siguiente descripción:\nEs una patología crónica que afecta a los salmónidos. Los peces enfermos i icialmente pueden no presentar signos externos, como también mostrar uno o más de los mencionados a continuación: palidez branquial, exoftalmia, distensión abdominal, ampollas con un fluido turbio en la piel, úlceras dérmicas, cavernas musculares llenas de material caseoso o necrótico. Internamente puede presentar inflamación granulomatosa sistémica y/o múltiples nódulos de color blanco en los órganos afectados.\n¿A qué enfermedad corresponde esta descripción?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2023-28.webp"
+    ],
+    "s": "Lea la siguiente descripción:\nEs una patología crónica que afecta a los salmónidos. Los peces enfermos inicialmente pueden no presentar signos externos, como también mostrar uno o más de los mencionados a continuación: palidez branquial, exoftalmia, distensión abdominal, ampollas con un fluido turbio en la piel, úlceras dérmicas, cavernas musculares llenas de material caseoso o necrótico. Internamente puede presentar inflamación granulomatosa sistémica y/o múltiples nódulos de color blanco en los órganos afectados.\n¿A qué enfermedad corresponde esta descripción?",
     "o": [
       "Caligidosis.",
-      "Septicemia hemorrágica viral (WHS).",
+      "Septicemia hemorrágica viral (VHS).",
       "Enfermedad bacteriana del riñón (BKD).",
       "Virus de la necrosis pancreática infecciosa (IPN)."
     ],
@@ -5405,11 +5586,13 @@
     "a": "crecimiento",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-acuicultura-tp/q/2023-39.webp"],
-    "s": "Para el cuidado del ambiente, es crucial el manejo de residuos y desechos sólidos y liquidos en los centros de cultivo, tales como mortalidades, compuestos sanguíneos, sustancias químicas, lodos, entre otros. Por ello, en el Reglamento ambiental para la acuicultura (DS N* 320-01), se obliga el traslado y disposición de dichos residuos y desechos, en contenedores herméticos. ¿Cuál es el foco de esta indicación?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2023-39.webp"
+    ],
+    "s": "Para el cuidado del ambiente, es crucial el manejo de residuos y desechos sólidos y líquidos en los centros de cultivo, tales como mortalidades, compuestos sanguíneos, sustancias químicas, lodos, entre otros. Por ello, en el Reglamento ambiental para la acuicultura (DS N° 320-01), se obliga el traslado y disposición de dichos residuos y desechos, en contenedores herméticos. ¿Cuál es el foco de esta indicación?",
     "o": [
       "Controlar la cantidad de residuos que se eliminan.",
-      "Evitar que sean comidos por aves y mamiferos marinos.",
+      "Evitar que sean comidos por aves y mamíferos marinos.",
       "Evitar su derrame o escurrimiento al ambiente.",
       "Concentrar los desechos y residuos en un espacio menor."
     ],
@@ -5442,9 +5625,16 @@
     "a": "reproduccion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-acuicultura-tp/q/2023-42.webp"],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2023-42.webp"
+    ],
     "s": "Si un sindicato de pescadores tiene una AMERB (Áreas de Manejo y Explotación de Recursos Bentónicos) y quiere iniciar actividades de acuicultura, ¿a cuál institución debe presentar la solicitud?",
-    "o": ["IFOR", "SUBPESCA.", "DIRECTEMAR.", "SERNAPESCA."],
+    "o": [
+      "IFOP",
+      "SUBPESCA.",
+      "DIRECTEMAR.",
+      "SERNAPESCA."
+    ],
     "v": "ok"
   },
   {
@@ -5454,8 +5644,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-acuicultura-tp/q/2024-01.webp"],
-    "s": "En una clase sobre el cultivo de peces, un docente aborda el contenido relacionado con acuicultura de precisión, con el propósito de analizar aquellas prácticas que permiten hacer un uso eficiente de recursos y materias primas. ¿Cuál de los siguientes ejemplos puede presentar el docente a sus estudiantes para ilustrar este concepto?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2024-01.webp"
+    ],
+    "s": "En una clase sobre el cultivo de peces, un docente aborda el contenido relacionado con acuicultura de precisión, con el propósito de analizar aquellas prácticas que permiten hacer un uso eficiente de recursos y materias primas.\n¿Cuál de los siguientes ejemplos puede presentar el docente a sus estudiantes para ilustrar este concepto?",
     "o": [
       "Los sistemas de alimentación y control del FCR.",
       "El retiro de la mortalidad mediante sistemas Lift Up.",
@@ -5636,8 +5828,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-acuicultura-tp/q/2024-12.webp"],
-    "s": "Para evaluar el cálculo de densidad de un cultivo de peces (kg/m3), una docente presenta a sus estudiantes el siguiente caso: en una unidad de cultivo de 30 m x 30 m x 30 m hay 50.000 peces con un peso promedio de 1.300 g. ¿Cuál es la densidad de cultivo?\nAl corregir las evaluaciones, la docente observa que más de la mitad del curso señala que el resultado es 2.407,4 g/m3.\nConsiderando los resultados obtenidos, ¿qué contenidos puede reforzar la docente para favorecer el aprendizaje de sus estudiantes en esta materia?",
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2024-12.webp"
+    ],
+    "s": "Para evaluar el cálculo de densidad de un cultivo de peces (kg/m³), una docente presenta a sus estudiantes el siguiente caso: en una unidad de cultivo de 30 m x 30 m x 30 m hay 50.000 peces con un peso promedio de 1.300 g. ¿Cuál es la densidad de cultivo?\nAl corregir las evaluaciones, la docente observa que más de la mitad del curso señala que el resultado es 2.407,4 g/m³.\nConsiderando los resultados obtenidos, ¿qué contenidos puede reforzar la docente para favorecer el aprendizaje de sus estudiantes en esta materia?",
     "o": [
       "El cálculo del índice de condición.",
       "El cálculo de la conversión de alimento.",
@@ -5993,9 +6187,16 @@
     "a": "crecimiento",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-acuicultura-tp/q/2024-35.webp"],
-    "s": "Al momento de efectuar la operación logística del anclaje de una embarcación de servicio en un centro de cultivo de especies salmonídeas, un tripulante debe considerar un área definida en 360°al punto de anclaje, pues permite a la embarcación girar libremente con los cambios de viento y corrientes. ¿Cómo se denomina técnicamente esta área?",
-    "o": ["Borneo.", "Torneo.", "Fondeo.", "Abarloar."],
+    "img": [
+      "/ecep/eb-acuicultura-tp/q/2024-35.webp"
+    ],
+    "s": "Al momento de efectuar la operación logística del anclaje de una embarcación de servicio en un centro de cultivo de especies salmonídeas, un tripulante debe considerar un área definida en 360°al punto de anclaje, pues permite a la embarcación girar libremente con los cambios de viento y corrientes.\n¿Cómo se denomina técnicamente esta área?",
+    "o": [
+      "Borneo.",
+      "Torneo.",
+      "Fondeo.",
+      "Abarloar."
+    ],
     "v": "ok"
   },
   {

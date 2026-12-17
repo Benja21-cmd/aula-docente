@@ -73,12 +73,22 @@
     "a": "procesos-fabricacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2017-06.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2017-06.webp"
+    ],
     "v": "ok",
     "s": "¿Qué álcali se puede utilizar para hacer reaccionar la grasa en el proceso de elaboración del jabón?",
-    "o": ["HCl.", "CaC.", "NaOH.", "H2SO4."],
+    "o": [
+      "HCl.",
+      "CaC.",
+      "NaOH.",
+      "H₂SO₄."
+    ],
     "g": "tqi-r2017-06",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tqi-2017-07",
@@ -113,9 +123,11 @@
     "a": "analisis-muestras",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2017-09.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2017-09.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuando se obtienen productos gaseosos tóxicos y líquidos a pH ácidos y bases, ¿cuál es un procedimiento seguro que se debe realizar al trabajar bajo una campana?",
+    "s": "Cuando se obtienen productos gaseosos tóxicos y líquidos a pH ácidos y bases, ¿cuál es un procedimiento seguro que se debe realizar al trabajar bajo una campana?",
     "o": [
       "Incinerar.",
       "Acidificar la solución.",
@@ -954,12 +966,22 @@
     "a": "procesos-fabricacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2018-06.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2018-06.webp"
+    ],
     "v": "ok",
     "s": "¿Qué álcali se puede utilizar para hacer reaccionar la grasa en el proceso de elaboración del jabón?",
-    "o": ["HCl.", "CaC.", "NaOH.", "H2SO4."],
+    "o": [
+      "HCl.",
+      "CaC.",
+      "NaOH.",
+      "H₂SO₄."
+    ],
     "g": "tqi-r2017-06",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tqi-2018-07",
@@ -2990,33 +3012,34 @@
     "y": 2020,
     "n": 10,
     "a": "procesos-fabricacion",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2020-10.webp"],
-    "v": "ok",
-    "s": "Observe la siguiente imagen:\n\n[Esquema de síntesis del paracetamol: fenol + HNO3 -> p-nitrofenol + o-nitrofenol; p-nitrofenol --A(NaBH4)--> p-aminofenol --B(anhídrido acético)--> paracetamol]\n\nEn la obtención industrial del paracetamol, ¿a qué tipos de reacciones químicas corresponden las letras A y B, destacadas en la imagen anterior?",
-    "o": [
-      "A: oxidación; B: alquilación.",
-      "A: reducción; B: acetilación.",
-      "A: oxidación; B: esterificación.",
-      "A: deshidrogenación; B: alquilación."
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2020-10.webp"
     ],
+    "v": "ok",
     "g": "tqi-r2020-10",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tqi-2020-11",
     "y": 2020,
     "n": 11,
     "a": "procesos-fabricacion",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2020-11.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2020-11.webp"
+    ],
     "v": "ok",
-    "s": "Observe la siguiente imagen que corresponde a una reacción:\n\n[Estireno (C6H5-CH=CH2) reacciona para formar poliestireno, un polímero con unidad repetitiva -CH2-CH(C6H5)- entre corchetes con subíndice n]\n\n¿A qué reacción química corresponde la imagen anterior?",
-    "o": ["Oxidación.", "Electrólisis.", "Combustión.", "Polimerización."],
     "g": "tqi-r2020-11",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tqi-2020-12",
@@ -3025,12 +3048,22 @@
     "a": "procesos-fabricacion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2020-12.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2020-12.webp"
+    ],
     "v": "ok",
-    "s": "Observe la siguiente reacción química:\n\nCuO(s) + H2SO4(ac) → Cu²⁺(ac) + SO4²⁻(ac) + H2O(l)\n\n¿A qué proceso de obtención de cobre corresponde la reacción química anterior?",
-    "o": ["Lixiviación.", "Calcinación.", "Electrowinning.", "Extracción por solvente."],
+    "s": "Observe la siguiente reacción química:\n\nCuO(s) + H₂SO₄(ac) → Cu²⁺(ac) + SO₄²⁻(ac) + H₂O(l)\n\n¿A qué proceso de obtención de cobre corresponde la reacción química anterior?",
+    "o": [
+      "Lixiviación.",
+      "Calcinación.",
+      "Electrowinning.",
+      "Extracción por solvente."
+    ],
     "g": "tqi-r2020-12",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tqi-2020-13",
@@ -3815,12 +3848,22 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2020-56.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2020-56.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente competencia laboral:\n\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
-    "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
+    "s": "Lea la siguiente competencia laboral:\n\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico</u>.\n\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": [
+      "A la actitud.",
+      "A la destreza.",
+      "A la habilidad.",
+      "Al conocimiento."
+    ],
     "g": "tqi-r2020-56",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tqi-2020-57",
@@ -4052,33 +4095,34 @@
     "y": 2021,
     "n": 10,
     "a": "procesos-fabricacion",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2021-10.webp"],
-    "v": "ok",
-    "s": "Observe la siguiente imagen:\n\n[Esquema de síntesis del paracetamol: fenol + HNO3 -> p-nitrofenol + o-nitrofenol; p-nitrofenol --A(NaBH4)--> p-aminofenol --B(anhídrido acético)--> paracetamol]\n\nEn la obtención industrial del paracetamol, ¿a qué tipos de reacciones químicas corresponden las letras A y B, destacadas en la imagen anterior?",
-    "o": [
-      "A: oxidación; B: alquilación.",
-      "A: reducción; B: acetilación.",
-      "A: oxidación; B: esterificación.",
-      "A: deshidrogenación; B: alquilación."
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2021-10.webp"
     ],
+    "v": "ok",
     "g": "tqi-r2020-10",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tqi-2021-11",
     "y": 2021,
     "n": 11,
     "a": "procesos-fabricacion",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2021-11.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2021-11.webp"
+    ],
     "v": "ok",
-    "s": "Observe la siguiente imagen que corresponde a una reacción:\n\n[Estireno (C6H5-CH=CH2) reacciona para formar poliestireno, un polímero con unidad repetitiva -CH2-CH(C6H5)- entre corchetes con subíndice n]\n\n¿A qué reacción química corresponde la imagen anterior?",
-    "o": ["Oxidación.", "Electrólisis.", "Combustión.", "Polimerización."],
     "g": "tqi-r2020-11",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tqi-2021-12",
@@ -4087,12 +4131,22 @@
     "a": "procesos-fabricacion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2021-12.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2021-12.webp"
+    ],
     "v": "ok",
-    "s": "Observe la siguiente reacción química:\n\nCuO(s) + H2SO4(ac) → Cu²⁺(ac) + SO4²⁻(ac) + H2O(l)\n\n¿A qué proceso de obtención de cobre corresponde la reacción química anterior?",
-    "o": ["Lixiviación.", "Calcinación.", "Electrowinning.", "Extracción por solvente."],
+    "s": "Observe la siguiente reacción química:\n\nCuO(s) + H₂SO₄(ac) → Cu²⁺(ac) + SO₄²⁻(ac) + H₂O(l)\n\n¿A qué proceso de obtención de cobre corresponde la reacción química anterior?",
+    "o": [
+      "Lixiviación.",
+      "Calcinación.",
+      "Electrowinning.",
+      "Extracción por solvente."
+    ],
     "g": "tqi-r2020-12",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tqi-2021-13",
@@ -4877,12 +4931,22 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2021-56.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2021-56.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente competencia laboral:\n\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
-    "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
+    "s": "Lea la siguiente competencia laboral:\n\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico</u>.\n\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": [
+      "A la actitud.",
+      "A la destreza.",
+      "A la habilidad.",
+      "Al conocimiento."
+    ],
     "g": "tqi-r2020-56",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tqi-2021-57",
@@ -6539,16 +6603,22 @@
     "y": 2024,
     "n": 5,
     "a": "analisis-laboratorio",
-    "m": "t",
+    "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-05.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2024-05.webp"
+    ],
     "v": "ok",
-    "s": "Un docente plantea a sus estudiantes el siguiente caso: En un laboratorio de control de calidad, se realizó una separación de 3 sustancias por cromatografía líquida de alta eficiencia. Si bien se debería haber obtenido el cromatograma representado en la imagen como A, se obtuvo el cromatograma representado como B. ¿Cuál de las siguientes orientaciones del docente permite explicar y enfrentar lo ocurrido en esta situación?",
+    "s": "¿Cuál de las siguientes orientaciones del docente permite explicar y enfrentar lo ocurrido en esta situación?",
     "o": [
       "Cuando se produce ese fenómeno, debido a una pérdida de eficacia de la columna, es necesario cambiarla.",
       "Ese fenómeno se debe a que el solvente de inyección no es el apropiado. La muestra siempre se debe preparar en la misma fase móvil de la corrida de la muestra.",
       "Ese fenómeno se debe a una elución tardía de una muestra previa. Para que esto no ocurra, al inyectar una nueva muestra, es clave un buen lavado y acondicionamiento después de la corrida anterior.",
       "Ese fenómeno es común cuando se emplea un pH bajo en la fase móvil, ya que se disuelve la sílice del relleno de la columna. Para subsanar este error, se debe ajustar el pH de la fase móvil o cambiarlo a uno más básico."
+    ],
+    "pre": "Un docente plantea a sus estudiantes el siguiente caso: En un laboratorio de control de calidad, se realizó una separación de 3 sustancias por cromatografía líquida de alta eficiencia. Si bien se debería haber obtenido el cromatograma representado en la imagen como A, se obtuvo el cromatograma representado como B.",
+    "ie": [
+      "/ecep/eb-quimica-industrial-tp/q/2024-05.webp"
     ]
   },
   {
@@ -6888,14 +6958,16 @@
     "a": "analisis-laboratorio",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-26.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2024-26.webp"
+    ],
     "v": "ok",
     "s": "¿Qué pasos se deben seguir para determinar la concentración exacta de una solución de NaOH que será usada como patrón de valoración de ácidos?",
     "o": [
-      "Usar disolución de ácido sulfúrico (H2 SO4 ) como patrón primario. Valorar la disolución de NaOH con alícuota de disolución de H2 SO4 , usando indicador anaranjado de metilo.",
+      "Usar disolución de ácido sulfúrico (H₂SO₄) como patrón primario. Valorar la disolución de NaOH con alícuota de disolución de H₂SO₄, usando indicador anaranjado de metilo.",
       "Usar ácido clorhídrico (HCl) como patrón primario. Valorar la disolución de NaOH con alícuota de HCl, usando indicador verde de bromocresol.",
-      "Usar ftalato ácido de potasio como patrón primario y secarlo en estufa a 105 ° C, seguido con estabilización en desecadora. Masar y disolver el ftalato en agua. Valorar la disolución de NaOH con el ftalato, usando indicador fenolftaleína.",
-      "Usar carbonato ácido de sodio como patrón primario. Secar el carbonato en estufa a 105 ° C, seguido de estabilización en desecadora. Masar y disolver el carbonato en agua. Valorar la disolución de NaOH con el carbonato, usando indicador rojo de metilo."
+      "Usar ftalato ácido de potasio como patrón primario y secarlo en estufa a 105 °C, seguido con estabilización en desecadora. Masar y disolver el ftalato en agua. Valorar la disolución de NaOH con el ftalato, usando indicador fenolftaleína.",
+      "Usar carbonato ácido de sodio como patrón primario. Secar el carbonato en estufa a 105 °C, seguido de estabilización en desecadora. Masar y disolver el carbonato en agua. Valorar la disolución de NaOH con el carbonato, usando indicador rojo de metilo."
     ]
   },
   {
@@ -7068,12 +7140,23 @@
     "y": 2024,
     "n": 38,
     "a": "procesos-fabricacion",
-    "m": "t",
+    "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-38.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2024-38.webp"
+    ],
     "v": "ok",
-    "s": "El peróxido de hidrógeno se obtiene normalmente por la autooxidación de una antraquinona, la cual es reducida a hidroantraquinona con hidrógeno, utilizando catalizadores. Luego, la solución de trabajo es bombeada desde la etapa de hidrogenación a la de oxidación, donde se le inyecta aire comprimido, para oxidar la hidroantraquinona y, al mismo tiempo, el peróxido de hidrógeno es separado, de acuerdo al siguiente esquema: En este proceso, ¿cuál de los siguientes parámetros debe ser controlado?",
-    "o": ["El pH.", "La temperatura.", "La conductividad.", "La concentración del catalizador."]
+    "s": "En este proceso, ¿cuál de los siguientes parámetros debe ser controlado?",
+    "o": [
+      "El pH.",
+      "La temperatura.",
+      "La conductividad.",
+      "La concentración del catalizador."
+    ],
+    "pre": "El peróxido de hidrógeno se obtiene normalmente por la autooxidación de una antraquinona, la cual es reducida a hidroantraquinona con hidrógeno, utilizando catalizadores. Luego, la solución de trabajo es bombeada desde la etapa de hidrogenación a la de oxidación, donde se le inyecta aire comprimido, para oxidar la hidroantraquinona y, al mismo tiempo, el peróxido de hidrógeno es separado, de acuerdo al siguiente esquema:",
+    "ie": [
+      "/ecep/eb-quimica-industrial-tp/q/2024-38.webp"
+    ]
   },
   {
     "id": "tqi-2024-39",
@@ -7099,9 +7182,11 @@
     "a": "procesos-fabricacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-40.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2024-40.webp"
+    ],
     "v": "ok",
-    "s": "El proceso de Haber–Bosch es un método de gran importancia, ya que permite la obtención de amoniaco a nivel industrial, proceso que se puede resumir en la siguiente reacción, que se caracteriza por ser altamente exotérmica: N2(g) + 3H2(g) ⇄ 2NH3( g) En el proceso descrito, ¿cuál de los siguientes parámetros permitirá mejorar la obtención de amoniaco considerando la reversibilidad de la reacción?",
+    "s": "El proceso de Haber–Bosch es un método de gran importancia, ya que permite la obtención de amoniaco a nivel industrial, proceso que se puede resumir en la siguiente reacción, que se caracteriza por ser altamente exotérmica:\nN₂(g) + 3H₂(g) ⇄ 2NH₃(g)\nEn el proceso descrito, ¿cuál de los siguientes parámetros permitirá mejorar la obtención de amoniaco considerando la reversibilidad de la reacción?",
     "o": [
       "Reducir la presión del sistema.",
       "Aumentar el volumen del sistema.",
@@ -7116,14 +7201,16 @@
     "a": "procesos-fabricacion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-41.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2024-41.webp"
+    ],
     "v": "ok",
     "s": "En la industria química se utilizan sales que cumplen una variedad de aplicaciones en alimentos, productos agrícolas, minería, entre otros. Esta diversidad de sales pueden ser obtenidas de distintas formas. ¿Cuál de las siguientes reacciones representa la formación de una sal por la combinación de un metal y un no metal?",
     "o": [
-      "2K + Cl2 −→ 2KCl",
-      "2Na + 2HCl −→ 2NaCl + H2",
-      "Cu(OH)2 + 2CH3 COOH −→ Cu(CH3 COO)2 + H2 O",
-      "3Ag + 4HNO3 −→ 3AgNO3 + NO + 2H2 O"
+      "2K + Cl₂ ⟶ 2KCl",
+      "2Na + 2HCl ⟶ 2NaCl + H₂",
+      "Cu(OH)₂ + 2CH₃COOH ⟶ Cu(CH₃COO)₂ + H₂O",
+      "3Ag + 4HNO₃ ⟶ 3AgNO₃ + NO + 2H₂O"
     ]
   },
   {
@@ -7131,12 +7218,23 @@
     "y": 2024,
     "n": 42,
     "a": "procesos-fabricacion",
-    "m": "t",
+    "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-42.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2024-42.webp"
+    ],
     "v": "ok",
-    "s": "Los amonios cuaternarios son una familia de moléculas con un alto poder antimicrobiano, bactericida, fungicida y viricida. Entre los más utilizados del último tiempo, los amonios cuaternarios de cuarta generación, destacan por su simplicidad, se obtienen a base de didecil amina mediante una reacción con cloruro de metilo, obteniendo la correspondiente amina cuaternizada, denominada DDAC. Observe la siguiente reacción que describe la obtención de este producto: Para la óptima obtención de DDAC, ¿cuál de las siguientes opciones representa la correcta proporción estequiométrica entre didecil amina y cloruro de metilo?",
-    "o": ["1:1", "1:2", "1:3", "2:1"]
+    "s": "Para la óptima obtención de DDAC, ¿cuál de las siguientes opciones representa la correcta proporción estequiométrica entre didecil amina y cloruro de metilo?",
+    "o": [
+      "1:1",
+      "1:2",
+      "1:3",
+      "2:1"
+    ],
+    "pre": "Los amonios cuaternarios son una familia de moléculas con un alto poder antimicrobiano, bactericida, fungicida y viricida. Entre los más utilizados del último tiempo, los amonios cuaternarios de cuarta generación, destacan por su simplicidad, se obtienen a base de didecil amina mediante una reacción con cloruro de metilo, obteniendo la correspondiente amina cuaternizada, denominada DDAC. Observe la siguiente reacción que describe la obtención de este producto:",
+    "ie": [
+      "/ecep/eb-quimica-industrial-tp/q/2024-42.webp"
+    ]
   },
   {
     "id": "tqi-2024-43",
@@ -7245,16 +7343,22 @@
     "y": 2024,
     "n": 49,
     "a": "analisis-laboratorio",
-    "m": "t",
+    "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2024-49.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2024-49.webp"
+    ],
     "v": "ok",
-    "s": "En la siguiente imagen se muestra la estructura química del ácido acetilsalicílico, fármaco conocido popularmente como Aspirina ®: Al respecto, ¿cuál de las siguientes técnicas permite determinar la identidad de la Aspirina ® en una muestra de materia prima?",
+    "s": "Al respecto, ¿cuál de las siguientes técnicas permite determinar la identidad de la Aspirina ® en una muestra de materia prima?",
     "o": [
       "Polarimetría.",
       "Refractometría.",
       "Espectrometría visible.",
       "Espectrometría infrarroja."
+    ],
+    "pre": "En la siguiente imagen se muestra la estructura química del ácido acetilsalicílico, fármaco conocido popularmente como Aspirina ®:",
+    "ie": [
+      "/ecep/eb-quimica-industrial-tp/q/2024-49.webp"
     ]
   },
   {

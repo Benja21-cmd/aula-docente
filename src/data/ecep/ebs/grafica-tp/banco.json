@@ -561,9 +561,11 @@
     "a": "impresion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-grafica-tp/q/2017-36.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2017-36.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nUna empresa gráfica ofrece a sus clientes impresión offset e impresión digital. Para entregar estos servicios cuenta con una impresora offset 5 colores (52 x 36 cm) y una impresora láser color digital de formato 13” x 19”. Se recibió una solicitud para imprimir en un plazo de 15 días 36 000 afiches en cuatricromía, más barnizado mate en tamaño tabloide, papel couché 300 g/m2. Según estos requerimientos, la empresa decide imprimir el trabajo en offset.\n¿Por qué la tecnología offset es la más adecuada para responder a los requerimientos de impresión del producto descrito?",
+    "s": "Lea la siguiente situación:\nUna empresa gráfica ofrece a sus clientes impresión offset e impresión digital. Para entregar estos servicios cuenta con una impresora offset 5 colores (52 x 36 cm) y una impresora láser color digital de formato 13” x 19”. Se recibió una solicitud para imprimir en un plazo de 15 días 36 000 afiches en cuatricromía, más barnizado mate en tamaño tabloide, papel couché 300 g/m². Según estos requerimientos, la empresa decide imprimir el trabajo en offset.\n¿Por qué la tecnología offset es la más adecuada para responder a los requerimientos de impresión del producto descrito?",
     "o": [
       "Porque proporciona calidad en la impresión fotográfica.",
       "Porque la puesta en máquina de este producto es instantánea y económica.",
@@ -607,9 +609,11 @@
     "a": "postimpresion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-grafica-tp/q/2017-39.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2017-39.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nEn una imprenta se realiza el plegado de 5000 trípticos en una plegadora de bolsa, en papel estucado de 200 g/m2. Durante el proceso, se produjeron roturas en la capa de estuco de papel en los pliegues.\n¿Cuál sería la solución más eficiente para resolver el defecto descrito?",
+    "s": "Lea la siguiente situación:\nEn una imprenta se realiza el plegado de 5000 trípticos en una plegadora de bolsa, en papel estucado de 200 g/m². Durante el proceso, se produjeron roturas en la capa de estuco de papel en los pliegues.\n¿Cuál sería la solución más eficiente para resolver el defecto descrito?",
     "o": [
       "Efectuar dos pasadas del material por una plegadora de cuchilla.",
       "Realizar manualmente el plegado del tríptico, utilizando una lumbeta.",
@@ -617,7 +621,13 @@
       "Continuar doblando el tríptico en la máquina plegadora de bolsa, a menor velocidad y con menor presión de rodillos."
     ],
     "g": "tgr-r2017-39",
-    "rep": [2017, 2018, 2019, 2020, 2021]
+    "rep": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tgr-2017-40",
@@ -1563,9 +1573,11 @@
     "a": "postimpresion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-grafica-tp/q/2018-39.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2018-39.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente situación:\nEn una imprenta se realiza el plegado de 5 000 trípticos en una plegadora de bolsa, en papel estucado de 200 g/m2. Durante el proceso, se produjeron roturas en la capa de estuco de papel en los pliegues.\n¿Cuál sería la solución más eficiente para resolver el defecto descrito?",
+    "s": "Lea la siguiente situación:\nEn una imprenta se realiza el plegado de 5 000 trípticos en una plegadora de bolsa, en papel estucado de 200 g/m². Durante el proceso, se produjeron roturas en la capa de estuco de papel en los pliegues.\n¿Cuál sería la solución más eficiente para resolver el defecto descrito?",
     "o": [
       "Efectuar dos pasadas del material por una plegadora de cuchilla.",
       "Realizar manualmente el plegado del tríptico, utilizando una lumbeta.",
@@ -1573,7 +1585,13 @@
       "Continuar doblando el tríptico en la máquina plegadora de bolsa, a menor velocidad y con menor presión de rodillos."
     ],
     "g": "tgr-r2017-39",
-    "rep": [2017, 2018, 2019, 2020, 2021]
+    "rep": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tgr-2018-40",
@@ -2350,12 +2368,25 @@
     "a": "impresion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-grafica-tp/q/2019-26.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2019-26.webp"
+    ],
     "v": "ok",
     "s": "Para la impresión offset de una carpeta institucional tamaño oficio, impreso a 4/0 colores, con fuelle y bolsillo, ¿cuál es el gramaje adecuado del sustrato?",
-    "o": ["90 a 120 g/m2", "130 a 150 g/m2", "175 a 390 g/m2", "500 a 700 g/m2"],
+    "o": [
+      "90 a 120 g/m²",
+      "130 a 150 g/m²",
+      "175 a 390 g/m²",
+      "500 a 700 g/m²"
+    ],
     "g": "tgr-r2017-25",
-    "rep": [2017, 2018, 2019, 2020, 2021]
+    "rep": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tgr-2019-27",
@@ -2576,9 +2607,11 @@
     "a": "postimpresion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-grafica-tp/q/2019-40.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2019-40.webp"
+    ],
     "v": "ok",
-    "s": "Una imprenta realiza el plegado de 5 000 trípticos en una plegadora de bolsa, en papel estucado de 200 g/m2. Durante el proceso, se produjeron roturas en la capa de estuco de papel en los pliegues.\n¿Cuál sería la solución más eficiente para resolver el defecto descrito?",
+    "s": "Una imprenta realiza el plegado de 5 000 trípticos en una plegadora de bolsa, en papel estucado de 200 g/m². Durante el proceso, se produjeron roturas en la capa de estuco de papel en los pliegues.\n¿Cuál sería la solución más eficiente para resolver el defecto descrito?",
     "o": [
       "Efectuar dos pasadas del material por una plegadora de cuchilla.",
       "Realizar manualmente el plegado del tríptico, utilizando una lumbeta.",
@@ -2586,7 +2619,13 @@
       "Continuar doblando el tríptico en la máquina plegadora de bolsa, a menor velocidad y con menor presión de rodillos."
     ],
     "g": "tgr-r2017-39",
-    "rep": [2017, 2018, 2019, 2020, 2021]
+    "rep": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tgr-2019-41",
@@ -2595,9 +2634,11 @@
     "a": "impresion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-grafica-tp/q/2019-41.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2019-41.webp"
+    ],
     "v": "ok",
-    "s": "Para la producción de un libro con tapas que utilizan un sustrato de 350 g/m2, ¿qué función cumple el hendido?",
+    "s": "Para la producción de un libro con tapas que utilizan un sustrato de 350 g/m², ¿qué función cumple el hendido?",
     "o": [
       "Realizar un corte preciso.",
       "Destacar una zona específica.",
@@ -2605,7 +2646,12 @@
       "Demarcar las zonas para realizar el corte."
     ],
     "g": "tgr-r2018-41",
-    "rep": [2018, 2019, 2020, 2021]
+    "rep": [
+      2018,
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tgr-2019-42",
@@ -2614,9 +2660,11 @@
     "a": "impresion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-grafica-tp/q/2019-42.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2019-42.webp"
+    ],
     "v": "ok",
-    "s": "Para un libro formato 14 cm x 21 cm con 96 páginas bond 90 g/m2, tapas cartulina y reverso blanco, se realiza una terminación hotmelt. ¿Cómo se realiza el fresado para esta terminación?",
+    "s": "Para un libro formato 14 cm x 21 cm con 96 páginas bond 90 g/m², tapas cartulina y reverso blanco, se realiza una terminación hotmelt. ¿Cómo se realiza el fresado para esta terminación?",
     "o": [
       "Fresado de 1 mm con pliegos alzados.",
       "Fresado de 3 mm con pliegos alzados.",
@@ -2624,7 +2672,11 @@
       "Fresado de 5 mm con pliegos intercalados."
     ],
     "g": "tgr-r2019-42",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tgr-2019-43",
@@ -2652,9 +2704,11 @@
     "a": "impresion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-grafica-tp/q/2019-44.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2019-44.webp"
+    ],
     "v": "ok",
-    "s": "Se realiza la impresión de un producto tamaño carta, sobre couché de 135 g/m2 en cuatricromía por ambos lados, en pliegos de tamaño 235 mm x 300 mm, con polilaminado mate por una sola cara más corte recto. El producto no sale en óptimas condiciones al realizar la terminación.\n¿Qué modificación al producto se debería realizar para evitar este error?",
+    "s": "Se realiza la impresión de un producto tamaño carta, sobre couché de 135 g/m² en cuatricromía por ambos lados, en pliegos de tamaño 235 mm x 300 mm, con polilaminado mate por una sola cara más corte recto. El producto no sale en óptimas condiciones al realizar la terminación.\n¿Qué modificación al producto se debería realizar para evitar este error?",
     "o": [
       "Aumentar el tamaño del pliego.",
       "Aumentar el gramaje del sustrato.",
@@ -2662,7 +2716,11 @@
       "Cambiar el polilaminado a brillante."
     ],
     "g": "tgr-r2019-44",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tgr-2019-45",
@@ -3369,12 +3427,25 @@
     "a": "impresion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-grafica-tp/q/2020-26.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2020-26.webp"
+    ],
     "v": "ok",
     "s": "Para la impresión offset de una carpeta institucional tamaño oficio, impreso a 4/0 colores, con fuelle y bolsillo, ¿cuál es el gramaje adecuado del sustrato?",
-    "o": ["90 a 120 g/m2", "130 a 150 g/m2", "175 a 390 g/m2", "500 a 700 g/m2"],
+    "o": [
+      "90 a 120 g/m²",
+      "130 a 150 g/m²",
+      "175 a 390 g/m²",
+      "500 a 700 g/m²"
+    ],
     "g": "tgr-r2017-25",
-    "rep": [2017, 2018, 2019, 2020, 2021]
+    "rep": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tgr-2020-27",
@@ -3595,9 +3666,11 @@
     "a": "postimpresion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-grafica-tp/q/2020-40.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2020-40.webp"
+    ],
     "v": "ok",
-    "s": "Una imprenta realiza el plegado de 5 000 trípticos en una plegadora de bolsa, en papel estucado de 200 g/m2. Durante el proceso, se produjeron roturas en la capa de estuco de papel en los pliegues.\n¿Cuál sería la solución más eficiente para resolver el defecto descrito?",
+    "s": "Una imprenta realiza el plegado de 5 000 trípticos en una plegadora de bolsa, en papel estucado de 200 g/m². Durante el proceso, se produjeron roturas en la capa de estuco de papel en los pliegues.\n¿Cuál sería la solución más eficiente para resolver el defecto descrito?",
     "o": [
       "Efectuar dos pasadas del material por una plegadora de cuchilla.",
       "Realizar manualmente el plegado del tríptico, utilizando una lumbeta.",
@@ -3605,7 +3678,13 @@
       "Continuar doblando el tríptico en la máquina plegadora de bolsa, a menor velocidad y con menor presión de rodillos."
     ],
     "g": "tgr-r2017-39",
-    "rep": [2017, 2018, 2019, 2020, 2021]
+    "rep": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tgr-2020-41",
@@ -3614,9 +3693,11 @@
     "a": "impresion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-grafica-tp/q/2020-41.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2020-41.webp"
+    ],
     "v": "ok",
-    "s": "Para la producción de un libro con tapas que utilizan un sustrato de 350 g/m2, ¿qué función cumple el hendido?",
+    "s": "Para la producción de un libro con tapas que utilizan un sustrato de 350 g/m², ¿qué función cumple el hendido?",
     "o": [
       "Realizar un corte preciso.",
       "Destacar una zona específica.",
@@ -3624,7 +3705,12 @@
       "Demarcar las zonas para realizar el corte."
     ],
     "g": "tgr-r2018-41",
-    "rep": [2018, 2019, 2020, 2021]
+    "rep": [
+      2018,
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tgr-2020-42",
@@ -3633,9 +3719,11 @@
     "a": "impresion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-grafica-tp/q/2020-42.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2020-42.webp"
+    ],
     "v": "ok",
-    "s": "Para un libro formato 14 cm x 21 cm con 96 páginas bond 90 g/m2, tapas cartulina y reverso blanco, se realiza una terminación hotmelt. ¿Cómo se realiza el fresado para esta terminación?",
+    "s": "Para un libro formato 14 cm x 21 cm con 96 páginas bond 90 g/m², tapas cartulina y reverso blanco, se realiza una terminación hotmelt. ¿Cómo se realiza el fresado para esta terminación?",
     "o": [
       "Fresado de 1 mm con pliegos alzados.",
       "Fresado de 3 mm con pliegos alzados.",
@@ -3643,7 +3731,11 @@
       "Fresado de 5 mm con pliegos intercalados."
     ],
     "g": "tgr-r2019-42",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tgr-2020-43",
@@ -3671,9 +3763,11 @@
     "a": "impresion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-grafica-tp/q/2020-44.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2020-44.webp"
+    ],
     "v": "ok",
-    "s": "Se realiza la impresión de un producto tamaño carta, sobre couché de 135 g/m2 en cuatricromía por ambos lados, en pliegos de tamaño 235 mm x 300 mm, con polilaminado mate por una sola cara más corte recto. El producto no sale en óptimas condiciones al realizar la terminación.\n¿Qué modificación al producto se debería realizar para evitar este error?",
+    "s": "Se realiza la impresión de un producto tamaño carta, sobre couché de 135 g/m² en cuatricromía por ambos lados, en pliegos de tamaño 235 mm x 300 mm, con polilaminado mate por una sola cara más corte recto. El producto no sale en óptimas condiciones al realizar la terminación.\n¿Qué modificación al producto se debería realizar para evitar este error?",
     "o": [
       "Aumentar el tamaño del pliego.",
       "Aumentar el gramaje del sustrato.",
@@ -3681,7 +3775,11 @@
       "Cambiar el polilaminado a brillante."
     ],
     "g": "tgr-r2019-44",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tgr-2020-45",
@@ -4557,9 +4655,11 @@
     "a": "postimpresion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-grafica-tp/q/2021-40.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2021-40.webp"
+    ],
     "v": "ok",
-    "s": "Una imprenta realiza el plegado de 5 000 trípticos en una plegadora de bolsa, en papel estucado de 200 g/m2. Durante el proceso, se produjeron roturas en la capa de estuco de papel en los pliegues.\n¿Cuál sería la solución más eficiente para resolver el defecto descrito?",
+    "s": "Una imprenta realiza el plegado de 5 000 trípticos en una plegadora de bolsa, en papel estucado de 200 g/m². Durante el proceso, se produjeron roturas en la capa de estuco de papel en los pliegues.\n¿Cuál sería la solución más eficiente para resolver el defecto descrito?",
     "o": [
       "Efectuar dos pasadas del material por una plegadora de cuchilla.",
       "Realizar manualmente el plegado del tríptico, utilizando una lumbeta.",
@@ -4567,7 +4667,13 @@
       "Continuar doblando el tríptico en la máquina plegadora de bolsa, a menor velocidad y con menor presión de rodillos."
     ],
     "g": "tgr-r2017-39",
-    "rep": [2017, 2018, 2019, 2020, 2021]
+    "rep": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tgr-2021-41",
@@ -4576,9 +4682,11 @@
     "a": "impresion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-grafica-tp/q/2021-41.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2021-41.webp"
+    ],
     "v": "ok",
-    "s": "Para la producción de un libro con tapas que utilizan un sustrato de 350 g/m2, ¿qué función cumple el hendido?",
+    "s": "Para la producción de un libro con tapas que utilizan un sustrato de 350 g/m², ¿qué función cumple el hendido?",
     "o": [
       "Realizar un corte preciso.",
       "Destacar una zona específica.",
@@ -4586,7 +4694,12 @@
       "Demarcar las zonas para realizar el corte."
     ],
     "g": "tgr-r2018-41",
-    "rep": [2018, 2019, 2020, 2021]
+    "rep": [
+      2018,
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tgr-2021-42",
@@ -4595,9 +4708,11 @@
     "a": "impresion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-grafica-tp/q/2021-42.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2021-42.webp"
+    ],
     "v": "ok",
-    "s": "Para un libro formato 14 cm x 21 cm con 96 páginas bond 90 g/m2, tapas cartulina y reverso blanco, se realiza una terminación hotmelt. ¿Cómo se realiza el fresado para esta terminación?",
+    "s": "Para un libro formato 14 cm x 21 cm con 96 páginas bond 90 g/m², tapas cartulina y reverso blanco, se realiza una terminación hotmelt. ¿Cómo se realiza el fresado para esta terminación?",
     "o": [
       "Fresado de 1 mm con pliegos alzados.",
       "Fresado de 3 mm con pliegos alzados.",
@@ -4605,7 +4720,11 @@
       "Fresado de 5 mm con pliegos intercalados."
     ],
     "g": "tgr-r2019-42",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tgr-2021-43",
@@ -4633,9 +4752,11 @@
     "a": "impresion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-grafica-tp/q/2021-44.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2021-44.webp"
+    ],
     "v": "ok",
-    "s": "Se realiza la impresión de un producto tamaño carta, sobre couché de 135 g/m2 en cuatricromía por ambos lados, en pliegos de tamaño 235 mm x 300 mm, con polilaminado mate por una sola cara más corte recto. El producto no sale en óptimas condiciones al realizar la terminación.\n¿Qué modificación al producto se debería realizar para evitar este error?",
+    "s": "Se realiza la impresión de un producto tamaño carta, sobre couché de 135 g/m² en cuatricromía por ambos lados, en pliegos de tamaño 235 mm x 300 mm, con polilaminado mate por una sola cara más corte recto. El producto no sale en óptimas condiciones al realizar la terminación.\n¿Qué modificación al producto se debería realizar para evitar este error?",
     "o": [
       "Aumentar el tamaño del pliego.",
       "Aumentar el gramaje del sustrato.",
@@ -4643,7 +4764,11 @@
       "Cambiar el polilaminado a brillante."
     ],
     "g": "tgr-r2019-44",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tgr-2021-45",
@@ -5153,12 +5278,22 @@
     "a": "preimpresion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-grafica-tp/q/2022-15.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2022-15.webp"
+    ],
     "v": "ok",
-    "s": "Para seleccionar, editar y modificar un punto de ancla en el trazado de una imagen vectorial, ¿cuál de las siguientes herramientas de lllustratoríx) es pertinente utilizar?",
-    "o": ["Lazo.", "Suavizar.", "Selección.", "Selección directa."],
+    "s": "Para seleccionar, editar y modificar un punto de ancla en el trazado de una imagen vectorial, ¿cuál de las siguientes herramientas de Illustrator® es pertinente utilizar?",
+    "o": [
+      "Lazo.",
+      "Suavizar.",
+      "Selección.",
+      "Selección directa."
+    ],
     "g": "tgr-r2022-15",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tgr-2022-16",
@@ -5330,14 +5465,17 @@
     "y": 2022,
     "n": 26,
     "a": "preimpresion",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-grafica-tp/q/2022-26.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2022-26.webp"
+    ],
     "v": "ok",
-    "s": "Observe la siguiente imagen:\n$ +\n¿A qué elementos de una imposición de páginas corresponden los signos en la imagen anterior?",
-    "o": ["Líneas de corte.", "Marcas de alzado.", "Líneas de centrado.", "Cruces de calce."],
     "g": "tgr-r2022-26",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tgr-2022-27",
@@ -5407,12 +5545,22 @@
     "a": "impresion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-grafica-tp/q/2022-31.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2022-31.webp"
+    ],
     "v": "ok",
     "s": "Respecto del tamaño mercurio, ¿cuál de los siguientes formatos de papel corresponde a un tamaño corriente?",
-    "o": ["33x22cm", "29,7x 42 cm", "25,6x 18,3 cm", "27,5x 19,25 cm"],
+    "o": [
+      "33 x 22 cm",
+      "29,7 x 42 cm",
+      "25,6 x 18,3 cm",
+      "27,5 x 19,25 cm"
+    ],
     "g": "tgr-r2022-31",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tgr-2022-32",
@@ -5534,17 +5682,22 @@
     "a": "impresion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-grafica-tp/q/2022-39.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2022-39.webp"
+    ],
     "v": "ok",
     "s": "Para disminuir la posibilidad de quiebres en un producto impreso en papel estucado de 100 gr, ¿qué acción es adecuada para un cuadernillo de 16 páginas al usar máquinas plegadoras?",
     "o": [
       "Aumentar velocidad de impresión.",
       "Disminuir carga de disolventes en las tintas.",
-      "Mantener la humedad relativa del aire alrededor del 50% .",
+      "Mantener la humedad relativa del aire alrededor del 50%.",
       "Disponer del sentido de la fibra perpendicular al último plegado del pliego."
     ],
     "g": "tgr-r2022-39",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tgr-2022-40",
@@ -5846,12 +5999,22 @@
     "a": "preimpresion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-grafica-tp/q/2023-15.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2023-15.webp"
+    ],
     "v": "ok",
-    "s": "Para seleccionar, editar y modificar un punto de ancla en el trazado de una imagen vectorial, ¿cuál de las siguientes herramientas de lllustratoríx) es pertinente utilizar?",
-    "o": ["Lazo.", "Suavizar.", "Selección.", "Selección directa."],
+    "s": "Para seleccionar, editar y modificar un punto de ancla en el trazado de una imagen vectorial, ¿cuál de las siguientes herramientas de Illustrator® es pertinente utilizar?",
+    "o": [
+      "Lazo.",
+      "Suavizar.",
+      "Selección.",
+      "Selección directa."
+    ],
     "g": "tgr-r2022-15",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tgr-2023-16",
@@ -6023,14 +6186,17 @@
     "y": 2023,
     "n": 26,
     "a": "preimpresion",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-grafica-tp/q/2023-26.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2023-26.webp"
+    ],
     "v": "ok",
-    "s": "Observe la siguiente imagen:\n$ +\n¿A qué elementos de una imposición de páginas corresponden los signos en la imagen anterior?",
-    "o": ["Líneas de corte.", "Marcas de alzado.", "Líneas de centrado.", "Cruces de calce."],
     "g": "tgr-r2022-26",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tgr-2023-27",
@@ -6100,12 +6266,22 @@
     "a": "impresion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-grafica-tp/q/2023-31.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2023-31.webp"
+    ],
     "v": "ok",
     "s": "Respecto del tamaño mercurio, ¿cuál de los siguientes formatos de papel corresponde a un tamaño corriente?",
-    "o": ["33x22cm", "29,7x 42 cm", "25,6x 18,3 cm", "27,5x 19,25 cm"],
+    "o": [
+      "33 x 22 cm",
+      "29,7 x 42 cm",
+      "25,6 x 18,3 cm",
+      "27,5 x 19,25 cm"
+    ],
     "g": "tgr-r2022-31",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tgr-2023-32",
@@ -6227,17 +6403,22 @@
     "a": "impresion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-grafica-tp/q/2023-39.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2023-39.webp"
+    ],
     "v": "ok",
     "s": "Para disminuir la posibilidad de quiebres en un producto impreso en papel estucado de 100 gr, ¿qué acción es adecuada para un cuadernillo de 16 páginas al usar máquinas plegadoras?",
     "o": [
       "Aumentar velocidad de impresión.",
       "Disminuir carga de disolventes en las tintas.",
-      "Mantener la humedad relativa del aire alrededor del 50% .",
+      "Mantener la humedad relativa del aire alrededor del 50%.",
       "Disponer del sentido de la fibra perpendicular al último plegado del pliego."
     ],
     "g": "tgr-r2022-39",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tgr-2023-40",
@@ -6414,9 +6595,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-grafica-tp/q/2024-09.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2024-09.webp"
+    ],
     "v": "ok",
-    "s": "Un docente desarrollará una actividad con sus estudiantes que consistirá en revisar y preparar archivos digitales de fotografías de acuerdo con una orden de trabajo, en papel estucado de 100 g/m2 para impresión offset húmedo.\n¿Qué contenidos deben manejar las y los estudiantes previamente para realizar correctamente esta actividad?",
+    "s": "Un docente desarrollará una actividad con sus estudiantes que consistirá en revisar y preparar archivos digitales de fotografías de acuerdo con una orden de trabajo, en papel estucado de 100 g/m² para impresión offset húmedo.\n¿Qué contenidos deben manejar las y los estudiantes previamente para realizar correctamente esta actividad?",
     "o": [
       "Reparación y restauración estética de imágenes.",
       "Relación entre píxeles por pulgada y lineatura de trama.",
@@ -6839,9 +7022,11 @@
     "a": "postimpresion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-grafica-tp/q/2024-37.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2024-37.webp"
+    ],
     "v": "ok",
-    "s": "Se solicita un montaje de imposición para un libro de 15 x 30 cm, de 124 páginas cerrado. El libro se preparará en cuadernillos de 16 páginas, encuadernación hotmelt, sustrato cuché 100 g/m2 con terminaciones especiales, color 1/1. La tapa será en 4/0 color, sustrato cuché 300 g/m2.\nSi no se incluyeran las calles de imposición en el diseño del libro, ¿qué sucederá al montarlo?",
+    "s": "Se solicita un montaje de imposición para un libro de 15 x 30 cm, de 124 páginas cerrado. El libro se preparará en cuadernillos de 16 páginas, encuadernación hotmelt, sustrato cuché 100 g/m² con terminaciones especiales, color 1/1. La tapa será en 4/0 color, sustrato cuché 300 g/m².\nSi no se incluyeran las calles de imposición en el diseño del libro, ¿qué sucederá al montarlo?",
     "o": [
       "La encuadernación quedará descompaginada.",
       "La encuadernación restará parte de la impresión del libro.",
@@ -6919,10 +7104,17 @@
     "a": "impresion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-grafica-tp/q/2024-42.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2024-42.webp"
+    ],
     "v": "ok",
-    "s": "Para la impresión de una orden de trabajo se utilizará papel estucado con las siguientes características:\n1. Baja porosidad, alto relleno.\n2. Peso 150 g/m2.\n3. Grosor 0,33 mm.\n4. Dirección de fibra paralela al lado largo del pliego.\nPara el ajuste de presión en las prensas en offset, ¿cuál de las características del papel estucado señaladas anteriormente se debe considerar?",
-    "o": ["1", "2", "3", "4"]
+    "s": "Para la impresión de una orden de trabajo se utilizará papel estucado con las siguientes características:\n1. Baja porosidad, alto relleno.\n2. Peso 150 g/m².\n3. Grosor 0,33 mm.\n4. Dirección de fibra paralela al lado largo del pliego.\nPara el ajuste de presión en las prensas en offset, ¿cuál de las características del papel estucado señaladas anteriormente se debe considerar?",
+    "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
   },
   {
     "id": "tgr-2024-43",
@@ -6943,9 +7135,11 @@
     "a": "impresion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-grafica-tp/q/2024-44.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2024-44.webp"
+    ],
     "v": "ok",
-    "s": "Durante la impresión en offset de un trabajo en papel cuché 300 g/m2, se produjo desprendimiento de polvillo, el que se adhirió al cilindro portamantilla, lo cual afectó la calidad de la impresión.\n¿Cuál puede ser la causa de este problema?",
+    "s": "Durante la impresión en offset de un trabajo en papel cuché 300 g/m², se produjo desprendimiento de polvillo, el que se adhirió al cilindro portamantilla, lo cual afectó la calidad de la impresión.\n¿Cuál puede ser la causa de este problema?",
     "o": [
       "Papel con excesiva humedad.",
       "Alto nivel de la acidez del papel.",
@@ -6960,9 +7154,11 @@
     "a": "impresion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-grafica-tp/q/2024-45.webp"],
+    "img": [
+      "/ecep/eb-grafica-tp/q/2024-45.webp"
+    ],
     "v": "ok",
-    "s": "Se realizarán 5 eventos a beneficio de una compañía de bomberos; cada evento tendrá lugar en una dirección diferente. La idea es obtener grupos de 100 afiches en cuatricromía con cada dirección específica impresa; en total, serán 500 afiches para los 5 eventos. Se imprimirán en papel estucado mate de 130 g/m2, solo tiro. La imprenta cuenta con máquinas de impresión digital y offset. El jefe de producción de la imprenta señaló que deben ser impresos en la tecnología de impresión digital, ya que es la más adecuada para este tipo de trabajos.\n¿Cuál es el motivo probable por el que se eligió esta tecnología de impresión?",
+    "s": "Se realizarán 5 eventos a beneficio de una compañía de bomberos; cada evento tendrá lugar en una dirección diferente. La idea es obtener grupos de 100 afiches en cuatricromía con cada dirección específica impresa; en total, serán 500 afiches para los 5 eventos. Se imprimirán en papel estucado mate de 130 g/m², solo tiro. La imprenta cuenta con máquinas de impresión digital y offset. El jefe de producción de la imprenta señaló que deben ser impresos en la tecnología de impresión digital, ya que es la más adecuada para este tipo de trabajos.\n¿Cuál es el motivo probable por el que se eligió esta tecnología de impresión?",
     "o": [
       "Por el gramaje del papel en el cual se imprimirán los afiches.",
       "Porque el cliente solicitó impresión de cuatricromía en sus afiches.",

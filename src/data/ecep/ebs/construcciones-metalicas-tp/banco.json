@@ -18,7 +18,9 @@
     "a": "soldadura",
     "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2017-02.webp"],
+    "img": [
+      "/ecep/eb-construcciones-metalicas-tp/q/2017-02.webp"
+    ],
     "v": "ok"
   },
   {
@@ -114,7 +116,9 @@
     "a": "soldadura",
     "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2017-09.webp"],
+    "img": [
+      "/ecep/eb-construcciones-metalicas-tp/q/2017-09.webp"
+    ],
     "v": "ok"
   },
   {
@@ -136,7 +140,9 @@
     "a": "diseno",
     "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2017-11.webp"],
+    "img": [
+      "/ecep/eb-construcciones-metalicas-tp/q/2017-11.webp"
+    ],
     "v": "ok"
   },
   {
@@ -184,7 +190,9 @@
     "a": "diseno",
     "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2017-15.webp"],
+    "img": [
+      "/ecep/eb-construcciones-metalicas-tp/q/2017-15.webp"
+    ],
     "v": "ok"
   },
   {
@@ -541,7 +549,9 @@
     "a": "cubicacion",
     "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2017-39.webp"],
+    "img": [
+      "/ecep/eb-construcciones-metalicas-tp/q/2017-39.webp"
+    ],
     "v": "ok"
   },
   {
@@ -2778,7 +2788,9 @@
     "a": "diseno",
     "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2020-02.webp"],
+    "img": [
+      "/ecep/eb-construcciones-metalicas-tp/q/2020-02.webp"
+    ],
     "v": "ok"
   },
   {
@@ -4392,10 +4404,17 @@
     "a": "cubicacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2024-45.webp"],
+    "img": [
+      "/ecep/eb-construcciones-metalicas-tp/q/2024-45.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de las siguientes opciones corresponde a una unidad de densidad de los materiales?",
-    "o": ["m3/m", "N/m3", "kg/m3", "kgf/m2"]
+    "o": [
+      "m³/m",
+      "N/m³",
+      "kg/m³",
+      "kgf/m²"
+    ]
   },
   {
     "id": "tcm-2024-46",
@@ -4433,11 +4452,20 @@
     "a": "diseno",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2024-48.webp"],
+    "img": [
+      "/ecep/eb-construcciones-metalicas-tp/q/2024-48.webp"
+    ],
     "v": "ok",
-    "s": "¿Cuántos m2 de plancha de 12 mm se necesitan según el plano de fabricación anterior?",
-    "o": ["4,1 m2", "9,2 m2", "11,2 m2", "11,8 m2"],
-    "ie": ["/ecep/eb-construcciones-metalicas-tp/f/2024-48.webp"],
+    "s": "¿Cuántos m² de plancha de 12 mm se necesitan según el plano de fabricación anterior?",
+    "o": [
+      "4,1 m²",
+      "9,2 m²",
+      "11,2 m²",
+      "11,8 m²"
+    ],
+    "ie": [
+      "/ecep/eb-construcciones-metalicas-tp/f/2024-48.webp"
+    ],
     "pre": "Observe el siguiente plano de fabricación:"
   },
   {
@@ -4605,10 +4633,17 @@
     "a": "genericas",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-construcciones-metalicas-tp/q/2024-59.webp"],
+    "img": [
+      "/ecep/eb-construcciones-metalicas-tp/q/2024-59.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere pintar 7 planchas metálicas de 1.000 x 2.000 x 2 mm, con 2 manos de anticorrosivo por ambos lados. El rendimiento por galón es de 30 m2 por mano.\n¿Cuántos galones de anticorrosivo se necesitan para cumplir con lo solicitado?",
-    "o": ["1", "2", "3", "4"]
+    "s": "Se requiere pintar 7 planchas metálicas de 1.000 x 2.000 x 2 mm, con 2 manos de anticorrosivo por ambos lados. El rendimiento por galón es de 30 m² por mano.\n¿Cuántos galones de anticorrosivo se necesitan para cumplir con lo solicitado?",
+    "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
   },
   {
     "id": "tcm-2024-60",
@@ -4810,7 +4845,7 @@
     "id": "tcm-2021-15",
     "y": 2021,
     "a": "diseno",
-    "m": "i",
+    "m": "h",
     "c": 2,
     "img": [
       "/ecep/eb-construcciones-metalicas-tp/q/2021-15.webp"
@@ -4821,6 +4856,9 @@
       "De tercer diedro.",
       "De primer diedro.",
       "De segundo diedro."
+    ],
+    "ie": [
+      "/ecep/eb-construcciones-metalicas-tp/q/2021-15.webp"
     ]
   },
   {

@@ -263,14 +263,16 @@
     "a": "comunicaciones",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2017-17.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2017-17.webp"
+    ],
     "v": "ok",
     "s": "Para mejorar las comunicaciones marítimas la Organización Marítima Internacional (OMI) normalizó frases que se utilizan en diferentes contextos. De acuerdo con lo anterior, ¿cuál de las siguientes frases es utilizada para la comunicación al interior de una embarcación?",
     "o": [
-      "Transit will begin at... UTC El tránsito comenzará a las... horas UTC. →",
-      "The assistance required El tipo de asistencia requerida. →",
-      "Hard-a-port/starboard Todo a babor/estribor. →",
-      "Meet her Venir aquí. →"
+      "Transit will begin at... UTC → El tránsito comenzará a las... horas UTC.",
+      "The assistance required → El tipo de asistencia requerida.",
+      "Hard-a-port/starboard → Todo a babor/estribor.",
+      "Meet her → Venir aquí."
     ]
   },
   {
@@ -596,10 +598,17 @@
     "a": "mantenimiento",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2017-37.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2017-37.webp"
+    ],
     "v": "ok",
-    "s": "El torno es una máquina que se utiliza en una embarcación para retirar material de diversas clases de metales de un grado variable de dureza. Para terminar el trabajo de rebajado del extremo de la pieza y lograr que quede a 90º respecto del eje de simetría, ¿cuál de las siguientes herramientas de corte del torno se debe usar?",
-    "o": ["Refrentado.", "Roscado.", "Escariado.", "Cilindrado."]
+    "s": "El torno es una máquina que se utiliza en una embarcación para retirar material de diversas clases de metales de un grado variable de dureza. Para terminar el trabajo de rebajado del extremo de la pieza y lograr que quede a 90° respecto del eje de simetría, ¿cuál de las siguientes herramientas de corte del torno se debe usar?",
+    "o": [
+      "Refrentado.",
+      "Roscado.",
+      "Escariado.",
+      "Cilindrado."
+    ]
   },
   {
     "id": "ttn-2017-38",
@@ -699,14 +708,16 @@
     "a": "puente",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2017-44.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2017-44.webp"
+    ],
     "v": "ok",
     "s": "Considerando los datos proporcionados por el girocompás, ¿cuál de las siguientes definiciones corresponde al llamado rumbo verdadero?",
     "o": [
-      "Es el ángulo formado entre el meridiano del lugar y la dirección a un astro, medido de 000º a 360º en el sentido contrario de las agujas del reloj, referido al puente de gobierno",
-      "Es el ángulo entre el meridiano terrestre del lugar y el eje longitudinal del buque, medido en el sentido de las agujas de un reloj de 000º a 360º, referida al norte verdadero.",
-      "Es el ángulo formado entre el meridiano del lugar y la dirección a un punto u objeto, medido de 000º a 360º en el sentido de las agujas del reloj, referido al norte verdadero.",
-      "Es el ángulo formado entre el meridiano del lugar y la dirección a un astro, medido de 000º a 360º en el sentido de las agujas del reloj, referido al norte verdadero."
+      "Es el ángulo formado entre el meridiano del lugar y la dirección a un astro, medido de 000° a 360° en el sentido contrario de las agujas del reloj, referido al puente de gobierno",
+      "Es el ángulo entre el meridiano terrestre del lugar y el eje longitudinal del buque, medido en el sentido de las agujas de un reloj de 000° a 360°, referida al norte verdadero.",
+      "Es el ángulo formado entre el meridiano del lugar y la dirección a un punto u objeto, medido de 000° a 360° en el sentido de las agujas del reloj, referido al norte verdadero.",
+      "Es el ángulo formado entre el meridiano del lugar y la dirección a un astro, medido de 000° a 360° en el sentido de las agujas del reloj, referido al norte verdadero."
     ]
   },
   {
@@ -958,9 +969,11 @@
     "a": "comunicaciones",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-01.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-01.webp"
+    ],
     "v": "ok",
-    "s": "Las frases normalizadas de la OMI han sido redactadas intencionadamente como una versión simplificada del inglés marítimo, para evitar malentendidos en las comunicaciones verbales sobre seguridad y para comunicaciones buque-tierra y buque-buque. De acuerdo a lo anterior, ¿Qué se resuelve con este procedimiento?:",
+    "s": "Las frases normalizadas de la OMI han sido redactadas intencionadamente como una versión simplificada del inglés marítimo, para evitar malentendidos en las comunicaciones verbales sobre seguridad y para comunicaciones buque-tierra y buque-buque. De acuerdo a lo anterior, ¿Qué se resuelve con este procedimiento?",
     "o": [
       "La ocurrencia de sinónimos.",
       "Entregar las fórmulas contraídas.",
@@ -992,9 +1005,11 @@
     "a": "comunicaciones",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-03.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-03.webp"
+    ],
     "v": "ok",
-    "s": "De acuerdo a los procedimientos operacionales para las comunicaciones de socorro y seguridad en el sistema mundial de socorro y seguridad marítimo (SMSSM) ¿Cuál de las siguientes opciones es correcta en relación a la señal de socorro SOS transmitida por radiotelefonía?:",
+    "s": "De acuerdo a los procedimientos operacionales para las comunicaciones de socorro y seguridad en el sistema mundial de socorro y seguridad marítimo (SMSSM) ¿Cuál de las siguientes opciones es correcta en relación a la señal de socorro SOS transmitida por radiotelefonía?",
     "o": [
       "transmitida una vez.",
       "transmitida dos veces.",
@@ -1009,9 +1024,11 @@
     "a": "comunicaciones",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-04.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-04.webp"
+    ],
     "v": "ok",
-    "s": "De acuerdo a los procedimientos operacionales para las comunicaciones de socorro y seguridad en el sistema mundial de socorro y seguridad marítimo (SMSSM), ¿Cómo se interpreta la señal “Silence May Day”, en radiotelefonía ?:",
+    "s": "De acuerdo a los procedimientos operacionales para las comunicaciones de socorro y seguridad en el sistema mundial de socorro y seguridad marítimo (SMSSM), ¿Cómo se interpreta la señal “Silence May Day”, en radiotelefonía ?",
     "o": [
       "Omitir señales de su estación para no perturbar el tráfico de socorro.",
       "Quedar a la espera de instrucciones para un eventual salvataje.",
@@ -1026,10 +1043,17 @@
     "a": "comunicaciones",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-05.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-05.webp"
+    ],
     "v": "corregida",
-    "s": "La llamada selectiva digital o LSD (en Inglés DSC Digital Selective Calling) es una técnica de transmisión automática de llamadas por radio de frecuencias medias (MF), altas (HF) o muy altas (VHF) que utiliza mensajes codificados en formato digital, es decir que no son verbales.\n¿Para difundir la alerta de socorro a través de VHF, se utilizará el formato establecido para este equipo y se emitirá por el canal?:",
-    "o": ["14.", "16.", "48.", "70."],
+    "s": "La llamada selectiva digital o LSD (en Inglés DSC Digital Selective Calling) es una técnica de transmisión automática de llamadas por radio de frecuencias medias (MF), altas (HF) o muy altas (VHF) que utiliza mensajes codificados en formato digital, es decir que no son verbales.\n¿Para difundir la alerta de socorro a través de VHF, se utilizará el formato establecido para este equipo y se emitirá por el canal?",
+    "o": [
+      "14.",
+      "16.",
+      "48.",
+      "70."
+    ],
     "obs": "DeProfe cambió esta respuesta: el canal internacionalmente reservado para la Llamada Selectiva Digital (DSC) de socorro, urgencia y seguridad en VHF es el canal 70, por lo que la alternativa correcta es D, no la C de la planilla oficial."
   },
   {
@@ -1039,10 +1063,17 @@
     "a": "comunicaciones",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-06.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-06.webp"
+    ],
     "v": "ok",
-    "s": "Ninguna disposición reglamentaria podrá impedir que un buque, embarcación de supervivencia o una persona que se encuentre en peligro, emplee todos los medios de que disponga para lograr que se le preste atención, señalar su situación y obtener ayuda.\nLas comunicaciones de socorro y seguridad se basan en el uso de radiocomunicaciones en ondas hectométricas (MF), decamétricas (HF) y métricas (VHF); y de comunicaciones efectuadas mediante técnicas satelitales.\n¿Cuál es el número del canal de comunicaciones por el cual debe transmitirse los mensajes de urgencia?:",
-    "o": ["14", "16", "48", "70"]
+    "s": "Ninguna disposición reglamentaria podrá impedir que un buque, embarcación de supervivencia o una persona que se encuentre en peligro, emplee todos los medios de que disponga para lograr que se le preste atención, señalar su situación y obtener ayuda.\nLas comunicaciones de socorro y seguridad se basan en el uso de radiocomunicaciones en ondas hectométricas (MF), decamétricas (HF) y métricas (VHF); y de comunicaciones efectuadas mediante técnicas satelitales.\n¿Cuál es el número del canal de comunicaciones por el cual debe transmitirse los mensajes de urgencia?",
+    "o": [
+      "14",
+      "16",
+      "48",
+      "70"
+    ]
   },
   {
     "id": "ttn-2018-07",
@@ -1068,10 +1099,17 @@
     "a": "comunicaciones",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-08.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-08.webp"
+    ],
     "v": "ok",
-    "s": "En relación a los procedimientos operacionales para las comunicaciones de socorro y seguridad en el sistema mundial de socorro y seguridad marítimo (SMSSM), el servicio de transmisión coordinada y la recepción automática en 518 Khz de información de seguridad marítima a ¿cuál de los siguientes equipos se relaciona?:",
-    "o": ["DSC.", "SART.", "EPIRB.", "NAVTEX."]
+    "s": "En relación a los procedimientos operacionales para las comunicaciones de socorro y seguridad en el sistema mundial de socorro y seguridad marítimo (SMSSM), el servicio de transmisión coordinada y la recepción automática en 518 Khz de información de seguridad marítima a ¿cuál de los siguientes equipos se relaciona?",
+    "o": [
+      "DSC.",
+      "SART.",
+      "EPIRB.",
+      "NAVTEX."
+    ]
   },
   {
     "id": "ttn-2018-09",
@@ -1080,9 +1118,11 @@
     "a": "puente",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-09.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-09.webp"
+    ],
     "v": "corregida",
-    "s": "Los procedimientos generales por los que se regula la guardia de mar a bordo de las embarcaciones proceden del Convenio STCW 78/95, el cual recoge, la aptitud para el servicio de los titulados profesionales y el régimen de guardia, ¿Cuál de los siguientes procedimientos es propio a la guardia?:",
+    "s": "Los procedimientos generales por los que se regula la guardia de mar a bordo de las embarcaciones proceden del Convenio STCW 78/95, el cual recoge, la aptitud para el servicio de los titulados profesionales y el régimen de guardia, ¿Cuál de los siguientes procedimientos es propio a la guardia?",
     "o": [
       "Llamar al capitán en caso de poca visibilidad, canales angostos, o zonas de tránsito intenso.",
       "Archivar avisos recibidos a los navegantes y mantener las luces de aviso de emergencia en estado off.",
@@ -1110,9 +1150,11 @@
     "a": "puente",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-11.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-11.webp"
+    ],
     "v": "corregida",
-    "s": "Dos naves con propulsión mecánica navegan de vuelta encontrada a rumbos opuestos con riesgo de abordaje; ¿Cuál de las siguientes acciones con respecto al rumbo deben tomar las naves?:",
+    "s": "Dos naves con propulsión mecánica navegan de vuelta encontrada a rumbos opuestos con riesgo de abordaje; ¿Cuál de las siguientes acciones con respecto al rumbo deben tomar las naves?",
     "o": [
       "Mantienen el rumbo original.",
       "Detienen sus máquinas.",
@@ -1158,9 +1200,11 @@
     "a": "maniobra",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-14.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-14.webp"
+    ],
     "v": "ok",
-    "s": "Cada vez que se cambian componentes a un winche se efectúa una prueba de la capacidad de freno ( BHC) Brake Holding Capacity o se realiza una prueba anual que queda registrada en bitácoras. ¿Para qué se realiza esta prueba de tensión y regulación del freno?:",
+    "s": "Cada vez que se cambian componentes a un winche se efectúa una prueba de la capacidad de freno (BHC) Brake Holding Capacity o se realiza una prueba anual que queda registrada en bitácoras. ¿Para qué se realiza esta prueba de tensión y regulación del freno?",
     "o": [
       "Proteger los pernos de anclaje del winche.",
       "Evitar que se rompan primero las espías.",
@@ -1204,10 +1248,17 @@
     "a": "seguridad",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-17.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-17.webp"
+    ],
     "v": "ok",
-    "s": "Los colores de seguridad podrán formar parte de una señalización de seguridad o constituirla por sí mismos. El color se utiliza para advertir a las personas, por lo tanto, su aplicación debe hacerse cumpliendo estrictamente con lo indicado es esta norma. Un color mal aplicado puede crear una condición de riesgo al trabajador. ¿Cuál es el significado del color rojo?:",
-    "o": ["Seguridad.", "Peligros físicos.", "Partes peligrosas.", "Detención inmediata."]
+    "s": "Los colores de seguridad podrán formar parte de una señalización de seguridad o constituirla por sí mismos. El color se utiliza para advertir a las personas, por lo tanto, su aplicación debe hacerse cumpliendo estrictamente con lo indicado es esta norma. Un color mal aplicado puede crear una condición de riesgo al trabajador. ¿Cuál es el significado del color rojo?",
+    "o": [
+      "Seguridad.",
+      "Peligros físicos.",
+      "Partes peligrosas.",
+      "Detención inmediata."
+    ]
   },
   {
     "id": "ttn-2018-18",
@@ -1233,10 +1284,17 @@
     "a": "mantenimiento",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-19.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-19.webp"
+    ],
     "v": "corregida",
-    "s": "En motores Diesel generadores, la presión media indicada de los cilindros se expresa en sistema de medidas inglesa, libras/pulgadas cuadradas. Se denomina presión a la magnitud que relaciona la fuerza aplicada en una superficie y el área de la misma y se mide con manómetros. Si un manómetro indica una presión de 32 psi (lb/pulg2), ¿Cuál es su equivalencia en el sistema internacional?:",
-    "o": ["220 kPA.", "20 Newton.", "2 atmosferas.", "80 mm de Hg."],
+    "s": "En motores Diesel generadores, la presión media indicada de los cilindros se expresa en sistema de medidas inglesa, libras/pulgadas cuadradas. Se denomina presión a la magnitud que relaciona la fuerza aplicada en una superficie y el área de la misma y se mide con manómetros. Si un manómetro indica una presión de 32 psi (lb/pulg²), ¿Cuál es su equivalencia en el sistema internacional?",
+    "o": [
+      "220 kPa.",
+      "20 Newton.",
+      "2 atmosferas.",
+      "80 mm de Hg."
+    ],
     "obs": "DeProfe cambió esta respuesta: 32 psi equivalen a aproximadamente 220 kPa (1 psi ≈ 6,895 kPa), que es una unidad de presión válida, mientras que el Newton no es una unidad de presión sino de fuerza, por lo que la alternativa correcta es A, no la B de la planilla oficial."
   },
   {
@@ -1280,9 +1338,11 @@
     "a": "mantenimiento",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-22.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-22.webp"
+    ],
     "v": "ok",
-    "s": "En el motor auxiliar generador Daihatsu 3 DK 20 en servicio con 400 KW de carga aumenta significativamente la viscosidad del petróleo IFO , por problemas en la Caldera que impide la calefacción del estanque de servicio diario y calentadores, considerando que la alta viscosidad del IFO en el sistema de inyección de combustible genera serios problemas en los filtros, bombas de alta presión e inyectores de combustible y no teniendo solución inmediata del problema de la caldera. De acuerdo a lo anterior, ¿Qué acción estima conveniente realizar?:",
+    "s": "En el motor auxiliar generador Daihatsu 3 DK 20 en servicio con 400 KW de carga aumenta significativamente la viscosidad del petróleo IFO , por problemas en la Caldera que impide la calefacción del estanque de servicio diario y calentadores, considerando que la alta viscosidad del IFO en el sistema de inyección de combustible genera serios problemas en los filtros, bombas de alta presión e inyectores de combustible y no teniendo solución inmediata del problema de la caldera. De acuerdo a lo anterior, ¿Qué acción estima conveniente realizar?",
     "o": [
       "Disminuye la carga eléctrica al alternador para que el Motor trabaje aliviado.",
       "Cambia a MDO combustible de menor viscosidad que no requiere calefacción.",
@@ -1314,9 +1374,11 @@
     "a": "mantenimiento",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-24.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-24.webp"
+    ],
     "v": "ok",
-    "s": "Al realizar el mantenimiento de un motor del área de máquinas de una nave, observa que los anillos no sellan los claros de trabajo, ¿Cuál es la posible causa asociada?:",
+    "s": "Al realizar el mantenimiento de un motor del área de máquinas de una nave, observa que los anillos no sellan los claros de trabajo, ¿Cuál es la posible causa asociada?",
     "o": [
       "La presión de compresión se reduce.",
       "Pérdida del enfriamiento del cilindro.",
@@ -1331,9 +1393,11 @@
     "a": "mantenimiento",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-25.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-25.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere aire a alta presión, es decir, a 27 Kg/pulg2 o más, para arrancar los motores principales y auxiliares en buques a motor. Es un requisito que haya al menos dos depósitos o botellas de aire comprimido cuya capacidad combinada permita que los motores principales se inicien doce veces si son reversibles y seis veces si no lo son, mientras los compresores están inactivos. La necesidad de un mantenimiento cuidadoso del circuito de aire es fundamental para una buena operación del sistema.\n¿Cuál de las acciones que se aplican para un buen mantenimiento de las botellas de aire?:",
+    "s": "Se requiere aire a alta presión, es decir, a 27 Kg/pulg² o más, para arrancar los motores principales y auxiliares en buques a motor. Es un requisito que haya al menos dos depósitos o botellas de aire comprimido cuya capacidad combinada permita que los motores principales se inicien doce veces si son reversibles y seis veces si no lo son, mientras los compresores están inactivos. La necesidad de un mantenimiento cuidadoso del circuito de aire es fundamental para una buena operación del sistema.\n¿Cuál de las acciones que se aplican para un buen mantenimiento de las botellas de aire?",
     "o": [
       "Limpiar los circuitos de aire de cualquier suciedad.",
       "Aceitar válvula de admisión de aire a motor principal.",
@@ -1348,9 +1412,11 @@
     "a": "mantenimiento",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-26.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-26.webp"
+    ],
     "v": "corregida",
-    "s": "Cuando después de una revisión y limpieza la culata esté instalada en el bastidor del motor, se debe apretar las tuercas diagonalmente, alternando la secuencia varias veces al torque especificado.\nPara cumplir con el apriete adecuado de la culata, ¿Cuál de las siguientes herramientas se usaría?:",
+    "s": "Cuando después de una revisión y limpieza la culata esté instalada en el bastidor del motor, se debe apretar las tuercas diagonalmente, alternando la secuencia varias veces al torque especificado.\nPara cumplir con el apriete adecuado de la culata, ¿Cuál de las siguientes herramientas se usaría?",
     "o": [
       "Llave de tubo para fijar la tuerca de apriete.",
       "La llave dinamométrica para apretar.",
@@ -1366,9 +1432,11 @@
     "a": "mantenimiento",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-27.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-27.webp"
+    ],
     "v": "ok",
-    "s": "La mayor parte de la maquinaria de la plataforma está inactiva durante la mayor parte de su vida útil y, debido a este requisito de servicio intermitente, los engranajes y las transmisiones se diseñan normalmente con una calificación limitada de media a una hora. A pesar de largos períodos de inactividad, a menudo en condiciones climáticas severas, la maquinaria debe operar inmediatamente, cuando sea necesario. El mantenimiento no puede eliminarse por completo y la verificación de rutina debe definirse de forma planificada.\n¿Cuál de los siguientes procedimientos implica una acción correspondiente al mantenimiento preventivo?:",
+    "s": "La mayor parte de la maquinaria de la plataforma está inactiva durante la mayor parte de su vida útil y, debido a este requisito de servicio intermitente, los engranajes y las transmisiones se diseñan normalmente con una calificación limitada de media a una hora. A pesar de largos períodos de inactividad, a menudo en condiciones climáticas severas, la maquinaria debe operar inmediatamente, cuando sea necesario. El mantenimiento no puede eliminarse por completo y la verificación de rutina debe definirse de forma planificada.\n¿Cuál de los siguientes procedimientos implica una acción correspondiente al mantenimiento preventivo?",
     "o": [
       "Realizar el engrase manual del barbotín del cabrestante.",
       "Ejecutar la Limpieza de los molinetes con paños humedecidos.",
@@ -1400,9 +1468,11 @@
     "a": "mantenimiento",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-29.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-29.webp"
+    ],
     "v": "ok",
-    "s": "La característica del mantenimiento preventivo es: Planificar los trabajos con organización y rentabilidad de los materiales y medios humanos disponibles, tendiendo a reducir el número de averías, emergencias y posibles siniestros, alargando la vida útil de la maquinaria. El conocimiento y previsión de los gastos de mantenimiento (presupuesto), permite un control estricto de los repuestos. Existen defectos en la máquina que únicamente se detectan durante el proceso de operación como desequilibrios, ruidos, vibraciones, resonancias. Durante la para de la nave, a ¿cuál de las siguientes afirmaciones se asocian los costos elevados del mantenimiento por lo indicado en el acápite anterior?:",
+    "s": "La característica del mantenimiento preventivo es: Planificar los trabajos con organización y rentabilidad de los materiales y medios humanos disponibles, tendiendo a reducir el número de averías, emergencias y posibles siniestros, alargando la vida útil de la maquinaria. El conocimiento y previsión de los gastos de mantenimiento (presupuesto), permite un control estricto de los repuestos. Existen defectos en la máquina que únicamente se detectan durante el proceso de operación como desequilibrios, ruidos, vibraciones, resonancias.\nDurante la para de la nave, a ¿cuál de las siguientes afirmaciones se asocian los costos elevados del mantenimiento por lo indicado en el acápite anterior?",
     "o": [
       "En ocasiones la revisión resulta totalmente estéril, ya que no se encuentran anomalías.",
       "Para atender las revisiones y reparaciones es innecesario una gran cantidad de repuestos y materiales.",
@@ -1417,9 +1487,11 @@
     "a": "mantenimiento",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-30.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-30.webp"
+    ],
     "v": "ok",
-    "s": "En el sistema hidráulico para la operación de los cabrestantes, que realiza la operación de fondeo de la nave, existen dos bombas hidráulicas una para cada cabrestante que operan cada una con el motor hidráulico que va a operar el cabrestante de babor o estribor. Estando la línea de fondeo con el ancla de estribor en el agua falla la bomba hidráulica, no logrando levantar la línea con ancla, impidiendo continuar viaje. ¿Cómo resuelve la situación?:",
+    "s": "En el sistema hidráulico para la operación de los cabrestantes, que realiza la operación de fondeo de la nave, existen dos bombas hidráulicas una para cada cabrestante que operan cada una con el motor hidráulico que va a operar el cabrestante de babor o estribor. Estando la línea de fondeo con el ancla de estribor en el agua falla la bomba hidráulica, no logrando levantar la línea con ancla, impidiendo continuar viaje. ¿Cómo resuelve la situación?",
     "o": [
       "Emplea el cabrestante de babor para subir la línea de fondeo de estribor para detener la nave.",
       "Alinea los circuitos hidráulicos usando la bomba de babor con el cabrestante de estribor.",
@@ -1434,9 +1506,11 @@
     "a": "seguridad",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-31.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-31.webp"
+    ],
     "v": "ok",
-    "s": "Abandonar la embarcación es una última decisión que debe meditarse mientras quede esperanza de que la embarcación siga a flote. Algunos abandonos pueden ser muy precipitados, en plena noche y con mal tiempo. Es necesario estar preparado, física y anímicamente, así como entrenar a la tripulación para esa desagradable eventualidad.\nCon respecto al zafarrancho de abandono en altamar, ¿Cuál de los siguientes procedimientos está en lo correcto?:",
+    "s": "Abandonar la embarcación es una última decisión que debe meditarse mientras quede esperanza de que la embarcación siga a flote. Algunos abandonos pueden ser muy precipitados, en plena noche y con mal tiempo. Es necesario estar preparado, física y anímicamente, así como entrenar a la tripulación para esa desagradable eventualidad.\nCon respecto al zafarrancho de abandono en altamar, ¿Cuál de los siguientes procedimientos está en lo correcto?",
     "o": [
       "Al saltar al agua, hágalo tomándose ambas rodillas.",
       "Esperar la orden de abandono que la dará el oficial de guardia.",
@@ -1451,10 +1525,17 @@
     "a": "seguridad",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-32.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-32.webp"
+    ],
     "v": "ok",
-    "s": "Referentes a inspecciones y pruebas que se deben realizar según SOLAS establece en capítulo III regulación 20 referentes a los motores de propulsión de los botes salvavidas se deben probar al menos por 3 minutos a temperatura ambiente y se deben hacer partir y probar andando. Durante este periodo de tiempo se debe inspeccionar y revisar que el motor engrane bien en la caja de engranajes y verificar que la hélice gire libremente. ¿Cada cuánto tiempo SOLAS define se debe realizar esta prueba e inspección?:",
-    "o": ["Semestralmente.", "Quincenalmente.", "Semanalmente.", "Mensualmente."]
+    "s": "Referentes a inspecciones y pruebas que se deben realizar según SOLAS establece en capítulo III regulación 20 referentes a los motores de propulsión de los botes salvavidas se deben probar al menos por 3 minutos a temperatura ambiente y se deben hacer partir y probar andando. Durante este periodo de tiempo se debe inspeccionar y revisar que el motor engrane bien en la caja de engranajes y verificar que la hélice gire libremente. ¿Cada cuánto tiempo SOLAS define se debe realizar esta prueba e inspección?",
+    "o": [
+      "Semestralmente.",
+      "Quincenalmente.",
+      "Semanalmente.",
+      "Mensualmente."
+    ]
   },
   {
     "id": "ttn-2018-33",
@@ -1463,9 +1544,11 @@
     "a": "seguridad",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-33.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-33.webp"
+    ],
     "v": "ok",
-    "s": "La legislación exige que el capitán de un buque facilite medios seguros para embarcar y desembarcar a aquellas personas que desarrollen a bordo actividades autorizadas. ¿Qué afirmación de las siguientes está en lo correcto al momento de embarcar desde el muelle o desde otro buque?:",
+    "s": "La legislación exige que el capitán de un buque facilite medios seguros para embarcar y desembarcar a aquellas personas que desarrollen a bordo actividades autorizadas. ¿Qué afirmación de las siguientes está en lo correcto al momento de embarcar desde el muelle o desde otro buque?",
     "o": [
       "Si no existe otra opción use la escala de cuerda.",
       "Aprovechar el movimiento del buque para embarcar.",
@@ -1492,10 +1575,17 @@
     "a": "seguridad",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-35.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-35.webp"
+    ],
     "v": "corregida",
-    "s": "La clasificación y asignación de las mercancías peligrosas a una de las 9 clases para su transporte deberá ser realizada por el embarcador o consignatario de las mismas, o por la autoridad competente de cada país, cuando así lo especifique el Código IMDG.\n¿A qué clase corresponden los venenos o sustancias tóxicas y sustancias infecciosas se definen, según IMDG?:",
-    "o": ["Clase 4.", "Clase 6.", "Clase 7.", "Clase 9."],
+    "s": "La clasificación y asignación de las mercancías peligrosas a una de las 9 clases para su transporte deberá ser realizada por el embarcador o consignatario de las mismas, o por la autoridad competente de cada país, cuando así lo especifique el Código IMDG.\n¿A qué clase corresponden los venenos o sustancias tóxicas y sustancias infecciosas se definen, según IMDG?",
+    "o": [
+      "Clase 4.",
+      "Clase 6.",
+      "Clase 7.",
+      "Clase 9."
+    ],
     "obs": "DeProfe cambió esta respuesta: según el Código IMDG, la Clase 6 corresponde a sustancias tóxicas e infecciosas (venenos), mientras que la Clase 7 corresponde a materiales radiactivos, por lo que la alternativa correcta es B, no la C de la planilla oficial."
   },
   {
@@ -1505,9 +1595,11 @@
     "a": "seguridad",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-36.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-36.webp"
+    ],
     "v": "ok",
-    "s": "En el Código IMDG, (Código Marítimo Internacional de Mercancías Peligrosas) se ha considerado necesario clasificar las mercancías peligrosas en diferentes clases, definir las características y propiedades de las sustancias, las materias y los objetos que deben ser incluidos en cada clase o división.\nLas sustancias (comprendidas las mezclas y soluciones) y los objetos sujetos a lo dispuesto en el Código IMDG se adscriben a una de las clases del 1 al 9 según el riesgo o el más predominante de los riesgos que presenten.\n¿Una sustancia Clase 4, corresponde a?:",
+    "s": "En el Código IMDG, (Código Marítimo Internacional de Mercancías Peligrosas) se ha considerado necesario clasificar las mercancías peligrosas en diferentes clases, definir las características y propiedades de las sustancias, las materias y los objetos que deben ser incluidos en cada clase o división.\nLas sustancias (comprendidas las mezclas y soluciones) y los objetos sujetos a lo dispuesto en el Código IMDG se adscriben a una de las clases del 1 al 9 según el riesgo o el más predominante de los riesgos que presenten.\n¿Una sustancia Clase 4, corresponde a?",
     "o": [
       "Alcoholes y Gases.",
       "Sólidos inflamables.",
@@ -1522,10 +1614,17 @@
     "a": "seguridad",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-37.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-37.webp"
+    ],
     "v": "ok",
-    "s": "Toda la persona empleada o contratada a bordo de un buque de navegación marítima, debe saber actuar en caso de que se detecte fuego o humo, o bien, suene la alarma de incendio. En caso de declararse a bordo un incendio clase B, ¿con que método de extinción debería ser controlado?:",
-    "o": ["Enfriamiento.", "Segregación.", "Sofocación.", "Inhibición."]
+    "s": "Toda la persona empleada o contratada a bordo de un buque de navegación marítima, debe saber actuar en caso de que se detecte fuego o humo, o bien, suene la alarma de incendio. En caso de declararse a bordo un incendio clase B, ¿con que método de extinción debería ser controlado?",
+    "o": [
+      "Enfriamiento.",
+      "Segregación.",
+      "Sofocación.",
+      "Inhibición."
+    ]
   },
   {
     "id": "ttn-2018-38",
@@ -1551,10 +1650,17 @@
     "a": "seguridad",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-39.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-39.webp"
+    ],
     "v": "ok",
-    "s": "Para dar cumplimiento a regulaciones SOLAS en cada nave se deben efectuar zafarranchos de incendio y abandono, con la intención de probar los mecanismos de arriado e izado (pescantes). Indique, ¿cada cuánto tiempo de intervalo a lo menos SOLAS define que los botes salvavidas se deben maniobrar en el agua?:",
-    "o": ["Cada mes.", "Semestralmente.", "Cada dos meses.", "Cada tres meses."]
+    "s": "Para dar cumplimiento a regulaciones SOLAS en cada nave se deben efectuar zafarranchos de incendio y abandono, con la intención de probar los mecanismos de arriado e izado (pescantes). Indique, ¿cada cuánto tiempo de intervalo a lo menos SOLAS define que los botes salvavidas se deben maniobrar en el agua?",
+    "o": [
+      "Cada mes.",
+      "Semestralmente.",
+      "Cada dos meses.",
+      "Cada tres meses."
+    ]
   },
   {
     "id": "ttn-2018-40",
@@ -1580,9 +1686,11 @@
     "a": "seguridad",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-41.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-41.webp"
+    ],
     "v": "ok",
-    "s": "Un paro cardiorrespiratorio es la repentina detención de la respiración y del latido cardíaco en un individuo. En la primera etapa de la atención de un paro cardiorrespiratorio, ¿Qué cosa es necesaria hacer?:",
+    "s": "Un paro cardiorrespiratorio es la repentina detención de la respiración y del latido cardíaco en un individuo. En la primera etapa de la atención de un paro cardiorrespiratorio, ¿Qué cosa es necesaria hacer?",
     "o": [
       "No reposicionar la cabeza.",
       "Utilizar respiración boca a boca.",
@@ -1614,14 +1722,16 @@
     "a": "seguridad",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-43.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-43.webp"
+    ],
     "v": "ok",
-    "s": "La hipotermia es el descenso de la temperatura del cuerpo por debajo de lo normal. La temperatura corporal oscila entre 36,8°C y 37°C. ¿Cuál de los siguientes procedimientos es correcto en el caso de la hipotermia?:",
+    "s": "La hipotermia es el descenso de la temperatura del cuerpo por debajo de lo normal. La temperatura corporal oscila entre 36,8°C y 37°C. ¿Cuál de los siguientes procedimientos es correcto en el caso de la hipotermia?",
     "o": [
       "Poner al paciente en una ducha caliente.",
       "Se debe acostar a la persona en una cama temperatura ambiente.",
       "El paciente debe permanecer en el agua hasta que se sienta caliente.",
-      ") Sumergir a la persona en agua tibia que tenga 28° C aproximadamente."
+      "Sumergir a la persona en agua tibia que tenga 28° C aproximadamente."
     ]
   },
   {
@@ -1631,9 +1741,11 @@
     "a": "seguridad",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-44.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-44.webp"
+    ],
     "v": "corregida",
-    "s": "Sobre inmovilización y traslado del lesionado desde el lugar del accidente a la enfermería o a un centro de salud apropiado. En el caso del traslado de un lesionado a la columna ¿Cuál de las siguientes opciones está en lo correcto?:",
+    "s": "Sobre inmovilización y traslado del lesionado desde el lugar del accidente a la enfermería o a un centro de salud apropiado. En el caso del traslado de un lesionado a la columna ¿Cuál de las siguientes opciones está en lo correcto?",
     "o": [
       "Utilizar correas para inmovilizar y trasladar por 4 personas a lo menos.",
       "Utilizar el levantamiento y trasladar por una sola persona a lo menos.",
@@ -1649,9 +1761,11 @@
     "a": "seguridad",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2018-45.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2018-45.webp"
+    ],
     "v": "ok",
-    "s": "Muchas personas enfrentadas a una situación de emergencia, lo hacen precipitadamente y en forma desorganizada, lo que explica que sucedan accidentes a bordo, los que pueden ser leves o graves y estos últimos conllevan a hacer uso del conocimiento sobre inmovilización y traslado del lesionado desde el lugar del accidente a la enfermería o a un centro de salud apropiado. ¿El efectuar un correcto traslado del paciente permitirá?:",
+    "s": "Muchas personas enfrentadas a una situación de emergencia, lo hacen precipitadamente y en forma desorganizada, lo que explica que sucedan accidentes a bordo, los que pueden ser leves o graves y estos últimos conllevan a hacer uso del conocimiento sobre inmovilización y traslado del lesionado desde el lugar del accidente a la enfermería o a un centro de salud apropiado. ¿El efectuar un correcto traslado del paciente permitirá?",
     "o": [
       "Evitar el agravamiento de las heridas.",
       "Obtener datos como el ritmo cardiaco.",
@@ -2161,14 +2275,16 @@
     "a": "comunicaciones",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2019-17.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2019-17.webp"
+    ],
     "v": "ok",
     "s": "Para mejorar las comunicaciones marítimas la Organización Marítima Internacional (OMI) normalizó frases que se utilizan en diferentes contextos. De acuerdo con lo anterior, ¿cuál de las siguientes frases es utilizada para la comunicación al interior de una embarcación?",
     "o": [
-      "Transit will begin at... UTC El tránsito comenzará a las... horas UTC. →",
-      "The assistance required El tipo de asistencia requerida. →",
-      "Hard-a-port/starboard Todo a babor/estribor. →",
-      "Meet her Venir aquí. →"
+      "Transit will begin at... UTC → El tránsito comenzará a las... horas UTC.",
+      "The assistance required → El tipo de asistencia requerida.",
+      "Hard-a-port/starboard → Todo a babor/estribor.",
+      "Meet her → Venir aquí."
     ]
   },
   {
@@ -3132,14 +3248,16 @@
     "a": "comunicaciones",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2020-17.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2020-17.webp"
+    ],
     "v": "ok",
     "s": "Para mejorar las comunicaciones marítimas la Organización Marítima Internacional (OMI) normalizó frases que se utilizan en diferentes contextos. De acuerdo con lo anterior, ¿cuál de las siguientes frases es utilizada para la comunicación al interior de una embarcación?",
     "o": [
-      "Transit will begin at... UTC El tránsito comenzará a las... horas UTC. →",
-      "The assistance required El tipo de asistencia requerida. →",
-      "Hard-a-port/starboard Todo a babor/estribor. →",
-      "Meet her Venir aquí. →"
+      "Transit will begin at... UTC → El tránsito comenzará a las... horas UTC.",
+      "The assistance required → El tipo de asistencia requerida.",
+      "Hard-a-port/starboard → Todo a babor/estribor.",
+      "Meet her → Venir aquí."
     ]
   },
   {
@@ -3345,9 +3463,11 @@
     "a": "maniobra",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2020-30.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2020-30.webp"
+    ],
     "v": "ok",
-    "s": "El moderno granelero Sabrina, de tamaño Handymax.\nLas grúas que posee la embarcación de la foto anterior son utilizadas para cargar grandes equipos de variadas dimensiones y pesos. Este tipo de grúas son inspeccionadas por la AAMM y la Sociedad de Clasificación.\nConsiderando lo anterior, ¿qué determina el rocking test en las grúas electrohidráulicas de una nave?",
+    "s": "Las grúas que posee la embarcación de la foto anterior son utilizadas para cargar grandes equipos de variadas dimensiones y pesos. Este tipo de grúas son inspeccionadas por la AAMM y la Sociedad de Clasificación.\nConsiderando lo anterior, ¿qué determina el rocking test en las grúas electrohidráulicas de una nave?",
     "o": [
       "El desgaste de la corona de giro.",
       "El máximo ángulo de ronza de la grúa.",
@@ -3355,7 +3475,9 @@
       "El desgaste de las catalinas porta alambres."
     ],
     "pre": "Observe la siguiente imagen y responda.",
-    "ie": ["/ecep/eb-tripulante-naves-mercantes-tp/f/2020-30.webp"]
+    "ie": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/f/2020-30.webp"
+    ]
   },
   {
     "id": "ttn-2020-31",
@@ -3848,14 +3970,16 @@
     "a": "comunicaciones",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-tripulante-naves-mercantes-tp/q/2021-01.webp"],
+    "img": [
+      "/ecep/eb-tripulante-naves-mercantes-tp/q/2021-01.webp"
+    ],
     "v": "ok",
     "s": "Para mejorar las comunicaciones marítimas la Organización Marítima Internacional (OMI) normalizó frases que se utilizan en diferentes contextos. De acuerdo con lo anterior, ¿cuál de las siguientes frases es utilizada para la comunicación al interior de una embarcación?",
     "o": [
-      "Transit will begin at... UTC El tránsito comenzará a las... horas UTC. →",
-      "The assistance required El tipo de asistencia requerida. →",
-      "Hard-a-port/starboard Todo a babor/estribor. →",
-      "Meet her Venir aquí. →"
+      "Transit will begin at... UTC → El tránsito comenzará a las... horas UTC.",
+      "The assistance required → El tipo de asistencia requerida.",
+      "Hard-a-port/starboard → Todo a babor/estribor.",
+      "Meet her → Venir aquí."
     ]
   },
   {

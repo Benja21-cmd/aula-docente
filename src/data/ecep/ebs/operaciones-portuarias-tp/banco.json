@@ -590,11 +590,19 @@
     "n": 35,
     "a": "seguridad-prevencion",
     "m": "t",
-    "c": 2,
-    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2017-35.webp"],
+    "c": 1,
+    "img": [
+      "/ecep/eb-operaciones-portuarias-tp/q/2017-35.webp"
+    ],
     "v": "ok",
     "s": "El Código Internacional para la Protección de los Buques y de las Instalaciones Portuarias (Código ISPS) describe niveles de seguridad para las instalaciones.\n\nAl respecto, ¿cuántos niveles son establecidos en el código ISPS?",
-    "o": ["Dos niveles.", "Tres niveles.", "Cuatro niveles.", "Cinco niveles."]
+    "o": [
+      "Dos niveles.",
+      "Tres niveles.",
+      "Cuatro niveles.",
+      "Cinco niveles."
+    ],
+    "obs": "DeProfe cambió esta respuesta: el Código ISPS establece tres niveles de seguridad (nivel 1 normal, nivel 2 medio y nivel 3 alto), por lo que la alternativa correcta es la B, no la C de la planilla oficial."
   },
   {
     "id": "top-2017-36",
@@ -2370,8 +2378,10 @@
     "n": 19,
     "a": "documentacion-aduanera",
     "m": "t",
-    "c": 1,
-    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2019-19.webp"],
+    "c": 2,
+    "img": [
+      "/ecep/eb-operaciones-portuarias-tp/q/2019-19.webp"
+    ],
     "v": "ok",
     "s": "Dentro de las obligaciones que tiene el capitán de una nave, se encuentra el hacer entrega de diversos documentos al Servicio Nacional de Aduana al momento de la recalada de la nave en el primer puerto.\nEn este contexto y considerando la Ordenanza de Aduanas, ¿qué documento debe presentar el capitán y qué información debe tener para cumplir con lo estipulado en dicha normativa?",
     "o": [
@@ -2379,7 +2389,8 @@
       "Guía Courier, con la relación completa de los bultos de cualquier clase que se desembarcarán con exclusión de artículos personales de la tripulación.",
       "Manifiesto de carga, con la relación completa de los bultos de cualquier clase a bordo de la nave, con exclusión de artículos postales y los efectos personales de tripulantes y pasajeros.",
       "Guía de Navegación, con la relación completa de los bultos incluidos los efectos personales de tripulantes y pasajeros, y la relación de incidentes de la carga."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: el documento que el capitán entrega a Aduana al recalar es el manifiesto de carga, que relaciona los bultos a bordo con exclusión de artículos postales y efectos personales de tripulantes y pasajeros (Ordenanza de Aduanas); la Guía Courier no es el documento exigido al capitán, por lo que la alternativa correcta es la C, no la B de la planilla oficial."
   },
   {
     "id": "top-2019-20",
@@ -2698,9 +2709,11 @@
     "a": "documentacion-aduanera",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-operaciones-portuarias-tp/q/2019-37.webp"],
+    "img": [
+      "/ecep/eb-operaciones-portuarias-tp/q/2019-37.webp"
+    ],
     "v": "ok",
-    "s": "La normativa aduanera indica expresamente las atribuciones que tiene un despachador cuando se encuentra trabajando con mercancía cuyas características resultan determinantes para fijar los impuestos con que se grava. Conforme a lo expuesto, ¿qué acción está facultado a realizar para resolver el problema que presenta la operación?",
+    "s": "Usted como despachador de mercancías debe elaborar una declaración precisa que refleje el contenido de la carga. Sin embargo, los documentos que ha recibido para sustentar su declaración no la describen detalladamente.\nLa normativa aduanera indica expresamente las atribuciones que tiene un despachador cuando se encuentra trabajando con mercancía cuyas características resultan determinantes para fijar los impuestos con que se grava. Conforme a lo expuesto, ¿qué acción está facultado a realizar para resolver el problema que presenta la operación?",
     "o": [
       "Alterar la presentación de la mercancía.",
       "Emitir una declaración de la mercancía.",

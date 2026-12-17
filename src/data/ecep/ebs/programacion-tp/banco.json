@@ -430,10 +430,17 @@
     "a": "algoritmos-poo",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-programacion-tp/q/2017-28.webp"],
+    "img": [
+      "/ecep/eb-programacion-tp/q/2017-28.webp"
+    ],
     "v": "ok",
-    "s": "Observe las siguientes tablas que hacen referencia a una programación orientada a objetos (POO) y responda.\nTabla 1 string nombre;\n-string apellido;\n-int edad;\n\n+Persona(string n,string a,int e);\n+hablar();\n+caminar();\n+corer();\nTabla 2\n-string nombre= “ “\n-string apellido= “ “\n-int edad= nn\n\n+Persona(string n,string a,int e);\n+hablar();\n+caminar();\n+corer();\n¿Cuál es la asociación para la tabla 1 y 2, respectivamente?",
-    "o": ["Objeto – Clase", "Clase – Objeto", "Atributo – Clase", "Clase – Atributo"]
+    "s": "Observe las siguientes tablas que hacen referencia a una programación orientada a objetos (POO) y responda.\n<t># Tabla 1 | Tabla 2</t>\n<t>string nombre; | -string nombre= “ “</t>\n<t>-string apellido; | -string apellido= “ “</t>\n<t>-int edad; | -int edad= nn</t>\n<t>+Persona(string n,string a,int e); | +Persona(string n,string a,int e);</t>\n<t>+hablar(); | +hablar();</t>\n<t>+caminar(); | +caminar();</t>\n<t>+corer(); | +corer();</t>\n¿Cuál es la asociación para la tabla 1 y 2, respectivamente?",
+    "o": [
+      "Objeto – Clase",
+      "Clase – Objeto",
+      "Atributo – Clase",
+      "Clase – Atributo"
+    ]
   },
   {
     "id": "tpr-2017-29",
@@ -1583,9 +1590,11 @@
     "y": 2018,
     "n": 46,
     "a": "algoritmos-poo",
-    "m": "h",
+    "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-programacion-tp/q/2018-46.webp"],
+    "img": [
+      "/ecep/eb-programacion-tp/q/2018-46.webp"
+    ],
     "s": "Una buena disposición de residuos busca ser amigable con el medioambiente y evitar un impacto negativo inmediato o en el largo plazo. Considerando lo anterior, ¿cuál es el orden correcto en el proceso de disposición de residuos?",
     "o": [
       "Prevención en la generación–reutilización–reciclaje–eliminación.",
@@ -1593,7 +1602,6 @@
       "Prevención en la generación–eliminación–reciclaje–reutilización.",
       "Prevención en la generación–reciclaje–reutilización–eliminación."
     ],
-    "ie": ["/ecep/eb-programacion-tp/f/2018-46.webp"],
     "v": "ok"
   },
   {
@@ -2843,12 +2851,18 @@
     "y": 2020,
     "n": 15,
     "a": "algoritmos-poo",
-    "m": "h",
+    "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-programacion-tp/q/2020-15.webp"],
-    "s": "Las tablas se encuentran relacionadas entre sí, pudiendo con ello saber qué productos han sido vendidos, a un cliente específico, por cada empleado. Las claves utilizadas en cada tabla corresponden a: rut_empleado, rut_cliente, cod_producto, cod_producto_vendido, encontrándose esta última conformada por el rut del empleado.\nConforme a lo anterior, ¿a qué tipo de clave corresponde cod_producto_vendido?",
-    "o": ["Superclave.", "Clave foránea.", "Clave primaria.", "Clave candidata."],
-    "ie": ["/ecep/eb-programacion-tp/f/2020-15.webp"],
+    "img": [
+      "/ecep/eb-programacion-tp/q/2020-15.webp"
+    ],
+    "s": "En la construcción de una base de datos existen las siguientes tablas:\n• Empleados\n• Clientes\n• Productos\n• Productos vendidos\nLas tablas se encuentran relacionadas entre sí, pudiendo con ello saber qué productos han sido vendidos, a un cliente específico, por cada empleado. Las claves utilizadas en cada tabla corresponden a: rut_empleado, rut_cliente, cod_producto, cod_producto_vendido, encontrándose esta última conformada por el rut del empleado.\nConforme a lo anterior, ¿a qué tipo de clave corresponde cod_producto_vendido?",
+    "o": [
+      "Superclave.",
+      "Clave foránea.",
+      "Clave primaria.",
+      "Clave candidata."
+    ],
     "v": "ok"
   },
   {
@@ -3283,18 +3297,18 @@
     "y": 2020,
     "n": 44,
     "a": "algoritmos-poo",
-    "m": "h",
+    "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-programacion-tp/q/2020-44.webp"],
-    "pre": "Una usuaria, que trabaja desde un equipo en su hogar, se comunica con la mesa de ayuda de su empresa para instalar Project de OFFICE y otros aplicativos adicionales. El técnico le solicita que active una sesión de asistencia remota de Windows 7, a través de un archivo de invitación. Para ello, pide a la usuaria que:",
-    "s": "Cuando el técnico intenta abrir el archivo para establecer la conexión con el equipo remoto, no logra establecer la comunicación.\nConsiderando estos antecedentes, ¿qué motivo puede estar impidiendo establecer la conexión?",
+    "img": [
+      "/ecep/eb-programacion-tp/q/2020-44.webp"
+    ],
+    "s": "Una usuaria, que trabaja desde un equipo en su hogar, se comunica con la mesa de ayuda de su empresa para instalar Project de OFFICE y otros aplicativos adicionales. El técnico le solicita que active una sesión de asistencia remota de Windows 7, a través de un archivo de invitación. Para ello, pide a la usuaria que:\n• Abra la asistencia remota del sistema operativo.\n• Seleccione Invitar a una persona de confianza para ayudarle.\n• Escoger Guardar esta invitación como un archivo.\n• Enviar este archivo adjunto por correo electrónico al técnico.\nCuando el técnico intenta abrir el archivo para establecer la conexión con el equipo remoto, no logra establecer la comunicación.\nConsiderando estos antecedentes, ¿qué motivo puede estar impidiendo establecer la conexión?",
     "o": [
       "Los equipos no están en la misma red.",
       "El archivo no cuenta con una clave de acceso.",
       "El protocolo de conexión utilizado es insuficiente.",
       "La asistencia remota no permite acceso completo al ordenador."
     ],
-    "ie": ["/ecep/eb-programacion-tp/f/2020-44.webp"],
     "v": "ok"
   },
   {
@@ -3489,9 +3503,16 @@
     "a": "algoritmos-poo",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-programacion-tp/q/2020-56.webp"],
-    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
-    "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
+    "img": [
+      "/ecep/eb-programacion-tp/q/2020-56.webp"
+    ],
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico</u>.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": [
+      "A la actitud.",
+      "A la destreza.",
+      "A la habilidad.",
+      "Al conocimiento."
+    ],
     "v": "ok"
   },
   {
@@ -3883,9 +3904,16 @@
     "a": "algoritmos-poo",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-programacion-tp/q/2021-56.webp"],
-    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
-    "o": ["Ala actitud.", "Ala destreza.", "Ala habilidad.", "Al conocimiento."],
+    "img": [
+      "/ecep/eb-programacion-tp/q/2021-56.webp"
+    ],
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico</u>.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": [
+      "A la actitud.",
+      "A la destreza.",
+      "A la habilidad.",
+      "Al conocimiento."
+    ],
     "v": "ok"
   },
   {
@@ -3986,9 +4014,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-programacion-tp/q/2022-04.webp"],
+    "img": [
+      "/ecep/eb-programacion-tp/q/2022-04.webp"
+    ],
     "s": "Un docente solicita a sus estudiantes que en duplas elaboren un diagrama Entidad-Relación (ERD).\n¿Qué software permite cumplir con este requerimiento?",
-    "o": ["Pencil2DG3).", "Jamboardú).", "Lucidchartú).", "Microsoft Projectí)."],
+    "o": [
+      "Pencil2D ®.",
+      "Jamboard ®.",
+      "Lucidchart ®.",
+      "Microsoft Project ®."
+    ],
     "v": "ok"
   },
   {
@@ -3998,9 +4033,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-programacion-tp/q/2022-05.webp"],
+    "img": [
+      "/ecep/eb-programacion-tp/q/2022-05.webp"
+    ],
     "s": "Un docente solicita a sus estudiantes levantar información sobre los lenguajes de programación más populares en la actualidad. Para esto, deberán realizar una encuesta online.\n¿Cuál de las siguientes herramientas permite a los estudiantes crear formularios para realizar la encuesta en formato online?",
-    "o": ["Smartdraw().", "Visual Studio().", "Google Forms).", "Google Sheetsíú)."],
+    "o": [
+      "Smartdraw ®.",
+      "Visual Studio ®.",
+      "Google Forms ®.",
+      "Google Sheets ®."
+    ],
     "v": "ok"
   },
   {
@@ -4156,11 +4198,20 @@
     "a": "algoritmos-poo",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-programacion-tp/q/2022-16.webp"],
-    "pre": "Observe el siguiente elemento utilizado en diagramación UML:\n>",
+    "img": [
+      "/ecep/eb-programacion-tp/q/2022-16.webp"
+    ],
+    "pre": "Observe el siguiente elemento utilizado en diagramación UML:",
     "s": "¿Qué vínculo de dependencia señala el conector anterior?",
-    "o": ["Herencia.", "Realización.", "Asociación simple.", "Asociación navegable."],
-    "ie": ["/ecep/eb-programacion-tp/f/2022-16.webp"],
+    "o": [
+      "Herencia.",
+      "Realización.",
+      "Asociación simple.",
+      "Asociación navegable."
+    ],
+    "ie": [
+      "/ecep/eb-programacion-tp/f/2022-16.webp"
+    ],
     "v": "ok"
   },
   {
@@ -4597,9 +4648,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-programacion-tp/q/2023-04.webp"],
+    "img": [
+      "/ecep/eb-programacion-tp/q/2023-04.webp"
+    ],
     "s": "Un docente solicita a sus estudiantes que en duplas elaboren un diagrama Entidad-Relación (ERD). ¿Qué software permite cumplir con este requerimiento?",
-    "o": ["Pencil2DG3).", "Jamboardú).", "Lucidchartú).", "Microsoft Projectí)."],
+    "o": [
+      "Pencil2D ®.",
+      "Jamboard ®.",
+      "Lucidchart ®.",
+      "Microsoft Project ®."
+    ],
     "v": "ok"
   },
   {
@@ -4609,9 +4667,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-programacion-tp/q/2023-05.webp"],
+    "img": [
+      "/ecep/eb-programacion-tp/q/2023-05.webp"
+    ],
     "s": "Un docente solicita a sus estudiantes levantar información sobre los lenguajes de programación más populares en la actualidad. Para esto, deberán realizar una encuesta online.\n¿Cuál de las siguientes herramientas permite a los estudiantes crear formularios para realizar la encuesta en formato online?",
-    "o": ["Smartdraw().", "Visual Studio().", "Google Forms).", "Google Sheetsíú)."],
+    "o": [
+      "Smartdraw ®.",
+      "Visual Studio ®.",
+      "Google Forms ®.",
+      "Google Sheets ®."
+    ],
     "v": "ok"
   },
   {
@@ -4767,11 +4832,20 @@
     "a": "algoritmos-poo",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-programacion-tp/q/2023-16.webp"],
-    "pre": "Observe el siguiente elemento utilizado en diagramación UML:\n>",
+    "img": [
+      "/ecep/eb-programacion-tp/q/2023-16.webp"
+    ],
+    "pre": "Observe el siguiente elemento utilizado en diagramación UML:",
     "s": "¿Qué vínculo de dependencia señala el conector anterior?",
-    "o": ["Herencia.", "Realización.", "Asociación simple.", "Asociación navegable."],
-    "ie": ["/ecep/eb-programacion-tp/f/2023-16.webp"],
+    "o": [
+      "Herencia.",
+      "Realización.",
+      "Asociación simple.",
+      "Asociación navegable."
+    ],
+    "ie": [
+      "/ecep/eb-programacion-tp/f/2023-16.webp"
+    ],
     "v": "ok"
   },
   {
@@ -5341,12 +5415,18 @@
     "y": 2024,
     "n": 15,
     "a": "ensenanza",
-    "m": "h",
+    "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-programacion-tp/q/2024-15.webp"],
-    "s": "Etapa N°2 – Registrar todos los datos en la base de datos.\n¿Qué instrumento de evaluación corresponde utilizar para evaluar el proceso seguido por sus estudiantes en la actividad presentada?",
-    "o": ["Portafolio.", "Pauta de cotejo.", "Rúbrica analítica.", "Escala de apreciación."],
-    "ie": ["/ecep/eb-programacion-tp/f/2024-15.webp"],
+    "img": [
+      "/ecep/eb-programacion-tp/q/2024-15.webp"
+    ],
+    "s": "Un docente de la especialidad prepara una evaluación en la cual sus estudiantes deberán realizar la siguiente actividad:\nEtapa N°1 – Programar un formulario en lenguaje de programación Java ® que considere los siguientes campos obligatorios:\n• Nombre y apellidos.\n• Email.\n• Contraseña.\nEtapa N°2 – Registrar todos los datos en la base de datos.\n¿Qué instrumento de evaluación corresponde utilizar para evaluar el proceso seguido por sus estudiantes en la actividad presentada?",
+    "o": [
+      "Portafolio.",
+      "Pauta de cotejo.",
+      "Rúbrica analítica.",
+      "Escala de apreciación."
+    ],
     "v": "ok"
   },
   {
@@ -5955,12 +6035,18 @@
     "y": 2024,
     "n": 60,
     "a": "algoritmos-poo",
-    "m": "h",
+    "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-programacion-tp/q/2024-60.webp"],
-    "s": "¿Cuál de los siguientes softwares cumple con el requerimiento?",
-    "o": ["AnyDesk ®.", "Splashtop ®.", "Zoho Assist ®.", "AeroAdmin ®."],
-    "ie": ["/ecep/eb-programacion-tp/f/2024-60.webp"],
+    "img": [
+      "/ecep/eb-programacion-tp/q/2024-60.webp"
+    ],
+    "s": "En una empresa se necesita instalar un software de gestión para la atención remota de clientes. Los requisitos para este software son los siguientes:\n• Control/acceso remoto.\n• Chat en tiempo real.\n• Gestión de tickets de soporte.\n• Impresión remota.\n• Encuestas y comentarios.\n¿Cuál de los siguientes softwares cumple con el requerimiento?",
+    "o": [
+      "AnyDesk ®.",
+      "Splashtop ®.",
+      "Zoho Assist ®.",
+      "AeroAdmin ®."
+    ],
     "v": "ok"
   }
 ]

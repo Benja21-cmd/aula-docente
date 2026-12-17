@@ -174,12 +174,23 @@
     "a": "instalacion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2017-12.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2017-12.webp"
+    ],
     "v": "ok",
-    "s": "Se debe fijar una cañería rígida de gas de diámetro 1 1/2”, en un shaft de un edificio de 22 pisos, que tiene una distancia entre pisos de 2,6 m (medida de eje de losa a eje de losa). La cañería ingresa al shaft a -0,4 m del piso menos uno.\nSegún EL DS N° 66/2007, ¿cuántos soportes de tubería se deben utilizar para fijar la cañería?",
-    "o": ["21", "23", "25", "33"],
+    "s": "Se debe fijar una cañería rígida de gas de diámetro 1 1/2”, en un shaft de un edificio de 22 pisos, que tiene una distancia entre pisos de 2,6 m (medida de eje de losa a eje de losa). La cañería ingresa al shaft a -0,4 m del piso menos uno.\nSegún el DS N° 66/2007, ¿cuántos soportes de tubería se deben utilizar para fijar la cañería?",
+    "o": [
+      "21",
+      "23",
+      "25",
+      "33"
+    ],
     "g": "tis-r2017-12",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tis-2017-13",
@@ -527,14 +538,27 @@
     "a": "instalacion",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2017-34.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2017-34.webp"
+    ],
     "v": "ok",
     "s": "Considerando la información de la placa y lo establecido por el DS N° 66/2007, ¿qué volumen debe tener la habitación?",
-    "o": ["12 m3", "14 m3", "17 m3", "20 m3"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2017-34.webp"],
+    "o": [
+      "12 m³",
+      "14 m³",
+      "17 m³",
+      "20 m³"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2017-34.webp"
+    ],
     "pre": "Se necesita instalar un termo a gas tipo A modelo NEXT EVO OFT 14, que tiene la siguiente placa de especificaciones:",
     "g": "tis-r2017-34",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tis-2017-35",
@@ -543,10 +567,17 @@
     "a": "instalacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2017-35.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2017-35.webp"
+    ],
     "v": "ok",
     "s": "Se requiere instalar una cocina tipo A en un recinto cerrado, donde la suma de las potencias nominales de todos los artefactos de gas instalados es menor a 16 KW.\nConsiderando la información anterior, ¿cuál es el volumen bruto mínimo que debe tener el recinto para instalar dicho artefacto?",
-    "o": ["4 m3", "6 m3", "8 m3", "10 m3"]
+    "o": [
+      "4 m³",
+      "6 m³",
+      "8 m³",
+      "10 m³"
+    ]
   },
   {
     "id": "tis-2017-36",
@@ -1177,9 +1208,11 @@
     "a": "estudio",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2018-16.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2018-16.webp"
+    ],
     "v": "ok",
-    "s": "En el trazado de una red de agua potable alimentada por un MAP, el tramo principal tiene 10 m de longitud y un diámetro de 3/4”. De acuerdo con los cálculos hidráulicos, la velocidad del tramo es de",
+    "s": "En el trazado de una red de agua potable alimentada por un MAP, el tramo principal tiene 10 m de longitud y un diámetro de 3/4”. De acuerdo con los cálculos hidráulicos, la velocidad del tramo es de 3,5 m/seg, lo que no cumple con la normativa.\n¿Qué cambio técnico debe efectuarse para cumplir con la velocidad estipulada en el RIDAA?",
     "o": [
       "Aumentar la presión.",
       "Disminuir la presión.",
@@ -1294,23 +1327,18 @@
     "img": [
       "/ecep/eb-instalaciones-sanitarias-tp/q/2018-23.webp"
     ],
-    "v": "ok",
-    "s": "En los siguientes esquemas de canalizaciones subterráneas longitudinales, A representa la tubería de gas y B representa la tubería de agua potable.",
-    "o": [
-      "De acuerdo con el DS N° 66/2007, ¿cómo se deben colocar las tuberías de gas y agua en una misma",
-      "canalización?",
-      "C",
-      "D"
-    ]
+    "v": "ok"
   },
   {
     "id": "tis-2018-24",
     "y": 2018,
     "n": 24,
     "a": "instalacion",
-    "m": "h",
+    "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2018-24.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2018-24.webp"
+    ],
     "v": "ok",
     "s": "Para soldar una cañería de cobre en una red de agua potable domiciliaria, ¿qué material de aporte corresponde utilizar?",
     "o": [
@@ -1319,9 +1347,12 @@
       "En base a aluminio.",
       "En base a un bajo contenido de carbono."
     ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2018-24.webp"],
     "g": "tis-r2017-23",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tis-2018-25",
@@ -1381,9 +1412,11 @@
     "y": 2018,
     "n": 29,
     "a": "instalacion",
-    "m": "h",
+    "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2018-29.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2018-29.webp"
+    ],
     "v": "ok",
     "s": "Considerando que el tramo de una red de alcantarillado cuenta con una unión domiciliaria ya construida, ¿qué condición se debe cumplir para realizar la segunda prueba hidráulica de hermeticidad?",
     "o": [
@@ -1391,8 +1424,7 @@
       "Se debe realizar despichando una UD definida.",
       "Se debe ejecutar solo a los ramales principales.",
       "Se debe efectuar una vez tapadas las tuberías del tramo."
-    ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2018-29.webp"]
+    ]
   },
   {
     "id": "tis-2018-30",
@@ -1478,14 +1510,27 @@
     "a": "instalacion",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2018-35.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2018-35.webp"
+    ],
     "v": "ok",
     "s": "Considerando la información de la placa y lo establecido por el DS N° 66/2007, ¿qué volumen debe tener la habitación?",
-    "o": ["12 m3", "14 m3", "17 m3", "20 m3"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2018-35.webp"],
+    "o": [
+      "12 m³",
+      "14 m³",
+      "17 m³",
+      "20 m³"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2018-35.webp"
+    ],
     "pre": "Se necesita instalar un termo a gas tipo A modelo NEXT EVO OFT 14, que tiene la siguiente placa de especificaciones:",
     "g": "tis-r2017-34",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tis-2018-36",
@@ -1881,10 +1926,17 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2018-59.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2018-59.webp"
+    ],
     "v": "ok",
-    "s": "Una docente requiere seleccionar una estrategia para enseñar la aplicación de un procedimiento complejo, referido al uso de un equipo eléctrico. Principalmente, espera que sus estudiantes aprendan",
-    "o": ["Texto guía.", "Estudio de casos.", "Demostración guiada.", "Resolución de problemas."]
+    "s": "Una docente requiere seleccionar una estrategia para enseñar la aplicación de un procedimiento complejo, referido al uso de un equipo eléctrico. Principalmente, espera que sus estudiantes aprendan a usar el equipo con especial énfasis en la seguridad propia y de terceros en su operación.\n¿Cuál de las siguientes metodologías permite abordar este aprendizaje de manera <u>más directa</u>?",
+    "o": [
+      "Texto guía.",
+      "Estudio de casos.",
+      "Demostración guiada.",
+      "Resolución de problemas."
+    ]
   },
   {
     "id": "tis-2018-60",
@@ -2033,14 +2085,28 @@
     "a": "estudio",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2019-08.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2019-08.webp"
+    ],
     "v": "ok",
     "s": "Considerando la información del plano anterior, ¿cuánto es el volumen de retiro de excedentes a botadero autorizado?",
-    "o": ["6,4 m3", "8,3 m3", "15,3 m3", "19,9 m3"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2019-08.webp"],
+    "o": [
+      "6,4 m³",
+      "8,3 m³",
+      "15,3 m³",
+      "19,9 m³"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2019-08.webp"
+    ],
     "pre": "Observe el siguiente plano de una red de alcantarillado:",
     "g": "tis-r2019-08",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2019-09",
@@ -2049,13 +2115,26 @@
     "a": "estudio",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2019-09.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2019-09.webp"
+    ],
     "v": "ok",
     "s": "A partir del plano presentado, ¿cuál es el volumen de excavación necesario para la colocación de la tubería?",
-    "o": ["5,61 m3", "5,95 m3", "7,85 m3", "8,33 m3"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2019-09.webp"],
+    "o": [
+      "5,61 m³",
+      "5,95 m³",
+      "7,85 m³",
+      "8,33 m³"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2019-09.webp"
+    ],
     "g": "tis-r2019-09",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tis-2019-10",
@@ -2064,12 +2143,24 @@
     "a": "estudio",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2019-10.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2019-10.webp"
+    ],
     "v": "ok",
     "s": "Se debe realizar la excavación para la instalación de la tubería principal de una instalación de alcantarillado en un terreno que no tiene variaciones de cota (plano). La longitud horizontal del tramo es de 10 m, la profundidad inicial es de 60 cm y el ancho de la excavación es de 60 cm.\nSi se colocará la tubería con la pendiente mínima indicada por el RIDAA, ¿cuánto es el volumen geométrico que se requiere excavar?",
-    "o": ["3,6 m3", "4,5 m3", "8,1 m3", "9,0 m3"],
+    "o": [
+      "3,6 m³",
+      "4,5 m³",
+      "8,1 m³",
+      "9,0 m³"
+    ],
     "g": "tis-r2019-10",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2019-11",
@@ -2207,19 +2298,19 @@
     "y": 2019,
     "n": 19,
     "a": "estudio",
-    "m": "h",
+    "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2019-19.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2019-19.webp"
+    ],
     "v": "ok",
-    "s": "La distancia entre la boca de admisión más lejana de un ramal ventilado y la unión domiciliaria es 15 m.\nSi no hay variaciones importantes en el nivel de terreno natural, ¿qué se debe corregir en el proyecto para que se pueda realizar una descarga gravitacional de acuerdo con la reglamentación vigente?",
+    "s": "Al revisar un proyecto domiciliario de alcantarillado que descargará las aguas servidas a un colector público ubicado a 15 m de la última cámara de inspección y a 1,5 m de profundidad, se verifican las siguientes condiciones:\n<l>La cota del PR ubicado en solera es 100,00 m y está medida sobre el punto de intersección de esta con la unión domiciliaria.</l>\n<l>La cota del nivel de piso terminado de la vivienda es 99,80 m y tiene un solo nivel.</l>\n<l>La altura de la última cámara de inspección es de 120 cm.</l>\n<l>La distancia entre la boca de admisión más lejana de un ramal ventilado y la unión domiciliaria es 15 m.</l>\nSi no hay variaciones importantes en el nivel de terreno natural, ¿qué se debe corregir en el proyecto para que se pueda realizar una descarga gravitacional de acuerdo con la reglamentación vigente?",
     "o": [
       "La cota de las bocas de admisión.",
       "La longitud de la unión domiciliaria.",
       "La altura de la última cámara de inspección.",
       "La distancia entre la última cámara y la boca de admisión más lejana del ramal ventilado."
-    ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2019-19.webp"],
-    "pre": "Al revisar un proyecto domiciliario de alcantarillado que descargará las aguas servidas a un colector público ubicado a 15 m de la última cámara de inspección y a 1,5 m de profundidad, se verifican las siguientes condiciones:\nLa cota del PR ubicado en solera es 100,00 m y está medida sobre el punto de intersección de"
+    ]
   },
   {
     "id": "tis-2019-20",
@@ -2286,17 +2377,23 @@
     "a": "instalacion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2019-23.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2019-23.webp"
+    ],
     "v": "ok",
     "s": "Para soldar una cañería de cobre en una red de agua potable domiciliaria, ¿qué material de aporte corresponde utilizar?",
     "o": [
-      "En base a niquel.",
+      "En base a níquel.",
       "En base a estaño.",
       "En base a aluminio.",
       "En base a un bajo contenido de carbono."
     ],
     "g": "tis-r2017-23",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tis-2019-24",
@@ -2402,19 +2499,28 @@
     "a": "instalacion",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2019-29.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2019-29.webp"
+    ],
     "v": "ok",
-    "s": "Considerando la situación descrita, ¿cómo se podría haber evitado el error en el procedimiento?",
+    "s": "Al medir las concentraciones de inflamabilidad de metano en la red interior de cada departamento, se registran los siguientes resultados que evidencian un error de procedimiento.\n<t>Depto. 1: 5 % LEL | (5 % de inflamabilidad de la mezcla metano-aire). Rango permitido</t>\n<t>Depto. 2: 80 % LEL | (80 % de inflamabilidad de la mezcla metano-aire). Rango cercano a peligroso</t>\n<t>Depto. 3: 100 % LEL | (100 % de inflamabilidad de la mezcla metano-aire). Rango Peligroso</t>\nConsiderando la situación descrita, ¿cómo se podría haber evitado el error en el procedimiento?",
     "o": [
       "Abriendo las llaves en forma simultánea.",
       "Aplicando la misma velocidad de apertura en cada llave.",
       "Siguiendo como orden de apertura Depto.3, Depto.2 y Depto.1.",
       "Abriendo completamente la llave del Depto.1 y parcialmente las llaves de Depto.2 y Depto.3."
     ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2019-29.webp"],
-    "pre": "Durante el procedimiento de gasificación de una red de empalmes de tres departamentos como los que se muestra en la figura, se procede a abrir las llaves de purga de cada recinto en el siguiente orden:\n1. Abrir llave de purga Depto 1.\n2. Abrir llave de purga Depto 2.\n3. Abrir llave de purga Depto 3.",
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2019-29.webp"
+    ],
+    "pre": "Durante el procedimiento de gasificación de una red de empalmes de tres departamentos como los que se muestran en la figura, se procede a abrir las llaves de purga de cada recinto en el siguiente orden:\n1. Abrir llave de purga Depto 1.\n2. Abrir llave de purga Depto 2.\n3. Abrir llave de purga Depto 3.",
     "g": "tis-r2019-29",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2019-30",
@@ -2512,14 +2618,27 @@
     "a": "instalacion",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2019-35.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2019-35.webp"
+    ],
     "v": "ok",
     "s": "Considerando la información de la placa y lo establecido por el DS N° 66/2007, ¿qué volumen debe tener la habitación?",
-    "o": ["12 m3", "14 m3", "17 m3", "20 m3"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2019-35.webp"],
+    "o": [
+      "12 m³",
+      "14 m³",
+      "17 m³",
+      "20 m³"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2019-35.webp"
+    ],
     "pre": "Se necesita instalar un termo a gas tipo A modelo NEXT EVO OFT 14, que tiene la siguiente placa de especificaciones:",
     "g": "tis-r2017-34",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tis-2019-36",
@@ -3034,14 +3153,27 @@
     "a": "estudio",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2020-05.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2020-05.webp"
+    ],
     "v": "ok",
     "s": "En un plano de una red de agua potable, ¿qué representa el símbolo anterior?",
-    "o": ["Registro.", "Tapa gorro.", "Llave de distribución.", "Instalación de calefon."],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2020-05.webp"],
+    "o": [
+      "Registro.",
+      "Tapa gorro.",
+      "Llave de distribución.",
+      "Instalación de calefón."
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2020-05.webp"
+    ],
     "pre": "Observe el siguiente símbolo:",
     "g": "tis-r2020-05",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2020-06",
@@ -3071,14 +3203,28 @@
     "a": "estudio",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2020-07.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2020-07.webp"
+    ],
     "v": "ok",
     "s": "Considerando la información del plano anterior, ¿cuánto es el volumen de retiro de excedentes a botadero autorizado?",
-    "o": ["6,4 m3", "8,3 m3", "15,3 m3", "19,9 m3"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2020-07.webp"],
+    "o": [
+      "6,4 m³",
+      "8,3 m³",
+      "15,3 m³",
+      "19,9 m³"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2020-07.webp"
+    ],
     "pre": "Observe el siguiente plano de una red de alcantarillado:",
     "g": "tis-r2019-08",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2020-08",
@@ -3087,13 +3233,26 @@
     "a": "estudio",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2020-08.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2020-08.webp"
+    ],
     "v": "ok",
     "s": "A partir del plano presentado, ¿cuál es el volumen de excavación necesario para la colocación de la tubería?",
-    "o": ["5,61 m3", "5,95 m3", "7,85 m3", "8,33 m3"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2020-08.webp"],
+    "o": [
+      "5,61 m³",
+      "5,95 m³",
+      "7,85 m³",
+      "8,33 m³"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2020-08.webp"
+    ],
     "g": "tis-r2019-09",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tis-2020-09",
@@ -3116,12 +3275,24 @@
     "a": "estudio",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2020-10.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2020-10.webp"
+    ],
     "v": "ok",
     "s": "Se debe realizar la excavación para la instalación de la tubería principal de una instalación de alcantarillado en un terreno que no tiene variaciones de cota (plano). La longitud horizontal del tramo es de 10 m, la profundidad inicial es de 60 cm y el ancho de la excavación es de 60 cm.\nSi se colocará la tubería con la pendiente mínima indicada por el RIDAA, ¿cuánto es el volumen geométrico que se requiere excavar?",
-    "o": ["3,6 m3", "4,5 m3", "8,1 m3", "9,0 m3"],
+    "o": [
+      "3,6 m³",
+      "4,5 m³",
+      "8,1 m³",
+      "9,0 m³"
+    ],
     "g": "tis-r2019-10",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2020-11",
@@ -3259,19 +3430,19 @@
     "y": 2020,
     "n": 19,
     "a": "instalacion",
-    "m": "h",
+    "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2020-19.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2020-19.webp"
+    ],
     "v": "ok",
-    "s": "De acuerdo con lo indicado en el RIDAA, ¿qué se debe corregir para que la prueba sea válida?",
+    "s": "En una red domiciliaria de agua potable de largo total 24 m se realiza la prueba de presión hidráulica.\nSe ha concretado lo siguiente:\n<l>Se ha sometido la red a una presión de 12 kg/cm².</l>\n<l>Se ha sectorizado la red en dos tramos separados de 12 m cada uno.</l>\n<l>La duración de la prueba ha sido de 10 minutos.</l>\n<l>La bomba de prueba junto con el manómetro se ha instalado en el punto inferior del tramo.</l>\nDe acuerdo con lo indicado en el RIDAA, ¿qué se debe <u>corregir</u> para que la prueba sea válida?",
     "o": [
       "La presión de la prueba.",
       "La separación en tramos.",
       "La duración de la prueba.",
       "La ubicación de la bomba y del manómetro."
-    ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2020-19.webp"],
-    "pre": "En una red domiciliaria de agua potable de largo total 24 m se realiza la prueba de presión hidráulica. Se ha concretado lo siguiente:"
+    ]
   },
   {
     "id": "tis-2020-20",
@@ -3449,19 +3620,28 @@
     "a": "instalacion",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2020-29.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2020-29.webp"
+    ],
     "v": "ok",
-    "s": "Considerando la situación descrita, ¿cómo se podría haber evitado el error en el procedimiento?",
+    "s": "Al medir las concentraciones de inflamabilidad de metano en la red interior de cada departamento, se registran los siguientes resultados que evidencian un error de procedimiento.\n<t>Depto. 1: 5 % LEL | (5 % de inflamabilidad de la mezcla metano-aire). Rango permitido</t>\n<t>Depto. 2: 80 % LEL | (80 % de inflamabilidad de la mezcla metano-aire). Rango cercano a peligroso</t>\n<t>Depto. 3: 100 % LEL | (100 % de inflamabilidad de la mezcla metano-aire). Rango Peligroso</t>\nConsiderando la situación descrita, ¿cómo se podría haber evitado el error en el procedimiento?",
     "o": [
       "Abriendo las llaves en forma simultánea.",
       "Aplicando la misma velocidad de apertura en cada llave.",
       "Siguiendo como orden de apertura Depto.3, Depto.2 y Depto.1.",
       "Abriendo completamente la llave del Depto.1 y parcialmente las llaves de Depto.2 y Depto.3."
     ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2020-29.webp"],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2020-29.webp"
+    ],
     "pre": "Durante el procedimiento de gasificación de una red de empalmes de tres departamentos como los que se muestran en la figura, se procede a abrir las llaves de purga de cada recinto en el siguiente orden:\n1. Abrir llave de purga Depto 1.\n2. Abrir llave de purga Depto 2.\n3. Abrir llave de purga Depto 3.",
     "g": "tis-r2019-29",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2020-30",
@@ -3489,12 +3669,21 @@
     "a": "instalacion",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2020-31.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2020-31.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de los siguientes valores se aproxima a la longitud máxima de la chimenea, si se instalan ambos calefones con un conducto común?",
-    "o": ["1,8 m", "2,5 m", "3,0 m", "8,0 m"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2020-31.webp"],
-    "pre": "Se necesita instalar dos calefones de GLP (C1 y C2) de tiro natural con circuito abierto y descarga de gases, producto de la combustión, directo a la cubierta."
+    "o": [
+      "1,8 m",
+      "2,5 m",
+      "3,0 m",
+      "8,0 m"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2020-31.webp"
+    ],
+    "pre": "Se necesita instalar dos calefones de GLP (C1 y C2) de tiro natural con circuito abierto y descarga de gases, producto de la combustión, directo a la cubierta.\n<l>Potencia C1 = 20 kW, Diámetro del conducto = 5”</l>\n<l>Potencia C2 = 30 kW, Diámetro del conducto = 5,5”</l>\nConsiderando la figura 40 del DS N° 66/2007 presentada a continuación:"
   },
   {
     "id": "tis-2020-32",
@@ -3503,14 +3692,26 @@
     "a": "instalacion",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2020-32.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2020-32.webp"
+    ],
     "v": "ok",
-    "s": "Si el trazado debe pasar desde un medidor de gas natural (MGN) en el exterior de la propiedad, hasta el recinto interior, ¿cuál de los tramos cumple con la reglamentación?",
-    "o": ["T1", "T2", "T3", "T4"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2020-32.webp"],
-    "pre": "Observe las alternativas de tramos en cañería de cobre de 3/4“ que se presentan en el siguiente esquema:",
+    "s": "Alternativas de tramos.\n<l>T1: Enterrado 0,61 m desde NPT. Adosado al muro.</l>\n<l>T2: Enterrado 0,61 m desde NPT.</l>\n<l>T3: Enterrado 0,61 m desde NPT. Separación cruce 0,5 m</l>\n<l>T4: Enterrado 0,80 m desde NPT.</l>\nSi el trazado debe pasar desde un medidor de gas natural (MGN) en el exterior de la propiedad, hasta el recinto interior, ¿cuál de los tramos cumple con la reglamentación?",
+    "o": [
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2020-32.webp"
+    ],
+    "pre": "Observe las alternativas de tramos en cañería de cobre de 3/4” que se presentan en el siguiente esquema:",
     "g": "tis-r2020-32",
-    "rep": [2020, 2024]
+    "rep": [
+      2020,
+      2024
+    ]
   },
   {
     "id": "tis-2020-33",
@@ -3614,16 +3815,25 @@
     "y": 2020,
     "n": 38,
     "a": "instalacion",
-    "m": "h",
+    "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2020-38.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2020-38.webp"
+    ],
     "v": "ok",
-    "s": "Se tienen los siguientes artefactos para instalar en un recinto interior: un calefón de 20 kW, una cocina semindustrial de 16 kW y un horno de 4,0 kW.\nSi solo pueden instalarse artefactos tipo A, ¿cuánto es el volumen mínimo que debe tener el recinto?",
-    "o": ["8 m3", "12 m3", "20 m3", "32 m3"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2020-38.webp"],
-    "pre": "Observe la siguiente tabla sobre requisitos normativos de volumen en un recinto:",
+    "s": "Observe la siguiente tabla sobre requisitos normativos de volumen en un recinto:\n<t># Potencia Total (kW) | Volumen Bruto Mínimo (m³)</t>\n<t>\\(P_t \\le 16\\) | 8</t>\n<t>\\(P_t > 16\\) | \\(P_m - 8\\)</t>\nSe tienen los siguientes artefactos para instalar en un recinto interior: un calefón de 20 kW, una cocina semindustrial de 16 kW y un horno de 4,0 kW.\nSi solo pueden instalarse artefactos tipo A, ¿cuánto es el volumen mínimo que debe tener el recinto?",
+    "o": [
+      "8 m³",
+      "12 m³",
+      "20 m³",
+      "32 m³"
+    ],
     "g": "tis-r2020-38",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2020-39",
@@ -3632,12 +3842,23 @@
     "a": "instalacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2020-39.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2020-39.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere instalar un calefón tipo B de 12 kW en un departamento, cuyo volumen bruto es de 40 m3 y que cuenta con una rejilla de ventilación conectada al exterior.\nUtilizando GLP y de acuerdo con el DS N° 66/2007, ¿a qué altura máxima debe estar el extremo inferior de la rejilla?",
-    "o": ["5 cm", "10 cm", "15 cm", "20 cm"],
+    "s": "Se requiere instalar un calefón tipo B de 12 kW en un departamento, cuyo volumen bruto es de 40 m³ y que cuenta con una rejilla de ventilación conectada al exterior.\nUtilizando GLP y de acuerdo con el DS N° 66/2007, ¿a qué altura máxima debe estar el extremo inferior de la rejilla?",
+    "o": [
+      "5 cm",
+      "10 cm",
+      "15 cm",
+      "20 cm"
+    ],
     "g": "tis-r2020-39",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2020-40",
@@ -4034,19 +4255,27 @@
     "a": "instalacion",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-01.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-01.webp"
+    ],
     "v": "ok",
     "s": "¿Qué aspecto de la instalación representada no cumple con la normativa vigente?",
     "o": [
-      "\"A La proyección del tramo 2 al 5.",
-      "'B_ La ventilación inferior en la cocina.",
-      "'C. El área total donde están los cilindros en el patio interior.",
-      "'D La ubicación del calefón sobre tramo de cañería."
+      "La proyección del tramo 2 al 5.",
+      "La ventilación inferior en la cocina.",
+      "El área total donde están los cilindros en el patio interior.",
+      "La ubicación del calefón sobre tramo de cañería."
     ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2021-01.webp"],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2021-01.webp"
+    ],
     "pre": "Observe el siguiente esquema de una instalación de gas:",
     "g": "tis-r2020-01",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2021-02",
@@ -4092,14 +4321,27 @@
     "a": "estudio",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-04.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-04.webp"
+    ],
     "v": "ok",
-    "s": "En un plano de una red de agua potable, ¿qué representa el simbolo anterior?",
-    "o": ["Registro,", "Tapa gorro.", "Llave de distribución.", "Instalación de calefón."],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2021-04.webp"],
-    "pre": "Observe el siguiente simbolo:",
+    "s": "En un plano de una red de agua potable, ¿qué representa el símbolo anterior?",
+    "o": [
+      "Registro.",
+      "Tapa gorro.",
+      "Llave de distribución.",
+      "Instalación de calefón."
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2021-04.webp"
+    ],
+    "pre": "Observe el siguiente símbolo:",
     "g": "tis-r2020-05",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2021-05",
@@ -4108,14 +4350,28 @@
     "a": "estudio",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-05.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-05.webp"
+    ],
     "v": "ok",
     "s": "Considerando la información del plano anterior, ¿cuánto es el volumen de retiro de excedentes a botadero autorizado?",
-    "o": ["64m³", "8,3m³", "15,3m³", "19,9 m³"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2021-05.webp"],
+    "o": [
+      "6,4 m³",
+      "8,3 m³",
+      "15,3 m³",
+      "19,9 m³"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2021-05.webp"
+    ],
     "pre": "Observe el siguiente plano de una red de alcantarillado:",
     "g": "tis-r2019-08",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2021-06",
@@ -4124,14 +4380,27 @@
     "a": "estudio",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-06.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-06.webp"
+    ],
     "v": "ok",
     "s": "A partir del plano presentado, ¿cuál es el volumen de excavación necesario para la colocación de la tubería?",
-    "o": ["5,61 m³", "5,95 m³", "€ 7,85 m³", "8,33 m³"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2021-06.webp"],
+    "o": [
+      "5,61 m³",
+      "5,95 m³",
+      "7,85 m³",
+      "8,33 m³"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2021-06.webp"
+    ],
     "pre": "Observe el siguiente plano, en el que se muestra una instalación de gas natural con tubería enterrada:",
     "g": "tis-r2019-09",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tis-2021-07",
@@ -4140,12 +4409,23 @@
     "a": "estudio",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-07.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-07.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere construir una cámara de inspección domiciliaria de albañilería de dimensiones 0,8 m x 0,8 m y altura de pared 1,2 m. Considerando que se utilizan 42 ladrillos en un metro cuadrado y que existe una pérdida del 5%, ¿qué cantidad de ladrillos se debe utilizar para cumplir con los requerimientos planteados?",
-    "o": ["115 ladrillos.", "135 ladrillos.", "160 ladrillos.", "170 ladrillos."],
+    "s": "Se requiere construir una cámara de inspección domiciliaria de albañilería de dimensiones 0,8 m x 0,8 m y altura de pared 1,2 m.\nConsiderando que se utilizan 42 ladrillos en un metro cuadrado y que existe una pérdida del 5%, ¿qué cantidad de ladrillos se debe utilizar para cumplir con los requerimientos planteados?",
+    "o": [
+      "115 ladrillos.",
+      "135 ladrillos.",
+      "160 ladrillos.",
+      "170 ladrillos."
+    ],
     "g": "tis-r2020-09",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2021-08",
@@ -4154,12 +4434,24 @@
     "a": "estudio",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-08.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-08.webp"
+    ],
     "v": "ok",
     "s": "Se debe realizar la excavación para la instalación de la tubería principal de una instalación de alcantarillado en un terreno que no tiene variaciones de cota (plano). La longitud horizontal del tramo es de 10 m, la profundidad inicial es de 60 cm y el ancho de la excavación es de 60 cm.\nSi se colocará la tubería con la pendiente mínima indicada por el RIDAA, ¿cuánto es el volumen geométrico que se requiere excavar?",
-    "o": ["36m³", "4,5 m³", "8,1 m³", "9,0 m³"],
+    "o": [
+      "3,6 m³",
+      "4,5 m³",
+      "8,1 m³",
+      "9,0 m³"
+    ],
     "g": "tis-r2019-10",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2021-09",
@@ -4168,14 +4460,27 @@
     "a": "instalacion",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-09.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-09.webp"
+    ],
     "v": "ok",
     "s": "Desde el tramo 1 hasta el tramo 5, ¿cuántos metros de cañería de cobre rígido de 1” se requieren?",
-    "o": ["12m", "18,5m", "¡€ 19m", "20m"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2021-09.webp"],
-    "pre": "Observe la siguiente figura que muestra la planta de una instalación de gas de un centro gastronómico:\nVIENE DE MGN (1) EN AZOTEA EN cd Cu-L1\"L=3,5",
+    "o": [
+      "12 m",
+      "18,5 m",
+      "19 m",
+      "20 m"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2021-09.webp"
+    ],
+    "pre": "Observe la siguiente figura que muestra la planta de una instalación de gas de un centro gastronómico:",
     "g": "tis-r2020-12",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2021-10",
@@ -4213,9 +4518,11 @@
     "a": "instalacion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-12.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-12.webp"
+    ],
     "v": "ok",
-    "s": "En una red domiciliaria de agua potable de largo total 24 m se realiza la prueba de presión hidráulici Se ha concretado lo siguiente: = Se ha sometido la red a una presión de 12 kg/cm?.\n= Se ha sectorizado la red en dos tramos separados de 12 m cada uno. = La duración de la prueba ha sido de 10 minutos. = La bomba de prueba junto con el manómetro se ha instalado en el punto inferior del tramo.\nDe acuerdo con lo indicado en el RIDAA, ¿qué se debe corregir para que la prueba sea válida?",
+    "s": "En una red domiciliaria de agua potable de largo total 24 m se realiza la prueba de presión hidráulica.\nSe ha concretado lo siguiente:\n<l>Se ha sometido la red a una presión de 12 kg/cm².</l>\n<l>Se ha sectorizado la red en dos tramos separados de 12 m cada uno.</l>\n<l>La duración de la prueba ha sido de 10 minutos.</l>\n<l>La bomba de prueba junto con el manómetro se ha instalado en el punto inferior del tramo.</l>\nDe acuerdo con lo indicado en el RIDAA, ¿qué se debe <u>corregir</u> para que la prueba sea válida?",
     "o": [
       "La presión de la prueba.",
       "La separación en tramos.",
@@ -4223,7 +4530,10 @@
       "La ubicación de la bomba y del manómetro."
     ],
     "g": "tis-r2021-12",
-    "rep": [2021, 2022]
+    "rep": [
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2021-13",
@@ -4232,19 +4542,27 @@
     "a": "instalacion",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-13.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-13.webp"
+    ],
     "v": "ok",
-    "s": "Según la normativa, ¿qué solución permitiría que la tubería proveniente de la Cl N° 1 desagúe hasta el radier de la Cl N° 2?",
+    "s": "Según la normativa, ¿qué solución permitiría que la tubería proveniente de la CI N° 1 desagüe hasta el radier de la CI N° 2?",
     "o": [
-      "Construir la Cl N° 2 como una cámara de salto.",
+      "Construir la CI N° 2 como una cámara de salto.",
       "Aumentar el diámetro de la cañería de llegada para bajar la altura.",
       "Aumentar la pendiente de la tubería hasta llegar a la cota de radier.",
       "Reducir la altura de la cámara para aproximar la llegada de la tubería."
     ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2021-13.webp"],
-    "pre": "La siguiente figura presenta una red de alcantarillado particular en un terreno con pendiente. Dadas las condiciones del terreno, la tubería que viene de la Cl N° 1 solo llega a una altura de 0,8 m de distancia del radier de la Cl N° 2.",
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2021-13.webp"
+    ],
+    "pre": "La siguiente figura presenta una red de alcantarillado particular en un terreno con pendiente. Dadas las condiciones del terreno, la tubería que viene de la CI N° 1 solo llega a una altura de 0,8 m de distancia del radier de la CI N° 2.",
     "g": "tis-r2020-20",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2021-14",
@@ -4305,19 +4623,27 @@
     "a": "instalacion",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-17.webp"],
-    "v": "ok",
-    "s": "EMPALME\nLa tubería de ventilación se encuentra justo encima de la tubería principal. De acuerdo con el RIDAA, ¿qué se debe utilizar para materializar el empalme entre la ventilación y la tubería principal?",
-    "o": [
-      "Tee 110x75",
-      "Tee 100 x 100, reducción 110 x 75",
-      "€. Vee 110 x 110 y reducción 110 x 75",
-      "Vee 110 x 75 y codo de 75 mm de 45”"
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-17.webp"
     ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2021-17.webp"],
+    "v": "ok",
+    "s": "La tubería de ventilación se encuentra justo encima de la tubería principal. De acuerdo con el RIDAA, ¿qué se debe utilizar para materializar el empalme entre la ventilación y la tubería principal?",
+    "o": [
+      "Tee 110 x 75",
+      "Tee 100 x 100, reducción 110 x 75",
+      "Vee 110 x 110 y reducción 110 x 75",
+      "Vee 110 x 75 y codo de 75 mm de 45°"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2021-17.webp"
+    ],
     "pre": "Observe el siguiente detalle de una instalación domiciliaria de alcantarillado:",
     "g": "tis-r2019-26",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tis-2021-18",
@@ -4347,19 +4673,28 @@
     "a": "instalacion",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-19.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-19.webp"
+    ],
     "v": "ok",
-    "s": "INSTALACIÓN DOMICILIARIA\nDe acuerdo con el RIDAA, la profundidad a la clave de la tubería debe ser 50 cm como mínimo. ¿Cuál es la razón de esta disposición reglamentaria?",
+    "s": "De acuerdo con el RIDAA, la profundidad a la clave de la tubería debe ser 50 cm como mínimo. ¿Cuál es la razón de esta disposición reglamentaria?",
     "o": [
       "Proteger la tubería de las cargas transmitidas desde la superficie.",
-      "Disminuir la posibilidad de reacción química entre el material y el suelo,",
+      "Disminuir la posibilidad de reacción química entre el material y el suelo.",
       "Disminuir las dilataciones y contracciones por temperatura de la tubería.",
       "Aprovechar la ganancia de presión producto de la bajada de la tubería desde el medidor."
     ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2021-19.webp"],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2021-19.webp"
+    ],
     "pre": "Observe la siguiente sección de un corte de una instalación domiciliaria de agua potable, ejecutada con cañerías de cobre:",
     "g": "tis-r2019-28",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2021-20",
@@ -4368,19 +4703,28 @@
     "a": "instalacion",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-20.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-20.webp"
+    ],
     "v": "ok",
-    "s": "Considerando la situación descrita, ¿cómo se podría haber evitado el error en el procedimiento?",
+    "s": "Al medir las concentraciones de inflamabilidad de metano en la red interior de cada departamento, se registran los siguientes resultados que evidencian un error de procedimiento.\n<t>Depto. 1: 5 % LEL | (5 % de inflamabilidad de la mezcla metano-aire). Rango permitido</t>\n<t>Depto. 2: 80 % LEL | (80 % de inflamabilidad de la mezcla metano-aire). Rango cercano a peligroso</t>\n<t>Depto. 3: 100 % LEL | (100 % de inflamabilidad de la mezcla metano-aire). Rango Peligroso</t>\nConsiderando la situación descrita, ¿cómo se podría haber evitado el error en el procedimiento?",
     "o": [
       "Abriendo las llaves en forma simultánea.",
       "Aplicando la misma velocidad de apertura en cada llave.",
-      "Siguiendo como orden de apertura Depto.3, Depto.2 y Depto. 1.",
+      "Siguiendo como orden de apertura Depto.3, Depto.2 y Depto.1.",
       "Abriendo completamente la llave del Depto.1 y parcialmente las llaves de Depto.2 y Depto.3."
     ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2021-20.webp"],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2021-20.webp"
+    ],
     "pre": "Durante el procedimiento de gasificación de una red de empalmes de tres departamentos como los que se muestran en la figura, se procede a abrir las llaves de purga de cada recinto en el siguiente orden:\n1. Abrir llave de purga Depto 1.\n2. Abrir llave de purga Depto 2.\n3. Abrir llave de purga Depto 3.",
     "g": "tis-r2019-29",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2021-21",
@@ -4408,14 +4752,26 @@
     "a": "instalacion",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-22.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-22.webp"
+    ],
     "v": "ok",
-    "s": "Decreto N° 66, de 2 de febrero 2007 \"Aprueba Reglamento de Instalaciones Interiores y Medidores de Gas”\n¿Cuál de los siguientes valores se aproxima a la longitud máxima de la chimenea, si se instalan ambos calefones con un conducto común?",
-    "o": ["18m", "25m", "30m", "80m"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2021-22.webp"],
-    "pre": "Se necesita instalar dos calefones de GLP (C1 y C2) de tiro natural con circuito abierto y descarga de gases, producto de la combustión, directo a la cubierta.\n= Potencia C1= 20 kW, Diámetro del conducto= 5” = Potencia C2= 30 kW, Diámetro del conducto= 5,5\" Considerando la figura 40 del DS N° 66/2007 presentada a continuación: Figura 40. Dimensiones de chimenea para Artefactos de tiro natural a Gas Licuado de Petróleo.",
+    "s": "¿Cuál de los siguientes valores se aproxima a la longitud máxima de la chimenea, si se instalan ambos calefones con un conducto común?",
+    "o": [
+      "18m",
+      "25m",
+      "30m",
+      "80m"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2021-22.webp"
+    ],
+    "pre": "Se necesita instalar dos calefones de GLP (C1 y C2) de tiro natural con circuito abierto y descarga de gases, producto de la combustión, directo a la cubierta.\n<l>Potencia C1 = 20 kW, Diámetro del conducto = 5”</l>\n<l>Potencia C2 = 30 kW, Diámetro del conducto = 5,5”</l>\nConsiderando la figura 40 del DS N° 66/2007 presentada a continuación:",
     "g": "tis-r2021-22",
-    "rep": [2021, 2022]
+    "rep": [
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2021-23",
@@ -4424,19 +4780,27 @@
     "a": "instalacion",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-23.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-23.webp"
+    ],
     "v": "ok",
-    "s": "Conductores eléctricos\nSegún el O.C. 4655/98 del Código eléctrico, ¿qué tipo de protección se debe instalar para mantener distanciamiento entre la cañería de gas y la red eléctrica?",
+    "s": "Según el O.C. 4655/98 del Código eléctrico, ¿qué tipo de protección se debe instalar para mantener el distanciamiento entre la cañería de gas y la red eléctrica?",
     "o": [
       "Cubrir la tubería de gas con una vaina protectora.",
       "Separar las redes con una hilada de ladrillos de 10 cm espesor.",
       "Colocar una capa de separación de mortero de cemento de 20 cm.",
-      "Instalar una cubierta de plástico no propagadora del fuego en los conductores eléctricos,"
+      "Instalar una cubierta de plástico no propagadora del fuego en los conductores eléctricos."
     ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2021-23.webp"],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2021-23.webp"
+    ],
     "pre": "Observe la siguiente imagen, que muestra el cruce de una tubería de gas sobre una red eléctrica:",
     "g": "tis-r2020-35",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2021-24",
@@ -4481,23 +4845,19 @@
     "y": 2021,
     "n": 26,
     "a": "instalacion",
-    "m": "h",
+    "m": "t",
     "c": 1,
     "img": [
       "/ecep/eb-instalaciones-sanitarias-tp/q/2021-26.webp"
     ],
     "v": "ok",
-    "s": "Se tienen los siguientes artefactos para instalar en un recinto interior: un calefón de 20 kW, una cocina semindustrial de 16 kW y un horno de 4,0 kW.\nSi solo pueden instalarse artefactos tipo A, ¿cuánto es el volumen mínimo que debe tener el recinto?",
+    "s": "Observe la siguiente tabla sobre requisitos normativos de volumen en un recinto:\n<t># Potencia Total (kW) | Volumen Bruto Mínimo (m³)</t>\n<t>\\(P_t \\le 16\\) | 8</t>\n<t>\\(P_t > 16\\) | \\(P_m - 8\\)</t>\nSe tienen los siguientes artefactos para instalar en un recinto interior: un calefón de 20 kW, una cocina semindustrial de 16 kW y un horno de 4,0 kW.\nSi solo pueden instalarse artefactos tipo A, ¿cuánto es el volumen mínimo que debe tener el recinto?",
     "o": [
       "8 m³",
       "12 m³",
       "20 m³",
       "32 m³"
     ],
-    "ie": [
-      "/ecep/eb-instalaciones-sanitarias-tp/f/2021-26.webp"
-    ],
-    "pre": "Observe la siguiente tabla sobre requisitos normativos de volumen en un recinto:",
     "g": "tis-r2020-38",
     "rep": [
       2020,
@@ -4512,12 +4872,23 @@
     "a": "instalacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-27.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-27.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere instalar un calefón tipo B de 12 kW en un departamento, cuyo volumen bruto es de 40 m3 y que cuenta con una rejilla de ventilación conectada al exterior.\nUtilizando GLP y de acuerdo con el DS N° 66/2007, ¿a qué altura máxima debe estar el extremo inferior de la rejilla?",
-    "o": ["5cm", "10cm", "15cm", "20cm"],
+    "s": "Se requiere instalar un calefón tipo B de 12 kW en un departamento, cuyo volumen bruto es de 40 m³ y que cuenta con una rejilla de ventilación conectada al exterior.\nUtilizando GLP y de acuerdo con el DS N° 66/2007, ¿a qué altura máxima debe estar el extremo inferior de la rejilla?",
+    "o": [
+      "5 cm",
+      "10 cm",
+      "15 cm",
+      "20 cm"
+    ],
     "g": "tis-r2020-39",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2021-28",
@@ -4578,14 +4949,28 @@
     "a": "instalacion",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-31.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-31.webp"
+    ],
     "v": "ok",
     "s": "¿Qué elemento es imprescindible instalar antes del montaje a muro de un lavamanos como el de la imagen anterior?",
-    "o": ["Elsifón.", "Las uñetas.", "El pedestal.", "Las llaves de paso."],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2021-31.webp"],
+    "o": [
+      "El sifón.",
+      "Las uñetas.",
+      "El pedestal.",
+      "Las llaves de paso."
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2021-31.webp"
+    ],
     "pre": "Observe la siguiente imagen:",
     "g": "tis-r2019-45",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2021-32",
@@ -4613,9 +4998,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-33.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-33.webp"
+    ],
     "v": "ok",
-    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013). ¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
+    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
     "o": [
       "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
       "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
@@ -4623,7 +5010,11 @@
       "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
     ],
     "g": "tis-r2019-47",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tis-2021-34",
@@ -4632,9 +5023,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-34.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-34.webp"
+    ],
     "v": "ok",
-    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación\". Basado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos. Según la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
+    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación\".\nBasado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos.\nSegún la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
     "o": [
       "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
       "Implementar un banco de préstamo de textos escolares para todos los niveles.",
@@ -4642,7 +5035,10 @@
       "Generar un banco de materiales que sea compartido por todo el curso, en vez de que se haga por estudiante."
     ],
     "g": "tis-r2020-48",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tis-2021-35",
@@ -4651,9 +5047,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-35.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-35.webp"
+    ],
     "v": "ok",
-    "s": "Un docente sale en su hora de colación a pagar unas cuentas, y además aprovecha este tiempo para almorzar con un amigo. Cuando decide regresar al colegio, se da cuenta que está más de media hora atrasado. Por lo que se va corriendo y sufre un accidente en el trayecto; llama al jefe de UTP quien le indica que realice la denuncia y se dirija a la mutual más cercana. Se dirige directamente a la mutual, donde relata los hechos y es atendido, pero le informan que su seguro fue rechazado y que debe pagar la atención médica. Según lo establecido en la normativa sobre accidentes laborales, ¿cuál de las siguientes situaciones generó el rechazo del pago del seguro?",
+    "s": "Un docente sale en su hora de colación a pagar unas cuentas, y además aprovecha este tiempo para almorzar con un amigo. Cuando decide regresar al colegio, se da cuenta que está más de media hora atrasado. Por lo que se va corriendo y sufre un accidente en el trayecto; llama al jefe de UTP quien le indica que realice la denuncia y se dirija a la mutual más cercana. Se dirige directamente a la mutual, donde relata los hechos y es atendido, pero le informan que su seguro fue rechazado y que debe pagar la atención médica.\nSegún lo establecido en la normativa sobre accidentes laborales, ¿cuál de las siguientes situaciones generó el rechazo del pago del seguro?",
     "o": [
       "Realizar trámites en horario de trabajo.",
       "Duración del trayecto superior al habitual.",
@@ -4661,7 +5059,10 @@
       "Comer fuera de las dependencias de la empresa."
     ],
     "g": "tis-r2020-49",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tis-2021-36",
@@ -4670,9 +5071,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-36.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-36.webp"
+    ],
     "v": "ok",
-    "s": "Luego de un sismo de alta magnitud, se informa alerta de tsunami en una localidad costera. Según las recomendaciones de la ONEMI frente a una alerta de tsunami, ¿qué acción deben realizar los encargados de seguridad de un establecimiento educacional que esté ubicado en esta localidad?",
+    "s": "Luego de un sismo de alta magnitud, se informa alerta de tsunami en una localidad costera.\nSegún las recomendaciones de la ONEMI frente a una alerta de tsunami, ¿qué acción deben realizar los encargados de seguridad de un establecimiento educacional que esté ubicado en esta localidad?",
     "o": [
       "Instruir el retorno de los estudiantes a sus hogares.",
       "Conducir a los estudiantes al punto de encuentro familiar.",
@@ -4680,7 +5083,10 @@
       "Dirigir a los estudiantes hacia un área en altura en el establecimiento."
     ],
     "g": "tis-r2020-50",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tis-2021-37",
@@ -4705,9 +5111,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-38.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-38.webp"
+    ],
     "v": "ok",
-    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre lo: integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiemp: real; y establecer tareas y asignarlas a cada miembro del grupo. ¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
     "o": [
       "Un tablero virtual para compartir enlaces como Symbaloo.",
       "Una aplicación para hacer lluvias de ideas como Stormboard.",
@@ -4715,7 +5123,10 @@
       "Un sitio para intercambiar opiniones de forma visual como Marqueed."
     ],
     "g": "tis-r2020-52",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tis-2021-39",
@@ -4724,17 +5135,23 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-39.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-39.webp"
+    ],
     "v": "ok",
     "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
     "o": [
       "Ejecutar un diagnóstico escolar.",
       "Efectuar una contextualización curricular.",
-      "Formalizar el proceso de gestión curricular,",
+      "Formalizar el proceso de gestión curricular.",
       "Realizar un análisis comprensivo del currículum."
     ],
     "g": "tis-r2019-58",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tis-2021-40",
@@ -4762,17 +5179,22 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-41.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-41.webp"
+    ],
     "v": "ok",
     "s": "Según lo establecido en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿en cuál de las siguientes acciones implementadas por un establecimiento se está aplicando el principio curricular de pertinencia?",
     "o": [
-      "Priorización de la implementación de determinados módulos del programa siguiendo el PEl.",
+      "Priorización de la implementación de determinados módulos del programa siguiendo el PEI.",
       "Organización de los módulos desde lo más introductorio a lo más cercano al mundo productivo.",
       "Elaboración de un proyecto de articulación con un centro de formación técnica de nivel superior.",
       "Análisis de la coherencia entre las demandas de los estudiantes y las necesidades del entorno productivo."
     ],
     "g": "tis-r2020-55",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tis-2021-42",
@@ -4781,12 +5203,22 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2021-42.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2021-42.webp"
+    ],
     "v": "ok",
-    "s": "Lea la siguiente competencia laboral: Desarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico, ¿A qué dimensión de la competencia corresponde la parte subrayada?",
-    "o": ["Ala actitud.", "Ala destreza.", "Ala habilidad.", "Al conocimiento."],
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": [
+      "A la actitud.",
+      "A la destreza.",
+      "A la habilidad.",
+      "Al conocimiento."
+    ],
     "g": "tis-r2020-56",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tis-2021-43",
@@ -4871,14 +5303,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2022-01.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2022-01.webp"
+    ],
     "v": "ok",
     "s": "Una docente se encuentra abordando el tema de prácticas cotidianas que contribuyen a la eficiencia energética y, con ello, al cuidado del medio ambiente. Entonces, solicita a sus estudiantes que propongan una recomendación sobre cómo aumentar la eficiencia energética en el uso de las duchas en el gimnasio del colegio.\n¿Cuál de las siguientes recomendaciones presentadas por los estudiantes responde al criterio de eficiencia energética en el uso de las duchas?",
     "o": [
       "Realizar duchas cortas, utilizando las llaves de agua fría y caliente.",
       "Realizar duchas cortas de 3 minutos, utilizando la llave de agua fría.",
       "Realizar duchas cortas, utilizando la llave de agua caliente para terminar con la de agua fría.",
-      "Realizar duchas cortas, utilizando la llave de agua caliente a temperatura constante de 20 *C."
+      "Realizar duchas cortas, utilizando la llave de agua caliente a temperatura constante de 20 °C."
     ]
   },
   {
@@ -4917,14 +5351,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2022-04.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2022-04.webp"
+    ],
     "v": "ok",
     "s": "Una docente solicita a sus estudiantes realizar un trabajo grupal de cuantificación de líneas y artefactos de un isométrico de agua potable. Luego de algunos minutos, uno de los estudiantes comunica que no puede abrir el archivo de extensión .dwg.\n¿Cuál de las siguientes herramientas tecnológicas es pertinente recomendar al estudiante para que pueda abrir el archivo y se facilite la colaboración en línea entre los estudiantes?",
     "o": [
-      "Google Sheets (7).",
-      "Microsoft Paint (1).",
-      "Adobe Illustrator ().",
-      "Autodesk Viewer (ñ)."
+      "Google Sheets ®.",
+      "Microsoft Paint ®.",
+      "Adobe Illustrator ®.",
+      "Autodesk Viewer ®."
     ]
   },
   {
@@ -4934,14 +5370,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2022-05.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2022-05.webp"
+    ],
     "v": "ok",
     "s": "Una docente está realizando una actividad práctica con sus estudiantes y les solicita trabajar sobre el siguiente requerimiento: “Se requiere modificar un proyecto de un edificio de altura, para que el tendido de cañerías de gas en espacios comunes no supere los 350 mm respecto a los muros paralelos de dichas cañerías, según lo establece la normativa vigente”.\n¿Cuál de las siguientes herramientas de software permite a la docente mostrar a sus estudiantes cómo proyectar dicha modificación en un plano?",
     "o": [
-      "Software tipo Maple (E).",
-      "Software tipo Procore (R).",
-      "Software tipo AutoCAD ().",
-      "Software tipo SketchUp (B)."
+      "Software tipo Maple ®.",
+      "Software tipo Procore ®.",
+      "Software tipo AutoCAD ®.",
+      "Software tipo SketchUp ®."
     ]
   },
   {
@@ -4961,11 +5399,13 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2022-07.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2022-07.webp"
+    ],
     "v": "ok",
-    "s": "En una clase, un docente de la especialidad explica las consideraciones para la instalación de artefactos a gas licuado(GLP) tipo A. Mientras desarrolla el cálculo de las ventilaciones necesarias del recinto, una estudiante pregunta si la ventilación requerida es la misma en el caso de que los artefactos a instalar se conviertan a gas natural.\n¿Cuál de las siguientes explicaciones permite al docente responder con precisión la pregunta de la estudiante y favorece la comprensión del contenido?",
+    "s": "En una clase, un docente de la especialidad explica las consideraciones para la instalación de artefactos a gas licuado (GLP) tipo A. Mientras desarrolla el cálculo de las ventilaciones necesarias del recinto, una estudiante pregunta si la ventilación requerida es la misma en el caso de que los artefactos a instalar se conviertan a gas natural.\n¿Cuál de las siguientes explicaciones permite al docente responder con precisión la pregunta de la estudiante y favorece la comprensión del contenido?",
     "o": [
-      "Si el volumen del recinto con artefactos a gas natural es mayor a 15 m3 se requiere ventilación superior e inferior.",
+      "Si el volumen del recinto con artefactos a gas natural es mayor a 15 m³ se requiere ventilación superior e inferior.",
       "Enrecintos con artefactos convertidos a gas natural no se requiere ventilar, ya que el gas natural es menos denso que el aire.",
       "Si los artefactos convertidos a gas natural tienen una potencia menor o igual que 16 kW, solo se requiere una ventilación superior.",
       "Si los artefactos se convierten a gas natural, requieren una ventilación superior y una inferior independiente de la potencia o tipo de artefacto."
@@ -5166,14 +5606,28 @@
     "a": "estudio",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2022-19.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2022-19.webp"
+    ],
     "v": "ok",
     "s": "Considerando la información del plano anterior, ¿cuánto es el volumen de retiro de excedentes a botadero autorizado?",
-    "o": ["6,4 m³", "8,3 m³", "15,3m3", "199m2"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2022-19.webp"],
+    "o": [
+      "6,4 m³",
+      "8,3 m³",
+      "15,3 m³",
+      "19,9 m³"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2022-19.webp"
+    ],
     "pre": "Observe el siguiente plano de una red de alcantarillado:",
     "g": "tis-r2019-08",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2022-20",
@@ -5196,12 +5650,24 @@
     "a": "estudio",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2022-21.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2022-21.webp"
+    ],
     "v": "ok",
     "s": "Se debe realizar la excavación para la instalación de la tubería principal de una instalación de alcantarillado en un terreno que no tiene variaciones de cota (plano). La longitud horizontal del tramo es de 10 m, la profundidad inicial es de 60 cm y el ancho de la excavación es de 60 cm.\nSi se colocará la tubería con la pendiente mínima indicada por el RIDAA, ¿cuánto es el volumen geométrico que se requiere excavar?",
-    "o": ["3,6m3", "4,5m3", "8,1 m3", "9,0 m3"],
+    "o": [
+      "3,6 m³",
+      "4,5 m³",
+      "8,1 m³",
+      "9,0 m³"
+    ],
     "g": "tis-r2019-10",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2022-22",
@@ -5210,14 +5676,27 @@
     "a": "instalacion",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2022-22.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2022-22.webp"
+    ],
     "v": "ok",
     "s": "Desde el tramo 1 hasta el tramo 5, ¿cuántos metros de cañería de cobre rígido de 1” se requieren?",
-    "o": ["12m", "185m", "19m", "20m"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2022-22.webp"],
-    "pre": "Observe la siguiente figura que muestra la planta de una instalación de gas de un centro gastronómico:\nVIENE DE MGN (1) EN AZOTEA EN 4 Cu-L1\"L=3,5",
+    "o": [
+      "12 m",
+      "18,5 m",
+      "19 m",
+      "20 m"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2022-22.webp"
+    ],
+    "pre": "Observe la siguiente figura que muestra la planta de una instalación de gas de un centro gastronómico:",
     "g": "tis-r2020-12",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2022-23",
@@ -5226,19 +5705,28 @@
     "a": "estudio",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2022-23.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2022-23.webp"
+    ],
     "v": "ok",
-    "s": "L/\nConsiderando el diagrama anterior, ¿cuál es la razón técnica de que la tubería de alimentación de los aspersores se haya diseñado como un anillo cerrado?",
+    "s": "Considerando el diagrama anterior, ¿cuál es la razón técnica de que la tubería de alimentación de los aspersores se haya diseñado como un anillo cerrado?",
     "o": [
       "Porque aumenta el alcance de cada aspersor.",
       "Porque se iguala la presión de agua en cada aspersor.",
       "Porque reduce la presión de agua necesaria en el aspersor más lejano.",
       "Porque disminuye el diámetro que debe tener la tubería de alimentación."
     ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2022-23.webp"],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2022-23.webp"
+    ],
     "pre": "Observe el siguiente diagrama de una instalación de riego:",
     "g": "tis-r2019-27",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2022-24",
@@ -5287,17 +5775,22 @@
     "a": "instalacion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2022-26.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2022-26.webp"
+    ],
     "v": "ok",
-    "s": "En una red domiciliaria de agua potable de largo total 24 m se realiza la prueba de presión hidráulica. Se ha concretado lo siguiente:\n= Se ha sometido la red a una presión de 12 kg/cm?.\n= Se ha sectorizado la red en dos tramos separados de 12 m cada uno.\n= La duración de la prueba ha sido de 10 minutos.\n= La bomba de prueba junto con el manómetro se ha instalado en el punto inferior del tramo.\nDe acuerdo con lo indicado en el RIDAA, ¿qué se debe corregir para que la prueba sea válida?",
+    "s": "En una red domiciliaria de agua potable de largo total 24 m se realiza la prueba de presión hidráulica.\nSe ha concretado lo siguiente:\n<l>Se ha sometido la red a una presión de 12 kg/cm².</l>\n<l>Se ha sectorizado la red en dos tramos separados de 12 m cada uno.</l>\n<l>La duración de la prueba ha sido de 10 minutos.</l>\n<l>La bomba de prueba junto con el manómetro se ha instalado en el punto inferior del tramo.</l>\nDe acuerdo con lo indicado en el RIDAA, ¿qué se debe <u>corregir</u> para que la prueba sea válida?",
     "o": [
       "La presión de la prueba.",
       "La separación en tramos.",
       "La duración de la prueba.",
-      "La uubicación de la bomba y del manómetro."
+      "La ubicación de la bomba y del manómetro."
     ],
     "g": "tis-r2021-12",
-    "rep": [2021, 2022]
+    "rep": [
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2022-27",
@@ -5358,19 +5851,27 @@
     "a": "instalacion",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2022-30.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2022-30.webp"
+    ],
     "v": "ok",
-    "s": "Según la normativa, ¿qué solución permitiría que la tubería proveniente de la Cl N° 1 desagúe hasta el radier de la Cl N° 2?",
+    "s": "Según la normativa, ¿qué solución permitiría que la tubería proveniente de la CI N° 1 desagüe hasta el radier de la CI N° 2?",
     "o": [
-      "Construir la Cl N° 2 como una cámara de salto.",
+      "Construir la CI N° 2 como una cámara de salto.",
       "Aumentar el diámetro de la cañería de llegada para bajar la altura.",
       "Aumentar la pendiente de la tubería hasta llegar a la cota de radier.",
       "Reducir la altura de la cámara para aproximar la llegada de la tubería."
     ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2022-30.webp"],
-    "pre": "La siguiente figura presenta una red de alcantarillado particular en un terreno con pendiente. Dadas las condiciones del terreno, la tubería que viene de la Cl N° 1 solo llega a una altura de 0,8 m de distancia del radier de la Cl N° 2.",
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2022-30.webp"
+    ],
+    "pre": "La siguiente figura presenta una red de alcantarillado particular en un terreno con pendiente. Dadas las condiciones del terreno, la tubería que viene de la CI N° 1 solo llega a una altura de 0,8 m de distancia del radier de la CI N° 2.",
     "g": "tis-r2020-20",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2022-31",
@@ -5398,19 +5899,28 @@
     "a": "instalacion",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2022-32.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2022-32.webp"
+    ],
     "v": "ok",
-    "s": "Considerando la situación descrita, ¿cómo se podría haber evitado el error en el procedimiento?",
+    "s": "Al medir las concentraciones de inflamabilidad de metano en la red interior de cada departamento, se registran los siguientes resultados que evidencian un error de procedimiento.\n<t>Depto. 1: 5 % LEL | (5 % de inflamabilidad de la mezcla metano-aire). Rango permitido</t>\n<t>Depto. 2: 80 % LEL | (80 % de inflamabilidad de la mezcla metano-aire). Rango cercano a peligroso</t>\n<t>Depto. 3: 100 % LEL | (100 % de inflamabilidad de la mezcla metano-aire). Rango Peligroso</t>\nConsiderando la situación descrita, ¿cómo se podría haber evitado el error en el procedimiento?",
     "o": [
       "Abriendo las llaves en forma simultánea.",
       "Aplicando la misma velocidad de apertura en cada llave.",
       "Siguiendo como orden de apertura Depto.3, Depto.2 y Depto.1.",
       "Abriendo completamente la llave del Depto.1 y parcialmente las llaves de Depto.2 y Depto.3."
     ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2022-32.webp"],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2022-32.webp"
+    ],
     "pre": "Durante el procedimiento de gasificación de una red de empalmes de tres departamentos como los que se muestran en la figura, se procede a abrir las llaves de purga de cada recinto en el siguiente orden:\n1. Abrir llave de purga Depto 1.\n2. Abrir llave de purga Depto 2.\n3. Abrir llave de purga Depto 3.",
     "g": "tis-r2019-29",
-    "rep": [2019, 2020, 2021, 2022]
+    "rep": [
+      2019,
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2022-33",
@@ -5419,14 +5929,26 @@
     "a": "instalacion",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2022-33.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2022-33.webp"
+    ],
     "v": "ok",
-    "s": "Decreto N° 66, de 2 de febrero 2007 “Aprueba Reglamento de Instalaciones Interiores y Medidores de Gas”\n¿Cuál de los siguientes valores se aproxima a la longitud máxima de la chimenea, si se instalan ambos calefones con un conducto común?",
-    "o": ["18m", "25m", "30m", "80m"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2022-33.webp"],
-    "pre": "Se necesita instalar dos calefones de GLP (C1 y C2) de tiro natural con circuito abierto y descarga de gases, producto de la combustión, directo a la cubierta.\n= Potencia C1= 20 kW, Diámetro del conducto= 5”\n= Potencia C2= 30 kW, Diámetro del conducto= 5,5”\nConsiderando la figura 40 del DS N° 66/2007 presentada a continuación:\nFigura 40. Dimensiones de chimenea para Artefactos de tiro natural a Gas Licuado de Petróleo.",
+    "s": "¿Cuál de los siguientes valores se aproxima a la longitud máxima de la chimenea, si se instalan ambos calefones con un conducto común?",
+    "o": [
+      "18m",
+      "25m",
+      "30m",
+      "80m"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2022-33.webp"
+    ],
+    "pre": "Se necesita instalar dos calefones de GLP (C1 y C2) de tiro natural con circuito abierto y descarga de gases, producto de la combustión, directo a la cubierta.\n<l>Potencia C1 = 20 kW, Diámetro del conducto = 5”</l>\n<l>Potencia C2 = 30 kW, Diámetro del conducto = 5,5”</l>\nConsiderando la figura 40 del DS N° 66/2007 presentada a continuación:",
     "g": "tis-r2021-22",
-    "rep": [2021, 2022]
+    "rep": [
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2022-34",
@@ -5454,19 +5976,27 @@
     "a": "instalacion",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2022-35.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2022-35.webp"
+    ],
     "v": "ok",
-    "s": "00 Conductores eléctricos\nSegún el O.C. 4655/98 del Código eléctrico, ¿qué tipo de protección se debe instalar para mantener el distanciamiento entre la cañería de gas y la red eléctrica?",
+    "s": "Según el O.C. 4655/98 del Código eléctrico, ¿qué tipo de protección se debe instalar para mantener el distanciamiento entre la cañería de gas y la red eléctrica?",
     "o": [
       "Cubrir la tubería de gas con una vaina protectora.",
       "Separar las redes con una hilada de ladrillos de 10 cm espesor.",
       "Colocar una capa de separación de mortero de cemento de 20 cm.",
       "Instalar una cubierta de plástico no propagadora del fuego en los conductores eléctricos."
     ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2022-35.webp"],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2022-35.webp"
+    ],
     "pre": "Observe la siguiente imagen, que muestra el cruce de una tubería de gas sobre una red eléctrica:",
     "g": "tis-r2020-35",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2022-36",
@@ -5492,23 +6022,19 @@
     "y": 2022,
     "n": 37,
     "a": "instalacion",
-    "m": "h",
+    "m": "t",
     "c": 1,
     "img": [
       "/ecep/eb-instalaciones-sanitarias-tp/q/2022-37.webp"
     ],
     "v": "ok",
-    "s": "Se tienen los siguientes artefactos para instalar en un recinto interior: un calefón de 20 kW, una cocina semindustrial de 16 kW y un horno de 4,0 kW.\nSi solo pueden instalarse artefactos tipo A, ¿cuánto es el volumen mínimo que debe tener el recinto?",
+    "s": "Observe la siguiente tabla sobre requisitos normativos de volumen en un recinto:\n<t># Potencia Total (kW) | Volumen Bruto Mínimo (m³)</t>\n<t>\\(P_t \\le 16\\) | 8</t>\n<t>\\(P_t > 16\\) | \\(P_m - 8\\)</t>\nSe tienen los siguientes artefactos para instalar en un recinto interior: un calefón de 20 kW, una cocina semindustrial de 16 kW y un horno de 4,0 kW.\nSi solo pueden instalarse artefactos tipo A, ¿cuánto es el volumen mínimo que debe tener el recinto?",
     "o": [
       "8 m³",
       "12 m³",
       "20 m³",
       "32 m³"
     ],
-    "ie": [
-      "/ecep/eb-instalaciones-sanitarias-tp/f/2022-37.webp"
-    ],
-    "pre": "Observe la siguiente tabla sobre requisitos normativos de volumen en un recinto:",
     "g": "tis-r2020-38",
     "rep": [
       2020,
@@ -5523,12 +6049,23 @@
     "a": "instalacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2022-38.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2022-38.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere instalar un calefón tipo B de 12 kW en un departamento, cuyo volumen bruto es de 40 m3 y que cuenta con una rejilla de ventilación conectada al exterior.\nUtilizando GLP y de acuerdo con el DS N° 66/2007, ¿a qué altura máxima debe estar el extremo inferior de la rejilla?",
-    "o": ["5cm", "10cm", "15cm", "20cm"],
+    "s": "Se requiere instalar un calefón tipo B de 12 kW en un departamento, cuyo volumen bruto es de 40 m³ y que cuenta con una rejilla de ventilación conectada al exterior.\nUtilizando GLP y de acuerdo con el DS N° 66/2007, ¿a qué altura máxima debe estar el extremo inferior de la rejilla?",
+    "o": [
+      "5 cm",
+      "10 cm",
+      "15 cm",
+      "20 cm"
+    ],
     "g": "tis-r2020-39",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2022-39",
@@ -5553,12 +6090,23 @@
     "a": "mantenimiento",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2022-40.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2022-40.webp"
+    ],
     "v": "ok",
     "s": "En el baño de una propiedad se percibe un mal olor, que podría deberse a una falla en el tubo de ventilación. ¿Qué prueba se debe realizar para comprobar esta causa?",
-    "o": ["De luz.", "Debola.", "De humo.", "Hidráulica."],
+    "o": [
+      "De luz.",
+      "De bola.",
+      "De humo.",
+      "Hidráulica."
+    ],
     "g": "tis-r2020-41",
-    "rep": [2020, 2021, 2022]
+    "rep": [
+      2020,
+      2021,
+      2022
+    ]
   },
   {
     "id": "tis-2022-41",
@@ -5846,19 +6394,19 @@
     "y": 2024,
     "n": 16,
     "a": "ensenanza",
-    "m": "h",
+    "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2024-16.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2024-16.webp"
+    ],
     "v": "ok",
-    "s": "Considerando la información anterior, ¿qué contenido es necesario que el docente refuerce?",
+    "s": "Un docente se encuentra revisando los resultados de una evaluación, en la que sus estudiantes debían realizar el cálculo del medidor de agua potable de una vivienda con las siguientes características:\n<l>1 sala de baño (con ducha, inodoro y lavamanos) y 1 cocina.</l>\n<l>Agua caliente por calefón.</l>\n<l>Certificado de factibilidad asegura presión disponible de 12 mca.</l>\n<c>Gasto instalado de llaves en artefactos sanitarios</c>\n<t># Tipo de Artefacto | Agua Fría (L/min) | Agua Caliente (L/min)</t>\n<t>Inodoro sin válvula automática | 10 | -</t>\n<t>Baño lluvia | 10 | 10</t>\n<t>Lavatorio | 8 | 8</t>\n<t>Lavaplatos | 12 | 12</t>\n<c>Consumo máximo diario y gastos máximos probables para medidores de agua potable</c>\n<t># Diámetro medidor (mm) | Consumo Máximo Diario (C) (m³/día) | QMP (L/min)</t>\n<t>Inodoro sin válvula automática | 10 | -</t>\n<t>13 | 3 | 1 - 50</t>\n<t>19 | 5 | 51 - 80</t>\n<t>25 | 7 | 81 - 117</t>\n<t>38 | 20 | 118 - 333</t>\nEl docente advierte que más de la mitad del curso presenta el siguiente resultado:\n<l>Pi (Presión inicial) _ 12 mca.</l>\n<l>QMP (Caudal máximo probable) _ 70 L/min.</l>\n<l>QMD o C (Consumo máximo diario) _ 5 m³/día.</l>\n<l>MAP (Medidor de agua potable) _ 19 mm.</l>\nConsiderando la información anterior, ¿qué contenido es necesario que el docente refuerce?",
     "o": [
       "El concepto de Pi (Presión inicial).",
       "El concepto de QMP (Caudal máximo probable).",
       "El concepto de QMD o C (Consumo máximo diario).",
       "El concepto de diámetro de MAP (Medidor de agua potable)."
-    ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2024-16.webp"],
-    "pre": "Un docente se encuentra revisando los resultados de una evaluación, en la que sus estudiantes debían realizar el cálculo del medidor de agua potable de una vivienda con las siguientes características:"
+    ]
   },
   {
     "id": "tis-2024-17",
@@ -5944,14 +6492,16 @@
     "a": "instalacion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2024-22.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2024-22.webp"
+    ],
     "v": "ok",
     "s": "Para una vivienda situada en un terreno sobre cota de solera, ¿cuál de las siguientes cámaras de inspección debe encontrarse más cerca de la unión domiciliaria, de acuerdo con el RIDAA?",
     "o": [
-      "CN°:_ CT: 100,30 CR: 99,80 H: 0,50",
-      "CN°:_ CT: 100,10 CR: 99,60 H: 0,50",
-      "CN°:_ CT: 101,10 CR: 99,90 H: 1,20",
-      "CN°:_ CT: 101,10 CR: 100,50 H: 0,60"
+      "CN°: _\nCT: 100,30\nCR: 99,80\nH: 0,50",
+      "CN°: _\nCT: 100,10\nCR: 99,60\nH: 0,50",
+      "CN°: _\nCT: 101,10\nCR: 99,90\nH: 1,20",
+      "CN°: _\nCT: 101,10\nCR: 100,50\nH: 0,60"
     ]
   },
   {
@@ -6065,10 +6615,17 @@
     "a": "estudio",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2024-29.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2024-29.webp"
+    ],
     "v": "ok",
     "s": "Previo a la instalación de una tubería de alcantarillado domiciliario de 110 mm de diámetro, se debe realizar la excavación de la zanja en un suelo cohesivo que posee un esponjamiento del 25%. Según los antecedentes del proyecto, se debe considerar una altura de excavación de 100 cm al inicio del tramo, un ancho de excavación de 0,8 m, una longitud de 12 m y una pendiente del 3%.\nTeniendo en cuenta una cota pareja del terreno natural de 101,85 m, ¿cuál es el volumen de excavación de la zanja que se debe ejecutar?",
-    "o": ["11,33 m3.", "13,06 m3.", "14,16 m3.", "16,32 m3."]
+    "o": [
+      "11,33 m³.",
+      "13,06 m³.",
+      "14,16 m³.",
+      "16,32 m³."
+    ]
   },
   {
     "id": "tis-2024-30",
@@ -6347,16 +6904,20 @@
     "a": "estudio",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2024-47.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2024-47.webp"
+    ],
     "v": "ok",
-    "s": "En base a los antecedentes entregados, ¿a qué se puede atribuir las variaciones en la medición de presión?",
+    "s": "Presión de prueba = 2,0 bar\nPresión de diseño = 1,8 bar\nLas mediciones de prueba y resistencia se efectuaron tomando lecturas del manómetro y de la temperatura ambiente, y arrojaron los siguientes resultados:\n<t># Tiempo | Presión | T° ambiente</t>\n<t>Inicio | 1,80 bar | 20,5 °C</t>\n<t>15 minutos | 1,75 bar | 20,2 °C</t>\n<t>30 minutos | 1,70 bar | 20,0 °C</t>\n<t>60 minutos | 1,70 bar | 20,0 °C</t>\nEn base a los antecedentes entregados, ¿a qué se puede atribuir las variaciones en la medición de presión?",
     "o": [
       "Manómetro descalibrado.",
       "Fuga en el tramo de la cañería.",
       "Distribución del gas en cañería.",
       "Variación de la temperatura ambiente."
     ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2024-47.webp"],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2024-47.webp"
+    ],
     "pre": "Se realiza una prueba de resistencia para medir la presión de una cañería de cobre desde un medidor de gas hasta el regulador de presión en una instalación interior de un edificio. La presión de diseño desde el regulador de primera etapa al regulador de segunda etapa es de 1,2 bar. La prueba se presenta en el siguiente esquema:"
   },
   {
@@ -6385,14 +6946,26 @@
     "a": "instalacion",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2024-49.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2024-49.webp"
+    ],
     "v": "ok",
-    "s": "Si el trazado debe pasar desde un medidor de gas natural (MGN) en el exterior de la propiedad, hasta el recinto interior, ¿cuál de los tramos cumple con la reglamentación?",
-    "o": ["T1", "T2", "T3", "T4"],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2024-49.webp"],
-    "pre": "Observe las alternativas de tramos en cañería de cobre de 3/4“ que se presentan en el siguiente esquema:",
+    "s": "Alternativas de tramos.\n<l>T1: Enterrado 0,61 m desde NPT. Adosado al muro.</l>\n<l>T2: Enterrado 0,61 m desde NPT.</l>\n<l>T3: Enterrado 0,61 m desde NPT. Separación cruce 0,5 m</l>\n<l>T4: Enterrado 0,80 m desde NPT.</l>\nSi el trazado debe pasar desde un medidor de gas natural (MGN) en el exterior de la propiedad, hasta el recinto interior, ¿cuál de los tramos cumple con la reglamentación?",
+    "o": [
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2024-49.webp"
+    ],
+    "pre": "Observe las alternativas de tramos en cañería de cobre de 3/4” que se presentan en el siguiente esquema:",
     "g": "tis-r2020-32",
-    "rep": [2020, 2024]
+    "rep": [
+      2020,
+      2024
+    ]
   },
   {
     "id": "tis-2024-50",
@@ -6401,13 +6974,15 @@
     "a": "estudio",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2024-50.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2024-50.webp"
+    ],
     "v": "ok",
     "s": "Para un proyecto domiciliario, se presentó un plano de instalaciones de gas natural (GN) que considera dentro de un recinto de cocina, un calefón tipo B y un artefacto de cocina. Para que cumpla con el sello verde, se decidió modificar el plano por la falta de volumen mínimo, proyectando el calefón tipo B en la logia.\n¿Cuál es la razón técnica por la que se realizó la modificación en la instalación?",
     "o": [
-      "Porque se debe contar con un área libre de ventilación al exterior de 1,5 m2.",
+      "Porque se debe contar con un área libre de ventilación al exterior de 1,5 m².",
       "Porque se debe incluir un recinto logia para instalación de artefactos tipo A y B.",
-      "Porque se debe contar con una ventilación inferior de 150 cm2, además de la ventilación superior.",
+      "Porque se debe contar con una ventilación inferior de 150 cm², además de la ventilación superior.",
       "Porque se debe considerar una ventilación superior e inferior indirecta en la puerta de acceso de la cocina."
     ]
   },
@@ -6418,10 +6993,17 @@
     "a": "instalacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2024-51.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2024-51.webp"
+    ],
     "v": "ok",
     "s": "Se requiere instalar como único artefacto una estufa mural a gas de potencia 4 kW. De acuerdo con el D.S. N° 66/2007, ¿qué volumen mínimo debe tener el recinto donde se realizará la instalación?",
-    "o": ["15 m3.", "23 m3.", "43 m3.", "58 m3."]
+    "o": [
+      "15 m³.",
+      "23 m³.",
+      "43 m³.",
+      "58 m³."
+    ]
   },
   {
     "id": "tis-2024-52",
@@ -6466,11 +7048,20 @@
     "a": "estudio",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2024-54.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2024-54.webp"
+    ],
     "v": "ok",
     "s": "Considere que según la Tabla XX del D.S. N° 66/2007, si la potencia instalada es mayor a 16 Kw, el cálculo del volumen es igual a la suma de las potencias menos 8.\nSi las dimensiones de la cocina son 5 m de largo, 2 m de ancho y 2,5 m de alto, ¿cuál es el volumen que debe poseer el recinto para cumplir con la instalación de estos artefactos?",
-    "o": ["24,0 m3.", "24,3 m3.", "25,0 m3.", "47,2 m3."],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2024-54.webp"],
+    "o": [
+      "24,0 m³.",
+      "24,3 m³.",
+      "25,0 m³.",
+      "47,2 m³."
+    ],
+    "ie": [
+      "/ecep/eb-instalaciones-sanitarias-tp/f/2024-54.webp"
+    ],
     "pre": "Observe el siguiente esquema que muestra una instalación para una cocina, en la cual se proyectan 5 artefactos a GLP:"
   },
   {
@@ -6535,14 +7126,16 @@
     "a": "instalacion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2024-58.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2024-58.webp"
+    ],
     "v": "ok",
-    "s": "De acuerdo con la normativa vigente, la presión de verificación de una red de agua potable, tanto en construcción como operativa, es de 10 kgf/cm2.\n¿Cuál de los siguientes manómetros es el más preciso para medir dicha presión?",
+    "s": "De acuerdo con la normativa vigente, la presión de verificación de una red de agua potable, tanto en construcción como operativa, es de 10 kgf/cm².\n¿Cuál de los siguientes manómetros es el más preciso para medir dicha presión?",
     "o": [
-      "Manómetro de rango de medición de 0 hasta 10 kgf/cm2.",
-      "Manómetro de rango de medición de 0 hasta 11 kgf/cm2.",
-      "Manómetro de rango de medición de 0 hasta 12 kgf/cm2.",
-      "Manómetro de rango de medición de 0 hasta 15 kgf/cm2."
+      "Manómetro de rango de medición de 0 hasta 10 kgf/cm².",
+      "Manómetro de rango de medición de 0 hasta 11 kgf/cm².",
+      "Manómetro de rango de medición de 0 hasta 12 kgf/cm².",
+      "Manómetro de rango de medición de 0 hasta 15 kgf/cm²."
     ]
   },
   {
@@ -6550,19 +7143,19 @@
     "y": 2024,
     "n": 59,
     "a": "mantenimiento",
-    "m": "h",
+    "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-instalaciones-sanitarias-tp/q/2024-59.webp"],
+    "img": [
+      "/ecep/eb-instalaciones-sanitarias-tp/q/2024-59.webp"
+    ],
     "v": "ok",
-    "s": "reparación.\n¿Qué acción del procedimiento descrito se debería corregir para que tras la reparación no se presenten filtraciones?",
+    "s": "Al reparar una tubería PVC hidráulico enterrada, de una instalación de agua potable que presenta una rotura puntual, se realizan los siguientes pasos:\n<l>Se cortó el tramo dañado y se secaron completamente los extremos libres.</l>\n<l>Se presentó el trozo nuevo y las coplas correspondientes.</l>\n<l>Se removieron las rebabas y lijaron los extremos de las tuberías y el interior de las coplas.</l>\n<l>Se aplicó adhesivo al interior de las coplas.</l>\n<l>Se montó el primer extremo de la pieza y se le dio un cuarto de giro una vez montado.</l>\n<l>Se montó el segundo extremo.</l>\n<l>Se esperó 24 horas que el adhesivo fraguara y se realizó una prueba de presión para verificar la reparación.</l>\n¿Qué acción del procedimiento descrito se debería corregir para que tras la reparación no se presenten filtraciones?",
     "o": [
       "La aplicación del adhesivo.",
       "El tiempo para realizar la prueba.",
       "La secuencia en la preparación de la pieza.",
       "La técnica de la colocación de las piezas en los extremos."
-    ],
-    "ie": ["/ecep/eb-instalaciones-sanitarias-tp/f/2024-59.webp"],
-    "pre": "Al reparar una tubería PVC hidráulico enterrada, de una instalación de agua potable que presenta una rotura puntual, se realizan los siguientes pasos:"
+    ]
   },
   {
     "id": "tis-2024-60",

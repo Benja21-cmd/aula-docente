@@ -377,9 +377,16 @@
     "a": "procesamiento-sulfuros",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2017-38.webp"],
-    "s": "Lea el siguiente caso y responda.\n• Un concentrado de cobre está formado por: CuFeS2, FeS2, y Cu5FeS4. El concentrado se funde según tecnología denominada Fusión-Conversión. • Este concentrado tiene la siguiente asociación: Concentrado + Fundentes + Energía ------> Mata + Escoria + Gas (5). • Además, posee las siguientes reacciones químicas:\n2Cu5 FeS4(s) + O2(g) = 5Cu2 S(l) + 2FeS(l)+SO2(g)\nFeS2(s) + O2(g) = FeS(l) + SO2(g)\n2CuFeS2(s) + O2 = Cu2S + 2FeS + SO2\nFeS(l) + O2(g) = FeO(g) + SO2(l)\n2FeO + SiO2 = Fe2SiO4\n3FeO(l) + 1⁄2 O2(g) = Fe3O4(l)\nConsiderando los elementos del caso anterior, ¿cuál de los compuestos presentes en los productos de las reacciones forman parte de la Mata?",
-    "o": ["FeS y SO2.", "FeS y Cu2S.", "Cu2S y FeO.", "Fe2SiO4 y Fe3O4."],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2017-38.webp"
+    ],
+    "s": "Lea el siguiente caso y responda.\n• Un concentrado de cobre está formado por: CuFeS₂, FeS₂ y Cu₅FeS₄. El concentrado se funde según tecnología denominada Fusión-Conversión.\n• Este concentrado tiene la siguiente asociación: Concentrado + Fundentes + Energía ------> Mata + Escoria + Gas (5).\n• Además, posee las siguientes reacciones químicas:\n2Cu₅FeS₄(s) + O₂(g) = 5Cu₂S(l) + 2FeS(l) + SO₂(g)\nFeS₂(s) + O₂(g) = FeS(l) + SO₂(g)\n2CuFeS₂(s) + O₂ = Cu₂S + 2FeS + SO₂\nFeS(l) + O₂(g) = FeO(g) + SO₂(l)\n2FeO + SiO₂ = Fe₂SiO₄\n3FeO(l) + ½ O₂(g) = Fe₃O₄(l)\nConsiderando los elementos del caso anterior, ¿cuál de los compuestos presentes en los productos de las reacciones forman parte de la Mata?",
+    "o": [
+      "FeS y SO₂.",
+      "FeS y Cu₂S.",
+      "Cu₂S y FeO.",
+      "Fe₂SiO₄ y Fe₃O₄."
+    ],
     "v": "ok"
   },
   {
@@ -849,9 +856,16 @@
     "a": "procesamiento-oxidos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2018-18.webp"],
-    "s": "La siguiente reacción química ¿a qué tipo de lixiviación corresponde? CuO + 2OH + H₂O = Cu (OH)²-₄",
-    "o": ["Ácida.", "Alcalina.", "Oxidación.", "Medio neutro."],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2018-18.webp"
+    ],
+    "s": "La siguiente reacción química ¿a qué tipo de lixiviación corresponde?\nCuO + 2OH + H₂O = Cu(OH)₄²⁻",
+    "o": [
+      "Ácida.",
+      "Alcalina.",
+      "Oxidación.",
+      "Medio neutro."
+    ],
     "v": "ok"
   },
   {
@@ -986,16 +1000,20 @@
     "a": "conminucion",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2018-28.webp"],
-    "pre": "Observe la figura y responda.",
-    "s": "Chancador de mandíbulas\n¿Cómo se denominan las piezas señaladas en la figura, con los indicadores A, B y C, respectivamente?",
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2018-28.webp"
+    ],
+    "pre": "Observe la figura y responda.\nChancador de mandíbulas",
+    "s": "¿Cómo se denominan las piezas señaladas en la figura, con los indicadores A, B y C, respectivamente?",
     "o": [
       "Excéntrica, palancas acodilladas y pivote.",
       "Mandíbula móvil, muelle y pivote.",
       "Excéntrica, muelle y pivote.",
       "Volante, muelle y pivote."
     ],
-    "ie": ["/ecep/eb-metalurgia-extractiva-tp/f/2018-28.webp"],
+    "ie": [
+      "/ecep/eb-metalurgia-extractiva-tp/f/2018-28.webp"
+    ],
     "v": "ok"
   },
   {
@@ -1160,11 +1178,13 @@
     "a": "conminucion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2018-40.webp"],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2018-40.webp"
+    ],
     "s": "Lea el siguiente caso y responda.\nEn la etapa de refino a fuego, mediante un muestreo, se determinó que en el baño fundido hay un contenido de las impurezas As, Ni y Sb sobre los niveles permitidos por la norma IWCC (International Wrought Copper Council). Frente a esto, se propone realizar una inyección de aire al baño fundido en presencia de fundentes selectivos.\n¿Cuál será el resultado de la acción propuesta en el caso anterior?",
     "o": [
       "Reducción del cobre.",
-      "Producción de SO2 gaseoso.",
+      "Producción de SO₂ gaseoso.",
       "Escorificación de los metales.",
       "Oxidación selectiva de los metales."
     ],
@@ -1187,9 +1207,16 @@
     "a": "procesamiento-oxidos",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2018-42.webp"],
-    "s": "Lea el siguiente caso y responda.\nSe instala una pila de lixiviación de área de 30 m2, altura de 10 m, densidad seca de 2 toneladas por metro cúbico y conductividad hidráulica de 0,1 cm/s. Esta pila posee una ley de cobre de 0,5 %. Se riega con 1.800 m3 de solución, que tiene de salida 1 g/ lt de cobre.\n¿Cuál es la recuperación de cobre del proceso descrito?",
-    "o": ["60%", "35%", "45%", "50%"],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2018-42.webp"
+    ],
+    "s": "Lea el siguiente caso y responda.\nSe instala una pila de lixiviación de área de 30 m², altura de 10 m, densidad seca de 2 toneladas por metro cúbico y conductividad hidráulica de 0,1 cm/s. Esta pila posee una ley de cobre de 0,5 %. Se riega con 1.800 m³ de solución, que tiene de salida 1 g/L de cobre.\n¿Cuál es la recuperación de cobre del proceso descrito?",
+    "o": [
+      "60%",
+      "35%",
+      "45%",
+      "50%"
+    ],
     "v": "ok"
   },
   {
@@ -1731,9 +1758,16 @@
     "a": "procesamiento-oxidos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2019-18.webp"],
-    "s": "La siguiente reacción química, ¿a qué tipo de lixiviación corresponde?\nCuO + 2OH + H2O = Cu (OH)2-4",
-    "o": ["Ácida.", "Alcalina.", "Oxidación.", "Medio neutro."],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2019-18.webp"
+    ],
+    "s": "La siguiente reacción química, ¿a qué tipo de lixiviación corresponde?\nCuO + 2OH + H₂O = Cu(OH)₄²⁻",
+    "o": [
+      "Ácida.",
+      "Alcalina.",
+      "Oxidación.",
+      "Medio neutro."
+    ],
     "v": "ok"
   },
   {
@@ -1847,13 +1881,15 @@
     "a": "procesamiento-oxidos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2019-26.webp"],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2019-26.webp"
+    ],
     "s": "La electroobtención del cobre presenta de forma simultánea dos reacciones químicas denominadas anódicas y catódicas.\n¿Cómo se expresa la ecuación anódica?",
     "o": [
-      "Cu+2 + 2e- g Cu0",
-      "Fe+3 + e- g Fe2",
-      "H2O g 2H+ + / O2 + 2e-",
-      "/ O2 + 2H+ + 2e- g H2O"
+      "Cu⁺² + 2e⁻ → Cu⁰",
+      "Fe⁺³ + e⁻ → Fe²",
+      "H₂O → 2H⁺ + ½ O₂ + 2e⁻",
+      "½ O₂ + 2H⁺ + 2e⁻ → H₂O"
     ],
     "v": "ok"
   },
@@ -1933,12 +1969,14 @@
     "a": "conminucion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2019-31.webp"],
-    "s": "Observe la siguiente ecuación y responda.\nCuO + 2H+ <=> Cu2+ + H2O\nPara la construcción del diagrama de Pourbaix existen diferentes rectas. En la figura anterior está representada la reacción que se produce entre la tenorita y el ácido sulfúrico. ¿Cuál es una de las características que posee esta ecuación?",
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2019-31.webp"
+    ],
+    "s": "Observe la siguiente ecuación y responda.\nCuO + 2H⁺ ⇌ Cu²⁺ + H₂O\nPara la construcción del diagrama de Pourbaix existen diferentes rectas. En la figura anterior está representada la reacción que se produce entre la tenorita y el ácido sulfúrico. ¿Cuál es una de las características que posee esta ecuación?",
     "o": [
-      "Solo depende del Ph",
+      "Solo depende del pH",
       "Solo depende del potencial.",
-      "Depende del potencial y Ph",
+      "Depende del potencial y pH",
       "Depende de la concentración de Cu"
     ],
     "v": "ok"
@@ -2061,11 +2099,13 @@
     "a": "conminucion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2019-40.webp"],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2019-40.webp"
+    ],
     "s": "Lea el siguiente caso y responda.\nEn la etapa de refino a fuego, se determinó mediante un muestreo que en el baño fundido hay un contenido de las impurezas As, Ni y Sb sobre los niveles permitidos por la norma IWCC (International Wrought Copper Council). Frente a esto, se propone realizar una inyección de aire al baño fundido en presencia de fundentes selectivos.\n¿Cuál será el resultado de la acción propuesta en el caso anterior?",
     "o": [
       "Reducción del cobre.",
-      "Producción de SO2 gaseoso.",
+      "Producción de SO₂ gaseoso.",
       "Escorificación de los metales.",
       "Oxidación selectiva de los metales."
     ],
@@ -2090,9 +2130,16 @@
     "a": "procesamiento-oxidos",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2019-42.webp"],
-    "s": "Lea el siguiente caso y responda.\nSe instala una pila de lixiviación de área de 30 m2, altura de 10 m, densidad seca de 2 toneladas por metro cúbico y conductividad hidráulica de 0,1 cm/s. Esta pila posee una ley de cobre de 0,5 %. Se riega con 1.800 m3 de solución, que tiene de salida 1 g/L de cobre.\n¿Cuál es la recuperación de cobre del proceso descrito?",
-    "o": ["60%", "35%", "45%", "50%"],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2019-42.webp"
+    ],
+    "s": "Lea el siguiente caso y responda.\nSe instala una pila de lixiviación de área de 30 m², altura de 10 m, densidad seca de 2 toneladas por metro cúbico y conductividad hidráulica de 0,1 cm/s. Esta pila posee una ley de cobre de 0,5 %. Se riega con 1.800 m³ de solución, que tiene de salida 1 g/L de cobre.\n¿Cuál es la recuperación de cobre del proceso descrito?",
+    "o": [
+      "60%",
+      "35%",
+      "45%",
+      "50%"
+    ],
     "v": "ok"
   },
   {
@@ -3090,8 +3137,10 @@
     "a": "fundicion-refineria",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2021-13.webp"],
-    "s": "En los procesos pirometalúrgicos del cobre se producen pérdidas de este elemento en las | escorias mediante la disolución química del cobre y atrapamiento mecánico de eje en las escorias. El proceso Teniente es una tecnología típica de limpieza de escorias que permite la recuperación de cobre.\n¿Qué contenido de cobre se puede alcanzar en la escoria de descarte resultante de esta etapa de limpieza?",
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2021-13.webp"
+    ],
+    "s": "En los procesos pirometalúrgicos del cobre se producen pérdidas de este elemento en las escorias mediante la disolución química del cobre y atrapamiento mecánico de eje en las escorias. El proceso Teniente es una tecnología típica de limpieza de escorias que permite la recuperación de cobre.\n¿Qué contenido de cobre se puede alcanzar en la escoria de descarte resultante de esta etapa de limpieza?",
     "o": [
       "La escoria resultante contiene de 0,01 a 0,1% de cobre.",
       "La escoria resultante contiene de 0,7 a 1% de cobre.",
@@ -3438,8 +3487,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2021-47.webp"],
-    "s": "| En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2021-47.webp"
+    ],
+    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje, de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
     "o": [
       "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
       "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
@@ -3495,8 +3546,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2021-52.webp"],
-    "s": "| Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2021-52.webp"
+    ],
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
     "o": [
       "Un tablero virtual para compartir enlaces como Symbaloo.",
       "Una aplicación para hacer lluvias de ideas como Stormboard.",
@@ -3660,9 +3713,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2022-05.webp"],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2022-05.webp"
+    ],
     "s": "Un docente solicita a los estudiantes que se agrupen en duplas y elaboren una infografía sobre el uso de un EPP particular. Las mejores infografías serán subidas a una red social del establecimiento. El proceso de elaboración debe ser simple, pero que permita obtener un producto atractivo y apto para ser posteado.\n¿Qué software debe seleccionar el docente para que sus estudiantes utilicen en esta actividad?",
-    "o": ["Canvañ).", "Visio(ñ).", "Power Point.", "Adobe Indesign)."],
+    "o": [
+      "Canva ®.",
+      "Visio ®.",
+      "Power Point ®.",
+      "Adobe Indesign ®."
+    ],
     "v": "ok"
   },
   {
@@ -3672,13 +3732,15 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2022-06.webp"],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2022-06.webp"
+    ],
     "s": "Un docente, al finalizar la sesión desea retroalimentar a los estudiantes a través de una estrategia interactiva y lúdica, con una herramienta que les permita conocer su desempeño en el momento y que demande poco tiempo y un mínimo entrenamiento para su uso. Dado que sus clases se realizan en la sala de computación, sus estudiantes tendrán acceso al uso de software.\n¿Qué herramienta tecnológica se ajusta mejor a los requerimientos del docente?",
     "o": [
-      "Una herramienta que permita hacer mapas conceptuales, como Visio(k).",
-      "Una herramienta que permita presentaciones atractivas y con movimiento como Prezií).",
-      "Una herramienta que permita hacer preguntas cerradas de forma sincrónica y con resultados instantáneos como Kahootí).",
-      "Una herramienta que permita crear diferentes aplicaciones mediante una programación sencilla en bloques, como Scratch()."
+      "Una herramienta que permita hacer mapas conceptuales, como Visio ®.",
+      "Una herramienta que permita presentaciones atractivas y con movimiento como Prezi ®.",
+      "Una herramienta que permita hacer preguntas cerradas de forma sincrónica y con resultados instantáneos como Kahoot ®.",
+      "Una herramienta que permita crear diferentes aplicaciones mediante una programación sencilla en bloques, como Scratch ®."
     ],
     "v": "ok"
   },
@@ -3827,16 +3889,20 @@
     "a": "conminucion",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2022-19.webp"],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2022-19.webp"
+    ],
     "pre": "Observe la siguiente imagen del movimiento de la carga dentro de un molino SAG.",
-    "s": "Considerando un proceso de fragmentación de partículas, ¿qué fenómenos ocurren dentro del molino en los puntos 4 y 67?",
+    "s": "Considerando un proceso de fragmentación de partículas, ¿qué fenómenos ocurren dentro del molino en los puntos 4 y 6?",
     "o": [
       "4= Pie de carga 6= Abrasión",
       "4= Hombro dinámico de la carga 6= Compresión",
       "4= Cascada del molino 6= Abrasión",
       "4= Catarata del molino 6= Compresión"
     ],
-    "ie": ["/ecep/eb-metalurgia-extractiva-tp/f/2022-19.webp"],
+    "ie": [
+      "/ecep/eb-metalurgia-extractiva-tp/f/2022-19.webp"
+    ],
     "v": "ok"
   },
   {
@@ -3866,9 +3932,16 @@
     "a": "operacion-laboratorio",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2022-22.webp"],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2022-22.webp"
+    ],
     "s": "Para una lixiviación a escala laboratorio, se preparan 5 kg de mineral seco con un porcentaje de ley de cobre soluble del 0,8%. Se riega con una solución refino de 8 L, cuya concentración de ¡ones cúpricos es de 1 gpL. Sabiendo que en los ripios queda el 10% de la masa soluble, ¿cuál es el porcentaje de recuperación?",
-    "o": ["715%", "83%", "90%", "92%"],
+    "o": [
+      "75%",
+      "83%",
+      "90%",
+      "92%"
+    ],
     "v": "ok",
     "obs": "DeProfe cambió esta respuesta: con 5 kg de mineral y 0,8 % de cobre soluble hay 40 g de cobre soluble; si en los ripios queda el 10 % de esa masa soluble, se recupera el 90 %, por lo que la alternativa correcta es la C, no la D de la planilla oficial."
   },
@@ -3929,16 +4002,20 @@
     "a": "operacion-laboratorio",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2022-27.webp"],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2022-27.webp"
+    ],
     "pre": "El ángulo de contacto generado en una celda de flotación entre las fases sólida, líquida y gaseosa indica la flotabilidad del mineral. El ángulo de contacto se muestra en la siguiente figura:",
-    "s": "Con respecto a la figura, ¿qué ocurre con las partículas de mineral cuando el ángulo de contacto es cercano a 07?",
+    "s": "Con respecto a la figura, ¿qué ocurre con las partículas de mineral cuando el ángulo de contacto es cercano a 0°?",
     "o": [
       "El mineral se comporta de manera aerofílica.",
       "El mineral se comporta de manera hidrofílica.",
       "El mineral se comporta de manera hidrofóbica.",
       "El mineral tiene un comportamiento mixto, tanto hidrofílico como hidrofóbico."
     ],
-    "ie": ["/ecep/eb-metalurgia-extractiva-tp/f/2022-27.webp"],
+    "ie": [
+      "/ecep/eb-metalurgia-extractiva-tp/f/2022-27.webp"
+    ],
     "v": "ok"
   },
   {
@@ -3965,11 +4042,20 @@
     "a": "operacion-laboratorio",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2022-29.webp"],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2022-29.webp"
+    ],
     "pre": "A continuación se muestra un circuito básico de flotación de sulfuros de cobre para colectar solo un elemento valioso.",
-    "s": "Concentrado\nA partir de la observación de la imagen, ¿cómo se denomina la etapa que ocurre en la celda con el número 27?",
-    "o": ["Cleaner.", "Rougher.", "Scavenger.", "Re-cleaner."],
-    "ie": ["/ecep/eb-metalurgia-extractiva-tp/f/2022-29.webp"],
+    "s": "A partir de la observación de la imagen, ¿cómo se denomina la etapa que ocurre en la celda con el número 2?",
+    "o": [
+      "Cleaner.",
+      "Rougher.",
+      "Scavenger.",
+      "Re-cleaner."
+    ],
+    "ie": [
+      "/ecep/eb-metalurgia-extractiva-tp/f/2022-29.webp"
+    ],
     "v": "ok"
   },
   {
@@ -4050,8 +4136,10 @@
     "a": "fundicion-refineria",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2022-36.webp"],
-    "s": "En el proceso de fusión la calcopirita reacciona de la siguiente manera:\n2CuFeS2 + 07 —Cuz5 + 2FeS + 5072 + Energía\n¿A qué tipo de reacción corresponde?",
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2022-36.webp"
+    ],
+    "s": "En el proceso de fusión la calcopirita reacciona de la siguiente manera:\n2CuFeS₂ + O₂ → Cu₂S + 2FeS + SO₂ + Energía\n¿A qué tipo de reacción corresponde?",
     "o": [
       "Exotérmica y de oxidación.",
       "Endotérmica y de oxidación.",
@@ -4289,17 +4377,11 @@
     "y": 2024,
     "n": 11,
     "a": "ensenanza",
-    "m": "h",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2024-11.webp"],
-    "s": "El docente observa que uno de los estudiantes desarrolla los siguientes pasos: p p\n1. WI = Consumo e.e. / 10 (1/ P80 - 1/ F80) p p\n2. WI = 3 kWh/t / 10 (1/ 400 micrones - 1/ 100 micrones)\n3. WI = 3 kWh/t / 10 (1/20 - 1/10)\n4. WI = 3 kWh/t / 10 (0,05 - 0,1)\n5. WI = 3 kWh/t / 10 (-0,05)\n6. WI = 3 kWh/t / -0,5\n7. WI = -6 kWh/t\nSegún lo observado por el docente, ¿qué contenido debiese reforzar con el estudiante?",
-    "o": [
-      "Revisar la escritura de la fórmula usada.",
-      "Practicar la transformación de unidades.",
-      "Trabajar el concepto de alimentación y salida.",
-      "Ejercitar el correcto despeje de las ecuaciones."
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2024-11.webp"
     ],
-    "ie": ["/ecep/eb-metalurgia-extractiva-tp/f/2024-11.webp"],
     "v": "ok"
   },
   {
@@ -4354,12 +4436,11 @@
     "y": 2024,
     "n": 16,
     "a": "ensenanza",
-    "m": "h",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2024-16.webp"],
-    "s": "Considerando la situación descrita, ¿qué instrumento es adecuado para evaluar el desempeño de las y los estudiantes en esta actividad?",
-    "o": ["Rúbrica.", "Portafolio.", "Pauta de cotejo.", "Escala de valoración."],
-    "ie": ["/ecep/eb-metalurgia-extractiva-tp/f/2024-16.webp"],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2024-16.webp"
+    ],
     "v": "ok"
   },
   {
@@ -4452,13 +4533,15 @@
     "a": "conminucion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2024-24.webp"],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2024-24.webp"
+    ],
     "s": "En una planta se cuenta con un mineral de F80 = 100.000 micrones. ¿En cuál de los siguientes casos se obtendrá un mineral de más de 180 micrones?",
     "o": [
-      "Razón de reducción de molienda primaria = 60 Razón de reducción de molienda secundaria = 10",
-      "Razón de reducción de molienda primaria = 70 Razón de reducción de molienda secundaria = 8",
-      "Razón de reducción de molienda primaria = 80 Razón de reducción de molienda secundaria = 7",
-      "Razón de reducción de molienda primaria = 90 Razón de reducción de molienda secundaria = 6"
+      "Razón de reducción de molienda primaria = 60\nRazón de reducción de molienda secundaria = 10",
+      "Razón de reducción de molienda primaria = 70\nRazón de reducción de molienda secundaria = 8",
+      "Razón de reducción de molienda primaria = 80\nRazón de reducción de molienda secundaria = 7",
+      "Razón de reducción de molienda primaria = 90\nRazón de reducción de molienda secundaria = 6"
     ],
     "v": "ok"
   },
@@ -4494,8 +4577,10 @@
     "a": "conminucion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2024-27.webp"],
-    "s": "Se tiene la siguiente distribución de tamaño de Gates-Gaudin-Schuhmann:\nY= 100 × (X / 2.607)(0,9492)\nSiendo:\nY: Pasante acumulado (%).\nX: Tamaño de abertura de malla (μm).\nSegún la distribución de Gates-Gaudin-Schuhmann presentada, ¿cuál es la fórmula que debe aplicarse para obtener la abertura del 80% pasante?",
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2024-27.webp"
+    ],
+    "s": "Se tiene la siguiente distribución de tamaño de Gates-Gaudin-Schuhmann:\n\\[Y = 100 \\times \\left(\\frac{X}{2.607}\\right)^{0{,}9492}\\]\nSiendo:\nY: Pasante acumulado (%).\nX: Tamaño de abertura de malla (μm).\nSegún la distribución de Gates-Gaudin-Schuhmann presentada, ¿cuál es la fórmula que debe aplicarse para obtener la abertura del 80% pasante?",
     "o": [
       "log(80)=0,9492×log(X)-0,9492×log(2.607)",
       "log(80)=0,9492×log(2.607)- 0,9492×log(X)",
@@ -4552,9 +4637,16 @@
     "a": "conminucion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2024-31.webp"],
-    "s": "La malaquita, Cu2CO3HO2, es un mineral oxidado de cobre perteneciente a la familia de los carbonatos. Si se ataca con ácido sulfúrico, ¿cuáles son los productos de la reacción?",
-    "o": ["2CuSO4 + 2H2O", "CuSO4 + 3CO2 + 2H2O", "2CuSO4 + CO2 + 3H2O", "3CuSO4 + 2CO2 + 4H2O"],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2024-31.webp"
+    ],
+    "s": "La malaquita, Cu₂CO₃HO₂, es un mineral oxidado de cobre perteneciente a la familia de los carbonatos. Si se ataca con ácido sulfúrico, ¿cuáles son los productos de la reacción?",
+    "o": [
+      "2CuSO₄ + 2H₂O",
+      "CuSO₄ + 3CO₂ + 2H₂O",
+      "2CuSO₄ + CO₂ + 3H₂O",
+      "3CuSO₄ + 2CO₂ + 4H₂O"
+    ],
     "v": "ok"
   },
   {
@@ -4599,9 +4691,16 @@
     "a": "procesamiento-oxidos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-metalurgia-extractiva-tp/q/2024-34.webp"],
-    "s": "En las celdas de electroobtención de cobre metálico, ¿a qué tipo de reacción corresponde la que se presenta a continuación? Cu+2 + 2e−→Cu",
-    "o": ["Iónica.", "De oxidación.", "De reducción.", "De descomposición."],
+    "img": [
+      "/ecep/eb-metalurgia-extractiva-tp/q/2024-34.webp"
+    ],
+    "s": "En las celdas de electroobtención de cobre metálico, ¿a qué tipo de reacción corresponde la que se presenta a continuación?\nCu⁺² + 2e⁻ → Cu",
+    "o": [
+      "Iónica.",
+      "De oxidación.",
+      "De reducción.",
+      "De descomposición."
+    ],
     "v": "ok"
   },
   {

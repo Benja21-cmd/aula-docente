@@ -31,13 +31,18 @@
     "y": 2017,
     "n": 3,
     "a": "suelos-riego",
-    "m": "h",
+    "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-03.webp"],
-    "pre": "Observe el siguiente cuadro:",
-    "s": "Considerando la información del cuadro anterior, ¿cuál de las series de suelo es la más adecuada para establecer un huerto de paltos sin afectar su potencial productivo?",
-    "o": ["Encón.", "Catemu.", "Patagua.", "As Challay."],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2017-03.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2017-03.webp"
+    ],
+    "s": "Observe el siguiente cuadro:\n<t># Serie de suelo | pH | CaCO₃ (%) | Capacidad de aire (%) | CE (dS m⁻¹) | Arcilla (%) | Arena (%)</t>\n<t>Encón | 7,6 | 0,0 | 13,6 | 0,3 | 5,8 | 74,8</t>\n<t>Catemu | 7,3 | 0,0 | 16,6 | 2,5 | 17,1 | 43,1</t>\n<t>Patagua | 8,0 | 3,5 | 21,4 | 1,4 | 22,0 | 20,4</t>\n<t>As Challay | 5,8 | 0,0 | 22,3 | 0,1 | 18,1 | 43,7</t>\nConsiderando la información del cuadro anterior, ¿cuál de las series de suelo es la <u>más adecuada</u> para establecer un huerto de paltos sin afectar su potencial productivo?",
+    "o": [
+      "Encón.",
+      "Catemu.",
+      "Patagua.",
+      "As Challay."
+    ],
     "v": "ok"
   },
   {
@@ -59,8 +64,10 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-05.webp"],
-    "s": "Para determinar el establecimiento del melón, ¿cuál de los siguientes factores ambientales es el más relevante de considerar?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2017-05.webp"
+    ],
+    "s": "Para determinar el establecimiento del melón, ¿cuál de los siguientes factores ambientales es el más <u>relevante</u> de considerar?",
     "o": [
       "Lluvias tardías.",
       "Lluvias tempranas.",
@@ -88,8 +95,10 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-07.webp"],
-    "s": "Para preparar el suelo para un cultivo, ¿cuál es la principal ventaja de usar un arado de tipo cincel?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2017-07.webp"
+    ],
+    "s": "Para preparar el suelo para un cultivo, ¿cuál es la <u>principal</u> ventaja de usar un arado de tipo cincel?",
     "o": [
       "Facilita la inversión del suelo.",
       "Evita la pérdida de humedad.",
@@ -248,8 +257,10 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-19.webp"],
-    "s": "Se requiere definir el sistema de riego que se utilizará en un huerto de nogales de alto potencial productivo. El predio se ubica en un sector ventoso de la Zona Central, posee derechos de agua limitados y el suelo es franco arcilloso sin restricciones de arraigamiento.\nConsiderando las características descritas, ¿qué método de riego es el más apropiado en cuanto a eficiencia del uso del agua, uniformidad y cobertura?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2017-19.webp"
+    ],
+    "s": "Se requiere definir el sistema de riego que se utilizará en un huerto de nogales de alto potencial productivo. El predio se ubica en un sector ventoso de la Zona Central, posee derechos de agua limitados y el suelo es franco arcilloso sin restricciones de arraigamiento.\nConsiderando las características descritas, ¿qué método de riego es el <u>más apropiado</u> en cuanto a eficiencia del uso del agua, uniformidad y cobertura?",
     "o": [
       "Por surcos.",
       "Por microaspersión.",
@@ -520,13 +531,15 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-38.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2017-38.webp"
+    ],
     "s": "Para la conservación de frutas, ¿cuál es el fundamento bioquímico de las atmósferas controladas como complemento a la refrigeración?",
     "o": [
-      "Que el enriquecimiento de O2 en la atmósfera frena la transpiración.",
-      "Que el empobrecimiento de O2 en la atmósfera desacelera la respiración.",
-      "Que el empobrecimiento de O2 en la atmósfera acelera la síntesis de etileno.",
-      "Que el enriquecimiento de O2 en la atmósfera desacelera el metabolismo de los azúcares."
+      "Que el enriquecimiento de O₂ en la atmósfera frena la transpiración.",
+      "Que el empobrecimiento de O₂ en la atmósfera desacelera la respiración.",
+      "Que el empobrecimiento de O₂ en la atmósfera acelera la síntesis de etileno.",
+      "Que el enriquecimiento de O₂ en la atmósfera desacelera el metabolismo de los azúcares."
     ],
     "v": "ok"
   },
@@ -566,8 +579,10 @@
     "a": "cosecha-maquinaria",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-41.webp"],
-    "s": "¿Cuál es el principal manejo de poscosecha destinado a controlar la tasa respiratoria de los arándanos?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2017-41.webp"
+    ],
+    "s": "¿Cuál es el <u>principal</u> manejo de poscosecha destinado a controlar la tasa respiratoria de los arándanos?",
     "o": [
       "Manejo de humedad.",
       "Manejo de grados Brix.",
@@ -583,8 +598,10 @@
     "a": "cosecha-maquinaria",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-42.webp"],
-    "s": "Se utiliza un generador de SO2 dentro de las cajas de uva de mesa que están almacenadas en una cámara de frío (0 °C y con un 90% a 95% de humedad relativa).\n¿Qué consecuencia se busca evitar al utilizar estas condiciones de almacenaje?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2017-42.webp"
+    ],
+    "s": "Se utiliza un generador de SO₂ dentro de las cajas de uva de mesa que están almacenadas en una cámara de frío (0 °C y con un 90% a 95% de humedad relativa).\n¿Qué consecuencia se busca evitar al utilizar estas condiciones de almacenaje?",
     "o": [
       "La respiración del racimo.",
       "La podredumbre del racimo.",
@@ -600,11 +617,13 @@
     "a": "cosecha-maquinaria",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-43.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2017-43.webp"
+    ],
     "s": "Lea la siguiente descripción:\nAlgunas hortalizas, luego de ser cosechadas, son empacadas individualmente con una película de polietileno que las envuelve como una segunda piel.\n¿Qué característica debe tener este material para prolongar la vida poscosecha de las hortalizas?",
     "o": [
-      "Alta permeabilidad al O2.",
-      "Baja permeabilidad al CO2.",
+      "Alta permeabilidad al O₂.",
+      "Baja permeabilidad al CO₂.",
       "Baja permeabilidad al etileno.",
       "Alta permeabilidad al vapor de agua."
     ],
@@ -702,9 +721,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-50.webp"],
-    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es más apropiado para evaluar el desempeño de los estudiantes?",
-    "o": ["Rúbrica.", "Pauta de cotejo.", "Escala de apreciación.", "Portafolio de evidencias."],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2017-50.webp"
+    ],
+    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es <u>más apropiado</u> para evaluar el desempeño de los estudiantes?",
+    "o": [
+      "Rúbrica.",
+      "Pauta de cotejo.",
+      "Escala de apreciación.",
+      "Portafolio de evidencias."
+    ],
     "v": "ok"
   },
   {
@@ -726,8 +752,10 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-52.webp"],
-    "s": "¿Qué opción refiere correctamente a la naturaleza y destino de los residuos industriales?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2017-52.webp"
+    ],
+    "s": "¿Qué opción refiere correctamente a la naturaleza y destino de los <u>residuos industriales</u>?",
     "o": [
       "Son elementos tóxicos que no pueden ser eliminados o valorizados.",
       "Son elementos inorgánicos que no permiten ser tratados por la propia industria.",
@@ -811,8 +839,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2017-58.webp"],
-    "s": "En la educación técnico profesional, ¿cuál de las siguientes estrategias metodológicas permite abordar de manera más directa objetivos de aprendizaje procedimentales?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2017-58.webp"
+    ],
+    "s": "En la educación técnico profesional, ¿cuál de las siguientes estrategias metodológicas permite abordar de manera <u>más directa</u> objetivos de aprendizaje procedimentales?",
     "o": [
       "Juegos de roles.",
       "Salida a terreno.",
@@ -946,13 +976,18 @@
     "y": 2018,
     "n": 8,
     "a": "suelos-riego",
-    "m": "h",
+    "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-08.webp"],
-    "pre": "Observe el siguiente cuadro:",
-    "s": "Considerando la información del cuadro anterior, ¿cuál de las series de suelo es la más adecuada para establecer un huerto de paltos sin afectar su potencial productivo?",
-    "o": ["Encón.", "Catemu.", "Patagua.", "As Challay."],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2018-08.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2018-08.webp"
+    ],
+    "s": "Observe el siguiente cuadro:\n<t># Serie de suelo | pH | CaCO₃ (%) | Capacidad de aire (%) | CE (dS m⁻¹) | Arcilla (%) | Arena (%)</t>\n<t>Encón | 7,6 | 0,0 | 13,6 | 0,3 | 5,8 | 74,8</t>\n<t>Catemu | 7,3 | 0,0 | 16,6 | 2,5 | 17,1 | 43,1</t>\n<t>Patagua | 8,0 | 3,5 | 21,4 | 1,4 | 22,0 | 20,4</t>\n<t>As Challay | 5,8 | 0,0 | 22,3 | 0,1 | 18,1 | 43,7</t>\nConsiderando la información del cuadro anterior, ¿cuál de las series de suelo es la <u>más adecuada</u> para establecer un huerto de paltos sin afectar su potencial productivo?",
+    "o": [
+      "Encón.",
+      "Catemu.",
+      "Patagua.",
+      "As Challay."
+    ],
     "v": "ok"
   },
   {
@@ -960,13 +995,18 @@
     "y": 2018,
     "n": 9,
     "a": "suelos-riego",
-    "m": "h",
+    "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-09.webp"],
-    "pre": "Observe el siguiente cuadro con las características de un suelo de la Zona Central:",
-    "s": "De acuerdo con el potencial agrícola que se desprende del cuadro anterior, ¿qué cultivo es el más apropiado para este suelo?",
-    "o": ["Ají.", "Maíz.", "Poroto.", "Remolacha azucarera."],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2018-09.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2018-09.webp"
+    ],
+    "s": "Observe el siguiente cuadro con las características de un suelo de la Zona Central:\n<t>Moderadamente ácido | </t>\n<t>Franco | </t>\n<t>Estructura de bloques | </t>\n<t>Profundidad efectiva | 40 cm</t>\n<t>MO | 2,5%</t>\n<t>Salinidad | 3 dS m⁻¹</t>\n<t>Nitrógeno disponible | 10 mg kg⁻¹</t>\n<t>Fósforo disponible | 18 mg kg⁻¹</t>\n<t>Potasio disponible | 158 mg kg⁻¹</t>\nDe acuerdo con el potencial agrícola que se desprende del cuadro anterior, ¿qué cultivo es el <u>más apropiado</u> para este suelo?",
+    "o": [
+      "Ají.",
+      "Maíz.",
+      "Poroto.",
+      "Remolacha azucarera."
+    ],
     "v": "ok"
   },
   {
@@ -1000,9 +1040,16 @@
     "a": "cultivo-reproduccion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-12.webp"],
-    "s": "Para establecer 1 ha de lechugas con densidad de 12 plantas por m2 se utilizará un lote de semillas con el 98% de germinación. Por otra parte, 1 g contiene 700 semillas y al momento de trasplante se seleccionará el 85% de las plántulas.\nConsiderando la información anterior, ¿cuántos gramos aproximados de semilla se deben sembrar en la almaciguera?",
-    "o": ["149 g", "175 g", "202 g", "206 g"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2018-12.webp"
+    ],
+    "s": "Para establecer 1 ha de lechugas con densidad de 12 plantas por m² se utilizará un lote de semillas con el 98% de germinación. Por otra parte, 1 g contiene 700 semillas y al momento de trasplante se seleccionará el 85% de las plántulas.\nConsiderando la información anterior, ¿cuántos gramos aproximados de semilla se deben sembrar en la almaciguera?",
+    "o": [
+      "149 g",
+      "175 g",
+      "202 g",
+      "206 g"
+    ],
     "v": "ok"
   },
   {
@@ -1022,9 +1069,16 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-14.webp"],
-    "s": "Si en un cultivo de trigo de 10 ha, se obtuvo una población de 300 plantas/m2, ¿cuál fue la dosis por hectárea de semilla usada? Considere que:\nEl peso de 1 000 semillas es de 47 g.\nEn la prueba de germinación no germinaron 5 semillas de 50.\nSolo existió un 7% de pérdidas por otros factores.",
-    "o": ["141,0 kg/ha", "143,4 kg/ha", "156,5 kg/ha", "168,2 kg/ha"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2018-14.webp"
+    ],
+    "s": "Si en un cultivo de trigo de 10 ha, se obtuvo una población de 300 plantas/m², ¿cuál fue la dosis por hectárea de semilla usada? Considere que:\n<l>El peso de 1 000 semillas es de 47 g.</l>\n<l>En la prueba de germinación no germinaron 5 semillas de 50.</l>\n<l>Solo existió un 7% de pérdidas por otros factores.</l>",
+    "o": [
+      "141,0 kg/ha",
+      "143,4 kg/ha",
+      "156,5 kg/ha",
+      "168,2 kg/ha"
+    ],
     "v": "ok"
   },
   {
@@ -1092,8 +1146,10 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-19.webp"],
-    "s": "Se realizará una enmienda orgánica a un suelo franco arenoso en el que se establecerá un cultivo de tomate industrial.\nSi se considera que la dosis máxima no contaminante de nitrógeno es de 180 Kg de N/ha y se produce un 60% de mineralización, ¿qué enmienda se debe utilizar?\nRealice los cálculos requeridos.",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2018-19.webp"
+    ],
+    "s": "Se realizará una enmienda orgánica a un suelo franco arenoso en el que se establecerá un cultivo de tomate industrial.\nSi se considera que la <u>dosis máxima</u> no contaminante de nitrógeno es de 180 Kg de N/ha y se produce un 60% de mineralización, ¿qué enmienda se debe utilizar?\nRealice los cálculos requeridos.",
     "o": [
       "12,3 ton/ha de guano de vacuno con 2,8% de N.",
       "12,5 ton/ha de guano de broiler con 3,5% de N.",
@@ -1121,8 +1177,10 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-21.webp"],
-    "s": "Se requiere definir el sistema de riego que se utilizará en un huerto de nogales de alto potencial productivo. El predio se ubica en un sector ventoso de la Zona Central, posee caudal de agua limitado y el suelo es franco arcilloso sin restricciones de arraigamiento.\nConsiderando las características descritas, ¿qué método de riego es el más apropiado en cuanto a eficiencia del uso del agua, uniformidad y cobertura?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2018-21.webp"
+    ],
+    "s": "Se requiere definir el sistema de riego que se utilizará en un huerto de nogales de alto potencial productivo. El predio se ubica en un sector ventoso de la Zona Central, posee caudal de agua limitado y el suelo es franco arcilloso sin restricciones de arraigamiento.\nConsiderando las características descritas, ¿qué método de riego es el <u>más apropiado</u> en cuanto a eficiencia del uso del agua, uniformidad y cobertura?",
     "o": [
       "Por surcos.",
       "Por microaspersión.",
@@ -1284,8 +1342,10 @@
     "a": "cosecha-maquinaria",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-33.webp"],
-    "s": "Considerando el menor costo económico, ¿cuál es el índice de madurez fisiológica más preciso para determinar el momento de la cosecha del palto?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2018-33.webp"
+    ],
+    "s": "Considerando el menor costo económico, ¿cuál es el índice de madurez fisiológica <u>más preciso</u> para determinar el momento de la cosecha del palto?",
     "o": [
       "Color de la pulpa.",
       "Calidad de aceite.",
@@ -1347,16 +1407,20 @@
     "a": "cosecha-maquinaria",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-37.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2018-37.webp"
+    ],
     "pre": "Observe la siguiente ilustración que muestra el intercambio de gases con la atmósfera, en frutos:",
     "s": "Para un fruto no climatérico, ¿qué parámetro se debe disminuir en una atmósfera controlada, para evitar la madurez del fruto y aumentar la vida postcosecha?",
     "o": [
-      "Presión parcial de O2.",
-      "Presión parcial de CO2.",
-      "Presión parcial de C2H4.",
-      "Presión parcial de vapor de H2O."
+      "Presión parcial de O₂.",
+      "Presión parcial de CO₂.",
+      "Presión parcial de C₂H₄.",
+      "Presión parcial de vapor de H₂O."
     ],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2018-37.webp"],
+    "ie": [
+      "/ecep/eb-agropecuaria-agricultura-tp/f/2018-37.webp"
+    ],
     "v": "ok"
   },
   {
@@ -1399,8 +1463,10 @@
     "a": "cosecha-maquinaria",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-40.webp"],
-    "s": "Se utiliza un generador de SO2 dentro de las cajas de uva de mesa que están almacenadas en una cámara de frío (0 °C y con un 90% a 95% de humedad relativa).\n¿Qué consecuencia se busca evitar al utilizar estas condiciones de almacenaje?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2018-40.webp"
+    ],
+    "s": "Se utiliza un generador de SO₂ dentro de las cajas de uva de mesa que están almacenadas en una cámara de frío (0 °C y con un 90% a 95% de humedad relativa).\n¿Qué consecuencia se busca evitar al utilizar estas condiciones de almacenaje?",
     "o": [
       "La respiración del racimo.",
       "La podredumbre del racimo.",
@@ -1416,11 +1482,13 @@
     "a": "cosecha-maquinaria",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-41.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2018-41.webp"
+    ],
     "s": "Lea la siguiente descripción:\nAlgunas hortalizas, luego de ser cosechadas, son empacadas individualmente con una película de polietileno que las envuelve como una segunda piel.\n¿Qué característica debe tener este material para prolongar la vida de poscosecha de las hortalizas?",
     "o": [
-      "Alta permeabilidad al O2.",
-      "Baja permeabilidad al CO2.",
+      "Alta permeabilidad al O₂.",
+      "Baja permeabilidad al CO₂.",
       "Baja permeabilidad al etileno.",
       "Alta permeabilidad al vapor de agua."
     ],
@@ -1693,8 +1761,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-58.webp"],
-    "s": "El equipo de gestión de un liceo técnico profesional, junto con los docentes, está trabajando en los siguientes procesos:\nAnálisis de requerimientos que provienen desde el Proyecto Educativo Institucional.\nAnálisis de requerimientos del entorno productivo local.\nAnálisis de dinámica del empleo y las características socioculturales de los estudiantes y de la comunidad educativa.\n¿En qué etapa de la gestión curricular está trabajando este liceo?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2018-58.webp"
+    ],
+    "s": "El equipo de gestión de un liceo técnico profesional, junto con los docentes, está trabajando en los siguientes procesos:\n<l>Análisis de requerimientos que provienen desde el Proyecto Educativo Institucional.</l>\n<l>Análisis de requerimientos del entorno productivo local.</l>\n<l>Análisis de dinámica del empleo y las características socioculturales de los estudiantes y de la comunidad educativa.</l>\n¿En qué etapa de la gestión curricular está trabajando este liceo?",
     "o": [
       "Pertinencia de criterios de evaluación.",
       "Diagnóstico de unidades.",
@@ -1710,9 +1780,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2018-59.webp"],
-    "s": "Una docente requiere seleccionar una estrategia para enseñar la aplicación de un procedimiento complejo, referido al uso de un equipo eléctrico. Principalmente, espera que sus estudiantes aprendan a usar el equipo con especial énfasis en la seguridad propia y de terceros en su operación.\n¿Cuál de las siguientes metodologías permite abordar este aprendizaje de manera más directa?",
-    "o": ["Texto guía.", "Estudio de casos.", "Demostración guiada.", "Resolución de problemas."],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2018-59.webp"
+    ],
+    "s": "Una docente requiere seleccionar una estrategia para enseñar la aplicación de un procedimiento complejo, referido al uso de un equipo eléctrico. Principalmente, espera que sus estudiantes aprendan a usar el equipo con especial énfasis en la seguridad propia y de terceros en su operación.\n¿Cuál de las siguientes metodologías permite abordar este aprendizaje de manera <u>más directa</u>?",
+    "o": [
+      "Texto guía.",
+      "Estudio de casos.",
+      "Demostración guiada.",
+      "Resolución de problemas."
+    ],
     "v": "ok"
   },
   {
@@ -1820,13 +1897,18 @@
     "y": 2019,
     "n": 8,
     "a": "suelos-riego",
-    "m": "h",
+    "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-08.webp"],
-    "pre": "Observe el siguiente cuadro:",
-    "s": "Considerando la información del cuadro anterior, ¿cuál de las series de suelo es la más adecuada para establecer un huerto de paltos sin afectar su potencial productivo?",
-    "o": ["Encón.", "Catemu.", "Patagua.", "As Challay."],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2019-08.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2019-08.webp"
+    ],
+    "s": "Observe el siguiente cuadro:\n<t># Serie de suelo | pH | CaCO₃ (%) | Capacidad de aire (%) | CE (dS m⁻¹) | Arcilla (%) | Arena (%)</t>\n<t>Encón | 7,6 | 0,0 | 13,6 | 0,3 | 5,8 | 74,8</t>\n<t>Catemu | 7,3 | 0,0 | 16,6 | 2,5 | 17,1 | 43,1</t>\n<t>Patagua | 8,0 | 3,5 | 21,4 | 1,4 | 22,0 | 20,4</t>\n<t>As Challay | 5,8 | 0,0 | 22,3 | 0,1 | 18,1 | 43,7</t>\nConsiderando la información del cuadro anterior, ¿cuál de las series de suelo es la <u>más adecuada</u> para establecer un huerto de paltos sin afectar su potencial productivo?",
+    "o": [
+      "Encón.",
+      "Catemu.",
+      "Patagua.",
+      "As Challay."
+    ],
     "v": "ok"
   },
   {
@@ -1853,9 +1935,16 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-10.webp"],
-    "s": "Un cultivo de trigo candeal tuvo 335 espigas/m2, con 44 granos en promedio por espiga y el peso de mil granos de 55 g.\nSi el rendimiento estimado fue 77,99 qqm/ha, ¿cuál fue el porcentaje de granos llenos por espiga?",
-    "o": ["56,4%", "70,5%", "80,0%", "96,2%"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2019-10.webp"
+    ],
+    "s": "Un cultivo de trigo candeal tuvo 335 espigas/m², con 44 granos en promedio por espiga y el peso de mil granos de 55 g.\nSi el rendimiento estimado fue 77,99 qqm/ha, ¿cuál fue el porcentaje de granos llenos por espiga?",
+    "o": [
+      "56,4%",
+      "70,5%",
+      "80,0%",
+      "96,2%"
+    ],
     "v": "ok"
   },
   {
@@ -1905,18 +1994,18 @@
     "y": 2019,
     "n": 15,
     "a": "suelos-riego",
-    "m": "h",
+    "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-15.webp"],
-    "pre": "Se tiene un huerto de paltos en la V Región sobre un suelo con las siguientes propiedades físicas:\nPropiedades físicas del suelo",
-    "s": "Considerando la información anterior, ¿qué estrategia de riego se debe utilizar para obtener la mejor eficiencia en la aplicación del agua y evitar problemas de asfixia radicular?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2019-15.webp"
+    ],
+    "s": "Se tiene un huerto de paltos en la V Región sobre un suelo con las siguientes propiedades físicas:\nPropiedades físicas del suelo\n<t># Da (g/cm³) | Porosidad total (%) | CC (%) | Microporos (%) | Arcilla (%) | Limo (%) | Arena (%)</t>\n<t>1,30 | 55,86 | 30 | 40,64 | 67,48 | 16,39 | 16,13</t>\nConsiderando la información anterior, ¿qué estrategia de riego se debe utilizar para obtener la mejor eficiencia en la aplicación del agua y evitar problemas de asfixia radicular?",
     "o": [
       "Reponer la evapotranspiración diaria con pulsos de riego mediante goteo.",
       "Reponer la evapotranspiración diaria con pulsos de riego mediante microaspersión.",
       "Reponer la evapotranspiración acumulada con umbral de riego del 30% mediante goteo.",
       "Reponer la evapotranspiración acumulada con umbral de riego del 10% mediante microaspersión."
     ],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2019-15.webp"],
     "v": "ok"
   },
   {
@@ -1943,9 +2032,16 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-17.webp"],
-    "s": "Se requiere evaluar y corregir la fertilización de un cultivo de uva de mesa, por lo que se decide efectuar un análisis foliar que permita conocer el estado nutricional de las plantas.\nPara efectuar dicho análisis, ¿en qué estado fenológico de la vid se debe realizar el muestreo?",
-    "o": ["En floración.", "En baya madura.", "En brote de 20 cm.", "En baya de 6 a 5 cm."],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2019-17.webp"
+    ],
+    "s": "Se requiere evaluar y corregir la fertilización de un cultivo de uva de mesa, por lo que se decide efectuar un análisis foliar que permita conocer el <u>estado nutricional</u> de las plantas.\nPara efectuar dicho análisis, ¿en qué estado fenológico de la vid se debe realizar el muestreo?",
+    "o": [
+      "En floración.",
+      "En baya madura.",
+      "En brote de 20 cm.",
+      "En baya de 6 a 5 cm."
+    ],
     "v": "ok"
   },
   {
@@ -2032,8 +2128,10 @@
     "a": "fitosanitario",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-23.webp"],
-    "s": "En un campo dedicado a la producción de uva de mesa, deciden efectuar una poda en verde. Para este proceso se debe considerar que los racimos ya fueron formados y en dos o tres semanas serán cosechados.\nSi en el cultivo descrito se elimina gran cantidad de material vegetal, ¿qué efecto negativo puede tener la poda en verde?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2019-23.webp"
+    ],
+    "s": "En un campo dedicado a la producción de uva de mesa, deciden efectuar una poda en verde. Para este proceso se debe considerar que los racimos ya fueron formados y en dos o tres semanas serán cosechados.\nSi en el cultivo descrito se elimina gran cantidad de material vegetal, ¿qué efecto <u>negativo</u> puede tener la poda en verde?",
     "o": [
       "Aumento de la evaporación de la humedad.",
       "Incremento moderado de la fotosíntesis neta.",
@@ -2088,16 +2186,20 @@
     "a": "suelos-riego",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-27.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2019-27.webp"
+    ],
     "pre": "En un predio de la Zona Sur, se tiene un cultivo de papas con síntomas de tizón tardío en el follaje, enfermedad cuyo ciclo se muestra en la siguiente figura:",
-    "s": "Fuente: Infografía ciclo del tizón tardío adaptado de www.papachile.cl\nConsiderando el ciclo descrito en la imagen anterior, ¿qué práctica, dentro del manejo integrado, se puede adoptar para disminuir la infección hacia los tubérculos?",
+    "s": "<r>Fuente: Infografía ciclo del tizón tardío adaptado de www.papachile.cl</r>\nConsiderando el ciclo descrito en la imagen anterior, ¿qué práctica, dentro del manejo integrado, se puede adoptar para disminuir la infección hacia los tubérculos?",
     "o": [
       "Realizar aporcas altas.",
       "Utilizar riego por aspersión.",
       "Establecer alta densidad de plantas.",
       "Mantener el follaje durante la cosecha."
     ],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2019-27.webp"],
+    "ie": [
+      "/ecep/eb-agropecuaria-agricultura-tp/f/2019-27.webp"
+    ],
     "v": "ok"
   },
   {
@@ -2214,11 +2316,20 @@
     "a": "cosecha-maquinaria",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-35.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2019-35.webp"
+    ],
     "pre": "Observe la siguiente imagen que muestra el hábito de crecimiento de las plantas de poroto:",
-    "s": "En la imagen anterior, ¿qué hábito de crecimiento presenta la mejor aptitud para cosecha mecanizada de porotos verdes con destino agroindustrial?",
-    "o": ["Tipo I.", "Tipo II.", "Tipo III.", "Tipo IV."],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2019-35.webp"],
+    "s": "En la imagen anterior, ¿qué hábito de crecimiento presenta la <u>mejor aptitud</u> para cosecha mecanizada de porotos verdes con destino agroindustrial?",
+    "o": [
+      "Tipo I.",
+      "Tipo II.",
+      "Tipo III.",
+      "Tipo IV."
+    ],
+    "ie": [
+      "/ecep/eb-agropecuaria-agricultura-tp/f/2019-35.webp"
+    ],
     "v": "ok"
   },
   {
@@ -2531,8 +2642,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-57.webp"],
-    "s": "De acuerdo con las recomendaciones que entrega la ONEMI, si un docente está trabajando en el taller con sus estudiantes, ¿qué acción debe realizar este docente durante un sismo fuerte?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2019-57.webp"
+    ],
+    "s": "De acuerdo con las recomendaciones que entrega la ONEMI, si un docente está trabajando en el taller con sus estudiantes, ¿qué acción debe realizar este docente <u>durante</u> un sismo fuerte?",
     "o": [
       "Bajar objetos peligrosos a nivel del suelo.",
       "Evacuar a los estudiantes hacia una zona segura.",
@@ -2548,8 +2661,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2019-58.webp"],
-    "s": "De acuerdo con las orientaciones para la gestión e implementación del currículum de la FDTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2019-58.webp"
+    ],
+    "s": "De acuerdo con las orientaciones para la gestión e implementación del currículum de la FDTP, ¿cuál es la <u>primera</u> tarea a realizar por los docentes para la apropiación del currículum?",
     "o": [
       "Ejecutar un diagnóstico escolar.",
       "Efectuar una contextualización curricular.",
@@ -2682,13 +2797,18 @@
     "y": 2020,
     "n": 7,
     "a": "suelos-riego",
-    "m": "h",
+    "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-07.webp"],
-    "pre": "Un suelo presenta las siguientes características:",
-    "s": "¿Qué hortaliza sería recomendable establecer en esta condición del suelo?",
-    "o": ["Acelga.", "Lechuga.", "Espárrago.", "Zanahoria."],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2020-07.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2020-07.webp"
+    ],
+    "s": "Un suelo presenta las siguientes características:\n<t>Profundidad efectiva | 50 cm</t>\n<t>Pedregosidad | 42%</t>\n<t>Clase textural | Franco - arcilloso</t>\n<t>pH | 5,5</t>\n<t>Conductividad eléctrica | 4 dS/m</t>\n¿Qué hortaliza sería recomendable establecer en esta condición del suelo?",
+    "o": [
+      "Acelga.",
+      "Lechuga.",
+      "Espárrago.",
+      "Zanahoria."
+    ],
     "v": "ok"
   },
   {
@@ -2698,8 +2818,10 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-08.webp"],
-    "s": "En los últimos años, las plantaciones de paltos de las regiones de Coquimbo y Valparaíso se han extendido hacia las laderas de los cerros utilizando superficies que tradicionalmente fueron consideradas no aptas para la agricultura.\nConsiderando esta situación y que se han desarrollado diversos sistemas de plantación en cerro, ¿cuál de las siguientes configuraciones del terreno podría agravar procesos erosivos de los suelos?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2020-08.webp"
+    ],
+    "s": "En los últimos años, las plantaciones de paltos de las regiones de Coquimbo y Valparaíso se han extendido hacia las laderas de los cerros utilizando superficies que tradicionalmente fueron consideradas no aptas para la agricultura.\nConsiderando esta situación y que se han desarrollado diversos sistemas de plantación en cerro, ¿cuál de las siguientes configuraciones del terreno podría <u>agravar</u> procesos erosivos de los suelos?",
     "o": [
       "Camellones en contra pendiente, porque infiltra el agua de la escorrentía.",
       "Camellones a favor de la pendiente, porque deja expuesto el horizonte B.",
@@ -2715,8 +2837,10 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-09.webp"],
-    "s": "Para establecer en la Región de la Araucanía un cultivo de repollo sobre un suelo con pH 5,8 se requiere aplicar 50 Kg de N y 90 Kg de P2O5 por ha.\nConsiderando las características descritas, ¿qué cantidad y tipo de fertilizantes se deben aplicar para no promover la acidificación del suelo?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2020-09.webp"
+    ],
+    "s": "Para establecer en la Región de la Araucanía un cultivo de repollo sobre un suelo con pH 5,8 se requiere aplicar 50 Kg de N y 90 Kg de P₂O₅ por ha.\nConsiderando las características descritas, ¿qué cantidad y tipo de fertilizantes se deben aplicar para no promover la acidificación del suelo?",
     "o": [
       "67,4 Kg/ha de urea (46-0-0) y 173 Kg/ha de fosfato mono amónico (11-52-0).",
       "195,2 Kg/ha de fosfato diamónico (18-46-0) y 14,8 Kg/ha de urea (46-0-0).",
@@ -2730,17 +2854,18 @@
     "y": 2020,
     "n": 10,
     "a": "suelos-riego",
-    "m": "h",
+    "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-10.webp"],
-    "s": "Para un rendimiento esperado de 78 qqm/ha con un IC de 0,42 y 15% de humedad en el grano, ¿qué dosis y tipo de nutriente se debió aplicar para evitar la sintomatología del cultivo?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2020-10.webp"
+    ],
+    "s": "En un cultivo de trigo en suelo trumao se presenta la siguiente sintomatología: escaso desarrollo, crecimiento alargado y delgado, coloración verde amarillenta de las hojas basales que progresa hacia las hojas nuevas, escasa macolla y follaje ralo.\nSe tiene la siguiente información respecto de los nutrientes:\n<t># Nutriente | Requerimiento interno | Suministro suelo | Eficiencia fertilización</t>\n<t>N | 1,2 | 40 kg/ha | 60%</t>\n<t>P | 0,17 | 18 kg/ha | 14%</t>\nPara un rendimiento esperado de 78 qqm/ha con un IC de 0,42 y 15% de humedad en el grano, ¿qué dosis y tipo de nutriente se debió aplicar para evitar la sintomatología del cultivo?",
     "o": [
       "26,8 kg de fósforo/ha",
       "62,9 kg de fósforo/ha",
       "189,4 kg de nitrógeno/ha",
       "249,0 kg de nitrógeno/ha"
     ],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2020-10.webp"],
     "v": "ok"
   },
   {
@@ -2750,9 +2875,16 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-11.webp"],
-    "s": "Un cultivo de trigo candeal tuvo 335 espigas/m2, con 44 granos en promedio por espiga y el peso de mil granos de 55 g.\nSi el rendimiento estimado fue 77,99 qqm/ha, ¿cuál fue el porcentaje de granos llenos por espiga?",
-    "o": ["56,4%", "70,5%", "80,0%", "96,2%"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2020-11.webp"
+    ],
+    "s": "Un cultivo de trigo candeal tuvo 335 espigas/m², con 44 granos en promedio por espiga y el peso de mil granos de 55 g.\nSi el rendimiento estimado fue 77,99 qqm/ha, ¿cuál fue el porcentaje de granos llenos por espiga?",
+    "o": [
+      "56,4%",
+      "70,5%",
+      "80,0%",
+      "96,2%"
+    ],
     "v": "ok"
   },
   {
@@ -2818,8 +2950,10 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-16.webp"],
-    "s": "Considerando las fechas de siembra y cosecha de las especies hortícolas en la Zona Central, ¿qué secuencia de cultivos corresponde a un uso más intensivo del suelo?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2020-16.webp"
+    ],
+    "s": "Considerando las fechas de siembra y cosecha de las especies hortícolas en la Zona Central, ¿qué secuencia de cultivos corresponde a un uso <u>más intensivo</u> del suelo?",
     "o": [
       "Haba – tomate - lechuga - brócoli.",
       "Tomate – maíz dulce – brócoli - lechuga.",
@@ -2920,9 +3054,16 @@
     "a": "cultivo-reproduccion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-22.webp"],
-    "s": "En un huerto de cerezos que cuenta con condiciones climáticas estables, ¿qué tipo de raleo se debe realizar para obtener la mejor calidad en el calibre de la fruta?",
-    "o": ["De flores.", "De frutos.", "De dardos.", "De yemas florales."],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2020-22.webp"
+    ],
+    "s": "En un huerto de cerezos que cuenta con condiciones climáticas estables, ¿qué tipo de raleo se debe realizar para obtener la <u>mejor calidad</u> en el calibre de la fruta?",
+    "o": [
+      "De flores.",
+      "De frutos.",
+      "De dardos.",
+      "De yemas florales."
+    ],
     "v": "ok"
   },
   {
@@ -3107,11 +3248,21 @@
     "a": "cosecha-maquinaria",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-34.webp"],
-    "s": "En la imagen anterior, ¿qué hábito de crecimiento presenta la mejor aptitud para cosecha mecanizada de porotos verdes con destino agroindustrial?",
-    "o": ["Tipo I.", "Tipo II.", "Tipo III.", "Tipo IV."],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2020-34.webp"],
-    "v": "ok"
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2020-34.webp"
+    ],
+    "s": "En la imagen anterior, ¿qué hábito de crecimiento presenta la <u>mejor aptitud</u> para cosecha mecanizada de porotos verdes con destino agroindustrial?",
+    "o": [
+      "Tipo I.",
+      "Tipo II.",
+      "Tipo III.",
+      "Tipo IV."
+    ],
+    "ie": [
+      "/ecep/eb-agropecuaria-agricultura-tp/f/2020-34.webp"
+    ],
+    "v": "ok",
+    "pre": "Observe la siguiente imagen que muestra el hábito de crecimiento de las plantas de poroto:"
   },
   {
     "id": "agag-2020-35",
@@ -3137,12 +3288,14 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-36.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2020-36.webp"
+    ],
     "s": "¿Para qué se usan envases de plástico transparentes y perforados en la venta o exportación de frutillas frescas?",
     "o": [
       "Para acelerar el enfriamiento y reducir la condensación.",
-      "Para aumentar la concentración de O2 y reducir transpiración.",
-      "Para disminuir la concentración de CO2 y aumentar la respiración.",
+      "Para aumentar la concentración de O₂ y reducir transpiración.",
+      "Para disminuir la concentración de CO₂ y aumentar la respiración.",
       "Para disminuir la concentración de etileno y aumentar la respiración."
     ],
     "v": "ok"
@@ -3365,8 +3518,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-52.webp"],
-    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2020-52.webp"
+    ],
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que <u>mejor</u> cumple los requerimientos de la docente?",
     "o": [
       "Un tablero virtual para compartir enlaces como Symbaloo.",
       "Una aplicación para hacer lluvias de ideas como Stormboard.",
@@ -3382,8 +3537,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-53.webp"],
-    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2020-53.webp"
+    ],
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la <u>primera</u> tarea a realizar por los docentes para la apropiación del currículum?",
     "o": [
       "Ejecutar un diagnóstico escolar.",
       "Efectuar una contextualización curricular.",
@@ -3433,9 +3590,16 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2020-56.webp"],
-    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
-    "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2020-56.webp"
+    ],
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico</u>.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": [
+      "A la actitud.",
+      "A la destreza.",
+      "A la habilidad.",
+      "Al conocimiento."
+    ],
     "v": "ok"
   },
   {
@@ -3582,13 +3746,18 @@
     "y": 2021,
     "n": 7,
     "a": "suelos-riego",
-    "m": "h",
+    "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-07.webp"],
-    "pre": "Un suelo presenta las siguientes características:",
-    "s": "¿Qué hortaliza sería recomendable establecer en esta condición del suelo?",
-    "o": ["Acelga.", "Lechuga.", "Espárrago.", "Zanahoria."],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2021-07.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2021-07.webp"
+    ],
+    "s": "Un suelo presenta las siguientes características:\n<t>Profundidad efectiva | 50 cm</t>\n<t>Pedregosidad | 42%</t>\n<t>Clase textural | Franco - arcilloso</t>\n<t>pH | 5,5</t>\n<t>Conductividad eléctrica | 4 dS/m</t>\n¿Qué hortaliza sería recomendable establecer en esta condición del suelo?",
+    "o": [
+      "Acelga.",
+      "Lechuga.",
+      "Espárrago.",
+      "Zanahoria."
+    ],
     "v": "ok"
   },
   {
@@ -3694,13 +3863,15 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-16.webp"],
-    "s": "Considerando las fechas de siembra y cosecha de las especies hortícolas en la Zona Central, ¿qué secuencia de cultivos corresponde a un uso más intensivo del suelo?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2021-16.webp"
+    ],
+    "s": "Considerando las fechas de siembra y cosecha de las especies hortícolas en la Zona Central, ¿qué secuencia de cultivos corresponde a un uso <u>más intensivo</u> del suelo?",
     "o": [
       "Haba - tomate - lechuga - brócoli.",
       "Tomate - maíz dulce - brócoli - lechuga.",
       "Maíz dulce - poroto verde - brócoli - lechuga.",
-      "Brócoli - tomate - poroto verde — cebolla de guarda."
+      "Brócoli - tomate - poroto verde – cebolla de guarda."
     ],
     "v": "ok"
   },
@@ -3971,12 +4142,14 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-36.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2021-36.webp"
+    ],
     "s": "¿Para qué se usan envases de plástico transparentes y perforados en la venta o exportación de frutillas frescas?",
     "o": [
       "Para acelerar el enfriamiento y reducir la condensación.",
-      "Para aumentar la concentración de O» y reducir transpiración.",
-      "Para disminuir la concentración de CO» y aumentar la respiración.",
+      "Para aumentar la concentración de O₂ y reducir transpiración.",
+      "Para disminuir la concentración de CO₂ y aumentar la respiración.",
       "Para disminuir la concentración de etileno y aumentar la respiración."
     ],
     "v": "ok"
@@ -4008,9 +4181,16 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-39.webp"],
-    "s": "Durante el transporte de duraznos y nectarines, ¿qué desorden fisiológico se puede desarrollar, si la temperatura de almacenamiento disminuye bajo los 5 *C en gran parte del trayecto?",
-    "o": ["Partidura.", "Entintado.", "Escaldado.", "Harinosidad."],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2021-39.webp"
+    ],
+    "s": "Durante el transporte de duraznos y nectarines, ¿qué desorden fisiológico se puede desarrollar, si la temperatura de almacenamiento disminuye bajo los 5°C en gran parte del trayecto?",
+    "o": [
+      "Partidura.",
+      "Entintado.",
+      "Escaldado.",
+      "Harinosidad."
+    ],
     "v": "ok"
   },
   {
@@ -4181,8 +4361,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-52.webp"],
-    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2021-52.webp"
+    ],
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo.\n¿Cuál de las siguientes herramientas es la que <u>mejor</u> cumple los requerimientos de la docente?",
     "o": [
       "Un tablero virtual para compartir enlaces como Symbaloo.",
       "Una aplicación para hacer lluvias de ideas como Stormboard.",
@@ -4198,8 +4380,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-53.webp"],
-    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2021-53.webp"
+    ],
+    "s": "De acuerdo con las Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál es la <u>primera</u> tarea a realizar por los docentes para la apropiación del currículum?",
     "o": [
       "Ejecutar un diagnóstico escolar.",
       "Efectuar una contextualización curricular.",
@@ -4242,9 +4426,16 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2021-56.webp"],
-    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
-    "o": ["Ala actitud.", "Ala destreza.", "Ala habilidad.", "Al conocimiento."],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2021-56.webp"
+    ],
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico</u>.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": [
+      "Ala actitud.",
+      "Ala destreza.",
+      "Ala habilidad.",
+      "Al conocimiento."
+    ],
     "v": "ok"
   },
   {
@@ -4308,8 +4499,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-01.webp"],
-    "s": "Una docente presenta a los estudiantes el caso de un productor de variadas hortalizas orgánicas, quien ha logrado implementar las siguientes prácticas:\nRiego tecnificado de alta eficiencia. Manejo de residuos, cumpliendo normas de productos orgánicos. 60% de energía es obtenida mediante paneles fotovoltaicos.\nUn estudiante menciona que el caso estudiado parece ideal en términos de manejo de recursos, y que le gustaría saber qué prácticas se podrían desarrollar para mejorar la sustentabilidad en el caso estudiado.\nConsiderando la situación anterior, ¿cuál de los siguientes ejemplos le permite a la docente responder al estudiante abordando la sustentabilidad como un concepto multidimensional?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2022-01.webp"
+    ],
+    "s": "Una docente presenta a los estudiantes el caso de un productor de variadas hortalizas orgánicas, quien ha logrado implementar las siguientes prácticas:\n<l>Riego tecnificado de alta eficiencia.</l>\n<l>Manejo de residuos, cumpliendo normas de productos orgánicos.</l>\n<l>60% de energía es obtenida mediante paneles fotovoltaicos.</l>\nUn estudiante menciona que el caso estudiado parece ideal en términos de manejo de recursos, y que le gustaría saber qué prácticas se podrían desarrollar para mejorar la sustentabilidad en el caso estudiado.\nConsiderando la situación anterior, ¿cuál de los siguientes ejemplos le permite a la docente responder al estudiante abordando la sustentabilidad como un concepto multidimensional?",
     "o": [
       "Establecer una cooperativa agrícola con otros vecinos y agricultores del territorio.",
       "Usar enmiendas orgánicas para mejorar la estructura y capacidad de retención del agua del suelo.",
@@ -4342,8 +4535,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-03.webp"],
-    "s": "Una docente está observando procedimientos propios de las aplicaciones de productos fitosanitarios en contextos de simulación. Un estudiante realiza el siguiente procedimiento tras una aplicación:\n1, Se enjuaga las botas y los guantes.\n2. Se retira la mascarilla y la guarda.\n3. Se quita el traje de aplicación y lo desecha.\n4. Se enjuaga nuevamente los guantes y se los quita.\nAnte este proceder del estudiante, ¿qué intervención del docente permite orientarlo para que cumpla con las recomendaciones de seguridad?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2022-03.webp"
+    ],
+    "s": "Una docente está observando procedimientos propios de las aplicaciones de productos fitosanitarios en contextos de simulación. Un estudiante realiza el siguiente procedimiento tras una aplicación:\n1. Se enjuaga las botas y los guantes.\n2. Se retira la mascarilla y la guarda.\n3. Se quita el traje de aplicación y lo desecha.\n4. Se enjuaga nuevamente los guantes y se los quita.\nAnte este proceder del estudiante, ¿qué intervención del docente permite orientarlo para que cumpla con las recomendaciones de seguridad?",
     "o": [
       "Indicar al estudiante que las botas se enjuagan al final del procedimiento.",
       "Indicar al estudiante que los guantes se los debe quitar antes que el traje.",
@@ -4493,11 +4688,13 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-14.webp"],
-    "s": "Durante una actividad, la docente ha planificado que los estudiantes realicen distintos tipos de injertos. En su planificación consideró los siguientes tipos de injertos para practicar secuencialmente:\n= Injerto en hendidura.\n= Injerto de puente.\n= Injerto en lengúeta.\n= Injerto de púa en empalme.\n= Injerto de escudete (en T).\nTras comenzar con el injerto en hendidura, notó que a los estudiantes se les hacía complejo realizar los cortes y conseguir una unión correcta, a causa de la falta de experiencia, por lo que se vio en la necesidad de repensar el orden original de los ejercicios de injertación, tomando en cuenta que debía partir por el más sencillo en cuanto al tipo y número de cortes.\nConsiderando lo anterior, ¿con cuál de los siguientes injertos debería comenzar la docente para continuar con el ejercicio de los estudiantes?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2022-14.webp"
+    ],
+    "s": "Durante una actividad, la docente ha planificado que los estudiantes realicen distintos tipos de injertos. En su planificación consideró los siguientes tipos de injertos para practicar secuencialmente:\n<l>Injerto en hendidura.</l>\n<l>Injerto de puente.</l>\n<l>Injerto en lengüeta.</l>\n<l>Injerto de púa en empalme.</l>\n<l>Injerto de escudete (en T).</l>\nTras comenzar con el injerto en hendidura, notó que a los estudiantes se les hacía complejo realizar los cortes y conseguir una unión correcta, a causa de la falta de experiencia, por lo que se vio en la necesidad de repensar el orden original de los ejercicios de injertación, tomando en cuenta que debía partir por el más sencillo en cuanto al tipo y número de cortes.\nConsiderando lo anterior, ¿con cuál de los siguientes injertos debería comenzar la docente para continuar con el ejercicio de los estudiantes?",
     "o": [
       "Injerto de puente.",
-      "Injerto en lengúeta.",
+      "Injerto en lengüeta.",
       "Injerto de escudete (en T).",
       "Injerto de púa en empalme."
     ],
@@ -4574,9 +4771,16 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-20.webp"],
-    "s": "En una zona se ha registrado una evapotranspiración de referencia de 42 mm/semana para el período en que las plantas presentan su mayor área foliar.\nLa bibliografía indica los siguientes valores de Kc para el cultivo:\nFase desarrollo 1: 0,2 Fase desarrollo 2: 0,4 Fase desarrollo 3: 0,5 Fase desarrollo 4: 0,3 ¿Cuál es el requerimiento hídrico diario para el período indicado?",
-    "o": ["1,2 mm/día.", "1,8 mm/día.", "2,4 mm/día.", "3,0 mm/día."],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2022-20.webp"
+    ],
+    "s": "En una zona se ha registrado una evapotranspiración de referencia de 42 mm/semana para el período en que las plantas presentan su mayor área foliar.\nLa bibliografía indica los siguientes valores de Kc para el cultivo:\nFase desarrollo 1: 0,2\nFase desarrollo 2: 0,4\nFase desarrollo 3: 0,5\nFase desarrollo 4: 0,3\n¿Cuál es el requerimiento hídrico diario para el período indicado?",
+    "o": [
+      "1,2 mm/día.",
+      "1,8 mm/día.",
+      "2,4 mm/día.",
+      "3,0 mm/día."
+    ],
     "v": "ok"
   },
   {
@@ -4671,9 +4875,16 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-26.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2022-26.webp"
+    ],
     "s": "¿En qué estructura de la planta de uva de mesa producen daño por ovipostura las hembras de trips (Frankiniella occidentalis)?",
-    "o": ["Enla hoja.", "En la baya.", "En la madera.", "En la yema algodonosa."],
+    "o": [
+      "En la hoja.",
+      "En la baya.",
+      "En la madera.",
+      "En la yema algodonosa."
+    ],
     "v": "ok"
   },
   {
@@ -4795,13 +5006,18 @@
     "y": 2022,
     "n": 34,
     "a": "suelos-riego",
-    "m": "h",
+    "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-34.webp"],
-    "pre": "Se requiere hacer una estimación del rendimiento de un cultivo de trigo sembrado a 17,5 cm entre hileras. En la siguiente tabla se presentan los datos levantados en campo:",
-    "s": "Considerando los datos presentados en la tabla, ¿cuál es el rendimiento aproximado esperable del cultivo?",
-    "o": ["1.396 kg/ha", "1.452 kg/ha", "7.979 kg/ha", "8.295 kg/ha"],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2022-34.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2022-34.webp"
+    ],
+    "s": "Se requiere hacer una estimación del rendimiento de un cultivo de trigo sembrado a 17,5 cm entre hileras. En la siguiente tabla se presentan los datos levantados en campo:\n<t>Número de espigas por metro lineal | 60</t>\n<t>Número de granos por espiga | 44</t>\n<t>Peso de 1.000 granos | 55 g</t>\n<t>Porcentaje de granos llenos | 96,2</t>\nConsiderando los datos presentados en la tabla, ¿cuál es el rendimiento aproximado esperable del cultivo?",
+    "o": [
+      "1.396 kg/ha",
+      "1.452 kg/ha",
+      "7.979 kg/ha",
+      "8.295 kg/ha"
+    ],
     "v": "ok"
   },
   {
@@ -4811,13 +5027,15 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-35.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2022-35.webp"
+    ],
     "s": "Si se busca obtener el mayor número de plantas de buena calidad para su posterior trasplante, ¿en qué condiciones se debe establecer una almaciguera de cebollas?",
     "o": [
-      "Temperatura en rango de 25 a 33 *C, 3 dS/m de CE y riegos profundos.",
-      "Temperatura en rango de 8 a 12 *C, 2,5 dS/m de CE y protegidos del sol.",
-      "Temperatura en rango de 18 a 24 *C, 1,5 dS/m de CE y siembra en línea.",
-      "Temperatura en rango de 28 a 30 *C, 4 dS/m de CE y más de 20 g de semilla por m²."
+      "Temperatura en rango de 25 a 33°C, 3 dS/m de CE y riegos profundos.",
+      "Temperatura en rango de 8 a 12°C, 2,5 dS/m de CE y protegidos del sol.",
+      "Temperatura en rango de 18 a 24°C, 1,5 dS/m de CE y siembra en línea.",
+      "Temperatura en rango de 28 a 30°C, 4 dS/m de CE y más de 20 g de semilla por m²."
     ],
     "v": "ok"
   },
@@ -4889,18 +5107,18 @@
     "y": 2022,
     "n": 40,
     "a": "suelos-riego",
-    "m": "h",
+    "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2022-40.webp"],
-    "pre": "En un suelo franco arcilloso se sembró maíz grano. Durante el ciclo de desarrollo del cultivo hubo periodos en que el contenido de humedad del suelo estuvo bajo el umbral de riego.\nEn la siguiente tabla se presenta la apariencia del suelo (obtenida mediante el método del tacto que estima la humedad del suelo según la textura) en las distintas etapas de desarrollo del cultivo.",
-    "s": "De acuerdo con la información entregada, ¿cómo serán las mazorcas al momento de la cosecha?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2022-40.webp"
+    ],
+    "s": "En un suelo franco arcilloso se sembró maíz grano. Durante el ciclo de desarrollo del cultivo hubo periodos en que el contenido de humedad del suelo estuvo bajo el umbral de riego.\nEn la siguiente tabla se presenta la apariencia del suelo (obtenida mediante el método del tacto que estima la humedad del suelo según la textura) en las distintas etapas de desarrollo del cultivo.\n<t># Etapa de desarrollo del cultivo | Apariencia del suelo</t>\n<t>V5 | Forma una bola suave con la marca de los dedos definida, hay manchas de agua en los dedos. Se puede armar un cilindro de 3 mm y una cinta entre los dedos índice y pulgar.</t>\n<t>V10 - V12 | Forma una bola, deja una capa desigual de suelo/agua entre mediana y gruesa en los dedos (mancha de suelo y agua en las manos), forma fácilmente una cinta entre los dedos pulgar e índice.</t>\n<t>VT | Forma una bola, deja una capa desigual de suelo/agua entre mediana y gruesa en los dedos (mancha de suelo y agua en las manos), forma fácilmente una cinta entre los dedos pulgar e índice.</t>\n<t>R1 | Forma una bola débil, muy pocos agregados se caen, no hay manchas de agua en los dedos, los terrones se aplanan cuando se ejerce presión.</t>\n<t>R3 | Forma una bola, deja una capa desigual de suelo/agua entre mediana y gruesa en los dedos (mancha de suelo y agua en las manos), forma fácilmente una cinta entre los dedos pulgar e índice.</t>\nDe acuerdo con la información entregada, ¿cómo serán las mazorcas al momento de la cosecha?",
     "o": [
       "Mazorcas pequeñas con pocos granos por hilera.",
       "Mazorcas con hileras completas con granos chupados.",
       "Mazorcas con hileras incompletas por granos sin fecundar.",
       "Mazorcas en forma de botella con reducción de hileras en la punta."
     ],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2022-40.webp"],
     "v": "ok"
   },
   {
@@ -4983,8 +5201,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2023-04.webp"],
-    "s": "Un docente planifica un taller de riego en el que espera, entre otros aprendizajes, evaluar las habilidades de trabajo en equipo de sus estudiantes. ¿En cuál de las siguientes actividades el docente puede observar el desarrollo de estas habilidades en sus estudiantes?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2023-04.webp"
+    ],
+    "s": "Un docente planifica un taller de riego en el que espera, entre otros aprendizajes, evaluar las habilidades de trabajo en equipo de sus estudiantes.\n¿En cuál de las siguientes actividades el docente puede observar el desarrollo de estas habilidades en sus estudiantes?",
     "o": [
       "En la instalación del sistema de riego.",
       "En el encendido del equipo de bombeo.",
@@ -5024,8 +5244,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2023-07.webp"],
-    "s": "Un docente se encuentra preparando la presentación de la especialidad de Agropecuaria, para exponerla en la feria de especialidades técnicas que organiza todos los años el liceo. En ella, cada docente debe presentar los Objetivos de Aprendizaje que se espera logren los y las estudiantes al finalizar el proceso formativo de dos años. ¿Qué documento prescriptivo debe utilizar el docente para preparar su presentación?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2023-07.webp"
+    ],
+    "s": "Un docente se encuentra preparando la presentación de la especialidad de Agropecuaria, para exponerla en la feria de especialidades técnicas que organiza todos los años el liceo. En ella, cada docente debe presentar los Objetivos de Aprendizaje que se espera logren los y las estudiantes al finalizar el proceso formativo de dos años.\n¿Qué documento prescriptivo debe utilizar el docente para preparar su presentación?",
     "o": [
       "Planificaciones.",
       "Plan de Estudio.",
@@ -5122,8 +5344,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2023-14.webp"],
-    "s": "Una docente se encuentra preparando una actividad evaluativa para verificar el logro del siguiente objetivo: “Dosificar la cantidad de herbicida para el control de malezas en una superficie dada, para un cultivo de hortalizas, según las instrucciones de la etiqueta”. ¿Cuál de los siguientes criterios de evaluación refiere al logro de este aprendizaje en los y las estudiantes?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2023-14.webp"
+    ],
+    "s": "Una docente se encuentra preparando una actividad evaluativa para verificar el logro del siguiente objetivo: “Dosificar la cantidad de herbicida para el control de malezas en una superficie dada, para un cultivo de hortalizas, según las instrucciones de la etiqueta”.\n¿Cuál de los siguientes criterios de evaluación refiere al logro de este aprendizaje en los y las estudiantes?",
     "o": [
       "Comprende los modos de acción de los herbicidas.",
       "Calcula un herbicida para una hortaliza.",
@@ -5318,9 +5542,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2023-26.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2023-26.webp"
+    ],
     "s": "Considerando la escala de evaluación de la condición corporal de vacas lecheras (CC), ¿cuál es la condición corporal óptima que debería presentar una vaca lechera de dos años al momento del parto?",
-    "o": ["Entre 2a2,5.", "Entre 3 a 3,5.", "Entre 3,5 a 4,0.", "Entre4,5a5."],
+    "o": [
+      "Entre 2 a 2,5.",
+      "Entre 3 a 3,5.",
+      "Entre 3,5 a 4,0.",
+      "Entre 4,5 a 5."
+    ],
     "v": "ok"
   },
   {
@@ -5342,13 +5573,15 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2023-28.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2023-28.webp"
+    ],
     "s": "Si se busca obtener el mayor número de plantas de buena calidad para su posterior trasplante, ¿en qué condiciones se debe establecer una almaciguera de cebollas?",
     "o": [
-      "Temperatura en rango de 25 a 33 *C; 3 dS/m de CE y riegos profundos.",
-      "Temperatura en rango de 8 a 12 *C; 2,5 dS/m de CE y protegidos del sol.",
-      "Temperatura en rango de 18 a 24 *C; 1,5 dS/m de CE y siembra en línea.",
-      "Temperatura en rango de 28 a 30 *C; 4 dS/m de CE y más de 20 g de semilla por m²."
+      "Temperatura en rango de 25 a 33°C; 3 dS/m de CE y riegos profundos.",
+      "Temperatura en rango de 8 a 12°C; 2,5 dS/m de CE y protegidos del sol.",
+      "Temperatura en rango de 18 a 24°C; 1,5 dS/m de CE y siembra en línea.",
+      "Temperatura en rango de 28 a 30°C; 4 dS/m de CE y más de 20 g de semilla por m²."
     ],
     "v": "ok"
   },
@@ -5359,9 +5592,16 @@
     "a": "fitosanitario",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2023-29.webp"],
-    "s": "Durante la temporada estival en un huerto de vid de mesa roja en estado de post pinta, ocurrió un evento de precipitaciones. ¿Qué práctica cultural permite disminuir la incidencia de enfermedades fumgosas durante la maduración, ante el evento ocurrido?",
-    "o": ["Deshoje.", "Despunte.", "Ajuste de carga.", "Arreglo de racimo."],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2023-29.webp"
+    ],
+    "s": "Durante la temporada estival en un huerto de vid de mesa roja en estado de post pinta, ocurrió un evento de precipitaciones.\n¿Qué práctica cultural permite disminuir la incidencia de enfermedades fungosas durante la maduración, ante el evento ocurrido?",
+    "o": [
+      "Deshoje.",
+      "Despunte.",
+      "Ajuste de carga.",
+      "Arreglo de racimo."
+    ],
     "v": "ok"
   },
   {
@@ -5405,18 +5645,18 @@
     "y": 2023,
     "n": 32,
     "a": "suelos-riego",
-    "m": "h",
+    "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2023-32.webp"],
-    "pre": "En un suelo franco arcilloso se sembró maíz grano. Durante el ciclo de desarrollo del cultivo hubo periodos en que el contenido de humedad del suelo estuvo bajo el umbral de riego.\nEn la siguiente tabla se presenta la apariencia del suelo (obtenida mediante el método del tacto que estima la humedad del suelo según la textura) en las distintas etapas de desarrollo del cultivo.",
-    "s": "De acuerdo con la información entregada, ¿cómo serán las mazorcas al momento de la cosecha?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2023-32.webp"
+    ],
+    "s": "En un suelo franco arcilloso se sembró maíz grano. Durante el ciclo de desarrollo del cultivo hubo periodos en que el contenido de humedad del suelo estuvo bajo el umbral de riego.\nEn la siguiente tabla se presenta la apariencia del suelo (obtenida mediante el método del tacto que estima la humedad del suelo según la textura) en las distintas etapas de desarrollo del cultivo.\n<t># Etapa de desarrollo del cultivo | Apariencia del suelo</t>\n<t>V5 | Forma una bola suave con la marca de los dedos definida, hay manchas de agua en los dedos. Se puede armar un cilindro de 3 mm y una cinta entre los dedos índice y pulgar.</t>\n<t>V10 - V12 | Forma una bola, deja una capa desigual de suelo/agua entre mediana y gruesa en los dedos (mancha de suelo y agua en las manos), forma fácilmente una cinta entre los dedos pulgar e índice.</t>\n<t>VT | Forma una bola, deja una capa desigual de suelo/agua entre mediana y gruesa en los dedos (mancha de suelo y agua en las manos), forma fácilmente una cinta entre los dedos pulgar e índice.</t>\n<t>R1 | Forma una bola débil, muy pocos agregados se caen, no hay manchas de agua en los dedos, los terrones se aplanan cuando se ejerce presión.</t>\n<t>R3 | Forma una bola, deja una capa desigual de suelo/agua entre mediana y gruesa en los dedos (mancha de suelo y agua en las manos), forma fácilmente una cinta entre los dedos pulgar e índice.</t>\nDe acuerdo con la información entregada, ¿cómo serán las mazorcas al momento de la cosecha?",
     "o": [
       "Mazorcas pequeñas con pocos granos por hilera.",
       "Mazorcas con hileras completas con granos chupados.",
       "Mazorcas con hileras incompletas por granos sin fecundar.",
       "Mazorcas en forma de botella con reducción de hileras en la punta."
     ],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2023-32.webp"],
     "v": "ok"
   },
   {
@@ -5455,9 +5695,16 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2023-35.webp"],
-    "s": "Se espera establecer un cultivo en alta densidad de cerezos Royal Dawn sobre Gisela -5, en una zona donde son frecuentes la heladas primaverales, el suelo es franco arcilloso con escasa pedregosidad y una profundidad efectiva de 2,6 m. ¿Qué sistema de conducción es el más adecuado ante las condiciones descritas?",
-    "o": ["KGB.", "UFO.", "Spindle.", "V-trellis."],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2023-35.webp"
+    ],
+    "s": "Se espera establecer un cultivo en alta densidad de cerezos Royal Dawn sobre Gisela -5, en una zona donde son frecuentes la heladas primaverales, el suelo es franco arcilloso con escasa pedregosidad y una profundidad efectiva de 2,6 m.\n¿Qué sistema de conducción es el más adecuado ante las condiciones descritas?",
+    "o": [
+      "KGB.",
+      "UFO.",
+      "Spindle.",
+      "V-trellis."
+    ],
     "v": "ok"
   },
   {
@@ -5479,8 +5726,10 @@
     "a": "cosecha-maquinaria",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2023-37.webp"],
-    "s": "Para determinar el momento de cosecha de kiwi se realizó un muestreo donde se obtuvieron los siguientes valores: Firmeza = 20 libras Materia seca = 15,5% Sólidos solubles = 3% Acidez = 2% Considerando los valores anteriores, se decidió posponer la cosecha. ¿Cuál de los siguientes índices justifican tal decisión?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2023-37.webp"
+    ],
+    "s": "Para determinar el momento de cosecha de kiwi se realizó un muestreo donde se obtuvieron los siguientes valores:\nFirmeza = 20 libras\nMateria seca = 15,5%\nSólidos solubles = 3%\nAcidez = 2%\nConsiderando los valores anteriores, se decidió posponer la cosecha. ¿Cuál de los siguientes índices justifican tal decisión?",
     "o": [
       "Firmeza y acidez.",
       "Firmeza y materia seca.",
@@ -5513,10 +5762,12 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2023-39.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2023-39.webp"
+    ],
     "s": "Durante el almacenamiento de papa, ¿qué medida de control permite evitar el ataque de Fusarium spp?",
     "o": [
-      "Manejar temperaturas entre 18 y 20 *C.",
+      "Manejar temperaturas entre 18 y 20°C.",
       "Mantener una humedad relativa sobre el 80%.",
       "Mantener una buena ventilación durante los dos primeros días.",
       "Limpiar las bodegas utilizando hipoclorito de sodio al 0,5% a pH neutro."
@@ -5530,13 +5781,15 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2023-40.webp"],
-    "s": "Para disminuir el deterioro de cerezas almacenadas, ¿en qué condiciones debe estar la cámara de frio?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2023-40.webp"
+    ],
+    "s": "Para disminuir el deterioro de cerezas almacenadas, ¿en qué condiciones debe estar la cámara de frío?",
     "o": [
-      "Con temperatura de 0,5 *C y humedad relativa inferior al 90%.",
-      "Con temperatura de 0,5 *C y humedad relativa superior al 95 %.",
-      "Con temperatura inferior a 0,5 *C y humedad relativa inferior al 90%.",
-      "Con temperatura inferior a 0,5 *C y humedad relativa superior al 95%."
+      "Con temperatura de 0,5°C y humedad relativa inferior al 90%.",
+      "Con temperatura de 0,5°C y humedad relativa superior al 95%.",
+      "Con temperatura inferior a 0,5°C y humedad relativa inferior al 90%.",
+      "Con temperatura inferior a 0,5°C y humedad relativa superior al 95%."
     ],
     "v": "ok"
   },
@@ -5547,9 +5800,16 @@
     "a": "cosecha-maquinaria",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2023-41.webp"],
-    "s": "Se requiere aplicar un plaguicida cuya etiqueta recomienda un mojamiento de 150 L/ha. El equipo aplicador reúne las siguientes condiciones: = Equipo pulverizador de 20 boquillas a 0,5 m cada una. = El tractor recorre 100 m en 1,5 min. = Caudal de boquilla: 0,7 L/min. = Ancho de trabajo: 10 m. Considerando dicha información, ¿a qué valor debe ajustarse el caudal por boquilla para poder cumplir con el requerimiento de aplicación?",
-    "o": ["A0,4 Umin.", "A0,5 Umin.", "A0,6 Umin.", "A0,8 Umin."],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2023-41.webp"
+    ],
+    "s": "Se requiere aplicar un plaguicida cuya etiqueta recomienda un mojamiento de 150 L/ha. El equipo aplicador reúne las siguientes condiciones:\n<l>Equipo pulverizador de 20 boquillas a 0,5 m cada una.</l>\n<l>El tractor recorre 100 m en 1,5 min.</l>\n<l>Caudal de boquilla: 0,7 L/min.</l>\n<l>Ancho de trabajo: 10 m.</l>\nConsiderando dicha información, ¿a qué valor debe ajustarse el caudal por boquilla para poder cumplir con el requerimiento de aplicación?",
+    "o": [
+      "A 0,4 L/min.",
+      "A 0,5 L/min.",
+      "A 0,6 L/min.",
+      "A 0,8 L/min."
+    ],
     "v": "ok"
   },
   {
@@ -6099,12 +6359,18 @@
     "y": 2024,
     "n": 36,
     "a": "suelos-riego",
-    "m": "h",
+    "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-36.webp"],
-    "s": "Debido al déficit reportado en el stock de maíz, se requiere sustituir parte del maíz de la ración por el concentrado comercial. En una mezcla total de 100 kg de ración, ¿cuántos kilos de maíz se deberían sustituir para lograr el balance requerido?",
-    "o": ["20 kg.", "25 kg.", "75 kg.", "80 kg."],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2024-36.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2024-36.webp"
+    ],
+    "s": "Se necesita balancear una ración a 16% de proteína cruda (PC) para bovinos de engorda. Los ingredientes con que se cuentan son maíz y concentrado comercial, con aportes de PC de acuerdo con la siguiente tabla:\n<t># COMPOSICIÓN INGREDIENTE | % PC</t>\n<t>Grano maíz | 8</t>\n<t>Concentrado comercial | 40</t>\nDebido al déficit reportado en el stock de maíz, se requiere sustituir parte del maíz de la ración por el concentrado comercial. En una mezcla total de 100 kg de ración, ¿cuántos kilos de maíz se deberían sustituir para lograr el balance requerido?",
+    "o": [
+      "20 kg.",
+      "25 kg.",
+      "75 kg.",
+      "80 kg."
+    ],
     "v": "ok"
   },
   {
@@ -6112,17 +6378,18 @@
     "y": 2024,
     "n": 37,
     "a": "suelos-riego",
-    "m": "h",
+    "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-37.webp"],
-    "s": "Considerando la información anterior, ¿a qué se debe la baja brotación y emergencia de los tubérculos semillas?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2024-37.webp"
+    ],
+    "s": "En la Región de Valparaíso, un productor de papas que cultiva en suelos franco arenosos con un pH de 6,8 registró problemas con la brotación y emergencia de los tubérculos semillas, la que estuvo un 50% por debajo de lo presupuestado. El productor informó lo siguiente:\n<l>Realizó un análisis de suelo que determinó la existencia de bajos niveles de potasio y magnesio.</l>\n<l>Realizó la plantación a una profundidad de 15 centímetros.</l>\n<l>Ocurrió un evento de 20 mm de precipitación 48 horas pre-plantación.</l>\nConsiderando la información anterior, ¿a qué se debe la baja brotación y emergencia de los tubérculos semillas?",
     "o": [
       "Lluvia pre-plantación excesiva.",
       "Excesiva profundidad de plantación.",
       "pH no recomendado para este cultivo.",
       "Deficiencia de nutrientes indispensables para la brotación."
     ],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2024-37.webp"],
     "v": "ok"
   },
   {
@@ -6188,18 +6455,18 @@
     "y": 2024,
     "n": 42,
     "a": "suelos-riego",
-    "m": "h",
+    "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-42.webp"],
-    "pre": "Se ha establecido un huerto de cerezos variedad Bing en un suelo con las siguientes características:",
-    "s": "En el huerto se ha observado una fuerte presencia de clorosis intervenal e incluso cierto nivel de necrosis intervenal que predomina en hojas viejas.\nConsiderando las condiciones descritas, ¿cuál podría ser la causa de esta sintomatología?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2024-42.webp"
+    ],
+    "s": "Se ha establecido un huerto de cerezos variedad Bing en un suelo con las siguientes características:\n<l>Conductividad eléctrica: 2,6 dS/m</l>\n<l>pH: 5,1</l>\n<l>Profundidad efectiva: 120 cm</l>\n<l>Textura franca</l>\n<l>Contenido de materia orgánica: 2,2%</l>\nEn el huerto se ha observado una fuerte presencia de clorosis intervenal e incluso cierto nivel de necrosis intervenal que predomina en hojas viejas.\nConsiderando las condiciones descritas, ¿cuál podría ser la causa de esta sintomatología?",
     "o": [
       "Carencia de hierro.",
       "Carencia de calcio.",
       "Carencia de nitrógeno.",
       "Carencia de magnesio."
     ],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2024-42.webp"],
     "v": "ok"
   },
   {
@@ -6224,18 +6491,18 @@
     "y": 2024,
     "n": 44,
     "a": "suelos-riego",
-    "m": "h",
+    "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-44.webp"],
-    "pre": "En un suelo areno francoso se sembró trigo candeal. Al inicio del macollaje se observaron plantas con manchas de color grisáceo opaco, generalmente en los sectores centrales de las hojas, las que evolucionaron a necrosis café claro. Además, se observó una reducción del macollaje.\nSe obtuvo el siguiente análisis de fertilidad:",
-    "s": "De acuerdo con el análisis de fertilidad y los síntomas descritos, ¿qué problema nutricional presenta el cultivo?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2024-44.webp"
+    ],
+    "s": "En un suelo areno francoso se sembró trigo candeal. Al inicio del macollaje se observaron plantas con manchas de color grisáceo opaco, generalmente en los sectores centrales de las hojas, las que evolucionaron a necrosis café claro. Además, se observó una reducción del macollaje.\nSe obtuvo el siguiente análisis de fertilidad:\n<t># Textura | N total (mg/kg) | P-Olsen (mg/kg) | K total (mg/kg) | Fe-DTPA (mg/kg) | Zn-DTPA (mg/kg) | Mn-DTPA (mg/kg) | Cu-DTPA (mg/kg)</t>\n<t>Areno francoso | 20 | 25 | 235 | 7 | 0,5 | 0,5 | 1</t>\nDe acuerdo con el análisis de fertilidad y los síntomas descritos, ¿qué problema nutricional presenta el cultivo?",
     "o": [
       "Deficiencia de zinc.",
       "Deficiencia de cobre.",
       "Deficiencia de fósforo.",
       "Deficiencia de potasio."
     ],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2024-44.webp"],
     "v": "ok"
   },
   {
@@ -6243,17 +6510,18 @@
     "y": 2024,
     "n": 45,
     "a": "suelos-riego",
-    "m": "h",
+    "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-45.webp"],
-    "s": "De acuerdo con la información presentada, ¿qué aplicación se debe realizar, de manera inmediata, para corregir la deficiencia de nutrientes detectada en los paltos?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2024-45.webp"
+    ],
+    "s": "El resultado de análisis foliar de un cuartel de paltos en etapa de crecimiento reproductivo (entre inflorescencia y antesis), se presenta en la siguiente tabla:\n<t># NUTRIENTE | NIVEL</t>\n<t>Calcio | 2,00%</t>\n<t>Fósforo | 0,21%</t>\n<t>Hierro | 120 mg/kg</t>\n<t>Magnesio | 0,60%</t>\n<t>Nitrógeno | 1,50%</t>\n<t>Potasio | 1,80%</t>\nDe acuerdo con la información presentada, ¿qué aplicación se debe realizar, de manera inmediata, para corregir la deficiencia de nutrientes detectada en los paltos?",
     "o": [
       "Nitrato de calcio.",
       "Quelato de hierro.",
       "Sulfato de potasio.",
       "Fosfato monoamónico."
     ],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2024-45.webp"],
     "v": "ok"
   },
   {
@@ -6280,8 +6548,10 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-47.webp"],
-    "s": "En un huerto de ciruelos cultivar D′agen para deshidratado, la producción ha ido decayendo, lo que se asocia a una disminución de la fertilidad de las yemas.\nCon respecto a este problema, ¿qué manejo permitirá mejorar la fertilidad de las yemas?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2024-47.webp"
+    ],
+    "s": "En un huerto de ciruelos cultivar D’agen para deshidratado, la producción ha ido decayendo, lo que se asocia a una disminución de la fertilidad de las yemas.\nCon respecto a este problema, ¿qué manejo permitirá mejorar la fertilidad de las yemas?",
     "o": [
       "Despunte de brindillas en invierno.",
       "Rebaje de canopia en receso invernal.",
@@ -6295,13 +6565,18 @@
     "y": 2024,
     "n": 48,
     "a": "cultivo-reproduccion",
-    "m": "h",
+    "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-48.webp"],
-    "pre": "Se realizó una poda de formación en un cuartel de naranjas Parent Washington y se obtuvieron los siguientes resultados:",
-    "s": "Considerando estos resultados, ¿qué sistema de poda de formación se utilizó en este cuartel?",
-    "o": ["Poda en vaso.", "Poda en copa.", "Poda en puerta.", "Poda en épsilon."],
-    "ie": ["/ecep/eb-agropecuaria-agricultura-tp/f/2024-48.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2024-48.webp"
+    ],
+    "s": "Se realizó una poda de formación en un cuartel de naranjas Parent Washington y se obtuvieron los siguientes resultados:\n<l>Buena iluminación al interior del árbol.</l>\n<l>Bajos niveles de emboscamiento.</l>\n<l>Poca cantidad de chupones.</l>\n<l>Aumento del área productiva.</l>\n<l>Aumento en la calidad de los frutos.</l>\n<l>Uso más eficiente de la mano de obra.</l>\nConsiderando estos resultados, ¿qué sistema de poda de formación se utilizó en este cuartel?",
+    "o": [
+      "Poda en vaso.",
+      "Poda en copa.",
+      "Poda en puerta.",
+      "Poda en épsilon."
+    ],
     "v": "ok"
   },
   {
@@ -6340,9 +6615,16 @@
     "a": "suelos-riego",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-51.webp"],
-    "s": "En una producción de uva de mesa de la variedad Sweet Sapphire de la Región del Libertador General Bernardo O‘Higgins, se ha presentado un problema de rendimiento en las dos últimas temporadas productivas. Esto ha sido causado principalmente por la frecuente ocurrencia de bayas de menor color y alta incidencia de Botrytis en los racimos.\n¿Qué tipo de manejo en verde se debe realizar para evitar que vuelva a suceder el problema señalado?",
-    "o": ["Pellizco.", "Deshoje.", "Desbrote.", "Desyemado."],
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2024-51.webp"
+    ],
+    "s": "En una producción de uva de mesa de la variedad Sweet Sapphire de la Región del Libertador General Bernardo O’Higgins, se ha presentado un problema de rendimiento en las dos últimas temporadas productivas. Esto ha sido causado principalmente por la frecuente ocurrencia de bayas de menor color y alta incidencia de Botrytis en los racimos.\n¿Qué tipo de manejo en verde se debe realizar para evitar que vuelva a suceder el problema señalado?",
+    "o": [
+      "Pellizco.",
+      "Deshoje.",
+      "Desbrote.",
+      "Desyemado."
+    ],
     "v": "ok"
   },
   {
@@ -6396,13 +6678,15 @@
     "a": "cosecha-maquinaria",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-agricultura-tp/q/2024-55.webp"],
-    "s": "Se desea evitar el deterioro de cerezas durante el almacenaje y transporte, mediante la utilización de empaques de atmósfera controlada.\n¿Cuál es la concentración porcentual de CO2 y O2, respectivamente, que permite disminuir la tasa respiratoria del fruto y evitar su deterioro en postcosecha?",
+    "img": [
+      "/ecep/eb-agropecuaria-agricultura-tp/q/2024-55.webp"
+    ],
+    "s": "Se desea evitar el deterioro de cerezas durante el almacenaje y transporte, mediante la utilización de empaques de atmósfera controlada.\n¿Cuál es la concentración porcentual de CO₂ y O₂, respectivamente, que permite disminuir la tasa respiratoria del fruto y evitar su deterioro en postcosecha?",
     "o": [
-      "0% de CO2 y 21% de O2.",
-      "5% de CO2 y 15% de O2.",
-      "10% de CO2 y 5% de O2.",
-      "15% de CO2 y 2% de O2."
+      "0% de CO₂ y 21% de O₂.",
+      "5% de CO₂ y 15% de O₂.",
+      "10% de CO₂ y 5% de O₂.",
+      "15% de CO₂ y 2% de O₂."
     ],
     "v": "ok"
   },

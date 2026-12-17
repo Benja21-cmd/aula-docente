@@ -1163,13 +1163,11 @@
     "y": 2018,
     "n": 20,
     "a": "conocimientos-tecnicos",
-    "m": "h",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-20.webp"],
-    "pre": "Se requiere instalar un ducto rectangular tipo B1, en posición horizontal recto. Se han definido los puntos de fijaciones y tirantes a utilizar. Sus dimensiones son:\nLargo: L.",
-    "s": "Diámetro equivalente: e.\nDe acuerdo con la norma de ductos de DITAR del año 2015, ¿con qué información se puede determinar la distancia máxima entre los soportes del ducto rectangular a instalar?",
-    "o": ["L", "e", "A + W", "S x L"],
-    "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2018-20.webp"],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2018-20.webp"
+    ],
     "v": "ok"
   },
   {
@@ -1251,9 +1249,16 @@
     "a": "conocimientos-tecnicos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-26.webp"],
-    "s": "Lea la siguiente situación:\nSe fabricará un ducto de ventilación de 2 000 mm x 1 500 mm rectangular, en plancha de acero galvanizado de espesor 0,8 mm con un peso por m2 de 6 k/m2. Para su cubicación no se considerarán pérdidas o traslapes.\n¿Cuántos k de plancha se requerirán?",
-    "o": ["246 k", "798 k", "1 368 k", "1 596 k"],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2018-26.webp"
+    ],
+    "s": "Lea la siguiente situación:\nSe fabricará un ducto de ventilación de 2 000 mm x 1 500 mm rectangular, en plancha de acero galvanizado de espesor 0,8 mm con un peso por m² de 6 k/m². Para su cubicación no se considerarán pérdidas o traslapes.\n¿Cuántos k de plancha se requerirán?",
+    "o": [
+      "246 k",
+      "798 k",
+      "1 368 k",
+      "1 596 k"
+    ],
     "v": "ok"
   },
   {
@@ -1427,8 +1432,10 @@
     "a": "diagnostico-mantenimiento",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2018-39.webp"],
-    "s": "Lea la siguiente situación:\nAl medir la temperatura de descarga del compresor en un sistema destinado a la refrigeración de productos frescos a 2°C , se observa una temperatura de descarga sobre los 100°C.\n¿Cuál es la causa de la temperatura observada en la descarga?",
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2018-39.webp"
+    ],
+    "s": "Lea la siguiente situación:\nAl medir la temperatura de descarga del compresor en un sistema destinado a la refrigeración de productos frescos a 2 °C, se observa una temperatura de descarga sobre los 100 °C.\n¿Cuál es la causa de la temperatura observada en la descarga?",
     "o": [
       "Migración de refrigerante.",
       "Retorno de refrigerante líquido.",
@@ -1924,11 +1931,20 @@
     "a": "conocimientos-tecnicos",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-12.webp"],
-    "pre": "Para la construcción de una cámara de refrigeración se requiere seleccionar un aislante para su techo de 4 m2. El aislante no puede superar los 45 kg. En la siguiente tabla se presentan los cuatro aislantes disponibles:",
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2019-12.webp"
+    ],
+    "pre": "Para la construcción de una cámara de refrigeración se requiere seleccionar un aislante para su techo de 4 m². El aislante no puede superar los 45 kg. En la siguiente tabla se presentan los cuatro aislantes disponibles:",
     "s": "¿Cuál de los aislantes cumple con el requerimiento y entrega las mejores prestaciones de aislación?",
-    "o": ["I", "II", "III", "IV"],
-    "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2019-12.webp"],
+    "o": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "ie": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/f/2019-12.webp"
+    ],
     "v": "ok"
   },
   {
@@ -2031,13 +2047,11 @@
     "y": 2019,
     "n": 20,
     "a": "conocimientos-tecnicos",
-    "m": "h",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-20.webp"],
-    "pre": "Para los sistemas de climatización con enfriadores de agua, se utiliza tubería de acero ASTM A53 schedule 40, cuyos datos estructurales son los siguientes:\nDiámetro exterior = 69 mm",
-    "s": "Presión máxima = 2 500 psi\nSin considerar el agua en su interior, ¿cuánto pesa la tubería si cuenta con un tendido de 150 metros lineales?",
-    "o": ["300 kg", "780 kg", "828 kg", "1 028 kg"],
-    "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2019-20.webp"],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2019-20.webp"
+    ],
     "v": "ok"
   },
   {
@@ -2045,13 +2059,11 @@
     "y": 2019,
     "n": 21,
     "a": "conocimientos-tecnicos",
-    "m": "h",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2019-21.webp"],
-    "pre": "Se requiere instalar un ducto rectangular tipo B1, en posición horizontal recta. Se han definido los puntos de fijaciones y tirantes a utilizar. Sus dimensiones son:\nLargo: L",
-    "s": "Diámetro equivalente: e\nDe acuerdo con la norma de ductos de DITAR Chile del año 2015, ¿con qué información se puede determinar la distancia máxima entre los soportes del ducto rectangular a instalar?",
-    "o": ["L", "e", "A + W", "S x L"],
-    "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2019-21.webp"],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2019-21.webp"
+    ],
     "v": "ok"
   },
   {
@@ -3212,9 +3224,16 @@
     "a": "conocimientos-tecnicos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-01.webp"],
-    "s": "Lea la siguiente descripción: Producción de frío basada en la capacidad de ciertas sustancias que, a baja temperatura, pueden disolver los vapores de un fluido refrigerante sin mezclarse. ¿A qué tipo de fenómeno referente a los fluidos corresponde la descripción anterior?",
-    "o": ["Ebullición.", "Absorción.", "Expansión.", "Compresión."],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-01.webp"
+    ],
+    "s": "Lea la siguiente descripción:\nProducción de frío basada en la capacidad de ciertas sustancias que, a baja temperatura, pueden disolver los vapores de un fluido refrigerante sin mezclarse.\n¿A qué tipo de fenómeno referente a los fluidos corresponde la descripción anterior?",
+    "o": [
+      "Ebullición.",
+      "Absorción.",
+      "Expansión.",
+      "Compresión."
+    ],
     "v": "ok"
   },
   {
@@ -3280,11 +3299,20 @@
     "a": "conocimientos-tecnicos",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-06.webp"],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-06.webp"
+    ],
     "pre": "Observe la siguiente imagen:",
-    "s": "Si el sistema trabaja normalmente a 70 *C, ¿qué elemento debe ser manipulado en primera instancia para intentar resolver esta situación?",
-    "o": ["Bomba.", "Purgador.", "Separador hidráulico.", "Estanque de acumulación."],
-    "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2021-06.webp"],
+    "s": "Si el sistema trabaja normalmente a 70 °C, ¿qué elemento debe ser manipulado en primera instancia para intentar resolver esta situación?",
+    "o": [
+      "Bomba.",
+      "Purgador.",
+      "Separador hidráulico.",
+      "Estanque de acumulación."
+    ],
+    "ie": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/f/2021-06.webp"
+    ],
     "v": "ok"
   },
   {
@@ -3331,9 +3359,16 @@
     "a": "conocimientos-tecnicos",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-10.webp"],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-10.webp"
+    ],
     "s": "Una técnico debe realizar una unión de dos tuberías rectas de cobre mediante una expansión recta y soldadura fuerte.\nDe acuerdo con la NCh 3241:2017, ¿cuánto sería la tolerancia máxima recomendada entre las dos piezas para facilitar la penetración del aporte?",
-    "o": ["0,2 mm", "0,7 mm", "15mm", "2,0mm"],
+    "o": [
+      "0,2 mm",
+      "0,7 mm",
+      "1,5 mm",
+      "2,0 mm"
+    ],
     "v": "ok"
   },
   {
@@ -3343,9 +3378,16 @@
     "a": "conocimientos-tecnicos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-11.webp"],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-11.webp"
+    ],
     "s": "En un sistema de ventilación se realiza un cambio de sección en la matriz de la red de ductos con flujo divergente. En la dirección del flujo aumenta la sección del ducto.\nSegún la norma de ductos de DITAR Chile del año 2015, ¿cuál es el ángulo máximo de variación que se puede realizar en el ducto?",
-    "o": ["10*", "15”", "20”", "30”"],
+    "o": [
+      "10°",
+      "15°",
+      "20°",
+      "30°"
+    ],
     "v": "ok"
   },
   {
@@ -3365,11 +3407,13 @@
     "a": "conocimientos-tecnicos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-13.webp"],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-13.webp"
+    ],
     "s": "Un motocompresor hermético cuya placa indica que es de aplicación High Back Pressure (HBP), ¿a cuál de los siguientes equipos serviría como repuesto?",
     "o": [
       "Barquillera.",
-      "Mantenedor de hielo,",
+      "Mantenedor de hielo.",
       "Isla de congelado autocontenida.",
       "Vitrina mantenedora de carne fresca."
     ],
@@ -3446,11 +3490,11 @@
     "y": 2021,
     "n": 19,
     "a": "conocimientos-tecnicos",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-19.webp"],
-    "s": "Para los sistemas de climatización con enfriadores de agua, se utiliza tubería de acero ASTM A53 schedule 40, cuyos datos estructurales son los siguientes:\n+ Diámetro exterior = 69 mm + Diámetro nominal = 2” + Espesor de pared = 4 mm + Capacidad de agua = 2 l/m + Peso específico = 0,02 g/mm* + Presión máxima = 2 500 psi Sin considerar el agua en su interior, ¿cuánto pesa la tubería si cuenta con un tendido de 150 metros lineales?",
-    "o": ["300 kg", "780kg", "828 kg", "1028kg"],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-19.webp"
+    ],
     "v": "ok"
   },
   {
@@ -3458,11 +3502,11 @@
     "y": 2021,
     "n": 20,
     "a": "conocimientos-tecnicos",
-    "m": "t",
+    "m": "i",
     "c": 2,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-20.webp"],
-    "s": "Se requiere instalar un ducto rectangular tipo B1, en posición horizontal recta. Se han definido los puntos de fijaciones y tirantes a utilizar. Sus dimensiones son:\n+ Largo: L + Ancho: W + Alto: A » Área de la sección transversal: S + Diámetro equivalente: e De acuerdo con la norma de ductos de DITAR Chile del año 2015, ¿con qué información se puede determinar la distancia máxima entre los soportes del ducto rectangular a instalar?",
-    "o": ["L", "e", "A+W", "SxL"],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-20.webp"
+    ],
     "v": "ok"
   },
   {
@@ -3482,11 +3526,20 @@
     "a": "conocimientos-tecnicos",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-22.webp"],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-22.webp"
+    ],
     "pre": "Observe la siguiente tabla:",
-    "s": "¿En qué rango de funcionamiento está el compresor si la aspiración se encuentra a 194” F y la descarga a 249” F?",
-    "o": ["Falla segura.", "Máximo admisible.", "Normal sin riesgo.", "Alto riesgo de falla."],
-    "ie": ["/ecep/eb-refrigeracion-climatizacion-tp/f/2021-22.webp"],
+    "s": "¿En qué rango de funcionamiento está el compresor si la aspiración se encuentra a 194 °F y la descarga a 249 °F?",
+    "o": [
+      "Falla segura.",
+      "Máximo admisible.",
+      "Normal sin riesgo.",
+      "Alto riesgo de falla."
+    ],
+    "ie": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/f/2021-22.webp"
+    ],
     "v": "ok"
   },
   {
@@ -3496,9 +3549,16 @@
     "a": "conocimientos-tecnicos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-23.webp"],
-    "s": "Para la instalación de un sistema de refrigeración con R-290 en una habitación cerrada de determinados m2, ¿cuánto es el límite inferior de inflamabilidad que permite calcular el máximo de refrigerante a utilizar?",
-    "o": ["0,016 kg/m”", "0,038 kg/m”", "0,210 kg/m*", "0,110 kg/m”"],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-23.webp"
+    ],
+    "s": "Para la instalación de un sistema de refrigeración con R-290 en una habitación cerrada de determinados m², ¿cuánto es el límite inferior de inflamabilidad que permite calcular el máximo de refrigerante a utilizar?",
+    "o": [
+      "0,016 kg/m³",
+      "0,038 kg/m³",
+      "0,210 kg/m³",
+      "0,110 kg/m³"
+    ],
     "v": "ok"
   },
   {
@@ -3508,9 +3568,16 @@
     "a": "conocimientos-tecnicos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-24.webp"],
-    "s": "Lea la siguiente descripción:\nConfiguración de partida en que una válvula solenoide se ubica entre la succión y la descarga del compresor. ¿Cómo se denomina la configuración de partida descrita?",
-    "o": ["Dividida.", "Descargada.", "Estrella directa.", "Estrella triángulo."],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-24.webp"
+    ],
+    "s": "Lea la siguiente descripción:\nConfiguración de partida en que una válvula solenoide se ubica entre la succión y la descarga del compresor.\n¿Cómo se denomina la configuración de partida descrita?",
+    "o": [
+      "Dividida.",
+      "Descargada.",
+      "Estrella directa.",
+      "Estrella triángulo."
+    ],
     "v": "ok"
   },
   {
@@ -3569,9 +3636,16 @@
     "a": "conocimientos-tecnicos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-29.webp"],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-29.webp"
+    ],
     "s": "Se debe cargar refrigerante a un sistema de refrigeración de compresores en paralelo doble etapa, que utiliza R-744. Posterior al proceso de vacío, se comienza a cargar R-744 en estado gaseoso al depósito de líquido.\nPara prevenir los riesgos asociados a la solidificación del R-744 durante la carga, ¿qué valor de presión debe tener como mínimo el depósito de líquido?",
-    "o": ["5psig", "30psig", "60 psig", "100 psig"],
+    "o": [
+      "5 psig",
+      "30 psig",
+      "60 psig",
+      "100 psig"
+    ],
     "v": "ok"
   },
   {
@@ -3608,11 +3682,11 @@
     "y": 2021,
     "n": 32,
     "a": "conocimientos-tecnicos",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-32.webp"],
-    "s": "Observe el siguiente esquema, que representa un corte transversal del tubo donde se ubicará el bulbo sensor en un sistema de refrigeración: ON Na Considerando que el tubo es de 5/8”, ¿en qué punto debe ubicarse el bulbo sensor?",
-    "o": ["Punto l.", "Punto ll.", "Punto lll.", "Punto IV."],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-32.webp"
+    ],
     "v": "ok"
   },
   {
@@ -3632,13 +3706,15 @@
     "a": "conocimientos-tecnicos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-34.webp"],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-34.webp"
+    ],
     "s": "Al momento de calibrar un presostato de baja de control, ¿a qué valor se debe fijar la desconexión del compresor?",
     "o": [
-      "Aun valor levemente mayor al de trabajar en vacío.",
-      "Aun valor equivalente a la temperatura de cámara.",
-      "Aun valor equivalente a la temperatura de evaporación.",
-      "Aun valor levemente mayor al límite mínimo de aplicación."
+      "A un valor levemente mayor al de trabajar en vacío.",
+      "A un valor equivalente a la temperatura de cámara.",
+      "A un valor equivalente a la temperatura de evaporación.",
+      "A un valor levemente mayor al límite mínimo de aplicación."
     ],
     "v": "ok"
   },
@@ -3700,8 +3776,10 @@
     "a": "conocimientos-tecnicos",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-38.webp"],
-    "s": "Un técnico inspeccionará un sistema de refrigeración de almacenamiento de productos congelados con temperatura de evaporación de -28”C. El sistema opera en una ciudad con una temperatura promedio anual de 27*C y H/R 75%. A partir de la observación del sistema y mediciones en diferentes puntos el técnico concluye que la aislación es insuficiente en la línea de aspiración del compresor.\n¿Qué observación lo llevó a esa conclusión?",
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-38.webp"
+    ],
+    "s": "Un técnico inspeccionará un sistema de refrigeración de almacenamiento de productos congelados con temperatura de evaporación de -28 °C. El sistema opera en una ciudad con una temperatura promedio anual de 27 °C y H/R 75%. A partir de la observación del sistema y mediciones en diferentes puntos el técnico concluye que la aislación es insuficiente en la línea de aspiración del compresor.\n¿Qué observación lo llevó a esa conclusión?",
     "o": [
       "Escarchamiento en el evaporador.",
       "Agua sobre el aislante de la línea de aspiración.",
@@ -3829,11 +3907,13 @@
     "a": "diagnostico-mantenimiento",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-47.webp"],
-    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total O parcial; y quinto, su eliminación\".\nBasado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos.\nSegún la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-47.webp"
+    ],
+    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación\".\nBasado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos.\nSegún la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
     "o": [
       "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
-      "— Implementar un banco de préstamo de textos escolares para todos los niveles.",
+      "Implementar un banco de préstamo de textos escolares para todos los niveles.",
       "Asociarse con el servicio técnico de la ciudad para reparar los equipos del liceo.",
       "Generar un banco de materiales que sea compartido por todo el curso, en vez de que se haga por estudiante."
     ],
@@ -3938,10 +4018,12 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-54.webp"],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-54.webp"
+    ],
     "s": "Según lo establecido en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿en cuál de las siguientes acciones implementadas por un establecimiento se está aplicando el principio curricular de pertinencia?",
     "o": [
-      "Priorización de la implementación de determinados módulos del programa siguiendo el PEl.",
+      "Priorización de la implementación de determinados módulos del programa siguiendo el PEI.",
       "Organización de los módulos desde lo más introductorio a lo más cercano al mundo productivo.",
       "Elaboración de un proyecto de articulación con un centro de formación técnica de nivel superior.",
       "Análisis de la coherencia entre las demandas de los estudiantes y las necesidades del entorno productivo."
@@ -3955,9 +4037,16 @@
     "a": "conocimientos-tecnicos",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-55.webp"],
-    "s": "Lea la siguiente competencia laboral: Desarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico. ¿A qué dimensión de la competencia corresponde la parte subrayada?",
-    "o": ["Ala actitud.", "Ala destreza.", "Ala habilidad.", "Al conocimiento,"],
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-55.webp"
+    ],
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "o": [
+      "A la actitud.",
+      "A la destreza.",
+      "A la habilidad.",
+      "Al conocimiento."
+    ],
     "v": "ok"
   },
   {
@@ -3977,8 +4066,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-refrigeracion-climatizacion-tp/q/2021-57.webp"],
-    "s": "El docente de una especialidad de EMTP decide trabajar un aprendizaje del módulo común de Emprendimiento y empleabilidad. En clase, comunica a los estudiantes que, reunidos en grupos, deberán elaborar una propuesta para crear una organización sindical. Les indica que será un proyecto que realizarán durante todo un mes, de manera que tendrán tiempo para revisar las normativas correspondientes, consultar a trabajadores sus experiencias al respecto y elaborar una propuesta acorde al contexto laboral que elijan. Considerando el tipo de evidencia que tendrá que obtener el docente del proceso realizado por los estudiantes, ¿cuál sería el instrumento de evaluación más adecuado para aplicar?",
+    "img": [
+      "/ecep/eb-refrigeracion-climatizacion-tp/q/2021-57.webp"
+    ],
+    "s": "El docente de una especialidad de EMTP decide trabajar un aprendizaje del módulo común de Emprendimiento y empleabilidad. En clase, comunica a los estudiantes que, reunidos en grupos, deberán elaborar una propuesta para crear una organización sindical. Les indica que será un proyecto que realizarán durante todo un mes, de manera que tendrán tiempo para revisar las normativas correspondientes, consultar a trabajadores sus experiencias al respecto y elaborar una propuesta acorde al contexto laboral que elijan.\nConsiderando el tipo de evidencia que tendrá que obtener el docente del proceso realizado por los estudiantes, ¿cuál sería el instrumento de evaluación más adecuado para aplicar?",
     "o": [
       "Entrevista oral.",
       "Pauta de cotejo.",

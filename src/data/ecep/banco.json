@@ -122,9 +122,11 @@
     "a": "gestion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/q/2017-08.webp"],
+    "img": [
+      "/ecep/q/2017-08.webp"
+    ],
     "v": "libro",
-    "s": "Una PYME está tratando de implementar un sistema de información interno, para lo que requiere\nordenar los documentos de respaldo de las transacciones realizadas por la empresa. ¿Cuál es la primera actividad que debe realizar la empresa para implementar el sistema de información?",
+    "s": "Una PYME está tratando de implementar un sistema de información interno, para lo que requiere ordenar los documentos de respaldo de las transacciones realizadas por la empresa. ¿Cuál es la primera actividad que debe realizar la empresa para implementar el sistema de información?",
     "o": [
       "Establecer el mercado objetivo.",
       "Capturar el flujo transaccional inicial.",
@@ -359,8 +361,11 @@
     "a": "gestion",
     "m": "i",
     "c": 1,
-    "img": ["/ecep/q/2017-23.webp"],
-    "v": "libro"
+    "img": [
+      "/ecep/q/2017-23.webp"
+    ],
+    "v": "libro",
+    "obs": "La imagen de esta pregunta no incluye el enunciado final ni las alternativas: solo muestra el balance. Se necesita la imagen completa de la prueba original para poder transcribirla."
   },
   {
     "id": "2017-24",
@@ -628,9 +633,11 @@
     "a": "gestion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/q/2017-41.webp"],
+    "img": [
+      "/ecep/q/2017-41.webp"
+    ],
     "v": "libro",
-    "s": "Un trabajador con contrato indefinido que acaba de cumplir dos años trabajando en una empresa,\nno se ha presentado hace cuatro días en su puesto de trabajo y no se ha comunicado con su empleador. Su ausencia ha generado retrasos y mermas en la producción, por lo que la empresa decide desvincularlo aludiendo a esta última causal. ¿Qué obligaciones tiene la empresa con este trabajador?",
+    "s": "Un trabajador con contrato indefinido que acaba de cumplir dos años trabajando en una empresa, no se ha presentado hace cuatro días en su puesto de trabajo y no se ha comunicado con su empleador. Su ausencia ha generado retrasos y mermas en la producción, por lo que la empresa decide desvincularlo aludiendo a esta última causal. ¿Qué obligaciones tiene la empresa con este trabajador?",
     "o": [
       "Debe pagar una indemnización por años de servicio.",
       "Debe avisar al trabajador el término de contrato en un plazo de 30 días.",
@@ -1011,10 +1018,17 @@
     "a": "cubicaje",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/q/2018-07.webp"],
+    "img": [
+      "/ecep/q/2018-07.webp"
+    ],
     "v": "ok",
     "s": "El diseño de un centro de distribución contempla tres zonas, en la primera se considera un almacenamiento a piso sin estanterías.\nSe está planificando la recepción de una importación de 3 600 cajas de dimensiones 40 x 30 cm, que contienen productos cuyas características no admiten más de 2 niveles de apilamiento.\nSi se utilizan europallets de 120 x 80 cm para almacenarlas, ¿cuál será la superficie requerida en el centro de distribución?",
-    "o": ["192 m2", "216 m2", "240 m2", "432 m2"]
+    "o": [
+      "192 m²",
+      "216 m²",
+      "240 m²",
+      "432 m²"
+    ]
   },
   {
     "id": "2018-08",
@@ -1559,14 +1573,16 @@
     "a": "seguridad",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/q/2018-45.webp"],
+    "img": [
+      "/ecep/q/2018-45.webp"
+    ],
     "v": "ok",
     "s": "Considerando la prevención de riesgos laborales, ¿cuál es la carga máxima que pueden transportar manualmente quienes realizan la actividad de bodegueros, según el DS 40/69?",
     "o": [
       "20 kg para hombres, mujeres y menores de edad.",
       "50 kg para hombres y 20 kg para mujeres y menores de edad.",
       "75 kg para hombres y 20 kg para mujeres y menores de edad.",
-      "25 kg para hombres y 20 kg para mujeres y menores de edad. Preguntas Genéricas"
+      "25 kg para hombres y 20 kg para mujeres y menores de edad."
     ]
   },
   {
@@ -1747,10 +1763,17 @@
     "a": "seguridad",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/q/2018-56.webp"],
+    "img": [
+      "/ecep/q/2018-56.webp"
+    ],
     "v": "ok",
-    "s": "La Norma Chilena N◦ 3322/2013 establece un código de colores para identificar diferentes fracciones de residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer papeles y plásticos, respectivamente?",
-    "o": ["Café y rojo.", "Azul y amarillo.", "Beige y burdeo.", "Gris claro y verde."]
+    "s": "La Norma Chilena N° 3322/2013 establece un código de colores para identificar diferentes fracciones de residuos, incluyendo simbología y texto.\nEn un establecimiento escolar que implementa la política de separar residuos utilizando las recomendaciones de esta norma, ¿de qué color deben ser los contenedores para disponer papeles y plásticos, respectivamente?",
+    "o": [
+      "Café y rojo.",
+      "Azul y amarillo.",
+      "Beige y burdeo.",
+      "Gris claro y verde."
+    ]
   },
   {
     "id": "2018-57",
@@ -1805,14 +1828,16 @@
     "a": "didactica",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/q/2018-60.webp"],
+    "img": [
+      "/ecep/q/2018-60.webp"
+    ],
     "v": "ok",
     "s": "Para realizar el análisis didáctico de un aprendizaje esperado, ¿qué elemento se debe identificar?",
     "o": [
       "El perfil de egreso.",
       "El contexto laboral.",
       "El sector productivo.",
-      "La competencia y sus dimensiones. Administración mención Logística"
+      "La competencia y sus dimensiones."
     ]
   },
   {
@@ -2545,9 +2570,11 @@
     "a": "seguridad",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/q/2019-50.webp"],
+    "img": [
+      "/ecep/q/2019-50.webp"
+    ],
     "v": "ok",
-    "s": "De acuerdo con la Ley N◦ 16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
+    "s": "De acuerdo con la Ley N° 16744, ¿qué entidad determina si un accidente del trabajo se debió a una negligencia inexcusable del trabajador?",
     "o": [
       "La Dirección del Trabajo.",
       "La Mutual de Seguridad correspondiente.",
@@ -2783,10 +2810,17 @@
     "a": "almacenamiento",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/q/2020-05.webp"],
+    "img": [
+      "/ecep/q/2020-05.webp"
+    ],
     "v": "ok",
     "s": "En un andén de recepción se reciben diariamente 10 camiones, cada uno de los cuales trae 8 pallets americanos (1,2 m x 1,0 m). El andén funciona de lunes a viernes y su rotación semanal de pallets es 10.\nSi se sabe que los pallets están pegados, no hay espacio entre ellos y se montan de a dos (un pallet sobre otro) al descargarlos y dejarlos en el andén. ¿Cuál es el área que se necesita en este andén solo para dejar los pallets, sin incluir pasillos de circulación para personas ni grúas?",
-    "o": ["9,6 m2", "24 m2", "48 m2", "96 m2"]
+    "o": [
+      "9,6 m²",
+      "24 m²",
+      "48 m²",
+      "96 m²"
+    ]
   },
   {
     "id": "2020-06",
@@ -2795,10 +2829,17 @@
     "a": "almacenamiento",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/q/2020-06.webp"],
+    "img": [
+      "/ecep/q/2020-06.webp"
+    ],
     "v": "ok",
-    "s": "Una empresa de ventas al detalle recibe una importación directa consistente en 1 600 cajas ISO de 50 cm de alto; el vertical de la caja no se puede cambiar. La mercancía se recepcionará en pallets ISO cuya altura unitarizada es de 1,6 m (los 15 cm de alto del pallet ya están incluidos en la altura).\nConsiderando la descripción anterior, ¿cuántos m2 se requieren para recibir la mercancía en el andén?",
-    "o": ["128 m2", "160 m2", "192 m2", "240 m2"]
+    "s": "Una empresa de ventas al detalle recibe una importación directa consistente en 1 600 cajas ISO de 50 cm de alto; el vertical de la caja no se puede cambiar. La mercancía se recepcionará en pallets ISO cuya altura unitarizada es de 1,6 m (los 15 cm de alto del pallet ya están incluidos en la altura).\nConsiderando la descripción anterior, ¿cuántos m² se requieren para recibir la mercancía en el andén?",
+    "o": [
+      "128 m²",
+      "160 m²",
+      "192 m²",
+      "240 m²"
+    ]
   },
   {
     "id": "2020-07",
@@ -3043,9 +3084,11 @@
     "a": "despacho",
     "m": "i",
     "c": 1,
-    "img": ["/ecep/q/2020-22.webp"],
-    "v": "ok",
-    "obs": "La imagen de esta pregunta está cortada: falta el panel con las 4 imágenes de alternativas (los distintos layout de la zona de picking) que el enunciado pide comparar. Se necesita la imagen completa de la prueba original para transcribirla."
+    "img": [
+      "/ecep/q/2020-22.webp",
+      "/ecep/q/2020-22-2.webp"
+    ],
+    "v": "ok"
   },
   {
     "id": "2020-23",
@@ -3115,10 +3158,17 @@
     "a": "despacho",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/q/2020-27.webp"],
+    "img": [
+      "/ecep/q/2020-27.webp"
+    ],
     "v": "ok",
-    "s": "El encargado de despacho de una empresa debe preparar los documentos y las etiquetas para realizar el despacho de loza fina y pintura spray.\nEl documento que le entregan contiene la siguiente información:\nFecha\nCódigo de clasificación\nSKU del artículo\nCantidad\nRazón social\nDirección comercial\nPrecio\nDirección de despacho\nDescripción del artículo\nEspecificaciones de empaque\nConsiderando las características de los productos a despachar, ¿qué información adicional se debe incluir en el listado para realizar el despacho?",
-    "o": ["Pictograma.", "N◦ de factura.", "N◦ de orden de compra.", "Código de verificación."]
+    "s": "El encargado de despacho de una empresa debe preparar los documentos y las etiquetas para realizar el despacho de loza fina y pintura spray.\nEl documento que le entregan contiene la siguiente información:\n• Fecha\n• Código de clasificación\n• SKU del artículo\n• Cantidad\n• Razón social\n• Dirección comercial\n• Precio\n• Dirección de despacho\n• Descripción del artículo\n• Especificaciones de empaque\nConsiderando las características de los productos a despachar, ¿qué información adicional se debe incluir en el listado para realizar el despacho?",
+    "o": [
+      "Pictograma.",
+      "N° de factura.",
+      "N° de orden de compra.",
+      "Código de verificación."
+    ]
   },
   {
     "id": "2020-28",
@@ -3684,17 +3734,22 @@
     "a": "didactica",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/q/2020-60.webp"],
+    "img": [
+      "/ecep/q/2020-60.webp"
+    ],
     "v": "ok",
     "s": "Según las sugerencias establecidas en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál de las siguientes acciones forma parte del análisis didáctico de los módulos?",
     "o": [
       "Seleccionar los objetivos genéricos que se vinculan con los aprendizajes esperados a trabajar.",
       "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar.",
       "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
-      "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación. Administración, mención Logística"
+      "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
     ],
     "g": "g212",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "2021-01",
@@ -3717,12 +3772,22 @@
     "a": "almacenamiento",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/q/2021-02.webp"],
+    "img": [
+      "/ecep/q/2021-02.webp"
+    ],
     "v": "ok",
-    "s": "Un centro de distribución atiende solo a clientes mayoristas, por lo que recibe y despacha pallets\ncompletos. Llega un contenedor con 3 000 cajas de un producto que debe ser paletizado en 25 cajas por pal/et. Si hay disponibles 60 posiciones para pallets en la zona de almacenamiento, ¿cuántas posiciones adicionales a las disponibles se requieren para almacenar toda la mercancía recibida?",
-    "o": ["50 posiciones.", "60 posiciones.", "120 posiciones.", "180 posiciones."],
+    "s": "Un centro de distribución atiende solo a clientes mayoristas, por lo que recibe y despacha pallets completos. Llega un contenedor con 3 000 cajas de un producto que debe ser paletizado en 25 cajas por pallet. Si hay disponibles 60 posiciones para pallets en la zona de almacenamiento, ¿cuántas posiciones adicionales a las disponibles se requieren para almacenar toda la mercancía recibida?",
+    "o": [
+      "50 posiciones.",
+      "60 posiciones.",
+      "120 posiciones.",
+      "180 posiciones."
+    ],
     "g": "g166",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "2021-03",
@@ -3757,10 +3822,17 @@
     "a": "almacenamiento",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/q/2021-05.webp"],
+    "img": [
+      "/ecep/q/2021-05.webp"
+    ],
     "v": "ok",
-    "s": "En un andén de recepción se reciben diariamente 10 camiones, cada uno de los cuales trae 8 pallets\namericanos (1,2 m x 1,0 m). El andén funciona de lunes a viernes y su rotación semanal de pallets es 10. Si se sabe que los pallets están pegados, no hay espacio entre ellos y se montan de a dos (un pallet sobre otro) al descargarlos y dejarlos en el andén. ¿Cuál es el área que se necesita en este andén solo para dejar los pallets, sin incluir pasillos de circulación para personas ni grúas?",
-    "o": ["9,6 m2", "24 m2", "48 m2", "96 m2"]
+    "s": "En un andén de recepción se reciben diariamente 10 camiones, cada uno de los cuales trae 8 pallets americanos (1,2 m x 1,0 m). El andén funciona de lunes a viernes y su rotación semanal de pallets es 10. Si se sabe que los pallets están pegados, no hay espacio entre ellos y se montan de a dos (un pallet sobre otro) al descargarlos y dejarlos en el andén. ¿Cuál es el área que se necesita en este andén solo para dejar los pallets, sin incluir pasillos de circulación para personas ni grúas?",
+    "o": [
+      "9,6 m²",
+      "24 m²",
+      "48 m²",
+      "96 m²"
+    ]
   },
   {
     "id": "2021-06",
@@ -3769,10 +3841,17 @@
     "a": "almacenamiento",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/q/2021-06.webp"],
+    "img": [
+      "/ecep/q/2021-06.webp"
+    ],
     "v": "ok",
-    "s": "Una empresa de ventas al detalle recibe una importación directa consistente en 1 600 cajas ISO de 50 cm de alto; el vertical de la caja no se puede cambiar. La mercancía se recepcionará en pallets ISO cuya altura unitarizada es de 1,6 m (los 15 cm de alto del pallet ya están incluidos en la altura). Considerando la descripción anterior, ¿cuántos m2 se requieren para recibir la mercancía en el andén?",
-    "o": ["128 m2", "160 m2", "192 m2", "240 m2"]
+    "s": "Una empresa de ventas al detalle recibe una importación directa consistente en 1 600 cajas ISO de 50 cm de alto; el vertical de la caja no se puede cambiar. La mercancía se recepcionará en pallets ISO cuya altura unitarizada es de 1,6 m (los 15 cm de alto del pallet ya están incluidos en la altura). Considerando la descripción anterior, ¿cuántos m² se requieren para recibir la mercancía en el andén?",
+    "o": [
+      "128 m²",
+      "160 m²",
+      "192 m²",
+      "240 m²"
+    ]
   },
   {
     "id": "2021-07",
@@ -3781,12 +3860,23 @@
     "a": "almacenamiento",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/q/2021-07.webp"],
+    "img": [
+      "/ecep/q/2021-07.webp"
+    ],
     "v": "corregida",
-    "s": "La infraestructura de almacenamiento de un centro de distribución consiste en 6 racks convencionales\nde 3 niveles y 8 posiciones, con capacidad de 2 pallets ISO por ubicación. Si se requiere almacenar 120 pallets ISO, ¿con qué porcentaje de utilización quedará la infraestructura?",
-    "o": ["17%", "42%", "58%", "83%"],
+    "s": "La infraestructura de almacenamiento de un centro de distribución consiste en 6 racks convencionales de 3 niveles y 8 posiciones, con capacidad de 2 pallets ISO por ubicación. Si se requiere almacenar 120 pallets ISO, ¿con qué porcentaje de utilización quedará la infraestructura?",
+    "o": [
+      "17%",
+      "42%",
+      "58%",
+      "83%"
+    ],
     "g": "g122",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "2021-08",
@@ -3795,12 +3885,22 @@
     "a": "cubicaje",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/q/2021-08.webp"],
+    "img": [
+      "/ecep/q/2021-08.webp"
+    ],
     "v": "ok",
-    "s": "Una empresa de ventas al detalle con cuatro sucursales recibe una importación directa consistente en 7 360 cajas ISO de 30 cm de alto; el vertical de la caja no se puede cambiar. Se decide preparar la mercancía optimizando el ISO pal/ets unitarizado para cada sucursal, utilizando cross docking. El alto del pallet unitarizado es de 1,5 m (los 15 cm de alto ya están incluidos en la altura). Los pallets se distribuyen en igual número entre las sucursales.\nConsiderando la situación descrita, ¿cuántos pallets se requieren para trasladar la mercancía a cada sucursal?",
-    "o": ["74 pallets.", "92 pallets.", "115 pallets.", "154 pallets."],
+    "s": "Una empresa de ventas al detalle con cuatro sucursales recibe una importación directa consistente en 7 360 cajas ISO de 30 cm de alto; el vertical de la caja no se puede cambiar. Se decide preparar la mercancía optimizando el ISO pallets unitarizado para cada sucursal, utilizando cross docking. El alto del pallet unitarizado es de 1,5 m (los 15 cm de alto ya están incluidos en la altura). Los pallets se distribuyen en igual número entre las sucursales.\nConsiderando la situación descrita, ¿cuántos pallets se requieren para trasladar la mercancía a cada sucursal?",
+    "o": [
+      "74 pallets.",
+      "92 pallets.",
+      "115 pallets.",
+      "154 pallets."
+    ],
     "g": "g171",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "2021-09",
@@ -3887,9 +3987,11 @@
     "a": "gestion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/q/2021-14.webp"],
+    "img": [
+      "/ecep/q/2021-14.webp"
+    ],
     "v": "ok",
-    "s": "Una empresa tiene una plantación de frutales, cuyos frutos se utilizan en distintos productos. En\nel mismo terreno están ubicadas las instalaciones en que se realiza la limpieza, sanitización y clasificación de la fruta. Luego, la fruta se envía a la planta procesadora que se encuentra en otra localidad, donde se convertirá en mermelada, pulpa y otros productos. ¿Qué tipo de inventario debe realizar la empresa para contabilizar los productos que llegan a la planta procesadora?",
+    "s": "Una empresa tiene una plantación de frutales, cuyos frutos se utilizan en distintos productos. En el mismo terreno están ubicadas las instalaciones en que se realiza la limpieza, sanitización y clasificación de la fruta. Luego, la fruta se envía a la planta procesadora que se encuentra en otra localidad, donde se convertirá en mermelada, pulpa y otros productos. ¿Qué tipo de inventario debe realizar la empresa para contabilizar los productos que llegan a la planta procesadora?",
     "o": [
       "Inventario en bodega.",
       "Inventario en tránsito.",
@@ -3897,7 +3999,10 @@
       "Inventario de productos en proceso."
     ],
     "g": "g174",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "2021-15",
@@ -3920,9 +4025,11 @@
     "a": "inventarios",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/q/2021-16.webp"],
+    "img": [
+      "/ecep/q/2021-16.webp"
+    ],
     "v": "ok",
-    "s": "Se cuenta con un listado de varios proveedores que ofrecen el mismo producto y que cumplen con las\ncaracterísticas, calidad y condiciones de post-venta requeridas. Considerando el objetivo de reducir el inventario físico, ¿cuál de los siguientes factores es el más relevante en la selección definitiva del proveedor?",
+    "s": "Se cuenta con un listado de varios proveedores que ofrecen el mismo producto y que cumplen con las características, calidad y condiciones de post-venta requeridas. Considerando el objetivo de reducir el inventario físico, ¿cuál de los siguientes factores es el más relevante en la selección definitiva del proveedor?",
     "o": [
       "El menor valor.",
       "El menor /ead time.",
@@ -3930,7 +4037,10 @@
       "La mayor frecuencia de visitas del vendedor."
     ],
     "g": "g176",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "2021-17",
@@ -4110,9 +4220,11 @@
     "a": "despacho",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/q/2021-29.webp"],
+    "img": [
+      "/ecep/q/2021-29.webp"
+    ],
     "v": "ok",
-    "s": "Una empresa de alimentos tiene como política de calidad que sus productos se despachen dentro del\n25% de vida útil inicial. Si la guía de despacho estipula la fecha de elaboración de un producto, ¿qué información adicional permite verificar si se cumple con el criterio de calidad?",
+    "s": "Una empresa de alimentos tiene como política de calidad que sus productos se despachen dentro del 25% de vida útil inicial. Si la guía de despacho estipula la fecha de elaboración de un producto, ¿qué información adicional permite verificar si se cumple con el criterio de calidad?",
     "o": [
       "Fecha de vencimiento.",
       "Días de almacenamiento en bodega.",
@@ -4120,7 +4232,10 @@
       "Días de vida del producto hasta la fecha de emisión del documento."
     ],
     "g": "g185",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "2021-30",
@@ -4162,12 +4277,22 @@
     "a": "cubicaje",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/q/2021-32.webp"],
+    "img": [
+      "/ecep/q/2021-32.webp"
+    ],
     "v": "ok",
-    "s": "Una empresa debe enviar 8 000 cajas con material de oficina a Perú. Cada una de las cajas pesa 50 kg e\nirán en ISO pallets, cuya carga máxima es de 1 000 kg. Considerando la información anterior, ¿cuántos contenedores de 20 pies se requieren para el envío del material?",
-    "o": ["19 contenedores.", "20 contenedores.", "37 contenedores.", "40 contenedores."],
+    "s": "Una empresa debe enviar 8 000 cajas con material de oficina a Perú. Cada una de las cajas pesa 50 kg e irán en ISO pallets, cuya carga máxima es de 1 000 kg. Considerando la información anterior, ¿cuántos contenedores de 20 pies se requieren para el envío del material?",
+    "o": [
+      "19 contenedores.",
+      "20 contenedores.",
+      "37 contenedores.",
+      "40 contenedores."
+    ],
     "g": "g186",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "2021-33",
@@ -4235,12 +4360,22 @@
     "a": "trazabilidad",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/q/2021-37.webp"],
+    "img": [
+      "/ecep/q/2021-37.webp"
+    ],
     "v": "ok",
-    "s": "Una pyme que confecciona y comercializa enteritos necesita rotular sus productos por código EAN13\npara que sean vendidos en una tienda de retal!. Si la empresa tiene enteritos manga larga y manga corta, en color naranjo y en color verde, para 3, 6 y 9 meses, ¿cuántos dígitos corresponden a la identificación del producto en este sistema de codificación?",
-    "o": ["1 dígito.", "2 dígitos.", "3 dígitos.", "5 dígitos."],
+    "s": "Una pyme que confecciona y comercializa enteritos necesita rotular sus productos por código EAN13 para que sean vendidos en una tienda de retal!. Si la empresa tiene enteritos manga larga y manga corta, en color naranjo y en color verde, para 3, 6 y 9 meses, ¿cuántos dígitos corresponden a la identificación del producto en este sistema de codificación?",
+    "o": [
+      "1 dígito.",
+      "2 dígitos.",
+      "3 dígitos.",
+      "5 dígitos."
+    ],
     "g": "g191",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "2021-38",
@@ -4431,9 +4566,11 @@
     "a": "seguridad",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/q/2021-48.webp"],
+    "img": [
+      "/ecep/q/2021-48.webp"
+    ],
     "v": "ok",
-    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido\nque, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación”. Basado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos. Según la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
+    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación”. Basado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos. Según la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
     "o": [
       "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
       "Implementar un banco de préstamo de textos escolares para todos los niveles.",
@@ -4441,7 +4578,10 @@
       "Generar un banco de materiales que sea compartido por todo el curso, en vez de que se haga por estudiante."
     ],
     "g": "g200",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "2021-49",
@@ -4450,9 +4590,11 @@
     "a": "seguridad",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/q/2021-49.webp"],
+    "img": [
+      "/ecep/q/2021-49.webp"
+    ],
     "v": "ok",
-    "s": "Un docente sale en su hora de colación a pagar unas cuentas, y además aprovecha este tiempo para\nalmorzar con un amigo. Cuando decide regresar al colegio, se da cuenta que está más de media hora atrasado. Por lo que se va corriendo y sufre un accidente en el trayecto; llama al jefe de UTP quien le indica que realice la denuncia y se dirija a la mutual más cercana. Se dirige directamente a la mutual, donde relata los hechos y es atendido, pero le informan que su seguro fue rechazado y que debe pagar la atención médica. Según lo establecido en la normativa sobre accidentes laborales, ¿cuál de las siguientes situaciones generó el rechazo del pago del seguro?",
+    "s": "Un docente sale en su hora de colación a pagar unas cuentas, y además aprovecha este tiempo para almorzar con un amigo. Cuando decide regresar al colegio, se da cuenta que está más de media hora atrasado. Por lo que se va corriendo y sufre un accidente en el trayecto; llama al jefe de UTP quien le indica que realice la denuncia y se dirija a la mutual más cercana. Se dirige directamente a la mutual, donde relata los hechos y es atendido, pero le informan que su seguro fue rechazado y que debe pagar la atención médica. Según lo establecido en la normativa sobre accidentes laborales, ¿cuál de las siguientes situaciones generó el rechazo del pago del seguro?",
     "o": [
       "Realizar trámites en horario de trabajo.",
       "Duración del trayecto superior al habitual.",
@@ -4460,7 +4602,10 @@
       "Comer fuera de las dependencias de la empresa."
     ],
     "g": "g201",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "2021-50",
@@ -4504,9 +4649,11 @@
     "a": "didactica",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/q/2021-52.webp"],
+    "img": [
+      "/ecep/q/2021-52.webp"
+    ],
     "v": "ok",
-    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los\nintegrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo. ¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
+    "s": "Una docente requiere seleccionar una herramienta tecnológica que facilite la comunicación entre los integrantes de cada grupo entre sí y con ella; que permita compartir documentos y editarlos en tiempo real; y establecer tareas y asignarlas a cada miembro del grupo. ¿Cuál de las siguientes herramientas es la que mejor cumple los requerimientos de la docente?",
     "o": [
       "Un tablero virtual para compartir enlaces como Symbaloo.",
       "Una aplicación para hacer lluvias de ideas como Stormboard.",
@@ -4514,7 +4661,10 @@
       "Un sitio para intercambiar opiniones de forma visual como Marqueed."
     ],
     "g": "g204",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "2021-53",
@@ -4613,9 +4763,11 @@
     "a": "didactica",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/q/2021-58.webp"],
+    "img": [
+      "/ecep/q/2021-58.webp"
+    ],
     "v": "ok",
-    "s": "El docente de una especialidad de EMTP decide trabajar un aprendizaje del módulo común de\nEmprendimiento y empleabilidad. En clase, comunica a los estudiantes que, reunidos en grupos, deberán elaborar una propuesta para crear una organización sindical. Les indica que será un proyecto que realizarán durante todo un mes, de manera que tendrán tiempo para revisar las normativas correspondientes, consultar a trabajadores sus experiencias al respecto y elaborar una propuesta acorde al contexto laboral que elijan. Considerando el tipo de evidencia que tendrá que obtener el docente del proceso realizado por los estudiantes, ¿cuál sería el instrumento de evaluación más adecuado para aplicar?",
+    "s": "El docente de una especialidad de EMTP decide trabajar un aprendizaje del módulo común de Emprendimiento y empleabilidad. En clase, comunica a los estudiantes que, reunidos en grupos, deberán elaborar una propuesta para crear una organización sindical. Les indica que será un proyecto que realizarán durante todo un mes, de manera que tendrán tiempo para revisar las normativas correspondientes, consultar a trabajadores sus experiencias al respecto y elaborar una propuesta acorde al contexto laboral que elijan. Considerando el tipo de evidencia que tendrá que obtener el docente del proceso realizado por los estudiantes, ¿cuál sería el instrumento de evaluación más adecuado para aplicar?",
     "o": [
       "Entrevista oral.",
       "Pauta de cotejo.",
@@ -4623,7 +4775,10 @@
       "Prueba de conocimientos."
     ],
     "g": "g210",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "2021-59",
@@ -4994,9 +5149,11 @@
     "a": "gestion",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/q/2023-22.webp"],
+    "img": [
+      "/ecep/q/2023-22.webp"
+    ],
     "v": "ok",
-    "s": "Un cliente, motivado por la oferta de una tienda comercial de televisores de segunda mano, compra un producto, no sin antes ver que junto con el precio de los televisores hay un mensaje que indica que la compra es sin cambio ni devolución. Al llegar a su hogar, se percata de que el televisor no enciende, por lo cual se dirige a la tienda para solicitar una respuesta. De acuerdo con la Ley N*19.496/1997, ¿qué acción debe realizar la empresa ante la solicitud del cliente?",
+    "s": "Un cliente, motivado por la oferta de una tienda comercial de televisores de segunda mano, compra un producto, no sin antes ver que junto con el precio de los televisores hay un mensaje que indica que la compra es sin cambio ni devolución. Al llegar a su hogar, se percata de que el televisor no enciende, por lo cual se dirige a la tienda para solicitar una respuesta. De acuerdo con la Ley N° 19.496/1997, ¿qué acción debe realizar la empresa ante la solicitud del cliente?",
     "o": [
       "Recibir el producto y mandarlo a revisión para posteriormente cambiarlo.",
       "Recibir el producto y consultar al cliente si desea la devolución del dinero.",
@@ -5155,10 +5312,17 @@
     "a": "almacenamiento",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/q/2023-33.webp"],
+    "img": [
+      "/ecep/q/2023-33.webp"
+    ],
     "v": "ok",
-    "s": "Una empresa comercializadora necesita arrendar una bodega que permita el paletizado de una carga de 15.000 cajas ISO de 30 cm de altura para ser despachada a un cliente. Se debe considerar que el vertical de la caja no se puede modificar, que la altura máxima del ISO pallet unitarizado es de 180 cm, que los pallets no se pueden remontar y que la altura del ISO pallet es de 0,15 m. ¿Cuántos m2 de superficie se requieren en la bodega para colocar la mercancía que se despachará?",
-    "o": ["600 m2.", "720 m2.", "750 m2.", "900 m2."]
+    "s": "Una empresa comercializadora necesita arrendar una bodega que permita el paletizado de una carga de 15.000 cajas ISO de 30 cm de altura para ser despachada a un cliente. Se debe considerar que el vertical de la caja no se puede modificar, que la altura máxima del ISO pallet unitarizado es de 180 cm, que los pallets no se pueden remontar y que la altura del ISO pallet es de 0,15 m. ¿Cuántos m² de superficie se requieren en la bodega para colocar la mercancía que se despachará?",
+    "o": [
+      "600 m².",
+      "720 m².",
+      "750 m².",
+      "900 m²."
+    ]
   },
   {
     "id": "2023-34",
@@ -5184,12 +5348,21 @@
     "a": "inventarios",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/q/2023-35.webp"],
+    "img": [
+      "/ecep/q/2023-35.webp"
+    ],
     "v": "ok",
-    "s": "Una empresa de alimentos para mascotas posee una política de gestión de inventarios, utilizando el método de los tres dígitos, que indica almacenar los productos ubicándolos desde el pasillo más lejano al más cercano a medida que son recepcionados, según disponibilidad de ubicación.\n\nLa tabla muestra el SKU, la ubicación, el número de lote y el precio promedio ponderado de 6 productos.\n\nDe acuerdo con los datos de la tabla anterior, ¿qué criterio se debe aplicar para obtener un picking list con un orden de recolección de A-C-E?",
-    "o": ["LIFO", "FIFO", "Lote menor.", "PMP más alto."],
+    "s": "Una empresa de alimentos para mascotas posee una política de gestión de inventarios, utilizando el método de los tres dígitos, que indica almacenar los productos ubicándolos desde el pasillo más lejano al más cercano a medida que son recepcionados, según disponibilidad de ubicación.\n\nLa tabla que viene a continuación presenta los siguientes datos: SKU, ubicación, número de lote y precio promedio ponderado de 6 productos.\n\nDe acuerdo con los datos de la tabla anterior, ¿qué criterio se debe aplicar para obtener un picking list con un orden de recolección de A-C-E?",
+    "o": [
+      "LIFO",
+      "FIFO",
+      "Lote menor.",
+      "PMP más alto."
+    ],
     "pre": "Observe la siguiente tabla de inventario:",
-    "ie": ["/ecep/q/2023-35-f.webp"]
+    "ie": [
+      "/ecep/q/2023-35-f.webp"
+    ]
   },
   {
     "id": "2023-36",
@@ -5338,9 +5511,11 @@
     "a": "didactica",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/q/2024-03.webp"],
+    "img": [
+      "/ecep/q/2024-03.webp"
+    ],
     "v": "ok",
-    "s": "Un docente está tratando el tema de higiene y manejo tanto de residuos como de desechos en las bodegas, cuando una estudiante comenta su experiencia en la empresa donde está realizando su práctica: toda la mercadería llega paletizada y envuelta en film plástico; además, para despachar, se desarman los pallets, lo que genera una gran acumulación de este film. Le consulta al docente qué podría proponer como estrategia de manejo para aplicar el concepto de economía circular. Aplicando lo que plantea la Ley N◦ 20.920/2016, ¿qué práctica puede indicar el docente para responder a la inquietud de la estudiante?",
+    "s": "Un docente está tratando el tema de higiene y manejo tanto de residuos como de desechos en las bodegas, cuando una estudiante comenta su experiencia en la empresa donde está realizando su práctica: toda la mercadería llega paletizada y envuelta en film plástico; además, para despachar, se desarman los pallets, lo que genera una gran acumulación de este film. Le consulta al docente qué podría proponer como estrategia de manejo para aplicar el concepto de economía circular. Aplicando lo que plantea la Ley N° 20.920/2016, ¿qué práctica puede indicar el docente para responder a la inquietud de la estudiante?",
     "o": [
       "La empresa debe declarar, al menos, tipo, cantidad, costos, origen, tratamiento y destino de los residuos.",
       "La empresa debe separar y entregar el residuo de film a un gestor contratado por un sistema de gestión.",

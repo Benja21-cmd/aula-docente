@@ -340,14 +340,19 @@
     "y": 2017,
     "n": 22,
     "a": "productos-turisticos",
-    "m": "h",
+    "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2017-22.webp"],
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2017-22.webp"
+    ],
     "v": "ok",
-    "s": "Se pretende obtener una ganancia del 10 % sobre el costo del paquete.\nImpuesto valor agregado: 19 %\n¿Cuál es el precio final, en dólares, que debería pagar un turista australiano?",
-    "o": ["119 dólares.", "126 dólares.", "130,9 dólares.", "155,7 dólares."],
-    "pre": "Una empresa diseña un paquete turístico de tres días para comercializar en dólares. Este paquete se desglosa de la siguiente manera, incluyendo los servicios y el costo unitario por persona:",
-    "ie": ["/ecep/eb-servicios-turismo-tp/f/2017-22.webp"]
+    "s": "Una empresa diseña un paquete turístico de tres días para comercializar en dólares. Este paquete se desglosa de la siguiente manera, incluyendo los servicios y el costo unitario por persona:\n<t>Pasaje aéreo Santiago/La Serena/Santiago | 50 dólares</t>\n<t>Traslado aeropuerto/hotel/aeropuerto | 30 dólares</t>\n<t>Desayuno incluido | 3 dólares (valor diario)</t>\n<t>Alimentación (no está incluida) | 5 dólares (valor diario)</t>\n<t>City tour por la ciudad | 10 dólares</t>\n<t>Visita a fundo Elqui (el valor del ticket no está incluido) | 2 dólares</t>\n<t>Se incluye el traslado ida y vuelta a fundo Elqui | 20 dólares</t>\nSe pretende obtener una ganancia del 10 % sobre el costo del paquete.\nImpuesto valor agregado: 19 %\n¿Cuál es el precio final, en dólares, que debería pagar un turista australiano?",
+    "o": [
+      "119 dólares.",
+      "126 dólares.",
+      "130,9 dólares.",
+      "155,7 dólares."
+    ]
   },
   {
     "id": "tst-2017-23",
@@ -1141,8 +1146,10 @@
     "a": "sistemas-reserva",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2018-15.webp"],
-    "s": "AV097 Y 02JAN MDESCL 0418 1431\nLea el siguiente itinerario de viaje:\nVuelo en clase ejecutiva, saliendo el 23 de enero del aeropuerto de Congonhas en Sao Paulo a las 23:50 h y llegando el 24 de enero a las 00:55 h al aeropuerto Santos Dumont.\n¿Cuál de las siguientes codificaciones corresponde al itinerario indicado?",
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2018-15.webp"
+    ],
+    "s": "Lea el siguiente itinerario de viaje:\nVuelo en clase ejecutiva, saliendo el 23 de enero del aeropuerto de Congonhas en Sao Paulo a las 23:50 h y llegando el 24 de enero a las 00:55 h al aeropuerto Santos Dumont.\n¿Cuál de las siguientes codificaciones corresponde al itinerario indicado?",
     "o": [
       "LA753 S CGHSDU 23JAN HK2 2350 0055 320 01:05",
       "LA753 S CGHSDU 24JAN HK2 2350 0055 320 01:05",
@@ -1516,8 +1523,10 @@
     "a": "ingles-turismo",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2018-39.webp"],
-    "s": "Lea el siguiente texto:\n25. Beer\nChile has not historically been known for their beer, although the number of Chilean microbrews continues to grow each year. With a history of German settlers, especially in the South of Chile, there is a growing interest in making quality beers. There are several breweries in and around the Santiago area and you can now visit several of them for tours and tastings. White Microbrewery is located just outside of Santiago and is open for tours most Saturdays. Cerveza artesanal Azul is located right in Ñuñoa so stop by if you’re in the neighborhood, alternatively you can try their beers at several local restaurants. If you would rather sit back and leave the guiding to someone else check out Bebeer tours. If you don’t have time or the inclination to go on a tour, you can try some local Chilean beers at a local pub. Check out The Black Pub in Providencia, with Chilean and Australian ownership they speak English and Spanish and have a variety of Chilean beers on offer. If you don’t know what to try, just ask for their recommendations!\nTaken and adapted from: http://santiagotourist.com/30-things-to-do-when-visiting-santiago-chile/ ¿Cuál de las siguientes opciones corresponde a información entregada por el texto anterior?",
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2018-39.webp"
+    ],
+    "s": "Lea el siguiente texto:\n25. Beer\nChile has not historically been known for their beer, although the number of Chilean microbrews continues to grow each year. With a history of German settlers, especially in the South of Chile, there is a growing interest in making quality beers. There are several breweries in and around the Santiago area and you can now visit several of them for tours and tastings. White Microbrewery is located just outside of Santiago and is open for tours most Saturdays. Cerveza artesanal Azul is located right in Ñuñoa so stop by if you’re in the neighborhood, alternatively you can try their beers at several local restaurants. If you would rather sit back and leave the guiding to someone else check out Bebeer tours. If you don’t have time or the inclination to go on a tour, you can try some local Chilean beers at a local pub. Check out The Black Pub in Providencia, with Chilean and Australian ownership they speak English and Spanish and have a variety of Chilean beers on offer. If you don’t know what to try, just ask for their recommendations!\nTaken and adapted from: http://santiagotourist.com/30-things-to-do-when-visiting-santiago-chile/\n¿Cuál de las siguientes opciones corresponde a información entregada por el texto anterior?",
     "o": [
       "Chile está empezando a ser conocido por su producción de cervezas.",
       "The Black Pub tiene solo cervezas Chilenas y Australianas para ofrecer.",
@@ -2018,9 +2027,16 @@
     "a": "acompanamiento-turistico",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2019-12.webp"],
-    "s": "AV097 Y 02JAN MDESCL 0418 1431\nUn pasajero que compra un paquete turístico para 2 personas a un valor de CLP 100 000 por cada una, solicita al personal de la agencia pagar el total en dólares. ¿Qué codificación debe ingresar el personal de la agencia en el sistema de reserva para transformar de pesos chilenos a dólares estadounidenses?",
-    "o": ["FQC200000CLP/USD", "FQD200000CLP/USD", "FQP200000CLP/USD", "FQR200000CLP/USD"],
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2019-12.webp"
+    ],
+    "s": "Un pasajero que compra un paquete turístico para 2 personas a un valor de CLP 100 000 por cada una, solicita al personal de la agencia pagar el total en dólares. ¿Qué codificación debe ingresar el personal de la agencia en el sistema de reserva para transformar de pesos chilenos a dólares estadounidenses?",
+    "o": [
+      "FQC200000CLP/USD",
+      "FQD200000CLP/USD",
+      "FQP200000CLP/USD",
+      "FQR200000CLP/USD"
+    ],
     "v": "ok"
   },
   {
@@ -2169,9 +2185,16 @@
     "a": "productos-turisticos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2019-22.webp"],
-    "s": "Lea la siguiente descripción:\nSe ubica en un archipiélago que comprende tres islas de origen volcánico. Esta isla tiene una superficie de 47,9 km2, presenta una geografía costera formada por acantilados y despeñaderos. Sus aguas son óptimas para la práctica del buceo recreativo, con la posibilidad de observar una gran y abundante diversidad de especies en los primeros treinta metros de profundidad.\n¿A qué destino turístico corresponde la descripción anterior?",
-    "o": ["Isla Mocha.", "Isla Damas.", "Isla de Wellington.", "Isla Robinson Crusoe."],
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2019-22.webp"
+    ],
+    "s": "Lea la siguiente descripción:\nSe ubica en un archipiélago que comprende tres islas de origen volcánico. Esta isla tiene una superficie de 47,9 km², presenta una geografía costera formada por acantilados y despeñaderos. Sus aguas son óptimas para la práctica del buceo recreativo, con la posibilidad de observar una gran y abundante diversidad de especies en los primeros treinta metros de profundidad.\n¿A qué destino turístico corresponde la descripción anterior?",
+    "o": [
+      "Isla Mocha.",
+      "Isla Damas.",
+      "Isla de Wellington.",
+      "Isla Robinson Crusoe."
+    ],
     "v": "ok"
   },
   {
@@ -3221,17 +3244,11 @@
     "y": 2020,
     "n": 35,
     "a": "acompanamiento-turistico",
-    "m": "h",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2020-35.webp"],
-    "s": "y a más de 100 metros de una fuente de agua, senderos o del campamento.\nSegún el programa “No deje rastro (NDR)”, anexado a la NCh 2950:2005, ¿qué aspecto del nuevo producto descrito contradice lo orientado por NDR?",
-    "o": [
-      "Los cuidados requeridos para hacer una fogata.",
-      "La indicación de trayectos sobre la zona pantanosa.",
-      "Las indicaciones para disponer de las fecas humanas.",
-      "La distancia del campamento con respecto a la laguna."
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2020-35.webp"
     ],
-    "ie": ["/ecep/eb-servicios-turismo-tp/f/2020-35.webp"],
     "v": "ok"
   },
   {
@@ -3334,8 +3351,10 @@
     "a": "acompanamiento-turistico",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2020-43.webp"],
-    "s": "Un turista busca llegar a una farmacia y consulta al recepcionista del hostal donde se hospeda:\nHuésped: Hello! I want to go to the drugstore. Do I need a taxi? Recepcionista: Hi! No, you can walk. There is a drugstore about five-minute walk. Huésped: Great! Which way is it? Recepcionista: ...................... ¿Cuál de las siguientes opciones corresponde a una correcta forma de dar indicaciones?",
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2020-43.webp"
+    ],
+    "s": "Un turista busca llegar a una farmacia y consulta al recepcionista del hostal donde se hospeda:\nHuésped: Hello! I want to go to the drugstore. Do I need a taxi?\nRecepcionista: Hi! No, you can walk. There is a drugstore about five-minute walk.\nHuésped: Great! Which way is it?\nRecepcionista: ......................\n¿Cuál de las siguientes opciones corresponde a una correcta forma de dar indicaciones?",
     "o": [
       "In front of the hostel walk up and then turn right to Arturo Prat avenue.",
       "Go far away from the hostel and then turn to left straight Balmaceda street.",
@@ -3351,8 +3370,10 @@
     "a": "acompanamiento-turistico",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2020-44.webp"],
-    "s": "Luego de realizar el check-in, el matrimonio Campbell pregunta al recepcionista: “We are looking for a place to have dinner. What can you recomend us? If it’s expensive, it doesn’t matter.” ¿Cuál de las siguientes frases corresponde a una sugerencia correctamente formulada, que responda a la consulta de los turistas?",
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2020-44.webp"
+    ],
+    "s": "Luego de realizar el check-in, el matrimonio Campbell pregunta al recepcionista: “We are looking for a place to have dinner. What can you recomend us? If it’s expensive, it doesn’t matter.”\n¿Cuál de las siguientes frases corresponde a una sugerencia correctamente formulada, que responda a la consulta de los turistas?",
     "o": [
       "It’s late to ate outside. I recommend to you stay in the hotel and ask service to your room.",
       "You need to eat? At the other extreme of this street you will take a delicious meal in a diner. Really good!",
@@ -4143,18 +4164,18 @@
     "y": 2021,
     "n": 43,
     "a": "acompanamiento-turistico",
-    "m": "h",
+    "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2021-43.webp"],
-    "pre": "Un turista busca llegar a una farmacia y consulta al recepcionista del hostal donde se hospeda:\nHuésped: Hello! I want to go to the drugstore. Do | need a taxi? Recepcionista: Hi! No, you can walk. There is a drugstore about five-minute walk. Huésped: Great! Which way is ¡t?",
-    "s": "¿Cuál de las siguientes opciones corresponde a una correcta forma de dar indicaciones?",
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2021-43.webp"
+    ],
+    "s": "Un turista busca llegar a una farmacia y consulta al recepcionista del hostal donde se hospeda:\nHuésped: Hello! I want to go to the drugstore. Do I need a taxi?\nRecepcionista: Hi! No, you can walk. There is a drugstore about five-minute walk.\nHuésped: Great! Which way is it?\nRecepcionista: ......................\n¿Cuál de las siguientes opciones corresponde a una correcta forma de dar indicaciones?",
     "o": [
       "In front of the hostel walk up and then turn right to Arturo Prat avenue.",
       "Go far away from the hostel and then turn to left straight Balmaceda street.",
       "Walk down the street and then take south walking three blocks to left the hostel.",
       "Turn right outside the hostel and walk down Pedro Montt avenue about two blocks and then take left."
     ],
-    "ie": ["/ecep/eb-servicios-turismo-tp/f/2021-43.webp"],
     "v": "ok"
   },
   {
@@ -4164,12 +4185,14 @@
     "a": "acompanamiento-turistico",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2021-44.webp"],
-    "s": "A Luego de realizar el check-in, el matrimonio Campbell pregunta al recepcionista: “We are looking for a place to have dinner. What can you recomend us? If it's expensive, ¡t doesn't matter.”\n¿Cuál de las siguientes frases corresponde a una sugerencia correctamente formulada, que responda a la consulta de los turistas?",
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2021-44.webp"
+    ],
+    "s": "Luego de realizar el check-in, el matrimonio Campbell pregunta al recepcionista: “We are looking for a place to have dinner. What can you recomend us? If it’s expensive, it doesn’t matter.”\n¿Cuál de las siguientes frases corresponde a una sugerencia correctamente formulada, que responda a la consulta de los turistas?",
     "o": [
-      "It's late to ate outside. | recommend to you stay in the hotel and ask service to your room.",
+      "It’s late to ate outside. I recommend to you stay in the hotel and ask service to your room.",
       "You need to eat? At the other extreme of this street you will take a delicious meal in a diner. Really good!",
-      "Ifyou're looking for a nice restaurant, there's a neighborhood full of good places to eat just two blocks away.",
+      "If you’re looking for a nice restaurant, there’s a neighborhood full of good places to eat just two blocks away.",
       "Do you need a fancy restaurant? To the next corner you found a famous neighborhood, with different kind of meals."
     ],
     "v": "ok"
@@ -4464,9 +4487,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2022-05.webp"],
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2022-05.webp"
+    ],
     "s": "Un docente de un establecimiento rural con alta tasa de deserción escolar, incorpora TICs como estrategia que facilite la asistencia a clases y la participación de los estudiantes.\n¿Cuál de las siguientes herramientas tecnológicas de Google le permite generar interacción grupal a distancia con los estudiantes?",
-    "o": ["Drive).", "Meet).", "Gmail».", "Youtube."],
+    "o": [
+      "Drive®.",
+      "Meet®.",
+      "Gmail®.",
+      "Youtube®."
+    ],
     "v": "ok"
   },
   {
@@ -4476,13 +4506,15 @@
     "a": "productos-turisticos",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2022-06.webp"],
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2022-06.webp"
+    ],
     "s": "Un docente, con el uso del computador, quiere enseñar el cálculo de comisiones recibidas por una agencia de viajes al comprar un programa turístico a un tour operador. ¿Cuál de los siguientes software permite enseñar este cálculo?",
     "o": [
-      "Microsoft Excel(í).",
-      "Microsoft Forms).",
-      "Microsoft Accessí.",
-      "Microsoft PowerPointk)."
+      "Microsoft Excel®.",
+      "Microsoft Forms®.",
+      "Microsoft Access®.",
+      "Microsoft PowerPoint®."
     ],
     "v": "ok"
   },
@@ -5070,9 +5102,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2023-04.webp"],
-    "s": "Para un trabajo de investigación, un docente solicita a sus estudiantes que trabajen en un archivo de Wordí) desde una plataforma, de manera que puedan compartirlo tanto con él como con sus compañeros y, además, puedan intervenirlo de manera asincrónica. ¿Cuál de las siguientes plataformas digitales se ajusta a los requerimientos de la actividad?",
-    "o": ["Trello (1).", "Prezi (2).", "Canva (3).", "Google Drive (3)."],
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2023-04.webp"
+    ],
+    "s": "Para un trabajo de investigación, un docente solicita a sus estudiantes que trabajen en un archivo de Word® desde una plataforma, de manera que puedan compartirlo tanto con él como con sus compañeros y, además, puedan intervenirlo de manera asincrónica. ¿Cuál de las siguientes plataformas digitales se ajusta a los requerimientos de la actividad?",
+    "o": [
+      "Trello (1).",
+      "Prezi (2).",
+      "Canva (3).",
+      "Google Drive (3)."
+    ],
     "v": "ok"
   },
   {
@@ -5211,8 +5250,10 @@
     "a": "sistemas-reserva",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2023-14.webp"],
-    "s": "Un docente requiere conocer el nivel de logro alcanzado por sus estudiantes del siguiente aprendizaje esperado: “Asigna código IATA del destino, en la plataforma del software de reservas Amadeus(;)”.\n¿Cuál de los siguientes desempeños da cuenta del logro del aprendizaje?",
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2023-14.webp"
+    ],
+    "s": "Un docente requiere conocer el nivel de logro alcanzado por sus estudiantes del siguiente aprendizaje esperado: “Asigna código IATA del destino, en la plataforma del software de reservas Amadeus®”.\n¿Cuál de los siguientes desempeños da cuenta del logro del aprendizaje?",
     "o": [
       "Utiliza correctamente los comandos DAN y DAC.",
       "Utiliza correctamente los comandos DNA y DNE.",
@@ -5306,8 +5347,10 @@
     "a": "sistemas-reserva",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2023-21.webp"],
-    "s": "Considere la siguiente información entregada por el sistema de reservas Amadeusí):\n4 SSR DOCS LA HK1/123456/BR/23DEC88/BURGOS/ARMANDO/F-H/P2\n¿Qué transacción de ingreso de documentos se comandó, para obtener esa respuesta por parte del sistema?",
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2023-21.webp"
+    ],
+    "s": "Considere la siguiente información entregada por el sistema de reservas Amadeus®:\n4 SSR DOCS LA HK1/123456/BR/23DEC88/BURGOS/ARMANDO/F-H/P2\n¿Qué transacción de ingreso de documentos se comandó, para obtener esa respuesta por parte del sistema?",
     "o": [
       "SR/DOCS/BA/HK1/123456/BR/23DEC88/BURGOS/ARMANDO/M/H/P2",
       "SR.DOCS.BA.HK1.123456.BR.23DEC88.BURGOS.ARMANDO.M.H.P2",
@@ -5560,13 +5603,15 @@
     "a": "ingles-turismo",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2023-39.webp"],
-    "s": "Lea el siguiente diálogo entre un conserje y un pasajero:\n= Porter: Can | Help you with your luggage, madam? = Guest: Yes, please, those three brown suitcases are mine.\n¿Cuál de las siguientes opciones presenta la traducción correcta del diálogo anterior?",
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2023-39.webp"
+    ],
+    "s": "Lea el siguiente diálogo entre un conserje y un pasajero:\nPorter: Can I Help you with your luggage, madam?\nGuest: Yes, please, those three brown suitcases are mine.\n¿Cuál de las siguientes opciones presenta la traducción correcta del diálogo anterior?",
     "o": [
-      "= Conserje: ¿Puedo ayudarla con su equipaje, señora? =m Huésped: SÍ, por favor, esas tres maletas marrones son mías.",
-      "= Conserje: ¿Puedo ayudarla con su equipaje, señora? = Huésped: Sí, por favor, eso es mío.",
-      "== Conserje: ¿Puedo ayudarla con sus cosas, señora? = Huésped: Sí, por favor, esas cosas marrones, son mías.",
-      "= Conserje: ¿Puedo ayudarla con su ropa, señora? = Huésped: SÍ, por favor, esas chaquetas marrones son mías."
+      "Conserje: ¿Puedo ayudarla con su equipaje, señora?\nHuésped: Sí, por favor, esas tres maletas marrones son mías.",
+      "Conserje: ¿Puedo ayudarla con su equipaje, señora?\nHuésped: Sí, por favor, eso es mío.",
+      "Conserje: ¿Puedo ayudarla con sus cosas, señora?\nHuésped: Sí, por favor, esas cosas marrones, son mías.",
+      "Conserje: ¿Puedo ayudarla con su ropa, señora?\nHuésped: Sí, por favor, esas chaquetas marrones son mías."
     ],
     "v": "ok"
   },
@@ -5594,8 +5639,10 @@
     "a": "acompanamiento-turistico",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-servicios-turismo-tp/q/2023-41.webp"],
-    "s": "Valle Marciano\nThe Valle Marciano is named after ¡ts martian-like landforms eroded by eons of flood and wind. It's 15 km west of Cactus Seco at the northern end of the Cordillera de la Sal and forms part of a national park. The valley is Cactus Seco's most popular and cheapest organized tour; trips typically depart about 4pm, allowing enough time to explore before sunset. If you want to avoid dozens of tourist vans, all making the same stops, pick an alternative time. Some hardy souls come here at dawn to sidestep the sunset crowds. Aside from watching the sunset, the valley has various walks that take in wild geological formations and even caverns (bring a torch). It's easy to get there by car (no 4WD needed). Mountain biking is a great way to get here, but keep to the roads and trails, and make sure you have lights and reflective gear if you're staying for the sunset. Park only on the shoulder or at other designated areas - do not tear up the fragile desert with tire tracks. ¿Cuál de las siguientes piezas de información está contenida en el texto anterior?",
+    "img": [
+      "/ecep/eb-servicios-turismo-tp/q/2023-41.webp"
+    ],
+    "s": "Valle Marciano\nThe Valle Marciano is named after its martian-like landforms eroded by eons of flood and wind. It's 15 km west of Cactus Seco at the northern end of the Cordillera de la Sal and forms part of a national park. The valley is Cactus Seco's most popular and cheapest organized tour; trips typically depart about 4pm, allowing enough time to explore before sunset. If you want to avoid dozens of tourist vans, all making the same stops, pick an alternative time. Some hardy souls come here at dawn to sidestep the sunset crowds. Aside from watching the sunset, the valley has various walks that take in wild geological formations and even caverns (bring a torch). It's easy to get there by car (no 4WD needed). Mountain biking is a great way to get here, but keep to the roads and trails, and make sure you have lights and reflective gear if you're staying for the sunset. Park only on the shoulder or at other designated areas - do not tear up the fragile desert with tire tracks.\n¿Cuál de las siguientes piezas de información está contenida en el texto anterior?",
     "o": [
       "Se sugiere ir al Valle Marciano al atardecer para evitar la multitud.",
       "Se recomienda llevar una linterna, en caso de visitar las cavernas del Valle Marciano.",

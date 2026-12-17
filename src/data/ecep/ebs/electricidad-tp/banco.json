@@ -76,16 +76,20 @@
     "a": "proyectos",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-electricidad-tp/q/2017-05.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2017-05.webp"
+    ],
     "v": "ok",
-    "s": "Observe el circuito encerrado en una elipse en la imagen anterior. ¿Qué tipo de circuito representa?",
+    "s": "Observe el circuito encerrado en una elipse en la imagen anterior.\n¿Qué tipo de circuito representa?",
     "o": [
       "Circuito simple efecto (9/12).",
       "Circuito doble efecto (9/15).",
       "Circuito triple efecto (9/32).",
       "Circuito combinado (9/24)."
     ],
-    "ie": ["/ecep/eb-electricidad-tp/f/2017-05.webp"],
+    "ie": [
+      "/ecep/eb-electricidad-tp/f/2017-05.webp"
+    ],
     "pre": "Utilice la siguiente imagen para responder las preguntas 5, 6 y 7."
   },
   {
@@ -180,12 +184,23 @@
     "a": "proyectos",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-electricidad-tp/q/2017-12.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2017-12.webp"
+    ],
     "v": "ok",
-    "s": "Lea la especificación que hace la norma eléctrica chilena NCh 4/2003, respecto de la instalación eléctrica en cierto lugar de las viviendas:\n“La instalación eléctrica debe mantener una zona de seguridad por la cual no deben pasar tuberías de ningún tipo. Los artefactos deben ser a prueba de salpicaduras y además el circuito de alimentación debe poseer un protector diferencial“.\n¿Cuál es el lugar específico de las viviendas que debe cumplir con las exigencias descritas en la norma anterior?",
-    "o": ["El baño.", "La cocina.", "El comedor.", "El dormitorio."],
+    "s": "Lea la especificación que hace la norma eléctrica chilena NCh 4/2003, respecto de la instalación eléctrica en cierto lugar de las viviendas:\n“La instalación eléctrica debe mantener una zona de seguridad por la cual no deben pasar tuberías de ningún tipo. Los artefactos deben ser a prueba de salpicaduras y además el circuito de alimentación debe poseer un protector diferencial”.\n¿Cuál es el lugar específico de las viviendas que debe cumplir con las exigencias descritas en la norma anterior?",
+    "o": [
+      "El baño.",
+      "La cocina.",
+      "El comedor.",
+      "El dormitorio."
+    ],
     "g": "tel-r2017-12",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tel-2017-13",
@@ -265,11 +280,20 @@
     "a": "maquinas",
     "m": "h",
     "c": 0,
-    "img": ["/ecep/eb-electricidad-tp/q/2017-17.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2017-17.webp"
+    ],
     "v": "ok",
-    "s": "La medición arrojó valores de 30 Ωpara los bornes U1-U2, VI-V2, W1-W2 y de 60 Ωentre los bornes U1-V1, U1-W1, V1-W1.\n¿Qué tipo de conexión presenta el motor?",
-    "o": ["Estrella.", "Triángulo.", "Dahlander.", "Doble estrella."],
-    "ie": ["/ecep/eb-electricidad-tp/f/2017-17.webp"],
+    "s": "La medición arrojó valores de 30 Ω para los bornes U1-U2, V1-V2, W1-W2 y de 60 Ω entre los bornes U1-V1, U1-W1, V1-W1.\n¿Qué tipo de conexión presenta el motor?",
+    "o": [
+      "Estrella.",
+      "Triángulo.",
+      "Dahlander.",
+      "Doble estrella."
+    ],
+    "ie": [
+      "/ecep/eb-electricidad-tp/f/2017-17.webp"
+    ],
     "pre": "Se realiza la medición de resistencia eléctrica en los bornes de un motor trifásico, el que está conectado como muestra la siguiente imagen:"
   },
   {
@@ -336,17 +360,22 @@
     "a": "proyectos",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-electricidad-tp/q/2017-22.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2017-22.webp"
+    ],
     "v": "ok",
-    "s": "Se aplica la siguiente fórmula para seleccionar los conductores que transportarán la corriente en un circuito:\nS = (2 × ρ × L / VP) × I\n¿Qué información permite obtener dicha fórmula?",
+    "s": "Se aplica la siguiente fórmula para seleccionar los conductores que transportarán la corriente en un circuito:\n\\[S = \\frac{2 \\times \\rho \\times L}{V_P} \\times I\\]\n¿Qué información permite obtener dicha fórmula?",
     "o": [
       "Sección mínima del conductor para no exceder el 3% del voltaje aplicado.",
       "Sección mínima del conductor para no exceder el 5% del voltaje aplicado.",
       "Sección máxima del conductor para no exceder el 3% del voltaje aplicado.",
-      "Seccion máxima del conductor para no exceder el 5% del voltaje aplicado."
+      "Sección máxima del conductor para no exceder el 5% del voltaje aplicado."
     ],
     "g": "tel-r2017-22",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tel-2017-23",
@@ -367,14 +396,16 @@
     "a": "proyectos",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-electricidad-tp/q/2017-24.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2017-24.webp"
+    ],
     "v": "ok",
     "s": "En un circuito eléctrico residencial que no cuenta con protector diferencial, se han producido constantes accidentes por contactos eléctricos indirectos en diferentes zonas. El técnico define que, para detectar el problema, se debe partir revisando las protecciones a tierra del circuito.\nDe acuerdo con lo señalado por el técnico, ¿dónde debería comenzar a revisar dichas protecciones?",
     "o": [
       "En el tablero.",
       "En los enchufes.",
       "En las cajas de derivación.",
-      "En los dispositivo eléctricos."
+      "En los dispositivos eléctricos."
     ]
   },
   {
@@ -619,13 +650,15 @@
     "a": "automatizacion",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-electricidad-tp/q/2017-40.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2017-40.webp"
+    ],
     "v": "ok",
     "s": "¿En qué situación es adecuado implementar un PLC de tipo compacto?",
     "o": [
       "Cuando se requiere poca cantidad de entradas y salidas.",
       "Cuando se requieren módulos de comunicación especiales.",
-      "Cuando se consideran futuras modificacionesen el proyecto.",
+      "Cuando se consideran futuras modificaciones en el proyecto.",
       "Cuando se requiere seleccionar cada parte o componente del PLC."
     ]
   },
@@ -778,10 +811,17 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-electricidad-tp/q/2017-50.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2017-50.webp"
+    ],
     "v": "ok",
-    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es <u>más apropiado</u> para evaluar el desempeño de los estudiantes?",
-    "o": ["Rúbrica.", "Pauta de cotejo.", "Escala de apreciación.", "Portafolio de evidencias."]
+    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados.\n¿Cuál de los siguientes instrumentos es <u>más apropiado</u> para evaluar el desempeño de los estudiantes?",
+    "o": [
+      "Rúbrica.",
+      "Pauta de cotejo.",
+      "Escala de apreciación.",
+      "Portafolio de evidencias."
+    ]
   },
   {
     "id": "tel-2017-51",
@@ -1208,12 +1248,22 @@
     "a": "circuitos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-electricidad-tp/q/2018-19.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2018-19.webp"
+    ],
     "v": "ok",
-    "s": "Se tiene un conductor de aluminio de 200 m de longitud y sección de 4 mm², por el cual circularán 25 A.\nConsiderando que la resistividad del aluminio es ρ = 0,028 Ωm, ¿cuál es la caída de tensión que tendrá el conductor?",
-    "o": ["2,8 V", "17,85 V", "35 V", "140 V"],
+    "s": "Se tiene un conductor de aluminio de 200 m de longitud y sección de 4 mm², por el cual circularán 25 A.\nConsiderando que la resistividad del aluminio es ρ = 0,028 Ωm, ¿cuál es la caída de tensión que tendrá el conductor?",
+    "o": [
+      "2,8 V",
+      "17,85 V",
+      "35 V",
+      "140 V"
+    ],
     "g": "tel-r2018-19",
-    "rep": [2018, 2019]
+    "rep": [
+      2018,
+      2019
+    ]
   },
   {
     "id": "tel-2018-20",
@@ -1251,17 +1301,22 @@
     "a": "proyectos",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-electricidad-tp/q/2018-22.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2018-22.webp"
+    ],
     "v": "ok",
-    "s": "Se aplica la siguiente fórmula para seleccionar los conductores que transportarán la corriente en un circuito:\nS = (2 × ρ × L / VP) × I\n¿Qué información permite obtener dicha fórmula?",
+    "s": "Se aplica la siguiente fórmula para seleccionar los conductores que transportarán la corriente en un circuito:\n\\[S = \\frac{2 \\times \\rho \\times L}{V_P} \\times I\\]\n¿Qué información permite obtener dicha fórmula?",
     "o": [
       "Sección mínima del conductor para no exceder el 3% del voltaje aplicado.",
       "Sección mínima del conductor para no exceder el 5% del voltaje aplicado.",
       "Sección máxima del conductor para no exceder el 3% del voltaje aplicado.",
-      "Seccion máxima del conductor para no exceder el 5% del voltaje aplicado."
+      "Sección máxima del conductor para no exceder el 5% del voltaje aplicado."
     ],
     "g": "tel-r2017-22",
-    "rep": [2017, 2018]
+    "rep": [
+      2017,
+      2018
+    ]
   },
   {
     "id": "tel-2018-23",
@@ -1301,10 +1356,17 @@
     "a": "circuitos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-electricidad-tp/q/2018-25.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2018-25.webp"
+    ],
     "v": "ok",
-    "s": "Un circuito eléctrico de iluminación alimentado con 24 V posee cuatro focos conectados en paralelo, los cuales presentan una resistencia interna de 1 kΩcada uno.\n¿Cuánto es el valor de intensidad de corriente eléctrica total del circuito que permite afirmar que el sistema en su conjunto se encuentra funcionando de manera correcta?",
-    "o": ["24 mA", "48 mA", "72 mA", "96 mA"]
+    "s": "Un circuito eléctrico de iluminación alimentado con 24 V posee cuatro focos conectados en paralelo, los cuales presentan una resistencia interna de 1 kΩ cada uno.\n¿Cuánto es el valor de intensidad de corriente eléctrica total del circuito que permite afirmar que el sistema en su conjunto se encuentra funcionando de manera correcta?",
+    "o": [
+      "24 mA",
+      "48 mA",
+      "72 mA",
+      "96 mA"
+    ]
   },
   {
     "id": "tel-2018-26",
@@ -2167,12 +2229,21 @@
     "a": "circuitos",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-electricidad-tp/q/2019-19.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2019-19.webp"
+    ],
     "v": "ok",
     "s": "¿A qué tipo de circuito de corriente alterna corresponden las ondas indicadas en la imagen anterior?",
-    "o": ["Resistivo puro.", "Inductivo puro.", "Capacitivo puro.", "Inductivo resistivo."],
-    "ie": ["/ecep/eb-electricidad-tp/f/2019-19.webp"],
-    "pre": "En la siguiente imagen se pueden observar las ondas senoidales generadas por un circuito de corriente alterna, en el cual la corriente se adelanta 90°con respecto al voltaje."
+    "o": [
+      "Resistivo puro.",
+      "Inductivo puro.",
+      "Capacitivo puro.",
+      "Inductivo resistivo."
+    ],
+    "ie": [
+      "/ecep/eb-electricidad-tp/f/2019-19.webp"
+    ],
+    "pre": "En la siguiente imagen se pueden observar las ondas senoidales generadas por un circuito de corriente alterna, en el cual la corriente se adelanta 90° con respecto al voltaje."
   },
   {
     "id": "tel-2019-20",
@@ -2191,12 +2262,22 @@
     "a": "circuitos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-electricidad-tp/q/2019-21.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2019-21.webp"
+    ],
     "v": "ok",
-    "s": "Se tiene un conductor de aluminio de 200 m de longitud y sección de 4 mm², por el cual circularán 25 A.\nConsiderando que la resistividad del aluminio es ρ = 0,028 Ωm, ¿cuál es la caída de tensión que tendrá el conductor?",
-    "o": ["2,8 V", "17,85 V", "35 V", "140 V"],
+    "s": "Se tiene un conductor de aluminio de 200 m de longitud y sección de 4 mm², por el cual circularán 25 A.\nConsiderando que la resistividad del aluminio es ρ = 0,028 Ωm, ¿cuál es la caída de tensión que tendrá el conductor?",
+    "o": [
+      "2,8 V",
+      "17,85 V",
+      "35 V",
+      "140 V"
+    ],
     "g": "tel-r2018-19",
-    "rep": [2018, 2019]
+    "rep": [
+      2018,
+      2019
+    ]
   },
   {
     "id": "tel-2019-22",
@@ -2238,12 +2319,23 @@
     "a": "circuitos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-electricidad-tp/q/2019-24.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2019-24.webp"
+    ],
     "v": "ok",
-    "s": "Un circuito eléctrico posee una carga resistiva de valor igual a 15 Ω, por la cual circula una corriente de trabajo de 1,5 A.\nConsiderando la información entregada y para asegurar el correcto funcionamiento del circuito, ¿cuál es el valor de potencia de disipación requerido por el elemento resistivo?",
-    "o": ["16,50 W", "17,25 W", "22,50 W", "33,75 W"],
+    "s": "Un circuito eléctrico posee una carga resistiva de valor igual a 15 Ω, por la cual circula una corriente de trabajo de 1,5 A.\nConsiderando la información entregada y para asegurar el correcto funcionamiento del circuito, ¿cuál es el valor de potencia de disipación requerido por el elemento resistivo?",
+    "o": [
+      "16,50 W",
+      "17,25 W",
+      "22,50 W",
+      "33,75 W"
+    ],
     "g": "tel-r2019-24",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tel-2019-25",
@@ -2413,10 +2505,17 @@
     "a": "circuitos",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-electricidad-tp/q/2019-35.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2019-35.webp"
+    ],
     "v": "ok",
-    "s": "¿Qué instrumento de medición se debe seleccionar para verificar el desfase de 90°entre voltaje y corriente que produce un condensador en la partida de un motor monofásico?",
-    "o": ["Osciloscopio.", "Megóhmetro.", "Capacímetro.", "Puente de Wheatstone."]
+    "s": "¿Qué instrumento de medición se debe seleccionar para verificar el desfase de 90° entre voltaje y corriente que produce un condensador en la partida de un motor monofásico?",
+    "o": [
+      "Osciloscopio.",
+      "Megóhmetro.",
+      "Capacímetro.",
+      "Puente de Wheatstone."
+    ]
   },
   {
     "id": "tel-2019-36",
@@ -2982,12 +3081,22 @@
     "a": "proyectos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-electricidad-tp/q/2020-10.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2020-10.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere determinar las características de un alimentador monofásico (220 V), de material cobre (0,018 Ω mm²/m), que será utilizado para conectar el medidor y el tablero principal de una casa habitación. Por este pasarán máximo 27 A, y la distancia que los separa es de 40 m.\nSi se considera un factor de potencia de 0,93 y una caída de tensión del 3%, ¿cuál debe ser la sección <u>mínima</u> que debe tener el alimentador?",
-    "o": ["2,717 mm²", "3,155 mm²", "5,435 mm²", "5,844 mm²"],
+    "s": "Se requiere determinar las características de un alimentador monofásico (220 V), de material cobre (0,018 Ω·mm²/m), que será utilizado para conectar el medidor y el tablero principal de una casa habitación. Por este pasarán máximo 27 A, y la distancia que los separa es de 40 m.\nSi se considera un factor de potencia de 0,93 y una caída de tensión del 3%, ¿cuál debe ser la sección <u>mínima</u> que debe tener el alimentador?",
+    "o": [
+      "2,717 mm²",
+      "3,155 mm²",
+      "5,435 mm²",
+      "5,844 mm²"
+    ],
     "g": "tel-r2020-10",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tel-2020-11",
@@ -3238,12 +3347,23 @@
     "a": "circuitos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-electricidad-tp/q/2020-24.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2020-24.webp"
+    ],
     "v": "ok",
-    "s": "Un circuito eléctrico posee una carga resistiva de valor igual a 15 Ω, por la cual circula una corriente de trabajo de 1,5 A.\nConsiderando la información entregada y para asegurar el correcto funcionamiento del circuito, ¿cuál es el valor de potencia de disipación requerido por el elemento resistivo?",
-    "o": ["16,50 W", "17,25 W", "22,50 W", "33,75 W"],
+    "s": "Un circuito eléctrico posee una carga resistiva de valor igual a 15 Ω, por la cual circula una corriente de trabajo de 1,5 A.\nConsiderando la información entregada y para asegurar el correcto funcionamiento del circuito, ¿cuál es el valor de potencia de disipación requerido por el elemento resistivo?",
+    "o": [
+      "16,50 W",
+      "17,25 W",
+      "22,50 W",
+      "33,75 W"
+    ],
     "g": "tel-r2019-24",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tel-2020-25",
@@ -4018,12 +4138,22 @@
     "a": "proyectos",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-electricidad-tp/q/2021-10.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2021-10.webp"
+    ],
     "v": "ok",
-    "s": "Se requiere determinar las características de un alimentador monofásico (220 V), de material cobre (0,018 Ω mm²/m), que será utilizado para conectar el medidor y el tablero principal de una casa habitación. Por este pasarán máximo 27 A, y la distancia que los separa es de 40 m.\nSi se considera un factor de potencia de 0,93 y una caída de tensión del 3%, ¿cuál debe ser la sección <u>mínima</u> que debe tener el alimentador?",
-    "o": ["2,717 mm²", "3,155 mm²", "5,435 mm²", "5,844 mm²"],
+    "s": "Se requiere determinar las características de un alimentador monofásico (220 V), de material cobre (0,018 Ω·mm²/m), que será utilizado para conectar el medidor y el tablero principal de una casa habitación. Por este pasarán máximo 27 A, y la distancia que los separa es de 40 m.\nSi se considera un factor de potencia de 0,93 y una caída de tensión del 3%, ¿cuál debe ser la sección <u>mínima</u> que debe tener el alimentador?",
+    "o": [
+      "2,717 mm²",
+      "3,155 mm²",
+      "5,435 mm²",
+      "5,844 mm²"
+    ],
     "g": "tel-r2020-10",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ]
   },
   {
     "id": "tel-2021-11",
@@ -4274,12 +4404,23 @@
     "a": "circuitos",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-electricidad-tp/q/2021-24.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2021-24.webp"
+    ],
     "v": "ok",
-    "s": "Un circuito eléctrico posee una carga resistiva de valor igual a 15 Ω, por la cual circula una corriente de trabajo de 1,5 A.\nConsiderando la información entregada y para asegurar el correcto funcionamiento del circuito, ¿cuál es el valor de potencia de disipación requerido por el elemento resistivo?",
-    "o": ["16,50 W", "17,25 W", "22,50 W", "33,75 W"],
+    "s": "Un circuito eléctrico posee una carga resistiva de valor igual a 15 Ω, por la cual circula una corriente de trabajo de 1,5 A.\nConsiderando la información entregada y para asegurar el correcto funcionamiento del circuito, ¿cuál es el valor de potencia de disipación requerido por el elemento resistivo?",
+    "o": [
+      "16,50 W",
+      "17,25 W",
+      "22,50 W",
+      "33,75 W"
+    ],
     "g": "tel-r2019-24",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tel-2021-25",
@@ -4952,9 +5093,11 @@
     "a": "genericas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-electricidad-tp/q/2022-04.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2022-04.webp"
+    ],
     "v": "ok",
-    "s": "Un docente ha programado una actividad que se puede trabajar de forma individual o grupal. Esta se divide en las siguientes cuatro etapas:\n= Confección de memoria explicativa.\n= Completar documento de declaración TE-1.\n= Cálculo de corriente y selección de conductores.\n= Cálculo de protecciones eléctricas para utilizar en tablero eléctrico.\n¿Cuál de estas etapas es más apropiada para que el profesor trabaje y visibilice la importancia del trabajo en equipo en la especialidad con sus estudiantes?",
+    "s": "Un docente ha programado una actividad que se puede trabajar de forma individual o grupal. Esta se divide en las siguientes cuatro etapas:\n• Confección de memoria explicativa.\n• Completar documento de declaración TE-1.\n• Cálculo de corriente y selección de conductores.\n• Cálculo de protecciones eléctricas para utilizar en tablero eléctrico.\n¿Cuál de estas etapas es más apropiada para que el profesor trabaje y visibilice la importancia del trabajo en equipo en la especialidad con sus estudiantes?",
     "o": [
       "Confección de memoria explicativa.",
       "Completar documento de declaración TE-1.",
@@ -5039,9 +5182,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-electricidad-tp/q/2022-10.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2022-10.webp"
+    ],
     "v": "ok",
-    "s": "Un docente solicita a sus estudiantes que calculen la corriente de carga (IL) en un motor trifásico, que tiene las siguientes características:\n= Voltaje de línea, VL = 380 V.\n= Potencia de entrada, Pe = 15 kW.\n= Factor de potencia, FP = 0,85.\nLos estudiantes desarrollan el ejercicio de la siguiente forma:\nPe= VL xIL x FP\nDespejando: IL = Pe/(VL xFP) y reemplazando valores: IL = 15000/(380 x0,85) = 46,4 A ¿Qué intervención del profesor permite que los estudiantes comprendan el error cometido al desarrollar el ejercicio?",
+    "s": "Un docente solicita a sus estudiantes que calculen la corriente de carga (IL) en un motor trifásico, que tiene las siguientes características:\n• Voltaje de línea, VL = 380 V.\n• Potencia de entrada, Pe = 15 kW.\n• Factor de potencia, FP = 0,85.\nLos estudiantes desarrollan el ejercicio de la siguiente forma:\nPe = VL × IL × FP\nDespejando: IL = Pe/(VL × FP) y reemplazando valores: IL = 15000/(380 × 0,85) = 46,4 A\n¿Qué intervención del profesor permite que los estudiantes comprendan el error cometido al desarrollar el ejercicio?",
     "o": [
       "El docente indica la fórmula correcta que se debe usar y luego desarrolla el ejercicio y determina el resultado correcto.",
       "El docente simula el problema usando programas de la especialidad y luego pide a los estudiantes comparar el resultado obtenido con la respuesta dada anteriormente.",
@@ -5085,9 +5230,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-electricidad-tp/q/2022-13.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2022-13.webp"
+    ],
     "v": "ok",
-    "s": "Un docente evaluará el nivel de logro del siguiente objetivo de aprendizaje:“instalar tablero eléctrico, sistemas y dispositivos de protección para proteger máquinas y usuarios, de acuerdo con la normativa vigente”.\nDado este aprendizaje, ¿cuál de los siguientes indicadores da cuenta de que los estudiantes han logrado el objetivo evaluado?",
+    "s": "Un docente evaluará el nivel de logro del siguiente objetivo de aprendizaje: “instalar tablero eléctrico, sistemas y dispositivos de protección para proteger máquinas y usuarios, de acuerdo con la normativa vigente”.\nDado este aprendizaje, ¿cuál de los siguientes indicadores da cuenta de que los estudiantes han logrado el objetivo evaluado?",
     "o": [
       "Realiza el cableado de circuitos eléctricos de control, de acuerdo con las especificaciones técnicas, al proyecto eléctrico, a las definiciones del plano y a las normas de seguridad.",
       "Verifica escalerillas y sistemas de canalización para ejecutar la instalación de circuitos eléctricos, de acuerdo con las especificaciones del plano o proyecto eléctrico y a las normas de seguridad.",
@@ -5102,9 +5249,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-electricidad-tp/q/2022-14.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2022-14.webp"
+    ],
     "v": "ok",
-    "s": "Para trabajar el aprendizaje esperado: “instala los sistemas de control o de accionamiento eléctrico, de acuerdo a las especificaciones técnicas de instalación y de conexión eléctrica”, un docente le solicita a los estudiantes determinar las condiciones y características necesarias de la instalación de un motor en una planta industrial.\nPara dicha solicitud, la respuesta de los estudiantes es:\n= Definir la potencia y velocidad necesaria de la aplicación.\n= Determinar si el motor será monofásico o trifásico.\n= Definir el circuito, protecciones, cables y ductos a usar en el motor, de acuerdo con la normativa eléctrica vigente.\n= Considerar el montaje mecánico.\n¿Qué aspectos técnicos faltan ser considerados en la respuesta de los estudiantes, para dar cuenta de un desempeño esperado?",
+    "s": "Para trabajar el aprendizaje esperado: “instala los sistemas de control o de accionamiento eléctrico, de acuerdo a las especificaciones técnicas de instalación y de conexión eléctrica”, un docente le solicita a los estudiantes determinar las condiciones y características necesarias de la instalación de un motor en una planta industrial.\nPara dicha solicitud, la respuesta de los estudiantes es:\n• Definir la potencia y velocidad necesaria de la aplicación.\n• Determinar si el motor será monofásico o trifásico.\n• Definir el circuito, protecciones, cables y ductos a usar en el motor, de acuerdo con la normativa eléctrica vigente.\n• Considerar el montaje mecánico.\n¿Qué aspectos técnicos faltan ser considerados en la respuesta de los estudiantes, para dar cuenta de un desempeño esperado?",
     "o": [
       "Realizar la carta Gantt y diagramas Pert de los trabajos.",
       "Crear un esquema o plano de la instalación (LAYOUT), puesta en servicio y pruebas.",
@@ -5360,9 +5509,11 @@
     "a": "maquinas",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-electricidad-tp/q/2022-31.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2022-31.webp"
+    ],
     "v": "ok",
-    "s": "En una industria se ha detectado un motor trifásico quemado. ¿Qué tipo de conductor se necesita para realizar el rebobinado de las bobinas quemadas?",
+    "s": "En una industria se ha detectado un motor trifásico quemado.\n¿Qué tipo de conductor se necesita para realizar el rebobinado de las bobinas quemadas?",
     "o": [
       "De cobre desnudo.",
       "De cobre esmaltado.",
@@ -5439,10 +5590,17 @@
     "a": "maquinas",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-electricidad-tp/q/2022-36.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2022-36.webp"
+    ],
     "v": "ok",
-    "s": "Se debe calcular la protección para completar un cuadro de carga de fuerza. El circuito alimenta un motor trifásico de régimen permanente, el cual posee los siguientes valores:\n= Potencia de motor = 10 HP\n= Factor de potencia = 0,8\n= Rendimiento = 87%\n= Tensión = 380 V\nSegún lo establecido en el DS N° 8/2019, RIC N° 7/2020, ¿cuál es la protección trifásica comercial que debe ser incluida en el cuadro de carga de fuerza?",
-    "o": ["20 A", "25 A", "32 A", "40 A"]
+    "s": "Se debe calcular la protección para completar un cuadro de carga de fuerza. El circuito alimenta un motor trifásico de régimen permanente, el cual posee los siguientes valores:\n• Potencia de motor = 10 HP\n• Factor de potencia = 0,8\n• Rendimiento = 87%\n• Tensión = 380 V\nSegún lo establecido en el DS N° 8/2019, RIC N° 7/2020, ¿cuál es la protección trifásica comercial que debe ser incluida en el cuadro de carga de fuerza?",
+    "o": [
+      "20 A",
+      "25 A",
+      "32 A",
+      "40 A"
+    ]
   },
   {
     "id": "tel-2022-37",
@@ -5482,10 +5640,17 @@
     "a": "maquinas",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-electricidad-tp/q/2022-39.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2022-39.webp"
+    ],
     "v": "ok",
-    "s": "Los siguientes datos corresponden a un motor eléctrico monofásico que requiere reparación, para ello se utilizará un condensador. La placa característica del motor indica:\n= Potencia 3/4 CV.\n= Frecuencia 50 Hz.\n= Voltaje 220 volt.\n= Intensidad de corriente 4,5 amperes.\nConsiderando la información anterior, ¿qué capacidad debe tener el condensador para reparar este motor eléctrico?",
-    "o": ["6,5 picofaradios.", "6,5 microfaradios.", "65 picofaradios.", "65 microfaradios."]
+    "s": "Los siguientes datos corresponden a un motor eléctrico monofásico que requiere reparación, para ello se utilizará un condensador. La placa característica del motor indica:\n• Potencia 3/4 CV.\n• Frecuencia 50 Hz.\n• Voltaje 220 volt.\n• Intensidad de corriente 4,5 amperes.\nConsiderando la información anterior, ¿qué capacidad debe tener el condensador para reparar este motor eléctrico?",
+    "o": [
+      "6,5 picofaradios.",
+      "6,5 microfaradios.",
+      "65 picofaradios.",
+      "65 microfaradios."
+    ]
   },
   {
     "id": "tel-2022-40",
@@ -5635,9 +5800,11 @@
     "a": "genericas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-electricidad-tp/q/2024-07.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2024-07.webp"
+    ],
     "v": "ok",
-    "s": "Un docente encargará a sus estudiantes la creación de una memoria explicativa de una instalación eléctrica de acuerdo a la normativa, para lo que destinará tres sesiones. ¿Qué herramienta tecnológica de fácil uso, es la adecuada para crear la memoria, con un formato correcto para su presentación y que permita al docente monitorear el proceso de elaboración?",
+    "s": "Un docente encargará a sus estudiantes la creación de una memoria explicativa de una instalación eléctrica de acuerdo a la normativa, para lo que destinará tres sesiones.\n¿Qué herramienta tecnológica de fácil uso, es la adecuada para crear la memoria, con un formato correcto para su presentación y que permita al docente monitorear el proceso de elaboración?",
     "o": [
       "Procesador de texto sobre una plataforma colaborativa como Word ® en Dropbox®.",
       "Creador de planos digitales sobre una plataforma colaborativa como AutoCAD Web ®.",
@@ -5715,9 +5882,11 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-electricidad-tp/q/2024-12.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2024-12.webp"
+    ],
     "v": "ok",
-    "s": "Para el desarrollo de una clase práctica de instalaciones eléctricas, el docente solicita que las y los estudiantes formen grupos y analicen, discutan y luego formulen preguntas respecto de un montaje de circuito de un efecto (9/12). Como resultado de las interacciones entre las y los estudiantes, uno de ellos realiza la siguiente pregunta al docente: “Profesor, si nos toca hacer una instalación en un domicilio, ¿qué requisitos mínimos tenemos que cumplir para el montaje de este tipo de circuito? ”\nDe acuerdo con lo anterior, ¿cuál es la respuesta que permite al docente contestar de forma precisa la pregunta de su estudiante?",
+    "s": "Para el desarrollo de una clase práctica de instalaciones eléctricas, el docente solicita que las y los estudiantes formen grupos y analicen, discutan y luego formulen preguntas respecto de un montaje de circuito de un efecto (9/12). Como resultado de las interacciones entre las y los estudiantes, uno de ellos realiza la siguiente pregunta al docente: “Profesor, si nos toca hacer una instalación en un domicilio, ¿qué requisitos mínimos tenemos que cumplir para el montaje de este tipo de circuito?”\nDe acuerdo con lo anterior, ¿cuál es la respuesta que permite al docente contestar de forma precisa la pregunta de su estudiante?",
     "o": [
       "Los requisitos son idénticos para todas las configuraciones de interruptores: altura, código de colores, conexiones eléctricas y fijación de ducto.",
       "Los principales requisitos están señalados en el DS N° 8/2019, Pliego Técnico Normativo del Reglamento de Seguridad de las Instalaciones de Consumo de Energía Eléctrica (RIC) N° 10/2020 que trata sobre las instalaciones de uso general, en el punto 5.1.2.4 (canalizaciones eléctricas).",
@@ -6063,10 +6232,17 @@
     "a": "circuitos",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-electricidad-tp/q/2024-34.webp"],
+    "img": [
+      "/ecep/eb-electricidad-tp/q/2024-34.webp"
+    ],
     "v": "ok",
-    "s": "Considerando que por un conductor pasan 1,8× 1020 electrones libres en un tiempo de 200 milisegundos, ¿cuál es la intensidad de corriente que circula por el conductor?",
-    "o": ["144,0 A.", "144,0 mA.", "173,5 mA.", "173,5 A."]
+    "s": "Considerando que por un conductor pasan \\(1{,}8 \\times 10^{20}\\) electrones libres en un tiempo de 200 milisegundos, ¿cuál es la intensidad de corriente que circula por el conductor?",
+    "o": [
+      "144,0 A.",
+      "144,0 mA.",
+      "173,5 mA.",
+      "173,5 A."
+    ]
   },
   {
     "id": "tel-2024-35",

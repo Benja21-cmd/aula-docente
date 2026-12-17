@@ -296,11 +296,20 @@
     "a": "manejo",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-forestal-tp/q/2017-18.webp"],
+    "img": [
+      "/ecep/eb-forestal-tp/q/2017-18.webp"
+    ],
     "v": "ok",
     "s": "La imagen anterior corresponde a un perfil vertical de una plantación de coníferas en la que se efectuará un raleo por lo bajo. Considerando estas características, ¿cuáles son los árboles a marcar para extracción?",
-    "o": ["2 , 4 , 6 , 8 , 9.", "2 , 4 , 7 , 8 , 9.", "2 , 3 , 6 , 8 , 9.", "1 , 3 , 5 , 7 , 10."],
-    "ie": ["/ecep/eb-forestal-tp/f/2017-18.webp"],
+    "o": [
+      "2, 4, 6, 8, 9.",
+      "2, 4, 7, 8, 9.",
+      "2, 3, 6, 8, 9.",
+      "1, 3, 5, 7, 10."
+    ],
+    "ie": [
+      "/ecep/eb-forestal-tp/f/2017-18.webp"
+    ],
     "pre": "Observe la siguiente imagen y responda."
   },
   {
@@ -389,12 +398,23 @@
     "a": "parametros",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-forestal-tp/q/2017-25.webp"],
+    "img": [
+      "/ecep/eb-forestal-tp/q/2017-25.webp"
+    ],
     "v": "ok",
-    "s": "Sí tenemos un DAP [Diámetro a la Altura del Pecho] con un promedio de 0.6 m y el número de árboles de una hectárea es de 1.000l, ¿cuál es el área basal del rodal?",
-    "o": ["310 m2/ha", "283 m2/ha", "471 m2/ha", "643 m2/ha"],
+    "s": "Si tenemos un DAP [Diámetro a la Altura del Pecho] con un promedio de 0,6 m y el número de árboles de una hectárea es de 1.000, ¿cuál es el área basal del rodal?",
+    "o": [
+      "310 m²/ha",
+      "283 m²/ha",
+      "471 m²/ha",
+      "643 m²/ha"
+    ],
     "g": "tfo-r2017-25",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tfo-2017-26",
@@ -403,12 +423,21 @@
     "a": "parametros",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-forestal-tp/q/2017-26.webp"],
+    "img": [
+      "/ecep/eb-forestal-tp/q/2017-26.webp"
+    ],
     "v": "ok",
     "s": "De acuerdo a los datos entregados, ¿cuál es la cantidad de árboles por hectárea?",
-    "o": ["240.", "800.", "600.", "350."],
-    "ie": ["/ecep/eb-forestal-tp/f/2017-26.webp"],
-    "pre": "Lea el siguiente caso y responda:\nUn agricultor realiza una parcela circular de 200 m2 en un rodal de 4,2 hectáreas, midiéndose el DAP [diámetro a la altura del pecho] y la altura con un clinómetro Suunto entregando la siguiente tabla:"
+    "o": [
+      "240.",
+      "800.",
+      "600.",
+      "350."
+    ],
+    "ie": [
+      "/ecep/eb-forestal-tp/f/2017-26.webp"
+    ],
+    "pre": "Lea el siguiente caso y responda:\nUn agricultor realiza una parcela circular de 200 m² en un rodal de 4,2 hectáreas, midiéndose el DAP [diámetro a la altura del pecho] y la altura con un clinómetro Suunto entregando la siguiente tabla:"
   },
   {
     "id": "tfo-2017-27",
@@ -1371,12 +1400,23 @@
     "a": "parametros",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-forestal-tp/q/2018-25.webp"],
+    "img": [
+      "/ecep/eb-forestal-tp/q/2018-25.webp"
+    ],
     "v": "ok",
-    "s": "Si tenemos un DAP (diámetro a la altura del pecho) con un promedio de 0,6 m. y el número de árboles de una hectárea es de 1.000l, ¿cuál es el área basal del rodal?",
-    "o": ["310 m²/ha", "283 m²/ha", "471 m²/ha", "643 m²/ha"],
+    "s": "Si tenemos un DAP (diámetro a la altura del pecho) con un promedio de 0,6 m y el número de árboles de una hectárea es de 1.000, ¿cuál es el área basal del rodal?",
+    "o": [
+      "310 m²/ha",
+      "283 m²/ha",
+      "471 m²/ha",
+      "643 m²/ha"
+    ],
     "g": "tfo-r2017-25",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tfo-2018-26",
@@ -5494,19 +5534,26 @@
     "a": "parametros",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-forestal-tp/q/2022-17.webp"],
+    "img": [
+      "/ecep/eb-forestal-tp/q/2022-17.webp"
+    ],
     "v": "ok",
-    "s": "Figura 1. Áreas circulares de una troza.\n¿Cuál es la secuencia correcta de los volúmenes determinados por las fórmulas de Smalian, Huber y Newton para la troza señalada?",
+    "s": "¿Cuál es la secuencia correcta de los volúmenes determinados por las fórmulas de Smalian, Huber y Newton para la troza señalada?",
     "o": [
       "0,247 m³ - 0,237 m³ - 0,243 m³",
       "0,237 m³ - 0,240 m³ - 0,243 m³",
-      "0,247 m³” - 0,237 m³ - 0,240 m³",
-      "0,240 m³ - 0,243 m³ - 0,237 m2"
+      "0,247 m³ - 0,237 m³ - 0,240 m³",
+      "0,240 m³ - 0,243 m³ - 0,237 m³"
     ],
-    "ie": ["/ecep/eb-forestal-tp/f/2022-17.webp"],
-    "pre": "Para determinar el volumen de una troza existen diferentes métodos, los cuales utilizan como base del cálculo, variables dasométricas como el diámetro y el largo.\nConsiderando los siguientes datos dasométricos para una troza: diámetro extremo menor de 25 cm (C2), diámetro la mitad del largo de 27 cm (C,), diámetro extremo mayor de 30 cm (C1) y un largo de 4,15 m (L):",
+    "ie": [
+      "/ecep/eb-forestal-tp/f/2022-17.webp"
+    ],
+    "pre": "Para determinar el volumen de una troza existen diferentes métodos, los cuales utilizan como base del cálculo, variables dasométricas como el diámetro y el largo.\nConsiderando los siguientes datos dasométricos para una troza: diámetro extremo menor de 25 cm \\(C_2\\), diámetro la mitad del largo de 27 cm \\(C_n\\), diámetro extremo mayor de 30 cm \\(C_1\\) y un largo de 4,15 m (L):",
     "g": "tfo-r2022-17",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tfo-2022-18",
@@ -5605,17 +5652,22 @@
     "a": "manejo",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-forestal-tp/q/2022-23.webp"],
+    "img": [
+      "/ecep/eb-forestal-tp/q/2022-23.webp"
+    ],
     "v": "ok",
     "s": "¿Qué manejo se debe realizar en vivero para la reproducción vegetativa de ñirre (N. antarctica)?",
     "o": [
-      "Cortarestacas con corte superior en bisel y corte basal recto, en cama caliente, con temperatura de 25-27 *C.",
-      "Cortar estacas con cortes superior e inferior biselados, utilizando ácido indolbutírico en formato polvo directamente, con temperatura de 25-27 *C.",
-      "Cortar estacas con cortes superior e inferior biselados, utilizando altas concentraciones de ácido indolbutírico en formato solución, con temperatura de 25-27 *C.",
-      "Cortar estacas con corte superior en bisel y corte basal recto, utilizando ácido indolbutírico en formato polvo, en cama caliente, con temperatura de 25-27 *C."
+      "Cortar estacas con corte superior en bisel y corte basal recto, en cama caliente, con temperatura de 25-27 °C.",
+      "Cortar estacas con cortes superior e inferior biselados, utilizando ácido indolbutírico en formato polvo directamente, con temperatura de 25-27 °C.",
+      "Cortar estacas con cortes superior e inferior biselados, utilizando altas concentraciones de ácido indolbutírico en formato solución, con temperatura de 25-27 °C.",
+      "Cortar estacas con corte superior en bisel y corte basal recto, utilizando ácido indolbutírico en formato polvo, en cama caliente, con temperatura de 25-27 °C."
     ],
     "g": "tfo-r2022-23",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tfo-2022-24",
@@ -5835,17 +5887,22 @@
     "a": "cosecha",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-forestal-tp/q/2022-35.webp"],
+    "img": [
+      "/ecep/eb-forestal-tp/q/2022-35.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de los siguientes métodos de cosecha es adecuado para bosques de coigúe?",
     "o": [
       "Madereo con skidder, en pendientes menores a 30%.",
-      "Madereo con bueyes, en pendientes superiores a 30% .",
+      "Madereo con bueyes, en pendientes superiores a 30%.",
       "Madereo con harvester, en pendientes superiores a 60%.",
       "Madereo con torres de madereo, en pendientes menores a 30%."
     ],
     "g": "tfo-r2022-35",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tfo-2022-36",
@@ -5901,9 +5958,11 @@
     "a": "cosecha",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-forestal-tp/q/2022-39.webp"],
+    "img": [
+      "/ecep/eb-forestal-tp/q/2022-39.webp"
+    ],
     "v": "ok",
-    "s": "Se debe realizar la cosecha y madereo de un bosque, en un terreno con una pendiente superior al 35% . Para reducir el impacto de la operación en el medio ambiente, ¿qué maquinaria se debería utilizar?",
+    "s": "Se debe realizar la cosecha y madereo de un bosque, en un terreno con una pendiente superior al 35%. Para reducir el impacto de la operación en el medio ambiente, ¿qué maquinaria se debería utilizar?",
     "o": [
       "Bulldozer.",
       "Skidder grapple.",
@@ -5911,7 +5970,10 @@
       "Sistema de torres de madereo."
     ],
     "g": "tfo-r2022-39",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tfo-2022-40",
@@ -6276,19 +6338,26 @@
     "a": "parametros",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-forestal-tp/q/2023-17.webp"],
+    "img": [
+      "/ecep/eb-forestal-tp/q/2023-17.webp"
+    ],
     "v": "ok",
-    "s": "Figura 1. Áreas circulares de una troza.\n¿Cuál es la secuencia correcta de los volúmenes determinados por las fórmulas de Smalian, Huber y Newton para la troza señalada?",
+    "s": "¿Cuál es la secuencia correcta de los volúmenes determinados por las fórmulas de Smalian, Huber y Newton para la troza señalada?",
     "o": [
       "0,247 m³ - 0,237 m³ - 0,243 m³",
       "0,237 m³ - 0,240 m³ - 0,243 m³",
-      "0,247 m³” - 0,237 m³ - 0,240 m³",
-      "0,240 m³ - 0,243 m³ - 0,237 m2"
+      "0,247 m³ - 0,237 m³ - 0,240 m³",
+      "0,240 m³ - 0,243 m³ - 0,237 m³"
     ],
-    "ie": ["/ecep/eb-forestal-tp/f/2023-17.webp"],
-    "pre": "Para determinar el volumen de una troza existen diferentes métodos, los cuales utilizan como base del cálculo, variables dasométricas como el diámetro y el largo.\nConsiderando los siguientes datos dasométricos para una troza: diámetro extremo menor de 25 cm (C2), diámetro la mitad del largo de 27 cm (C,), diámetro extremo mayor de 30 cm (C1) y un largo de 4,15 m (L):",
+    "ie": [
+      "/ecep/eb-forestal-tp/f/2023-17.webp"
+    ],
+    "pre": "Para determinar el volumen de una troza existen diferentes métodos, los cuales utilizan como base del cálculo, variables dasométricas como el diámetro y el largo.\nConsiderando los siguientes datos dasométricos para una troza: diámetro extremo menor de 25 cm \\(C_2\\), diámetro la mitad del largo de 27 cm \\(C_n\\), diámetro extremo mayor de 30 cm \\(C_1\\) y un largo de 4,15 m (L):",
     "g": "tfo-r2022-17",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tfo-2023-18",
@@ -6387,17 +6456,22 @@
     "a": "manejo",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-forestal-tp/q/2023-23.webp"],
+    "img": [
+      "/ecep/eb-forestal-tp/q/2023-23.webp"
+    ],
     "v": "ok",
     "s": "¿Qué manejo se debe realizar en vivero para la reproducción vegetativa de ñirre (N. antarctica)?",
     "o": [
-      "Cortarestacas con corte superior en bisel y corte basal recto, en cama caliente, con temperatura de 25-27 *C.",
-      "Cortar estacas con cortes superior e inferior biselados, utilizando ácido indolbutírico en formato polvo directamente, con temperatura de 25-27 *C.",
-      "Cortar estacas con cortes superior e inferior biselados, utilizando altas concentraciones de ácido indolbutírico en formato solución, con temperatura de 25-27 *C.",
-      "Cortar estacas con corte superior en bisel y corte basal recto, utilizando ácido indolbutírico en formato polvo, en cama caliente, con temperatura de 25-27 *C."
+      "Cortar estacas con corte superior en bisel y corte basal recto, en cama caliente, con temperatura de 25-27 °C.",
+      "Cortar estacas con cortes superior e inferior biselados, utilizando ácido indolbutírico en formato polvo directamente, con temperatura de 25-27 °C.",
+      "Cortar estacas con cortes superior e inferior biselados, utilizando altas concentraciones de ácido indolbutírico en formato solución, con temperatura de 25-27 °C.",
+      "Cortar estacas con corte superior en bisel y corte basal recto, utilizando ácido indolbutírico en formato polvo, en cama caliente, con temperatura de 25-27 °C."
     ],
     "g": "tfo-r2022-23",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tfo-2023-24",
@@ -6617,17 +6691,22 @@
     "a": "cosecha",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-forestal-tp/q/2023-35.webp"],
+    "img": [
+      "/ecep/eb-forestal-tp/q/2023-35.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de los siguientes métodos de cosecha es adecuado para bosques de coigúe?",
     "o": [
       "Madereo con skidder, en pendientes menores a 30%.",
-      "Madereo con bueyes, en pendientes superiores a 30% .",
+      "Madereo con bueyes, en pendientes superiores a 30%.",
       "Madereo con harvester, en pendientes superiores a 60%.",
       "Madereo con torres de madereo, en pendientes menores a 30%."
     ],
     "g": "tfo-r2022-35",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tfo-2023-36",
@@ -6683,9 +6762,11 @@
     "a": "cosecha",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-forestal-tp/q/2023-39.webp"],
+    "img": [
+      "/ecep/eb-forestal-tp/q/2023-39.webp"
+    ],
     "v": "ok",
-    "s": "Se debe realizar la cosecha y madereo de un bosque, en un terreno con una pendiente superior al 35% . Para reducir el impacto de la operación en el medio ambiente, ¿qué maquinaria se debería utilizar?",
+    "s": "Se debe realizar la cosecha y madereo de un bosque, en un terreno con una pendiente superior al 35%. Para reducir el impacto de la operación en el medio ambiente, ¿qué maquinaria se debería utilizar?",
     "o": [
       "Bulldozer.",
       "Skidder grapple.",
@@ -6693,7 +6774,10 @@
       "Sistema de torres de madereo."
     ],
     "g": "tfo-r2022-39",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tfo-2023-40",
@@ -7061,10 +7145,17 @@
     "a": "parametros",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-forestal-tp/q/2024-19.webp"],
+    "img": [
+      "/ecep/eb-forestal-tp/q/2024-19.webp"
+    ],
     "v": "ok",
     "s": "Se realizó un inventario en una plantación de Pinus radiata en la Región del Maule. En un rodal se contabilizaron 800 árb/ha y un DAP promedio de 15,79 cm.\n¿A cuánto corresponde el área basal del rodal, aproximadamente?",
-    "o": ["1 m2/ha.", "2 m2/ha.", "10 m2/ha.", "16 m2/ha."]
+    "o": [
+      "1 m²/ha.",
+      "2 m²/ha.",
+      "10 m²/ha.",
+      "16 m²/ha."
+    ]
   },
   {
     "id": "tfo-2024-20",
@@ -7126,17 +7217,20 @@
     "a": "manejo",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-forestal-tp/q/2024-23.webp"],
+    "img": [
+      "/ecep/eb-forestal-tp/q/2024-23.webp"
+    ],
     "v": "ok",
-    "s": "Adaptado de Portezuelo Rio Tranquilo, por Cabello, J. (https://www.flickr.com/photos/)",
+    "s": "Adaptado de Portezuelo Rio Tranquilo, por Cabello, J. (https://www.flickr.com/photos/)\n¿Cuál de las siguientes formaciones boscosas es la que se observa en la imagen?",
     "o": [
       "Plantación monoespecífica y monoetaria.",
       "Bosque nativo, monoetario y multiestratificado.",
       "Plantación exótica, multiespecífica y monoetaria.",
       "Bosque nativo, multiespecífico y multiestratificado."
     ],
-    "ie": ["/ecep/eb-forestal-tp/f/2024-23.webp"],
-    "pre": "¿Cuál de las siguientes formaciones boscosas es la que se observa en la imagen?"
+    "ie": [
+      "/ecep/eb-forestal-tp/f/2024-23.webp"
+    ]
   },
   {
     "id": "tfo-2024-24",
@@ -7145,17 +7239,20 @@
     "a": "manejo",
     "m": "h",
     "c": 1,
-    "img": ["/ecep/eb-forestal-tp/q/2024-24.webp"],
+    "img": [
+      "/ecep/eb-forestal-tp/q/2024-24.webp"
+    ],
     "v": "ok",
-    "s": "Adaptado de La otra Cordillera, por Vicuña, C., 2018 (https://olca.cl/)",
+    "s": "Adaptado de La otra Cordillera, por Vicuña, C., 2018 (https://olca.cl/)\nBasándose en la siguiente imagen de un área forestal, ¿cuál de los siguientes objetivos de producción corresponde plantear?",
     "o": [
       "Producción de leña y carbón.",
       "Producción de celulosa y papel.",
       "Producción de madera aserrada.",
       "Producción de tableros contrachapados."
     ],
-    "ie": ["/ecep/eb-forestal-tp/f/2024-24.webp"],
-    "pre": "Basándose en la siguiente imagen de un área forestal, ¿cuál de los siguientes objetivos de producción corresponde plantear?"
+    "ie": [
+      "/ecep/eb-forestal-tp/f/2024-24.webp"
+    ]
   },
   {
     "id": "tfo-2024-25",
@@ -7312,14 +7409,16 @@
     "a": "manejo",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-forestal-tp/q/2024-34.webp"],
+    "img": [
+      "/ecep/eb-forestal-tp/q/2024-34.webp"
+    ],
     "v": "ok",
     "s": "Para la producción de plantas en vivero de la especie Cryptocarya alba (peumo), de 6 meses de edad, cuyo objetivo es obtener árboles para el arbolado urbano (ornamental), ¿cuál es una adecuada alternativa de contenedor?",
     "o": [
       "Bolsas plásticas de 25x15 cm.",
       "Almacigueros de plumavit de 135 cavidades de 540 cc.",
       "Plantas a raíz desnuda, en platabandas sobre la superficie.",
-      "Bandejas de polietileno, con contenedores de sección circular de 30 cm3."
+      "Bandejas de polietileno, con contenedores de sección circular de 30 cm³."
     ]
   },
   {

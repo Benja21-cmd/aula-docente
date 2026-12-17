@@ -132,8 +132,10 @@
     "a": "zootecnia",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-10.webp"],
-    "s": "Un técnico es convocado a una explotación comercial de aves de engorda para entregar recomendaciones prácticas sobre el manejo productivo del plantel. Los registros presentan la siguiente información:\nMortalidad de todo el período productivo = 1,5%\nEficiencia de conversión alimenticia del período = 3\nSegún estos antecedentes, ¿qué recomendación debería entregar el técnico para mejorar las condiciones de la explotación?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2017-10.webp"
+    ],
+    "s": "Un técnico es convocado a una explotación comercial de aves de engorda para entregar recomendaciones prácticas sobre el manejo productivo del plantel. Los registros presentan la siguiente información:\n<l>Mortalidad de todo el período productivo = 1,5%</l>\n<l>Eficiencia de conversión alimenticia del período = 3</l>\nSegún estos antecedentes, ¿qué recomendación debería entregar el técnico para mejorar las condiciones de la explotación?",
     "o": [
       "Optimizar el control de vectores.",
       "Reforzar el plan de inmunización del plantel.",
@@ -284,8 +286,10 @@
     "a": "produccion-leche",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-19.webp"],
-    "s": "Para resguardar el desarrollo y la posterior adaptación al medio ambiente de terneras de bovinos de leche, ¿en qué período de la vida es más efectivo suministrar sustituto lácteo?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2017-19.webp"
+    ],
+    "s": "Para resguardar el desarrollo y la posterior adaptación al medio ambiente de terneras de bovinos de leche, ¿en qué período de la vida es <u>más efectivo</u> suministrar sustituto lácteo?",
     "o": [
       "Desde el día 7 al día 50.",
       "Desde el día 1 al día 40.",
@@ -314,8 +318,10 @@
     "a": "produccion-leche",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-21.webp"],
-    "s": "En el proceso de limpieza de una máquina de ordeña, ¿qué acción se debe realizar inmediatamente antes del lavado?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2017-21.webp"
+    ],
+    "s": "En el proceso de limpieza de una máquina de ordeña, ¿qué acción se debe realizar <u>inmediatamente</u> antes del lavado?",
     "o": [
       "Desmontar la máquina.",
       "Enjuagar la máquina con agua tibia.",
@@ -348,8 +354,10 @@
     "a": "produccion-leche",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-23.webp"],
-    "s": "En un rebaño de vacas lecheras se están presentando cuadros de mastitis clínica.\nPara controlar la aparición de estos cuadros, ¿qué grupo de vacas debe ser ordeñado primero?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2017-23.webp"
+    ],
+    "s": "En un rebaño de vacas lecheras se están presentando cuadros de mastitis clínica.\nPara controlar la aparición de estos cuadros, ¿qué grupo de vacas debe ser ordeñado <u>primero</u>?",
     "o": [
       "Las vacas con CMT grado 2.",
       "Las vacas con CMT negativo.",
@@ -394,8 +402,10 @@
     "a": "zootecnia",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-26.webp"],
-    "s": "¿Cuál de las siguientes opciones incluye dos signos clínicos asociados a la enfermedad de rinotraqueitis infecciosa bovina?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2017-26.webp"
+    ],
+    "s": "¿Cuál de las siguientes opciones incluye <u>dos signos clínicos</u> asociados a la enfermedad de rinotraqueitis infecciosa bovina?",
     "o": [
       "Caquexia y diarrea acuosa.",
       "Laminitis y úlceras plantares.",
@@ -412,8 +422,10 @@
     "a": "reproduccion-animal",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-27.webp"],
-    "s": "¿Cuál de los siguientes conjuntos de síntomas corresponden a acidosis clínica en bovinos?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2017-27.webp"
+    ],
+    "s": "¿Cuál de los siguientes <u>conjuntos de síntomas</u> corresponden a acidosis clínica en bovinos?",
     "o": [
       "Anorexia, vómitos, depresión y ansiedad.",
       "Laminitis, cojeras o mal desarrollo de las pezuñas.",
@@ -590,8 +602,10 @@
     "a": "reproduccion-animal",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-38.webp"],
-    "s": "¿En qué parte del aparato reproductor de la hembra bovina es más efectiva la inseminación artificial con pajuela?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2017-38.webp"
+    ],
+    "s": "¿En qué parte del aparato reproductor de la hembra bovina es <u>más efectiva</u> la inseminación artificial con pajuela?",
     "o": [
       "En el cérvix.",
       "En el canal vaginal.",
@@ -625,8 +639,10 @@
     "a": "reproduccion-animal",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-40.webp"],
-    "s": "¿Cuál es un signo inequívoco de preñez detectable mediante palpación rectal en una vaca inseminada hace 45 días?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2017-40.webp"
+    ],
+    "s": "¿Cuál es un signo <u>inequívoco</u> de preñez detectable mediante palpación rectal en una vaca inseminada hace 45 días?",
     "o": [
       "El feto.",
       "El cuerpo lúteo.",
@@ -643,16 +659,20 @@
     "a": "reproduccion-animal",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-41.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2017-41.webp"
+    ],
     "pre": "En un parto de un bovino que ha durado dos horas se ha comprobado que la cabeza del ternero está obstruyendo completamente el canal del parto, como se muestra en la siguiente imagen:",
-    "s": "En la situación descrita, ¿cuál es el primer procedimiento que se debe realizar?",
+    "s": "En la situación descrita, ¿cuál es el <u>primer</u> procedimiento que se debe realizar?",
     "o": [
       "Aplicar un fármaco dilatador.",
       "Aplicar un antibiótico de amplio espectro.",
       "Aplicar tracción forzada con ambas manos desde la cabeza del ternero.",
       "Aplicar tracción forzada mediante el amarre de una cuerda a las manos del ternero."
     ],
-    "ie": ["/ecep/eb-agropecuaria-pecuaria-tp/f/2017-41.webp"],
+    "ie": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/f/2017-41.webp"
+    ],
     "v": "ok"
   },
   {
@@ -693,8 +713,10 @@
     "a": "produccion-leche",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-44.webp"],
-    "s": "El parto de una hembra porcina se está prolongando más de lo deseado porque uno de los lechones está mal posicionado.\n¿Qué acción se debe realizar para que el parto sea lo más rápido y menos traumático posible?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2017-44.webp"
+    ],
+    "s": "El parto de una hembra porcina se está prolongando más de lo deseado porque uno de los lechones está mal posicionado.\n¿Qué acción se debe realizar para que el parto sea lo <u>más rápido y menos traumático</u> posible?",
     "o": [
       "Esperar a que el lechón mal posicionado salga de manera natural.",
       "Hacer caminar a la madre para favorecer las contracciones uterinas.",
@@ -780,9 +802,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-50.webp"],
-    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es más apropiado para evaluar el desempeño de los estudiantes?",
-    "o": ["Rúbrica.", "Pauta de cotejo.", "Escala de apreciación.", "Portafolio de evidencias."],
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2017-50.webp"
+    ],
+    "s": "Un docente técnico profesional requiere evaluar el desempeño de sus estudiantes en la realización de una tarea práctica compleja, al finalizar la unidad. La ejecución de esta tarea comprende varias dimensiones y ámbitos a ser evaluados. ¿Cuál de los siguientes instrumentos es <u>más apropiado</u> para evaluar el desempeño de los estudiantes?",
+    "o": [
+      "Rúbrica.",
+      "Pauta de cotejo.",
+      "Escala de apreciación.",
+      "Portafolio de evidencias."
+    ],
     "v": "ok"
   },
   {
@@ -804,8 +833,10 @@
     "a": "produccion-leche",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-52.webp"],
-    "s": "¿Qué opción refiere correctamente a la naturaleza y destino de los residuos industriales?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2017-52.webp"
+    ],
+    "s": "¿Qué opción refiere correctamente a la naturaleza y destino de los <u>residuos industriales</u>?",
     "o": [
       "Son elementos tóxicos que no pueden ser eliminados o valorizados.",
       "Son elementos inorgánicos que no permiten ser tratados por la propia industria.",
@@ -889,8 +920,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2017-58.webp"],
-    "s": "En la educación técnico profesional, ¿cuál de las siguientes estrategias metodológicas permite abordar de manera más directa objetivos de aprendizaje procedimentales?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2017-58.webp"
+    ],
+    "s": "En la educación técnico profesional, ¿cuál de las siguientes estrategias metodológicas permite abordar de manera <u>más directa</u> objetivos de aprendizaje procedimentales?",
     "o": [
       "Juegos de roles.",
       "Salida a terreno.",
@@ -1062,8 +1095,10 @@
     "a": "zootecnia",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-09.webp"],
-    "s": "Un técnico es convocado a una explotación comercial de aves de engorda para entregar recomendaciones prácticas sobre el manejo productivo del plantel. Los registros presentan la siguiente información:\nMortalidad de todo el periodo productivo = 1,5%\nEficiencia de conversión alimenticia del periodo = 3\nSegún estos antecedentes, ¿qué recomendación debería entregar el técnico para mejorar las condiciones de la explotación?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2018-09.webp"
+    ],
+    "s": "Un técnico es convocado a una explotación comercial de aves de engorda para entregar recomendaciones prácticas sobre el manejo productivo del plantel. Los registros presentan la siguiente información:\n<l>Mortalidad de todo el periodo productivo = 1,5%</l>\n<l>Eficiencia de conversión alimenticia del periodo = 3</l>\nSegún estos antecedentes, ¿qué recomendación debería entregar el técnico para mejorar las condiciones de la explotación?",
     "o": [
       "Optimizar el control de vectores.",
       "Reforzar el plan de inmunización del plantel.",
@@ -1079,8 +1114,10 @@
     "a": "produccion-leche",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-10.webp"],
-    "s": "En la producción intensiva de cerdos se aplica hierro a los lechones con el fin de evitar la anemia del lechón.\n¿En qué momento se recomienda aplicar la primera dosis de hierro a estos lechones?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2018-10.webp"
+    ],
+    "s": "En la producción intensiva de cerdos se aplica hierro a los lechones con el fin de evitar la anemia del lechón.\n¿En qué momento se recomienda aplicar la <u>primera</u> dosis de hierro a estos lechones?",
     "o": [
       "Al primer día de vida.",
       "Al sexto o séptimo día de vida.",
@@ -1150,8 +1187,10 @@
     "a": "reproduccion-animal",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-14.webp"],
-    "s": "En la zona sur del país, ¿qué tipo de manejo se hace de forma rutinaria entre marzo y mayo en predios crianceros de bovinos de carne?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2018-14.webp"
+    ],
+    "s": "En la zona sur del país, ¿qué tipo de manejo se hace <u>de forma rutinaria</u> entre marzo y mayo en predios crianceros de bovinos de carne?",
     "o": [
       "Ascenso a veranadas.",
       "Destete de terneros del año anterior.",
@@ -1168,9 +1207,16 @@
     "a": "zootecnia",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-15.webp"],
-    "s": "Para asegurar una adecuada digestibilidad del forraje en un sistema de producción de bovinos de carne a pastoreo, ¿qué altura mínima debe tener una pradera natural al ingresar los animales a pastorear?",
-    "o": ["Entre 5 y 7 cm.", "Entre 7 y 10 cm.", "Entre 10 y 15 cm.", "Entre 15 y 20 cm."],
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2018-15.webp"
+    ],
+    "s": "Para asegurar una adecuada digestibilidad del forraje en un sistema de producción de bovinos de carne a pastoreo, ¿qué altura <u>mínima</u> debe tener una <u>pradera natural</u> al ingresar los animales a pastorear?",
+    "o": [
+      "Entre 5 y 7 cm.",
+      "Entre 7 y 10 cm.",
+      "Entre 10 y 15 cm.",
+      "Entre 15 y 20 cm."
+    ],
     "v": "ok"
   },
   {
@@ -1180,8 +1226,10 @@
     "a": "zootecnia",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-16.webp"],
-    "s": "En un plantel de bovinos de carne, criado a pastoreo con una dieta de 100% forraje, se ha decidido comenzar la engorda de novillos de término en feedlot. El manejo alimentario consistirá en un 70% de grano o subproductos.\nPara evitar enfermedades alimentarias en el caso anterior, ¿cuánto debe durar como mínimo el periodo de adaptación a este cambio de alimentación?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2018-16.webp"
+    ],
+    "s": "En un plantel de bovinos de carne, criado a pastoreo con una dieta de 100% forraje, se ha decidido comenzar la engorda de novillos de término en feedlot. El manejo alimentario consistirá en un 70% de grano o subproductos.\nPara evitar enfermedades alimentarias en el caso anterior, ¿cuánto debe durar como <u>mínimo</u> el periodo de adaptación a este cambio de alimentación?",
     "o": [
       "Entre 7 y 14 días.",
       "Entre 15 y 20 días.",
@@ -1213,13 +1261,18 @@
     "y": 2018,
     "n": 18,
     "a": "zootecnia",
-    "m": "h",
+    "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-18.webp"],
-    "pre": "Observe la siguiente tabla que presenta la conversión a unidad animal (UA) de las distintas categorías de ganado bovino:",
-    "s": "Un productor dedicado a la engorda de novillos Angus mantiene permanentemente una pradera sembrada de ballica con trébol blanco, cuya producción anual disponible es de 9 ton MS/ha. El productor sabe que una UA consume 15 kg MS/día.\nSegún la información de la tabla, ¿cuál es la carga animal que la pradera puede soportar?",
-    "o": ["1,6 UA/ha/año.", "1,8 UA/ha/año.", "2,1 UA/ha/año.", "2,5 UA/ha/año."],
-    "ie": ["/ecep/eb-agropecuaria-pecuaria-tp/f/2018-18.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2018-18.webp"
+    ],
+    "s": "Observe la siguiente tabla que presenta la conversión a unidad animal (UA) de las distintas categorías de ganado bovino:\n<t># CATEGORÍA | UNIDAD ANIMAL</t>\n<t>Vaca | 1</t>\n<t>Vaquilla | 0,75</t>\n<t>Novillo | 0,75</t>\n<t>Ternero(a) | 0,5</t>\n<t>Buey | 1,5</t>\n<t>Toro | 1,5</t>\n<r>Fuente: Boletín INIA N° 316 año 2015</r>\nUn productor dedicado a la engorda de novillos Angus mantiene permanentemente una pradera sembrada de ballica con trébol blanco, cuya producción anual disponible es de 9 ton MS/ha. El productor sabe que una UA consume 15 kg MS/día.\nSegún la información de la tabla, ¿cuál es la carga animal que la pradera puede soportar?",
+    "o": [
+      "1,6 UA/ha/año.",
+      "1,8 UA/ha/año.",
+      "2,1 UA/ha/año.",
+      "2,5 UA/ha/año."
+    ],
     "v": "ok",
     "obs": "DeProfe cambió esta respuesta: una UA consume 15 kg MS/día, es decir 5.475 kg MS/año, y 9.000 kg MS/ha ÷ 5.475 kg MS/UA = 1,64 UA/ha/año, que corresponde a la alternativa A."
   },
@@ -1230,8 +1283,10 @@
     "a": "zootecnia",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-19.webp"],
-    "s": "Al realizar un tratamiento por aspersión contra la mosca de los cuernos en un grupo de bovinos en una manga, ¿qué medida de seguridad personal se debe implementar?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2018-19.webp"
+    ],
+    "s": "Al realizar un tratamiento por aspersión contra la mosca de los cuernos en un grupo de bovinos en una manga, ¿qué medida de seguridad <u>personal</u> se debe implementar?",
     "o": [
       "No aplicar contra el viento.",
       "Colocar mochetas para inmovilizar cabezas.",
@@ -1259,8 +1314,10 @@
     "a": "produccion-leche",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-21.webp"],
-    "s": "Se cuenta con la siguiente información de una lechería con un sistema intensivo de producción:\n200 vacas de tercer y cuarto parto en ordeña.\nPromedio producción: 20 L/vaca/día.\nRación totalmente mezclada (70% de concentrado energético y 30% de forraje).\n¿Por qué se puede esperar que la leche del estanque tenga un bajo tenor graso?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2018-21.webp"
+    ],
+    "s": "Se cuenta con la siguiente información de una lechería con un sistema intensivo de producción:\n<l>200 vacas de tercer y cuarto parto en ordeña.</l>\n<l>Promedio producción: 20 L/vaca/día.</l>\n<l>Ración totalmente mezclada (70% de concentrado energético y 30% de forraje).</l>\n¿Por qué se puede esperar que la leche del estanque tenga un bajo tenor graso?",
     "o": [
       "Porque son vacas viejas.",
       "Porque producen poca leche.",
@@ -1294,8 +1351,10 @@
     "a": "produccion-leche",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-23.webp"],
-    "s": "En un rebaño de vacas lecheras se están presentando cuadros de mastitis clínica.\nPara controlar la aparición de estos cuadros, ¿qué grupo de vacas debe ser ordeñado primero?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2018-23.webp"
+    ],
+    "s": "En un rebaño de vacas lecheras se están presentando cuadros de mastitis clínica.\nPara controlar la aparición de estos cuadros, ¿qué grupo de vacas debe ser ordeñado <u>primero</u>?",
     "o": [
       "Las vacas con CMT grado 2.",
       "Las vacas con CMT negativo.",
@@ -1369,8 +1428,10 @@
     "a": "produccion-leche",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-28.webp"],
-    "s": "A una técnico que recorre una lechería le llama la atención un bovino adulto que está apartado del resto de los animales. Se acerca a revisarlo y observa los siguientes signos y síntomas:\nMucosas cianóticas (azuladas).\nDeformación bilateral del abdomen.\nTaquicardia.\n¿De qué patología podría sospechar la técnico a partir de lo observado?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2018-28.webp"
+    ],
+    "s": "A una técnico que recorre una lechería le llama la atención un bovino adulto que está apartado del resto de los animales. Se acerca a revisarlo y observa los siguientes signos y síntomas:\n<l>Mucosas cianóticas (azuladas).</l>\n<l>Deformación bilateral del abdomen.</l>\n<l>Taquicardia.</l>\n¿De qué patología podría sospechar la técnico a partir de lo observado?",
     "o": [
       "Fractura de costillas.",
       "Meteorismo gaseoso.",
@@ -1398,8 +1459,10 @@
     "a": "reproduccion-animal",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-30.webp"],
-    "s": "¿Cuál de los siguientes conjuntos de síntomas corresponden a acidosis clínica en bovinos?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2018-30.webp"
+    ],
+    "s": "¿Cuál de los siguientes <u>conjuntos de síntomas</u> corresponden a acidosis clínica en bovinos?",
     "o": [
       "Anorexia, vómitos, depresión y ansiedad.",
       "Laminitis, cojeras o mal desarrollo de las pezuñas.",
@@ -1552,16 +1615,20 @@
     "a": "reproduccion-animal",
     "m": "h",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-39.webp"],
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2018-39.webp"
+    ],
     "pre": "En un parto de un bovino que ha durado dos horas se ha comprobado que la cabeza del ternero está obstruyendo completamente el canal del parto, como se muestra en la siguiente imagen:",
-    "s": "En la situación descrita, ¿cuál es el primer procedimiento que se debe realizar?",
+    "s": "En la situación descrita, ¿cuál es el <u>primer</u> procedimiento que se debe realizar?",
     "o": [
       "Aplicar un fármaco dilatador.",
       "Aplicar un antibiótico de amplio espectro.",
       "Aplicar tracción forzada con ambas manos desde la cabeza del ternero.",
       "Aplicar tracción forzada mediante el amarre de una cuerda a las manos del ternero."
     ],
-    "ie": ["/ecep/eb-agropecuaria-pecuaria-tp/f/2018-39.webp"],
+    "ie": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/f/2018-39.webp"
+    ],
     "v": "ok",
     "obs": "DeProfe cambió esta respuesta: según la imagen, el primer procedimiento es amarrar una cuerda a las manos del ternero para aplicar tracción."
   },
@@ -1845,8 +1912,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-58.webp"],
-    "s": "El equipo de gestión de un liceo técnico profesional, junto con los docentes, está trabajando en los siguientes procesos:\nAnálisis de requerimientos que provienen desde el Proyecto Educativo Institucional.\nAnálisis de requerimientos del entorno productivo local.\nAnálisis de dinámica del empleo y las características socioculturales de los estudiantes y de la comunidad educativa.\n¿En qué etapa de la gestión curricular está trabajando este liceo?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2018-58.webp"
+    ],
+    "s": "El equipo de gestión de un liceo técnico profesional, junto con los docentes, está trabajando en los siguientes procesos:\n<l>Análisis de requerimientos que provienen desde el Proyecto Educativo Institucional.</l>\n<l>Análisis de requerimientos del entorno productivo local.</l>\n<l>Análisis de dinámica del empleo y las características socioculturales de los estudiantes y de la comunidad educativa.</l>\n¿En qué etapa de la gestión curricular está trabajando este liceo?",
     "o": [
       "Pertinencia de criterios de evaluación.",
       "Diagnóstico de unidades.",
@@ -1862,9 +1931,16 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2018-59.webp"],
-    "s": "Una docente requiere seleccionar una estrategia para enseñar la aplicación de un procedimiento complejo, referido al uso de un equipo eléctrico. Principalmente, espera que sus estudiantes aprendan a usar el equipo con especial énfasis en la seguridad propia y de terceros en su operación.\n¿Cuál de las siguientes metodologías permite abordar este aprendizaje de manera más directa?",
-    "o": ["Texto guía.", "Estudio de casos.", "Demostración guiada.", "Resolución de problemas."],
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2018-59.webp"
+    ],
+    "s": "Una docente requiere seleccionar una estrategia para enseñar la aplicación de un procedimiento complejo, referido al uso de un equipo eléctrico. Principalmente, espera que sus estudiantes aprendan a usar el equipo con especial énfasis en la seguridad propia y de terceros en su operación.\n¿Cuál de las siguientes metodologías permite abordar este aprendizaje de manera <u>más directa</u>?",
+    "o": [
+      "Texto guía.",
+      "Estudio de casos.",
+      "Demostración guiada.",
+      "Resolución de problemas."
+    ],
     "v": "ok"
   },
   {
@@ -1989,8 +2065,10 @@
     "a": "zootecnia",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-07.webp"],
-    "s": "Para obtener una crianza homogénea de pavos, en un sistema intensivo de producción, ¿a qué edad se debe comenzar a realizar el sexaje de las aves?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2019-07.webp"
+    ],
+    "s": "Para obtener una crianza homogénea de <u>pavos</u>, en un sistema intensivo de producción, ¿a qué edad se debe comenzar a realizar el sexaje de las aves?",
     "o": [
       "Entre las semanas 1 y 2.",
       "Entre las semanas 4 y 5.",
@@ -2041,8 +2119,10 @@
     "a": "produccion-leche",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-10.webp"],
-    "s": "Un grupo de cerdos de engorda debe ser trasladado a la planta, que está a 53 kilómetros de distancia. ¿Qué manejo se debe realizar con los cerdos antes de ser faenados?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2019-10.webp"
+    ],
+    "s": "Un grupo de cerdos de engorda debe ser trasladado a la planta, que está a 53 kilómetros de distancia.\n¿Qué manejo se debe realizar con los cerdos antes de ser faenados?",
     "o": [
       "Ayuno de 6 horas.",
       "Descanso de 1 hora.",
@@ -2112,8 +2192,10 @@
     "a": "zootecnia",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-14.webp"],
-    "s": "En un plantel de bovinos de carne, criado a pastoreo con una dieta de 100% forraje, se ha decidido comenzar la engorda de novillos de término en feedlot. El manejo alimentario consistirá en un 70% de grano o subproductos.\nPara evitar enfermedades alimentarias en el caso anterior, ¿cuánto debe durar como mínimo el periodo de adaptación a este cambio de alimentación?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2019-14.webp"
+    ],
+    "s": "En un plantel de bovinos de carne, criado a pastoreo con una dieta de 100% forraje, se ha decidido comenzar la engorda de novillos de término en feedlot. El manejo alimentario consistirá en un 70% de grano o subproductos.\nPara evitar enfermedades alimentarias en el caso anterior, ¿cuánto debe durar como <u>mínimo</u> el periodo de adaptación a este cambio de alimentación?",
     "o": [
       "Entre 7 y 14 días.",
       "Entre 15 y 20 días.",
@@ -2232,9 +2314,16 @@
     "a": "produccion-leche",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-21.webp"],
-    "s": "Un productor lechero cuenta con un plantel de trescientas vacas y solo un ordeñador. Necesita mejorar el rendimiento de ordeña, reducir los tiempos muertos de las unidades de ordeño y aprovechar al máximo la superficie de la sala de ordeña.\n¿Cuál de las siguientes salas de ordeña se adapta mejor a los requerimientos del productor?",
-    "o": ["Tándem.", "Rotativa.", "Tipo túnel.", "Espina de pescado."],
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2019-21.webp"
+    ],
+    "s": "Un productor lechero cuenta con un plantel de trescientas vacas y solo un ordeñador. Necesita <u>mejor</u>ar el rendimiento de ordeña, reducir los tiempos muertos de las unidades de ordeño y aprovechar al máximo la superficie de la sala de ordeña.\n¿Cuál de las siguientes salas de ordeña se adapta mejor a los requerimientos del productor?",
+    "o": [
+      "Tándem.",
+      "Rotativa.",
+      "Tipo túnel.",
+      "Espina de pescado."
+    ],
     "v": "ok"
   },
   {
@@ -2382,18 +2471,18 @@
     "y": 2019,
     "n": 31,
     "a": "produccion-leche",
-    "m": "h",
+    "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-31.webp"],
-    "pre": "Se requiere formular un suplemento que contenga un 16% de proteína bruta (PB) para complementar la alimentación de vaquillas de reemplazo. Considerando los ingredientes disponibles de la siguiente tabla:",
-    "s": "¿Qué proporción de grano de maíz y raicilla de malta se debería mezclar para obtener dicho suplemento?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2019-31.webp"
+    ],
+    "s": "Se requiere formular un suplemento que contenga un 16% de proteína bruta (PB) para complementar la alimentación de vaquillas de reemplazo. Considerando los ingredientes disponibles de la siguiente tabla:\n<t># Alimento/Ingrediente | MS% | EM Mcal/KgMS | PB%</t>\n<t>Grano de maíz | 87 | 3,1 | 8</t>\n<t>Raicillas de malta | 30 | 2,5 | 26</t>\n¿Qué proporción de grano de maíz y raicilla de malta se debería mezclar para obtener dicho suplemento?",
     "o": [
       "55,6% grano de maíz y 44,4% raicilla de malta.",
       "55,6% raicilla de malta y 44,4% grano de maíz.",
       "63,6% grano de maíz y 36,4% raicilla de malta.",
       "63,6% raicilla de malta y 36,4% grano de maíz."
     ],
-    "ie": ["/ecep/eb-agropecuaria-pecuaria-tp/f/2019-31.webp"],
     "v": "ok",
     "obs": "DeProfe cambió esta respuesta: por el cuadrado de Pearson, la proporción es 55,6% de grano de maíz y 44,4% de raicilla de malta."
   },
@@ -2776,8 +2865,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-57.webp"],
-    "s": "De acuerdo con las recomendaciones que entrega la ONEMI, si un docente está trabajando en el taller con sus estudiantes, ¿qué acción debe realizar este docente durante un sismo fuerte?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2019-57.webp"
+    ],
+    "s": "De acuerdo con las recomendaciones que entrega la ONEMI, si un docente está trabajando en el taller con sus estudiantes, ¿qué acción debe realizar este docente <u>durante</u> un sismo fuerte?",
     "o": [
       "Bajar objetos peligrosos a nivel del suelo.",
       "Evacuar a los estudiantes hacia una zona segura.",
@@ -2793,8 +2884,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2019-58.webp"],
-    "s": "De acuerdo con las orientaciones para la gestión e implementación del currículum de la FDTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2019-58.webp"
+    ],
+    "s": "De acuerdo con las orientaciones para la gestión e implementación del currículum de la FDTP, ¿cuál es la <u>primera</u> tarea a realizar por los docentes para la apropiación del currículum?",
     "o": [
       "Ejecutar un diagnóstico escolar.",
       "Efectuar una contextualización curricular.",
@@ -4318,9 +4411,16 @@
     "a": "cultivo-fitosanitario",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2022-20.webp"],
-    "s": "En una zona se ha registrado una evapotranspiración de referencia de 42 mm/semana para el período en que las plantas presentan su mayor área foliar.\nLa bibliografía indica los siguientes valores de Kc para el cultivo:\nFase desarrollo 1: 0,2 Fase desarrollo 2: 0,4 Fase desarrollo 3: 0,5 Fase desarrollo 4: 0,3 ¿Cuál es el requerimiento hídrico diario para el período indicado?",
-    "o": ["1,2 mm/día.", "1,8 mm/día.", "2,4 mm/día.", "3,0 mm/día."],
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2022-20.webp"
+    ],
+    "s": "En una zona se ha registrado una evapotranspiración de referencia de 42 mm/semana para el período en que las plantas presentan su mayor área foliar.\nLa bibliografía indica los siguientes valores de Kc para el cultivo:\nFase desarrollo 1: 0,2\nFase desarrollo 2: 0,4\nFase desarrollo 3: 0,5\nFase desarrollo 4: 0,3\n¿Cuál es el requerimiento hídrico diario para el período indicado?",
+    "o": [
+      "1,2 mm/día.",
+      "1,8 mm/día.",
+      "2,4 mm/día.",
+      "3,0 mm/día."
+    ],
     "v": "ok"
   },
   {
@@ -4687,8 +4787,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2023-04.webp"],
-    "s": "Un docente planifica un taller de riego en el que espera, entre otros aprendizajes, evaluar las habilidades de trabajo en equipo de sus estudiantes. ¿En cuál de las siguientes actividades el docente puede observar el desarrollo de estas habilidades en sus estudiantes?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2023-04.webp"
+    ],
+    "s": "Un docente planifica un taller de riego en el que espera, entre otros aprendizajes, evaluar las habilidades de trabajo en equipo de sus estudiantes.\n¿En cuál de las siguientes actividades el docente puede observar el desarrollo de estas habilidades en sus estudiantes?",
     "o": [
       "En la instalación del sistema de riego.",
       "En el encendido del equipo de bombeo.",
@@ -4817,8 +4919,10 @@
     "a": "ensenanza",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-agropecuaria-pecuaria-tp/q/2023-14.webp"],
-    "s": "Una docente se encuentra preparando una actividad evaluativa para verificar el logro del siguiente objetivo: “Dosificar la cantidad de herbicida para el control de malezas en una superficie dada, para un cultivo de hortalizas, según las instrucciones de la etiqueta”. ¿Cuál de los siguientes criterios de evaluación refiere al logro de este aprendizaje en los y las estudiantes?",
+    "img": [
+      "/ecep/eb-agropecuaria-pecuaria-tp/q/2023-14.webp"
+    ],
+    "s": "Una docente se encuentra preparando una actividad evaluativa para verificar el logro del siguiente objetivo: “Dosificar la cantidad de herbicida para el control de malezas en una superficie dada, para un cultivo de hortalizas, según las instrucciones de la etiqueta”.\n¿Cuál de los siguientes criterios de evaluación refiere al logro de este aprendizaje en los y las estudiantes?",
     "o": [
       "Comprende los modos de acción de los herbicidas.",
       "Calcula un herbicida para una hortaliza.",

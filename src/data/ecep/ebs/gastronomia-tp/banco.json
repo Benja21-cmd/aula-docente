@@ -539,12 +539,14 @@
     "a": "tecnicas",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-gastronomia-tp/q/2017-35.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2017-35.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de las siguientes opciones permite explicar la formación de corteza en el pan baguette?",
     "o": [
       "Presencia de vapor en el horno.",
-      "Calentamiento del CO2 en el horno.",
+      "Calentamiento del CO₂ en el horno.",
       "Gelificación del almidón por presencia de agua.",
       "Paso de estado semilíquido a sólido producto de la temperatura."
     ]
@@ -682,12 +684,21 @@
     "a": "bodega",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-gastronomia-tp/q/2017-44.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2017-44.webp"
+    ],
     "v": "ok",
     "s": "Si la bodega utiliza el sistema FIFO para el manejo de las materias primas, ¿cuál de los lotes debe ser el último en ser usado en la producción?",
-    "o": ["1°lote.", "2°lote.", "3°lote.", "4°lote."],
-    "ie": ["/ecep/eb-gastronomia-tp/f/2017-44.webp"],
-    "pre": "En la bodega de un casino hay un stock de azúcar granulada correspondiente al 1°lote y que tiene fecha de vencimiento el 22 de enero del 2018. Hoy han llegado tres lotes más de azúcar granulada con las siguientes fechas de vencimiento:"
+    "o": [
+      "1° lote.",
+      "2° lote.",
+      "3° lote.",
+      "4° lote."
+    ],
+    "ie": [
+      "/ecep/eb-gastronomia-tp/f/2017-44.webp"
+    ],
+    "pre": "En la bodega de un casino hay un stock de azúcar granulada correspondiente al 1° lote y que tiene fecha de vencimiento el 22 de enero del 2018. Hoy han llegado tres lotes más de azúcar granulada con las siguientes fechas de vencimiento:"
   },
   {
     "id": "tga-2017-45",
@@ -1375,10 +1386,17 @@
     "a": "comedor",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-gastronomia-tp/q/2018-30.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2018-30.webp"
+    ],
     "v": "ok",
-    "s": "Para la mise en place de un Tom Collins se considera lo siguiente:\nCubeta de hielo.\nCerezas marrasquino.\n¿Qué elemento falta para tener la mise en place completa?",
-    "o": ["Juguera.", "Coctelera.", "Vaso Tumbler.", "Vaso mezclador."]
+    "s": "Para la mise en place de un Tom Collins se considera lo siguiente:\n• Cubeta de hielo.\n• Pinzas para el hielo.\n• Hielo en cubos.\n• Gin.\n• Agua mineral.\n• Jugo de limón.\n• Jarabe de azúcar.\n• Limón o naranja en rodajas.\n• Cerezas marrasquino.\n¿Qué elemento falta para tener la mise en place completa?",
+    "o": [
+      "Juguera.",
+      "Coctelera.",
+      "Vaso Tumbler.",
+      "Vaso mezclador."
+    ]
   },
   {
     "id": "tga-2018-31",
@@ -2418,17 +2436,23 @@
     "a": "pasteleria",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-gastronomia-tp/q/2019-33.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2019-33.webp"
+    ],
     "v": "ok",
     "s": "Cuando se produce la fermentación de una masa, ¿qué reacción entre sus componentes explica el aumento de su volumen?",
     "o": [
       "La degradación del gluten en la fermentación láctica.",
       "La generación de etanol en la fermentación alcohólica.",
       "La absorción del agua liberada por el gluten, en el almidón.",
-      "La producción de CO2 mediante la metabolización de la glucosa."
+      "La producción de CO₂ mediante la metabolización de la glucosa."
     ],
     "g": "tga-r2019-33",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tga-2019-34",
@@ -3423,17 +3447,23 @@
     "a": "pasteleria",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-gastronomia-tp/q/2020-33.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2020-33.webp"
+    ],
     "v": "ok",
     "s": "Cuando se produce la fermentación de una masa, ¿qué reacción entre sus componentes explica el aumento de su volumen?",
     "o": [
       "La degradación del gluten en la fermentación láctica.",
       "La generación de etanol en la fermentación alcohólica.",
       "La absorción del agua liberada por el gluten en el almidón.",
-      "La producción de CO2 mediante la metabolización de la glucosa."
+      "La producción de CO₂ mediante la metabolización de la glucosa."
     ],
     "g": "tga-r2019-33",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tga-2020-34",
@@ -4468,17 +4498,23 @@
     "a": "pasteleria",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-gastronomia-tp/q/2021-33.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2021-33.webp"
+    ],
     "v": "ok",
     "s": "Cuando se produce la fermentación de una masa, ¿qué reacción entre sus componentes explica el aumento de su volumen?",
     "o": [
       "La degradación del gluten en la fermentación láctica.",
       "La generación de etanol en la fermentación alcohólica.",
       "La absorción del agua liberada por el gluten en el almidón.",
-      "La producción de CO2 mediante la metabolización de la glucosa."
+      "La producción de CO₂ mediante la metabolización de la glucosa."
     ],
     "g": "tga-r2019-33",
-    "rep": [2019, 2020, 2021]
+    "rep": [
+      2019,
+      2020,
+      2021
+    ]
   },
   {
     "id": "tga-2021-34",
@@ -5327,11 +5363,13 @@
     "a": "higiene",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-gastronomia-tp/q/2022-23.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2022-23.webp"
+    ],
     "v": "ok",
-    "s": "El encargado de cocina de un centro de eventos, se da cuenta de que unas pechugas de pollo asadas que se servirán como plato principal al día siguiente, presentan temperaturas en el núcleo entre 40 *C y 42 *C luego de dos horas de refrigeración. Por esta razón, decide descartar la producción.\nConsiderando el rango de temperatura registrado, ¿qué tipo de peligro biológico se evitará al descartar la producción?",
+    "s": "El encargado de cocina de un centro de eventos, se da cuenta de que unas pechugas de pollo asadas que se servirán como plato principal al día siguiente, presentan temperaturas en el núcleo entre 40 °C y 42 °C luego de dos horas de refrigeración. Por esta razón, decide descartar la producción.\nConsiderando el rango de temperatura registrado, ¿qué tipo de peligro biológico se evitará al descartar la producción?",
     "o": [
-      "Enterobacter,",
+      "Enterobacter.",
       "Campylobacter jejuni.",
       "Thermococcus litoralis.",
       "Vibrio parahaemolyticus."
@@ -5344,11 +5382,13 @@
     "a": "higiene",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-gastronomia-tp/q/2022-24.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2022-24.webp"
+    ],
     "v": "ok",
     "s": "Uno de los siete principios del sistema HACCP es determinar los puntos críticos de control. ¿Cuál de las siguientes acciones corresponde a la aplicación de dicho principio?",
     "o": [
-      "Determinar cocción interna de cordero a 55 *C",
+      "Determinar cocción interna de cordero a 55 °C",
       "Identificar acción riesgosa en proceso de elaboración.",
       "Revisar diariamente registros de temperaturas y tiempos de cocción.",
       "Identificar potenciales peligros físicos, químicos o biológicos en la producción."
@@ -5421,14 +5461,26 @@
     "a": "planificacion",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-gastronomia-tp/q/2022-29.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2022-29.webp"
+    ],
     "v": "ok",
-    "s": "* % En relación a la dosis Diaria Recomendable, según Codex/FDA para mayores de 4 años. De acuerdo a la información de la etiqueta, ¿qué sello de alimentos debe tener este producto?",
-    "o": ["Alto en sodio.", "Alto en calorías.", "Alto en azúcares.", "Alto en grasas saturadas."],
-    "ie": ["/ecep/eb-gastronomia-tp/f/2022-29.webp"],
+    "s": "* % En relación a la dosis Diaria Recomendable, según Codex/FDA para mayores de 4 años.\nDe acuerdo a la información de la etiqueta, ¿qué sello de alimentos debe tener este producto?",
+    "o": [
+      "Alto en sodio.",
+      "Alto en calorías.",
+      "Alto en azúcares.",
+      "Alto en grasas saturadas."
+    ],
+    "ie": [
+      "/ecep/eb-gastronomia-tp/f/2022-29.webp"
+    ],
     "pre": "Lea el siguiente etiquetado:",
     "g": "tga-r2022-29",
-    "rep": [2022, 2023]
+    "rep": [
+      2022,
+      2023
+    ]
   },
   {
     "id": "tga-2022-30",
@@ -5850,14 +5902,16 @@
     "a": "tecnicas",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-gastronomia-tp/q/2023-15.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2023-15.webp"
+    ],
     "v": "ok",
     "s": "¿Cuál de las siguientes propuestas de menú considera criterios técnicos gastronómicos en su diseño?",
     "o": [
-      "Entrada fría: Palta reina. = Entrada caliente: Langostinos al pilpil. = Fondo: Fricassé de ave a la antigua. =m Postre: Higos en almíbar rellenos con nueces.",
-      "= Entrada fría: Palta reina. =m Entrada caliente: Caldo gallo. = Fondo: Lengua nogada con puré. = Postre: Papayas en almíbar y frutos del bosque.",
-      "» Entrada fría: Palta York. =m Entrada caliente: Langostinos al pilpil. = Fondo: Escalopa Kayser con arroz blanco. = Postre: Churros con salsa de chocolate.",
-      "1 Entrada fría: Palta cardenal. = Entrada caliente: Erizos al cajón. = Fondo: Escalopa Kayser con arroz blanco. = Postre: Leche asada."
+      "Entrada fría: Palta reina.\nEntrada caliente: Langostinos al pilpil.\nFondo: Fricassé de ave a la antigua.\nPostre: Higos en almíbar rellenos con nueces.",
+      "Entrada fría: Palta reina.\nEntrada caliente: Caldo gallo.\nFondo: Lengua nogada con puré.\nPostre: Papayas en almíbar y frutos del bosque.",
+      "Entrada fría: Palta York.\nEntrada caliente: Langostinos al pilpil.\nFondo: Escalopa Kayser con arroz blanco.\nPostre: Churros con salsa de chocolate.",
+      "Entrada fría: Palta cardenal.\nEntrada caliente: Erizos al cajón.\nFondo: Escalopa Kayser con arroz blanco.\nPostre: Leche asada."
     ]
   },
   {
@@ -5867,14 +5921,16 @@
     "a": "planificacion",
     "m": "t",
     "c": 1,
-    "img": ["/ecep/eb-gastronomia-tp/q/2023-16.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2023-16.webp"
+    ],
     "v": "ok",
     "s": "Se requiere diseñar un menú de tres tiempos sin trigo, avena, cebada y centeno (TACC), que considere criterios gastronómicos.\n¿Cuál de las siguientes opciones de menú cumple con los requerimientos de diseño mencionados anteriormente?",
     "o": [
-      ". Entrada: Bruschettas caprese. = Plato principal: Risotto de gambas. = Postre: Panna cotta.",
-      "» Entrada: Espárragos grillados con bearnesa. = Plato principal: Paella mixta. = Postre: Sorbete de zarzaparrilla.",
-      "= Entrada: Mousse de palta. = Plato principal: Salmón a la plancha acompañado de papas erizo. = Postre: Suspiro limeño.",
-      "» Entrada: Flan de queso de cabra. = Plato principal: Cheon sa chae salteado con verduras. = Postre: Leche asada con arándanos."
+      "Entrada: Bruschettas caprese.\nPlato principal: Risotto de gambas.\nPostre: Panna cotta.",
+      "Entrada: Espárragos grillados con bearnesa.\nPlato principal: Paella mixta.\nPostre: Sorbete de zarzaparrilla.",
+      "Entrada: Mousse de palta.\nPlato principal: Salmón a la plancha acompañado de papas erizo.\nPostre: Suspiro limeño.",
+      "Entrada: Flan de queso de cabra.\nPlato principal: Cheon sa chae salteado con verduras.\nPostre: Leche asada con arándanos."
     ]
   },
   {
@@ -5925,9 +5981,11 @@
     "a": "tecnicas",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-gastronomia-tp/q/2023-20.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2023-20.webp"
+    ],
     "v": "ok",
-    "s": "Para elaborar hamburguesas de carne molida se siguió la siguiente secuencia de pasos:\n= Condimentar carne, agregar cebolla en brunoise y mezclar.\n=m Formar discos de carne molida y mantener refrigerados de 0 a 4 *C, cubiertos, por 1 hora.\n= Disponer discos en lata aceitada y hornear a 170 *C hasta alcanzar mínimo los 65 *C de temperatura interna de cocción.\n=m Mantener las hamburguesas por sobre los 65 *C para su distribución.\nSegún el Reglamento Sanitario de los Alimentos, ¿qué error se evidencia en el proceso de elaboración de las hamburguesas?",
+    "s": "Para elaborar hamburguesas de carne molida se siguió la siguiente secuencia de pasos:\n• Condimentar carne, agregar cebolla en brunoise y mezclar.\n• Formar discos de carne molida y mantener refrigerados de 0 a 4 °C, cubiertos, por 1 hora.\n• Disponer discos en lata aceitada y hornear a 170 °C hasta alcanzar mínimo los 65 °C de temperatura interna de cocción.\n• Mantener las hamburguesas por sobre los 65 °C para su distribución.\nSegún el Reglamento Sanitario de los Alimentos, ¿qué error se evidencia en el proceso de elaboración de las hamburguesas?",
     "o": [
       "Hornear las hamburguesas a 170 °C.",
       "Refrigerar el producto entre 0 y 4 °C.",
@@ -5942,11 +6000,20 @@
     "a": "higiene",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-gastronomia-tp/q/2023-21.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2023-21.webp"
+    ],
     "v": "ok",
     "s": "De acuerdo con el sistema de Análisis de Peligros y Puntos Críticos de Control (HACCP), ¿qué etapa del proceso de elaboración de la mermelada corresponde a un punto crítico de control?",
-    "o": ["Licuado.", "Filtrado.", "Cocción a 95 *C.", "Adición de azúcar."],
-    "ie": ["/ecep/eb-gastronomia-tp/f/2023-21.webp"],
+    "o": [
+      "Licuado.",
+      "Filtrado.",
+      "Cocción a 95 °C.",
+      "Adición de azúcar."
+    ],
+    "ie": [
+      "/ecep/eb-gastronomia-tp/f/2023-21.webp"
+    ],
     "pre": "Observe el siguiente diagrama: Elaboración de mermelada de naranja - zanahoria."
   },
   {
@@ -5999,9 +6066,11 @@
     "a": "bodega",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-gastronomia-tp/q/2023-25.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2023-25.webp"
+    ],
     "v": "ok",
-    "s": "En unos envases de comida preparada para llevar se observa la siguiente información de rotulación:\n= Nombre del alimento.\n= Nombre del representante legal.\n= Dirección del establecimiento elaborador.\n= Número y fecha de Resolución Sanitaria.\n= Tamaño de la porción.\n= Fecha de elaboración y vencimiento.\n= Contenido neto.\n= Instrucciones para el almacenamiento.\n= Información nutricional.\nDe acuerdo con el RSA, ¿qué información de rotulación falta indicar en los envases de comida preparada para que cumplan con el reglamento?",
+    "s": "En unos envases de comida preparada para llevar se observa la siguiente información de rotulación:\n• Nombre del alimento.\n• Nombre del representante legal.\n• Dirección del establecimiento elaborador.\n• Número y fecha de Resolución Sanitaria.\n• Tamaño de la porción.\n• Fecha de elaboración y vencimiento.\n• Contenido neto.\n• Instrucciones para el almacenamiento.\n• Información nutricional.\nDe acuerdo con el RSA, ¿qué información de rotulación falta indicar en los envases de comida preparada para que cumplan con el reglamento?",
     "o": [
       "Opciones de preparación.",
       "Número de lote de producción.",
@@ -6174,9 +6243,11 @@
     "a": "pasteleria",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-gastronomia-tp/q/2023-37.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2023-37.webp"
+    ],
     "v": "ok",
-    "s": "En una pastelería se ha decidido rellenar los macarons con ganache. Sin embargo, al cabo de una hora, la superficie del relleno está resquebrajada, perjudicando la presentación del producto final.\nA continuación se presenta el proceso de elaboración del ganache utilizado en la pastelería:\n=m Calentar 200 ml de crema (35% grasa) con 55 g de glucosa. En paralelo, fundir cobertura de chocolate (68 % cacao).\n= Incorporar una cuarta parte de la crema caliente sobre la cobertura de chocolate, homogenizando con un mezquino.\n= Verificar que la temperatura de la mezcla esté entre 35 y 40 *C.\n= Repetir el proceso tres veces con los tres cuartos de crema caliente restantes, considerando que en la última tanda se añadirán 25 g de mantequilla.\n= Cubrir el ganache, cristalizar a temperatura ambiente por 12 horas y rellenar macarons.\n¿Qué error en el proceso provoca que el ganache se resquebraje?",
+    "s": "En una pastelería se ha decidido rellenar los macarons con ganache. Sin embargo, al cabo de una hora, la superficie del relleno está resquebrajada, perjudicando la presentación del producto final.\nA continuación se presenta el proceso de elaboración del ganache utilizado en la pastelería:\n• Calentar 200 ml de crema (35% grasa) con 55 g de glucosa. En paralelo, fundir cobertura de chocolate (68 % cacao).\n• Incorporar una cuarta parte de la crema caliente sobre la cobertura de chocolate, homogenizando con un mezquino.\n• Verificar que la temperatura de la mezcla esté entre 35 y 40 °C.\n• Repetir el proceso tres veces con los tres cuartos de crema caliente restantes, considerando que en la última tanda se añadirán 25 g de mantequilla.\n• Cubrir el ganache, cristalizar a temperatura ambiente por 12 horas y rellenar macarons.\n¿Qué error en el proceso provoca que el ganache se resquebraje?",
     "o": [
       "Utilizar glucosa.",
       "Incorporar mantequilla.",
@@ -6554,14 +6625,16 @@
     "a": "tecnicas",
     "m": "t",
     "c": 3,
-    "img": ["/ecep/eb-gastronomia-tp/q/2024-19.webp"],
+    "img": [
+      "/ecep/eb-gastronomia-tp/q/2024-19.webp"
+    ],
     "v": "ok",
     "s": "Se necesita diseñar un menú con inspiración oriental que cumpla con criterios gastronómicos. ¿Cuál de las siguientes opciones de menú cumple con los requerimientos?",
     "o": [
-      "Entrada : Sopa de langostinos picantes. Fondo : Pad thai. Postre : Bizcochos de arroz.",
-      "Entrada : Ensalada de pollo estilo Shangai. Fondo : Shoyu ramen. Postre : Gyozas dulces.",
-      "Entrada : Cerdo cantonés. Fondo : Estofado de ternera con arroz (Hayashi Raisu). Postre : Creps de harina de arroz rellenos de crema de coco.",
-      "Entrada : Ensalada de papaya verde. Fondo : Chuleta apanada con salsa tonkatsu sobre col blanca. Postre : Helado de té verde."
+      "Entrada: Sopa de langostinos picantes.\nFondo: Pad thai.\nPostre: Bizcochos de arroz.",
+      "Entrada: Ensalada de pollo estilo Shangai.\nFondo: Shoyu ramen.\nPostre: Gyozas dulces.",
+      "Entrada: Cerdo cantonés.\nFondo: Estofado de ternera con arroz (Hayashi Raisu).\nPostre: Creps de harina de arroz rellenos de crema de coco.",
+      "Entrada: Ensalada de papaya verde.\nFondo: Chuleta apanada con salsa tonkatsu sobre col blanca.\nPostre: Helado de té verde."
     ]
   },
   {
