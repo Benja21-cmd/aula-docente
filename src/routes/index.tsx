@@ -1,4 +1,4 @@
-import { ENLACE_COMPARTIR, IMAGEN_COMPARTIR } from "@/lib/base";
+import { ENLACE_COMPARTIR, IMAGEN_COMPARTIR, SITIO_PUBLICO, canonica, jsonLd } from "@/lib/base";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import {
   ArrowRight,
@@ -31,6 +31,30 @@ import { calcularRuta, type PasoRuta } from "@/lib/ruta";
 
 export const Route = createFileRoute("/")({
   head: () => ({
+    links: [{ rel: "canonical", href: canonica("/") }],
+    scripts: [
+      jsonLd({
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": `${SITIO_PUBLICO}/#sitio`,
+            name: "DeProfe!",
+            url: `${SITIO_PUBLICO}/`,
+            inLanguage: "es-CL",
+            description:
+              "Practica la ECEP con preguntas reales de ediciones anteriores, ensayos cronometrados y explicación paso a paso.",
+            publisher: { "@id": `${SITIO_PUBLICO}/#organizacion` },
+          },
+          {
+            "@type": "Organization",
+            "@id": `${SITIO_PUBLICO}/#organizacion`,
+            name: "DeProfe!",
+            url: `${SITIO_PUBLICO}/`,
+            logo: `${SITIO_PUBLICO}/deprofe-icon-256.png`,
+          },
+        ],
+      }),
+    ],
     meta: [
       { title: "DeProfe! — Practica la ECEP con las preguntas que ya salieron" },
       {

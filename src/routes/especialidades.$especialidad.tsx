@@ -1,6 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { BookOpen, Library, Timer, ListChecks, ArrowLeft } from "lucide-react";
 import { getSpecialty } from "@/data/catalog";
+import { SITIO_PUBLICO, canonica, jsonLd } from "@/lib/base";
 import { useContenidoDe } from "@/lib/especialidad";
 import { Button } from "@/components/ui/button";
 import { Bloque, ContentEmpty, EsqueletoEspecialidad } from "@/components/ContentEmpty";
@@ -11,25 +12,40 @@ export const Route = createFileRoute("/especialidades/$especialidad")({
     if (!specialty) throw notFound();
     return specialty;
   },
-  head: ({ loaderData }) => ({
-    meta: [
-      { title: `${loaderData?.name ?? "Especialidad no encontrada"} — DeProfe!` },
-      {
-        name: "description",
-        content: `Temarios y preparación docente de ${loaderData?.name ?? "especialidades"} en DeProfe!.`,
-      },
-      {
-        property: "og:title",
-        content: `${loaderData?.name ?? "Especialidad no encontrada"} — DeProfe!`,
-      },
-      {
-        property: "og:description",
-        content: "Material de estudio, práctica y ensayos por especialidad docente.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: ({ loaderData, params }) => {
+    const nombre = loaderData?.name ?? "Especialidad";
+    const nivel = loaderData?.level ?? "";
+    const titulo = `Preguntas ECEP de ${nombre} — DeProfe!`;
+    const descripcion = `Practica la ECEP de ${nombre}${nivel ? ` (${nivel})` : ""} con preguntas reales de ediciones anteriores, ensayos cronometrados y explicación paso a paso.`;
+    const url = canonica(`/especialidades/${params.especialidad}`);
+    return {
+      links: [{ rel: "canonical", href: url }],
+      scripts: [
+        jsonLd({
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Inicio", item: `${SITIO_PUBLICO}/` },
+            {
+              "@type": "ListItem",
+              position: 2,
+              name: "Especialidades",
+              item: canonica("/especialidades"),
+            },
+            { "@type": "ListItem", position: 3, name: nombre, item: url },
+          ],
+        }),
+      ],
+      meta: [
+        { title: titulo },
+        { name: "description", content: descripcion },
+        { property: "og:title", content: titulo },
+        { property: "og:description", content: descripcion },
+        { property: "og:type", content: "website" },
+        { property: "og:url", content: url },
+        { name: "twitter:card", content: "summary_large_image" },
+      ],
+    };
+  },
   component: SpecialtyPage,
 });
 function SpecialtyPage() {

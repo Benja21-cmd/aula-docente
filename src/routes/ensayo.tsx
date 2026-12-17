@@ -64,6 +64,7 @@ export const Route = createFileRoute("/ensayo")({
   }),
   head: () => ({
     meta: [
+      { name: "robots", content: "noindex, follow" },
       { title: "Ensayo cronometrado — DeProfe!" },
       {
         name: "description",

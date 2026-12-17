@@ -29,6 +29,7 @@ export const Route = createFileRoute("/biblioteca")({
   }),
   head: () => ({
     meta: [
+      { name: "robots", content: "noindex, follow" },
       { title: "Estudiar — DeProfe!" },
       {
         name: "description",

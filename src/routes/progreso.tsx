@@ -20,6 +20,7 @@ import {
 export const Route = createFileRoute("/progreso")({
   head: () => ({
     meta: [
+      { name: "robots", content: "noindex, follow" },
       { title: "Mi progreso — DeProfe!" },
       {
         name: "description",

@@ -1,3 +1,4 @@
+import { canonica } from "@/lib/base";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Cargando, ContentEmpty } from "@/components/ContentEmpty";
 import { MapaPeso } from "@/components/ecep/MapaPeso";
@@ -8,6 +9,7 @@ import { useContenido } from "@/lib/especialidad";
 export const Route = createFileRoute("/temario")({
   validateSearch: specialtySearch,
   head: () => ({
+    links: [{ rel: "canonical", href: canonica("/temario") }],
     meta: [
       { title: "Mapa de la prueba — DeProfe!" },
       {

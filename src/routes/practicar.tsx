@@ -43,6 +43,7 @@ export const Route = createFileRoute("/practicar")({
   }),
   head: () => ({
     meta: [
+      { name: "robots", content: "noindex, follow" },
       { title: "Practicar — DeProfe!" },
       {
         name: "description",

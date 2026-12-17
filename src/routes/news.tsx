@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/news")({
   head: () => ({
     meta: [
+      { name: "robots", content: "noindex, follow" },
       { title: "Dp news — DeProfe!" },
       {
         name: "description",

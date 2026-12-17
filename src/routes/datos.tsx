@@ -12,6 +12,7 @@ import { useHidratado } from "@/hooks/use-hidratado";
 export const Route = createFileRoute("/datos")({
   head: () => ({
     meta: [
+      { name: "robots", content: "noindex, follow" },
       { title: "Mis datos — DeProfe!" },
       {
         name: "description",

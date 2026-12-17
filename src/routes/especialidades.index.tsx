@@ -1,4 +1,5 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
+import { canonica } from "@/lib/base";
 import { ArrowLeft, ArrowRight, Check, GraduationCap, Search } from "lucide-react";
 import { useState } from "react";
 import { NivelArte } from "@/components/NivelArte";
@@ -23,14 +24,15 @@ export const Route = createFileRoute("/especialidades/")({
     especialidad: typeof s["especialidad"] === "string" ? s["especialidad"] : undefined,
   }),
   head: () => ({
+    links: [{ rel: "canonical", href: canonica("/especialidades") }],
     meta: [
-      { title: "Especialidades docentes — DeProfe!" },
+      { title: "Especialidades docentes ECEP — DeProfe!" },
       {
         name: "description",
         content:
-          "Encuentra tu especialidad y accede a sus temarios, ejercicios y ensayos en DeProfe!.",
+          "Elige tu nivel y tu especialidad: Parvularia, Básica, Media, Especial y Técnico-Profesional. Preguntas reales de la ECEP con explicación.",
       },
-      { property: "og:title", content: "Especialidades docentes — DeProfe!" },
+      { property: "og:title", content: "Especialidades docentes ECEP — DeProfe!" },
       { property: "og:description", content: "Preparación por especialidad y nivel educativo." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
