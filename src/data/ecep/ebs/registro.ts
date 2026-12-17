@@ -27,8 +27,6 @@ export const EBS: EbsInfo[] = [
     slug: "muebles-terminaciones-madera-tp",
     prefijo: "tmu",
     explicaciones: true,
-    avisoPruebas:
-      "Por ahora están cargadas las pruebas 2017, 2018 y 2019. El resto de los años (2020, 2021 y 2024) se agregará más adelante.",
   },
   {
     id: "construcciones-metalicas-tp",

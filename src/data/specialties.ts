@@ -72,7 +72,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
-    resumen: { preguntas: 180, desde: 2017, hasta: 2019, ejes: 6 },
+    resumen: { preguntas: 360, desde: 2017, hasta: 2024, ejes: 6 },
   },
   {
     id: "construcciones-metalicas-tp",

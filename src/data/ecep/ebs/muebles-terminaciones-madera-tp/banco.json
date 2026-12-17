@@ -2671,5 +2671,2414 @@
       "La fuente debe ser de páginas web internacionales y preferentemente en inglés.",
       "La fuente debe ser de un medio de comunicación digital o revista científica indexada con publicaciones en internet."
     ]
+  },
+  {
+    "id": "tmu-2020-01",
+    "y": 2020,
+    "n": 1,
+    "a": "diseno-planos",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-01.webp"],
+    "s": "A un mueblista se le encarga una mesa tarugada con piezas de 2”x 2”. ¿Cuáles son las medidas de este diseño en planimetría para acotar el canto de la mesa?",
+    "o": ["55 milímetros.", "50 milímetros.", "57 milímetros.", "53 milímetros."]
+  },
+  {
+    "id": "tmu-2020-02",
+    "y": 2020,
+    "n": 2,
+    "a": "diseno-planos",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-02.webp"],
+    "s": "Lea el siguiente caso y responda.\nEn un plano impreso desde Layout de AutoCAD, en formato A1, encontramos la vista frontal de una silla, que sabemos es de 95 cm de alto. Al medir con una regla común vemos que la altura máxima corresponde a 19 cm y que esta misma vista en detalle corresponde a 45 cm.\n¿En qué escalas están dibujadas las vistas?",
+    "o": ["1:10 y 1:5", "1:25 y 1:10", "1:5 y 1:2", "1:10 y 1:2"]
+  },
+  {
+    "id": "tmu-2020-03",
+    "y": 2020,
+    "n": 3,
+    "a": "diseno-planos",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-03.webp"]
+  },
+  {
+    "id": "tmu-2020-04",
+    "y": 2020,
+    "n": 4,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-04.webp"],
+    "s": "Se realizó la instalación de un revestimiento de piso de madera sobre una loza de hormigón, pero transcurrido un tiempo se presentaron problemas de humedad en el piso instalado. ¿Qué acción no se realizó antes de instalar el piso de madera?",
+    "o": [
+      "No se midió el contenido de humedad del hormigón.",
+      "No se debe utilizar madera sobre hormigón.",
+      "No se utilizó el adhesivo correcto.",
+      "Faltó instalar una capa de yeso."
+    ]
+  },
+  {
+    "id": "tmu-2020-05",
+    "y": 2020,
+    "n": 5,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-05.webp"],
+    "s": "El proceso de abastecimiento de insumos para la producción de muebles y estructuras requiere el conocimiento de ciertas características morfológicas de la madera, con el fin de asegurar el óptimo aprovechamiento.\n\nEn este contexto, ¿a qué hace referencia el concepto de anisotropía?",
+    "o": [
+      "La conformación física del material varía según el plano a analizar.",
+      "La conformación física del material es idéntica en todos sus planos.",
+      "La conformación física del material varía según su contenido de humedad.",
+      "La conformación física radial es idéntica a la conformación física longitudinal."
+    ]
+  },
+  {
+    "id": "tmu-2020-06",
+    "y": 2020,
+    "n": 6,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-06.webp"],
+    "s": "Según la NCh 176/2 Of. 1988, respecto de la densidad normal que relaciona la masa de la madera y su volumen, ¿cuánto es el porcentaje de humedad que contiene una pieza de madera con esta densidad?",
+    "o": ["30%", "12%", "25%", "28%"]
+  },
+  {
+    "id": "tmu-2020-07",
+    "y": 2020,
+    "n": 7,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-07.webp"],
+    "s": "La estabilidad dimensional de la madera es la propiedad de conservar sus dimensiones al quedar expuesta a distintas condiciones de temperatura y humedad.\nSi almacenamos tableros en ambientes bajo diferentes condiciones:\n1. Contenido de humedad = 40% con humedad relativa mayor a 80%.\n2. Contenido de humedad = 20% con humedad relativa menor a 80%.\n¿Cuál ambiente presenta mejores condiciones para evitar cambios en la estabilidad dimensional del tablero?",
+    "o": [
+      "El ambiente 1 al estar expuesto a una humedad relativa mayor a 80% evita que el tablero comience a enmohecerse y que el hongo penetre en él.",
+      "Las condiciones del ambiente 1 hacen que los hongos no penetren en el tablero, esto evita que la resistencia de la madera se vea afectada.",
+      "Las condiciones del ambiente 2 evitan que las partículas del tablero permanezcan gruesas, manteniéndolo sin cambios ni daños.",
+      "El ambiente 2 evita que el tablero comience a pudrirse, una madera con el CH ambiente de baja humedad favorece la estabilidad del tablero."
+    ]
+  },
+  {
+    "id": "tmu-2020-08",
+    "y": 2020,
+    "n": 8,
+    "a": "produccion-instalacion",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-08.webp"]
+  },
+  {
+    "id": "tmu-2020-09",
+    "y": 2020,
+    "n": 9,
+    "a": "logistica-abastecimiento",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-09.webp"],
+    "s": "Las bodegas de una empresa cumplen diversas funciones de acuerdo con el lugar en que se encuentren en el proceso de producción. Al respecto, ¿cuál de estos almacenes y/o bodegas de una mueblería tiene como objetivo mantener el índice de rotación lo más alto posible y representa mayor valor económico?",
+    "o": [
+      "Bodega de piezas, asientos, largueros, travesaños, patas, cubiertas.",
+      "Bodega de madera dimensionada, tableros enchapados, molduras.",
+      "Bodega de productos embalados, comedores, sitiales, alacenas.",
+      "Bodega de adhesivos, pinturas, lacas, diluyentes, etc."
+    ]
+  },
+  {
+    "id": "tmu-2020-10",
+    "y": 2020,
+    "n": 10,
+    "a": "diseno-planos",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-10.webp"]
+  },
+  {
+    "id": "tmu-2020-11",
+    "y": 2020,
+    "n": 11,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-11.webp"],
+    "s": "Según el modelo de causalidad “fichas de dominó”, que busca encontrar las causas raíz de los accidentes en las organizaciones, ¿a qué factor pertenecen los actos y condiciones inseguras?",
+    "o": [
+      "Causas básicas de los accidentes.",
+      "Falta de control de la organización.",
+      "Causas inmediatas de los accidentes.",
+      "Pérdidas, consecuencias de los accidentes."
+    ],
+    "obs": "DeProfe cambió esta respuesta: según el modelo de causalidad de fichas de dominó (teoría de Heinrich), los actos y condiciones inseguras son las causas inmediatas del accidente, no las pérdidas o consecuencias (que son el resultado posterior al accidente), por lo que la alternativa correcta es C) Causas inmediatas de los accidentes, no la D) de la planilla oficial."
+  },
+  {
+    "id": "tmu-2020-12",
+    "y": 2020,
+    "n": 12,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-12.webp"],
+    "s": "La madera se contrae y se expande de diferentes maneras en los sentidos radial y tangencial de los anillos de crecimiento, además de en el sentido de la veta. Este fenómeno se denomina anisotropía. ¿Cuál de los siguientes enunciados describe este comportamiento?",
+    "o": [
+      "La contracción en la dirección radial es mínima comparada con la producida en su dirección transversal.",
+      "La madera empieza a contraerse cuando su contenido de humedad se encuentra sobre el punto de saturación de fibra.",
+      "La contracción volumétrica es un promedio indicativo de cada una de las contracciones individuales.",
+      "En la dirección tangencial, la contracción de la madera puede ser hasta dos veces el valor que se presenta en la dirección radial."
+    ]
+  },
+  {
+    "id": "tmu-2020-13",
+    "y": 2020,
+    "n": 13,
+    "a": "logistica-abastecimiento",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-13.webp"],
+    "s": "El embalaje, al igual que otros productos y servicios, está regulado por una serie de parámetros. La norma ISO 3394 regula este procedimiento, ¿a qué hace referencia esta norma?",
+    "o": [
+      "Presenta los parámetros fitosanitarios a cumplir cuando se manejan embalajes en madera para exportación.",
+      "Establece referencias de las dimensiones de las cajas, pallet o plataformas paletizadas que contienen el producto.",
+      "Determina las características que debe tener el contenido del embalaje, presentando las condiciones a cumplir.",
+      "Regula las etiquetas y manejo de los símbolos de advertencia que deben llevar los embalajes al ser transportados."
+    ]
+  },
+  {
+    "id": "tmu-2020-14",
+    "y": 2020,
+    "n": 14,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-14.webp"],
+    "s": "Según NCh 176/1 Of. 1984, ¿cuál es la fórmula de cálculo del contenido de humedad de la madera?",
+    "o": [
+      "% Contenido de humedad = (Peso del agua x 10) / Peso de madera húmeda.",
+      "% Contenido de humedad = (Peso del agua x 100) / Peso de madera húmeda.",
+      "% Contenido de humedad = (Peso del agua x 10) / Peso de madera seca en cámara.",
+      "% Contenido de humedad = (Peso del agua x 100) / Peso de madera seca en cámara."
+    ]
+  },
+  {
+    "id": "tmu-2020-15",
+    "y": 2020,
+    "n": 15,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-15.webp"],
+    "s": "El objetivo de teñir la madera es el cambio en el tono de los colores de esta. En el caso de que usted necesite teñir un mueble, pero se encuentre contra el tiempo de terminarlo, ¿cuál de estos tipos de barnices utilizaría para un menor tiempo de secado?",
+    "o": ["Con soluciones solubles.", "Con colorantes.", "Químico.", "Lacado."]
+  },
+  {
+    "id": "tmu-2020-16",
+    "y": 2020,
+    "n": 16,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-16.webp"],
+    "s": "Para el diseño de un determinado mueble se requiere cubicar la materia prima a utilizar. De acuerdo con lo anterior, ¿cuál de las siguientes alternativas expresa en centímetros las tres dimensiones de una pieza de 1 pie maderero?",
+    "o": [
+      "2,5 cm [espesor], 30,5 cm [ancho], 30 cm [largo].",
+      "2,5 cm [espesor], 30 cm [ancho], 320 cm [largo].",
+      "5,0 cm [espesor], 30,5 cm [ancho], 32 cm [largo].",
+      "2,5 cm [espesor], 30,5 cm [ancho], 30,5 cm [largo]."
+    ]
+  },
+  {
+    "id": "tmu-2020-17",
+    "y": 2020,
+    "n": 17,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-17.webp"],
+    "s": "Uno de los materiales más utilizados para el revestimiento interior de una construcción es el tablero contrachapado. Según la NCh724 Of.79 existen diferentes calidades que dependen del tipo de terminaciones, ¿qué calidad de tablero se usa para un piso sellado con barniz?",
+    "o": ["Al/Bn", "An/B", "Cn/D", "C/D"]
+  },
+  {
+    "id": "tmu-2020-18",
+    "y": 2020,
+    "n": 18,
+    "a": "diseno-planos",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-18.webp"]
+  },
+  {
+    "id": "tmu-2020-19",
+    "y": 2020,
+    "n": 19,
+    "a": "diseno-planos",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-19.webp"],
+    "s": "De acuerdo con los procedimientos estándar para la correcta interpretación de un plano de uniones de partes y piezas de un mueble de madera, ¿a qué escala se deben representar los detalles de dichas uniones?",
+    "o": ["1:5", "1:50", "1:200", "1:500"]
+  },
+  {
+    "id": "tmu-2020-20",
+    "y": 2020,
+    "n": 20,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-20.webp"],
+    "s": "A continuación se presentan las escuadrías de tres piezas aserradas.\nPieza N°1, dimensiones 75mm x 200 mm x 3200 mm\nPieza N°2, dimensiones 0,05 m x 0,30 m x 3 m\nPieza N°3, dimensiones 3 pulgadas x 1 pie x 10 pie\n¿Cuál pieza tiene mayor volumen?",
+    "o": ["Pieza N°1", "Pieza N°2", "Pieza N°3", "Todas las piezas tienen el mismo volumen."]
+  },
+  {
+    "id": "tmu-2020-21",
+    "y": 2020,
+    "n": 21,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-21.webp"],
+    "s": "La madera es un material higroscópico, lo que significa que absorbe agua del medio en el que se encuentra. Esta agua está en lugares diferentes: en los lúmenes de las células, en sus paredes celulares y como parte de su estructura molecular.\n¿Cómo es la interacción de estas aguas cuando la madera comienza a secarse?",
+    "o": [
+      "Al comienzo se evapora el agua libre y después la higroscópica, el agua de constitución no se evapora.",
+      "Bajo el punto de saturación de la fibra (PSF) se libera el agua de las cavidades o lúmenes celulares.",
+      "Primero, se evapora el agua constitución, bajo el punto de saturación de la fibra (PSF) se libera el agua libre y, finalmente, el agua higroscópica.",
+      "Principalmente en este proceso son las aguas de constitución e higroscópica las que interactúan y, a su vez, son las primeras que se pierden por evaporación."
+    ]
+  },
+  {
+    "id": "tmu-2020-22",
+    "y": 2020,
+    "n": 22,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-22.webp"],
+    "s": "Para la construcción de una vivienda en madera existen distintos elementos que componen su estructura. En el caso de la construcción de un tabique de madera, ¿cuál es la principal función que cumple la diagonal?",
+    "o": [
+      "Dar mayor resistencia al tabique estructural.",
+      "Recibir cargas en sentido vertical al resto del tabique.",
+      "Arriostrar la estructura, dándole mayor rigidez al conjunto.",
+      "Permite afianzar el revestimiento interior mediante clavos o tornillos."
+    ]
+  },
+  {
+    "id": "tmu-2020-23",
+    "y": 2020,
+    "n": 23,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-23.webp"],
+    "s": "Lea el siguiente caso y responda.\nEn una fábrica de muebles se necesita calcular cuántos metros cúbicos de madera debe consumir su aserradero portátil para generar un pedido con 665 piezas de madera. Para este pedido las dimensiones de cada pieza son de: 38 mm x 120 mm x 3.960 mm y estas serán utilizadas para partes de muebles modulares. El factor de rendimiento de la máquina cepilladora es de 83% y del aserradero un 59%.\nDe acuerdo con esta información, ¿cuántos son los metros cúbicos requeridos para cumplir con el pedido?",
+    "o": ["20,5 m³", "22,5 m³", "24,5 m³", "28,5 m³"]
+  },
+  {
+    "id": "tmu-2020-24",
+    "y": 2020,
+    "n": 24,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-24.webp"],
+    "s": "Lea la siguiente definición y responda.\n\n“Proceso de mantenimiento de una sierra caladora, realizado con carácter permanente, con el fin de conservar sus niveles de eficiencia en un taller de mueblería.”\n\n¿Cuál es el nombre que recibe el procedimiento anterior?",
+    "o": ["Predictivo.", "Correctivo.", "Preventivo.", "Programado."]
+  },
+  {
+    "id": "tmu-2020-25",
+    "y": 2020,
+    "n": 25,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-25.webp"],
+    "s": "En la industria del mueble existen diferentes líneas de producción, una de ellas es el dimensionado. ¿Qué máquina es la más adecuada para el dimensionado de un mueble de melamina?",
+    "o": [
+      "Seccionadora automática exacta vertical.",
+      "Dimensionadora múltiple, canteadora y tupi.",
+      "Seccionadora automática horizontal y angular.",
+      "Seccionadora automática horizontal y vertical."
+    ]
+  },
+  {
+    "id": "tmu-2020-26",
+    "y": 2020,
+    "n": 26,
+    "a": "diseno-planos",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-26.webp"]
+  },
+  {
+    "id": "tmu-2020-27",
+    "y": 2020,
+    "n": 27,
+    "a": "logistica-abastecimiento",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-27.webp"]
+  },
+  {
+    "id": "tmu-2020-28",
+    "y": 2020,
+    "n": 28,
+    "a": "diseno-planos",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-28.webp"],
+    "pre": "Observe la siguiente imagen y responda.",
+    "s": "De acuerdo con la imagen, ¿cuál de las siguientes opciones describe correctamente en orden correlativo las vistas de cada figura?",
+    "o": [
+      "1 isométrica unión a media madera; 2 isométrica unión caja y espiga; 3 vista superior unión caja y espiga; 4 elevación unión a media madera.",
+      "1 isométrica unión caja y espiga; 2 isométrica unión a media madera; 3 vista superior unión caja y espiga; 4 elevación unión a media madera.",
+      "1 isométrica unión caja y espiga; 2 isométrica unión a media madera; 3 elevación unión a media madera; 4 vista superior unión caja y espiga.",
+      "1 elevación unión caja y espiga; 2 isométrica unión caja y espiga; 3 elevación unión a media madera; 4 isométrica unión a media madera."
+    ],
+    "ie": ["/ecep/eb-muebles-terminaciones-madera-tp/f/2020-28.webp"]
+  },
+  {
+    "id": "tmu-2020-29",
+    "y": 2020,
+    "n": 29,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-29.webp"],
+    "s": "Analice la siguiente situación y responda.\nUn mueble de más de un siglo de antigüedad se mueve de una habitación a otra y se coloca cerca de un radiador.\n¿Este mueble perderá humedad?",
+    "o": [
+      "No, porque al estar en la misma casa, la humedad relativa del ambiente es la misma, por lo tanto, no afecta su estabilidad y contenido de humedad.",
+      "No, porque con el paso del tiempo la madera tiende a adquirir una mayor estabilidad dimensional en un ambiente de equilibrio.",
+      "Sí, porque al ser un mueble antiguo está más propenso a los cambios de temperatura, lo cual afecta a su funcionalidad.",
+      "Sí, porque la madera sigue expulsando humedad en función del grado de humedad de su entorno."
+    ]
+  },
+  {
+    "id": "tmu-2020-30",
+    "y": 2020,
+    "n": 30,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-30.webp"],
+    "s": "Lea la siguiente descripción y responda.\nSe compone de una base y dos mesas de fierro fundido, un cabezal de acero donde van alojados cuchillos, motor, sistema de poleas que mediante correas trapezoidales se conectan al motor y una guía de apoyo para cepillar cantos. Su finalidad es cepillar la madera mediante hojas de filo vaciado.\nSegún características de la descripción anterior, ¿a qué herramienta eléctrica de banco se refiere?",
+    "o": [
+      "Canteadora.",
+      "Sierra de inglete.",
+      "Sierra de banco circular.",
+      "Cepilladora de calibración."
+    ]
+  },
+  {
+    "id": "tmu-2020-31",
+    "y": 2020,
+    "n": 31,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-31.webp"],
+    "s": "Lea el siguiente caso y responda.\nEn una máquina Multirip se procesan 12,42 m³ de madera seca aserrada, cuyas dimensiones son: espesor = 38 mm, ancho = 150 mm y largo = 3.962 mm.\n¿Cuántas piezas de madera se procesaron en la máquina?",
+    "o": ["380 piezas.", "455 piezas.", "515 piezas.", "550 piezas."]
+  },
+  {
+    "id": "tmu-2020-32",
+    "y": 2020,
+    "n": 32,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-32.webp"],
+    "s": "En el proceso industrial de fabricación de un mueble aglomerado existen procedimientos estandarizados. De acuerdo con lo anterior, ¿cuál es el orden correcto del proceso de fabricación de este tipo de muebles?",
+    "o": [
+      "Enchapado – armado y ensamblado – dimensionado – embalaje.",
+      "Enchapado – armado y ensamblado – terminación y pintura – embalaje.",
+      "Enchapado – armado y ensamblado – dimensionado – terminación y pintura – embalaje.",
+      "Enchapado – dimensionado – armado y ensamblado – terminación y pintura – embalaje."
+    ]
+  },
+  {
+    "id": "tmu-2020-33",
+    "y": 2020,
+    "n": 33,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-33.webp"],
+    "s": "Una fábrica de muebles de madera sólida cuenta con varios flujos en la elaboración de sus variados productos. A grandes rasgos se pueden determinar cinco etapas operacionales en la fabricación.\n1. Ensamblado\n2. Corte y dimensionado\n3. Acabado\n4. Terminaciones\n5. Lijado\nDe acuerdo con la línea de producción de un mueble, ¿cuál de las siguientes opciones presenta la secuencia correcta de estas cinco etapas?",
+    "o": ["2 – 3 – 5 – 1 – 3", "3 – 5 – 4 – 1 – 2", "5 – 2 – 1 – 3 – 4", "2 – 5 – 3 – 1 – 4"]
+  },
+  {
+    "id": "tmu-2020-34",
+    "y": 2020,
+    "n": 34,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-34.webp"],
+    "s": "La operación de rectificado permite lograr un mismo círculo de corte para todos los cuchillos que son instalados en el contorno del porta-cuchillos. ¿Qué tipo de herramienta debe aplicar en una mantención habitual para rectificar todos los cuchillos de manera homogénea?",
+    "o": ["Piedra esmeril.", "Disco de desbaste.", "Disco de corte.", "Lima para acero."]
+  },
+  {
+    "id": "tmu-2020-35",
+    "y": 2020,
+    "n": 35,
+    "a": "logistica-abastecimiento",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-35.webp"],
+    "s": "En una empresa dedicada a la producción de muebles de madera, ¿cuáles son los problemas que genera la falta de toma de inventarios?",
+    "o": [
+      "Mayor rotación de stock y pérdida de control de inventarios.",
+      "Exceso de producción y falla del personal.",
+      "Pérdida de clientes y reducción de costos.",
+      "Inventarios obsoletos y ventas perdidas."
+    ]
+  },
+  {
+    "id": "tmu-2020-36",
+    "y": 2020,
+    "n": 36,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-36.webp"],
+    "s": "Todos los materiales son susceptibles a la acción de diversos agentes y organismos que causan alteraciones en su comportamiento normal. La madera también puede ser atacada por agentes degradantes, pero esta desventaja es subsanada por métodos de prevención, entre los que se cuenta la impregnación de madera.\n¿En qué consiste este método de impregnación?",
+    "o": [
+      "La madera es sumergida en una solución preservante durante un tiempo, esto evita los riesgos de pudrición y ataque de insectos.",
+      "Es un proceso químico que consiste en la saturar las fibras de madera con sales preservantes, con el fin de otorgarle mayor durabilidad.",
+      "Es un método de difusión donde se retira el aire de la madera para introducir el preservante aplicando presión y así evitar el ataque de hongos.",
+      "Es una inmersión doble de la madera con sales hidrosolubles para otorgarle mayor durabilidad."
+    ]
+  },
+  {
+    "id": "tmu-2020-37",
+    "y": 2020,
+    "n": 37,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-37.webp"],
+    "s": "Dentro de la normativa de calidad y medioambiente encontramos la NCh2190, que se refiere a la identificación de riesgos de sustancias peligrosas. Este sistema de identificación se basa en la clasificación de sustancias peligrosas mediante distintivos.\n¿Cuál es la finalidad de esta norma?",
+    "o": [
+      "Que las sustancias peligrosas sean reconocibles fácilmente a distancia mediante los colores de las etiquetas.",
+      "Que exista una orientación para manipular sustancias peligrosas mediante los símbolos contenidos de las etiquetas.",
+      "Que se indique la naturaleza del riesgo de la sustancia peligrosa mediante la forma de la etiqueta de identificación.",
+      "Que se puedan transportar sustancias peligrosas según el riesgo que está indicado en la forma de la etiqueta de identificación."
+    ]
+  },
+  {
+    "id": "tmu-2020-38",
+    "y": 2020,
+    "n": 38,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-38.webp"],
+    "s": "Lea el siguiente caso y responda.\nSe debe calcular el consumo y producción del día en una máquina cepilladora. Cada uno de los turnos obtuvo los siguientes rendimientos: Turno 1 = 82%, Turno 2 = 79%, Turno 3 = 84%.\nEl turno 1 procesó 700 piezas de 38 mm x 150 mm x 3.962 mm; el turno 2 procesó 850 piezas de 44 mm x 102 mm x 4.880 mm y el turno 3 procesó 725 piezas de 38 mm x 121 mm x 4.880 mm.\n¿Cuánto volumen se consumió y cuánto se produjo en los tres turnos?",
+    "o": [
+      "39 m³ de consumo y 34 m³ de producción.",
+      "45 m³ de consumo y 38 m³ de producción.",
+      "51 m³ de consumo y 41 m³ de producción.",
+      "55 m³ de consumo y 45 m³ de producción."
+    ]
+  },
+  {
+    "id": "tmu-2020-39",
+    "y": 2020,
+    "n": 39,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-39.webp"],
+    "s": "Para el acabado superficial de un mueble de madera, un mueblista prefiere un cepillo manual. ¿Qué pieza de esta herramienta es la que regula el espesor de la viruta?",
+    "o": [
+      "Tornillo de ajuste de la cuña.",
+      "Tornillo del fierro del contra hierro superior.",
+      "Tornillo de ajuste del contra hierro inferior a la caja del cepillo.",
+      "Tornillo para el ajuste fino de la profundidad de la cuchilla."
+    ]
+  },
+  {
+    "id": "tmu-2020-40",
+    "y": 2020,
+    "n": 40,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-40.webp"],
+    "s": "Las fresas son los elementos de una cepilladora con los que se moldean las piezas de madera. De las siguientes opciones, ¿cuál de ellas corresponde a los tipos de dientes de una cepilladora?",
+    "o": [
+      "Dientes fresados, dientes acanalados, dientes destalonados.",
+      "Dientes helicoidales, dientes destalonados, dientes postizos.",
+      "Dientes fresados, dientes destalonados, dientes postizos.",
+      "Dientes fresados, dientes corrugados, dientes postizos."
+    ]
+  },
+  {
+    "id": "tmu-2020-41",
+    "y": 2020,
+    "n": 41,
+    "a": "logistica-abastecimiento",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-41.webp"],
+    "s": "Un adecuado almacenamiento de la madera es fundamental para obtener buenos resultados en su tratamiento futuro, con el objetivo de que pueda convertirse en muebles o elementos de carpintería. Al respecto, ¿cuál es una de las medidas que hay que adoptar en la forma en que se almacena la madera?",
+    "o": [
+      "Para que la madera no adquiera una forma curvada es necesario que sea almacenada en posición vertical.",
+      "Para facilitar su transporte, lo importante en el almacenaje es apilarla siempre en un mismo lugar.",
+      "Para evitar que los listones se comben y la madera se trabaje con dificultad, conviene apoyarla en posición horizontal.",
+      "Para optimizar el espacio utilizado, idealmente conviene disponer las piezas de madera, tablones, listones, de modo que queden apoyados sobre una pared."
+    ]
+  },
+  {
+    "id": "tmu-2020-42",
+    "y": 2020,
+    "n": 42,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-42.webp"],
+    "s": "De acuerdo con la normativa de calidad y medioambiente legal vigente respecto de los procesos de almacenaje de insumos, ¿a qué sustancias peligrosas son asignados los identificadores de riesgo (UN)?",
+    "o": [
+      "Son asignados a sustancias que son potencialmente peligrosas para el medioambiente e indican la gravedad en impacto ambiental.",
+      "Son asignados a sustancias sólidas inflamables e indican el factor de riesgo de incendio. Son usados en tanques de almacenamiento.",
+      "Son asignados a sustancias que son potencialmente peligrosas para que se deduzca la clase de peligro que puede ocasionar la sustancia.",
+      "Son asignados a sustancias almacenadas con el fin de identificar la clasificación de sustancia peligrosa y el impacto de calidad y ambiental."
+    ]
+  },
+  {
+    "id": "tmu-2020-43",
+    "y": 2020,
+    "n": 43,
+    "a": "logistica-abastecimiento",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-43.webp"],
+    "s": "¿Cuánto cubica un paquete de madera que contiene 150 piezas de 2 pulgadas en el espesor, 6 pulgadas en el ancho y 4 metros de largo?",
+    "o": ["4,65 (m³).", "4,32 (m³).", "4,03 (m³).", "3,87 (m³)."]
+  },
+  {
+    "id": "tmu-2020-44",
+    "y": 2020,
+    "n": 44,
+    "a": "caracteristicas-madera",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-44.webp"]
+  },
+  {
+    "id": "tmu-2020-45",
+    "y": 2020,
+    "n": 45,
+    "a": "diseno-planos",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-45.webp"],
+    "s": "Para la correcta visualización de un perfil de un marco de ventana de madera de dimensiones 45 x 65 mm, ¿a qué escala se debe representar el detalle en el plano?",
+    "o": ["Escala 1:200", "Escala 1:100", "Escala 1:50", "Escala 1:5"]
+  },
+  {
+    "id": "tmu-2020-46",
+    "y": 2020,
+    "n": 46,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-46.webp"]
+  },
+  {
+    "id": "tmu-2020-47",
+    "y": 2020,
+    "n": 47,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-47.webp"],
+    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
+    "o": [
+      "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
+      "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
+      "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
+      "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
+    ]
+  },
+  {
+    "id": "tmu-2020-48",
+    "y": 2020,
+    "n": 48,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-48.webp"],
+    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación\".\nBasado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos.\nSegún la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
+    "o": [
+      "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
+      "Implementar un banco de préstamo de textos escolares para todos los niveles.",
+      "Asociarse con el servicio técnico de la ciudad para reparar los equipos del liceo.",
+      "Generar un banco de materiales que sea compartido por todo el curso, en vez de que se haga por estudiante."
+    ]
+  },
+  {
+    "id": "tmu-2020-49",
+    "y": 2020,
+    "n": 49,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-49.webp"]
+  },
+  {
+    "id": "tmu-2020-50",
+    "y": 2020,
+    "n": 50,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-50.webp"]
+  },
+  {
+    "id": "tmu-2020-51",
+    "y": 2020,
+    "n": 51,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-51.webp"]
+  },
+  {
+    "id": "tmu-2020-52",
+    "y": 2020,
+    "n": 52,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-52.webp"]
+  },
+  {
+    "id": "tmu-2020-53",
+    "y": 2020,
+    "n": 53,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-53.webp"],
+    "s": "De acuerdo con las orientaciones para la gestión e implementación del currículum de la FDTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "o": [
+      "Ejecutar un diagnóstico escolar.",
+      "Efectuar una contextualización curricular.",
+      "Formalizar el proceso de gestión curricular.",
+      "Realizar un análisis comprensivo del currículum."
+    ]
+  },
+  {
+    "id": "tmu-2020-54",
+    "y": 2020,
+    "n": 54,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-54.webp"]
+  },
+  {
+    "id": "tmu-2020-55",
+    "y": 2020,
+    "n": 55,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-55.webp"],
+    "s": "Según lo establecido en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿en cuál de las siguientes acciones implementadas por un establecimiento se está aplicando el principio curricular de pertinencia?",
+    "o": [
+      "Priorización de la implementación de determinados módulos del programa siguiendo el PEI.",
+      "Organización de los módulos desde lo más introductorio a lo más cercano al mundo productivo.",
+      "Elaboración de un proyecto de articulación con un centro de formación técnica de nivel superior.",
+      "Análisis de la coherencia entre las demandas de los estudiantes y las necesidades del entorno productivo."
+    ]
+  },
+  {
+    "id": "tmu-2020-56",
+    "y": 2020,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-56.webp"]
+  },
+  {
+    "id": "tmu-2020-57",
+    "y": 2020,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-57.webp"],
+    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
+    "o": [
+      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
+      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
+      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
+      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
+    ]
+  },
+  {
+    "id": "tmu-2020-58",
+    "y": 2020,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-58.webp"]
+  },
+  {
+    "id": "tmu-2020-59",
+    "y": 2020,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-59.webp"],
+    "s": "Un liceo que imparte distintas especialidades de EMTP, decide realizar consultas al sector productivo local y regional para contextualizar los objetivos de aprendizaje que se plantean en las Bases Curriculares.\nRespecto de la contextualización, ¿cuál es la información que puede aportar el sector productivo en estas consultas?",
+    "o": [
+      "Sobre los recursos de enseñanza que ofrece el entorno productivo del establecimiento.",
+      "Sobre las habilidades que deben desarrollar los estudiantes para ingresar a trabajar en una empresa local.",
+      "Sobre los desafíos que enfrenta la comunidad y a los que los estudiantes pueden aportar con sus conocimientos.",
+      "Sobre el equipamiento que requiere el establecimiento para desarrollar sus procesos de enseñanza aprendizaje."
+    ]
+  },
+  {
+    "id": "tmu-2020-60",
+    "y": 2020,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-60.webp"],
+    "s": "Según las sugerencias establecidas en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál de las siguientes acciones forma parte del análisis didáctico de los módulos?",
+    "o": [
+      "Seleccionar los objetivos genéricos que se vinculan con los aprendizajes esperados a trabajar.",
+      "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar.",
+      "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
+      "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
+    ]
+  },
+  {
+    "id": "tmu-2021-01",
+    "y": 2021,
+    "n": 1,
+    "a": "diseno-planos",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-01.webp"],
+    "s": "A un mueblista se le encarga una mesa tarugada con piezas de 2”x 2”. ¿Cuáles son las medidas de este diseño en planimetría para acotar el canto de la mesa?",
+    "o": ["55 milímetros.", "50 milímetros.", "57 milímetros.", "53 milímetros."]
+  },
+  {
+    "id": "tmu-2021-02",
+    "y": 2021,
+    "n": 2,
+    "a": "diseno-planos",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-02.webp"],
+    "s": "Lea el siguiente caso y responda.\nEn un plano impreso desde Layout de AutoCAD, en formato A1, encontramos la vista frontal de una silla, que sabemos es de 95 cm de alto. Al medir con una regla común vemos que la altura máxima corresponde a 19 cm y que esta misma vista en detalle corresponde a 45 cm.\n¿En qué escalas están dibujadas las vistas?",
+    "o": ["1:10 y 1:5", "1:25 y 1:10", "1:5 y 1:2", "1:10 y 1:2"]
+  },
+  {
+    "id": "tmu-2021-03",
+    "y": 2021,
+    "n": 3,
+    "a": "diseno-planos",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-03.webp"]
+  },
+  {
+    "id": "tmu-2021-04",
+    "y": 2021,
+    "n": 4,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-04.webp"],
+    "s": "Se realizó la instalación de un revestimiento de piso de madera sobre una loza de hormigón, pero transcurrido un tiempo se presentaron problemas de humedad en el piso instalado. ¿Qué acción no se realizó antes de instalar el piso de madera?",
+    "o": [
+      "No se midió el contenido de humedad del hormigón.",
+      "No se debe utilizar madera sobre hormigón.",
+      "No se utilizó el adhesivo correcto.",
+      "Faltó instalar una capa de yeso."
+    ]
+  },
+  {
+    "id": "tmu-2021-05",
+    "y": 2021,
+    "n": 5,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-05.webp"],
+    "s": "El proceso de abastecimiento de insumos para la producción de muebles y estructuras requiere el conocimiento de ciertas características morfológicas de la madera, con el fin de asegurar el óptimo aprovechamiento.\n\nEn este contexto, ¿a qué hace referencia el concepto de anisotropía?",
+    "o": [
+      "La conformación física del material varía según el plano a analizar.",
+      "La conformación física del material es idéntica en todos sus planos.",
+      "La conformación física del material varía según su contenido de humedad.",
+      "La conformación física radial es idéntica a la conformación física longitudinal."
+    ]
+  },
+  {
+    "id": "tmu-2021-06",
+    "y": 2021,
+    "n": 6,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-06.webp"],
+    "s": "Según la NCh 176/2 Of. 1988, respecto de la densidad normal que relaciona la masa de la madera y su volumen, ¿cuánto es el porcentaje de humedad que contiene una pieza de madera con esta densidad?",
+    "o": ["30%", "12%", "25%", "28%"]
+  },
+  {
+    "id": "tmu-2021-07",
+    "y": 2021,
+    "n": 7,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-07.webp"],
+    "s": "La estabilidad dimensional de la madera es la propiedad de conservar sus dimensiones al quedar expuesta a distintas condiciones de temperatura y humedad.\nSi almacenamos tableros en ambientes bajo diferentes condiciones:\n1. Contenido de humedad = 40% con humedad relativa mayor a 80%.\n2. Contenido de humedad = 20% con humedad relativa menor a 80%.\n¿Cuál ambiente presenta mejores condiciones para evitar cambios en la estabilidad dimensional del tablero?",
+    "o": [
+      "El ambiente 1 al estar expuesto a una humedad relativa mayor a 80% evita que el tablero comience a enmohecerse y que el hongo penetre en él.",
+      "Las condiciones del ambiente 1 hacen que los hongos no penetren en el tablero, esto evita que la resistencia de la madera se vea afectada.",
+      "Las condiciones del ambiente 2 evitan que las partículas del tablero permanezcan gruesas, manteniéndolo sin cambios ni daños.",
+      "El ambiente 2 evita que el tablero comience a pudrirse, una madera con el CH ambiente de baja humedad favorece la estabilidad del tablero."
+    ]
+  },
+  {
+    "id": "tmu-2021-08",
+    "y": 2021,
+    "n": 8,
+    "a": "produccion-instalacion",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-08.webp"]
+  },
+  {
+    "id": "tmu-2021-09",
+    "y": 2021,
+    "n": 9,
+    "a": "logistica-abastecimiento",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-09.webp"],
+    "s": "Las bodegas de una empresa cumplen diversas funciones de acuerdo con el lugar en que se encuentren en el proceso de producción. Al respecto, ¿cuál de estos almacenes y/o bodegas de una mueblería tiene como objetivo mantener el índice de rotación lo más alto posible y representa mayor valor económico?",
+    "o": [
+      "Bodega de piezas, asientos, largueros, travesaños, patas, cubiertas.",
+      "Bodega de madera dimensionada, tableros enchapados, molduras.",
+      "Bodega de productos embalados, comedores, sitiales, alacenas.",
+      "Bodega de adhesivos, pinturas, lacas, diluyentes, etc."
+    ]
+  },
+  {
+    "id": "tmu-2021-10",
+    "y": 2021,
+    "n": 10,
+    "a": "diseno-planos",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-10.webp"]
+  },
+  {
+    "id": "tmu-2021-11",
+    "y": 2021,
+    "n": 11,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-11.webp"],
+    "s": "Según el modelo de causalidad “fichas de dominó”, que busca encontrar las causas raíz de los accidentes en las organizaciones, ¿a qué factor pertenecen los actos y condiciones inseguras?",
+    "o": [
+      "Causas básicas de los accidentes.",
+      "Falta de control de la organización.",
+      "Causas inmediatas de los accidentes.",
+      "Pérdidas, consecuencias de los accidentes."
+    ],
+    "obs": "DeProfe cambió esta respuesta: según el modelo de causalidad de fichas de dominó (teoría de Heinrich), los actos y condiciones inseguras son las causas inmediatas del accidente, no las pérdidas o consecuencias (que son el resultado posterior al accidente), por lo que la alternativa correcta es C) Causas inmediatas de los accidentes, no la D) de la planilla oficial."
+  },
+  {
+    "id": "tmu-2021-12",
+    "y": 2021,
+    "n": 12,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-12.webp"],
+    "s": "La madera se contrae y se expande de diferentes maneras en los sentidos radial y tangencial de los anillos de crecimiento, además de en el sentido de la veta. Este fenómeno se denomina anisotropía. ¿Cuál de los siguientes enunciados describe este comportamiento?",
+    "o": [
+      "La contracción en la dirección radial es mínima comparada con la producida en su dirección transversal.",
+      "La madera empieza a contraerse cuando su contenido de humedad se encuentra sobre el punto de saturación de fibra.",
+      "La contracción volumétrica es un promedio indicativo de cada una de las contracciones individuales.",
+      "En la dirección tangencial, la contracción de la madera puede ser hasta dos veces el valor que se presenta en la dirección radial."
+    ]
+  },
+  {
+    "id": "tmu-2021-13",
+    "y": 2021,
+    "n": 13,
+    "a": "logistica-abastecimiento",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-13.webp"],
+    "s": "El embalaje, al igual que otros productos y servicios, está regulado por una serie de parámetros. La norma ISO 3394 regula este procedimiento, ¿a qué hace referencia esta norma?",
+    "o": [
+      "Presenta los parámetros fitosanitarios a cumplir cuando se manejan embalajes en madera para exportación.",
+      "Establece referencias de las dimensiones de las cajas, pallet o plataformas paletizadas que contienen el producto.",
+      "Determina las características que debe tener el contenido del embalaje, presentando las condiciones a cumplir.",
+      "Regula las etiquetas y manejo de los símbolos de advertencia que deben llevar los embalajes al ser transportados."
+    ]
+  },
+  {
+    "id": "tmu-2021-14",
+    "y": 2021,
+    "n": 14,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-14.webp"],
+    "s": "Según NCh 176/1 Of. 1984, ¿cuál es la fórmula de cálculo del contenido de humedad de la madera?",
+    "o": [
+      "% Contenido de humedad = (Peso del agua x 10) / Peso de madera húmeda.",
+      "% Contenido de humedad = (Peso del agua x 100) / Peso de madera húmeda.",
+      "% Contenido de humedad = (Peso del agua x 10) / Peso de madera seca en cámara.",
+      "% Contenido de humedad = (Peso del agua x 100) / Peso de madera seca en cámara."
+    ]
+  },
+  {
+    "id": "tmu-2021-15",
+    "y": 2021,
+    "n": 15,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-15.webp"],
+    "s": "El objetivo de teñir la madera es el cambio en el tono de los colores de esta. En el caso de que usted necesite teñir un mueble, pero se encuentre contra el tiempo de terminarlo, ¿cuál de estos tipos de barnices utilizaría para un menor tiempo de secado?",
+    "o": ["Con soluciones solubles.", "Con colorantes.", "Químico.", "Lacado."]
+  },
+  {
+    "id": "tmu-2021-16",
+    "y": 2021,
+    "n": 16,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-16.webp"],
+    "s": "Para el diseño de un determinado mueble se requiere cubicar la materia prima a utilizar. De acuerdo con lo anterior, ¿cuál de las siguientes alternativas expresa en centímetros las tres dimensiones de una pieza de 1 pie maderero?",
+    "o": [
+      "2,5 cm [espesor], 30,5 cm [ancho], 30 cm [largo].",
+      "2,5 cm [espesor], 30 cm [ancho], 320 cm [largo].",
+      "5,0 cm [espesor], 30,5 cm [ancho], 32 cm [largo].",
+      "2,5 cm [espesor], 30,5 cm [ancho], 30,5 cm [largo]."
+    ]
+  },
+  {
+    "id": "tmu-2021-17",
+    "y": 2021,
+    "n": 17,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-17.webp"],
+    "s": "Uno de los materiales más utilizados para el revestimiento interior de una construcción es el tablero contrachapado. Según la NCh724 Of.79 existen diferentes calidades que dependen del tipo de terminaciones, ¿qué calidad de tablero se usa para un piso sellado con barniz?",
+    "o": ["Al/Bn", "An/B", "Cn/D", "C/D"]
+  },
+  {
+    "id": "tmu-2021-18",
+    "y": 2021,
+    "n": 18,
+    "a": "diseno-planos",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-18.webp"]
+  },
+  {
+    "id": "tmu-2021-19",
+    "y": 2021,
+    "n": 19,
+    "a": "diseno-planos",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-19.webp"],
+    "s": "De acuerdo con los procedimientos estándar para la correcta interpretación de un plano de uniones de partes y piezas de un mueble de madera, ¿a qué escala se deben representar los detalles de dichas uniones?",
+    "o": ["1:5", "1:50", "1:200", "1:500"]
+  },
+  {
+    "id": "tmu-2021-20",
+    "y": 2021,
+    "n": 20,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-20.webp"],
+    "s": "A continuación se presentan las escuadrías de tres piezas aserradas.\nPieza N°1, dimensiones 75mm x 200 mm x 3200 mm\nPieza N°2, dimensiones 0,05 m x 0,30 m x 3 m\nPieza N°3, dimensiones 3 pulgadas x 1 pie x 10 pie\n¿Cuál pieza tiene mayor volumen?",
+    "o": ["Pieza N°1", "Pieza N°2", "Pieza N°3", "Todas las piezas tienen el mismo volumen."]
+  },
+  {
+    "id": "tmu-2021-21",
+    "y": 2021,
+    "n": 21,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-21.webp"],
+    "s": "La madera es un material higroscópico, lo que significa que absorbe agua del medio en el que se encuentra. Esta agua está en lugares diferentes: en los lúmenes de las células, en sus paredes celulares y como parte de su estructura molecular.\n¿Cómo es la interacción de estas aguas cuando la madera comienza a secarse?",
+    "o": [
+      "Al comienzo se evapora el agua libre y después la higroscópica, el agua de constitución no se evapora.",
+      "Bajo el punto de saturación de la fibra (PSF) se libera el agua de las cavidades o lúmenes celulares.",
+      "Primero, se evapora el agua constitución, bajo el punto de saturación de la fibra (PSF) se libera el agua libre y, finalmente, el agua higroscópica.",
+      "Principalmente en este proceso son las aguas de constitución e higroscópica las que interactúan y, a su vez, son las primeras que se pierden por evaporación."
+    ]
+  },
+  {
+    "id": "tmu-2021-22",
+    "y": 2021,
+    "n": 22,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-22.webp"],
+    "s": "Para la construcción de una vivienda en madera existen distintos elementos que componen su estructura. En el caso de la construcción de un tabique de madera, ¿cuál es la principal función que cumple la diagonal?",
+    "o": [
+      "Dar mayor resistencia al tabique estructural.",
+      "Recibir cargas en sentido vertical al resto del tabique.",
+      "Arriostrar la estructura, dándole mayor rigidez al conjunto.",
+      "Permite afianzar el revestimiento interior mediante clavos o tornillos."
+    ]
+  },
+  {
+    "id": "tmu-2021-23",
+    "y": 2021,
+    "n": 23,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-23.webp"],
+    "s": "Lea el siguiente caso y responda.\nEn una fábrica de muebles se necesita calcular cuántos metros cúbicos de madera debe consumir su aserradero portátil para generar un pedido con 665 piezas de madera. Para este pedido las dimensiones de cada pieza son de: 38 mm x 120 mm x 3.960 mm y estas serán utilizadas para partes de muebles modulares. El factor de rendimiento de la máquina cepilladora es de 83% y del aserradero un 59%.\nDe acuerdo con esta información, ¿cuántos son los metros cúbicos requeridos para cumplir con el pedido?",
+    "o": ["20,5 m³", "22,5 m³", "24,5 m³", "28,5 m³"]
+  },
+  {
+    "id": "tmu-2021-24",
+    "y": 2021,
+    "n": 24,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-24.webp"],
+    "s": "Lea la siguiente definición y responda.\n\n“Proceso de mantenimiento de una sierra caladora, realizado con carácter permanente, con el fin de conservar sus niveles de eficiencia en un taller de mueblería.”\n\n¿Cuál es el nombre que recibe el procedimiento anterior?",
+    "o": ["Predictivo.", "Correctivo.", "Preventivo.", "Programado."]
+  },
+  {
+    "id": "tmu-2021-25",
+    "y": 2021,
+    "n": 25,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-25.webp"],
+    "s": "En la industria del mueble existen diferentes líneas de producción, una de ellas es el dimensionado. ¿Qué máquina es la más adecuada para el dimensionado de un mueble de melamina?",
+    "o": [
+      "Seccionadora automática exacta vertical.",
+      "Dimensionadora múltiple, canteadora y tupi.",
+      "Seccionadora automática horizontal y angular.",
+      "Seccionadora automática horizontal y vertical."
+    ]
+  },
+  {
+    "id": "tmu-2021-26",
+    "y": 2021,
+    "n": 26,
+    "a": "diseno-planos",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-26.webp"]
+  },
+  {
+    "id": "tmu-2021-27",
+    "y": 2021,
+    "n": 27,
+    "a": "logistica-abastecimiento",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-27.webp"]
+  },
+  {
+    "id": "tmu-2021-28",
+    "y": 2021,
+    "n": 28,
+    "a": "diseno-planos",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-28.webp"],
+    "pre": "Observe la siguiente imagen y responda.",
+    "s": "De acuerdo con la imagen, ¿cuál de las siguientes opciones describe correctamente en orden correlativo las vistas de cada figura?",
+    "o": [
+      "1 isométrica unión a media madera; 2 isométrica unión caja y espiga; 3 vista superior unión caja y espiga; 4 elevación unión a media madera.",
+      "1 isométrica unión caja y espiga; 2 isométrica unión a media madera; 3 vista superior unión caja y espiga; 4 elevación unión a media madera.",
+      "1 isométrica unión caja y espiga; 2 isométrica unión a media madera; 3 elevación unión a media madera; 4 vista superior unión caja y espiga.",
+      "1 elevación unión caja y espiga; 2 isométrica unión caja y espiga; 3 elevación unión a media madera; 4 isométrica unión a media madera."
+    ],
+    "ie": ["/ecep/eb-muebles-terminaciones-madera-tp/f/2020-28.webp"]
+  },
+  {
+    "id": "tmu-2021-29",
+    "y": 2021,
+    "n": 29,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-29.webp"],
+    "s": "Analice la siguiente situación y responda.\nUn mueble de más de un siglo de antigüedad se mueve de una habitación a otra y se coloca cerca de un radiador.\n¿Este mueble perderá humedad?",
+    "o": [
+      "No, porque al estar en la misma casa, la humedad relativa del ambiente es la misma, por lo tanto, no afecta su estabilidad y contenido de humedad.",
+      "No, porque con el paso del tiempo la madera tiende a adquirir una mayor estabilidad dimensional en un ambiente de equilibrio.",
+      "Sí, porque al ser un mueble antiguo está más propenso a los cambios de temperatura, lo cual afecta a su funcionalidad.",
+      "Sí, porque la madera sigue expulsando humedad en función del grado de humedad de su entorno."
+    ]
+  },
+  {
+    "id": "tmu-2021-30",
+    "y": 2021,
+    "n": 30,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-30.webp"],
+    "s": "Lea la siguiente descripción y responda.\nSe compone de una base y dos mesas de fierro fundido, un cabezal de acero donde van alojados cuchillos, motor, sistema de poleas que mediante correas trapezoidales se conectan al motor y una guía de apoyo para cepillar cantos. Su finalidad es cepillar la madera mediante hojas de filo vaciado.\nSegún características de la descripción anterior, ¿a qué herramienta eléctrica de banco se refiere?",
+    "o": [
+      "Canteadora.",
+      "Sierra de inglete.",
+      "Sierra de banco circular.",
+      "Cepilladora de calibración."
+    ]
+  },
+  {
+    "id": "tmu-2021-31",
+    "y": 2021,
+    "n": 31,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-31.webp"],
+    "s": "Lea el siguiente caso y responda.\nEn una máquina Multirip se procesan 12,42 m³ de madera seca aserrada, cuyas dimensiones son: espesor = 38 mm, ancho = 150 mm y largo = 3.962 mm.\n¿Cuántas piezas de madera se procesaron en la máquina?",
+    "o": ["380 piezas.", "455 piezas.", "515 piezas.", "550 piezas."]
+  },
+  {
+    "id": "tmu-2021-32",
+    "y": 2021,
+    "n": 32,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-32.webp"],
+    "s": "En el proceso industrial de fabricación de un mueble aglomerado existen procedimientos estandarizados. De acuerdo con lo anterior, ¿cuál es el orden correcto del proceso de fabricación de este tipo de muebles?",
+    "o": [
+      "Enchapado – armado y ensamblado – dimensionado – embalaje.",
+      "Enchapado – armado y ensamblado – terminación y pintura – embalaje.",
+      "Enchapado – armado y ensamblado – dimensionado – terminación y pintura – embalaje.",
+      "Enchapado – dimensionado – armado y ensamblado – terminación y pintura – embalaje."
+    ]
+  },
+  {
+    "id": "tmu-2021-33",
+    "y": 2021,
+    "n": 33,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-33.webp"],
+    "s": "Una fábrica de muebles de madera sólida cuenta con varios flujos en la elaboración de sus variados productos. A grandes rasgos se pueden determinar cinco etapas operacionales en la fabricación.\n1. Ensamblado\n2. Corte y dimensionado\n3. Acabado\n4. Terminaciones\n5. Lijado\nDe acuerdo con la línea de producción de un mueble, ¿cuál de las siguientes opciones presenta la secuencia correcta de estas cinco etapas?",
+    "o": ["2 – 3 – 5 – 1 – 3", "3 – 5 – 4 – 1 – 2", "5 – 2 – 1 – 3 – 4", "2 – 5 – 3 – 1 – 4"]
+  },
+  {
+    "id": "tmu-2021-34",
+    "y": 2021,
+    "n": 34,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-34.webp"],
+    "s": "La operación de rectificado permite lograr un mismo círculo de corte para todos los cuchillos que son instalados en el contorno del porta-cuchillos. ¿Qué tipo de herramienta debe aplicar en una mantención habitual para rectificar todos los cuchillos de manera homogénea?",
+    "o": ["Piedra esmeril.", "Disco de desbaste.", "Disco de corte.", "Lima para acero."]
+  },
+  {
+    "id": "tmu-2021-35",
+    "y": 2021,
+    "n": 35,
+    "a": "logistica-abastecimiento",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-35.webp"],
+    "s": "En una empresa dedicada a la producción de muebles de madera, ¿cuáles son los problemas que genera la falta de toma de inventarios?",
+    "o": [
+      "Mayor rotación de stock y pérdida de control de inventarios.",
+      "Exceso de producción y falla del personal.",
+      "Pérdida de clientes y reducción de costos.",
+      "Inventarios obsoletos y ventas perdidas."
+    ]
+  },
+  {
+    "id": "tmu-2021-36",
+    "y": 2021,
+    "n": 36,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-36.webp"],
+    "s": "Todos los materiales son susceptibles a la acción de diversos agentes y organismos que causan alteraciones en su comportamiento normal. La madera también puede ser atacada por agentes degradantes, pero esta desventaja es subsanada por métodos de prevención, entre los que se cuenta la impregnación de madera.\n¿En qué consiste este método de impregnación?",
+    "o": [
+      "La madera es sumergida en una solución preservante durante un tiempo, esto evita los riesgos de pudrición y ataque de insectos.",
+      "Es un proceso químico que consiste en la saturar las fibras de madera con sales preservantes, con el fin de otorgarle mayor durabilidad.",
+      "Es un método de difusión donde se retira el aire de la madera para introducir el preservante aplicando presión y así evitar el ataque de hongos.",
+      "Es una inmersión doble de la madera con sales hidrosolubles para otorgarle mayor durabilidad."
+    ]
+  },
+  {
+    "id": "tmu-2021-37",
+    "y": 2021,
+    "n": 37,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-37.webp"],
+    "s": "Dentro de la normativa de calidad y medioambiente encontramos la NCh2190, que se refiere a la identificación de riesgos de sustancias peligrosas. Este sistema de identificación se basa en la clasificación de sustancias peligrosas mediante distintivos.\n¿Cuál es la finalidad de esta norma?",
+    "o": [
+      "Que las sustancias peligrosas sean reconocibles fácilmente a distancia mediante los colores de las etiquetas.",
+      "Que exista una orientación para manipular sustancias peligrosas mediante los símbolos contenidos de las etiquetas.",
+      "Que se indique la naturaleza del riesgo de la sustancia peligrosa mediante la forma de la etiqueta de identificación.",
+      "Que se puedan transportar sustancias peligrosas según el riesgo que está indicado en la forma de la etiqueta de identificación."
+    ]
+  },
+  {
+    "id": "tmu-2021-38",
+    "y": 2021,
+    "n": 38,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-38.webp"],
+    "s": "Lea el siguiente caso y responda.\nSe debe calcular el consumo y producción del día en una máquina cepilladora. Cada uno de los turnos obtuvo los siguientes rendimientos: Turno 1 = 82%, Turno 2 = 79%, Turno 3 = 84%.\nEl turno 1 procesó 700 piezas de 38 mm x 150 mm x 3.962 mm; el turno 2 procesó 850 piezas de 44 mm x 102 mm x 4.880 mm y el turno 3 procesó 725 piezas de 38 mm x 121 mm x 4.880 mm.\n¿Cuánto volumen se consumió y cuánto se produjo en los tres turnos?",
+    "o": [
+      "39 m³ de consumo y 34 m³ de producción.",
+      "45 m³ de consumo y 38 m³ de producción.",
+      "51 m³ de consumo y 41 m³ de producción.",
+      "55 m³ de consumo y 45 m³ de producción."
+    ]
+  },
+  {
+    "id": "tmu-2021-39",
+    "y": 2021,
+    "n": 39,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-39.webp"],
+    "s": "Para el acabado superficial de un mueble de madera, un mueblista prefiere un cepillo manual. ¿Qué pieza de esta herramienta es la que regula el espesor de la viruta?",
+    "o": [
+      "Tornillo de ajuste de la cuña.",
+      "Tornillo del fierro del contra hierro superior.",
+      "Tornillo de ajuste del contra hierro inferior a la caja del cepillo.",
+      "Tornillo para el ajuste fino de la profundidad de la cuchilla."
+    ]
+  },
+  {
+    "id": "tmu-2021-40",
+    "y": 2021,
+    "n": 40,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-40.webp"],
+    "s": "Las fresas son los elementos de una cepilladora con los que se moldean las piezas de madera. De las siguientes opciones, ¿cuál de ellas corresponde a los tipos de dientes de una cepilladora?",
+    "o": [
+      "Dientes fresados, dientes acanalados, dientes destalonados.",
+      "Dientes helicoidales, dientes destalonados, dientes postizos.",
+      "Dientes fresados, dientes destalonados, dientes postizos.",
+      "Dientes fresados, dientes corrugados, dientes postizos."
+    ]
+  },
+  {
+    "id": "tmu-2021-41",
+    "y": 2021,
+    "n": 41,
+    "a": "logistica-abastecimiento",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-41.webp"],
+    "s": "Un adecuado almacenamiento de la madera es fundamental para obtener buenos resultados en su tratamiento futuro, con el objetivo de que pueda convertirse en muebles o elementos de carpintería. Al respecto, ¿cuál es una de las medidas que hay que adoptar en la forma en que se almacena la madera?",
+    "o": [
+      "Para que la madera no adquiera una forma curvada es necesario que sea almacenada en posición vertical.",
+      "Para facilitar su transporte, lo importante en el almacenaje es apilarla siempre en un mismo lugar.",
+      "Para evitar que los listones se comben y la madera se trabaje con dificultad, conviene apoyarla en posición horizontal.",
+      "Para optimizar el espacio utilizado, idealmente conviene disponer las piezas de madera, tablones, listones, de modo que queden apoyados sobre una pared."
+    ]
+  },
+  {
+    "id": "tmu-2021-42",
+    "y": 2021,
+    "n": 42,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-42.webp"],
+    "s": "De acuerdo con la normativa de calidad y medioambiente legal vigente respecto de los procesos de almacenaje de insumos, ¿a qué sustancias peligrosas son asignados los identificadores de riesgo (UN)?",
+    "o": [
+      "Son asignados a sustancias que son potencialmente peligrosas para el medioambiente e indican la gravedad en impacto ambiental.",
+      "Son asignados a sustancias sólidas inflamables e indican el factor de riesgo de incendio. Son usados en tanques de almacenamiento.",
+      "Son asignados a sustancias que son potencialmente peligrosas para que se deduzca la clase de peligro que puede ocasionar la sustancia.",
+      "Son asignados a sustancias almacenadas con el fin de identificar la clasificación de sustancia peligrosa y el impacto de calidad y ambiental."
+    ]
+  },
+  {
+    "id": "tmu-2021-43",
+    "y": 2021,
+    "n": 43,
+    "a": "logistica-abastecimiento",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-43.webp"],
+    "s": "¿Cuánto cubica un paquete de madera que contiene 150 piezas de 2 pulgadas en el espesor, 6 pulgadas en el ancho y 4 metros de largo?",
+    "o": ["4,65 (m³).", "4,32 (m³).", "4,03 (m³).", "3,87 (m³)."]
+  },
+  {
+    "id": "tmu-2021-44",
+    "y": 2021,
+    "n": 44,
+    "a": "caracteristicas-madera",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-44.webp"]
+  },
+  {
+    "id": "tmu-2021-45",
+    "y": 2021,
+    "n": 45,
+    "a": "diseno-planos",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-45.webp"],
+    "s": "Para la correcta visualización de un perfil de un marco de ventana de madera de dimensiones 45 x 65 mm, ¿a qué escala se debe representar el detalle en el plano?",
+    "o": ["Escala 1:200", "Escala 1:100", "Escala 1:50", "Escala 1:5"]
+  },
+  {
+    "id": "tmu-2021-46",
+    "y": 2021,
+    "n": 46,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-46.webp"]
+  },
+  {
+    "id": "tmu-2021-47",
+    "y": 2021,
+    "n": 47,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-47.webp"],
+    "s": "En un liceo, los y las estudiantes organizan una campaña de reciclaje. Frente a esto, los y las docentes deben explicarles cómo clasificar los residuos para su reciclaje de acuerdo con las normas de Clasificación de Residuos Sólidos Municipales (RSM, NCh 3322/2013).\n¿Cuál de las siguientes alternativas corresponde a una explicación correcta para la disposición de los residuos sólidos reciclables?",
+    "o": [
+      "Los residuos deben ser colocados en contenedores, diferenciados por colores según el tipo de residuo.",
+      "Los residuos deben acopiarse en bolsas plásticas para ser trasladados por el sistema de recolección municipal de basura.",
+      "Los residuos deben disponerse en dos tipos de contenedores, uno para residuos orgánicos y otro para residuos inorgánicos.",
+      "Los residuos deben disponerse fuera del establecimiento para evitar que sean fuente de contaminación para los estudiantes."
+    ]
+  },
+  {
+    "id": "tmu-2021-48",
+    "y": 2021,
+    "n": 48,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-48.webp"],
+    "s": "En la Guía de Educación Ambiental y Residuos del Ministerio del Medio Ambiente se ha establecido que, \"La jerarquía en el manejo de los residuos es una pirámide invertida que considera las siguientes cinco elecciones, que deben ocurrir en este orden: primero, la prevención en la generación de residuos; segundo, la valorización que contiene a la preparación para la reutilización; tercero, el reciclaje; cuarto, la valorización energética de los residuos, total o parcial; y quinto, su eliminación\".\nBasado en este principio los estudiantes de un liceo técnico profesional han presentado cuatro prácticas de manejo de residuos.\nSegún la pirámide invertida del manejo de residuos descrita en el contexto, ¿cuál de las siguientes prácticas presentadas por los estudiantes se ubica en la cima de la pirámide?",
+    "o": [
+      "Usar el gas generado por el compostaje para calentar el agua de la cafetería.",
+      "Implementar un banco de préstamo de textos escolares para todos los niveles.",
+      "Asociarse con el servicio técnico de la ciudad para reparar los equipos del liceo.",
+      "Generar un banco de materiales que sea compartido por todo el curso, en vez de que se haga por estudiante."
+    ]
+  },
+  {
+    "id": "tmu-2021-49",
+    "y": 2021,
+    "n": 49,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-49.webp"]
+  },
+  {
+    "id": "tmu-2021-50",
+    "y": 2021,
+    "n": 50,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-50.webp"]
+  },
+  {
+    "id": "tmu-2021-51",
+    "y": 2021,
+    "n": 51,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-51.webp"]
+  },
+  {
+    "id": "tmu-2021-52",
+    "y": 2021,
+    "n": 52,
+    "a": "sustentabilidad-tic",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-52.webp"]
+  },
+  {
+    "id": "tmu-2021-53",
+    "y": 2021,
+    "n": 53,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-53.webp"],
+    "s": "De acuerdo con las orientaciones para la gestión e implementación del currículum de la FDTP, ¿cuál es la primera tarea a realizar por los docentes para la apropiación del currículum?",
+    "o": [
+      "Ejecutar un diagnóstico escolar.",
+      "Efectuar una contextualización curricular.",
+      "Formalizar el proceso de gestión curricular.",
+      "Realizar un análisis comprensivo del currículum."
+    ]
+  },
+  {
+    "id": "tmu-2021-54",
+    "y": 2021,
+    "n": 54,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-54.webp"]
+  },
+  {
+    "id": "tmu-2021-55",
+    "y": 2021,
+    "n": 55,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-55.webp"],
+    "s": "Según lo establecido en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿en cuál de las siguientes acciones implementadas por un establecimiento se está aplicando el principio curricular de pertinencia?",
+    "o": [
+      "Priorización de la implementación de determinados módulos del programa siguiendo el PEI.",
+      "Organización de los módulos desde lo más introductorio a lo más cercano al mundo productivo.",
+      "Elaboración de un proyecto de articulación con un centro de formación técnica de nivel superior.",
+      "Análisis de la coherencia entre las demandas de los estudiantes y las necesidades del entorno productivo."
+    ]
+  },
+  {
+    "id": "tmu-2021-56",
+    "y": 2021,
+    "n": 56,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-56.webp"]
+  },
+  {
+    "id": "tmu-2021-57",
+    "y": 2021,
+    "n": 57,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-57.webp"],
+    "s": "Con relación a la estructura de los Aprendizajes Esperados, ¿cuál de los siguientes responde a un enfoque de competencia laboral?",
+    "o": [
+      "Generar ideas, soluciones o procesos innovadores que signifiquen un aporte a su contexto de trabajo.",
+      "Diseñar un proyecto de emprendimiento identificando oportunidades y aplicando las técnicas que permitan efectuar un aporte.",
+      "Comunicar en forma oral y escrita diferentes mensajes, con propósitos específicos a cada contexto sociolaboral y disciplinar.",
+      "Resolver situaciones problemáticas de la vida cotidiana y del mundo laboral, utilizando elementos técnicos y de conocimiento general."
+    ]
+  },
+  {
+    "id": "tmu-2021-58",
+    "y": 2021,
+    "n": 58,
+    "a": "ensenanza",
+    "m": "i",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-58.webp"]
+  },
+  {
+    "id": "tmu-2021-59",
+    "y": 2021,
+    "n": 59,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-59.webp"],
+    "s": "Un liceo que imparte distintas especialidades de EMTP, decide realizar consultas al sector productivo local y regional para contextualizar los objetivos de aprendizaje que se plantean en las Bases Curriculares.\nRespecto de la contextualización, ¿cuál es la información que puede aportar el sector productivo en estas consultas?",
+    "o": [
+      "Sobre los recursos de enseñanza que ofrece el entorno productivo del establecimiento.",
+      "Sobre las habilidades que deben desarrollar los estudiantes para ingresar a trabajar en una empresa local.",
+      "Sobre los desafíos que enfrenta la comunidad y a los que los estudiantes pueden aportar con sus conocimientos.",
+      "Sobre el equipamiento que requiere el establecimiento para desarrollar sus procesos de enseñanza aprendizaje."
+    ]
+  },
+  {
+    "id": "tmu-2021-60",
+    "y": 2021,
+    "n": 60,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-60.webp"],
+    "s": "Según las sugerencias establecidas en el documento Orientaciones para la gestión e implementación del currículum de la EMTP, ¿cuál de las siguientes acciones forma parte del análisis didáctico de los módulos?",
+    "o": [
+      "Seleccionar los objetivos genéricos que se vinculan con los aprendizajes esperados a trabajar.",
+      "Identificar actividades de aprendizaje que se vinculen con el desarrollo de los contenidos a trabajar.",
+      "Analizar el vínculo entre los aprendizajes esperados y los objetivos de aprendizaje a los que refieren.",
+      "Identificar los elementos de las competencias incluidos en el aprendizaje esperado y sus criterios de evaluación."
+    ]
+  },
+  {
+    "id": "tmu-2024-01",
+    "y": 2024,
+    "n": 1,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-01.webp"],
+    "s": "Durante una clase sobre sustentabilidad en la industria maderera, un docente explica el uso eficiente de materias primas a través de diversos ejemplos que ilustran la utilización de desechos de la industria para elaborar otros materiales de construcción.\n¿Cuál de los siguientes ejemplos corresponde a un uso sustentable de desechos para la creación de nuevos productos?",
+    "o": [
+      "Transformar el aserrín de madera en tableros terciados.",
+      "Transformar las hojuelas de madera en tableros de OSB.",
+      "Transformar los despuntes de madera en tableros de OSB.",
+      "Transformar las astillas de madera en combustible, como los pellets de madera."
+    ]
+  },
+  {
+    "id": "tmu-2024-02",
+    "y": 2024,
+    "n": 2,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-02.webp"],
+    "s": "En el taller de muebles de un liceo hay mucha polución en el aire, resultante de los procesos productivos. El docente conversa con sus estudiantes sobre las buenas prácticas en relación a este problema.\n¿Cuál de las siguientes medidas puede comentar el docente con sus estudiantes, en tanto su implementación permitiría bajar la cantidad de polvo en suspensión y se ajusta a la normativa vigente?",
+    "o": [
+      "Sistema de extracción que provee aberturas distribuidas en el taller, que permitan la entrada de aire frío en reemplazo del extraído, a una velocidad que exceda un metro por segundo.",
+      "Sistema de ventilación que provee aberturas solo en los accesos al taller, que permitan la entrada de aire frío en reemplazo del extraído, a una velocidad que exceda un metro por minuto.",
+      "Sistema de ventilación que provee aberturas distribuidas en el taller, que permitan la entrada de aire fresco en reemplazo del extraído, a una velocidad que no exceda de un metro por segundo.",
+      "Sistema de extracción que provee aberturas solo en las salidas del taller, que permitan la entrada de aire fresco en reemplazo del extraído, a una velocidad que no exceda de un metro por minuto."
+    ]
+  },
+  {
+    "id": "tmu-2024-03",
+    "y": 2024,
+    "n": 3,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-03.webp"],
+    "s": "Durante un taller de fabricación de muebles se genera una gran cantidad de excedentes y desechos, tanto de madera como plásticos y metálicos. La profesora utiliza este hecho para trabajar con sus estudiantes el manejo responsable y sustentable de los desechos generados en estas actividades productivas.\nConsiderando lo anterior, ¿qué medida de disposición de desechos permite a la profesora ejemplificar el manejo sustentable de estos?",
+    "o": [
+      "Acumular los desechos junto con los escombros y disponer de ellos en conjunto.",
+      "Separar los desechos según tamaño y disponer de ellos con una empresa certificada.",
+      "Separar los desechos según materialidad y disponer de ellos con una empresa certificada.",
+      "Juntar los desechos con los materiales reciclables en un mismo contenedor y disponer de ellos con una empresa certificada."
+    ]
+  },
+  {
+    "id": "tmu-2024-04",
+    "y": 2024,
+    "n": 4,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-04.webp"],
+    "s": "Durante un taller de control de calidad de madera, un docente observa que sus alumnos no saben cómo determinar el contenido de humedad de distintos elementos, por lo que decide al final de la clase indicarles la normativa correspondiente para que sus alumnos la estudien antes del siguiente taller.\n¿Cuál normativa debe referir el docente a sus estudiantes?",
+    "o": ["NCh 176.", "NCh 819.", "NCh 1207.", "NCh 2148."]
+  },
+  {
+    "id": "tmu-2024-05",
+    "y": 2024,
+    "n": 5,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-05.webp"],
+    "s": "Un docente realiza una actividad para un taller de fabricación de muebles que ayude a sus estudiantes a desarrollar sus habilidades de trabajo en equipo.\n¿Cuál de las siguientes actividades permite desarrollar estas habilidades?",
+    "o": [
+      "Realizar la fabricación en serie de un grupo de muebles.",
+      "Revisar protocolo de recepción a una serie de muebles del taller.",
+      "Cuantificar la cantidad de madera disponible para la realización del taller.",
+      "Dimensionar el material necesario para construir una serie de muebles a partir de una planimetría."
+    ]
+  },
+  {
+    "id": "tmu-2024-06",
+    "y": 2024,
+    "n": 6,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-06.webp"],
+    "s": "Un docente realizará una demostración práctica de un software que permita dibujar en 2D y al mismo tiempo proyectar en 3D de manera automática, con el objetivo de visualizar distintas vistas de un mismo mueble.\n¿Cuál de los siguientes softwares permite al docente cumplir con el objetivo de su demostración?",
+    "o": ["Revit.", "AutoCAD.", "Adobe Illustrator.", "Adobe Photoshop."]
+  },
+  {
+    "id": "tmu-2024-07",
+    "y": 2024,
+    "n": 7,
+    "a": "sustentabilidad-tic",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-07.webp"],
+    "s": "Un profesor, durante una clase de desarrollo de proyectos, solicita a sus alumnos elaborar el presupuesto de confección e instalación de 15 mobiliarios en un edificio. La actividad es grupal y requiere de una plataforma para editar el archivo en línea simultáneamente.\n¿Qué herramienta tecnológica permite a los estudiantes desarrollar la actividad planteada?",
+    "o": ["Dropbox.", "Google Drive.", "Microsoft Word.", "Microsoft Excel."]
+  },
+  {
+    "id": "tmu-2024-08",
+    "y": 2024,
+    "n": 8,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-08.webp"],
+    "s": "Un profesor requiere ajustar la planificación del módulo que impartió el periodo anterior, de acuerdo con las características del grupo curso al que dictará el módulo próximamente.\nSegún el currículum nacional y sus directrices para el ajuste de programas, ¿qué aspectos debe considerar de manera prioritaria para realizar los ajustes a la planificación?",
+    "o": [
+      "Los recursos e instalaciones disponibles.",
+      "Los objetivos de aprendizaje específicos y transversales.",
+      "El proyecto educativo institucional y perfil de egreso de la especialidad.",
+      "Las características personales, emocionales y sociales de los estudiantes."
+    ]
+  },
+  {
+    "id": "tmu-2024-09",
+    "y": 2024,
+    "n": 9,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-09.webp"],
+    "s": "Un profesor, antes de iniciar una unidad sobre armado de muebles y estructuras de madera, debe asegurarse de que sus estudiantes hayan adquirido los conocimientos y habilidades previos necesarios para enfrentar estas actividades.\n¿Qué aprendizajes previos es necesario que los estudiantes hayan adquirido para abordar la nueva unidad?",
+    "o": [
+      "Lee diseños, planos y especificaciones técnicas de muebles y elementos de carpintería, de acuerdo con principios de dibujo técnico.",
+      "Realiza control de calidad a los procesos de fabricación de muebles y elementos de carpintería, de acuerdo con los estándares definidos en la información técnica del producto.",
+      "Cuantifica la existencia de insumos que se utilizan en la construcción de muebles y elementos de carpintería, de acuerdo con indicaciones del software de control y bitácora de trabajo.",
+      "Organiza la secuencia de operaciones para los procesos de instalación de muebles y elementos de carpintería, de acuerdo con planos de instalación y especificaciones técnicas del producto."
+    ]
+  },
+  {
+    "id": "tmu-2024-10",
+    "y": 2024,
+    "n": 10,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-10.webp"],
+    "s": "Un docente abordará el contenido de cubicación de materiales para la construcción de muebles.\n¿Cuál de las siguientes habilidades y contenidos es indispensable que manejen los estudiantes antes de abordar este contenido?",
+    "o": [
+      "Identificar las secuencias de operaciones para el armado de componentes de muebles y elementos de carpintería.",
+      "Identificar los insumos necesarios para la construcción de muebles y elementos de carpintería, a partir de planos y especificaciones técnicas.",
+      "Identificar la secuencia de operaciones para elaborar piezas y componentes de muebles y elementos de carpintería, de acuerdo a órdenes de fabricación.",
+      "Identificar procedimientos para la rectificación de superficies de madera natural mediante procedimiento manual o con máquinas, de acuerdo a estándares de control de calidad."
+    ]
+  },
+  {
+    "id": "tmu-2024-11",
+    "y": 2024,
+    "n": 11,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-11.webp"],
+    "s": "Antes de iniciar la primera clase sobre cubicación, una profesora entrega una actividad de activación de conocimientos en la que sus estudiantes deben analizar la planimetría de un ropero.\n¿Qué instrucción debe entregar la docente para enfocar la ejercitación de habilidades necesarias para introducir a los estudiantes a la cubicación?",
+    "o": [
+      "Identificar los insumos necesarios para la fabricación del mueble.",
+      "Identificar la mano de obra necesaria para la fabricación del mueble.",
+      "Identificar las dimensiones de las distintas piezas para la fabricación del mueble.",
+      "Identificar las características de los materiales utilizados para fabricar el mueble."
+    ]
+  },
+  {
+    "id": "tmu-2024-12",
+    "y": 2024,
+    "n": 12,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-12.webp"],
+    "s": "Un docente está planificando una clase cuyo aprendizaje esperado es que los estudiantes cubiquen los insumos necesarios para la fabricación de un escritorio. Previamente, necesita activar determinados conocimientos para lograr el objetivo de la clase.\n¿Cuál de las siguientes actividades permite a los estudiantes activar los aprendizajes previos necesarios para abordar el nuevo contenido?",
+    "o": [
+      "Solicitar a los alumnos que identifiquen las herramientas que se utilizarán, según los planos y las especificaciones técnicas.",
+      "Solicitar a los alumnos que identifiquen las piezas y los materiales que se utilizarán, considerando los planos y las especificaciones técnicas.",
+      "Solicitar a los alumnos que identifiquen las piezas constitutivas del mueble considerando las especificaciones técnicas y que realicen un croquis aplicando los principios del dibujo técnico.",
+      "Solicitar a los alumnos que identifiquen los materiales que se utilizarán, según las especificaciones técnicas, e investiguen la cantidad y el formato en que se comercializa el mueble."
+    ]
+  },
+  {
+    "id": "tmu-2024-13",
+    "y": 2024,
+    "n": 13,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-13.webp"],
+    "s": "Un profesor, en una clase de dibujo técnico para el diseño de muebles, está explicando los conceptos de vistas y perspectivas. Al cabo de unos minutos, detecta que los estudiantes logran comprender el concepto de eje y su uso en la construcción de perspectivas, pero no así la diferencia entre las perspectivas isométrica y caballera.\n¿Cuál de las siguientes explicaciones del docente permite mejorar la distinción entre estos conceptos?",
+    "o": [
+      "Las perspectivas isométrica y caballera permiten realizar una representación bidimensional de una estructura tridimensional, posibilitando analizar un mueble pieza por pieza.",
+      "Si bien ambas perspectivas permiten una representación fiel del mueble, la isométrica no necesita coeficientes de reducción, mientras que la caballera necesita un coeficiente de reducción en el eje Y.",
+      "Las perspectivas isométrica y caballera permiten una representación fiel del mueble, pero ambas necesitan coeficientes de reducción para su correcta construcción: la isométrica, en los ejes X e Y; y la caballera, en el eje Z.",
+      "La perspectiva isométrica utiliza un sistema de proyecciones oblicuas, mientras que la caballera emplea un sistema de proyecciones axonométrico. Ambos sistemas permiten una representación fiel del mueble, aunque sin posibilidad de ser reducidos correctamente."
+    ]
+  },
+  {
+    "id": "tmu-2024-14",
+    "y": 2024,
+    "n": 14,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-14.webp"],
+    "s": "Un docente, durante una actividad de cubicación de materiales para la fabricación de muebles, identifica que muchos de sus alumnos presentan problemas en la conversión de unidades del sistema imperial al sistema métrico.\n¿Cuál de las siguientes estrategias permite al docente hacer frente al problema observado en sus estudiantes?",
+    "o": [
+      "Explicar, a través de un ejemplo práctico, el concepto de volumen y la conversión de medidas de cm3 a m3.",
+      "Entregar una guía de ejercitación de cubicación en la que se presente el resultado final correcto y se evalúe el desarrollo del cálculo para llegar a él.",
+      "Indicar en pulgadas el volumen de madera necesario para construir un mueble, y realizar preguntas que permitan deducir cómo se llega a ese resultado.",
+      "Realizar una demostración práctica, indicando el procedimiento para realizar conversiones, y luego los estudiantes realizan ejercicios de aplicación práctica."
+    ]
+  },
+  {
+    "id": "tmu-2024-15",
+    "y": 2024,
+    "n": 15,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-15.webp"],
+    "s": "Un profesor requiere medir el conocimiento que tiene cada uno de los estudiantes respecto de la normativa de seguridad y acopio en una bodega de almacenamiento de insumos madereros y no madereros. En particular, verificar si reconocen la simbología asociada a la peligrosidad de los insumos, si identifican los elementos de protección personal y si logran identificar los criterios de almacenamiento de sustancias peligrosas según la normativa vigente.\n¿Cuál de las siguientes instancias de evaluación es adecuada y suficiente para evaluar estos conocimientos?",
+    "o": [
+      "Análisis de un caso de accidente laboral producto de la incorrecta manipulación de insumos peligrosos; se evalúa con una rúbrica.",
+      "Prueba de selección múltiple, con preguntas sobre simbología, normativa de seguridad y elementos de protección personal; se evalúa con una pauta de corrección.",
+      "Actividad de taller en la cual los estudiantes deben clasificar materiales peligrosos utilizando elementos de protección personal adecuados; se evalúa con una escala de valoración.",
+      "Presentaciones grupales, en las que cada grupo debe explicar el protocolo de seguridad y almacenaje para distintos tipos de insumos madereros y no madereros; se evalúa con una rúbrica."
+    ]
+  },
+  {
+    "id": "tmu-2024-16",
+    "y": 2024,
+    "n": 16,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-16.webp"],
+    "s": "Para el término de una unidad de terminaciones, un profesor requiere evaluar el trabajo de sus estudiantes en relación con la calidad de la preparación de superficies y aplicación de distintos productos sobre muebles fabricados con madera nativa. El instrumento debe ser capaz de identificar los niveles de desempeño de los estudiantes en la ejecución de distintos aspectos del procedimiento, con el fin de retroalimentarlos con información detallada sobre su tarea.\n¿Cuál de los siguientes instrumentos permite al profesor cumplir con el propósito de su evaluación?",
+    "o": ["Rúbrica.", "Lista de cotejo.", "Escala de valoración.", "Prueba escrita."]
+  },
+  {
+    "id": "tmu-2024-17",
+    "y": 2024,
+    "n": 17,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-17.webp"],
+    "s": "Un profesor realiza una actividad en clases, para la cual entrega a los estudiantes el plano de una mesa de madera. Con este documento deben calcular la cantidad de madera que se utilizará en su fabricación y las piezas que corresponderá construir. El profesor evaluará esta actividad con una lista de cotejo.\n¿Cuál de los siguientes indicadores debe incluir el profesor en su evaluación?",
+    "o": [
+      "Calcula el rendimiento de los materiales que se usarán para la construcción del mueble.",
+      "Identifica las herramientas que se utilizarán en la fabricación del mueble.",
+      "Prepara las superficies que requieren un acabado específico, dejando el espacio adecuado para realizar las instalaciones.",
+      "Traza el espacio que ocupa el mueble considerando las especificaciones del plano."
+    ]
+  },
+  {
+    "id": "tmu-2024-18",
+    "y": 2024,
+    "n": 18,
+    "a": "ensenanza",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-18.webp"],
+    "s": "Un profesor está realizando una evaluación práctica en un taller sobre terminaciones en muebles de madera natural, particularmente el sellado, teñido y lacado de una mesa. Al acercarse al espacio de trabajo de uno de sus estudiantes, observa que está aplicando una laca incolora directamente sobre la madera teñida, y el sellante solo sobre los cantos. Al ser consultado sobre esto, el estudiante responde: “Decidí no aplicar el sellante en toda la superficie, ya que primero probé el teñido en un trozo de madera que no ocuparé en el mueble y vi que para que el color quede parejo debía realizar este procedimiento”. Al revisar el trozo de madera al que se refiere el estudiante, se da cuenta de que tanto el sellante como el barniz están secos, con un color parejo en canto y superficie.\nCon respecto al caso relatado, ¿qué se puede concluir del aprendizaje del estudiante?",
+    "o": [
+      "El estudiante tiene un buen manejo de los procedimientos de sellado y teñido, ya que aplica bien los criterios para lograr una terminación homogénea.",
+      "El estudiante tiene un buen manejo de los procedimientos de sellado y teñido, ya que logra una terminación homogénea aún aplicando incorrectamente los criterios de aplicación.",
+      "El estudiante tiene un buen manejo del procedimiento de teñido pero no de sellado, ya que si bien logra un color parejo, la falta de sellante pone en riesgo la integridad del mueble.",
+      "El estudiante tiene un mal manejo de los procedimientos de teñido y sellado, ya que no sigue los procedimientos correctos para aplicar las distintas capas de estas terminaciones."
+    ]
+  },
+  {
+    "id": "tmu-2024-19",
+    "y": 2024,
+    "n": 19,
+    "a": "logistica-abastecimiento",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-19.webp"],
+    "s": "Para recepcionar correctamente los materiales que llegan a una bodega, ¿qué documentación debe entregar el transportista?",
+    "o": [
+      "Requerimiento.",
+      "Guía de despacho.",
+      "Orden de compra y requerimiento.",
+      "Factura de compra y guía de despacho."
+    ]
+  },
+  {
+    "id": "tmu-2024-20",
+    "y": 2024,
+    "n": 20,
+    "a": "logistica-abastecimiento",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-20.webp"],
+    "s": "Según el DS 78 y la Asociación Chilena de Seguridad, ¿cómo deben almacenarse lacas y barnices?",
+    "o": [
+      "En una bodega en común con estanterías.",
+      "Almacenados en la bodega, en el centro de esta sobre pallets.",
+      "Dentro de la bodega, en una estantería separada de los demás productos.",
+      "En una bodega que tiene por lo menos un muro divisorio común y estanterías."
+    ]
+  },
+  {
+    "id": "tmu-2024-21",
+    "y": 2024,
+    "n": 21,
+    "a": "logistica-abastecimiento",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-21.webp"]
+  },
+  {
+    "id": "tmu-2024-22",
+    "y": 2024,
+    "n": 22,
+    "a": "logistica-abastecimiento",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-22.webp"],
+    "s": "Para que una madera aserrada se mantenga estable y sin deformaciones, según la CORMA, ¿en qué condiciones debe estar almacenada dentro de una bodega?",
+    "o": [
+      "En espacio abierto con techo sobre listones.",
+      "En una bodega cerrada con estanterías y semi-ventilada.",
+      "En una bodega cerrada y ventilada, sobre una superficie plana y apoyada sobre un soporte-base.",
+      "En un espacio abierto con techo, apoyada sobre un soporte-base, con altura variable y horizontal."
+    ]
+  },
+  {
+    "id": "tmu-2024-23",
+    "y": 2024,
+    "n": 23,
+    "a": "logistica-abastecimiento",
+    "m": "t",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-23.webp"],
+    "s": "Según la CORMA, al recibir un despacho de madera cepillada secada en horno, ¿cuánto es el porcentaje de humedad promedio que debe tener para recepcionarlo correctamente?",
+    "o": ["12% de humedad.", "18% de humedad.", "25% de humedad.", "35% de humedad."]
+  },
+  {
+    "id": "tmu-2024-24",
+    "y": 2024,
+    "n": 24,
+    "a": "caracteristicas-madera",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-24.webp"],
+    "pre": "Observe la siguiente imagen:",
+    "s": "¿Qué tipo de ensayo se está aplicando al trozo de madera de la imagen anterior?",
+    "o": [
+      "Ensayo al pandeo.",
+      "Ensayo a la flexión.",
+      "Ensayo a la compresión.",
+      "Ensayo a la flexotracción."
+    ],
+    "ie": ["/ecep/eb-muebles-terminaciones-madera-tp/f/2024-24.webp"]
+  },
+  {
+    "id": "tmu-2024-25",
+    "y": 2024,
+    "n": 25,
+    "a": "logistica-abastecimiento",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-25.webp"],
+    "pre": "Observe la siguiente imagen:",
+    "s": "Para que la orden de compra anterior cumpla con los estándares mínimos de calidad, ¿qué dato falta incluir?",
+    "o": [
+      "Número de orden.",
+      "RUT de la empresa.",
+      "Rubro de la empresa.",
+      "Nombre de los materiales."
+    ],
+    "ie": ["/ecep/eb-muebles-terminaciones-madera-tp/f/2024-25.webp"]
+  },
+  {
+    "id": "tmu-2024-26",
+    "y": 2024,
+    "n": 26,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-26.webp"],
+    "s": "Según el sistema usado en Chile, ¿cuál de las siguientes unidades de medida es utilizada para la comercialización de la madera natural?",
+    "o": ["Pie.", "Metro.", "Pulgada.", "Milímetro."]
+  },
+  {
+    "id": "tmu-2024-27",
+    "y": 2024,
+    "n": 27,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-27.webp"],
+    "s": "¿Qué fenómeno genera una disminución de dimensión en la madera debido a la pérdida de humedad bajo el punto de saturación de las fibras?",
+    "o": ["Tracción.", "Histéresis.", "Contracción.", "Hinchamiento."]
+  },
+  {
+    "id": "tmu-2024-28",
+    "y": 2024,
+    "n": 28,
+    "a": "caracteristicas-madera",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-28.webp"],
+    "s": "Al utilizar un instrumento para medir el contenido de humedad en maderas aserradas de bajo espesor (menor a 2 cm) secadas en horno, ¿qué procedimiento se debe realizar para tomar la muestra?",
+    "o": [
+      "Tomar la muestra de una pieza de madera levantada, colocándola en el suelo.",
+      "Tomar la muestra de una pieza de madera levantada, colocándola en voladizo.",
+      "Tomar la muestra directamente sobre el paquete de madera, colocándolo sobre radier.",
+      "Tomar la muestra directamente sobre el paquete de madera, colocándolo en terreno natural."
+    ]
+  },
+  {
+    "id": "tmu-2024-29",
+    "y": 2024,
+    "n": 29,
+    "a": "diseno-planos",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-29.webp"],
+    "pre": "Observe las siguientes vistas de un mueble:",
+    "s": "¿Cuánto miden los costados de este mueble?",
+    "o": ["2,03 m x 0,60 m", "204 cm x 55 cm", "1,93 m x 0,55 m", "240 cm x 60 cm"],
+    "ie": ["/ecep/eb-muebles-terminaciones-madera-tp/f/2024-29.webp"]
+  },
+  {
+    "id": "tmu-2024-30",
+    "y": 2024,
+    "n": 30,
+    "a": "diseno-planos",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-30.webp"],
+    "pre": "Observe la siguiente imagen:",
+    "s": "¿Qué vista se representa en la imagen anterior?",
+    "o": ["Vista inferior.", "Vista en planta.", "Elevación lateral.", "Elevación frontal."],
+    "ie": ["/ecep/eb-muebles-terminaciones-madera-tp/f/2024-30.webp"]
+  },
+  {
+    "id": "tmu-2024-31",
+    "y": 2024,
+    "n": 31,
+    "a": "diseno-planos",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-31.webp"],
+    "s": "¿Qué tipo de trazo se utiliza para expresar un corte en un plano arquitectónico visto de planta?",
+    "o": [
+      "Línea gruesa de trazos y puntos en toda la extensión.",
+      "Línea fina de trazos y gruesa en los cambios de dirección.",
+      "Línea fina de trazos y puntos, gruesa en los extremos y en los cambios de dirección.",
+      "Línea gruesa de trazos y puntos, fina en los extremos y en los cambios de dirección."
+    ]
+  },
+  {
+    "id": "tmu-2024-32",
+    "y": 2024,
+    "n": 32,
+    "a": "produccion-instalacion",
+    "m": "i",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-32.webp"]
+  },
+  {
+    "id": "tmu-2024-33",
+    "y": 2024,
+    "n": 33,
+    "a": "diseno-planos",
+    "m": "h",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-33.webp"],
+    "pre": "Observe la siguiente imagen:",
+    "s": "Al medir con un escalímetro, se determina que la altura del mueble es de 5,8 cm representados en el plano. ¿Cuál es el factor de escala utilizado en el dibujo?",
+    "o": ["1:25", "1:50", "1:75", "1:100"],
+    "ie": ["/ecep/eb-muebles-terminaciones-madera-tp/f/2024-33.webp"]
+  },
+  {
+    "id": "tmu-2024-34",
+    "y": 2024,
+    "n": 34,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-34.webp"],
+    "s": "Para la instalación de un mueble de cocina hecho con madera reconstituida, es necesario agregarle un zócalo. ¿Qué material es recomendable utilizar para este procedimiento?",
+    "o": [
+      "Un producto que tenga alta resistencia al fuego.",
+      "Un producto que tenga alta resistencia a la humedad.",
+      "El mismo producto utilizado en la estructura del mueble.",
+      "Un producto resistente a la tracción y revestido con melamina."
+    ]
+  },
+  {
+    "id": "tmu-2024-35",
+    "y": 2024,
+    "n": 35,
+    "a": "produccion-instalacion",
+    "m": "h",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-35.webp"],
+    "pre": "Observe la siguiente imagen:",
+    "s": "¿Cómo se denomina a esta bisagra utilizada en la fabricación de muebles?",
+    "o": [
+      "Bisagra de libro.",
+      "Bisagra con alas.",
+      "Bisagra doble acción.",
+      "Bisagra de retén recta."
+    ],
+    "ie": ["/ecep/eb-muebles-terminaciones-madera-tp/f/2024-35.webp"]
+  },
+  {
+    "id": "tmu-2024-36",
+    "y": 2024,
+    "n": 36,
+    "a": "produccion-instalacion",
+    "m": "h",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-36.webp"],
+    "pre": "Observe la siguiente imagen:",
+    "s": "¿Cómo se denomina la pieza marcada con una estrella?",
+    "o": ["Base.", "Repisa.", "Zócalo.", "Trasera."],
+    "ie": ["/ecep/eb-muebles-terminaciones-madera-tp/f/2024-36.webp"]
+  },
+  {
+    "id": "tmu-2024-37",
+    "y": 2024,
+    "n": 37,
+    "a": "diseno-planos",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-37.webp"],
+    "s": "A un taller de producción llega una solicitud de fabricación de un módulo base para una cocina. Las medidas solicitadas son 60 cm de ancho, 90 cm de alto y profundidad estándar. Según la CORMA, ¿cuál es la profundidad estándar para este módulo?",
+    "o": ["30 cm.", "45 cm.", "50 cm.", "60 cm."]
+  },
+  {
+    "id": "tmu-2024-38",
+    "y": 2024,
+    "n": 38,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-38.webp"],
+    "s": "¿Cuál de las siguientes herramientas eléctricas permite realizar una moldura de madera?",
+    "o": ["Dremel.", "Fresadora.", "Pulidora eléctrica.", "Sierra ingleteadora."]
+  },
+  {
+    "id": "tmu-2024-39",
+    "y": 2024,
+    "n": 39,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-39.webp"],
+    "s": "Al utilizar un banco de sierra circular, ¿qué elementos de protección personal es necesario equipar antes del uso?",
+    "o": [
+      "Coleto, guantes, protector ocular, respirador.",
+      "Guantes, protectores auditivo y facial, respirador.",
+      "Máscara para polvo, coleto, protectores auditivo y ocular.",
+      "Guantes, máscara para polvo, protectores auditivo y ocular."
+    ]
+  },
+  {
+    "id": "tmu-2024-40",
+    "y": 2024,
+    "n": 40,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-40.webp"],
+    "s": "Se necesita fabricar un velador en el cual la apertura de su cajón superior sea completa.\n¿Cuál de las siguientes herrajerías se debe instalar en el cajón de este velador?",
+    "o": [
+      "Corredera estándar.",
+      "Bisagra ángulo ciego.",
+      "Corredera telescópica.",
+      "Bisagra clip cierre suave."
+    ]
+  },
+  {
+    "id": "tmu-2024-41",
+    "y": 2024,
+    "n": 41,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-41.webp"],
+    "s": "Para la instalación de puertas en una fabricación de muebles en serie, las bisagras de retén, una vez instaladas, deben quedar dentro de los costados, base y cubierta. Para cumplir con los estándares de calidad exigidos, la posición de las bisagras debe permitir el ajuste de la posición de la puerta, su apertura en 90◦y que, una vez abierta, se cierre sola.\n¿Qué tipo de bisagra cumple con los requerimientos planteados?",
+    "o": [
+      "Bisagra recta.",
+      "Bisagra lateral.",
+      "Bisagra curva interior.",
+      "Bisagra semicurva o central."
+    ]
+  },
+  {
+    "id": "tmu-2024-42",
+    "y": 2024,
+    "n": 42,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-42.webp"],
+    "s": "Al instalar un mueble de cocina con puertas sobre algún artefacto como horno o microondas, según la CORMA, ¿qué recomendación se debe considerar para una adecuada instalación?",
+    "o": [
+      "Dejar 5 cm sobre el artefacto.",
+      "Dejar un espacio suficiente para introducir la mano.",
+      "Dejar que se deslice la puerta sin importar la separación.",
+      "Dejar espacio suficiente para que entre una herramienta."
+    ]
+  },
+  {
+    "id": "tmu-2024-43",
+    "y": 2024,
+    "n": 43,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-43.webp"],
+    "s": "Tras terminar de armar una mesa de centro, un operario debe asegurarse de que la horizontalidad de la base sea adecuada.\n¿Qué herramienta permite realizar este procedimiento?",
+    "o": ["Plomo.", "Escuadra.", "Nivel burbuja.", "Pie de metro."]
+  },
+  {
+    "id": "tmu-2024-44",
+    "y": 2024,
+    "n": 44,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-44.webp"],
+    "s": "Se requiere confeccionar una repisa para una casa en remodelación con melamina de 18 mm, de colores peral y negro. Se trata de una obra in situ, y la ejecución está estimada en tres días corridos. El servicio de dimensionado no se encuentra disponible y una de las indicaciones es que debe ser un trabajo limpio.\n¿Cuál de las siguientes herramientas se debe utilizar para realizar el dimensionado de las piezas generando terminaciones finas sin desastillar?",
+    "o": ["Una caladora.", "Una sierra circular.", "Un serrucho costilla.", "Un serrucho de punta."]
+  },
+  {
+    "id": "tmu-2024-45",
+    "y": 2024,
+    "n": 45,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-45.webp"],
+    "s": "Si el espesor de la madera no está bien ajustado a un mueble, ¿qué herramienta eléctrica permite rebajarlo?",
+    "o": ["Torno.", "Fresadora.", "Sierra inglete.", "Cepillo eléctrico."]
+  },
+  {
+    "id": "tmu-2024-46",
+    "y": 2024,
+    "n": 46,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-46.webp"],
+    "s": "Para la restauración de un juego de sillas de comedor, un cliente ha solicitado que los muebles tengan una terminación apta para exterior. Además, no quiere que se note el tipo de madera utilizada y que el tiempo de secado sea rápido y sin olores.\n¿Cuál de los siguientes productos es más adecuado para esta terminación?",
+    "o": ["Barniz incoloro.", "Esmalte al agua.", "Laca poliuretana.", "Esmalte sintético."]
+  },
+  {
+    "id": "tmu-2024-47",
+    "y": 2024,
+    "n": 47,
+    "a": "produccion-instalacion",
+    "m": "i",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-47.webp"]
+  },
+  {
+    "id": "tmu-2024-48",
+    "y": 2024,
+    "n": 48,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-48.webp"],
+    "s": "Un cliente ha solicitado la fabricación de una cómoda de madera que tenga una terminación envejecida, para lo cual se realizará el siguiente procedimiento:\n1. Aplicación de tinta.\n2. Aplicación de sellador.\n3. Pulir y suavizar.\n4. Aplicación de laca para madera.\nPara que el mueble tenga la terminación requerida por el cliente, ¿qué modificación hay que realizar al procedimiento anterior?",
+    "o": [
+      "Eliminar paso 3.",
+      "Paso 2 cambiar por patina blanca.",
+      "Primero realizar paso 3 y luego paso 2.",
+      "Agregar raspado de superficie entre paso 2 y paso 3."
+    ]
+  },
+  {
+    "id": "tmu-2024-49",
+    "y": 2024,
+    "n": 49,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-49.webp"],
+    "s": "Se necesita medir una perforación en la puerta de un clóset para instalar el tirador. ¿Cuál de las siguientes herramientas es más adecuada para realizar esta medición?",
+    "o": ["Odómetro.", "Flexómetro.", "Pie de metro.", "Regla graduada."]
+  },
+  {
+    "id": "tmu-2024-50",
+    "y": 2024,
+    "n": 50,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-50.webp"],
+    "s": "Se necesita realizar cortes en molduras con un ángulo 45◦, con la ayuda de una caja ingleteadora.\n¿Qué tipo de serrucho es el complemento adecuado de esta herramienta manual?",
+    "o": [
+      "Serrucho aguja.",
+      "Serrucho universal.",
+      "Serrucho de costilla.",
+      "Serrucho para contrachapado."
+    ]
+  },
+  {
+    "id": "tmu-2024-51",
+    "y": 2024,
+    "n": 51,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-51.webp"],
+    "s": "Para empalmar dos piezas de madera en la estructura de un mueble, ¿qué herramienta se debe utilizar para demarcar los trazos de corte?",
+    "o": ["Una regla.", "Un compás.", "Un tizador.", "Una escuadra recta."]
+  },
+  {
+    "id": "tmu-2024-52",
+    "y": 2024,
+    "n": 52,
+    "a": "produccion-instalacion",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-52.webp"],
+    "pre": "Observe la siguiente imagen:",
+    "s": "¿Cómo se denomina la herramienta representada en la imagen anterior?",
+    "o": ["Taladro.", "Rotomartillo.", "Taladro angular.", "Esmeril angular."],
+    "ie": ["/ecep/eb-muebles-terminaciones-madera-tp/f/2024-52.webp"]
+  },
+  {
+    "id": "tmu-2024-53",
+    "y": 2024,
+    "n": 53,
+    "a": "produccion-instalacion",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-53.webp"]
+  },
+  {
+    "id": "tmu-2024-54",
+    "y": 2024,
+    "n": 54,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-54.webp"],
+    "s": "En un taller de trabajo con madera se está utilizando una sierra circular. Después de un tiempo de uso, comienza a bajar la velocidad de la hoja de corte producto de un sobrecalentamiento. Luego de apagar la herramienta y esperar a que se enfríe, ¿cómo se debe proceder frente a esta situación?",
+    "o": [
+      "Se debe reemplazar el disco de corte.",
+      "Se debe apretar correctamente la tuerca de la hoja.",
+      "Se deben revisar y limpiar las ranuras de ventilación.",
+      "Se debe revisar el apriete de la perilla de ajuste del bisel."
+    ]
+  },
+  {
+    "id": "tmu-2024-55",
+    "y": 2024,
+    "n": 55,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-55.webp"],
+    "s": "Durante la instalación de un mueble fijado a la pared, el taladro pierde fuerza. Tras la inspección, se observa que una de las escobillas de carbón está muy desgastada, y la otra había sido reemplazada previamente.\n¿Qué acción corresponde realizar en este caso?",
+    "o": [
+      "Eliminar ambas escobillas de carbón.",
+      "Reemplazar ambas escobillas de carbón.",
+      "Cambiar de posición las escobillas de carbón.",
+      "Reemplazar la escobilla de carbón desgastada."
+    ]
+  },
+  {
+    "id": "tmu-2024-56",
+    "y": 2024,
+    "n": 56,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 3,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-56.webp"],
+    "s": "Como proceso de mantención de una ingleteadora se necesita hacer el cambio de la hoja de la sierra, para lo cual se recomienda el siguiente procedimiento:\n1. Coloque la herramienta eléctrica en la posición de trabajo.\n2. Quite el tornillo y retire la caperuza protectora pendular hacia atrás.\n3. Suelte el perno de la hoja con la llave correspondiente, girando en sentido del reloj.\n4. Retire la brida de sujeción.\n5. Retire la hoja de sierra del eje de la herramienta.\n6. Coloque una hoja de sierra nueva, vuelva a poner la brida y el perno.\nPara que la mantención se haga correctamente, ¿qué modificación hay que realizar al procedimiento anterior?",
+    "o": [
+      "Eliminar paso 4.",
+      "Modificar el sentido de giro en paso 3.",
+      "Primero realizar paso 4 y luego paso 3.",
+      "Agregar en paso 6 la cubierta protectora."
+    ]
+  },
+  {
+    "id": "tmu-2024-57",
+    "y": 2024,
+    "n": 57,
+    "a": "produccion-instalacion",
+    "m": "h",
+    "c": 2,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-57.webp"],
+    "pre": "Observe la siguiente imagen, considerando que las medidas están en centímetros:",
+    "s": "Se requiere construir dos cubiertas de melamina, como las que aparecen en la imagen anterior, ¿cuánto material es necesario adquirir, considerando la mínima pérdida?",
+    "o": [
+      "1 tablero de 1 440 x 2 200 mm.",
+      "2 tableros de 1 520 x 2 500 mm.",
+      "1 tablero de 2 440 x 1 520 mm.",
+      "1 tablero de 2 500 x 1 520 mm."
+    ],
+    "ie": ["/ecep/eb-muebles-terminaciones-madera-tp/f/2024-57.webp"]
+  },
+  {
+    "id": "tmu-2024-58",
+    "y": 2024,
+    "n": 58,
+    "a": "produccion-instalacion",
+    "m": "i",
+    "c": 0,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-58.webp"]
+  },
+  {
+    "id": "tmu-2024-59",
+    "y": 2024,
+    "n": 59,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-59.webp"],
+    "s": "Para la trasera de un clóset de 6,4 m de ancho por 2,6 m de altura se necesitan planchas MDF de 5,5 mm. Si las planchas miden 1520 x 2440 mm, ¿cuántos tableros se requieren si se optimiza el material?",
+    "o": ["4 tableros.", "5 tableros.", "6 tableros.", "7 tableros."]
+  },
+  {
+    "id": "tmu-2024-60",
+    "y": 2024,
+    "n": 60,
+    "a": "produccion-instalacion",
+    "m": "t",
+    "c": 1,
+    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-60.webp"],
+    "s": "Se necesita obtener las dimensiones de un clóset que será reparado, para así poder calcular su superficie total. ¿Cuál de las siguientes herramientas es apropiada para esta medición?",
+    "o": ["Odómetro.", "Flexómetro.", "Pie de metro.", "Regla graduada."]
   }
 ]
