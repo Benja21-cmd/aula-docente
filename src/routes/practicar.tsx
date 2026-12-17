@@ -4,6 +4,7 @@ import { Bookmark, Check, ChevronRight, ClipboardList, RotateCcw, Shuffle, X } f
 import { useEffect, useMemo, useState } from "react";
 import { entero, enumerado, texto } from "@/lib/busqueda";
 import { useContenido } from "@/lib/especialidad";
+import { AvisoPracticar } from "@/components/AvisoPracticar";
 import { Cargando, ContentEmpty } from "@/components/ContentEmpty";
 import { ICONOS } from "@/components/ecep/iconosEje";
 import { ChipEje, PreguntaCard } from "@/components/ecep/PreguntaCard";
@@ -315,6 +316,7 @@ function Practica({
 
   return (
     <div className="max-w-5xl space-y-8">
+      {hidratado && <AvisoPracticar />}
       <header className="space-y-2">
         <h1 className="text-4xl sm:text-5xl">Practicar</h1>
         <p className="text-muted-foreground">
