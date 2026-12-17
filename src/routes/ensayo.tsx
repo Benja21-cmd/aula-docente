@@ -882,7 +882,7 @@ function Rindiendo({
         <Modal titulo="¿Terminar el ensayo?" onCerrar={() => setConfirmar(false)}>
           {sinContestar > 0 ? (
             <>
-              <div className="rounded-xl border-2 border-ambar bg-ambar-soft p-3.5 text-sm leading-6">
+              <div className="rounded-xl border-2 border-highlight bg-highlight-soft p-3.5 text-sm leading-6">
                 <p className="font-extrabold">
                   {sinContestar === 1
                     ? "Tienes 1 pregunta sin responder"
@@ -906,7 +906,7 @@ function Rindiendo({
                     setConfirmar(false);
                     setMapa(true);
                   }}
-                  className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-highlight px-3.5 py-1.5 text-sm font-bold text-highlight-foreground"
+                  className="mx-auto mt-3 flex items-center gap-1.5 rounded-full bg-highlight px-4 py-2 text-sm font-bold text-highlight-foreground"
                 >
                   <Grid3x3 className="h-4 w-4" aria-hidden="true" /> Abrir el mapa
                 </button>
