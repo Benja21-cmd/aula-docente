@@ -51,6 +51,8 @@ function doPost(e) {
       guardarReporte(d);
     } else if (d.accion === "calificacion") {
       guardarCalificacion(d);
+    } else {
+      guardarSinProcesar(e.postData.contents, "Acción desconocida: " + d.accion);
     }
   } catch (err) {
     // Nada se pierde: lo que no se pudo procesar queda tal cual en la pestaña "Sin procesar".
@@ -250,4 +252,20 @@ function guardarCalificacion(d) {
     limpiar(d.nombre),
     limpiar(d.contacto),
   ]);
+}
+
+/** Prueba rápida desde el editor: Ejecutar > probarCalificacion crea la pestaña "Calificaciones" con una fila de prueba. */
+function probarCalificacion() {
+  doPost({
+    postData: {
+      contents: JSON.stringify({
+        accion: "calificacion",
+        estrellas: 5,
+        comentario: "Fila de prueba (puedes borrarla)",
+        mejora: "",
+        especialidad: "prueba",
+        ensayos: 3,
+      }),
+    },
+  });
 }

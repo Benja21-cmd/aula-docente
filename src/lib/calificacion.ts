@@ -14,7 +14,13 @@ export const MAX_TEXTO = 600;
 const DIAS_SIN_INSISTIR = 7;
 const MAX_PREGUNTAS = 3;
 
-export const ETIQUETAS_ESTRELLAS = ["Muy mala", "Mala", "Regular", "Buena", "Excelente"] as const;
+export const ETIQUETAS_ESTRELLAS = [
+  "Muy insatisfecho",
+  "Insatisfecho",
+  "Regular",
+  "Satisfecho",
+  "Muy satisfecho",
+] as const;
 
 export interface Calificacion {
   v: 1;
@@ -115,6 +121,7 @@ export async function enviarCalificacion(c: Calificacion): Promise<boolean> {
     await fetch(REGISTRO_URL, {
       method: "POST",
       mode: "no-cors",
+      keepalive: true,
       headers: { "Content-Type": "text/plain;charset=utf-8" },
       body: JSON.stringify({
         accion: "calificacion",
