@@ -32,6 +32,8 @@ const COL_ESTADO = 13; // M
 const COLUMNAS_AUTOMATICAS = 13; // hasta "Estado"
 
 function doPost(e) {
+  // Si alguien pulsa "Ejecutar" sobre doPost en el editor no llega ningún mensaje: no se anota como error.
+  if (!e || !e.postData) return ContentService.createTextOutput("sin datos");
   const candado = LockService.getScriptLock();
   let conCandado = false;
   try {
