@@ -1,3 +1,4 @@
+import { AvisoEnsayo } from "@/components/AvisoEnsayo";
 import { Calificanos } from "@/components/Calificanos";
 import { createFileRoute, Link, useBlocker } from "@tanstack/react-router";
 import { evento } from "@/lib/analitica";
@@ -285,17 +286,20 @@ function Ensayo({
     );
   }
   return (
-    <Portada
-      c={c}
-      anioInicial={anioInicial}
-      pendiente={pendiente}
-      alRetomar={retomar}
-      alDescartar={descartar}
-      alEmpezarGuiado={empezarGuiado}
-      ultimo={progreso.ensayos[0]}
-      alVerUltimo={ultimo ? verUltimo : undefined}
-      alEmpezarAnio={empezarAnio}
-    />
+    <>
+      <Portada
+        c={c}
+        anioInicial={anioInicial}
+        pendiente={pendiente}
+        alRetomar={retomar}
+        alDescartar={descartar}
+        alEmpezarGuiado={empezarGuiado}
+        ultimo={progreso.ensayos[0]}
+        alVerUltimo={ultimo ? verUltimo : undefined}
+        alEmpezarAnio={empezarAnio}
+      />
+      {hidratado && <AvisoEnsayo />}
+    </>
   );
 }
 
