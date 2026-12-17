@@ -45,7 +45,6 @@ import { useHidratado } from "@/hooks/use-hidratado";
 import { useSinEleccion } from "@/lib/especialidad";
 import { useProgreso } from "@/lib/progress";
 import { reintentarReportes } from "@/lib/reportes";
-import { reintentarCalificacion } from "@/lib/calificacion";
 import { ColegioBuscador } from "@/components/ColegioBuscador";
 import { boton, botonSuave, campo, HOJA } from "@/components/estilosRegistro";
 
@@ -75,7 +74,6 @@ export function RegistroGlobal() {
   useEffect(() => {
     void reintentarEnvio();
     void reintentarReportes();
-    void reintentarCalificacion();
   }, []);
   if (!activo) return null;
   return (

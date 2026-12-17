@@ -3,48 +3,48 @@ import { REGISTRO_URL } from "@/lib/registro";
 import { useSyncExternalStore } from "react";
 
 /**
- * Calificación del sitio («Califícanos»): de 1 a 5 estrellas, un comentario y qué mejorarían.
- * Se pide al terminar de ver los resultados de un ensayo, una vez que la persona ya hizo al menos
- * ENSAYOS_PARA_CALIFICAR. Igual que los reportes, se guarda en el dispositivo y se envía a la misma
- * hoja de Google (VITE_REGISTRO_URL), en la pestaña «Calificaciones».
+ * Encuesta de satisfacción («¿Cómo ha sido tu experiencia?»): de 1 a 5 estrellas y un comentario
+ * opcional. Se ofrece en la pantalla de resultados de un ensayo nuevo, nunca antes de que la persona
+ * haya podido ver sus resultados. Las respuestas se envían a la hoja de Google (VITE_REGISTRO_URL,
+ * pestaña «Calificaciones»); cuántas veces se mostró y se postergó queda en la analítica.
+ * Toda la frecuencia se define aquí, en CONFIG_ENCUESTA.
  */
-export const ENSAYOS_PARA_CALIFICAR = 3;
-export const MAX_TEXTO = 600;
-/** Si dice «ahora no», se vuelve a preguntar pasados estos días, hasta MAX_PREGUNTAS veces en total. */
-const DIAS_SIN_INSISTIR = 7;
-const MAX_PREGUNTAS = 3;
+export const CONFIG_ENCUESTA = {
+  /** Versión del texto y las preguntas, para comparar resultados si algún día cambian. */
+  version: "1.1",
+  /** Ensayos terminados que debe llevar la persona para recibir la primera invitación. */
+  ensayosParaPrimera: 3,
+  /** Si dijo «Ahora no» o cerró la ventana: cuántos ensayos nuevos deben pasar antes de volver a invitar. */
+  ensayosTrasPostergar: 3,
+  /** Si respondió: ensayos nuevos y días de silencio (deben cumplirse ambos). */
+  ensayosTrasResponder: 3,
+  diasTrasResponder: 30,
+  maxComentario: 1500,
+  /** Tiempo que se deja ver el resultado antes de abrir la ventana. */
+  esperaMs: 7000,
+} as const;
 
 export const ETIQUETAS_ESTRELLAS = [
   "Muy insatisfecho",
   "Insatisfecho",
-  "Regular",
+  "Neutral",
   "Satisfecho",
   "Muy satisfecho",
 ] as const;
 
-export interface Calificacion {
-  v: 1;
-  estrellas: number;
-  comentario: string;
-  mejora: string;
-  especialidad: string;
-  /** Cuántos ensayos llevaba al calificar. */
-  ensayos: number;
-  nombre?: string;
-  contacto?: string;
-  creado: string;
-  enviado: boolean;
+/** Lo último que hizo la persona con la invitación. */
+export interface Accion {
+  tipo: "respondida" | "postergada";
+  /** Momento (ms) en que lo hizo; los ensayos «nuevos» son los terminados después. */
+  fecha: number;
 }
 
 interface Estado {
-  calificacion: Calificacion | null;
-  /** Último día en que dijo «ahora no» (AAAA-MM-DD) y cuántas veces se le preguntó. */
-  descartado: string;
-  preguntas: number;
+  ultima: Accion | null;
 }
 
-const CLAVE = "deprofe.calificacion.v1";
-const VACIO: Estado = { calificacion: null, descartado: "", preguntas: 0 };
+const CLAVE = "deprofe.encuesta.v2";
+const VACIO: Estado = { ultima: null };
 let estado: Estado = VACIO;
 let cargado = false;
 const oyentes = new Set<() => void>();
@@ -53,12 +53,11 @@ function leer(): Estado {
   try {
     const crudo = localStorage.getItem(CLAVE);
     if (!crudo) return VACIO;
-    const d = JSON.parse(crudo) as Partial<Estado>;
-    return {
-      calificacion: d.calificacion && d.calificacion.v === 1 ? d.calificacion : null,
-      descartado: typeof d.descartado === "string" ? d.descartado : "",
-      preguntas: typeof d.preguntas === "number" ? d.preguntas : 0,
-    };
+    const u = (JSON.parse(crudo) as Partial<Estado>).ultima;
+    if (u && (u.tipo === "respondida" || u.tipo === "postergada") && typeof u.fecha === "number") {
+      return { ultima: { tipo: u.tipo, fecha: u.fecha } };
+    }
+    return VACIO;
   } catch {
     return VACIO;
   }
@@ -68,6 +67,12 @@ function asegurar() {
   if (cargado || typeof localStorage === "undefined") return;
   cargado = true;
   estado = leer();
+  // Si la respondió o la pospuso en otra pestaña, esta se entera y no la vuelve a abrir.
+  window.addEventListener("storage", (e) => {
+    if (e.key !== CLAVE) return;
+    estado = leer();
+    oyentes.forEach((f) => f());
+  });
 }
 
 function fijar(nuevo: Estado) {
@@ -80,9 +85,10 @@ function fijar(nuevo: Estado) {
   oyentes.forEach((f) => f());
 }
 
-export function useCalificacion(): Estado {
+export function useEstadoEncuesta(): Estado {
   return useSyncExternalStore(
     (f) => {
+      asegurar();
       oyentes.add(f);
       return () => {
         oyentes.delete(f);
@@ -96,27 +102,49 @@ export function useCalificacion(): Estado {
   );
 }
 
-/** ¿Hay que pedirle que califique? Solo con 3 ensayos o más, si no calificó y no insistimos de más. */
-export function debeCalificar(ensayos: number, e: Estado, hoy: string): boolean {
-  if (ensayos < ENSAYOS_PARA_CALIFICAR) return false;
-  if (e.calificacion) return false;
-  if (!e.descartado) return true;
-  if (e.preguntas >= MAX_PREGUNTAS) return false;
-  const dias = (Date.parse(hoy) - Date.parse(e.descartado)) / 86_400_000;
-  return Number.isNaN(dias) || dias >= DIAS_SIN_INSISTIR;
+const DIA_MS = 86_400_000;
+
+/**
+ * ¿Corresponde invitar? `fechas` son las de los ensayos terminados y guardados (uno por intento
+ * válido: no cuentan los abandonados ni volver a mirar uno ya hecho).
+ */
+export function debeInvitar(fechas: number[], e: Estado, ahora: number): boolean {
+  if (fechas.length < CONFIG_ENCUESTA.ensayosParaPrimera) return false;
+  const u = e.ultima;
+  if (!u) return true;
+  const nuevos = fechas.filter((f) => f > u.fecha).length;
+  if (u.tipo === "postergada") return nuevos >= CONFIG_ENCUESTA.ensayosTrasPostergar;
+  return (
+    nuevos >= CONFIG_ENCUESTA.ensayosTrasResponder &&
+    ahora - u.fecha >= CONFIG_ENCUESTA.diasTrasResponder * DIA_MS
+  );
 }
 
-/** Cuenta que se le preguntó y dijo «ahora no». */
-export function posponerCalificacion(hoy: string) {
+export function posponerEncuesta(ahora = Date.now()) {
   asegurar();
-  fijar({ ...estado, descartado: hoy, preguntas: estado.preguntas + 1 });
+  fijar({ ultima: { tipo: "postergada", fecha: ahora } });
+  evento("encuesta_postergada", {});
 }
 
 export const calificacionValida = (estrellas: number) =>
   Number.isInteger(estrellas) && estrellas >= 1 && estrellas <= 5;
 
-export async function enviarCalificacion(c: Calificacion): Promise<boolean> {
-  if (!REGISTRO_URL) return false;
+export interface Respuesta {
+  estrellas: number;
+  comentario: string;
+  especialidad: string;
+  /** Ensayos terminados al responder. */
+  ensayos: number;
+  nombre?: string;
+  contacto?: string;
+}
+
+/**
+ * Manda la respuesta a la hoja. Con `no-cors` el navegador no deja leer la respuesta de Google, así
+ * que «enviada» significa que la petición salió; si no hay conexión o falla, devuelve false.
+ */
+export async function enviarRespuesta(r: Respuesta): Promise<boolean> {
+  if (!REGISTRO_URL || !calificacionValida(r.estrellas)) return false;
   try {
     await fetch(REGISTRO_URL, {
       method: "POST",
@@ -125,14 +153,15 @@ export async function enviarCalificacion(c: Calificacion): Promise<boolean> {
       headers: { "Content-Type": "text/plain;charset=utf-8" },
       body: JSON.stringify({
         accion: "calificacion",
-        estrellas: c.estrellas,
-        comentario: c.comentario,
-        mejora: c.mejora,
-        especialidad: c.especialidad,
-        ensayos: c.ensayos,
-        nombre: c.nombre ?? "",
-        contacto: c.contacto ?? "",
-        creado: c.creado,
+        version: CONFIG_ENCUESTA.version,
+        estrellas: r.estrellas,
+        comentario: r.comentario.trim().slice(0, CONFIG_ENCUESTA.maxComentario),
+        mejora: "",
+        especialidad: r.especialidad,
+        ensayos: r.ensayos,
+        nombre: r.nombre ?? "",
+        contacto: r.contacto ?? "",
+        creado: new Date().toISOString(),
       }),
     });
     return true;
@@ -141,33 +170,20 @@ export async function enviarCalificacion(c: Calificacion): Promise<boolean> {
   }
 }
 
-/** Guarda la calificación y la envía; si falla la red queda pendiente y se reintenta al abrir el sitio. */
-export async function calificar(
-  datos: Omit<Calificacion, "v" | "enviado" | "creado">,
-): Promise<Calificacion> {
+/**
+ * Envía la respuesta. Solo si salió bien se anota como respondida (y empieza el período de silencio);
+ * si falla no se guarda nada, para que la persona pueda reintentar sin perder lo escrito.
+ */
+export async function responderEncuesta(r: Respuesta): Promise<boolean> {
   asegurar();
-  const pendiente: Calificacion = {
-    ...datos,
-    v: 1,
-    comentario: datos.comentario.trim().slice(0, MAX_TEXTO),
-    mejora: datos.mejora.trim().slice(0, MAX_TEXTO),
-    creado: new Date().toISOString(),
-    enviado: false,
-  };
-  fijar({ ...estado, calificacion: pendiente });
-  const ok = await enviarCalificacion(pendiente);
-  evento("sitio_calificado", { estrellas: pendiente.estrellas, enviado: ok });
+  const ok = await enviarRespuesta(r);
   if (ok) {
-    const final = { ...pendiente, enviado: true };
-    fijar({ ...estado, calificacion: final });
-    return final;
+    fijar({ ultima: { tipo: "respondida", fecha: Date.now() } });
+    evento("encuesta_respondida", { estrellas: r.estrellas });
   }
-  return pendiente;
+  return ok;
 }
 
-export async function reintentarCalificacion() {
-  asegurar();
-  const c = estado.calificacion;
-  if (!c || c.enviado || !REGISTRO_URL) return;
-  if (await enviarCalificacion(c)) fijar({ ...estado, calificacion: { ...c, enviado: true } });
+export function invitacionMostrada() {
+  evento("encuesta_mostrada", {});
 }

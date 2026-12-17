@@ -72,7 +72,10 @@ function guardarSinProcesar(texto, err) {
     let hoja = libro.getSheetByName("Sin procesar");
     if (!hoja) {
       hoja = libro.insertSheet("Sin procesar");
-      hoja.getRange(1, 1, 1, 3).setValues([["Recibido", "Error", "Mensaje original"]]).setFontWeight("bold");
+      hoja
+        .getRange(1, 1, 1, 3)
+        .setValues([["Recibido", "Error", "Mensaje original"]])
+        .setFontWeight("bold");
       hoja.setFrozenRows(1);
     }
     hoja.appendRow([new Date(), String(err), String(texto).slice(0, 5000)]);
@@ -220,6 +223,7 @@ const COLUMNAS_CALIFICACIONES = [
   "Ensayos hechos",
   "Nombre",
   "Contacto",
+  "Versión de la encuesta",
 ];
 
 function obtenerHojaCalificaciones() {
@@ -232,12 +236,18 @@ function obtenerHojaCalificaciones() {
       .setValues([COLUMNAS_CALIFICACIONES])
       .setFontWeight("bold");
     hoja.setFrozenRows(1);
+  } else if (!hoja.getRange(1, COLUMNAS_CALIFICACIONES.length).getValue()) {
+    // Hoja creada con la versión anterior del script: se agrega el título de la última columna.
+    hoja
+      .getRange(1, COLUMNAS_CALIFICACIONES.length)
+      .setValue("Versión de la encuesta")
+      .setFontWeight("bold");
   }
   return hoja;
 }
 
 function textoLargo(valor) {
-  const t = String(valor || "").slice(0, 600);
+  const t = String(valor || "").slice(0, 1500);
   return /^[=+\-@]/.test(t) ? "'" + t : t;
 }
 
@@ -253,6 +263,7 @@ function guardarCalificacion(d) {
     Number(d.ensayos) || "",
     limpiar(d.nombre),
     limpiar(d.contacto),
+    limpiar(d.version),
   ]);
 }
 

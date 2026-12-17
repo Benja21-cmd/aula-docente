@@ -1016,7 +1016,7 @@ function Resultados({
   alReiniciar: () => void;
 }) {
   const progresoTotal = useProgreso();
-  const todosLosEnsayos = progresoTotal.ensayos.length;
+  const fechasEnsayos = progresoTotal.ensayos.map((e) => e.fecha);
   const progreso = delEspecialidad(progresoTotal, c.id);
   const hechos = useMemo(() => {
     const h = new Set<number>();
@@ -1687,7 +1687,7 @@ function Resultados({
           })}
         </ul>
       </details>
-      <Calificanos ensayos={todosLosEnsayos} especialidad={c.id} listo={listo} />
+      <Calificanos fechas={fechasEnsayos} especialidad={c.id} listo={listo && !vista} />
     </div>
   );
 }

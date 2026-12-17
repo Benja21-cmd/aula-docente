@@ -53,13 +53,22 @@ para que lo revises a mano. Cada vez que cambie este archivo hay que volver a pe
 
 ## Calificaciones del sitio
 
-Después de su **tercer ensayo**, en la pantalla de resultados, a cada persona se le abre una vez la ventana
-**Califícanos**: de 1 a 5 estrellas, un comentario y qué mejorarían. Quien ya llevaba 3 ensayos o más la ve
-en su próximo resultado. Si toca "Ahora no", se le vuelve a preguntar pasados 7 días, hasta 3 veces en
-total. Los datos llegan a la pestaña **Calificaciones** (fecha, estrellas, comentario, qué mejorarían,
-especialidad, ensayos hechos y, si dejó su registro o un reporte, nombre y contacto). Para que lleguen hay
-que **volver a pegar `docs/registro-apps-script.gs` y publicar una nueva versión** (igual que en Reportes);
-mientras el script no esté actualizado, las calificaciones se pierden.
+Al terminar su **tercer ensayo**, en la pantalla de resultados (unos segundos después de verlos), se abre la
+ventana **¿Cómo ha sido tu experiencia?**: de 1 a 5 estrellas y un comentario opcional (hasta 1.500
+caracteres). Quien ya llevaba 3 ensayos o más la ve al terminar su próximo ensayo. Solo se muestra en el
+resultado de un ensayo recién hecho, no al volver a mirar uno guardado. Después:
+
+- si **responde**: no vuelve a salir hasta pasados **30 días y 3 ensayos nuevos** (las dos cosas);
+- si toca **"Ahora no"**, la cierra o pulsa Escape: vuelve a salir tras **3 ensayos nuevos**.
+
+Todos estos números están en `CONFIG_ENCUESTA` (`src/lib/calificacion.ts`). La respuesta solo se da por
+guardada si el envío sale bien; si falla, la persona ve el error y puede reintentar sin perder lo escrito.
+Los datos llegan a la pestaña **Calificaciones** (fecha, estrellas, comentario, especialidad, ensayos hechos,
+nombre y contacto si dejó su registro, y versión de la encuesta). Para que lleguen hay que **volver a pegar
+`docs/registro-apps-script.gs` y publicar una nueva versión** (igual que en Reportes). Si no se actualiza, los
+comentarios se cortan en 600 caracteres y no se guarda la versión. Las veces que se mostró y las que se
+pospuso quedan en la analítica (`encuesta_mostrada`, `encuesta_postergada`, `encuesta_respondida`); las
+postergadas no entran en el promedio.
 
 ## Cómo escribirles
 

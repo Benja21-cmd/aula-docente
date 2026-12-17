@@ -1,123 +1,171 @@
-import { Check, Send, Star, Trophy } from "lucide-react";
+import { Check, Loader2, Send, Star, Trophy } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
 import { LogoCompleto } from "@/components/Logo";
-import { boton, HOJA } from "@/components/estilosRegistro";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import {
+  CONFIG_ENCUESTA,
   ETIQUETAS_ESTRELLAS,
-  MAX_TEXTO,
   calificacionValida,
-  calificar,
-  debeCalificar,
-  posponerCalificacion,
-  useCalificacion,
-  type Calificacion,
+  debeInvitar,
+  invitacionMostrada,
+  posponerEncuesta,
+  responderEncuesta,
+  useEstadoEncuesta,
 } from "@/lib/calificacion";
-import { hoyLocal } from "@/lib/registro";
 import { useContactoConocido } from "@/lib/reportes";
 
-const AREA =
-  "mt-2 w-full resize-none rounded-xl border border-input bg-card px-3.5 py-3 text-sm outline-none focus-visible:border-highlight focus-visible:ring-2 focus-visible:ring-highlight/30";
-
 interface Props {
-  /** Ensayos que lleva la persona (de todas las especialidades). */
-  ensayos: number;
+  /** Fechas de los ensayos terminados y guardados (de todas las especialidades). */
+  fechas: number[];
   especialidad: string;
-  /** Se abre solo cuando ya puede verse (por ejemplo, al terminar de mostrar los resultados). */
+  /** Verdadero cuando se está mostrando el resultado de un ensayo recién terminado. */
   listo: boolean;
 }
 
-/** «Califícanos»: se abre una vez por persona después de su tercer ensayo, en la pantalla de resultados. */
-export function Calificanos({ ensayos, especialidad, listo }: Props) {
-  const estado = useCalificacion();
+/**
+ * Encuesta de satisfacción. Se abre solo en la pantalla de resultados de un ensayo nuevo, unos
+ * segundos después de mostrarse, y solo si toca según CONFIG_ENCUESTA (ver lib/calificacion.ts).
+ * Cerrarla, pulsar Escape o «Ahora no» cuentan como postergarla.
+ */
+export function Calificanos({ fechas, especialidad, listo }: Props) {
+  const estado = useEstadoEncuesta();
   const [abierto, setAbierto] = useState(false);
+  const respondida = useRef(false);
   const intentado = useRef(false);
-  const toca = debeCalificar(ensayos, estado, hoyLocal());
+  const toca = debeInvitar(fechas, estado, Date.now());
 
   useEffect(() => {
     if (!listo || !toca || intentado.current) return;
-    intentado.current = true;
-    const t = window.setTimeout(() => setAbierto(true), 1500);
+    const t = window.setTimeout(() => {
+      intentado.current = true;
+      invitacionMostrada();
+      setAbierto(true);
+    }, CONFIG_ENCUESTA.esperaMs);
     return () => window.clearTimeout(t);
   }, [listo, toca]);
 
-  function cerrar(posponer: boolean) {
-    if (posponer) posponerCalificacion(hoyLocal());
+  function cerrar() {
+    if (!respondida.current) posponerEncuesta();
     setAbierto(false);
   }
 
   return (
-    <Dialog open={abierto} onOpenChange={(o) => !o && cerrar(!estado.calificacion)}>
-      <DialogContent className={HOJA}>
-        {abierto && <Formulario ensayos={ensayos} especialidad={especialidad} alCerrar={cerrar} />}
+    <Dialog open={abierto} onOpenChange={(o) => !o && cerrar()}>
+      <DialogContent
+        onOpenAutoFocus={(e) => {
+          // Que no arranque con la primera estrella enfocada: se vería como una nota ya elegida.
+          e.preventDefault();
+          (e.currentTarget as HTMLElement).focus();
+        }}
+        overlayClassName="bg-[#142344]/[0.47] backdrop-blur-[1px]"
+        className="outline-none focus:outline-none focus-visible:outline-none max-h-[calc(100dvh-32px)] w-[92vw] max-w-[440px] gap-0 overflow-y-auto rounded-[20px] border-0 bg-card p-0 shadow-xl sm:max-w-[440px] sm:rounded-[20px]"
+      >
+        {abierto && (
+          <Formulario
+            ensayos={fechas.length}
+            especialidad={especialidad}
+            primera={estado.ultima === null}
+            alResponder={() => {
+              respondida.current = true;
+            }}
+            alCerrar={cerrar}
+          />
+        )}
       </DialogContent>
     </Dialog>
   );
 }
 
-function Contador({ n }: { n: number }) {
-  return (
-    <span className="mt-1 block text-right text-xs tabular-nums text-muted-foreground">
-      {n}/{MAX_TEXTO}
-    </span>
-  );
+function textoHito(ensayos: number, primera: boolean) {
+  if (!primera) return "Gracias por seguir practicando";
+  if (ensayos >= 30) return "30 o más ensayos completados";
+  return `${ensayos} ${ensayos === 1 ? "ensayo completado" : "ensayos completados"}`;
 }
 
 function Formulario({
   ensayos,
   especialidad,
+  primera,
+  alResponder,
   alCerrar,
 }: {
   ensayos: number;
   especialidad: string;
-  alCerrar: (posponer: boolean) => void;
+  primera: boolean;
+  alResponder: () => void;
+  alCerrar: () => void;
 }) {
   const id = useId();
   const conocido = useContactoConocido();
   const [estrellas, setEstrellas] = useState(0);
   const [sobre, setSobre] = useState(0);
   const [comentario, setComentario] = useState("");
-  const [mejora, setMejora] = useState("");
   const [enviando, setEnviando] = useState(false);
-  const [listo, setListo] = useState<Calificacion | null>(null);
+  const [error, setError] = useState(false);
+  const [gracias, setGracias] = useState(false);
   const [trampa, setTrampa] = useState("");
+  const botones = useRef<(HTMLButtonElement | null)[]>([]);
   const vista = sobre || estrellas;
 
   async function enviar() {
-    if (!calificacionValida(estrellas)) return;
+    if (!calificacionValida(estrellas) || enviando) return;
     setEnviando(true);
-    if (!trampa) {
-      setListo(
-        await calificar({
+    setError(false);
+    // Un robot que llena el campo escondido recibe el mismo agradecimiento, pero no se envía nada.
+    const ok = trampa
+      ? true
+      : await responderEncuesta({
           estrellas,
           comentario,
-          mejora,
           especialidad,
           ensayos,
           nombre: conocido?.nombre ?? "",
           contacto: conocido?.contacto ?? "",
-        }),
-      );
-    }
+        });
     setEnviando(false);
+    if (ok) {
+      alResponder();
+      setGracias(true);
+    } else {
+      setError(true);
+    }
   }
 
-  if (listo) {
+  function teclas(e: React.KeyboardEvent) {
+    const paso =
+      e.key === "ArrowRight" || e.key === "ArrowUp"
+        ? 1
+        : e.key === "ArrowLeft" || e.key === "ArrowDown"
+          ? -1
+          : 0;
+    if (!paso) return;
+    e.preventDefault();
+    const n = Math.min(5, Math.max(1, (estrellas || (paso > 0 ? 0 : 6)) + paso));
+    setEstrellas(n);
+    botones.current[n - 1]?.focus();
+  }
+
+  if (gracias) {
     return (
-      <div className="space-y-4 p-6 text-center sm:p-8">
-        <DialogTitle className="sr-only">Gracias por calificarnos</DialogTitle>
-        <DialogDescription className="sr-only">Tu opinión nos ayuda a mejorar.</DialogDescription>
-        <LogoCompleto alto={36} className="mx-auto" />
+      <div className="space-y-3.5 p-6 text-center">
+        <div className="flex justify-center">
+          <LogoCompleto alto={28} />
+        </div>
         <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-mint text-mint-ink">
           <Check className="h-7 w-7" aria-hidden="true" />
         </span>
-        <h2 className="text-2xl leading-tight">¡Gracias por tu opinión!</h2>
-        <p className="text-sm leading-6 text-muted-foreground">
-          {listo.enviado
-            ? "La leeremos con atención: nos ayuda a mejorar DeProfe! para ti y para quienes preparan la ECEP."
-            : "No pudimos enviarla ahora. Quedó guardada y la intentamos de nuevo solo cuando abras el sitio."}
+        <DialogTitle className="text-xl leading-tight sm:text-2xl">¡Gracias, profe!</DialogTitle>
+        <DialogDescription className="text-sm leading-6 text-muted-foreground">
+          Con tu opinión, seguimos mejorando DeProfe! para toda nuestra comunidad docente.
+        </DialogDescription>
+        <p className="rounded-xl bg-highlight-soft px-3.5 py-2.5 text-sm font-bold text-highlight">
+          No olvides recomendar DeProfe! a tus colegas
         </p>
-        <button type="button" className={`${boton} w-full`} onClick={() => alCerrar(false)}>
+        <button
+          type="button"
+          onClick={alCerrar}
+          className="inline-flex h-11 w-full items-center justify-center rounded-xl bg-highlight px-5 text-[15px] font-bold text-highlight-foreground transition-colors hover:bg-highlight/90"
+        >
           Seguir practicando
         </button>
       </div>
@@ -126,61 +174,64 @@ function Formulario({
 
   return (
     <form
-      className="space-y-5 p-5 sm:p-8"
+      className="space-y-3.5 p-5 sm:p-6"
       onSubmit={(e) => {
         e.preventDefault();
         void enviar();
       }}
     >
-      <LogoCompleto alto={36} className="mx-auto flex justify-center" />
+      <div className="flex justify-center pt-1">
+        <LogoCompleto alto={28} />
+      </div>
 
-      <div className="flex items-center gap-3.5 rounded-2xl bg-highlight-soft p-3.5">
-        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-highlight text-highlight-foreground">
-          <Trophy className="h-6 w-6" aria-hidden="true" />
+      <div className="flex items-center gap-3 rounded-xl bg-highlight-soft px-3 py-2.5">
+        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-highlight">
+          <Trophy className="h-5 w-5 text-ambar" aria-hidden="true" />
         </span>
         <div className="min-w-0 flex-1">
-          <p className="text-sm font-bold text-highlight">¡Vas por buen camino!</p>
-          <p className="text-lg font-extrabold leading-tight">{ensayos} ensayos completados</p>
+          <p className="text-xs font-bold text-highlight">¡Vas por buen camino!</p>
+          <p className="text-[15px] font-extrabold leading-tight">{textoHito(ensayos, primera)}</p>
         </div>
         <Check className="h-5 w-5 shrink-0 text-highlight" aria-hidden="true" />
       </div>
 
       <div className="text-center">
-        <DialogTitle className="text-2xl leading-tight sm:text-3xl">
+        <DialogTitle className="text-xl leading-tight sm:text-2xl">
           ¿Cómo ha sido tu experiencia?
         </DialogTitle>
-        <DialogDescription className="mt-2 text-sm leading-6 text-muted-foreground">
+        <DialogDescription className="mt-1.5 text-[13px] leading-5 text-muted-foreground">
           Tu opinión nos ayuda a construir una mejor plataforma para todos los docentes.
         </DialogDescription>
       </div>
 
-      <fieldset>
-        <legend className="sr-only">Calificación de 1 a 5 estrellas</legend>
+      <div>
         <div
           role="radiogroup"
-          aria-label="Calificación de 1 a 5 estrellas"
-          className="flex items-center justify-center gap-2"
+          aria-label="Valoración de 1 a 5 estrellas"
+          className="flex items-center justify-center gap-1"
           onMouseLeave={() => setSobre(0)}
+          onKeyDown={teclas}
         >
           {ETIQUETAS_ESTRELLAS.map((etiqueta, i) => {
             const n = i + 1;
-            const activa = n <= vista;
             return (
               <button
                 key={n}
+                ref={(el) => {
+                  botones.current[i] = el;
+                }}
                 type="button"
                 role="radio"
                 aria-checked={estrellas === n}
                 aria-label={`${n} ${n === 1 ? "estrella" : "estrellas"}: ${etiqueta}`}
+                tabIndex={estrellas === n || (!estrellas && n === 1) ? 0 : -1}
                 onClick={() => setEstrellas(n)}
                 onMouseEnter={() => setSobre(n)}
-                onFocus={() => setSobre(n)}
-                onBlur={() => setSobre(0)}
-                className="rounded-lg p-0.5 transition-transform hover:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-highlight"
+                className="flex h-11 min-w-11 flex-1 items-center justify-center rounded-xl transition-transform hover:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-highlight sm:max-w-14"
               >
                 <Star
-                  className={`h-11 w-11 sm:h-12 sm:w-12 ${
-                    activa ? "fill-ambar text-ambar" : "text-border"
+                  className={`h-8 w-8 ${
+                    n <= vista ? "fill-ambar text-ambar" : "text-muted-foreground/45"
                   }`}
                   aria-hidden="true"
                 />
@@ -188,55 +239,38 @@ function Formulario({
             );
           })}
         </div>
-        <div className="mt-2 flex items-center justify-between gap-2 text-xs text-muted-foreground">
+        <div className="mt-0.5 grid grid-cols-[1fr_auto_1fr] items-center gap-2 text-[11px] text-muted-foreground">
           <span>Muy insatisfecho</span>
-          <span>Muy satisfecho</span>
+          <span aria-live="polite" className="min-h-6">
+            {estrellas ? (
+              <span className="rounded-full bg-highlight-soft px-3 py-1 text-xs font-bold text-highlight">
+                {ETIQUETAS_ESTRELLAS[estrellas - 1]}
+              </span>
+            ) : null}
+          </span>
+          <span className="text-right">Muy satisfecho</span>
         </div>
-        <p className="mt-2 flex h-9 justify-center" aria-live="polite">
-          {vista ? (
-            <span className="rounded-full bg-highlight-soft px-4 py-1.5 text-sm font-bold text-highlight">
-              {ETIQUETAS_ESTRELLAS[vista - 1]}
-            </span>
-          ) : null}
-        </p>
-      </fieldset>
+      </div>
 
-      <div className="border-t border-border pt-5">
+      <div>
         <div className="flex items-baseline justify-between gap-3">
-          <label className="text-base font-bold" htmlFor={`${id}-comentario`}>
-            ¿Qué te ha gustado?
+          <label className="text-sm font-bold" htmlFor={`${id}-comentario`}>
+            Comentarios o sugerencias
           </label>
-          <span className="text-sm text-muted-foreground">Opcional</span>
+          <span className="text-xs text-muted-foreground">Opcional</span>
         </div>
         <textarea
           id={`${id}-comentario`}
           value={comentario}
           onChange={(e) => setComentario(e.target.value)}
-          maxLength={MAX_TEXTO}
+          maxLength={CONFIG_ENCUESTA.maxComentario}
           rows={2}
-          placeholder="Cuéntanos qué te ha servido más de DeProfe!"
-          className={AREA}
+          placeholder={"¿Qué te ha gustado?\n¿Qué podríamos mejorar?"}
+          className="mt-1.5 min-h-[64px] w-full resize-y rounded-xl border border-input bg-card px-3.5 py-3 text-sm outline-none focus-visible:border-highlight focus-visible:ring-2 focus-visible:ring-highlight/30"
         />
-        <Contador n={comentario.length} />
-      </div>
-
-      <div>
-        <div className="flex items-baseline justify-between gap-3">
-          <label className="text-base font-bold" htmlFor={`${id}-mejora`}>
-            ¿Qué podríamos mejorar?
-          </label>
-          <span className="text-sm text-muted-foreground">Opcional</span>
-        </div>
-        <textarea
-          id={`${id}-mejora`}
-          value={mejora}
-          onChange={(e) => setMejora(e.target.value)}
-          maxLength={MAX_TEXTO}
-          rows={2}
-          placeholder="Una función que te falte, algo que te cueste usar, una explicación poco clara…"
-          className={AREA}
-        />
-        <Contador n={mejora.length} />
+        <span className="mt-1 block text-right text-xs tabular-nums text-muted-foreground">
+          {comentario.length}/{CONFIG_ENCUESTA.maxComentario}
+        </span>
       </div>
 
       <input
@@ -249,18 +283,36 @@ function Formulario({
         className="absolute -left-[9999px] h-0 w-0 opacity-0"
       />
 
-      <div className="space-y-2">
+      {error && (
+        <p
+          role="alert"
+          className="rounded-xl bg-destructive/10 px-3.5 py-2.5 text-sm font-semibold text-destructive"
+        >
+          No pudimos guardar tu opinión. Inténtalo nuevamente.
+        </p>
+      )}
+
+      <div className="space-y-1">
         <button
           type="submit"
-          className={`${boton} h-14 w-full rounded-2xl text-base`}
           disabled={!calificacionValida(estrellas) || enviando}
+          className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-xl bg-highlight px-5 text-[15px] font-bold text-highlight-foreground transition-colors hover:bg-highlight/90 disabled:cursor-not-allowed disabled:opacity-40"
         >
-          Enviar mi opinión <Send className="h-5 w-5" aria-hidden="true" />
+          {enviando ? (
+            <>
+              <Loader2 className="h-5 w-5 animate-spin" aria-hidden="true" /> Enviando…
+            </>
+          ) : (
+            <>
+              Enviar mi opinión <Send className="h-5 w-5" aria-hidden="true" />
+            </>
+          )}
         </button>
         <button
           type="button"
-          onClick={() => alCerrar(true)}
-          className="block h-11 w-full text-base font-bold text-muted-foreground hover:text-foreground"
+          onClick={alCerrar}
+          disabled={enviando}
+          className="block h-10 w-full text-[13px] font-semibold text-muted-foreground hover:text-foreground"
         >
           Ahora no, gracias
         </button>
