@@ -398,13 +398,23 @@
     "n": 28,
     "a": "procesos-fabricacion",
     "m": "h",
-    "c": 2,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2017-28.webp"],
+    "c": 0,
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2017-28.webp"
+    ],
     "v": "ok",
     "s": "En todo proceso de elaboración y/o transformación de la materia prima se necesitan equipos de apoyo, ¿qué equipo de apoyo representa la imagen anterior?",
-    "o": ["Bomba.", "Destilación.", "Motobomba.", "Intercambiador de calor."],
+    "o": [
+      "Bomba.",
+      "Destilación.",
+      "Motobomba.",
+      "Intercambiador de calor."
+    ],
     "pre": "Observe la siguiente imagen y responda.",
-    "ie": ["/ecep/eb-quimica-industrial-tp/f/2017-28.webp"]
+    "ie": [
+      "/ecep/eb-quimica-industrial-tp/f/2017-28.webp"
+    ],
+    "obs": "DeProfe cambió esta respuesta: el pictograma muestra una bomba centrífuga (carcasa con entrada y salida) sin motor, por lo que la alternativa correcta es A) Bomba, no la C) Motobomba de la planilla oficial."
   },
   {
     "id": "tqi-2017-29",
@@ -931,8 +941,10 @@
     "n": 4,
     "a": "procesos-fabricacion",
     "m": "t",
-    "c": 2,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2018-04.webp"],
+    "c": 1,
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2018-04.webp"
+    ],
     "v": "ok",
     "s": "La fabricación de la porcelana requiere de la aplicación de una serie de medidas para resguardar la calidad del producto. ¿Cuál es la temperatura de cocción de este proceso para lograr un producto de calidad?",
     "o": [
@@ -940,7 +952,8 @@
       "1.300° C a 1.450° C.",
       "1.450° C a 1.600° C.",
       "Más de 1.600° C."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: la porcelana se cuece entre 1.200 y 1.400 °C aproximadamente (la porcelana dura, entre 1.380 y 1.420 °C), por lo que el rango que mejor corresponde es el de 1.300 a 1.450 °C (alternativa B), no el de 1.450 a 1.600 °C de la planilla oficial."
   },
   {
     "id": "tqi-2018-05",
@@ -1386,13 +1399,23 @@
     "a": "procesos-fabricacion",
     "m": "t",
     "c": 2,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2018-31.webp"],
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2018-31.webp"
+    ],
     "v": "corregida",
     "s": "En la industria del plástico, dependiendo del tipo de objeto a diseñar, se ocupan diversas resinas. Para elaborar un objeto de moldeo fácil, pero que sea resistente a las altas temperaturas, ¿qué resina se debe utilizar?",
-    "o": ["Poliéster.", "Alquídicas.", "Poliamidas.", "Poliuretanos."],
-    "obs": "DeProfe cambió esta respuesta: las poliamidas (como el nylon) son resinas termoplásticas que se moldean con facilidad por inyección y, a diferencia del poliéster, las resinas alquídicas o los poliuretanos, mantienen una buena resistencia mecánica a temperaturas elevadas, por lo que la alternativa correcta es C, no la A de la planilla oficial.",
+    "o": [
+      "Poliéster.",
+      "Alquídicas.",
+      "Poliamidas.",
+      "Poliuretanos."
+    ],
     "g": "tqi-r2017-31",
-    "rep": [2017, 2018, 2019]
+    "rep": [
+      2017,
+      2018,
+      2019
+    ]
   },
   {
     "id": "tqi-2018-32",
@@ -1543,8 +1566,10 @@
     "n": 42,
     "a": "procesos-fabricacion",
     "m": "t",
-    "c": 0,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2018-42.webp"],
+    "c": 1,
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2018-42.webp"
+    ],
     "v": "ok",
     "s": "Un medidor de flujo, ¿con qué variable relaciona el caudal?",
     "o": [
@@ -1552,7 +1577,8 @@
       "Con la velocidad del fluido.",
       "Con la variación de la energía cinética.",
       "Con la variación de la energía potencial."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: un medidor de flujo determina el caudal a partir de la velocidad del fluido (Q = velocidad × área de la cañería); como la pauta oficial entrega claves distintas para este mismo ítem en 2018 (A) y en 2019 (D), la alternativa correcta es la B."
   },
   {
     "id": "tqi-2018-43",
@@ -2563,8 +2589,10 @@
     "n": 43,
     "a": "procesos-fabricacion",
     "m": "t",
-    "c": 3,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2019-43.webp"],
+    "c": 1,
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2019-43.webp"
+    ],
     "v": "ok",
     "s": "Un medidor de flujo, ¿con qué variable relaciona el caudal?",
     "o": [
@@ -2572,7 +2600,8 @@
       "Con la velocidad del fluido.",
       "Con la variación de la energía cinética.",
       "Con la variación de la energía potencial."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: un medidor de flujo determina el caudal a partir de la velocidad del fluido (Q = velocidad × área de la cañería); como la pauta oficial entrega claves distintas para este mismo ítem en 2018 (A) y en 2019 (D), la alternativa correcta es la B."
   },
   {
     "id": "tqi-2019-44",
@@ -3601,13 +3630,24 @@
     "n": 43,
     "a": "analisis-muestras",
     "m": "t",
-    "c": 3,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2020-43.webp"],
+    "c": 1,
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2020-43.webp"
+    ],
     "v": "ok",
     "s": "En una bodega de productos químicos, un contenedor de NaOH 99% se cae al ser transportado y derrama su contenido por el suelo.\n\nPara abordarlo de manera segura, ¿qué material se debe aplicar en el derrame?",
-    "o": ["Agua.", "Arena.", "Piedras.", "Aserrín."],
+    "o": [
+      "Agua.",
+      "Arena.",
+      "Piedras.",
+      "Aserrín."
+    ],
     "g": "tqi-r2020-43",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ],
+    "obs": "DeProfe cambió esta respuesta: ante un derrame de hidróxido de sodio se usa un material inerte y no combustible, como la arena; el aserrín es orgánico y combustible, y el agua genera calor y salpicaduras, por lo que la alternativa correcta es la B, no la D de la planilla oficial."
   },
   {
     "id": "tqi-2020-44",
@@ -4684,13 +4724,24 @@
     "n": 43,
     "a": "analisis-muestras",
     "m": "t",
-    "c": 3,
-    "img": ["/ecep/eb-quimica-industrial-tp/q/2021-43.webp"],
+    "c": 1,
+    "img": [
+      "/ecep/eb-quimica-industrial-tp/q/2021-43.webp"
+    ],
     "v": "ok",
     "s": "En una bodega de productos químicos, un contenedor de NaOH 99% se cae al ser transportado y derrama su contenido por el suelo.\n\nPara abordarlo de manera segura, ¿qué material se debe aplicar en el derrame?",
-    "o": ["Agua.", "Arena.", "Piedras.", "Aserrín."],
+    "o": [
+      "Agua.",
+      "Arena.",
+      "Piedras.",
+      "Aserrín."
+    ],
     "g": "tqi-r2020-43",
-    "rep": [2020, 2021]
+    "rep": [
+      2020,
+      2021
+    ],
+    "obs": "DeProfe cambió esta respuesta: ante un derrame de hidróxido de sodio se usa un material inerte y no combustible, como la arena; el aserrín es orgánico y combustible, y el agua genera calor y salpicaduras, por lo que la alternativa correcta es la B, no la D de la planilla oficial."
   },
   {
     "id": "tqi-2021-44",
