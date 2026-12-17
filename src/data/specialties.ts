@@ -144,7 +144,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
-    resumen: { preguntas: 388, desde: 2017, hasta: 2024, ejes: 5 },
+    resumen: { preguntas: 367, desde: 2017, hasta: 2024, ejes: 5 },
   },
   {
     id: "explotacion-minera-tp",
