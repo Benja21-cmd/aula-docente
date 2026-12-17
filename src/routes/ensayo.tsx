@@ -908,7 +908,7 @@ function Rindiendo({
                   }}
                   className="mx-auto mt-3 flex items-center gap-1.5 rounded-full bg-highlight px-4 py-2 text-sm font-bold text-highlight-foreground"
                 >
-                  <Grid3x3 className="h-4 w-4" aria-hidden="true" /> Abrir el mapa
+                  <Grid3x3 className="h-4 w-4" aria-hidden="true" /> Ver mapa
                 </button>
               </div>
               <p className="mt-3 text-sm leading-6">Te quedan {reloj(restante)} de tiempo.</p>
