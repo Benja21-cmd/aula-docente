@@ -1,11 +1,13 @@
 import { ENLACE_COMPARTIR } from "@/lib/base";
+import { esMovil, urlWhatsApp } from "@/lib/compartirSitio";
 
 export type ResultadoCompartir = "compartido" | "whatsapp" | "cancelado";
 
 /** Comparte un texto con el enlace del sitio: menú del celular o, si no hay, WhatsApp. */
 export async function compartir(texto: string): Promise<ResultadoCompartir> {
   const url = ENLACE_COMPARTIR;
-  if (typeof navigator !== "undefined" && typeof navigator.share === "function") {
+  // En un computador la hoja de compartir del sistema no trae WhatsApp Web: se va directo a él.
+  if (esMovil() && typeof navigator !== "undefined" && typeof navigator.share === "function") {
     try {
       await navigator.share({ text: texto, url });
       return "compartido";
@@ -13,10 +15,6 @@ export async function compartir(texto: string): Promise<ResultadoCompartir> {
       if (error instanceof DOMException && error.name === "AbortError") return "cancelado";
     }
   }
-  window.open(
-    `https://wa.me/?text=${encodeURIComponent(`${texto} ${url}`)}`,
-    "_blank",
-    "noopener,noreferrer",
-  );
+  window.open(urlWhatsApp(`${texto} ${url}`), "_blank", "noopener,noreferrer");
   return "whatsapp";
 }

@@ -6,7 +6,13 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import { copiar, enlaceDelSitio, mensajeWhatsApp, TEXTO_SITIO } from "@/lib/compartirSitio";
+import {
+  copiar,
+  enlaceDelSitio,
+  mensajeWhatsApp,
+  TEXTO_SITIO,
+  urlWhatsApp,
+} from "@/lib/compartirSitio";
 
 function IconoX({ className }: { className?: string }) {
   return (
@@ -34,7 +40,7 @@ const opciones: {
     id: "whatsapp",
     nombre: "WhatsApp",
     icono: <IconoWhatsApp className="h-7 w-7" />,
-    url: (e) => `https://wa.me/?text=${encodeURIComponent(mensajeWhatsApp(e))}`,
+    url: (e) => urlWhatsApp(mensajeWhatsApp(e)),
   },
   {
     id: "facebook",
