@@ -1673,7 +1673,9 @@
     "a": "genericas",
     "m": "h",
     "c": 2,
-    "img": ["/ecep/eb-conectividad-redes-tp/q/2018-47.webp"],
+    "img": [
+      "/ecep/eb-conectividad-redes-tp/q/2018-47.webp"
+    ],
     "v": "ok",
     "s": "Observe la siguiente imagen y responda.\n¿Cuál es el tipo de desechos que deben ser identificados con el símbolo anterior?",
     "o": [
@@ -1682,7 +1684,10 @@
       "Residuos biológicos infecciosos.",
       "Residuos radiactivos de baja intensidad."
     ],
-    "ie": ["/ecep/eb-conectividad-redes-tp/f/2018-47.webp"]
+    "ie": [
+      "/ecep/eb-conectividad-redes-tp/f/2018-47.webp"
+    ],
+    "obs": "DeProfe cambió esta respuesta: el símbolo mostrado es el de riesgo biológico (biohazard), que identifica residuos biológicos infecciosos, por lo que la alternativa correcta es la C, no la D de la planilla oficial."
   },
   {
     "id": "tcr-2018-48",

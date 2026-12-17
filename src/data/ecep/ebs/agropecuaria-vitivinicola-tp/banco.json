@@ -1688,8 +1688,10 @@
     "n": 47,
     "a": "vinificacion",
     "m": "h",
-    "c": 3,
-    "img": ["/ecep/eb-agropecuaria-vitivinicola-tp/q/2018-47.webp"],
+    "c": 2,
+    "img": [
+      "/ecep/eb-agropecuaria-vitivinicola-tp/q/2018-47.webp"
+    ],
     "pre": "Observe la siguiente imagen y responda.",
     "s": "¿Cuál es el tipo de desechos que deben ser identificados con el símbolo anterior?",
     "o": [
@@ -1698,8 +1700,11 @@
       "Residuos biológicos infecciosos.",
       "Residuos radiactivos de baja intensidad."
     ],
-    "ie": ["/ecep/eb-agropecuaria-vitivinicola-tp/f/2018-47.webp"],
-    "v": "ok"
+    "ie": [
+      "/ecep/eb-agropecuaria-vitivinicola-tp/f/2018-47.webp"
+    ],
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: el símbolo mostrado es el de riesgo biológico (biohazard), que identifica residuos biológicos infecciosos, por lo que la alternativa correcta es la C, no la D de la planilla oficial."
   },
   {
     "id": "agvi-2018-48",
