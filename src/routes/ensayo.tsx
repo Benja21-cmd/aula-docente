@@ -1,3 +1,4 @@
+import { Calificanos } from "@/components/Calificanos";
 import { createFileRoute, Link, useBlocker } from "@tanstack/react-router";
 import { evento } from "@/lib/analitica";
 import { useMarcarExamen } from "@/lib/modoExamen";
@@ -1014,7 +1015,9 @@ function Resultados({
   alAnio: (anio: number) => void;
   alReiniciar: () => void;
 }) {
-  const progreso = delEspecialidad(useProgreso(), c.id);
+  const progresoTotal = useProgreso();
+  const todosLosEnsayos = progresoTotal.ensayos.length;
+  const progreso = delEspecialidad(progresoTotal, c.id);
   const hechos = useMemo(() => {
     const h = new Set<number>();
     for (const e of progreso.ensayos) if (typeof e.anio === "number") h.add(e.anio);
@@ -1684,6 +1687,7 @@ function Resultados({
           })}
         </ul>
       </details>
+      <Calificanos ensayos={todosLosEnsayos} especialidad={c.id} listo={listo} />
     </div>
   );
 }

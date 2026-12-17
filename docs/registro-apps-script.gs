@@ -1,6 +1,7 @@
 /**
- * Recibe los registros de DeProfe! ("avísame de mi prueba") y los reportes de preguntas con errores,
- * y los guarda en esta hoja de cálculo (pestañas "Registros" y "Reportes").
+ * Recibe los registros de DeProfe! ("avísame de mi prueba"), los reportes de preguntas con errores y las
+ * calificaciones del sitio, y los guarda en esta hoja de cálculo (pestañas "Registros", "Reportes" y
+ * "Calificaciones").
  * Se pega en Extensiones > Apps Script, desde la hoja de Google donde quieres ver los datos.
  * Guía paso a paso: docs/registro-google-sheets.md
  */
@@ -48,6 +49,8 @@ function doPost(e) {
       guardarRegistro(hoja, d);
     } else if (d.accion === "reporte") {
       guardarReporte(d);
+    } else if (d.accion === "calificacion") {
+      guardarCalificacion(d);
     }
   } catch (err) {
     // Nada se pierde: lo que no se pudo procesar queda tal cual en la pestaña "Sin procesar".
@@ -198,5 +201,53 @@ function guardarReporte(d) {
     limpiar(d.nombre),
     limpiar(d.contacto),
     "Nuevo",
+  ]);
+}
+
+// ---- Calificaciones del sitio ("Califícanos", después del tercer ensayo) ---------------------------
+
+const NOMBRE_HOJA_CALIFICACIONES = "Calificaciones";
+const COLUMNAS_CALIFICACIONES = [
+  "Recibido",
+  "Estrellas (1 a 5)",
+  "Comentario",
+  "Qué mejorarían",
+  "Especialidad",
+  "Ensayos hechos",
+  "Nombre",
+  "Contacto",
+];
+
+function obtenerHojaCalificaciones() {
+  const libro = SpreadsheetApp.getActiveSpreadsheet();
+  let hoja = libro.getSheetByName(NOMBRE_HOJA_CALIFICACIONES);
+  if (!hoja) {
+    hoja = libro.insertSheet(NOMBRE_HOJA_CALIFICACIONES);
+    hoja
+      .getRange(1, 1, 1, COLUMNAS_CALIFICACIONES.length)
+      .setValues([COLUMNAS_CALIFICACIONES])
+      .setFontWeight("bold");
+    hoja.setFrozenRows(1);
+  }
+  return hoja;
+}
+
+function textoLargo(valor) {
+  const t = String(valor || "").slice(0, 600);
+  return /^[=+\-@]/.test(t) ? "'" + t : t;
+}
+
+function guardarCalificacion(d) {
+  const estrellas = Number(d.estrellas);
+  if (!(estrellas >= 1 && estrellas <= 5)) return;
+  obtenerHojaCalificaciones().appendRow([
+    new Date(),
+    Math.round(estrellas),
+    textoLargo(d.comentario),
+    textoLargo(d.mejora),
+    limpiar(d.especialidad),
+    Number(d.ensayos) || "",
+    limpiar(d.nombre),
+    limpiar(d.contacto),
   ]);
 }

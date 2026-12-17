@@ -51,6 +51,16 @@ Todos los reportes se guardan: el script no pone tope por minuto ni por total. S
 para que lo revises a mano. Cada vez que cambie este archivo hay que volver a pegarlo y publicar una
 **nueva versión**; si solo se pega y no se publica, la dirección sigue usando el script anterior.
 
+## Calificaciones del sitio
+
+Después de su **tercer ensayo**, en la pantalla de resultados, a cada persona se le abre una vez la ventana
+**Califícanos**: de 1 a 5 estrellas, un comentario y qué mejorarían. Quien ya llevaba 3 ensayos o más la ve
+en su próximo resultado. Si toca "Ahora no", se le vuelve a preguntar pasados 7 días, hasta 3 veces en
+total. Los datos llegan a la pestaña **Calificaciones** (fecha, estrellas, comentario, qué mejorarían,
+especialidad, ensayos hechos y, si dejó su registro o un reporte, nombre y contacto). Para que lleguen hay
+que **volver a pegar `docs/registro-apps-script.gs` y publicar una nueva versión** (igual que en Reportes);
+mientras el script no esté actualizado, las calificaciones se pierden.
+
 ## Cómo escribirles
 
 Recomendado: WhatsApp Business (la app gratuita). Les escribes tú o Víctor, con tu propio número, el día
