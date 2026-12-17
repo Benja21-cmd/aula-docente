@@ -135,7 +135,7 @@ export const SPECIALTIES: Specialty[] = [
     level: "Liceo Técnico Profesional",
     nivel: "tp",
     active: true,
-    resumen: { preguntas: 402, desde: 2017, hasta: 2024, ejes: 4 },
+    resumen: { preguntas: 395, desde: 2017, hasta: 2024, ejes: 4 },
   },
   {
     id: "alimentos-tp",
