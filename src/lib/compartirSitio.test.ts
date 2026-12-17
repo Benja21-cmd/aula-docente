@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { mensajeWhatsApp, TEXTO_SITIO } from "@/lib/compartirSitio";
+import { ENLACE_COMPARTIR, IMAGEN_COMPARTIR, VERSION_VISTA_PREVIA } from "@/lib/base";
+import { enlaceDelSitio, mensajeWhatsApp, TEXTO_SITIO } from "@/lib/compartirSitio";
 
 describe("mensaje al compartir el sitio", () => {
   it("en WhatsApp lleva negritas y el enlace al final", () => {
@@ -11,5 +12,12 @@ describe("mensaje al compartir el sitio", () => {
   it("sin formato no queda ningún asterisco", () => {
     expect(TEXTO_SITIO).not.toContain("*");
     expect(TEXTO_SITIO).toContain("ECEP 2026");
+  });
+
+  it("el enlace lleva la versión de la vista previa y sale de la misma dirección que la imagen", () => {
+    expect(enlaceDelSitio()).toBe(ENLACE_COMPARTIR);
+    expect(ENLACE_COMPARTIR.endsWith(`/?v=${VERSION_VISTA_PREVIA}`)).toBe(true);
+    const sitio = ENLACE_COMPARTIR.replace(/\/\?v=.*$/, "");
+    expect(IMAGEN_COMPARTIR.startsWith(`${sitio}/`)).toBe(true);
   });
 });

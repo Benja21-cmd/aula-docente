@@ -1,4 +1,4 @@
-import { IMAGEN_COMPARTIR } from "@/lib/base";
+import { ENLACE_COMPARTIR, IMAGEN_COMPARTIR } from "@/lib/base";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import {
   ArrowRight,
@@ -45,11 +45,17 @@ export const Route = createFileRoute("/")({
           "Preguntas reales de la Evaluación de Conocimientos Específicos y Pedagógicos, con corrección inmediata.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:site_name", content: "DeProfe!" },
+      { property: "og:url", content: ENLACE_COMPARTIR },
+      { property: "og:locale", content: "es_CL" },
       { property: "og:image", content: IMAGEN_COMPARTIR },
+      { property: "og:image:type", content: "image/jpeg" },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: "DeProfe! — Prepara la ECEP practicando" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:image", content: IMAGEN_COMPARTIR },
+      { name: "twitter:image:alt", content: "DeProfe! — Prepara la ECEP practicando" },
     ],
   }),
   component: Index,

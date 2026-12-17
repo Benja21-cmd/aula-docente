@@ -38,3 +38,16 @@ const SITIO_PUBLICO = (
 
 /** Imagen (1200 × 630) que aparece al compartir el enlace de la portada. */
 export const IMAGEN_COMPARTIR = `${SITIO_PUBLICO}/og/deprofe-ecep-2026.jpg`;
+
+/**
+ * Versión de la vista previa. WhatsApp y otras redes guardan la vista previa de cada enlace; al
+ * cambiar este número el enlace compartido pasa a ser «nuevo» y se vuelve a leer la imagen.
+ * Súbelo cada vez que cambie la imagen, el título o la descripción.
+ */
+export const VERSION_VISTA_PREVIA = "2";
+
+/**
+ * Enlace que se comparte: siempre la dirección pública del sitio, la misma desde la que se pide la
+ * imagen (así no se mezclan dominios), con la versión de la vista previa. Es también el `og:url`.
+ */
+export const ENLACE_COMPARTIR = `${SITIO_PUBLICO}/?v=${VERSION_VISTA_PREVIA}`;

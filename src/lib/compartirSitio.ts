@@ -1,5 +1,5 @@
 import { evento } from "@/lib/analitica";
-import { BASE_ROUTER } from "@/lib/base";
+import { ENLACE_COMPARTIR } from "@/lib/base";
 
 /**
  * Mensaje al compartir el sitio. En WhatsApp los asteriscos ponen el texto en negrita; en las demás
@@ -22,10 +22,12 @@ export function mensajeWhatsApp(enlace: string): string {
   return `${TEXTO_SITIO_WHATSAPP}\n\n👉 ${enlace}`;
 }
 
-/** Dirección del sitio (no la de la pantalla en que estás): es lo que tiene sentido pasar a otra persona. */
+/**
+ * Enlace al sitio para pasar a otra persona (no el de la pantalla en que estás): la dirección
+ * pública con la versión de la vista previa, la misma desde la que se pide la imagen.
+ */
 export function enlaceDelSitio(): string {
-  const base = BASE_ROUTER === "/" ? "" : BASE_ROUTER;
-  return `${window.location.origin}${base}/`;
+  return ENLACE_COMPARTIR;
 }
 
 export async function copiar(texto: string): Promise<boolean> {
