@@ -1,9 +1,8 @@
-# Publica el sitio en GitHub Pages cada vez que se sube un cambio a main.
+# Copia antigua en GitHub Pages. El sitio real está en Cloudflare (www.deprofe.cl).
+# Solo se publica a mano desde la pestaña Actions (Run workflow).
 name: Publicar en GitHub Pages
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
