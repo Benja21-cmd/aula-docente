@@ -984,6 +984,7 @@
     "a": "logistica-abastecimiento",
     "m": "t",
     "c": 1,
+    "x": 1,
     "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2018-03.webp"],
     "s": "Existen diferentes principios de clasificación de los almacenes, uno de ellos es según su relación con el flujo de producción. Considerando lo anterior, ¿a qué clasificación corresponden los productos del siguiente listado?",
     "o": ["Productos intermedios.", "Insumos de fabricación.", "Productos varios.", "Herramientas."]
@@ -1541,15 +1542,18 @@
     "n": 42,
     "a": "produccion-instalacion",
     "m": "t",
-    "c": 0,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2018-42.webp"],
+    "c": 1,
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2018-42.webp"
+    ],
     "s": "En la fabricación de muebles, los elementos de corte de máquinas y herramientas están expuestos a un tiempo indeterminado de trabajo, hasta llegar a la deformación máxima donde se presenta el punto de rotura. ¿Entre qué puntos se encuentra la deformación plástica de un elemento de corte?",
     "o": [
       "Cuello y tensión de rotura.",
       "Límite elástico y tensión de rotura.",
       "Deformación elástica lineal y cuello.",
       "Tensión de rotura y deformación elástica no lineal."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: la zona plástica de un elemento de corte va desde el límite elástico hasta la tensión de rotura, por lo que la alternativa correcta es la B, no la A de la planilla oficial."
   },
   {
     "id": "tmu-2018-43",
@@ -1605,12 +1609,21 @@
     "y": 2018,
     "n": 47,
     "a": "sustentabilidad-tic",
-    "m": "i",
+    "m": "h",
     "c": 2,
     "img": [
       "/ecep/eb-muebles-terminaciones-madera-tp/q/2018-47.webp"
     ],
-    "obs": "DeProfe cambió esta respuesta: el símbolo mostrado corresponde al símbolo internacional de riesgo biológico (tres círculos entrelazados), no al símbolo de radiación ionizante (que usa aspas triangulares), por lo que la alternativa correcta es C) Residuos biológicos infecciosos, no la D) de la planilla oficial."
+    "obs": "DeProfe cambió esta respuesta: el símbolo mostrado corresponde al símbolo internacional de riesgo biológico (tres círculos entrelazados), no al símbolo de radiación ionizante (que usa aspas triangulares), por lo que la alternativa correcta es C) Residuos biológicos infecciosos, no la D) de la planilla oficial.",
+    "pre": "Observe la siguiente imagen y responda.",
+    "s": "¿Cuál es el tipo de desechos que deben ser identificados con el símbolo anterior?",
+    "o": [
+      "Residuos inflamables.",
+      "Residuos químicos peligrosos.",
+      "Residuos biológicos infecciosos.",
+      "Residuos radiactivos de baja intensidad."
+    ],
+    "ie": ["/ecep/eb-muebles-terminaciones-madera-tp/f/2018-47.webp"]
   },
   {
     "id": "tmu-2018-48",
@@ -2080,10 +2093,18 @@
     "n": 20,
     "a": "produccion-instalacion",
     "m": "t",
-    "c": 0,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2019-20.webp"],
+    "c": 2,
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2019-20.webp"
+    ],
     "s": "A continuación se presentan las escuadrías de tres piezas aserradas.\nPieza N°1, dimensiones 75mm x 200 mm x 3200 mm\nPieza N°2, dimensiones 0,05 m x 0,30 m x 3 m\nPieza N°3, dimensiones 3 pulgadas x 1 pie x 10 pie\n¿Cuál pieza tiene mayor volumen?",
-    "o": ["Pieza N°1", "Pieza N°2", "Pieza N°3", "Todas las piezas tienen el mismo volumen."]
+    "o": [
+      "Pieza N°1",
+      "Pieza N°2",
+      "Pieza N°3",
+      "Todas las piezas tienen el mismo volumen."
+    ],
+    "obs": "DeProfe cambió esta respuesta: con los datos del enunciado, la pieza N°1 tiene 0,048 m³, la N°2 0,045 m³ y la N°3 (3 pulgadas × 1 pie × 10 pies) 0,0708 m³, por lo que la alternativa correcta es la C, no la A de la planilla oficial."
   },
   {
     "id": "tmu-2019-21",
@@ -2925,10 +2946,18 @@
     "n": 20,
     "a": "produccion-instalacion",
     "m": "t",
-    "c": 0,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2020-20.webp"],
+    "c": 2,
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2020-20.webp"
+    ],
     "s": "A continuación se presentan las escuadrías de tres piezas aserradas.\nPieza N°1, dimensiones 75mm x 200 mm x 3200 mm\nPieza N°2, dimensiones 0,05 m x 0,30 m x 3 m\nPieza N°3, dimensiones 3 pulgadas x 1 pie x 10 pie\n¿Cuál pieza tiene mayor volumen?",
-    "o": ["Pieza N°1", "Pieza N°2", "Pieza N°3", "Todas las piezas tienen el mismo volumen."]
+    "o": [
+      "Pieza N°1",
+      "Pieza N°2",
+      "Pieza N°3",
+      "Todas las piezas tienen el mismo volumen."
+    ],
+    "obs": "DeProfe cambió esta respuesta: con los datos del enunciado, la pieza N°1 tiene 0,048 m³, la N°2 0,045 m³ y la N°3 (3 pulgadas × 1 pie × 10 pies) 0,0708 m³, por lo que la alternativa correcta es la C, no la A de la planilla oficial."
   },
   {
     "id": "tmu-2020-21",
@@ -3713,10 +3742,18 @@
     "n": 20,
     "a": "produccion-instalacion",
     "m": "t",
-    "c": 0,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2021-20.webp"],
+    "c": 2,
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2021-20.webp"
+    ],
     "s": "A continuación se presentan las escuadrías de tres piezas aserradas.\nPieza N°1, dimensiones 75mm x 200 mm x 3200 mm\nPieza N°2, dimensiones 0,05 m x 0,30 m x 3 m\nPieza N°3, dimensiones 3 pulgadas x 1 pie x 10 pie\n¿Cuál pieza tiene mayor volumen?",
-    "o": ["Pieza N°1", "Pieza N°2", "Pieza N°3", "Todas las piezas tienen el mismo volumen."]
+    "o": [
+      "Pieza N°1",
+      "Pieza N°2",
+      "Pieza N°3",
+      "Todas las piezas tienen el mismo volumen."
+    ],
+    "obs": "DeProfe cambió esta respuesta: con los datos del enunciado, la pieza N°1 tiene 0,048 m³, la N°2 0,045 m³ y la N°3 (3 pulgadas × 1 pie × 10 pies) 0,0708 m³, por lo que la alternativa correcta es la C, no la A de la planilla oficial."
   },
   {
     "id": "tmu-2021-21",
@@ -4522,15 +4559,18 @@
     "n": 19,
     "a": "logistica-abastecimiento",
     "m": "t",
-    "c": 2,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-19.webp"],
+    "c": 3,
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2024-19.webp"
+    ],
     "s": "Para recepcionar correctamente los materiales que llegan a una bodega, ¿qué documentación debe entregar el transportista?",
     "o": [
       "Requerimiento.",
       "Guía de despacho.",
       "Orden de compra y requerimiento.",
       "Factura de compra y guía de despacho."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: el transportista entrega la factura de compra y la guía de despacho; la orden de compra y el requerimiento son documentos del comprador, por lo que la alternativa correcta es la D, no la C de la planilla oficial."
   },
   {
     "id": "tmu-2024-20",
@@ -4797,15 +4837,18 @@
     "n": 39,
     "a": "produccion-instalacion",
     "m": "t",
-    "c": 1,
-    "img": ["/ecep/eb-muebles-terminaciones-madera-tp/q/2024-39.webp"],
+    "c": 2,
+    "img": [
+      "/ecep/eb-muebles-terminaciones-madera-tp/q/2024-39.webp"
+    ],
     "s": "Al utilizar un banco de sierra circular, ¿qué elementos de protección personal es necesario equipar antes del uso?",
     "o": [
       "Coleto, guantes, protector ocular, respirador.",
       "Guantes, protectores auditivo y facial, respirador.",
       "Máscara para polvo, coleto, protectores auditivo y ocular.",
       "Guantes, máscara para polvo, protectores auditivo y ocular."
-    ]
+    ],
+    "obs": "DeProfe cambió esta respuesta: en un banco de sierra circular no se usan guantes por el riesgo de atrapamiento; la alternativa que reúne las protecciones adecuadas es la C, no la B de la planilla oficial."
   },
   {
     "id": "tmu-2024-40",
