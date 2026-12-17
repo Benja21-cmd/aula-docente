@@ -1247,7 +1247,7 @@ function Resultados({
                   {estimado.puntaje.toFixed(2).replace(".", ",")}
                 </p>
               </div>
-              <span className="rounded-full bg-highlight-soft px-3 py-1 text-sm font-bold text-highlight">
+              <span className="rounded-full bg-highlight px-4 py-1.5 text-base font-extrabold text-highlight-foreground shadow-sm">
                 Categoría {estimado.categoria}
               </span>
             </div>
