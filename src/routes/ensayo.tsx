@@ -765,6 +765,7 @@ function Rindiendo({
   const q = preguntas[i]!;
   const contestadas = Object.keys(resp).length;
   const sinContestar = preguntas.length - contestadas;
+  const sinRespuesta = preguntas.flatMap((p, idx) => (resp[p.id] === undefined ? [idx + 1] : []));
   const poco = restante <= 300;
 
   return (
@@ -879,11 +880,42 @@ function Rindiendo({
 
       {confirmar && (
         <Modal titulo="¿Terminar el ensayo?" onCerrar={() => setConfirmar(false)}>
-          <p className="text-sm leading-6">
-            {sinContestar > 0
-              ? `Te quedan ${sinContestar} sin responder y ${reloj(restante)} de tiempo. Las que dejes en blanco cuentan como incorrectas.`
-              : `Respondiste todo y te quedan ${reloj(restante)}.`}
-          </p>
+          {sinContestar > 0 ? (
+            <>
+              <div className="rounded-xl border-2 border-ambar bg-ambar-soft p-3.5 text-sm leading-6">
+                <p className="font-extrabold">
+                  {sinContestar === 1
+                    ? "Tienes 1 pregunta sin responder"
+                    : `Tienes ${sinContestar} preguntas sin responder`}
+                </p>
+                <p className="mt-1">
+                  {sinContestar === 1 ? "Es la número " : "Son las números "}
+                  <span className="font-bold">
+                    {sinRespuesta.slice(0, 12).join(", ")}
+                    {sinRespuesta.length > 12 ? "…" : ""}
+                  </span>
+                  . Las que dejes en blanco cuentan como incorrectas.
+                </p>
+                <p className="mt-1">
+                  Puedes revisarlas en el mapa de preguntas: las que están sin responder aparecen
+                  con el borde punteado.
+                </p>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setConfirmar(false);
+                    setMapa(true);
+                  }}
+                  className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-highlight px-3.5 py-1.5 text-sm font-bold text-highlight-foreground"
+                >
+                  <Grid3x3 className="h-4 w-4" aria-hidden="true" /> Abrir el mapa
+                </button>
+              </div>
+              <p className="mt-3 text-sm leading-6">Te quedan {reloj(restante)} de tiempo.</p>
+            </>
+          ) : (
+            <p className="text-sm leading-6">Respondiste todo y te quedan {reloj(restante)}.</p>
+          )}
           <div className="mt-5 grid gap-3 sm:grid-cols-2">
             <Button variant="outline" className="h-12" onClick={() => setConfirmar(false)}>
               Seguir rindiendo
