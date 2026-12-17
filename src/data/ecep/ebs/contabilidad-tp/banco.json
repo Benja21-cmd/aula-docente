@@ -2912,17 +2912,12 @@
     "y": 2020,
     "n": 10,
     "a": "proceso-contable",
-    "m": "t",
+    "m": "i",
     "c": 0,
-    "img": ["/ecep/eb-contabilidad-tp/q/2020-10.webp"],
-    "v": "ok",
-    "s": "Observe los siguientes balances generales de las empresas A y B: Empresa A: Utilidad 100, Patrimonio 1000. Empresa B: Utilidad 60, Patrimonio 600. Considerando que ambas empresas tienen características similares, ¿qué se puede inferir de la situación financiera de estas dos empresas?",
-    "o": [
-      "La empresa B es más riesgosa que la empresa A.",
-      "La empresa B es más solvente que la empresa A.",
-      "La empresa B tiene más liquidez que la empresa A.",
-      "La empresa B es más atractiva para invertir que la empresa A."
-    ]
+    "img": [
+      "/ecep/eb-contabilidad-tp/q/2020-10.webp"
+    ],
+    "v": "ok"
   },
   {
     "id": "tcn-2020-11",
@@ -3321,11 +3316,19 @@
     "n": 37,
     "a": "proyectos-empresa",
     "m": "t",
-    "c": 1,
-    "img": ["/ecep/eb-contabilidad-tp/q/2020-37.webp"],
+    "c": 0,
+    "img": [
+      "/ecep/eb-contabilidad-tp/q/2020-37.webp"
+    ],
     "v": "ok",
     "s": "Una empresa realiza una importación desde Uruguay, amparada por el TLC con el Mercosur, entregando al despachante de aduanas: Invoice 254 CIF US$10 000, Póliza de seguros por US$350, CRT US$2 000. ¿Cuál es el valor de los gravámenes que se deben cancelar al ingresar a Chile?",
-    "o": ["US$1 900", "US$2 014", "US$2 280", "US$2 416"]
+    "o": [
+      "US$1 900",
+      "US$2 014",
+      "US$2 280",
+      "US$2 416"
+    ],
+    "obs": "DeProfe cambió esta respuesta: el invoice ya es CIF y, al amparo del TLC con el Mercosur, no se paga derecho ad valorem; el único gravamen es el IVA de 19 % sobre US$10.000, es decir US$1.900, por lo que la alternativa correcta es la A, no la B de la planilla oficial."
   },
   {
     "id": "tcn-2020-38",
@@ -3528,17 +3531,12 @@
     "y": 2020,
     "n": 51,
     "a": "sustentabilidad-tic",
-    "m": "t",
+    "m": "i",
     "c": 1,
-    "img": ["/ecep/eb-contabilidad-tp/q/2020-51.webp"],
-    "v": "ok",
-    "s": "Observe la siguiente señalética: un ícono de puerta con persona saliendo, tachado con un círculo rojo/gris (señal de prohibición). Según lo establecido en la normativa de seguridad, ¿qué indica la señalética anterior?",
-    "o": [
-      "No ingresar.",
-      "Vía sin salida.",
-      "No correr en pasillos.",
-      "Salida de emergencia prohibida / no utilizar como salida."
-    ]
+    "img": [
+      "/ecep/eb-contabilidad-tp/q/2020-51.webp"
+    ],
+    "v": "ok"
   },
   {
     "id": "tcn-2020-52",
@@ -4002,8 +4000,10 @@
     "n": 20,
     "a": "proceso-contable",
     "m": "t",
-    "c": 0,
-    "img": ["/ecep/eb-contabilidad-tp/q/2022-20.webp"],
+    "c": 2,
+    "img": [
+      "/ecep/eb-contabilidad-tp/q/2022-20.webp"
+    ],
     "s": "Una empresa está realizando el cierre contable del año 2021, para posteriormente efectuar la apertura del año 2022 e iniciar el ejercicio contable.\n\nPara cumplir con lo anterior, ¿cuál es el tratamiento que se debe dar a las cuentas de activos, pasivos y patrimonio al realizar el cierre contable del 2021?",
     "o": [
       "Se deben cargar las cuentas que tenían saldo deudor y abonar las cuentas que tenían saldo acreedor, hasta antes del cierre contable.",
@@ -4011,7 +4011,8 @@
       "Se deben acreditar las cuentas que tenían saldo deudor y debitar las cuentas que tenían saldo acreedor, hasta antes del cierre contable.",
       "Se deben acreditar las cuentas que tenían saldo deudor y abonar las cuentas que tenían saldo acreedor, hasta antes del cierre contable."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: al cerrar el ejercicio, las cuentas de activo, pasivo y patrimonio se saldan abonando las de saldo deudor y cargando las de saldo acreedor, por lo que la alternativa correcta es la C, no la A de la planilla oficial (la A describe el asiento de apertura)."
   },
   {
     "id": "tcn-2022-21",
@@ -4225,7 +4226,9 @@
     "a": "proyectos-empresa",
     "m": "t",
     "c": 0,
-    "img": ["/ecep/eb-contabilidad-tp/q/2022-36.webp"],
+    "img": [
+      "/ecep/eb-contabilidad-tp/q/2022-36.webp"
+    ],
     "s": "Una empresa principal exige a una empresa contratista, con la cual ha tercerizado algunas tareas en una faena, que presente el Certificado de Cumplimiento de Obligaciones Laborales y Previsionales (F-30) actualizado, para validar que está todo en regla con los cuatro trabajadores de la contratista y con el fin de poder realizar el pago correspondiente al avance de la obra.\n\nA partir de lo anterior, ¿cuál de los siguientes documentos no debe ser considerado en materia laboral, por parte de la Dirección del Trabajo, para la obtención del certificado mencionado?",
     "o": [
       "Libro auxiliar de remuneraciones.",
@@ -4233,8 +4236,7 @@
       "Comprobantes de pago de las remuneraciones.",
       "Todos los finiquitos de trabajo, ratificados ante un Ministro de Fe."
     ],
-    "v": "ok",
-    "obs": "El cuadernillo oficial 2022 repite textualmente este enunciado y sus 4 alternativas en las preguntas 36 y 37, pero la clave oficial asigna letras distintas (36=A, 37=D) a un mismo texto. Se transcribe tal cual figura en el instrumento oficial, dejando constancia de la inconsistencia detectada en la fuente."
+    "v": "ok"
   },
   {
     "id": "tcn-2022-37",
@@ -4242,8 +4244,10 @@
     "n": 37,
     "a": "proyectos-empresa",
     "m": "t",
-    "c": 3,
-    "img": ["/ecep/eb-contabilidad-tp/q/2022-37.webp"],
+    "c": 0,
+    "img": [
+      "/ecep/eb-contabilidad-tp/q/2022-37.webp"
+    ],
     "s": "Una empresa principal exige a una empresa contratista, con la cual ha tercerizado algunas tareas en una faena, que presente el Certificado de Cumplimiento de Obligaciones Laborales y Previsionales (F-30) actualizado, para validar que está todo en regla con los cuatro trabajadores de la contratista y con el fin de poder realizar el pago correspondiente al avance de la obra.\n\nA partir de lo anterior, ¿cuál de los siguientes documentos no debe ser considerado en materia laboral, por parte de la Dirección del Trabajo, para la obtención del certificado mencionado?",
     "o": [
       "Libro auxiliar de remuneraciones.",
@@ -4252,7 +4256,7 @@
       "Todos los finiquitos de trabajo, ratificados ante un Ministro de Fe."
     ],
     "v": "ok",
-    "obs": "El cuadernillo oficial 2022 repite textualmente este enunciado y sus 4 alternativas en las preguntas 36 y 37, pero la clave oficial asigna letras distintas (36=A, 37=D) a un mismo texto. Se transcribe tal cual figura en el instrumento oficial, dejando constancia de la inconsistencia detectada en la fuente."
+    "obs": "DeProfe cambió esta respuesta: el libro auxiliar de remuneraciones solo se exige a las empresas con cinco o más trabajadores y la contratista del enunciado tiene cuatro, por lo que no debe ser considerado; la alternativa correcta es la A, no la D de la planilla oficial (la pregunta 36, idéntica, tiene clave A)."
   },
   {
     "id": "tcn-2022-38",
@@ -4413,11 +4417,11 @@
     "y": 2022,
     "n": 47,
     "a": "sustentabilidad-tic",
-    "m": "t",
+    "m": "i",
     "c": 3,
-    "img": ["/ecep/eb-contabilidad-tp/q/2022-47.webp"],
-    "s": "Un trabajador finiquitado por la causal necesidades de la empresa tiene derecho a feriado legal proporcional. El trabajador considera como último día trabajado el 30 de abril, y tenía pendientes 8 días hábiles de vacaciones acumuladas de periodos anteriores.\n\nConsiderando el calendario de abril y mayo, con los feriados legales correspondientes a ese periodo, ¿cuántos días corridos de feriado legal corresponde pagar en el finiquito, sumando los días hábiles pendientes y su proporcional del periodo trabajado?",
-    "o": ["8 días corridos.", "10 días corridos.", "11 días corridos.", "12 días corridos."],
+    "img": [
+      "/ecep/eb-contabilidad-tp/q/2022-47.webp"
+    ],
     "v": "ok"
   },
   {
@@ -4715,8 +4719,10 @@
     "n": 17,
     "a": "proceso-contable",
     "m": "t",
-    "c": 0,
-    "img": ["/ecep/eb-contabilidad-tp/q/2023-17.webp"],
+    "c": 2,
+    "img": [
+      "/ecep/eb-contabilidad-tp/q/2023-17.webp"
+    ],
     "s": "Una empresa está realizando el cierre contable del año 2021, para posteriormente efectuar la apertura del año 2022 e iniciar el ejercicio contable.\n\nPara cumplir con lo anterior, ¿cuál es el tratamiento que se debe dar a las cuentas de activos, pasivos y patrimonio al realizar el cierre contable del 2021?",
     "o": [
       "Se deben cargar las cuentas que tenían saldo deudor y abonar las cuentas que tenían saldo acreedor, hasta antes del cierre contable.",
@@ -4724,7 +4730,8 @@
       "Se deben acreditar las cuentas que tenían saldo deudor y debitar las cuentas que tenían saldo acreedor, hasta antes del cierre contable.",
       "Se deben acreditar las cuentas que tenían saldo deudor y abonar las cuentas que tenían saldo acreedor, hasta antes del cierre contable."
     ],
-    "v": "ok"
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: al cerrar el ejercicio, las cuentas de activo, pasivo y patrimonio se saldan abonando las de saldo deudor y cargando las de saldo acreedor, por lo que la alternativa correcta es la C, no la A de la planilla oficial (la A describe el asiento de apertura)."
   },
   {
     "id": "tcn-2023-18",
@@ -5639,11 +5646,19 @@
     "n": 35,
     "a": "proceso-contable",
     "m": "t",
-    "c": 2,
-    "img": ["/ecep/eb-contabilidad-tp/q/2024-35.webp"],
+    "c": 0,
+    "img": [
+      "/ecep/eb-contabilidad-tp/q/2024-35.webp"
+    ],
     "s": "Un pequeño emprendedor contrata una asesoría para determinar el valor CIF de una importación, de la cual se cuenta con la siguiente información: Costo de la importación: USD$50.000. Flete: USD$200. Existe un TLC para la determinación del valor aduanero.\n\nSegún la información presentada, ¿a cuánto asciende el valor CIF?",
-    "o": ["USD$50.200", "USD$51.716", "USD$61.542", "USD$64.589"],
-    "v": "ok"
+    "o": [
+      "USD$50.200",
+      "USD$51.716",
+      "USD$61.542",
+      "USD$64.589"
+    ],
+    "v": "ok",
+    "obs": "DeProfe cambió esta respuesta: con los datos del enunciado el valor CIF es el costo más el flete, USD$50.200, por lo que la alternativa correcta es la A, no la C de la planilla oficial (el enunciado no entrega datos para llegar a USD$61.542)."
   },
   {
     "id": "tcn-2024-36",
