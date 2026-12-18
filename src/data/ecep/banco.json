@@ -2991,7 +2991,7 @@
     "c": 1,
     "img": ["/ecep/q/2020-16.webp"],
     "v": "ok",
-    "s": "Se cuenta con un listado de varios proveedores que ofrecen el mismo producto y que cumplen con las características, calidad y condiciones de post-venta requeridas.\nConsiderando el objetivo de reducir el inventario físico, ¿cuál de los siguientes factores es el más relevante en la selección definitiva del proveedor?",
+    "s": "Se cuenta con un listado de varios proveedores que ofrecen el mismo producto y que cumplen con las características, calidad y condiciones de post-venta requeridas.\nConsiderando el objetivo de reducir el inventario físico, ¿cuál de los siguientes factores es el <u>más relevante</u> en la selección definitiva del proveedor?",
     "o": [
       "El menor valor.",
       "El menor lead time.",
@@ -3668,7 +3668,7 @@
     "g": "g208",
     "rep": [2020, 2021],
     "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
-    "s": "Lea la siguiente competencia laboral: Desarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico. ¿A qué dimensión de la competencia corresponde la parte subrayada?"
+    "s": "Lea la siguiente competencia laboral: Desarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico</u>. ¿A qué dimensión de la competencia corresponde la parte subrayada?"
   },
   {
     "id": "2020-57",
@@ -4029,10 +4029,10 @@
       "/ecep/q/2021-16.webp"
     ],
     "v": "ok",
-    "s": "Se cuenta con un listado de varios proveedores que ofrecen el mismo producto y que cumplen con las características, calidad y condiciones de post-venta requeridas. Considerando el objetivo de reducir el inventario físico, ¿cuál de los siguientes factores es el más relevante en la selección definitiva del proveedor?",
+    "s": "Se cuenta con un listado de varios proveedores que ofrecen el mismo producto y que cumplen con las características, calidad y condiciones de post-venta requeridas. Considerando el objetivo de reducir el inventario físico, ¿cuál de los siguientes factores es el <u>más relevante</u> en la selección definitiva del proveedor?",
     "o": [
       "El menor valor.",
-      "El menor /ead time.",
+      "El menor <i>lead time</i>.",
       "El transporte más veloz.",
       "La mayor frecuencia de visitas del vendedor."
     ],
@@ -4735,7 +4735,7 @@
     "g": "g208",
     "rep": [2020, 2021],
     "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
-    "s": "Lea la siguiente competencia laboral: Desarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico. ¿A qué dimensión de la competencia corresponde la parte subrayada?"
+    "s": "Lea la siguiente competencia laboral: Desarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico</u>. ¿A qué dimensión de la competencia corresponde la parte subrayada?"
   },
   {
     "id": "2021-57",

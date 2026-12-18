@@ -1814,14 +1814,12 @@
     "y": 2018,
     "n": 58,
     "a": "aptitud",
-    "m": "h",
+    "m": "t",
     "c": 2,
     "img": ["/ecep/eb-edfisica/q/2018-58.webp"],
     "v": "ok",
-    "pre": "Observe el siguiente diseño de piso correspondiente al inicio de una danza folclórica de Chile:",
-    "s": "¿A qué danza corresponde el diseño de piso anterior?",
-    "o": ["Pequén.", "Refalosa.", "Cielito.", "Palomita."],
-    "ie": ["/ecep/eb-edfisica/q/2018-58.webp"]
+    "s": "Una docente ha planificado, para sus estudiantes de 6º Básico, un juego predeportivo basado en el balonmano, con el objetivo de que ejerciten la coordinación entre los jugadores para mover el balón al terreno del equipo contrario.\n¿Cuál es el fundamento del juego que está a la base del objetivo planificado?",
+    "o": ["Reconversión.", "Conducción.", "Pasar.", "Dribling."]
   },
   {
     "id": "ebe-2019-01",
@@ -5745,9 +5743,10 @@
     "n": 20,
     "a": "aptitud",
     "m": "t",
-    "c": 3,
+    "c": 1,
     "img": ["/ecep/eb-edfisica/q/2024-20.webp"],
-    "v": "ok",
+    "v": "corregida",
+    "obs": "La clave oficial de 2024 era D. La misma pregunta de 2019 y 2020 (ebe-2019-19 y ebe-2020-19) tiene como clave oficial la B, que es la definición de contractura (contracción permanente que no cede espontáneamente); la D describe un calambre. Se corrige a B.",
     "s": "¿Cuál de las siguientes alternativas describe características de una lesión muscular del tipo contractura?",
     "o": [
       "Aplastamiento fibroso o desgarro muscular, dolor difuso producto de un golpe contra una estructura, ya sea persona o superficie.",

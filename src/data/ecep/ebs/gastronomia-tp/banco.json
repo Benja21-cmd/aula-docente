@@ -3870,7 +3870,7 @@
     "c": 0,
     "img": ["/ecep/eb-gastronomia-tp/q/2020-56.webp"],
     "v": "ok",
-    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico</u>.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
     "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
     "g": "tga-r2020-56",
     "rep": [2020, 2021]
@@ -4921,7 +4921,7 @@
     "c": 0,
     "img": ["/ecep/eb-gastronomia-tp/q/2021-56.webp"],
     "v": "ok",
-    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y adaptándose a un contexto cambiante, integral y sistémico.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
+    "s": "Lea la siguiente competencia laboral:\nDesarrollar procesos asociados a proyectos de emprendimiento, fundamentando sus decisiones con conceptos técnicos y <u>adaptándose a un contexto cambiante, integral y sistémico</u>.\n¿A qué dimensión de la competencia corresponde la parte subrayada?",
     "o": ["A la actitud.", "A la destreza.", "A la habilidad.", "Al conocimiento."],
     "g": "tga-r2020-56",
     "rep": [2020, 2021]

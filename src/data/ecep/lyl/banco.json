@@ -6925,7 +6925,7 @@
     "c": 3,
     "img": [],
     "v": "ok",
-    "s": "Lea el siguiente diálogo: Veterinario: en el postoperatorio de su mascota recomiendo curar las heridas con movimientos desde dentro hacia fuera, para evitar posibles infecciones. Dueño de la mascota: Así mismo lo haré. ¿Cuál de las opciones presenta correctamente la norma ortográfica de las palabras destacadas?",
+    "s": "Lea el siguiente diálogo: Veterinario: en el postoperatorio de su mascota recomiendo curar las heridas con movimientos desde dentro hacia fuera, para evitar posibles infecciones. Dueño de la mascota: <u>Así mismo</u> lo haré. ¿Cuál de las opciones presenta correctamente la norma ortográfica de las palabras destacadas?",
     "o": [
       "Es un adverbio utilizado como “también”.",
       "Es una locución adverbial que significa “además”.",

@@ -718,7 +718,7 @@
     "c": 2,
     "img": ["/ecep/eb-ingles/q/2017-43.webp"],
     "v": "ok",
-    "s": "Read the following sentence:\nMy brother is dating a twenty-two-year-old girl.\nHow are the underlined words working as?",
+    "s": "Read the following sentence:\nMy brother is dating a <u>twenty-two-year-old</u> girl.\nHow are the underlined words working as?",
     "o": [
       "Compound nouns.",
       "Adverbs of manner.",
@@ -2660,7 +2660,7 @@
     "c": 3,
     "img": ["/ecep/eb-ingles/q/2019-39.webp"],
     "v": "ok",
-    "s": "Read the following paragraph:\n\"I carefully watched as he caught these beautiful creatures, one after the other, and then took them from the net and then stuck straight pins through their head and wings, pinning them onto a heavy cardboard sheet.\"\nWhich option best describes the function of the underlined word?",
+    "s": "Read the following paragraph:\n\"I carefully watched as he caught these beautiful creatures, one after the other, <u>and</u> then took them from the net and then stuck straight pins through their head and wings, pinning them onto a heavy cardboard sheet.\"\nWhich option <u>best describes</u> the function of the underlined word?",
     "o": [
       "It introduces a summary of something.",
       "It shows a result of something.",
