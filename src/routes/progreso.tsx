@@ -56,7 +56,7 @@ function ProgresoPage() {
   const prep = calcularPreparacion(p, c);
   const vacio = global.respondidas === 0 && p.ensayos.length === 0;
 
-  // Del eje más flojo al más fuerte: arriba queda lo que conviene trabajar primero.
+  // Del eje a mejorar al más fuerte: arriba queda lo que conviene trabajar primero.
   const ejes = c.areas
     .map((a) => {
       const d = dominio(
@@ -148,7 +148,7 @@ function ProgresoPage() {
             <div>
               <h2 className="text-2xl sm:text-3xl">Qué reforzar</h2>
               <p className="mt-1 text-sm text-muted-foreground">
-                Del eje más flojo al más fuerte. Empieza por el primero.
+                Del eje a mejorar al más fuerte. Empieza por el primero.
               </p>
             </div>
             <ul className="grid gap-3 sm:grid-cols-2">
