@@ -75,3 +75,14 @@ Se redactaron 138 explicaciones propias (51 en 2017, 45 en 2018, 29 en 2019, 4 e
 ## Observaciones sobre la interfaz
 
 Ninguna funcional. Como sugerencia menor: dado que esta especialidad incluye varios enunciados completos en idioma inglés (eje "Inglés Técnico en el Mantenimiento Aeronáutico"), podría convenir que la interfaz permita distinguir visualmente este tipo de pregunta (por ejemplo, con una pequeña etiqueta "EN"), ya que el estudiante debe saber de antemano que la comprensión lectora en inglés es parte de lo evaluado en ese eje, y no un error de carga del contenido.
+
+## Explicaciones en formato completo (dic. 2026)
+
+Se reescribieron las 258 explicaciones (2017–2021) al formato completo (análisis, conceptos, razonamiento
+paso a paso, análisis de cada alternativa, error frecuente, ejemplo y regla). Las preguntas repetidas entre
+años comparten el mismo razonamiento.
+
+Quedan **marcadas para revisión** (la explicación sigue la clave del banco, pero el contenido es discutible,
+normativo o numérico y requiere revisión de un especialista): 2017-09, 2017-10, 2017-13, 2017-14, 2017-25, 2017-27, 2017-28, 2017-30, 2017-33, 2017-34, 2017-40, 2017-52, 2017-56, 2017-59, 2017-60, 2018-09, 2018-10, 2018-11, 2018-18, 2018-24, 2018-40, 2018-41, 2018-43, 2018-48, 2018-56, 2019-10, 2019-13, 2019-14, 2019-15, 2019-25, 2019-28, 2019-35, 2019-39, 2019-42, 2019-43, 2019-50, 2019-53, 2019-55, 2020-10, 2020-13, 2020-14, 2020-15, 2020-25, 2020-28, 2020-35, 2020-39, 2020-42, 2020-43, 2020-58, 2021-01, 2021-03.
+
+Con matiz (concordantes, pero con una salvedad explicada): 2017-02, 2017-07, 2017-20, 2017-21, 2017-26, 2017-31, 2017-42, 2017-51, 2018-06, 2018-35, 2018-51, 2019-07, 2019-08, 2019-21, 2019-22, 2019-26, 2019-30, 2019-47, 2019-48, 2019-51, 2020-07, 2020-21, 2020-22, 2020-26, 2020-30, 2020-47, 2020-49, 2020-51, 2020-57, 2021-05, 2021-07, 2021-09, 2021-15, 2021-16.
