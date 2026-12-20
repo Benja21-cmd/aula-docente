@@ -12,6 +12,7 @@ import {
   responderEncuesta,
   useEstadoEncuesta,
 } from "@/lib/calificacion";
+import { useHayModalPrioritario, useRegistrarModal } from "@/lib/anuncios";
 import { useContactoConocido } from "@/lib/reportes";
 
 interface Props {
@@ -32,17 +33,21 @@ export function Calificanos({ fechas, especialidad, listo }: Props) {
   const [abierto, setAbierto] = useState(false);
   const respondida = useRef(false);
   const intentado = useRef(false);
+  const otraVentana = useHayModalPrioritario();
   const toca = debeInvitar(fechas, estado, Date.now());
 
+  // Si hay un mensaje o una encuesta abiertos, espera: no se apilan ventanas.
+  useRegistrarModal(abierto);
+
   useEffect(() => {
-    if (!listo || !toca || intentado.current) return;
+    if (!listo || !toca || otraVentana || intentado.current) return;
     const t = window.setTimeout(() => {
       intentado.current = true;
       invitacionMostrada();
       setAbierto(true);
     }, CONFIG_ENCUESTA.esperaMs);
     return () => window.clearTimeout(t);
-  }, [listo, toca]);
+  }, [listo, toca, otraVentana]);
 
   function cerrar() {
     if (!respondida.current) posponerEncuesta();

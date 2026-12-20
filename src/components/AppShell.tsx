@@ -25,7 +25,9 @@ import { BotonCompartir } from "@/components/Compartir";
 import { Llama } from "@/components/Llama";
 import { contexto, vistaPagina } from "@/lib/analitica";
 import { Logo, LogoCompleto } from "@/components/Logo";
-import { InvitacionAutomatica, RegistroGlobal } from "@/components/Registro";
+import { EncuestaEcep } from "@/components/EncuestaEcep";
+import { MensajeEcep } from "@/components/MensajeEcep";
+import { RegistroGlobal } from "@/components/Registro";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -739,7 +741,8 @@ export function AppShell({ children }: { children: ReactNode }) {
       </div>
 
       <RegistroGlobal />
-      <InvitacionAutomatica />
+      <MensajeEcep />
+      <EncuestaEcep />
       <AvisoEleccion />
 
       {!enEnsayo && (

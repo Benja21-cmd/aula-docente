@@ -53,6 +53,8 @@ function doPost(e) {
       guardarReporte(d);
     } else if (d.accion === "calificacion") {
       guardarCalificacion(d);
+    } else if (d.accion === "experiencia_ecep") {
+      guardarExperienciaEcep(d);
     } else {
       guardarSinProcesar(e.postData.contents, "Acción desconocida: " + d.accion);
     }
@@ -278,6 +280,96 @@ function probarCalificacion() {
         mejora: "",
         especialidad: "prueba",
         ensayos: 3,
+      }),
+    },
+  });
+}
+
+/* ---------------------------------------------------------------------------------------------
+ * Encuesta breve «Tu experiencia en la ECEP 2026» (acción "experiencia_ecep").
+ * Anónima: no trae nombre, contacto, especialidad ni resultado. Las preguntas q1 a q3 llegan como
+ * 1 a 5 o como una alternativa excluyente: "incierto", "sin_expectativa" o "no_utilizo_deprofe".
+ * Una respuesta repetida (mismo identificador) no se vuelve a guardar.
+ * ------------------------------------------------------------------------------------------- */
+const NOMBRE_HOJA_EXPERIENCIA = "Experiencia ECEP 2026";
+const COLUMNAS_EXPERIENCIA = [
+  "Fecha de recepción",
+  "Campaña",
+  "Versión",
+  "Identificador",
+  "Conformidad con su desempeño (1-5)",
+  "Similitud con lo esperado (1-5)",
+  "Utilidad de DeProfe! (1-5)",
+  "Qué reforzar",
+  "Comentario",
+  "Fecha en el dispositivo",
+];
+
+function obtenerHojaExperiencia() {
+  const libro = SpreadsheetApp.getActiveSpreadsheet();
+  let hoja = libro.getSheetByName(NOMBRE_HOJA_EXPERIENCIA);
+  if (!hoja) {
+    hoja = libro.insertSheet(NOMBRE_HOJA_EXPERIENCIA);
+    hoja
+      .getRange(1, 1, 1, COLUMNAS_EXPERIENCIA.length)
+      .setValues([COLUMNAS_EXPERIENCIA])
+      .setFontWeight("bold");
+    hoja.setFrozenRows(1);
+  }
+  return hoja;
+}
+
+function valorEscala(v) {
+  const n = Number(v);
+  if (typeof v !== "string" && n >= 1 && n <= 5) return Math.round(n);
+  if (v === "incierto" || v === "sin_expectativa" || v === "no_utilizo_deprofe") return v;
+  return "";
+}
+
+function guardarExperienciaEcep(d) {
+  const id = limpiar(d.id);
+  if (!id) return;
+  const q1 = valorEscala(d.q1);
+  const q2 = valorEscala(d.q2);
+  const q3 = valorEscala(d.q3);
+  const refuerzos = Array.isArray(d.q4) ? d.q4.map(limpiar).filter(Boolean).join(", ") : "";
+  const comentario = textoLargo(String(d.q5 || "").slice(0, 1000));
+  if (q1 === "" && q2 === "" && q3 === "" && !refuerzos && !comentario) return;
+  const hoja = obtenerHojaExperiencia();
+  const ultima = hoja.getLastRow();
+  if (ultima > 1) {
+    const ids = hoja.getRange(2, 4, ultima - 1, 1).getValues();
+    for (let i = 0; i < ids.length; i++) if (ids[i][0] === id) return;
+  }
+  hoja.appendRow([
+    new Date(),
+    limpiar(d.campana),
+    limpiar(d.version),
+    id,
+    q1,
+    q2,
+    q3,
+    refuerzos,
+    comentario,
+    limpiar(d.creado),
+  ]);
+}
+
+/** Prueba rápida desde el editor: Ejecutar > probarExperienciaEcep crea la pestaña con una fila de prueba. */
+function probarExperienciaEcep() {
+  doPost({
+    postData: {
+      contents: JSON.stringify({
+        accion: "experiencia_ecep",
+        campana: "experiencia_ecep_2026",
+        version: "1.0",
+        id: "prueba-" + new Date().getTime(),
+        q1: 4,
+        q2: "sin_expectativa",
+        q3: 5,
+        q4: ["nuevos_ejercicios"],
+        q5: "Fila de prueba (puedes borrarla)",
+        creado: new Date().toISOString(),
       }),
     },
   });

@@ -41,7 +41,6 @@ import { areaDe, specialtySearch, type Contenido } from "@/data/catalog";
 import { areaAccent, type AreaId } from "@/data/ecep/areas";
 import { LETRAS, type Pregunta } from "@/data/bank";
 import { useContenido } from "@/lib/especialidad";
-import { InvitacionRegistro } from "@/components/Registro";
 import { compartir } from "@/lib/compartir";
 import { armarEnsayoGuiado, vistaPrevia, type PlanEnsayo } from "@/lib/ensayoGuiado";
 import { estimarPuntaje, TRAMOS } from "@/lib/puntaje";
@@ -1444,7 +1443,6 @@ function Resultados({
         </div>
       </section>
 
-      <InvitacionRegistro origen="ensayo" exigirProgreso={false} />
 
       <section className="space-y-1 rounded-2xl bg-card p-5 sm:p-7">
         <h2 className="text-xl font-extrabold">Resultado por eje</h2>
