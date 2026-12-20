@@ -58,3 +58,22 @@ Se redactaron 237 explicaciones propias (45 en 2017, 41 en 2018, 31 en 2019, 30 
 ## Observaciones sobre la interfaz
 
 Ninguna funcional detectada durante esta auditoría.
+
+## Explicaciones en formato completo (dic. 2026)
+
+Se reescribieron las 300 explicaciones (2017, 2018, 2019, 2020 y 2024) al formato completo (análisis, conceptos,
+razonamiento paso a paso, análisis de cada alternativa, error frecuente, ejemplo y regla). Las preguntas repetidas
+entre años comparten el mismo razonamiento. La prueba 2024 es de tipo docente (enseñanza, evaluación y
+especialidad), y sus preguntas pedagógicas se explicaron según los criterios del enunciado.
+
+Quedan **marcadas para revisión** (la explicación sigue la clave del banco, pero el contenido es discutible,
+normativo, numérico o la imagen no permite confirmarlo): 2017-12, 2017-18, 2017-23, 2017-44, 2017-45, 2017-49, 2017-51, 2017-52, 2017-56, 2017-59, 2017-60, 2018-06, 2018-17, 2018-22, 2018-26, 2018-48, 2018-49, 2018-51, 2018-56, 2019-13, 2019-22, 2019-26, 2019-48, 2019-49, 2019-50, 2019-51, 2019-55, 2020-25, 2024-20, 2024-30, 2024-32, 2024-44, 2024-49, 2024-50, 2024-56, 2024-57, 2024-59.
+
+Con matiz (concordantes, pero con una salvedad explicada): 77 preguntas, entre ellas 2017-04, 2017-09, 2017-13, 2018-16, 2019-17, 2020-15, 2020-32, 2024-01, 2024-47 y 2024-53.
+
+Casos en que la clave parece no coincidir con la práctica y conviene que un especialista la confirme:
+2017-12 (gas de protección TIG en aluminio), 2017-23 (válvula de 4 conexiones con solo 3 líneas visibles),
+2017-44 (polea 200 vs 450 rpm), 2017-45 (símbolo 1 vs clave 3), 2018-06 (amperímetro "sin desconectar"),
+2018-17 (megóhmetro), 2018-22 (manguera: dos diámetros cumplen), 2018-26 (variador y potencia),
+2024-44 (corriente de fuga con la tierra incluida en la pinza), 2024-56 (envase de aluminio: la práctica es
+embutido) y 2024-57 (extrusión para una pieza con perforación ciega).
