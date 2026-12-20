@@ -5,7 +5,6 @@ import {
   campanaVigente,
   claveExperiencia,
   claveMensaje,
-  claveMensajeSesion,
   fijarMarca,
   leerMarca,
 } from "@/lib/anuncios";
@@ -167,14 +166,13 @@ export function anotarExperiencia(estado: EstadoExperiencia) {
 }
 
 /**
- * ¿Corresponde invitar ahora? Solo a quien ya vio el mensaje institucional en una visita anterior
- * (nunca en la misma, para no apilar ventanas ni presionar), mientras la campaña esté vigente y
- * mientras no haya respondido ni descartado la invitación.
+ * ¿Corresponde invitar ahora? Mientras la campaña esté vigente y la persona no haya respondido ni
+ * descartado la invitación. Si el mensaje institucional sigue vigente y aún no lo ha visto, espera:
+ * primero va el mensaje y la encuesta se ofrece apenas lo cierra (nunca las dos a la vez).
  */
 export function debeInvitarExperiencia(ahora = Date.now()): boolean {
   if (!campanaVigente(CAMPANA_EXPERIENCIA, ahora)) return false;
   if (estadoExperiencia() !== null) return false;
-  if (leerMarca(claveMensaje(CAMPANA_MENSAJE)) === null) return false;
-  if (leerMarca(claveMensajeSesion(CAMPANA_MENSAJE), "sesion") !== null) return false;
+  if (campanaVigente(CAMPANA_MENSAJE, ahora) && leerMarca(claveMensaje(CAMPANA_MENSAJE)) === null) return false;
   return true;
 }

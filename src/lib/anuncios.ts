@@ -102,7 +102,6 @@ export function useMarca(clave: string, medio: Medio = "local"): string | null {
 }
 
 export const claveMensaje = (c: Campana = CAMPANA_MENSAJE) => `deprofe.anuncio.${c.id}`;
-export const claveMensajeSesion = (c: Campana = CAMPANA_MENSAJE) => `deprofe.anuncio.sesion.${c.id}`;
 export const claveExperiencia = (c: Campana = CAMPANA_EXPERIENCIA) => `deprofe.encuesta.${c.id}`;
 
 /* ---------------------------------------------------------------------------------------------
@@ -114,6 +113,11 @@ const oyentesModal = new Set<() => void>();
 
 function avisarModal() {
   oyentesModal.forEach((f) => f());
+}
+
+/** ¿Hay ahora una ventana prioritaria abierta? (para comprobarlo justo antes de abrir otra) */
+export function hayModalAbierto(): boolean {
+  return abiertos > 0;
 }
 
 /** Anota que este componente tiene una ventana prioritaria abierta mientras `abierto` sea verdadero. */

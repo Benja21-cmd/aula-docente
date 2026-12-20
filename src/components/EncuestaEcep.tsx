@@ -9,7 +9,7 @@ import {
   CAMPANA_MENSAJE,
   claveExperiencia,
   claveMensaje,
-  claveMensajeSesion,
+  hayModalAbierto,
   useHayModalPrioritario,
   useMarca,
   useRegistrarModal,
@@ -40,9 +40,9 @@ const BOTON_SECUNDARIO =
   "inline-flex h-12 items-center justify-center rounded-xl border border-border bg-card px-5 text-base font-semibold text-foreground transition-colors hover:border-foreground/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-highlight sm:h-11 sm:text-sm";
 
 /**
- * Invitación y encuesta breve «Tu experiencia en la ECEP 2026». Se ofrece en una visita posterior al
- * mensaje institucional, nunca durante un ensayo o una práctica ni encima de otra ventana, y como
- * máximo una vez: «Ahora no», «No la rendí», la X o Escape la cierran para siempre en este navegador.
+ * Invitación y encuesta breve «Tu experiencia en la ECEP 2026». Se ofrece apenas la persona cierra el
+ * mensaje institucional (nunca encima de él), nunca durante un ensayo o una práctica ni encima de otra
+ * ventana, y como máximo una vez: «Ahora no», «No la rendí», la X o Escape la cierran para siempre en este navegador.
  * Todo lo que se pregunta es opcional. Se activa y se retira desde `CAMPANA_EXPERIENCIA`.
  */
 export function EncuestaEcep() {
@@ -55,7 +55,6 @@ export function EncuestaEcep() {
   // Se leen para que el componente se entere cuando cambian (p. ej. se respondió en otra pestaña).
   useMarca(claveExperiencia(CAMPANA_EXPERIENCIA));
   useMarca(claveMensaje(CAMPANA_MENSAJE));
-  useMarca(claveMensajeSesion(CAMPANA_MENSAJE), "sesion");
 
   const [abierta, setAbierta] = useState(false);
   const [fase, setFase] = useState<Fase>("invita");
@@ -73,11 +72,13 @@ export function EncuestaEcep() {
 
   useEffect(() => {
     if (!toca || yaSalio.current) return;
+    // Corta pausa tras cerrar el mensaje institucional: se siente como un paso siguiente, no apilado.
     const t = window.setTimeout(() => {
+      if (hayModalAbierto()) return;
       yaSalio.current = true;
       evento("experiencia_ecep_mostrada", {});
       setAbierta(true);
-    }, 1500);
+    }, 700);
     return () => window.clearTimeout(t);
   }, [toca]);
 

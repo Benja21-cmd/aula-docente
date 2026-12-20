@@ -8,7 +8,6 @@ import {
   CAMPANA_MENSAJE,
   campanaVigente,
   claveMensaje,
-  claveMensajeSesion,
   fijarMarca,
   useHayModalPrioritario,
   useMarca,
@@ -54,7 +53,6 @@ export function MensajeEcep() {
       yaSalio.current = true;
       // Se anota al mostrarlo: recargar, navegar o volver a entrar no lo repite.
       fijarMarca(claveMensaje(), String(Date.now()));
-      fijarMarca(claveMensajeSesion(), "1", "sesion");
       setAbierto(true);
     }, 900);
     return () => window.clearTimeout(t);

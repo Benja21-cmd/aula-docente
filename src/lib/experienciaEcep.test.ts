@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from "vitest";
-import { CAMPANA_EXPERIENCIA, CAMPANA_MENSAJE, campanaVigente, claveMensaje, claveMensajeSesion, fijarMarca } from "@/lib/anuncios";
+import { CAMPANA_EXPERIENCIA, CAMPANA_MENSAJE, campanaVigente, claveMensaje, fijarMarca } from "@/lib/anuncios";
 import {
   RESPUESTAS_VACIAS,
   anotarExperiencia,
@@ -52,16 +52,12 @@ describe("encuesta de experiencia ECEP", () => {
     expect(armarEnvio({ ...RESPUESTAS_VACIAS, q5: "x".repeat(1001) }, "a")).toBeNull();
   });
 
-  it("solo invita en una visita posterior al mensaje y una única vez", () => {
+  it("espera al mensaje institucional y luego invita una única vez", () => {
     localStorage.clear();
-    sessionStorage.clear();
     expect(CAMPANA_EXPERIENCIA.activa).toBe(true);
-    expect(debeInvitarExperiencia()).toBe(false); // aún no vio el mensaje
+    expect(debeInvitarExperiencia()).toBe(false); // el mensaje aún no se ha visto: va primero
     fijarMarca(claveMensaje(CAMPANA_MENSAJE), "1");
-    fijarMarca(claveMensajeSesion(CAMPANA_MENSAJE), "1", "sesion");
-    expect(debeInvitarExperiencia()).toBe(false); // lo vio en esta misma visita
-    sessionStorage.clear();
-    // (la memoria en proceso conserva la marca de sesión; se limpia con una marca vacía)
+    expect(debeInvitarExperiencia()).toBe(true); // ya lo vio: se ofrece la encuesta
     expect(estadoExperiencia()).toBeNull();
     anotarExperiencia("ahora_no");
     expect(estadoExperiencia()).toBe("ahora_no");
