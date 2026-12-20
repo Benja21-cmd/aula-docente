@@ -59,3 +59,25 @@ Esta especialidad no cuenta con ninguna explicación pedagógica redactada todav
 - Revisión manual de las 32 preguntas con alternativas posiblemente mal extraídas y de la pregunta `trc-2024-23`.
 - Revisión manual de la clasificación por eje, en particular para equilibrar "Conocimientos técnicos" y "Nociones generales".
 - Redacción de explicaciones pedagógicas.
+
+## Explicaciones en formato completo (dic. 2026)
+
+Se reescribieron las 359 explicaciones (2017, 2018, 2019, 2020, 2021 y 2024) al formato completo (análisis,
+conceptos, razonamiento paso a paso, análisis de cada alternativa, error frecuente, ejemplo y regla). Las
+preguntas repetidas entre años comparten el mismo razonamiento (la prueba 2020 se resolvió casi por completo con
+preguntas ya explicadas de otros años). La prueba 2024 es de tipo docente.
+
+Quedan **marcadas para revisión** (la explicación sigue la clave del banco, pero el contenido es discutible,
+normativo, numérico o la imagen no permite confirmarlo): 116 preguntas. Por año: 2017 (11): 2017-02, 2017-13,
+2017-23, 2017-31, 2017-44, 2017-49, 2017-51, 2017-52, 2017-56, 2017-59, 2017-60. 2018 (13): 2018-06, 2018-20, 2018-24,
+2018-25, 2018-26, 2018-31, 2018-33, 2018-37, 2018-42, 2018-48, 2018-49, 2018-51, 2018-56. 2019 (16): 2019-07, 2019-11,
+2019-17, 2019-19, 2019-20, 2019-21, 2019-26, 2019-34, 2019-45, 2019-48, 2019-49, 2019-50, 2019-51, 2019-55, 2019-56.
+2020 (36), 2021 (14) y 2024 (23): se pueden listar con el dictamen "marcada para revisión" en cada archivo.
+
+Con matiz (concordantes, pero con una salvedad explicada): 94 preguntas.
+
+Casos en que la clave parece no coincidir con la práctica o con los datos del enunciado y conviene que un
+especialista la confirme: 2017-13 (denominación del arranque por devanado parcial), 2018-26 (cubicación de ducto sin
+el largo), 2018-42 (gas inerte: en la práctica es nitrógeno), 2019-20 (peso de la tubería no reproducible con los datos),
+2024-31 (presiones de oxígeno y acetileno), 2024-32 (caudal de nitrógeno en L/s), 2024-54 (un evaporador con poco aire
+también puede bajar el sobrecalentamiento) y las preguntas normativas (NCh 3241, DITAR) con valores numéricos.
