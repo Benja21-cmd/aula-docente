@@ -151,3 +151,19 @@ ejes: 7 }`.
 ## Hallazgos de interfaz
 
 Ninguno detectado durante esta carga.
+
+## Explicaciones en formato completo (dic. 2026)
+
+Se reescribieron las 258 explicaciones (2017–2021) al formato completo (análisis, conceptos, razonamiento
+paso a paso, análisis de cada alternativa, error frecuente, ejemplo y regla). Las preguntas repetidas entre
+años comparten el mismo razonamiento.
+
+Quedan **marcadas para revisión** (la explicación sigue la clave del banco, pero el contenido es discutible,
+normativo o numérico y requiere revisión de un especialista): 2017-04, 2017-09, 2017-13, 2017-14, 2017-17, 2017-19, 2017-20, 2017-21, 2017-30, 2017-31, 2017-33, 2017-34, 2017-36, 2017-38, 2017-39, 2017-45, 2017-49, 2017-51, 2017-52, 2017-56, 2017-59, 2017-60, 2018-04, 2018-06, 2018-10, 2018-13, 2018-15, 2018-16, 2018-17, 2018-18, 2018-20, 2018-21, 2018-22, 2018-24, 2018-25, 2018-27, 2018-28, 2018-31, 2018-32, 2018-33, 2018-34, 2018-36, 2018-37, 2018-38, 2018-39, 2018-41, 2018-42, 2018-43, 2018-48, 2018-49, 2018-51, 2018-56, 2019-02, 2019-12, 2019-13, 2019-14, 2019-17, 2019-18, 2019-19, 2019-24, 2019-31, 2019-35, 2019-36, 2019-45, 2019-48, 2019-49, 2019-50, 2019-51, 2019-55, 2020-02, 2020-12, 2020-13, 2020-14, 2020-17, 2020-18, 2020-19, 2020-24, 2020-31, 2020-35, 2020-36, 2020-45, 2021-01, 2021-02.
+
+Con matiz (concordantes, pero con una salvedad explicada): 2017-05, 2017-06, 2017-10, 2017-11, 2017-32, 2017-41, 2017-43, 2018-23, 2018-29, 2018-40, 2018-45, 2019-06, 2019-10, 2019-11, 2019-15, 2019-21, 2019-26, 2019-32, 2019-43, 2019-47, 2019-53, 2019-57, 2019-58, 2020-06, 2020-10, 2020-11, 2020-15, 2020-21, 2020-26, 2020-32, 2020-43, 2020-47, 2020-49, 2020-51, 2020-57, 2020-58, 2021-03, 2021-05, 2021-07, 2021-09, 2021-15, 2021-16.
+
+Casos en que la clave del banco parece no coincidir con la práctica o la norma y conviene que un especialista
+la confirme: 2018-04 (Silence Mayday), 2018-06 (canal de mensajes de urgencia), 2018-17 (significado del rojo),
+2018-36 (clase 4 del IMDG), 2018-38 (fondo azul), 2018-42 (hemorragia), 2018-43 (hipotermia) y 2017-04 (gas de
+protección TIG para níquel; la pregunta equivalente de 2019 ya fue corregida por DeProfe! a helio).
