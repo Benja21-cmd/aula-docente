@@ -68,3 +68,12 @@ Falta una auditoría pregunta por pregunta de esta clasificación.
 - **1 pregunta excluida** (`aten-2018-05`): sin texto ni imagen utilizable, no se cargó.
 - **Sin explicaciones todavía.** La especialidad queda con `explicaciones: false` en `registro.ts`:
   se agregarán en una próxima carga.
+
+## Explicaciones en formato completo (dic. 2026)
+
+Se reescribieron las 444 explicaciones (2017–2024) al formato completo. Quedan **marcadas para revisión**
+(siguen la clave del banco, pero el contenido es discutible, normativo o clínico y requiere revisión de un
+especialista): 2024-37, 2024-39, 2024-43, 2024-45, 2024-52, 2024-54, 2024-58, 2024-59; 2021-16, 2021-30,
+2021-45, 2021-56; 2019-28 y 2017-28 (clave B del banco frente a D oficial, IAAS), 2019-48, 2019-49, 2019-50,
+2019-51, 2019-52; 2018-06, 2018-48, 2018-50; 2017-12, 2017-27, 2017-31, 2017-53, 2017-54, 2017-55, 2017-57,
+2017-58, 2017-59. Las explicaciones de docencia y normativa son más breves que las clínicas.

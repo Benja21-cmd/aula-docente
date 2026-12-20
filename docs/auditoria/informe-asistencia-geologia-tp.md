@@ -69,3 +69,17 @@ pregunta de esta clasificación.
   utilizable, no se cargaron.
 - **Sin explicaciones todavía.** La especialidad queda con `explicaciones: false` en `registro.ts`:
   se agregarán en una próxima carga.
+
+## Explicaciones en formato completo (dic. 2026)
+
+Se reescribieron las 444 explicaciones (2017–2024) al formato completo (análisis, conceptos, razonamiento
+paso a paso, análisis de cada alternativa, error frecuente, ejemplo y regla). Las preguntas repetidas entre
+años comparten el mismo razonamiento. Las 3 preguntas de 2018 que antes figuraban como excluidas
+(`asge-2018-07`, `-18`, `-42`) están en el banco y tienen explicación.
+
+Quedan **marcadas para revisión** (la explicación sigue la clave del banco, pero el contenido es discutible o
+normativo y requiere revisión de un especialista): 2024-14, 2024-32; 2023-30, 2023-39; 2021-04, 2021-06,
+2021-30, 2021-32, 2021-49; 2018-17, 2018-24, 2018-37; 2017-01, 2017-04, 2017-17, 2017-26, 2017-36, 2017-40,
+2017-45, 2017-52, 2017-56, 2017-59, 2017-60. Con matiz (concordantes, pero con una salvedad explicada):
+2023-17/21/33, 2021-51/57/59, 2018-03, 2018-10, 2018-23, 2018-35, 2018-38, 2017-15, 2017-16, 2017-21, 2017-41.
+2017-18 usa la clave corregida por DeProfe! (aire reverso, D).
