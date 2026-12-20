@@ -143,3 +143,14 @@ ejes: 5 }`.
 ## Hallazgos de interfaz
 
 Ninguno detectado durante esta carga.
+
+## Explicaciones en formato completo (dic. 2026)
+
+Las 300 preguntas de Operaciones Portuarias (2017, 2018, 2019, 2020 y 2024) fueron reescritas al formato completo (análisis del problema, conceptos, razonamiento
+paso a paso, análisis de cada alternativa, error frecuente, ejemplo y regla). Las preguntas repetidas entre años comparten el mismo razonamiento.
+
+Quedan **marcadas para revisión** (la explicación sigue la clave del banco, pero el contenido es discutible, normativo o numérico y requiere revisión de un especialista): 2017-16, 2017-21, 2017-49, 2017-51, 2017-52, 2017-56, 2017-59, 2017-60, 2018-18, 2018-39, 2018-48, 2018-49, 2018-51, 2018-56, 2019-18, 2019-20, 2019-30, 2019-39, 2019-48, 2019-49, 2019-50, 2019-55, 2020-18, 2020-29, 2020-30, 2024-37, 2024-43.
+
+Con matiz (concordantes, pero con una salvedad explicada): 2017-02, 2017-07, 2017-14, 2017-18, 2017-23, 2017-30, 2017-44, 2018-02, 2018-04, 2018-05, 2018-14, 2018-16, 2018-17, 2018-20, 2018-23, 2018-27, 2018-33, 2018-41, 2018-44, 2018-47, 2019-02, 2019-04, 2019-05, 2019-07, 2019-09, 2019-11, 2019-16, 2019-26, 2019-31, 2019-33, 2019-34, 2019-37, 2019-38, 2019-44, 2019-47, 2019-53, 2019-57, 2019-58, 2020-02, 2020-09, 2020-10, 2020-19, 2020-22, 2020-24, 2020-25, 2020-26, 2020-31, 2020-33, 2020-35, 2020-36, 2020-38, 2020-39, 2020-40, 2020-41, 2020-47, 2020-50, 2020-51, 2020-52, 2020-57, 2024-02, 2024-08, 2024-15, 2024-21, 2024-35, 2024-36, 2024-41, 2024-42, 2024-53, 2024-55, 2024-56, 2024-57.
+
+Casos en que la clave del banco parece discutible y conviene que un especialista la confirme: 2017-16 (calidad de mercancía nacional tras salida temporal), 2018-18 (documento para el canje del B/L), 2018-39 (orden de apilamiento), 2019-20 (recinto de depósito sin pago previo), 2019-30 (responsable de la ficha de datos de seguridad), 2020-18 y 2024-37 (rombo de riesgos que corresponde a NFPA 704 y no al IMDG) y 2020-29 (tasa por admisión temporal).

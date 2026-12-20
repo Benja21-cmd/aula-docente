@@ -97,3 +97,14 @@ true`, `avisoPruebas` indicando que sólo 2024 está disponible).
 ## Hallazgos de interfaz
 
 Ninguno detectado durante esta carga (no se tocó código de interfaz).
+
+## Explicaciones en formato completo (dic. 2026)
+
+Las 60 preguntas de Pesquería (2024) fueron reescritas al formato completo (análisis del problema, conceptos, razonamiento
+paso a paso, análisis de cada alternativa, error frecuente, ejemplo y regla). Las preguntas repetidas entre años comparten el mismo razonamiento.
+
+Quedan **marcadas para revisión** (la explicación sigue la clave del banco, pero el contenido es discutible, normativo o numérico y requiere revisión de un especialista): 2024-01, 2024-12, 2024-15, 2024-32, 2024-45.
+
+Con matiz (concordantes, pero con una salvedad explicada): 2024-03, 2024-04, 2024-06, 2024-09, 2024-13, 2024-14, 2024-19, 2024-20, 2024-21, 2024-26, 2024-29, 2024-30, 2024-35, 2024-37, 2024-38, 2024-43, 2024-47, 2024-49, 2024-51, 2024-57, 2024-58.
+
+Casos que conviene confirmar con un especialista: 2024-01 (especie con prohibición de descarte), 2024-12 y 2024-15 (lectura de figuras de redes), 2024-32 (identificación de nudos en la figura) y 2024-45 (el elemento que evita cocas suele ser el destorcedor; el banco responde grillete).
