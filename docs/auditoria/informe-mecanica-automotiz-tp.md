@@ -78,3 +78,13 @@ Se redactaron 269 explicaciones propias (agrupadas en 94 grupos de preguntas rep
 ## Observaciones sobre la interfaz
 
 Ninguna funcional. Como sugerencia menor, igual que en auditorías anteriores: dado que varias preguntas de esta especialidad presentan imágenes con detalle técnico fino (diagramas de circuitos hidráulicos y eléctricos, símbolos normados ISO 1219, despieces mecánicos con piezas rotuladas por letras o números), convendría verificar que el recorte se vea con suficiente nitidez al ampliar en pantallas pequeñas, ya que la lectura correcta de esos rótulos es parte necesaria de la pregunta.
+
+## Explicaciones en formato completo (dic. 2026)
+
+Se reescribieron las 444 explicaciones (2017 a 2024) al formato completo (análisis, conceptos, razonamiento paso a paso, análisis de cada alternativa, error frecuente, ejemplo y regla). Las preguntas repetidas entre años comparten el mismo razonamiento. Las pruebas 2022, 2023 y 2024 son de tipo docente y se redactaron una a una.
+
+Quedan **marcadas para revisión** (la explicación sigue la clave del banco, pero el contenido es discutible, normativo, numérico o la imagen no permite confirmarlo): 44 preguntas. Por año: 2017 (14): 2017-18, 2017-19, 2017-22, 2017-23, 2017-29, 2017-33, 2017-42, 2017-43, 2017-49, 2017-51, 2017-52, 2017-56, 2017-59, 2017-60; 2018 (12): 2018-11, 2018-13, 2018-16, 2018-23, 2018-33, 2018-37, 2018-42, 2018-45, 2018-48, 2018-49, 2018-51, 2018-56; 2019 (9): 2019-11, 2019-21, 2019-37, 2019-38, 2019-48, 2019-49, 2019-50, 2019-51, 2019-55; 2020 (2): 2020-33, 2020-38; 2021 (2): 2021-33, 2021-38; 2022 (2): 2022-24, 2022-39; 2023 (1): 2023-21; 2024 (2): 2024-09, 2024-37.
+
+Con matiz (concordantes, pero con una salvedad explicada): 103 preguntas.
+
+Casos en que la clave parece no coincidir con la práctica y conviene que un especialista la confirme: 2017-29 (holgura 0,11 mm frente al admisible 0,10 mm), 2017-43 (presión estable frente a "fuga"), 2018-23, 2018-33 (rango de psi del compresor), 2019-21 (prueba de calado), 2020-33 (válvula compensadora), 2024-09 (la analogía hidráulica habitual asocia el voltaje a la presión y no al caudal) y las preguntas normativas con números (2023-21, decreto de emisiones).
