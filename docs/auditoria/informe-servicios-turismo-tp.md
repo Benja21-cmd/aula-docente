@@ -172,3 +172,20 @@ por pregunta de esta clasificación.
 - **Explicaciones**: solo cubren la prueba 2017. Las de 2018-2024 se agregarán en una próxima carga.
 - 66 preguntas con posible mezcla de alternativas y tabla, marcadas en `obs` para revisión manual.
 - Clasificación de ejes de 2018-2024: primera pasada automática, pendiente de revisión fina.
+
+## Explicaciones en formato completo (dic. 2026)
+
+Se reescribieron en formato paso a paso las explicaciones de las pruebas 2017 a 2024 (444 preguntas con explicación). Se siguió la clave oficial; cuando no se pudo verificar un dato, la explicación lo indica como «concordante con matiz» o «marcada para revisión».
+
+| Año | Preguntas | Marcadas para revisión | Clave cambiada por DeProfe | Concordantes con matiz |
+|---|---|---|---|---|
+| 2017 | 60 | 4 | 2 | 24 |
+| 2018 | 60 | 2 | 2 | 36 |
+| 2019 | 60 | 3 | 3 | 46 |
+| 2020 | 60 | 2 | 0 | 54 |
+| 2021 | 60 | 2 | 0 | 54 |
+| 2022 | 42 | 5 | 0 | 37 |
+| 2023 | 42 | 1 | 0 | 41 |
+| 2024 | 60 | 1 | 0 | 59 |
+
+Las preguntas «marcadas para revisión» y las de «clave cambiada por DeProfe» conviene confirmarlas con la fuente oficial antes de darlas por definitivas.
