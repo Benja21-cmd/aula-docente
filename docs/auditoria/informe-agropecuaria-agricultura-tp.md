@@ -72,3 +72,19 @@ Falta una auditoría pregunta por pregunta de esta clasificación.
 - 42 preguntas en modo imagen y 28 con alternativas posiblemente mezcladas quedan pendientes de
   transcripción/corrección manual (detalle arriba).
 - Salvo la corrección de 2018-47, se tomó siempre la clave oficial de la planilla/PDF/Excel.
+
+
+## Explicaciones en formato completo (dic. 2026)
+
+Se reescribieron las 444 explicaciones (2017 a 2024) al formato completo: análisis del problema, conceptos, razonamiento paso a paso, análisis de cada alternativa, error frecuente, ejemplo, pregunta de práctica, dictamen y regla para recordar. Las preguntas repetidas entre años o con otras especialidades (la prueba 2021 coincide con la de 2020; los ítems docentes comunes se tomaron de especialidades ya explicadas) comparten el mismo razonamiento y se verificaron contra la imagen y la clave antes de reutilizarlas. Los cálculos (dosis, riego, rendimiento, caudales) se rehicieron paso a paso; cuando la clave oficial difiere levemente del cálculo se marcó "concordante con matiz", y cuando el enunciado y la clave no concuerdan claramente se marcó "para revisión" sin cambiar la clave.
+
+| Año | Preguntas | Marcadas para revisión | Con matiz |
+| --- | --- | --- | --- |
+| 2017 | 60 | 4 (2017-51, 2017-43, 2017-52, 2017-59) | 17 |
+| 2018 | 60 | 6 (2018-50, 2018-51, 2018-41, 2018-09, 2018-48, 2018-56) | 20 |
+| 2019 | 60 | 4 (2019-50, 2019-51, 2019-52, 2019-48) | 25 |
+| 2020 | 60 | 2 (2020-56, 2020-27) | 23 |
+| 2021 | 60 | 2 (2021-56, 2021-27) | 22 |
+| 2022 | 42 | 1 (2022-14) | 10 |
+| 2023 | 42 | 1 (2023-31) | 16 |
+| 2024 | 60 | 2 (2024-44, 2024-52) | 19 |
