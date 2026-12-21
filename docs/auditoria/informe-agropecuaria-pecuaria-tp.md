@@ -68,3 +68,17 @@ pregunta por pregunta de esta clasificación.
   transcripción/corrección manual (detalle arriba).
 - No se intentó resolver dudas de clave: se tomó siempre la clave oficial de la planilla/PDF
   correspondiente.
+
+## Explicaciones en formato completo (dic. 2026)
+
+Se reescribieron las 389 explicaciones (2017 a 2023) al formato completo: análisis del problema, conceptos, razonamiento paso a paso, análisis de cada alternativa, error frecuente, ejemplo, pregunta de práctica, dictamen y regla para recordar. Se siguió siempre la clave del banco. Las preguntas repetidas entre años o con otras especialidades (ítems docentes comunes con Agricultura) comparten el mismo razonamiento. Donde la clave del banco fue cambiada por DeProfe respecto de la planilla oficial, la explicación lo indica y la marca "para revisión". Cuando una misma pregunta aparece en distintos años con claves distintas (por ejemplo la edad de sexaje de pavos, el pH del ensilaje, los segundos de descongelado de la pajuela, la sala de ordeña), cada año explica su propia clave y la marca para revisión; no se unificaron. Esas diferencias deben resolverse con la fuente oficial.
+
+| Año | Preguntas | Marcadas para revisión | De ellas, clave cambiada por DeProfe | Con matiz |
+| --- | --- | --- | --- | --- |
+| 2017 | 60 | 32 | 23 | 10 |
+| 2018 | 60 | 30 | 26 | 12 |
+| 2019 | 60 | 26 | 20 | 22 |
+| 2020 | 60 | 22 | 18 | 30 |
+| 2021 | 60 | 31 | 15 | 22 |
+| 2022 | 47 | 3 | 1 | 19 |
+| 2023 | 42 | 2 | 1 | 18 |
