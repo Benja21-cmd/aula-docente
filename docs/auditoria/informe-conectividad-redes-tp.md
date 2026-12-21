@@ -36,7 +36,7 @@ extractor automático en una sola pregunta. Se separaron a mano, incluida la ima
 
 ## Pendientes
 
-- **2021 y 2022 no se cargaron**, por el mismo motivo que 2022/2023 de Atención de Párvulos: cada
+- **Nota posterior:** 2021 (47 preguntas) y 2022 (42) ya están cargadas en el banco. Texto original de la carga inicial: **2021 y 2022 no se cargaron**, por el mismo motivo que 2022/2023 de Atención de Párvulos: cada
   pregunta está incrustada como una imagen completa en vez de dibujarse con texto + vector, y el
   conteo automático no cuadra de forma confiable con las 60 de la clave. Quedan con sus PDF, claves y
   rasters preparados en `/home/claude/work/educacion_tp/por_especialidad/conectividad-redes-tp/`.
@@ -44,7 +44,7 @@ extractor automático en una sola pregunta. Se separaron a mano, incluida la ima
 - **Ejes (`a`)** son una primera pasada automática por palabras clave contra el temario oficial:
   recomendable auditarlos, en particular el eje "Instalación" que concentró casi la mitad de las
   preguntas (142 de 300).
-- **Explicaciones** no se escribieron en esta carga (`explicaciones: false`).
+- **Explicaciones**: no se escribieron en la carga inicial; hoy cubren todas las pruebas cargadas, en formato completo (ver «Explicaciones en formato completo (dic. 2026)»).
 - Igual que en Atención de Párvulos, no se hizo una auditoría de clave pregunta por pregunta más allá
   de la revisada arriba; queda pendiente.
 
@@ -58,3 +58,19 @@ Ninguno: no se tocó código de interfaz.
 - Imágenes: `public/ecep/eb-conectividad-redes-tp/q/` (300) y `.../f/` (52)
 - Registro: `src/data/ecep/ebs/registro.ts`, `src/data/ecep/ebs/areas.ts`,
   `src/data/specialties.ts`, `src/data/niveles.ts`
+
+## Explicaciones en formato completo (dic. 2026)
+
+Se escribieron en formato paso a paso las explicaciones de las pruebas 2017 a 2022 y 2024 (389 preguntas). Se siguió la clave oficial; cuando no se pudo verificar un dato, la explicación lo indica como «concordante con matiz» o «marcada para revisión». Las preguntas repetidas entre años (idénticas o casi idénticas) y las transversales (generales de enseñanza y respaldo) comparten explicación. Las preguntas con clave cambiada por DeProfe respecto de la planilla oficial quedan señaladas en su explicación.
+
+| Año | Preguntas | Marcadas para revisión | Clave cambiada por DeProfe | Concordantes con matiz |
+|---|---|---|---|---|
+| 2017 | 60 | 5 | 1 | 45 |
+| 2018 | 60 | 2 | 5 | 45 |
+| 2019 | 60 | 2 | 5 | 48 |
+| 2020 | 60 | 2 | 0 | 55 |
+| 2021 | 47 | 1 | 0 | 40 |
+| 2022 | 42 | 1 | 0 | 41 |
+| 2024 | 60 | 0 | 0 | 60 |
+
+Las preguntas «marcadas para revisión» y las de «clave cambiada por DeProfe» conviene confirmarlas con la fuente oficial antes de darlas por definitivas. En 2020-22 la clave admite dos lecturas razonables (alternativa A también válida); la explicación lo señala.
