@@ -67,3 +67,20 @@ auditoría pregunta por pregunta de esta clasificación.
 - **Año 2021 incompleto** (28 de 60 preguntas): es la limitación más importante de esta carga.
 - **3 preguntas de 2018 excluidas** por falta de texto e imagen utilizable.
 - **Explicaciones**: solo cubren la prueba 2017. Las de 2018-2024 se agregarán en una próxima carga.
+
+## Explicaciones en formato completo (dic. 2026)
+
+Se reescribieron las explicaciones de 2017 a 2024 (2021: 28 preguntas; 2022 y 2023: 42) al formato completo: análisis del problema, conceptos, razonamiento paso a paso, análisis de cada alternativa, error frecuente, ejemplo, pregunta de práctica, dictamen y regla para recordar. Se siguió siempre la clave del banco. Las preguntas repetidas entre años (2018 a 2021 repiten muchas de 2017 a 2020; 2023 repite 2022) comparten el mismo razonamiento, siempre que la clave sea la misma. Donde la clave del banco fue cambiada por DeProfe respecto de la planilla oficial, la explicación lo indica y la marca "para revisión". En las preguntas de imagen se explicó solo lo visible en la imagen y las alternativas se rotularon con su contenido visible.
+
+| Año | Preguntas | Marcadas para revisión | De ellas, clave cambiada por DeProfe | Con matiz |
+| --- | --- | --- | --- | --- |
+| 2017 | 60 | 5 | 1 | 15 |
+| 2018 | 60 | 4 | 3 | 11 |
+| 2019 | 60 | 5 | 4 | 15 |
+| 2020 | 60 | 1 | 0 | 31 |
+| 2021 | 28 | 1 | 0 | 19 |
+| 2022 | 42 | 4 | 0 | 10 |
+| 2023 | 42 | 4 | 0 | 10 |
+| 2024 | 60 | 3 | 1 | 20 |
+
+Las alternativas con matiz señalan que la clave oficial se siguió sin poder confirmarla con la fuente; conviene revisarlas antes de usarlas como referencia técnica. Las marcadas para revisión en 2022 y 2024 incluyen, entre otras, 2022-19 (depurador), 2022-40 (reporte Lansweeper), 2024-17 (lista enlazada) y 2024-60 (software de atención remota).
