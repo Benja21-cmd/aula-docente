@@ -75,3 +75,19 @@ esta clasificación.
   posiblemente mezcladas quedan pendientes de transcripción/corrección manual (detalle arriba).
 - No se intentó resolver dudas de clave: se tomó siempre la clave oficial de la planilla/PDF/Excel
   correspondiente.
+
+
+## Explicaciones en formato completo (dic. 2026)
+
+Se reescribieron las 443 explicaciones (2017 a 2024) al formato completo: análisis del problema, conceptos, razonamiento paso a paso, análisis de cada alternativa, error frecuente, ejemplo, pregunta de práctica, dictamen y regla para recordar. Las preguntas repetidas entre años o con otras especialidades (la prueba 2021 coincide con la de 2020 y la 2023 con la de 2022) comparten el mismo razonamiento y se verificaron contra la imagen y la clave antes de reutilizarlas. Los ítems docentes se redactaron individualmente.
+
+| Año | Preguntas | Marcadas para revisión | Con matiz |
+| --- | --- | --- | --- |
+| 2017 | 60 | 8 (2017-17, 2017-24, 2017-29, 2017-52, 2017-59, 2017-45, 2017-51, 2017-60) | 24 |
+| 2018 | 60 | 6 (2018-48, 2018-51, 2018-24, 2018-29, 2018-45, 2018-50) | 30 |
+| 2019 | 60 | 6 (2019-51, 2019-29, 2019-13, 2019-28, 2019-50, 2019-52) | 31 |
+| 2020 | 60 | 2 (2020-17, 2020-56) | 32 |
+| 2021 | 59 | 2 (2021-17, 2021-56) | 31 |
+| 2022 | 42 | 0 | 18 |
+| 2023 | 42 | 0 | 18 |
+| 2024 | 60 | 4 (2024-16, 2024-22, 2024-31, 2024-48) | 17 |
