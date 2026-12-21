@@ -60,3 +60,20 @@ esta clasificación.
   transcripción/corrección manual (detalle arriba).
 - No se intentó resolver dudas de clave: se tomó siempre la clave oficial de la planilla/PDF
   correspondiente.
+
+## Explicaciones en formato completo (dic. 2026)
+
+Se reescribieron las 444 explicaciones (2017 a 2024) al formato completo: análisis del problema, conceptos, razonamiento paso a paso, análisis de cada alternativa, error frecuente, ejemplo, pregunta de práctica, dictamen y regla para recordar. Se siguió siempre la clave del banco. Las preguntas repetidas entre años (esta prueba repite muchas de 2017 a 2019 en 2020 y 2021) o con otras especialidades (ítems docentes comunes con Agricultura y Pecuaria) comparten el mismo razonamiento, siempre que la clave sea la misma. Donde la clave del banco fue cambiada por DeProfe respecto de la planilla oficial, la explicación lo indica y la marca "para revisión". En 2024 hay preguntas que no corresponden al área vitivinícola (propagación de avellano, ración para bovinos de engorda, control de malezas de potrero); se explicaron con la clave del banco y se marcaron con matiz.
+
+| Año | Preguntas | Marcadas para revisión | De ellas, clave cambiada por DeProfe | Con matiz |
+| --- | --- | --- | --- | --- |
+| 2017 | 60 | 32 | 27 | 14 |
+| 2018 | 60 | 28 | 23 | 17 |
+| 2019 | 60 | 27 | 24 | 25 |
+| 2020 | 60 | 24 | 21 | 32 |
+| 2021 | 60 | 24 | 21 | 32 |
+| 2022 | 42 | 1 | 0 | 10 |
+| 2023 | 42 | 0 | 0 | 15 |
+| 2024 | 60 | 0 | 0 | 26 |
+
+Las alternativas con matiz señalan que la clave oficial se siguió sin poder confirmarla con la normativa o la bibliografía; conviene revisarlas con la fuente antes de usarlas como referencia técnica.
