@@ -81,3 +81,19 @@ Esta especialidad no tiene explicaciones paso a paso todavía (`explicaciones: f
 - 35 preguntas con posible mezcla de alternativas y tabla, marcadas en `obs`.
 - Clasificación de ejes: proporción alta de preguntas en el eje por defecto, pendiente de revisión.
 - Sin explicaciones redactadas todavía.
+
+## Explicaciones en formato completo (dic. 2026)
+
+Se reescribieron en formato paso a paso las explicaciones de las pruebas 2017 a 2022 y 2024 (402 preguntas con explicación; no hay prueba 2023). Se siguió la clave oficial; cuando no se pudo verificar un dato, la explicación lo indica como «concordante con matiz» o «marcada para revisión». Las pruebas 2020 y 2021 repiten casi por completo la 2019, por lo que comparten explicaciones con ella.
+
+| Año | Preguntas | Marcadas para revisión | Clave cambiada por DeProfe | Concordantes con matiz |
+|---|---|---|---|---|
+| 2017 | 60 | 5 | 2 | 53 |
+| 2018 | 60 | 5 | 4 | 42 |
+| 2019 | 60 | 3 | 4 | 49 |
+| 2020 | 60 | 2 | 1 | 46 |
+| 2021 | 60 | 3 | 1 | 54 |
+| 2022 | 42 | 1 | 1 | 40 |
+| 2024 | 60 | 4 | 0 | 56 |
+
+Las preguntas «marcadas para revisión» y las de «clave cambiada por DeProfe» conviene confirmarlas con la fuente oficial antes de darlas por definitivas.
