@@ -73,4 +73,4 @@ Se escribieron en formato paso a paso las explicaciones de las pruebas 2017 a 20
 | 2022 | 42 | 1 | 0 | 41 |
 | 2024 | 60 | 0 | 0 | 60 |
 
-Las preguntas «marcadas para revisión» y las de «clave cambiada por DeProfe» conviene confirmarlas con la fuente oficial antes de darlas por definitivas. En 2020-22 la clave admite dos lecturas razonables (alternativa A también válida); la explicación lo señala.
+Las preguntas «marcadas para revisión» y las de «clave cambiada por DeProfe» conviene confirmarlas con la fuente oficial antes de darlas por definitivas. En la pregunta de las cinco LAN con red 172.16.0.0/22 (2020-22, 2021-19 y 2022-26) la alternativa A también cubre las cinco subredes necesarias, y la clave elige B por ser el rango completo; está marcada para revisión.
