@@ -7,7 +7,7 @@
 - **Preguntas cargadas:** 360 (60 por año)
 - **Años:** 2017, 2018, 2019, 2020, 2021, 2024 — los seis años con PDF disponible en la fuente. No existen archivos de 2022 ni 2023 en la carpeta fuente (no es un caso de "prueba repetida" como en otras especialidades: simplemente no hay PDF de esos años).
 - **Ejes:** 13 dominios, siguiendo el temario oficial completo del CPEIP: Toma de muestras, Instalación de faenas y seguridad en obra, Planos, Albañilería, Hormigón, Carpintería para la edificación, Impermeabilización y aislamiento, Revestimientos, Muebles/puertas/ventanas, Conformación de calzadas, Mantenimiento de calzadas, Competencias genéricas, Enseñanza-aprendizaje y currículum EMTP.
-- **Explicaciones pedagógicas:** no escritas en esta carga (`explicaciones: false` en `registro.ts`), pendiente.
+- **Explicaciones pedagógicas:** escritas en formato completo paso a paso en dic. 2026 (ver sección «Explicaciones en formato completo»).
 
 ## Método
 
@@ -51,6 +51,21 @@ No se encontraron discrepancias entre las claves oficiales y la evidencia revisa
 
 ## Pendientes
 
-- Escribir explicaciones pedagógicas (`docs/explicaciones.md`) — no incluidas en esta carga.
+- Confirmar con la fuente oficial las explicaciones marcadas para revisión y las de clave cambiada por DeProfe (ver tabla de explicaciones).
 - Revisión manual más fina de la clasificación por área (dominios de calzadas prácticamente vacíos).
 - Si en el futuro aparecen los PDF de 2022 y/o 2023, incorporarlos siguiendo el mismo método.
+
+## Explicaciones en formato completo (dic. 2026)
+
+Se escribieron en formato paso a paso las explicaciones de las pruebas 2017, 2018, 2019, 2020, 2021 y 2024 (360 preguntas). Se siguió la clave oficial; cuando no se pudo verificar un dato, la explicación lo indica como «concordante con matiz» o «marcada para revisión». Las preguntas repetidas entre años (idénticas o casi idénticas) y las transversales (generales de enseñanza y respaldo) comparten explicación. Las preguntas con clave cambiada por DeProfe respecto de la planilla oficial quedan señaladas en su explicación.
+
+| Año | Preguntas | Marcadas para revisión | Clave cambiada por DeProfe | Concordantes con matiz |
+|---|---|---|---|---|
+| 2017 | 60 | 5 | 1 | 45 |
+| 2018 | 60 | 5 | 3 | 44 |
+| 2019 | 60 | 3 | 4 | 48 |
+| 2020 | 60 | 7 | 0 | 51 |
+| 2021 | 60 | 7 | 0 | 51 |
+| 2024 | 60 | 7 | 0 | 53 |
+
+Las preguntas «marcadas para revisión» y las de «clave cambiada por DeProfe» conviene confirmarlas con la fuente oficial antes de darlas por definitivas. Entre las marcadas, varias dependen de datos que solo se leen en planos o figuras (por ejemplo, 2018-45, 2020-24, 2020-28, 2020-42, 2024-55) y una (2024-48) tiene una clave que no se corresponde con el valor R pedido en el enunciado.
