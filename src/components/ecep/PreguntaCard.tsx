@@ -17,6 +17,35 @@ import {
   useKatex,
 } from "@/lib/matematica";
 
+/** Transcripción del audio (texto aparte, junto al mp3). Solo se pide al abrirla y solo después de responder. */
+function Transcripcion({ src }: { src: string }) {
+  const [texto, setTexto] = useState<string | null>(null);
+  const [fallo, setFallo] = useState(false);
+  const cargar = () => {
+    if (texto !== null) return;
+    fetch(conBase(src.replace(/\.mp3$/, ".txt")))
+      .then((r) => (r.ok ? r.text() : Promise.reject(new Error("sin transcripción"))))
+      .then(setTexto)
+      .catch(() => setFallo(true));
+  };
+  return (
+    <details onToggle={(e) => e.currentTarget.open && cargar()} className="rounded border border-border bg-background p-2 text-sm">
+      <summary className="cursor-pointer font-medium">Ver transcripción del audio</summary>
+      {fallo ? (
+        <p className="mt-2 text-muted-foreground">No se pudo cargar la transcripción.</p>
+      ) : texto === null ? (
+        <p className="mt-2 text-muted-foreground">Cargando…</p>
+      ) : (
+        <div className="mt-2 space-y-2 leading-relaxed">
+          {texto.split(/\n{2,}/).map((p, i) => (
+            <p key={i}>{p}</p>
+          ))}
+        </div>
+      )}
+    </details>
+  );
+}
+
 /** Visor a tamaño real: en el celular las imágenes de la prueba se reducen y el texto no se lee. */
 function Visor({ src, alt, onCerrar }: { src: string; alt: string; onCerrar: () => void }) {
   useEffect(() => {
@@ -275,6 +304,7 @@ export function PreguntaCard({
   const [ampliada, setAmpliada] = useState<{ src: string; alt: string } | null>(null);
   const respondida = elegida !== null;
   const corregida = revelar && respondida;
+  const tieneTranscripcion = !!q.au?.length && /^\/ecep\/eb-(ingles|frances)/.test(q.au[0] ?? "");
   const { html: htmlCrudo, cargando } = useExplicacion(q, corregida);
   const katex = useKatex(tieneFormulas(htmlCrudo ?? ""));
   const html = !htmlCrudo
@@ -370,6 +400,7 @@ export function PreguntaCard({
                 Tu navegador no puede reproducir este audio.
               </audio>
             ))}
+            {corregida && tieneTranscripcion && q.au.map((src) => <Transcripcion key={"t" + src} src={src} />)}
           </div>
         )}
         {esImagen ? (
