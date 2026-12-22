@@ -24,16 +24,21 @@ function Transcripcion({ src }: { src: string }) {
   const cargar = () => {
     if (texto !== null) return;
     fetch(conBase(src.replace(/\.mp3$/, ".txt")))
-      .then((r) => (r.ok ? r.text() : Promise.reject(new Error("sin transcripción"))))
+      .then((r) => (r.ok && (r.headers.get("content-type") ?? "").startsWith("text/plain") ? r.text() : Promise.reject(new Error("sin transcripción"))))
       .then(setTexto)
       .catch(() => setFallo(true));
   };
+  useEffect(() => {
+    // Se comprueba al montar: si el texto no existe, no se muestra el botón.
+    fetch(conBase(src.replace(/\.mp3$/, ".txt")), { method: "HEAD" })
+      .then((r) => !(r.ok && (r.headers.get("content-type") ?? "").startsWith("text/plain")) && setFallo(true))
+      .catch(() => setFallo(true));
+  }, [src]);
+  if (fallo) return null;
   return (
     <details onToggle={(e) => e.currentTarget.open && cargar()} className="rounded border border-border bg-background p-2 text-sm">
       <summary className="cursor-pointer font-medium">Ver transcripción del audio</summary>
-      {fallo ? (
-        <p className="mt-2 text-muted-foreground">No se pudo cargar la transcripción.</p>
-      ) : texto === null ? (
+      {texto === null ? (
         <p className="mt-2 text-muted-foreground">Cargando…</p>
       ) : (
         <div className="mt-2 space-y-2 leading-relaxed">
