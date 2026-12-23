@@ -1117,6 +1117,15 @@ describe("Cobertura Vestuario y Confección Textil TP", () => {
   });
 });
 
+describe("Cobertura Lenguaje EPJA", () => {
+  const ids = new Set(Object.values(explicacionesLenguajeEpja).flatMap((m) => Object.keys(m)));
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect((bancoLenguajeEpja as { id: string }[]).filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual(
+      [],
+    );
+  });
+});
+
 describe("Cobertura Lengua Indígena Aymara", () => {
   const ids = new Set(Object.values(explicacionesLiAymara).flatMap((m) => Object.keys(m)));
   it("toda pregunta tiene su explicación pedagógica", () => {

@@ -368,9 +368,9 @@ export const EBS: EbsInfo[] = [
     id: "lenguaje-epja-basica",
     slug: "lenguaje-epja-basica",
     prefijo: "epl",
-    explicaciones: false,
+    explicaciones: true,
     avisoPruebas:
-      "Están cargadas las pruebas 2017, 2018, 2019, 2020, 2021, 2023 y 2024 (no existe la de 2022). Se incluyen solo las preguntas cerradas con clave oficial: las dos preguntas abiertas de 2017 a 2020 no se cargan. Es normal que algunas preguntas se repitan entre años, porque las pruebas reutilizan ítems.",
+      "Están cargadas las pruebas 2017, 2018, 2019, 2020, 2021, 2023 y 2024 (no existe la de 2022). Se incluyen solo las preguntas cerradas con clave oficial: las dos preguntas abiertas de 2017 a 2020 no se cargan. Todas las preguntas tienen su explicación. Es normal que algunas preguntas se repitan entre años, porque las pruebas reutilizan ítems.",
   },
 ];
 
