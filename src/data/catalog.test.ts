@@ -54,14 +54,16 @@ describe("Specialty content", () => {
           ? 2024
           : prefijo === "edm"
             ? 2020
-            : 2017,
+            : ["ebz", "ebq"].includes(prefijo)
+              ? 2021 // Lengua Indígena: las pruebas oficiales parten en 2021.
+              : 2017,
       );
       // Tecnología de Media se rindió por última vez en 2023.
       // Mecánica de Aeronaves y Tripulante de Naves Mercantes solo cuentan con pruebas oficiales hasta el año 2021.
       expect(c.anios.at(-1)).toBe(
         prefijo === "mte"
           ? 2022
-          : prefijo === "mae" || prefijo === "ttn"
+          : prefijo === "mae" || prefijo === "ttn" || prefijo === "ebq"
             ? 2021
             : prefijo === "tmo"
               ? 2023 // Montaje Industrial solo cuenta con pruebas oficiales hasta el año 2023.

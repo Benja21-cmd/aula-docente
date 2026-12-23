@@ -621,6 +621,218 @@ export const AREAS_EBS: Record<string, Area[]> = {
     },
     ENSENANZA("Historia, Geografía y Ciencias Sociales"),
   ],
+  "lengua-indigena-mapuzungun": [
+    {
+      id: "oral",
+      nombre: "Comunicación oral en Lengua Mapuzungun",
+      corto: "Comunicación oral",
+      descripcion:
+        "Rasgos fonológicos, morfosintácticos y semánticos de la lengua oral, y prácticas de comunicación oral del pueblo mapuche: contexto, interlocutores, propósito, registro y vocabulario.",
+      hue: 200,
+      icono: "radio",
+      temario: [
+      {
+        titulo: "Dominio 1.1 · Características de la lengua oral del pueblo Mapuche.",
+        items: [
+          "Distinguir las características fonológicas, morfosintácticas y/o semánticas de la Lengua Mapuzungun, en contexto oral.",
+          "Transmitir las significaciones culturales en el lenguaje oral de la Lengua Mapuzungun, en contexto oral.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.2 · Prácticas de comunicación oral del pueblo Mapuche.",
+        items: [
+          "Establecer los elementos presentes en situaciones de comunicación oral propias del pueblo Mapuche, en contextos intra e interculturales (familiares, comunitarios o ceremoniales), tales como: contexto, interlocutores, propósito comunicativo y registro de habla.",
+          "Evaluar, en prácticas discursivas, en contextos intra e interculturales, vocabulario relacionado con nociones de espacio, tiempo y parentesco propias del pueblo Mapuche, y otras palabras y expresiones de la vida cotidiana, culturalmente significativas.",
+        ],
+      },
+    ],
+    },
+    {
+      id: "tradicion",
+      nombre: "Tradición oral y prácticas interculturales del pueblo mapuche",
+      corto: "Tradición oral",
+      descripcion:
+        "Canciones, ceremonias, relatos y cosmovisión del pueblo mapuche, y prácticas de relación intercultural.",
+      hue: 25,
+      icono: "landmark",
+      temario: [
+      {
+        titulo: "Dominio 2.1 · Características y elementos expresivos de las culturas y las tradiciones orales del pueblo Mapuche.",
+        items: [
+          "Considerar el propósito socializador, formativo y de transmisión de valores culturales en canciones tradicionales propias del ámbito familiar, social y ceremonial del pueblo Mapuche.",
+          "Describir elementos centrales de contextos rituales y ceremoniales del pueblo Mapuche, tales como: participantes, roles, distribución espacial de los participantes y autoridades, actitudes de los participantes, pautas de comportamiento, hitos de las ceremonias, explicación de las etapas de la ceremonia, objetos utilizados y su función, entre otras.",
+          "Transmitir a partir de relatos locales, familiares, territoriales y de la memoria histórica local, las significaciones culturales del pueblo Mapuche.",
+          "Distinguir y transmitir los elementos centrales de la cosmovisión del pueblo Mapuche, presentes en los relatos fundacionales y cosmogónicos, provenientes de la tradición oral.",
+          "Reconocer, en relatos contemporáneos, elementos ancestrales de la cultura Mapuche propios de su cosmovisión y valores culturales, así como sus actualizaciones sincréticas.",
+        ],
+      },
+      {
+        titulo: "Dominio 2.2 · Prácticas interculturales del pueblo Mapuche.",
+        items: [
+          "Relacionar convergencias y divergencias entre relatos orales fundacionales, cosmogónicos y de la memoria histórica y local provenientes de distintas culturas.",
+          "Determinar prácticas de relación intercultural en situaciones cotidianas del pueblo Mapuche, en las que la comunidad tiene acceso a dialogar e interactuar con personas de otras culturas y/o comunidades.",
+          "Analizar situaciones de encuentro e intercambio social, cultural, económico o productivo reconociendo aspectos culturales y/o funcionales entre personas o comunidades indígenas y no indígenas, que favorecen o dificultan el desarrollo de prácticas interculturales.",
+        ],
+      },
+    ],
+    },
+    {
+      id: "escrita",
+      nombre: "Comunicación escrita en Lengua Mapuzungun",
+      corto: "Comunicación escrita",
+      descripcion:
+        "Escritura y gramática de la lengua, y análisis de textos escritos del pueblo mapuche.",
+      hue: 150,
+      icono: "pen",
+      temario: [
+      {
+        titulo: "Dominio 3.1 · Características de la lengua escrita del pueblo Mapuche.",
+        items: [
+          "Distinguir y transmitir las particularidades del lenguaje escrito o formas de representación gráfica de la Lengua Mapuzungun (sistemas de escritura no alfabéticas o grafemarios).",
+          "Explicar nociones gramaticales de la escritura de la Lengua Mapuzungun.",
+          "Identificar en textos nociones semánticas asociadas a la cosmovisión y significación cultural de elementos de la tradición local y territorial y de la vida social del pueblo Mapuche, en formato escrito.",
+        ],
+      },
+      {
+        titulo: "Dominio 3.2 · Textos escritos de la Lengua Mapuzungun.",
+        items: [
+          "Inferir las características y propósitos de diversos textos en formato escrito referidos a la vida familiar, social y cultural del pueblo Mapuche.",
+          "Analizar diversos textos de la tradición oral propios del pueblo Mapuche, en formato escrito.",
+          "Relacionar convergencias y divergencias de los contenidos de diversos textos tradicionales y actuales propios del pueblo Mapuche, en formato escrito.",
+          "Relacionar textos en formato escrito con el contexto social indígena actual y/o de autores indígenas contemporáneos de la Lengua Mapuzungun.",
+        ],
+      },
+    ],
+    },
+    {
+      ...ENSENANZA("Lengua Mapuzungun"),
+      temario: [
+      {
+        titulo: "Dominio 4.1 · Enseñanza en la asignatura de Lengua Mapuzungun.",
+        items: [
+          "Determinar prácticas pedagógicas para abordar aprendizajes de la lengua y cultura propios del subeje de Comunicación oral, integrando habilidades, conocimientos y actitudes interculturales en diversos contextos de aprendizaje y usos en los que se pone en práctica la Lengua Mapuzungun.",
+          "Determinar prácticas pedagógicas para abordar aprendizajes de la lengua y cultura propios del subeje de Tradición oral, integrando habilidades, conocimientos y actitudes interculturales en diversos contextos de aprendizaje y usos en los que se pone en práctica la Lengua Mapuzungun.",
+          "Evaluar prácticas pedagógicas para abordar aprendizajes de la lengua y cultura propios del eje de Comunicación escrita, integrando habilidades, conocimientos y actitudes interculturales en diversos contextos de aprendizaje y usos en los que se pone en práctica la Lengua Mapuzungun.",
+          "Determinar prácticas pedagógicas que incorporan las identidades étnicas y culturales, para favorecer la valoración y el entendimiento por la diversidad lingüística, cultural y social de sus estudiantes.",
+          "Evaluar estrategias pedagógicas para favorecer la comprensión de saberes ancestrales en relación con su sentido práctico en la vida cotidiana.",
+          "Sugerir actividades, decisiones, intervenciones y preguntas desafiantes del docente que favorezcan la comprensión de las culturas y las habilidades comunicativas asociadas a la Lengua Mapuzungun.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.2 · Evaluación de los aprendizajes en la asignatura Lengua Mapuzungun.",
+        items: [
+          "Proponer indicadores de evaluación o desempeños que dan cuenta del logro de los aprendizajes y habilidades comunicativas de los estudiantes en la asignatura Lengua Mapuzungun.",
+          "Proponer situaciones de evaluación pertinentes o instrumentos, para evaluar los Objetivos de Aprendizaje de la asignatura Lengua Mapuzungun, y que permitan obtener información precisa respecto de lo que los estudiantes han aprendido.",
+          "Caracterizar prácticas e interacciones pedagógicas que contribuyen a retroalimentar formativamente el aprendizaje de los estudiantes en la asignatura Lengua Mapuzungun.",
+        ],
+      },
+    ],
+    },
+  ],
+  "lengua-indigena-aymara": [
+    {
+      id: "oral",
+      nombre: "Comunicación oral en Lengua Aymara",
+      corto: "Comunicación oral",
+      descripcion:
+        "Rasgos fonológicos, morfosintácticos y semánticos de la lengua oral, y prácticas de comunicación oral del pueblo aymara: contexto, interlocutores, propósito, registro y vocabulario.",
+      hue: 200,
+      icono: "radio",
+      temario: [
+      {
+        titulo: "Dominio 1.1 · Características de la lengua oral del pueblo Aymara.",
+        items: [
+          "Distinguir las características fonológicas, morfosintácticas y/o semánticas de la Lengua Aymara, en contexto oral.",
+          "Distinguir las significaciones culturales en el lenguaje oral de la Lengua Aymara.",
+        ],
+      },
+      {
+        titulo: "Dominio 1.2 · Prácticas de comunicación oral del pueblo Aymara.",
+        items: [
+          "Distinguir los elementos presentes en situaciones de comunicación oral propias del pueblo Aymara, en contextos intra e interculturales (familiares, comunitarios o ceremoniales), tales como: contexto, interlocutores, propósito comunicativo y registro de habla.",
+          "Identificar, en prácticas discursivas, en contextos intra e interculturales, vocabulario relacionado con nociones de espacio, tiempo y parentesco propias del pueblo Aymara, y otras palabras y expresiones de la vida cotidiana, culturalmente significativas.",
+        ],
+      },
+    ],
+    },
+    {
+      id: "tradicion",
+      nombre: "Tradición oral y prácticas interculturales del pueblo aymara",
+      corto: "Tradición oral",
+      descripcion:
+        "Canciones, ceremonias, relatos y cosmovisión del pueblo aymara, y prácticas de relación intercultural.",
+      hue: 25,
+      icono: "landmark",
+      temario: [
+      {
+        titulo: "Dominio 2.1 · Características y elementos expresivos de las culturas y las tradiciones orales del pueblo Aymara.",
+        items: [
+          "Identificar el propósito socializador, formativo y de transmisión de valores culturales en canciones tradicionales propias del ámbito familiar, social y ceremonial del pueblo Aymara.",
+          "Distinguir elementos centrales de contextos rituales y ceremoniales del pueblo Aymara, tales como: participantes, roles, distribución espacial de los participantes y autoridades, actitudes de los participantes, pautas de comportamiento, hitos de las ceremonias, explicación de las etapas de la ceremonia, objetos utilizados y su función, entre otras.",
+          "Reconocer, en relatos locales, familiares, territoriales y de la memoria histórica local, las significaciones culturales del pueblo Aymara.",
+          "Distinguir elementos centrales de la cosmovisión del pueblo Aymara, presentes en los relatos fundacionales y cosmogónicos, provenientes de la tradición oral.",
+          "Reconocer, en relatos contemporáneos, elementos ancestrales de la cultura Aymara propios de su cosmovisión y valores culturales, así como sus actualizaciones sincréticas.",
+        ],
+      },
+      {
+        titulo: "Dominio 2.2 · Prácticas interculturales del pueblo Aymara.",
+        items: [
+          "Establecer convergencias y divergencias entre relatos orales fundacionales, cosmogónicos y de la memoria histórica y local provenientes de distintas culturas.",
+          "Identificar prácticas de relación intercultural en situaciones cotidianas del pueblo Aymara, en las que la comunidad tiene acceso a dialogar e interactuar con personas de otras culturas y/o comunidades.",
+          "Analizar situaciones de encuentro e intercambio social, cultural, económico o productivo reconociendo aspectos culturales y/o funcionales entre personas o comunidades indígenas y no indígenas, que favorecen o dificultan el desarrollo de prácticas interculturales.",
+        ],
+      },
+    ],
+    },
+    {
+      id: "escrita",
+      nombre: "Comunicación escrita en Lengua Aymara",
+      corto: "Comunicación escrita",
+      descripcion:
+        "Escritura y gramática de la lengua, y análisis de textos escritos del pueblo aymara.",
+      hue: 150,
+      icono: "pen",
+      temario: [
+      {
+        titulo: "Dominio 3.1 · Características de la lengua escrita del pueblo Aymara.",
+        items: [
+          "Distinguir nociones gramaticales de la escritura de la Lengua Aymara.",
+        ],
+      },
+      {
+        titulo: "Dominio 3.2 · Textos escritos de la Lengua Aymara.",
+        items: [
+          "Identificar las características y propósitos de diversos textos en formato escrito referidos a la vida familiar, social y cultural del pueblo Aymara.",
+          "Interpretar diversos textos de la tradición oral propios del pueblo Aymara, en formato escrito.",
+          "Interpretar textos en formato escrito relacionados con el contexto social indígena actual y/o de autores indígenas contemporáneos de la Lengua Aymara.",
+        ],
+      },
+    ],
+    },
+    {
+      ...ENSENANZA("Lengua Aymara"),
+      temario: [
+      {
+        titulo: "Dominio 4.1 · Enseñanza en la asignatura de Lengua Aymara.",
+        items: [
+          "Determinar prácticas pedagógicas para abordar aprendizajes de la lengua y cultura propios del subeje de Comunicación oral, integrando habilidades, conocimientos y actitudes interculturales en diversos contextos de aprendizaje y usos en los que se pone en práctica la Lengua Aymara.",
+          "Determinar prácticas pedagógicas para abordar aprendizajes de la lengua y cultura propios del subeje de Tradición oral, integrando habilidades, conocimientos y actitudes interculturales en diversos contextos de aprendizaje y usos en los que se pone en práctica la Lengua Aymara.",
+          "Determinar prácticas pedagógicas para abordar aprendizajes de la lengua y cultura propios del eje de Comunicación escrita, integrando habilidades, conocimientos y actitudes interculturales en diversos contextos de aprendizaje y usos en los que se pone en práctica la Lengua Aymara.",
+          "Reconocer prácticas pedagógicas que incorporan las identidades étnicas y culturales, para favorecer la valoración y el entendimiento por la diversidad lingüística, cultural y social de sus estudiantes.",
+          "Reconocer estrategias pedagógicas para favorecer la comprensión de saberes ancestrales en relación con su sentido práctico en la vida cotidiana.",
+          "Identificar actividades, decisiones, intervenciones y preguntas desafiantes del docente que favorezcan la comprensión de las culturas y las habilidades comunicativas asociadas a la Lengua Aymara.",
+        ],
+      },
+      {
+        titulo: "Dominio 4.2 · Evaluación de los aprendizajes en la asignatura Lengua Aymara",
+        items: [
+          "Seleccionar estrategias, actividades o instrumentos pertinentes para evaluar los Objetivos de Aprendizaje de la asignatura Lengua Aymara.",
+          "Caracterizar prácticas e interacciones pedagógicas que contribuyen a retroalimentar formativamente el aprendizaje de los/as estudiantes en la asignatura Lengua Aymara.",
+        ],
+      },
+    ],
+    },
+  ],
 };
 AREAS_EBS["artes-visuales-media"] = AREAS_EBS["artes"] ?? [];
 AREAS_EBS["ingles-media"] = AREAS_EBS["ingles"] ?? [];

@@ -348,6 +348,22 @@ export const EBS: EbsInfo[] = [
     avisoPruebas:
       "Están cargadas las pruebas de 2017 a 2024 (2022 y 2023 tienen 42 preguntas oficiales, no 60). Todas las preguntas tienen su explicación paso a paso.",
   },
+  {
+    id: "mapuzungun-basica",
+    slug: "lengua-indigena-mapuzungun",
+    prefijo: "ebz",
+    explicaciones: false,
+    avisoPruebas:
+      "Están cargadas las pruebas 2021 y 2024. Las pruebas de 2021, 2022 y 2023 son exactamente la misma: mismo cuadernillo, mismos audios y mismas claves, por eso aquí aparece una sola vez como 2021.",
+  },
+  {
+    id: "aymara-basica",
+    slug: "lengua-indigena-aymara",
+    prefijo: "ebq",
+    explicaciones: false,
+    avisoPruebas:
+      "Las pruebas de 2021, 2022 y 2023 son la misma: mismos audios, mismas claves y las mismas preguntas (solo cambia la diagramación de una de ellas), por eso aquí aparece una sola vez como 2021.",
+  },
 ];
 
 export const ebsPorId = (id: string): EbsInfo | undefined => EBS.find((e) => e.id === id);
