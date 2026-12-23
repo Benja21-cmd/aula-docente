@@ -108,7 +108,6 @@ export const PROXIMAMENTE: Record<NivelId, string[]> = {
     "Ciencias Naturales: Química (Ed. Media)",
     "Inglés (Ed. Media)",
     "Lengua y Literatura (Ed. Media)",
-    "Lenguaje y Comunicación (Ed. Básica)",
     "Matemática (Ed. Básica)",
     "Matemática (Ed. Media)",
   ],

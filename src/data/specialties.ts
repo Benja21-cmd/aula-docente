@@ -442,6 +442,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 60, desde: 2021, hasta: 2021, ejes: 4 },
   },
   {
+    id: "lenguaje-epja-basica",
+    name: "Lenguaje y Comunicación, Jóvenes y Adultos",
+    short: "Lenguaje (EPJA)",
+    level: "Educación de Personas Jóvenes y Adultas",
+    nivel: "epja",
+    active: true,
+    resumen: { preguntas: 389, desde: 2017, hasta: 2024, ejes: 3 },
+  },
+  {
     id: "tecnologia-basica",
     name: "Tecnología, segundo ciclo",
     short: "Tecnología",

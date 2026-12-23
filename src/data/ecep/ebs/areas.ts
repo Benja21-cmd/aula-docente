@@ -15,6 +15,27 @@ const ENSENANZA = (asignatura: string): Area => ({
 });
 
 export const AREAS_EBS: Record<string, Area[]> = {
+  "lenguaje-epja-basica": [
+    {
+      id: "lectura",
+      nombre: "Lectura",
+      corto: "Lectura",
+      descripcion:
+        "Comprensión de textos literarios y no literarios: narrador, género, propósito, estructura y recursos del lenguaje.",
+      hue: 25,
+      icono: "book",
+    },
+    {
+      id: "escritura",
+      nombre: "Escritura y comunicación oral",
+      corto: "Escritura y oralidad",
+      descripcion:
+        "Coherencia y cohesión, conectores, ortografía, adecuación al registro y a la situación comunicativa.",
+      hue: 55,
+      icono: "pen",
+    },
+    ENSENANZA("Lenguaje y Comunicación en la educación de personas jóvenes y adultas"),
+  ],
   lenguaje: [
     {
       id: "lectura",

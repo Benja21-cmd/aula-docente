@@ -41,7 +41,9 @@ describe("Specialty content", () => {
           ? "parvularia"
           : prefijo === "ebz" || prefijo === "ebq"
             ? "indigena"
-            : prefijo.startsWith("ed")
+            : prefijo === "epl"
+              ? "epja"
+              : prefijo.startsWith("ed")
               ? "especial"
               : id.endsWith("-media")
                 ? "media"

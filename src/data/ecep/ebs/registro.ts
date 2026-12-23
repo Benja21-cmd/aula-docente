@@ -364,6 +364,14 @@ export const EBS: EbsInfo[] = [
     avisoPruebas:
       "Las pruebas de 2021, 2022 y 2023 son la misma: mismos audios, mismas claves y las mismas preguntas (solo cambia la diagramación de una de ellas), por eso aquí aparece una sola vez como 2021. Todas las preguntas tienen su explicación; en las de audio se explica con la clave oficial, la gramática y el contexto cultural.",
   },
+  {
+    id: "lenguaje-epja-basica",
+    slug: "lenguaje-epja-basica",
+    prefijo: "epl",
+    explicaciones: false,
+    avisoPruebas:
+      "Están cargadas las pruebas 2017, 2018, 2019, 2020, 2021, 2023 y 2024 (no existe la de 2022). Se incluyen solo las preguntas cerradas con clave oficial: las dos preguntas abiertas de 2017 a 2020 no se cargan. Es normal que algunas preguntas se repitan entre años, porque las pruebas reutilizan ítems.",
+  },
 ];
 
 export const ebsPorId = (id: string): EbsInfo | undefined => EBS.find((e) => e.id === id);
