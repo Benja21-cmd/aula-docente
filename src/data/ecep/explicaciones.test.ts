@@ -70,6 +70,8 @@ import bancoDiscapacidadMultiple from "./ebs/discapacidad-multiple/banco.json";
 import bancoTelEspecial from "./ebs/tel-especial/banco.json";
 import bancoTeaEspecial from "./ebs/tea-especial/banco.json";
 import bancoVestuario from "./ebs/vestuario-confeccion-textil-tp/banco.json";
+import bancoLiAymara from "./ebs/lengua-indigena-aymara/banco.json";
+import bancoLiMapuzungun from "./ebs/lengua-indigena-mapuzungun/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -358,6 +360,15 @@ const explicacionesVestuario = import.meta.glob<Record<string, string>>(
   { eager: true, import: "default" },
 );
 
+const explicacionesLiAymara = import.meta.glob<Record<string, string>>(
+  "./ebs/lengua-indigena-aymara/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+const explicacionesLiMapuzungun = import.meta.glob<Record<string, string>>(
+  "./ebs/lengua-indigena-mapuzungun/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
+
 const LETRAS = "ABCD";
 const SECCIONES = [
   "1. Análisis del problema",
@@ -540,6 +551,13 @@ revisar(
   "Explicaciones Vestuario y Confección Textil TP",
   bancoVestuario as Banco,
   explicacionesVestuario,
+);
+
+revisar("Explicaciones Lengua Indígena Aymara", bancoLiAymara as Banco, explicacionesLiAymara);
+revisar(
+  "Explicaciones Lengua Indígena Mapuzungun",
+  bancoLiMapuzungun as Banco,
+  explicacionesLiMapuzungun,
 );
 
 revisar("Explicaciones RRHH", bancoRrhh as Banco, explicacionesRrhh);
@@ -1090,6 +1108,15 @@ describe("Cobertura Vestuario y Confección Textil TP", () => {
       q.m === "i" ? false : !q.s || !q.o || q.o.length !== 4 || q.o.some((o) => !o.trim()),
     );
     expect(mal.map((q) => q.id)).toEqual([]);
+  });
+});
+
+describe("Cobertura Lengua Indígena Aymara", () => {
+  const ids = new Set(Object.values(explicacionesLiAymara).flatMap((m) => Object.keys(m)));
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect((bancoLiAymara as { id: string }[]).filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual(
+      [],
+    );
   });
 });
 

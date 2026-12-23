@@ -360,9 +360,9 @@ export const EBS: EbsInfo[] = [
     id: "aymara-basica",
     slug: "lengua-indigena-aymara",
     prefijo: "ebq",
-    explicaciones: false,
+    explicaciones: true,
     avisoPruebas:
-      "Las pruebas de 2021, 2022 y 2023 son la misma: mismos audios, mismas claves y las mismas preguntas (solo cambia la diagramación de una de ellas), por eso aquí aparece una sola vez como 2021.",
+      "Las pruebas de 2021, 2022 y 2023 son la misma: mismos audios, mismas claves y las mismas preguntas (solo cambia la diagramación de una de ellas), por eso aquí aparece una sola vez como 2021. Todas las preguntas tienen su explicación; en las de audio se explica con la clave oficial, la gramática y el contexto cultural.",
   },
 ];
 
