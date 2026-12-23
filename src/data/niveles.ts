@@ -113,8 +113,6 @@ export const PROXIMAMENTE: Record<NivelId, string[]> = {
     "Matemática (Ed. Media)",
   ],
   indigena: [
-    "Lengua Indígena Mapuzungun",
-    "Lengua Indígena Aymara",
     "Lengua Indígena Quechua",
     "Lengua Indígena Rapa Nui",
   ],

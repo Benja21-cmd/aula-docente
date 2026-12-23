@@ -39,13 +39,15 @@ describe("Specialty content", () => {
       expect(c.specialty?.nivel).toBe(
         id === "parvularia"
           ? "parvularia"
-          : prefijo.startsWith("ed")
-            ? "especial"
-            : id.endsWith("-media")
-              ? "media"
-              : id.endsWith("-tp")
-                ? "tp"
-                : "basica",
+          : prefijo === "ebz" || prefijo === "ebq"
+            ? "indigena"
+            : prefijo.startsWith("ed")
+              ? "especial"
+              : id.endsWith("-media")
+                ? "media"
+                : id.endsWith("-tp")
+                  ? "tp"
+                  : "basica",
       );
       expect(c.specialty?.active).toBe(true);
       expect(c.hayExplicaciones).toBe(explicaciones);
