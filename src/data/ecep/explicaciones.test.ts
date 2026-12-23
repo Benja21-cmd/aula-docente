@@ -1120,6 +1120,15 @@ describe("Cobertura Lengua Indígena Aymara", () => {
   });
 });
 
+describe("Cobertura Lengua Indígena Mapuzungun", () => {
+  const ids = new Set(Object.values(explicacionesLiMapuzungun).flatMap((m) => Object.keys(m)));
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect((bancoLiMapuzungun as { id: string }[]).filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual(
+      [],
+    );
+  });
+});
+
 describe("Cobertura Tripulante de Naves Mercantes TP", () => {
   const ids = new Set(
     Object.values(explicacionesTripulanteNavesMercantes).flatMap((m) => Object.keys(m)),
