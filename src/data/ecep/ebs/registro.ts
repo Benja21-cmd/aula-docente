@@ -376,7 +376,7 @@ export const EBS: EbsInfo[] = [
     id: "matematica-epja-basica",
     slug: "matematica-epja-basica",
     prefijo: "epm",
-    explicaciones: false,
+    explicaciones: true,
     avisoPruebas:
       "Están cargadas las pruebas 2017, 2018, 2019, 2020, 2021, 2022 y 2024. La de 2023 es idéntica a la de 2022 (mismas preguntas y claves), por eso aparece una sola vez como 2022. Se incluyen solo las preguntas cerradas con clave oficial: las dos preguntas abiertas de 2017 a 2020 no se cargan. Es normal que algunas preguntas se repitan entre años, porque las pruebas reutilizan ítems.",
   },

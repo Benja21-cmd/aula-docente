@@ -1136,6 +1136,15 @@ describe("Cobertura Lenguaje EPJA", () => {
   });
 });
 
+describe("Cobertura Matemática EPJA", () => {
+  const ids = new Set(Object.values(explicacionesMatematicaEpja).flatMap((m) => Object.keys(m)));
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect((bancoMatematicaEpja as { id: string }[]).filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual(
+      [],
+    );
+  });
+});
+
 describe("Cobertura Lengua Indígena Aymara", () => {
   const ids = new Set(Object.values(explicacionesLiAymara).flatMap((m) => Object.keys(m)));
   it("toda pregunta tiene su explicación pedagógica", () => {
