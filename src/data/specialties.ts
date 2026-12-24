@@ -451,6 +451,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 389, desde: 2017, hasta: 2024, ejes: 3 },
   },
   {
+    id: "matematica-epja-basica",
+    name: "Matemática, Jóvenes y Adultos",
+    short: "Matemática (EPJA)",
+    level: "Educación de Personas Jóvenes y Adultas",
+    nivel: "epja",
+    active: true,
+    resumen: { preguntas: 392, desde: 2017, hasta: 2024, ejes: 5 },
+  },
+  {
     id: "tecnologia-basica",
     name: "Tecnología, segundo ciclo",
     short: "Tecnología",

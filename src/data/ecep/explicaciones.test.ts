@@ -73,6 +73,7 @@ import bancoVestuario from "./ebs/vestuario-confeccion-textil-tp/banco.json";
 import bancoLiAymara from "./ebs/lengua-indigena-aymara/banco.json";
 import bancoLiMapuzungun from "./ebs/lengua-indigena-mapuzungun/banco.json";
 import bancoLenguajeEpja from "./ebs/lenguaje-epja-basica/banco.json";
+import bancoMatematicaEpja from "./ebs/matematica-epja-basica/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -365,6 +366,10 @@ const explicacionesLenguajeEpja = import.meta.glob<Record<string, string>>(
   "./ebs/lenguaje-epja-basica/explicaciones/*.json",
   { eager: true, import: "default" },
 );
+const explicacionesMatematicaEpja = import.meta.glob<Record<string, string>>(
+  "./ebs/matematica-epja-basica/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 const explicacionesLiAymara = import.meta.glob<Record<string, string>>(
   "./ebs/lengua-indigena-aymara/explicaciones/*.json",
   { eager: true, import: "default" },
@@ -559,6 +564,11 @@ revisar(
 );
 
 revisar("Explicaciones Lenguaje EPJA", bancoLenguajeEpja as Banco, explicacionesLenguajeEpja);
+revisar(
+  "Explicaciones Matemática EPJA",
+  bancoMatematicaEpja as Banco,
+  explicacionesMatematicaEpja,
+);
 revisar("Explicaciones Lengua Indígena Aymara", bancoLiAymara as Banco, explicacionesLiAymara);
 revisar(
   "Explicaciones Lengua Indígena Mapuzungun",
