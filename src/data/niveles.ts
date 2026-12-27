@@ -102,7 +102,6 @@ export const PROXIMAMENTE: Record<NivelId, string[]> = {
   epja: [
     "Historia, Geografía y Cs. Sociales (Ed. Básica)",
     "Historia, Geografía y Cs. Sociales (Ed. Media)",
-    "Ciencias Naturales (Ed. Básica)",
     "Ciencias Naturales: Biología (Ed. Media)",
     "Ciencias Naturales: Física (Ed. Media)",
     "Ciencias Naturales: Química (Ed. Media)",
