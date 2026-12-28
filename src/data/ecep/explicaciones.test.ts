@@ -75,6 +75,7 @@ import bancoLiMapuzungun from "./ebs/lengua-indigena-mapuzungun/banco.json";
 import bancoLenguajeEpja from "./ebs/lenguaje-epja-basica/banco.json";
 import bancoMatematicaEpja from "./ebs/matematica-epja-basica/banco.json";
 import bancoCienciasEpja from "./ebs/ciencias-epja-basica/banco.json";
+import bancoLenguajeEpjaMedia from "./ebs/lenguaje-epja-media/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -375,6 +376,10 @@ const explicacionesCienciasEpja = import.meta.glob<Record<string, string>>(
   "./ebs/ciencias-epja-basica/explicaciones/*.json",
   { eager: true, import: "default" },
 );
+const explicacionesLenguajeEpjaMedia = import.meta.glob<Record<string, string>>(
+  "./ebs/lenguaje-epja-media/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 const explicacionesLiAymara = import.meta.glob<Record<string, string>>(
   "./ebs/lengua-indigena-aymara/explicaciones/*.json",
   { eager: true, import: "default" },
@@ -575,6 +580,11 @@ revisar(
   explicacionesMatematicaEpja,
 );
 revisar("Explicaciones Ciencias Naturales EPJA", bancoCienciasEpja as Banco, explicacionesCienciasEpja);
+revisar(
+  "Explicaciones Lengua y Literatura EPJA Media",
+  bancoLenguajeEpjaMedia as Banco,
+  explicacionesLenguajeEpjaMedia,
+);
 revisar("Explicaciones Lengua Indígena Aymara", bancoLiAymara as Banco, explicacionesLiAymara);
 revisar(
   "Explicaciones Lengua Indígena Mapuzungun",
@@ -1155,6 +1165,15 @@ describe("Cobertura Ciencias Naturales EPJA", () => {
   const ids = new Set(Object.values(explicacionesCienciasEpja).flatMap((m) => Object.keys(m)));
   it("toda pregunta tiene su explicación pedagógica", () => {
     expect((bancoCienciasEpja as { id: string }[]).filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual(
+      [],
+    );
+  });
+});
+
+describe("Cobertura Lengua y Literatura EPJA Media", () => {
+  const ids = new Set(Object.values(explicacionesLenguajeEpjaMedia).flatMap((m) => Object.keys(m)));
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect((bancoLenguajeEpjaMedia as { id: string }[]).filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual(
       [],
     );
   });

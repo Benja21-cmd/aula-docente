@@ -106,7 +106,6 @@ export const PROXIMAMENTE: Record<NivelId, string[]> = {
     "Ciencias Naturales: Física (Ed. Media)",
     "Ciencias Naturales: Química (Ed. Media)",
     "Inglés (Ed. Media)",
-    "Lengua y Literatura (Ed. Media)",
     "Matemática (Ed. Media)",
   ],
   indigena: [
