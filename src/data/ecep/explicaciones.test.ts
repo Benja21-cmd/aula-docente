@@ -76,6 +76,7 @@ import bancoLenguajeEpja from "./ebs/lenguaje-epja-basica/banco.json";
 import bancoMatematicaEpja from "./ebs/matematica-epja-basica/banco.json";
 import bancoCienciasEpja from "./ebs/ciencias-epja-basica/banco.json";
 import bancoLenguajeEpjaMedia from "./ebs/lenguaje-epja-media/banco.json";
+import bancoMatematicaEpjaMedia from "./ebs/matematica-epja-media/banco.json";
 
 type Banco = { id: string; c: number }[];
 
@@ -380,6 +381,10 @@ const explicacionesLenguajeEpjaMedia = import.meta.glob<Record<string, string>>(
   "./ebs/lenguaje-epja-media/explicaciones/*.json",
   { eager: true, import: "default" },
 );
+const explicacionesMatematicaEpjaMedia = import.meta.glob<Record<string, string>>(
+  "./ebs/matematica-epja-media/explicaciones/*.json",
+  { eager: true, import: "default" },
+);
 const explicacionesLiAymara = import.meta.glob<Record<string, string>>(
   "./ebs/lengua-indigena-aymara/explicaciones/*.json",
   { eager: true, import: "default" },
@@ -584,6 +589,11 @@ revisar(
   "Explicaciones Lengua y Literatura EPJA Media",
   bancoLenguajeEpjaMedia as Banco,
   explicacionesLenguajeEpjaMedia,
+);
+revisar(
+  "Explicaciones Matemática EPJA Media",
+  bancoMatematicaEpjaMedia as Banco,
+  explicacionesMatematicaEpjaMedia,
 );
 revisar("Explicaciones Lengua Indígena Aymara", bancoLiAymara as Banco, explicacionesLiAymara);
 revisar(
@@ -1176,6 +1186,15 @@ describe("Cobertura Lengua y Literatura EPJA Media", () => {
     expect((bancoLenguajeEpjaMedia as { id: string }[]).filter((q) => !ids.has(q.id)).map((q) => q.id)).toEqual(
       [],
     );
+  });
+});
+
+describe("Cobertura Matemática EPJA Media", () => {
+  const ids = new Set(Object.values(explicacionesMatematicaEpjaMedia).flatMap((m) => Object.keys(m)));
+  it("toda pregunta tiene su explicación pedagógica", () => {
+    expect(
+      (bancoMatematicaEpjaMedia as { id: string }[]).filter((q) => !ids.has(q.id)).map((q) => q.id),
+    ).toEqual([]);
   });
 });
 

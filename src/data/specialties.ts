@@ -469,6 +469,15 @@ export const SPECIALTIES: Specialty[] = [
     resumen: { preguntas: 389, desde: 2017, hasta: 2024, ejes: 5 },
   },
   {
+    id: "matematica-epja-media",
+    name: "Matemática (Ed. Media), Jóvenes y Adultos",
+    short: "Matemática Media (EPJA)",
+    level: "Educación de Personas Jóvenes y Adultas",
+    nivel: "epja",
+    active: true,
+    resumen: { preguntas: 387, desde: 2017, hasta: 2024, ejes: 4 },
+  },
+  {
     id: "ciencias-epja-basica",
     name: "Ciencias Naturales, Jóvenes y Adultos",
     short: "Ciencias Naturales (EPJA)",

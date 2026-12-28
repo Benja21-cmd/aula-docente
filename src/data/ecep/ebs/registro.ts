@@ -396,6 +396,14 @@ export const EBS: EbsInfo[] = [
     avisoPruebas:
       "Están cargadas las pruebas 2017, 2018, 2019, 2020, 2021, 2022 y 2024. La de 2023 es idéntica a la de 2022 (mismas preguntas y claves), por eso aparece una sola vez como 2022. Se incluyen solo las preguntas cerradas con clave oficial: las preguntas abiertas de 2017 a 2019 no se cargan. Es normal que algunas preguntas se repitan entre años, porque las pruebas reutilizan ítems.",
   },
+  {
+    id: "matematica-epja-media",
+    slug: "matematica-epja-media",
+    prefijo: "epa",
+    explicaciones: true,
+    avisoPruebas:
+      "Están cargadas las pruebas 2017, 2018, 2019, 2020, 2021, 2022 y 2024. La de 2023 es idéntica a la de 2022 (mismas preguntas y claves), por eso aparece una sola vez como 2022. Se incluyen solo las preguntas cerradas con clave oficial: las preguntas abiertas no se cargan. En 2021-02, 2021-03 y 2021-05 la planilla oficial no coincide con su enunciado y se corrigió (cada una lo indica al pie de la pregunta); 2024-19, 2024-51 y 2024-52 tienen un error en el enunciado o en la clave oficial y no puntúan. Es normal que algunas preguntas se repitan entre años, porque las pruebas reutilizan ítems.",
+  },
 ];
 
 export const ebsPorId = (id: string): EbsInfo | undefined => EBS.find((e) => e.id === id);

@@ -1,5 +1,6 @@
 import type { Area } from "../areas";
 import { AREAS_LL } from "../lyl/areas";
+import { AREAS_MAT } from "../mat/areas";
 import { TEMARIOS_ESPECIAL, type TemarioEspecial } from "./temarios-especial";
 
 /**
@@ -865,6 +866,7 @@ AREAS_EBS["ciencias-epja-basica"] = [
   ENSENANZA("Ciencias Naturales en la educación de personas jóvenes y adultas"),
 ];
 AREAS_EBS["lenguaje-epja-media"] = AREAS_LL;
+AREAS_EBS["matematica-epja-media"] = AREAS_MAT;
 AREAS_EBS["artes-visuales-media"] = AREAS_EBS["artes"] ?? [];
 AREAS_EBS["ingles-media"] = AREAS_EBS["ingles"] ?? [];
 AREAS_EBS["frances-media"] = AREAS_EBS["frances"] ?? [];
